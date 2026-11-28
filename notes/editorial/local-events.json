@@ -1333,5 +1333,44 @@
     "sources": [
       "https://www.engakuji.or.jp/news/38648/"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "  <article class=\"local-event local-event--brief\" id=\"event-engakuji-zazen\"",
+    "after": "  <article class=\"local-event local-event--brief\" id=\"event-izakama-kakuonji\" data-local-event=\"izakama-kakuonji\" data-start=\"2026-12-06\" data-display-from=\"2026-11-29\" data-end=\"2026-12-13\" hidden>\n    <h3><a href=\"knowledge/g8.html#event-at-izakama-kakuonji\">ガイドと歩く覚園寺</a></h3>\n    <p class=\"event-period\"><span data-event-status></span>｜12月<time data-event-day=\"2026-12-06\" datetime=\"2026-12-06\">6</time><time data-event-day=\"2026-12-13\" datetime=\"2026-12-13\">13</time>日</p>\n  </article>\n  <article class=\"local-event local-event--brief\" id=\"event-engakuji-zazen\"",
+    "before_offsets": [
+      80182
+    ],
+    "occurrences": 1,
+    "reason": "Link to two specific guided-walk dates independently of the temple’s seasonal opening.",
+    "sources": [
+      "https://kamakura-guide.org/izakama"
+    ]
+  },
+  {
+    "path": "knowledge/g8.html",
+    "before": "公式案内</a></span></li><li><span class=\"leg\"><ruby>覚園寺",
+    "after": "公式案内</a></span><span class=\"snote stop-event\" id=\"event-at-izakama-kakuonji\" data-local-event=\"izakama-kakuonji\" data-start=\"2026-12-06\" data-display-from=\"2026-11-29\" data-end=\"2026-12-13\" hidden style=\"display:none;scroll-margin-top:72px\"><strong><span data-event-status></span>｜鎌倉の原風景に出会う覚園寺探訪</strong><br>鎌倉ガイド協会の別催事。2026年 <span data-event-day=\"2026-12-06\"><time datetime=\"2026-12-06\">12月6日（日）</time>・</span><time data-event-day=\"2026-12-13\" datetime=\"2026-12-13\">12月13日（日）</time>。集合は日本遺産「いざ、鎌倉」観光案内所（鎌倉駅西口そば）。ネット事前申込、または当日10:00から先着受付（各15人）。参加費800円（当日現金）。中学生以下は保護者同伴で参加費無料。出発時刻など当日の詳細は<a href=\"https://kamakura-guide.org/izakama\">鎌倉ガイド協会の公式案内・日別申込</a>へ。</span></li><li><span class=\"leg\"><ruby>覚園寺",
+    "before_offsets": [
+      43614
+    ],
+    "occurrences": 1,
+    "reason": "Attach the guided walk to the exact matching existing stop. Separate event meeting from the existing route, without adding an unverified departure time or fees.",
+    "sources": [
+      "https://kamakura-guide.org/izakama"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "    <li><span class=\"tag\">催し</span><a href=\"knowledge/re1.html#event-at-engakuji-zazen\">",
+    "after": "    <li><span class=\"tag\">催し</span><a href=\"knowledge/g8.html#event-at-izakama-kakuonji\">覚園寺を訪ねる12月6日・13日のガイドツアー</a>を案内しました。（2026年11月29日）</li>\n    <li><span class=\"tag\">催し</span><a href=\"knowledge/re1.html#event-at-engakuji-zazen\">",
+    "before_offsets": [
+      35465
+    ],
+    "occurrences": 1,
+    "reason": "Record the dated event addition on the public release notes.",
+    "sources": [
+      "https://kamakura-guide.org/izakama"
+    ]
   }
 ]

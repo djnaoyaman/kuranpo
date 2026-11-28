@@ -417,3 +417,36 @@ test('Engakuji beginner zazen follows Japan dates and the existing route link',a
  await page.goto('/kuranpo/knowledge/re1.html'); await expect(note).toBeHidden();
  await expect(page.locator('.spot-list')).toContainText('円覚寺');
 });
+
+test('December Kakuonji guide dates and temple admission stay separate in Japan time', async ({page})=>{
+  const go=async(date)=>{await page.clock.setFixedTime(new Date(date+'+09:00'));await page.goto(home);};
+  const card=page.locator('#event-izakama-kakuonji');
+  const note=page.locator('#event-at-izakama-kakuonji');
+  const days=card.locator('[data-event-day]:visible');
+  await page.setViewportSize({width:320,height:820});
+  await go('2026-11-28T23:59:59');
+  await expect(card).toBeHidden();
+  await go('2026-11-29T00:00:00');
+  await expect(card.locator('[data-event-status]')).toHaveText('開催予定');
+  await expect(days).toHaveCount(2);
+  expect(await card.evaluate(e=>e.getBoundingClientRect().right<=document.documentElement.clientWidth)).toBe(true);
+  await card.getByRole('link').click();
+  await expect(page).toHaveURL(/knowledge\/g8\.html#event-at-izakama-kakuonji$/);
+  await expect(note.getByRole('link')).toHaveAttribute('href','https://kamakura-guide.org/izakama');
+  await expect(note).toContainText('当日10:00から先着受付');
+  await expect(page.locator('#event-at-kakuonji')).toBeVisible();
+  await go('2026-12-06T12:00:00');
+  await expect(card.locator('[data-event-status]')).toHaveText('本日開催');
+  await go('2026-12-07T12:00:00');
+  await expect(card.locator('[data-event-status]')).toHaveText('開催予定');
+  await expect(days).toHaveText('13');
+  await go('2026-12-13T23:59:59');
+  await expect(card.locator('[data-event-status]')).toHaveText('本日開催');
+  await card.getByRole('link').click();
+  await expect(note).toBeVisible();
+  await expect(page.locator('#event-at-kakuonji')).toBeHidden();
+  await go('2026-12-14T00:00:00');
+  await expect(card).toBeHidden();
+  await page.goto('/kuranpo/knowledge/g8.html#event-at-izakama-kakuonji');
+  await expect(note).toBeHidden();
+});

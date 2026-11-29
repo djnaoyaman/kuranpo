@@ -1437,5 +1437,18 @@
     "sources": [
       "https://djnaoyaman.github.io/kuranpo/#local-events"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "",
+    "after": "    .local-event--brief{padding-bottom:4px;}\n    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period br{display:none;}\n    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period br + time{margin-inline-start:.5em;}\n",
+    "before_offsets": [
+      59906
+    ],
+    "occurrences": 1,
+    "reason": "Keep the existing small-screen density and tap targets: pair the short status and date while preserving full-width title and venue.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/#local-events"
+    ]
   }
 ]

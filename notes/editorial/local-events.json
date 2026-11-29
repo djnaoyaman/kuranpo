@@ -1372,5 +1372,83 @@
     "sources": [
       "https://kamakura-guide.org/izakama"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "  .local-event--brief{display:flex;align-items:center;justify-content:space-between;gap:6px;}\n",
+    "after": "  .local-event--brief{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 10px;}\n  .local-event--brief h3{flex:1 1 12em;min-width:0;}\n",
+    "before_offsets": [
+      58584
+    ],
+    "occurrences": 1,
+    "reason": "Restore readable heading, date and venue flow after the owner reported collapsed event titles on iPhone. Keep links, dates and event order unchanged.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/#local-events"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "  .local-event--brief .event-period{flex:0 0 auto;text-align:end;}\n",
+    "after": "  .local-event--brief h3 small{margin-inline-start:.35em;}\n  .local-event--brief .event-period{max-width:100%;text-align:start;}\n",
+    "before_offsets": [
+      58861
+    ],
+    "occurrences": 1,
+    "reason": "Restore readable heading, date and venue flow after the owner reported collapsed event titles on iPhone. Keep links, dates and event order unchanged.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/#local-events"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "    .local-event--brief{display:flex;align-items:center;min-height:44px;}\n",
+    "after": "",
+    "before_offsets": [
+      59017
+    ],
+    "occurrences": 1,
+    "reason": "Restore readable heading, date and venue flow after the owner reported collapsed event titles on iPhone. Keep links, dates and event order unchanged.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/#local-events"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "",
+    "after": "  @media(max-width:680px){\n    .local-event--brief,#event-sugimotodera-kaicho{display:block;padding-bottom:7px;}\n    .local-event--brief h3 a{display:block;box-sizing:border-box;padding-block:10px;}\n    .local-event--brief h3 small{display:inline-block;}\n    .local-event--brief .event-venue{display:block;margin-top:2px;}\n  }\n",
+    "before_offsets": [
+      59391
+    ],
+    "occurrences": 1,
+    "reason": "Restore readable heading, date and venue flow after the owner reported collapsed event titles on iPhone. Keep links, dates and event order unchanged.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/#local-events"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "",
+    "after": "    <li><span class=\"tag\">修正</span>スマートフォンで「鎌倉の催し」の見出し、日時、会場が読みやすいよう、上下に並べました。（2026年11月29日）</li>\n",
+    "before_offsets": [
+      35465
+    ],
+    "occurrences": 1,
+    "reason": "Record the scoped event card display correction.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/#local-events"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "",
+    "after": "    .local-event--brief{padding-bottom:4px;}\n    /* Short two-line metadata keeps a capped side rail; long dates and venues stack above. */\n    .local-event--brief:not(#event-sugimotodera-kaicho):has(.event-period br){display:flex;flex-wrap:nowrap;}\n    .local-event--brief:not(#event-sugimotodera-kaicho):has(.event-period br) h3{flex:1 1 auto;}\n    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period:has(br){flex:0 0 6em;}\n",
+    "before_offsets": [
+      59906
+    ],
+    "occurrences": 1,
+    "reason": "Keep a fixed-width side rail only for short status/date pairs on narrow screens. Long dates and venue cards keep the full-width stacked layout.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/#local-events"
+    ]
   }
 ]

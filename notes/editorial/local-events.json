@@ -1450,5 +1450,31 @@
     "sources": [
       "https://djnaoyaman.github.io/kuranpo/#local-events"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "    <p class=\"hero-lead\">鎌倉市内には、およそ150〜160の神社仏閣があります。その4分の3ほどを、出発点と解散点を決めた1〜3時間の散歩コースに収めました。エリアごとのコースに宗教・人物・年表という3つの軸を重ね、歩く距離も書き添えています。あとは、今日歩く一本を選ぶだけです。</p>\n",
+    "after": "    <p class=\"hero-lead\">駅から歩くか、気になるお寺からたどるか。出発点と解散点、歩く時間を見比べて、その日の予定に合うコースを探せます。</p>\n",
+    "before_offsets": [
+      74706
+    ],
+    "occurrences": 1,
+    "reason": "The owner reported identical homepage descriptions. Preserve the Monochrome concept section and make the static hero useful for selecting a course in both themes.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "",
+    "after": "    <li><span class=\"tag\">修正</span>トップの紹介文の重複を解消し、コースの選び方を短く案内しました。（2026年11月29日）</li>\n",
+    "before_offsets": [
+      35465
+    ],
+    "occurrences": 1,
+    "reason": "Record the scoped duplicate-copy correction.",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/"
+    ]
   }
 ]

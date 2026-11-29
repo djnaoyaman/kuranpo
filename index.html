@@ -859,16 +859,23 @@
     .local-event .event-links a{min-width:44px;}
   }
   .local-event [data-event-day]:not([hidden]) ~ [data-event-day]:not([hidden])::before{content:"・";}
-  .local-event--brief{display:flex;align-items:center;justify-content:space-between;gap:6px;}
+  .local-event--brief{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 10px;}
+  .local-event--brief h3{flex:1 1 12em;min-width:0;}
   .local-event--brief h3 a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:.22em;}
-  .local-event--brief .event-period{flex:0 0 auto;text-align:end;}
+  .local-event--brief h3 small{margin-inline-start:.35em;}
+  .local-event--brief .event-period{max-width:100%;text-align:start;}
   @media(max-width:399px){
-    .local-event--brief{display:flex;align-items:center;min-height:44px;}
     .local-event--brief h3{line-height:1.25;font-size:14px;}
     .local-event--brief .event-period{font-size:12px;line-height:1.25;}
   }
   #event-sugimotodera-kaicho{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,7.5em);overflow-wrap:anywhere;}
   #event-sugimotodera-kaicho h3,#event-sugimotodera-kaicho .event-period{grid-column:auto;grid-row:auto;min-width:0;}
+  @media(max-width:680px){
+    .local-event--brief,#event-sugimotodera-kaicho{display:block;padding-bottom:7px;}
+    .local-event--brief h3 a{display:block;box-sizing:border-box;padding-block:10px;}
+    .local-event--brief h3 small{display:inline-block;}
+    .local-event--brief .event-venue{display:block;margin-top:2px;}
+  }
   @media(max-width:399px){
     .local-events{padding-top:10px;}
     .local-events-grid{gap:3px;}

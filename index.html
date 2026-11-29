@@ -882,8 +882,10 @@
     .local-event{padding-top:2px;padding-bottom:0;}
     .local-event h3{line-height:1.25;}
     .local-event--brief{padding-bottom:4px;}
-    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period br{display:none;}
-    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period br + time{margin-inline-start:.5em;}
+    /* Short two-line metadata keeps a capped side rail; long dates and venues stack above. */
+    .local-event--brief:not(#event-sugimotodera-kaicho):has(.event-period br){display:flex;flex-wrap:nowrap;}
+    .local-event--brief:not(#event-sugimotodera-kaicho):has(.event-period br) h3{flex:1 1 auto;}
+    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period:has(br){flex:0 0 6em;}
   }
   .local-events:not([hidden]) + .picks{padding-top:28px;}
 </style>

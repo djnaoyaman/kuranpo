@@ -1441,12 +1441,12 @@
   {
     "path": "index.html",
     "before": "",
-    "after": "    .local-event--brief{padding-bottom:4px;}\n    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period br{display:none;}\n    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period br + time{margin-inline-start:.5em;}\n",
+    "after": "    .local-event--brief{padding-bottom:4px;}\n    /* Short two-line metadata keeps a capped side rail; long dates and venues stack above. */\n    .local-event--brief:not(#event-sugimotodera-kaicho):has(.event-period br){display:flex;flex-wrap:nowrap;}\n    .local-event--brief:not(#event-sugimotodera-kaicho):has(.event-period br) h3{flex:1 1 auto;}\n    .local-event--brief:not(#event-sugimotodera-kaicho) .event-period:has(br){flex:0 0 6em;}\n",
     "before_offsets": [
       59906
     ],
     "occurrences": 1,
-    "reason": "Keep the existing small-screen density and tap targets: pair the short status and date while preserving full-width title and venue.",
+    "reason": "Keep a fixed-width side rail only for short status/date pairs on narrow screens. Long dates and venue cards keep the full-width stacked layout.",
     "sources": [
       "https://djnaoyaman.github.io/kuranpo/#local-events"
     ]

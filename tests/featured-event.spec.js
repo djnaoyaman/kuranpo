@@ -485,3 +485,28 @@ test('Kita-Kamakura guide matches two courses without replacing their walk, expi
     await expect(note).toBeHidden();
   }
 });
+
+test('Gochinza card links to the shrine stop and expires in Japan time',async({page})=>{
+  const freeze=t=>page.clock.setFixedTime(new Date(t+'+09:00'));
+  const card=page.locator('#event-gochinza');
+  const note=page.locator('#event-at-gochinza');
+  await page.setViewportSize({width:320,height:820});
+  await freeze('2026-12-09T23:59:59'); await page.goto(home);
+  await expect(card).toBeHidden();
+  await freeze('2026-12-10T00:00:00'); await page.reload();
+  await expect(card.locator('[data-event-status]')).toHaveText('開催予定');
+  expect(await card.evaluate(el=>el.getBoundingClientRect().right<=document.documentElement.clientWidth)).toBe(true);
+  await card.getByRole('link').click();
+  await expect(page).toHaveURL(/knowledge\/g2\.html#event-at-gochinza$/);
+  await expect(note).toBeVisible();
+  await expect(note).toContainText('17時頃から（神奈川県民俗芸能保存協会の案内）');
+  await expect(note.getByRole('link',{name:'鶴岡八幡宮の祭典案内'})).toHaveAttribute('href','https://www.hachimangu.or.jp/matsuri/');
+  await expect(page.locator('#event-at-koshinpo')).toBeVisible();
+  await freeze('2026-12-16T23:59:59'); await page.goto(home);
+  await expect(card.locator('[data-event-status]')).toHaveText('本日開催');
+  await freeze('2026-12-17T00:00:00'); await page.reload();
+  await expect(card).toBeHidden();
+  await page.goto('/kuranpo/knowledge/g2.html#event-at-gochinza');
+  await expect(note).toBeHidden();
+  await expect(page.locator('#event-at-koshinpo')).toBeVisible();
+});

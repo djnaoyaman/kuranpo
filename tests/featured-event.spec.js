@@ -104,7 +104,7 @@ test('JST independently switches temple notices and expiries on home and direct 
   await freeze('2026-12-20T00:00:00');
   await page.reload();
   await expect(page.locator('#event-hokokuji')).toBeHidden();
-  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','鶴岡八幡宮の古神宝展']);
+  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','ガイドと歩く明月院・建長寺','鶴岡八幡宮の古神宝展']);
 });
 
 test('Hasedera full viewing is distinct and stays visible through its own JST last day', async ({page})=>{
@@ -449,4 +449,39 @@ test('December Kakuonji guide dates and temple admission stay separate in Japan 
   await expect(card).toBeHidden();
   await page.goto('/kuranpo/knowledge/g8.html#event-at-izakama-kakuonji');
   await expect(note).toBeHidden();
+});
+
+test('Kita-Kamakura guide matches two courses without replacing their walk, expires in JST', async ({page})=>{
+  const clock=async(date)=>page.clock.setFixedTime(new Date(date+'+09:00'));
+  const card=page.locator('#event-izakama-kita');
+  const note=page.locator('#event-at-izakama-kita');
+  await page.setViewportSize({width:320,height:820});
+  await clock('2026-11-29T00:00:00');
+  await page.goto('/kuranpo/knowledge/re2.html#event-at-izakama-kita');
+  await expect(note).toBeVisible();
+  await expect(note).toContainText('1,960円');
+  await expect(page.locator('.spot-list')).toContainText('円応寺');
+  await clock('2026-12-13T23:59:59');
+  await page.goto(home);
+  await expect(card).toBeHidden();
+  await expect(page.locator('#event-izakama-kakuonji')).toBeVisible();
+  await clock('2026-12-14T00:00:00');
+  await page.reload();
+  await expect(card.locator('[data-event-status]')).toHaveText('開催予定');
+  expect(await card.evaluate(el=>el.getBoundingClientRect().right<=document.documentElement.clientWidth)).toBe(true);
+  await card.getByRole('link').click();
+  await expect(page).toHaveURL(/knowledge\/g4\.html#event-at-izakama-kita$/);
+  await expect(note).toContainText('10:00から受付。10:30に出発');
+  await expect(note.getByRole('link')).toHaveAttribute('href','https://kamakura-guide.org/izakama');
+  await expect(page.locator('.spot-list')).toContainText('円応寺');
+  await clock('2026-12-20T23:59:59');
+  await page.goto(home);
+  await expect(card.locator('[data-event-status]')).toHaveText('本日開催');
+  await clock('2026-12-21T00:00:00');
+  await page.reload();
+  await expect(card).toBeHidden();
+  for (const route of ['g4','re2']) {
+    await page.goto('/kuranpo/knowledge/'+route+'.html#event-at-izakama-kita');
+    await expect(note).toBeHidden();
+  }
 });

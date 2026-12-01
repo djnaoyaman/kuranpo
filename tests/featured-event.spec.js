@@ -562,3 +562,19 @@ test('Hokokuji January sessions replace December, stay visible through the last 
     }
   }
 });
+
+test('Hasedera overnight viewing has separate JST dates and does not promise bell tickets', async ({page})=>{
+  await page.setViewportSize({width:320,height:840});
+  for(const [date,visible] of [['2026-12-23',false],['2026-12-24',true],['2026-12-31',true],['2027-01-01',true],['2027-01-02',false]]){
+    await page.clock.setFixedTime(new Date(date+'T12:00:00+09:00'));
+    for(const path of [home,'/kuranpo/knowledge/g11.html','/kuranpo/knowledge/re10.html']){
+      await page.goto(path);
+      const n=page.locator(path===home?'#event-hasedera-new-year':'#event-at-hasedera-new-year');
+      if(!visible){await expect(n).toBeHidden();continue;}
+      await expect(n).toBeVisible();
+      await expect(n).toContainText('23:00再開門');
+      await expect(n).toContainText('8:00まで無料拝観');
+      if(path!==home) await expect(n).toContainText('当日券はありません');
+    }
+  }
+});

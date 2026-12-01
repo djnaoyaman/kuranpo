@@ -578,3 +578,30 @@ test('Hasedera overnight viewing has separate JST dates and does not promise bel
     }
   }
 });
+
+test('Engakuji: the regular zazen break is distinct from the December 9 evening session', async ({page})=>{
+  await page.setViewportSize({width:320,height:840});
+  const url='/kuranpo/knowledge/re1.html';
+  for(const [time, visible, night] of [
+    ['2026-12-09T19:00:00',false,true],
+    ['2026-12-22T23:59:59',false,false],
+    ['2026-12-23T00:00:00',true,false],
+    ['2026-12-26T00:00:00',true,false],
+    ['2027-01-03T23:59:59',true,false],
+    ['2027-01-04T00:00:00',false,false],
+  ]){
+    await page.clock.setFixedTime(new Date(time+'+09:00'));
+    for(const path of [home,url]){
+      await page.goto(path);
+      const card=page.locator(path===home?'#event-engakuji-zazen-pause':'#event-at-engakuji-zazen-pause');
+      const evening=page.locator(path===home?'#event-engakuji-zazen':'#event-at-engakuji-zazen');
+      if(night) await expect(evening).toBeVisible(); else await expect(evening).toBeHidden();
+      if(!visible){await expect(card).toBeHidden();continue;}
+      await expect(card).toBeVisible();
+      await expect(card).toContainText('休会');
+      await expect(card.locator('time')).toHaveCount(2);
+      await expect(card.locator('a[href="https://www.engakuji.or.jp/news/39301/"]')).toBeVisible();
+      if(path===home) await expect(card.locator('h3 a')).toHaveAttribute('href','knowledge/re1.html#event-at-engakuji-zazen-pause');
+    }
+  }
+});

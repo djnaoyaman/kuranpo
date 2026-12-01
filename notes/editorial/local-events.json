@@ -1644,5 +1644,44 @@
       "https://kamakura894do.com/yearevent.html"
     ],
     "reason": "対象箇所と修正日を読者向け更新履歴に追加。"
+  },
+  {
+    "path": "index.html",
+    "before": "",
+    "after": "  <article class=\"local-event local-event--brief\" id=\"event-kenchoji-butsuga\" data-local-event=\"kenchoji-butsuga\" data-start=\"2026-12-16\" data-display-from=\"2026-12-10\" data-end=\"2026-12-20\" hidden>\n    <h3><a href=\"knowledge/g4.html#event-at-kenchoji-butsuga\">建長寺 龍王殿 寺田しのぶ仏画展</a></h3>\n    <p class=\"event-period\"><span data-event-status></span>｜2026年<time datetime=\"2026-12-16\">12月16日</time>〜<time datetime=\"2026-12-20\">20日</time></p>\n  </article>\n",
+    "before_offsets": [
+      82292
+    ],
+    "occurrences": 1,
+    "sources": [
+      "https://kamakura-geijutsusai.com/2026/27.html"
+    ],
+    "reason": "鎌倉芸術祭の公式情報に基づき、建長寺の既存コースへ開催6日前から導線を追加。"
+  },
+  {
+    "path": "knowledge/g4.html",
+    "before": "",
+    "after": "<span class=\"snote stop-event\" id=\"event-at-kenchoji-butsuga\" data-local-event=\"kenchoji-butsuga\" data-start=\"2026-12-16\" data-display-from=\"2026-12-10\" data-end=\"2026-12-20\" hidden style=\"display:none;scroll-margin-top:72px\"><strong><span data-event-status></span>｜龍王殿：寺田しのぶ仏画展</strong><br>2026年<time datetime=\"2026-12-16\">12月16日</time>〜<time datetime=\"2026-12-20\">20日</time>。8:30〜16:30（初日は11:00から、最終日は15:00まで）。展示無料、建長寺の拝観料別途。<a href=\"https://kamakura-geijutsusai.com/2026/27.html\">鎌倉芸術祭の公式案内</a></span>",
+    "before_offsets": [
+      43122
+    ],
+    "occurrences": 1,
+    "sources": [
+      "https://kamakura-geijutsusai.com/2026/27.html"
+    ],
+    "reason": "建長寺龍王殿で行われる別催事の日時・例外時間・料金を、立ち寄り先に追加。散策順は変更しない。"
+  },
+  {
+    "path": "changelog.html",
+    "before": "",
+    "after": "    <li><span class=\"tag\">更新</span><a href=\"knowledge/g4.html#event-at-kenchoji-butsuga\">建長寺・龍王殿の寺田しのぶ仏画展</a>の開催案内を追加しました。掲載は12月10日から20日まで。（2026年12月1日）</li>\n",
+    "before_offsets": [
+      35465
+    ],
+    "occurrences": 1,
+    "sources": [
+      "https://kamakura-geijutsusai.com/2026/27.html"
+    ],
+    "reason": "会期と案内表示期間を更新履歴に記録。"
   }
 ]

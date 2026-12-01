@@ -104,7 +104,7 @@ test('JST independently switches temple notices and expiries on home and direct 
   await freeze('2026-12-20T00:00:00');
   await page.reload();
   await expect(page.locator('#event-hokokuji')).toBeHidden();
-  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展']);
+  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','建長寺 龍王殿 寺田しのぶ仏画展','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展']);
 });
 
 test('Hasedera full viewing is distinct and stays visible through its own JST last day', async ({page})=>{
@@ -523,4 +523,26 @@ test('覚園寺の通常拝観休止は最終日までとし、初詣の範囲�
   }
   await page.goto('/kuranpo/knowledge/g8.html#kakuonji-winter-hours');
   await expect(page.locator('#kakuonji-winter-hours')).toContainText('通常拝観は1月8日から');
+});
+
+test('建長寺の仏画展は本番の6日前から最終日まで、建長寺の立ち寄り先へつなぐ', async ({page})=>{
+  for(const [when,visible] of [['2026-12-09T23:59:59+09:00',false],['2026-12-10T00:00:00+09:00',true],['2026-12-20T23:59:59+09:00',true],['2026-12-21T00:00:00+09:00',false]]) {
+    await page.clock.setFixedTime(new Date(when));
+    await page.goto('/kuranpo/');
+    const card=page.locator('#event-kenchoji-butsuga');
+    const note=page.locator('#event-at-kenchoji-butsuga');
+    if(visible) {
+      await expect(card).toBeVisible();
+      await card.getByRole('link').click();
+      await expect(page).toHaveURL(/knowledge\/g4\.html#event-at-kenchoji-butsuga$/);
+      await expect(note).toBeVisible();
+      await expect(note).toContainText('初日は11:00から、最終日は15:00まで');
+      await expect(note).toContainText('拝観料別途');
+      await expect(note.getByRole('link',{name:'鎌倉芸術祭の公式案内'})).toHaveAttribute('href','https://kamakura-geijutsusai.com/2026/27.html');
+    } else {
+      await expect(card).toBeHidden();
+      await page.goto('/kuranpo/knowledge/g4.html');
+      await expect(note).toBeHidden();
+    }
+  }
 });

@@ -104,7 +104,7 @@ test('JST independently switches temple notices and expiries on home and direct 
   await freeze('2026-12-20T00:00:00');
   await page.reload();
   await expect(page.locator('#event-hokokuji')).toBeHidden();
-  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','建長寺 龍王殿 寺田しのぶ仏画展','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展']);
+  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','報国寺 夜間特別拝観','建長寺 龍王殿 寺田しのぶ仏画展','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展']);
 });
 
 test('Hasedera full viewing is distinct and stays visible through its own JST last day', async ({page})=>{

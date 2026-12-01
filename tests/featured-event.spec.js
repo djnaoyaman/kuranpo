@@ -546,3 +546,19 @@ test('建長寺の仏画展は本番の6日前から最終日まで、建長寺�
     }
   }
 });
+
+test('Hokokuji January sessions replace December, stay visible through the last day, then expire', async ({page})=>{
+  const top='#event-hokokuji-january', stop='#event-at-hokokuji-january';
+  for(const [date,label] of [['2026-12-19',''],['2026-12-20','開催予定'],['2027-01-08','本日開催'],['2027-01-09','開催予定'],['2027-01-16','本日開催'],['2027-01-17','']]){
+    await page.clock.setFixedTime(new Date(date+'T12:00:00+09:00'));
+    for(const path of [home,...['g9','pe13','re3','ti9'].map(key=>'/kuranpo/knowledge/'+key+'.html')]){
+      await page.goto(path);
+      const n=page.locator(path===home?top:stop);
+      if(!label) {await expect(n).toBeHidden();continue;}
+      await expect(n).toBeVisible();
+      await expect(n.locator('[data-event-status]')).toHaveText(label);
+      if(date>='2027-01-09') await expect(n.locator('[data-event-day="2027-01-08"]')).toBeHidden();
+      await expect(n.getByRole('link',{name:'公式案内'})).toHaveAttribute('href','https://www.trip-kamakura.com/subsite/topics.php?id=122');
+    }
+  }
+});

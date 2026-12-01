@@ -104,7 +104,7 @@ test('JST independently switches temple notices and expiries on home and direct 
   await freeze('2026-12-20T00:00:00');
   await page.reload();
   await expect(page.locator('#event-hokokuji')).toBeHidden();
-  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','ガイドと歩く明月院・建長寺','鶴岡八幡宮の古神宝展']);
+  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展']);
 });
 
 test('Hasedera full viewing is distinct and stays visible through its own JST last day', async ({page})=>{
@@ -509,4 +509,18 @@ test('Gochinza card links to the shrine stop and expires in Japan time',async({p
   await page.goto('/kuranpo/knowledge/g2.html#event-at-gochinza');
   await expect(note).toBeHidden();
   await expect(page.locator('#event-at-koshinpo')).toBeVisible();
+});
+
+test('覚園寺の通常拝観休止は最終日までとし、初詣の範囲を区別する', async ({page})=>{
+  for(const [when,visible] of [['2026-12-16T23:59:59+09:00',false],['2026-12-17T00:00:00+09:00',true],['2027-01-07T23:59:59+09:00',true],['2027-01-08T00:00:00+09:00',false]]) {
+    await page.clock.setFixedTime(new Date(when));
+    await page.goto('/kuranpo/');
+    const card=page.locator('#event-kakuonji-winter');
+    if(visible) {
+      await expect(card).toBeVisible();
+      await expect(card).toContainText('元日から薬師堂まで参拝可');
+    } else await expect(card).toBeHidden();
+  }
+  await page.goto('/kuranpo/knowledge/g8.html#kakuonji-winter-hours');
+  await expect(page.locator('#kakuonji-winter-hours')).toContainText('通常拝観は1月8日から');
 });

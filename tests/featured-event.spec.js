@@ -605,3 +605,23 @@ test('Engakuji: the regular zazen break is distinct from the December 9 evening 
     }
   }
 });
+
+test('Kotoku-in opening exception shows at the exact stops and expires in Japan', async ({page})=>{
+  await page.setViewportSize({width:320,height:840});
+  for(const [date,visible] of [['2026-12-02T23:59:59+09:00',false],['2026-12-03T00:00:00+09:00',true],['2026-12-12T12:00:00+09:00',true],['2026-12-13T23:59:59+09:00',true],['2026-12-14T00:00:00+09:00',false]]){
+    await page.clock.setFixedTime(new Date(date));
+    for(const path of [home,...['g11','re10','pe6','ti6'].map(c=>'/kuranpo/knowledge/'+c+'.html')]){
+      await page.goto(path);
+      const card=page.locator(path===home?'#event-kotokuin-december-hours':'#event-at-kotokuin-december-hours');
+      if(!visible){await expect(card).toBeHidden();continue;}
+      await expect(card).toBeVisible();
+      await expect(card).toContainText('11:00開門');
+      await expect(card).toContainText('16:15終了');
+      if(path!==home) await expect(card).toContainText('両日とも閉門時間に変更はありません');
+      const box=await card.boundingBox();
+      expect(box.x).toBeGreaterThanOrEqual(0);
+      expect(box.x+box.width).toBeLessThanOrEqual(321);
+      if(path===home) await expect(card.locator('h3 a')).toHaveAttribute('href','knowledge/g11.html#event-at-kotokuin-december-hours');
+    }
+  }
+});

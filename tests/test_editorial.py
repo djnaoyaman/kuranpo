@@ -2,6 +2,7 @@
 import unittest,json,re,subprocess,hashlib,struct
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+def ruby_base(s):return re.sub(r'<ruby(?:\s+[^>]*)?>(.*?)(?:<rp>[^<]*</rp>)?<rt>[^<]*</rt>(?:<rp>[^<]*</rp>)?</ruby>',r'\1',s,flags=re.S)
 BASE='e68acbf5b5767ff9218813edd66b47f7d1228b87'
 def old(p):return subprocess.check_output(['git','show',BASE+':'+p],cwd=ROOT,text=True)
 def quizzes(s):
@@ -25,7 +26,7 @@ class Editorial(unittest.TestCase):
   self.assertIn('苔の石段は、保護のため通行できません',s)
   self.assertIn('苔の石段は通行不可。脇の迂回路',s)
  def test_genealogy(self):
-  s=(ROOT/'persons.html').read_text()
+  s=ruby_base((ROOT/'persons.html').read_text())
   for edge in ['政子の甥（弟・義時の子）','泰時の孫（時氏の子）','貞時の子']:self.assertIn(edge,s)
   self.assertNotIn('1336年に征夷大将軍',s)
  def test_icons(self):
@@ -89,6 +90,6 @@ class C6VisitSources(unittest.TestCase):
  def test_source_ledger_and_release_note(self):
   d=json.loads((ROOT/'notes/editorial/c6-visit-sources-20261102.json').read_text());self.assertEqual(d['checkedDate'],'2026-11-02');self.assertTrue(d['limitations'])
   for e in d['changes']:self.assertTrue(e['sources']);self.assertEqual(e['occurrences'],len(e['before_offsets']));self.assertNotEqual(e['path'],'knowledge/c7.html')
-  self.assertIn('C6の出発停留所名を大塔宮（鎌倉宮）',(ROOT/'changelog.html').read_text())
+  self.assertIn('C6の出発停留所名を大塔宮（鎌倉宮）',ruby_base((ROOT/'changelog.html').read_text()))
 
 from test_c7_season import C7Season

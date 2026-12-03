@@ -1,0 +1,90 @@
+/* Reading pages: keep the exhibition-style spacing on the landing page only. */
+body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) .editor-mark-section{
+ min-height:0;
+ padding:clamp(22px,3vw,34px) var(--gutter);
+}
+
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]){
+ --reader-width:58rem;
+ --reader-gutter:clamp(1.125rem,4vw,2.25rem);
+ --reader-note:#951f2b;
+ --reader-marker:#f8e6a1;
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) :is(header.site,main){
+ box-sizing:border-box;
+ max-width:var(--reader-width);
+ padding-inline:var(--reader-gutter);
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) header.site{
+ padding-block:clamp(1.5rem,4vw,3rem) clamp(1rem,3vw,1.875rem);
+ background:none;
+ border-bottom:1px solid var(--line);
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) header.site .inner>h1{
+ font-size:clamp(1.875rem,5vw,3.25rem);
+ line-height:1.3;
+ margin:.25em 0 .4em;
+ text-wrap:wrap;
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) header.site .inner>p.lead{
+ margin-inline:0;
+ max-width:43em;
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) main{
+ padding-block:clamp(1.25rem,3vw,2rem) clamp(1.75rem,5vw,3.5rem);
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) main>.plate{
+ margin-block:0 clamp(1.5rem,3vw,2.25rem);
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) main>.plate .pl-frame{
+ display:inline-block;
+ box-sizing:border-box;
+ max-width:100%;
+ vertical-align:top;
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) main>.plate img{
+ width:auto;
+ max-block-size:clamp(12rem,40vh,20rem);
+ object-fit:contain;
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) main>.plate figcaption{
+ max-width:62ch;
+ padding-top:.65rem;
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) :is(header.site .kicker,.g-wrong){
+ color:var(--reader-note);
+ font-weight:700;
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) :is(mark,.rel-title,.tl-range,.ts-bracket>span,.g-right strong){
+ color:var(--ink);
+ background-color:var(--reader-marker);
+}
+html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) header.site .kicker{
+ width:fit-content;
+ max-width:100%;
+ padding-inline:.45em;
+ background-color:var(--reader-marker);
+}
+html[data-theme="monochrome"] body[data-page="timeline"] .tl-range{
+ width:fit-content;
+ padding-inline:.3em;
+}
+
+/* Timeline frontispiece: keep the source beside the image on wide screens. */
+@media(min-width:900px){
+ html[data-theme="monochrome"] body[data-page="timeline"] main>.plate{
+  display:grid;
+  grid-template-columns:minmax(0,max-content) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(1.5rem,4vw,3rem);
+ }
+ html[data-theme="monochrome"] body[data-page="timeline"] main>.plate .pl-frame{
+  justify-self:start;
+  max-width:min(48vw,26rem);
+ }
+ html[data-theme="monochrome"] body[data-page="timeline"] main>.plate figcaption{
+  max-width:32ch;
+  padding-top:0;
+  margin:0;
+ }
+}

@@ -13,8 +13,10 @@ class Profile(unittest.TestCase):
   main=re.search(r'<main>(.*?)</main>',s,re.S)[1]
   story=re.search(r'<section [^>]*aria-labelledby="kuranpo-origin"[^>]*>(.*?)</section>',main,re.S)[1]
   self.assertIn('id="kuranpo-origin">「くらんぽ」のはじまり</h2>',story)
-  self.assertIn('「くらんぽ」と、娘が言いました。',story)
-  self.assertRegex(story,r'わが家では、その散歩を「くらんぽ」と呼んでいます。</p>\s*<p><small>本文更新　<time datetime="\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+09:00">')
+  text=re.sub(r'<(?:rt|rp)>.*?</(?:rt|rp)>|</?ruby>', '', story)
+  for phrase in ['「くらんぽ」と、娘が言いました。','株式会社スピック','MINERALionのブランド・マネージャー','「プロD倶楽部」の部長','もう十年以上','会いたい顔がいくつもあります。']:
+   self.assertIn(phrase,text)
+  self.assertRegex(story,r'道が、ひとつでもあればうれしいです。</p>\s*<p><small>本文更新　<time datetime="\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+09:00">')
   self.assertLess(main.index(story),main.index('<figure'))
   self.assertIn('史料で確かめられることと、語り継がれた話を分けて紹介しています。',main)
   self.assertIn(f'href="{URL}">作者について</a>',main)

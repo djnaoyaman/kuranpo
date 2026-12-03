@@ -523,6 +523,11 @@
 <script>(function(){'use strict';if(window.NaoyamanAnalytics)return;var schemas={creator_site_visit:['target_site'],quiz_start:['quiz_mode'],quiz_answer:[],quiz_timeout:[],quiz_complete:[],quiz_restart:[],encyclopedia_expand:[],reading_mode_select:['reading_mode'],encyclopedia_navigate:['content_group'],walk_filter:['filter_group'],video_open:[],video_seek_request:['position_seconds'],catalog_filter:['filter_group'],music_play:['item_id'],music_pause:['item_id'],music_complete:['item_id'],music_filter:['filter_group'],art_display_open:[],share:['method','content_type']};window.NaoyamanAnalytics={track:function(name,values){try{if(location.hostname!=='djnaoyaman.github.io'||typeof window.gtag!=='function'||!schemas[name])return;var p={send_to:'G-RDXKF3Y622',transport_type:'beacon',page_location:location.origin+location.pathname,page_referrer:document.referrer.split(/[?#]/)[0]};schemas[name].forEach(function(k){var v=(values||{})[k];if(typeof v==='number'&&Number.isFinite(v))p[k]=v;else if(typeof v==='string'&&/^[a-zA-Z0-9_-]{1,80}$/.test(v))p[k]=v;});window.gtag('event',name,p);}catch(_){}}};document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-creator-site]');if(a)window.NaoyamanAnalytics.track('creator_site_visit',{target_site:a.dataset.creatorSite});});})();</script>
 <script src="/kuranpo/course-events.js"></script><link rel="stylesheet" href="assets/monochrome.css">
 <link rel="stylesheet" href="assets/brand.css">
+<style id="quiz-reading-layout">
+body[data-page="quiz"] header.site {padding-block:clamp(24px,3.5vw,48px) clamp(22px,3.2vw,42px)}
+html[data-theme="monochrome"] body[data-page="quiz"] header.site {padding-block:clamp(24px,3.5vw,48px) clamp(22px,3.2vw,42px)}
+html[data-theme="monochrome"] body[data-page="quiz"] header.site .inner > h1 {margin-block:clamp(14px,2.6vw,32px) clamp(10px,1.5vw,20px)}
+</style>
 </head>
 <body data-page="quiz">
 <div class="topbar">
@@ -577,7 +582,6 @@
 </header>
 
 <main>
-  <figure class="plate"><div class="pl-frame"><img src="img/old/ndl-hasui-daibutsu.jpg" data-fb="https://ndlsearch.ndl.go.jp/files/imagebank/dc/2586549_30.jpg|https://ndlsearch.ndl.go.jp/files/imagebank/dc_t/2586549_30.webp" alt="『川瀬巴水版画集 1』の「鎌倉大佛」｜鎌・くらんぽ（クランポック制作）" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="var f=(this.dataset.fb||'').split('|').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0]}else{this.closest('figure').classList.add('pl-fail')}"><a class="pl-alt" href="https://dl.ndl.go.jp/pid/2586549/1/30" target="_blank" rel="noopener">画像を読み込めませんでした。国立国会図書館デジタルコレクションで見る</a></div><figcaption><span class="pl-cap">川瀬巴水の版画「鎌倉大佛」です（『川瀬巴水版画集 1』より）。</span><span class="pl-cr">国立国会図書館所蔵。出典：国立国会図書館「錦絵と写真でめぐる日本の名所」。<a href="https://dl.ndl.go.jp/pid/2586549/1/30" target="_blank" rel="noopener">国立国会図書館デジタルコレクションで見る</a></span></figcaption></figure>
 
   <section id="quizSelect">
     <div class="quiz-select">
@@ -594,12 +598,12 @@
       <button class="quiz-cat religion" data-cat="religion">
         <span class="qc-label">宗教</span>
         <h2 class="mincho">宗教ドリル</h2>
-        <p>鎌倉新仏教編と、禅宗編・日蓮宗編など6つの宗派を1つずつ。</p>
+        <p><ruby>鎌倉新仏教<rt>かまくらしんぶっきょう</rt></ruby>編と、<ruby>禅宗<rt>ぜんしゅう</rt></ruby>編・<ruby>日蓮宗<rt>にちれんしゅう</rt></ruby>編など6つの<ruby>宗派<rt>しゅうは</rt></ruby>を1つずつ。</p>
       </button>
       <button class="quiz-cat person" data-cat="person">
         <span class="qc-label">人物</span>
         <h2 class="mincho">人物ドリル</h2>
-        <p>源頼朝編・北条政子編など、12人を1人ずつ。</p>
+        <p><ruby>源頼朝<rt>みなもとのよりとも</rt></ruby>編・<ruby>北条政子<rt>ほうじょうまさこ</rt></ruby>編など、12人を1人ずつ。</p>
       </button>
     </div>
   </section>
@@ -683,6 +687,8 @@
 
 
 
+  <figure class="plate"><div class="pl-frame"><img src="img/old/ndl-hasui-daibutsu.jpg" data-fb="https://ndlsearch.ndl.go.jp/files/imagebank/dc/2586549_30.jpg|https://ndlsearch.ndl.go.jp/files/imagebank/dc_t/2586549_30.webp" alt="『川瀬巴水版画集 1』の「鎌倉大佛」｜鎌・くらんぽ（クランポック制作）" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="var f=(this.dataset.fb||'').split('|').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0]}else{this.closest('figure').classList.add('pl-fail')}"><a class="pl-alt" href="https://dl.ndl.go.jp/pid/2586549/1/30" target="_blank" rel="noopener">画像を読み込めませんでした。国立国会図書館デジタルコレクションで見る</a></div><figcaption><span class="pl-cap">川瀬巴水の版画「鎌倉大佛」です（『川瀬巴水版画集 1』より）。</span><span class="pl-cr">国立国会図書館所蔵。出典：国立国会図書館「錦絵と写真でめぐる日本の名所」。<a href="https://dl.ndl.go.jp/pid/2586549/1/30" target="_blank" rel="noopener">国立国会図書館デジタルコレクションで見る</a></span></figcaption></figure>
+
   <div class="share-buttons">
     <span class="share-label">この記事をシェア</span>
     <a class="share-btn" href="#" id="shareX" target="_blank" rel="noopener">X</a>
@@ -700,7 +706,7 @@
       <p class="co-en">Kamakura + Sanpo</p>
       <dl class="co-dl">
         <div class="co-credit"><dt>編集</dt><dd><a href="profile.html">クランポック</a></dd></div>
-        <div><dt>最終更新</dt><dd>2026年10月31日</dd></div>
+        <div><dt>最終更新</dt><dd>2026年12月4日</dd></div>
         <div><dt>所在</dt><dd>djnaoyaman.github.io/kuranpo</dd></div>
       </dl>
     </div>
@@ -709,7 +715,7 @@
 </footer>
 <section class="editor-mark-section">
   <a class="editor-mark" href="profile.html"><span class="em-label">編集：</span><span class="em-name">クランポック</span></a>
-  <p class="editor-mark-sub">最終更新：2026年10月31日</p>
+  <p class="editor-mark-sub">最終更新：2026年12月4日</p>
 </section>
 
 

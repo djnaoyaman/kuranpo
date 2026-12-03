@@ -8,9 +8,16 @@ def walk(o):
  elif isinstance(o,list):
   for v in o:yield from walk(v)
 class Profile(unittest.TestCase):
- def test_compact_intro(self):
-  s=(R/'profile.html').read_text();self.assertIn('鎌倉を歩く楽しみから、このサイトは始まりました。道の先にある歴史も、散歩と一緒に楽しめたら。',s);self.assertIn('史料で確かめられることと、語り継がれた話を分けて紹介しています。',s);self.assertIn(f'href="{URL}">作者について</a>',s)
-  main=re.search(r'<main>(.*?)</main>',s,re.S)[1];self.assertEqual(main.count('<section'),1);self.assertLess(main.index('class="lead'),main.index('<figure'))
+ def test_origin_story(self):
+  s=(R/'profile.html').read_text()
+  main=re.search(r'<main>(.*?)</main>',s,re.S)[1]
+  story=re.search(r'<section [^>]*aria-labelledby="kuranpo-origin"[^>]*>(.*?)</section>',main,re.S)[1]
+  self.assertIn('id="kuranpo-origin">「くらんぽ」のはじまり</h2>',story)
+  self.assertIn('「くらんぽ」と、娘が言いました。',story)
+  self.assertRegex(story,r'わが家では、その散歩を「くらんぽ」と呼んでいます。</p>\s*<p><small>本文更新　<time datetime="\d{4}-\d{2}-\d{2}T\d{2}:\d{2}\+09:00">')
+  self.assertLess(main.index(story),main.index('<figure'))
+  self.assertIn('史料で確かめられることと、語り継がれた話を分けて紹介しています。',main)
+  self.assertIn(f'href="{URL}">作者について</a>',main)
  def test_no_duplicate_signature(self):
   s=(R/'profile.html').read_text();self.assertNotIn('class="editor-mark-section"',s);self.assertNotIn('企画・編集・デザイン・制作・文責',s)
  def test_all_page_author_credits(self):

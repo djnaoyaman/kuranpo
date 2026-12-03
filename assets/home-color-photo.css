@@ -1,0 +1,36 @@
+/* The modern photograph keeps its original color in both page themes. */
+body[data-page="index"] .home-color-photo{
+  box-sizing:border-box;
+  width:min(100%,1440px);
+  padding-inline:clamp(24px,10vw,144px);
+  margin:0 auto clamp(42px,8vw,120px);
+}
+body[data-page="index"] .home-color-photo img{
+  display:block;
+  width:100%;
+  height:auto;
+  aspect-ratio:7/4;
+  object-fit:cover;
+  object-position:center 32%;
+  filter:none;
+}
+body[data-page="index"] .home-color-photo figcaption{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px 22px;
+  padding-block:12px;
+  font-size:14px;
+}
+body[data-page="index"] .home-color-photo a{
+  color:inherit;
+  text-decoration:underline;
+  text-underline-offset:.2em;
+}
+body[data-page="index"] .home-color-photo small{color:var(--ink-soft);font-size:12px}
+@media(max-width:600px){
+  body[data-page="index"] .home-color-photo{padding-inline:7%}
+  body[data-page="index"] .home-color-photo img{aspect-ratio:4/3}
+  body[data-page="index"] .home-color-photo figcaption{align-items:start;flex-direction:column}
+}

@@ -16,9 +16,9 @@
     const {top, height} = frame.getBoundingClientRect();
     const viewport = window.innerHeight;
     if (!height || top > viewport || top + height < 0) return;
-    const progress = Math.max(-1, Math.min(1, (viewport - 2 * top - height) / (viewport + height)));
+    const progress = Math.max(-1, Math.min(1, 1.65 * (viewport - 2 * top - height) / (viewport + height)));
     const handheld = window.innerWidth <= 600;
-    const range = Math.min(handheld ? 24 : 56, height * (handheld ? .066 : .086));
+    const range = Math.min(handheld ? 42 : 98, height * (handheld ? .17 : .155));
     const offset = (progress * range).toFixed(2) + 'px';
     if (frame.style.getPropertyValue('--home-photo-shift') !== offset) {
       frame.style.setProperty('--home-photo-shift', offset);

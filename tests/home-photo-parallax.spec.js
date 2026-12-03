@@ -25,7 +25,7 @@ for (const width of [390,1440]){
       await expect(page.locator(theme==='monochrome'?'.type-hero + .home-color-photo':'.hero + .home-color-photo')).toBeVisible();
       const first=await position(770),last=await position(-100);
       expect(first.offset).toBeLessThan(0);
-      expect(last.offset-first.offset).toBeGreaterThan(width===390?18:40);
+      expect(last.offset-first.offset).toBeGreaterThan(width===390?55:120);
       expect(first.covered&&last.covered).toBe(true);
       await expect(image).toHaveCount(1);
     }

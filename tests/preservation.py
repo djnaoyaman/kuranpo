@@ -29,6 +29,7 @@ EDITS+=json.loads((ROOT/'notes/editorial/home-color-photo-20261204.json').read_t
 EDITS+=json.loads((ROOT/'notes/editorial/home-season-photo-20261204.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/home-photo-parallax-20261204.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/home-photo-parallax-strong-20261204.json').read_text())
+EDITS+=json.loads((ROOT/'notes/editorial/dec04-public-notices-and-layout-ledger.json').read_text())
 def before_editorial(path,s):
  # Ledgers were recorded against the 2026-10-31 release-date rendering.
  # Date content is checked separately by the date contract; stabilize its

@@ -104,7 +104,7 @@ test('JST independently switches temple notices and expiries on home and direct 
   await freeze('2026-12-20T00:00:00');
   await page.reload();
   await expect(page.locator('#event-hokokuji')).toBeHidden();
-  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','報国寺 夜間特別拝観','建長寺 龍王殿 寺田しのぶ仏画展','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展','七福神めぐり謎解きウォーク']);
+  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','鎌倉国宝館 臨時休館りんじきゅうかん','報国寺 夜間特別拝観','建長寺 龍王殿 寺田しのぶ仏画展','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展','七福神めぐり謎解きウォーク']);
 });
 
 test('Hasedera full viewing is distinct and stays visible through its own JST last day', async ({page})=>{
@@ -323,7 +323,7 @@ test('Tsurugaoka sacred treasures listing links to G2, shows closures and lasts 
   await page.reload();
   const section=page.locator('#local-events');
   await expect(card).toBeHidden();
-  await expect(section.locator('article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉']);
+  await expect(section.locator('article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','鎌倉国宝館 臨時休館りんじきゅうかん']);
   await page.goto('/kuranpo/knowledge/g2.html#event-at-koshinpo');
   await expect(note).toBeHidden();
 });
@@ -359,7 +359,8 @@ test('Muju notice follows Amadera and expires after its own JST last day', async
   await freeze('2027-02-28T00:00:00');
   await page.reload();
   await expect(muju).toBeHidden();
-  await expect(page.locator('#local-events')).toBeHidden();
+  await expect(page.locator('#local-events article:visible')).toHaveCount(1);
+  await expect(page.locator('#event-kokuhoukan-closure-2026')).toBeVisible();
 });
 
 test('Reigenkaku is a dated Hase detour, not a course stop, and expires in JST', async ({page})=>{
@@ -654,4 +655,27 @@ test('Seven Gods walk links to Jochiji, distinguishes the event from the ordinar
       await expect(page.locator(detail)).toBeHidden();
     }
   }
+});
+
+
+test('Kokuhoukan closure notice is separate from the exhibit and expires in JST', async ({page})=>{
+  const freeze=t=>page.clock.setFixedTime(new Date(t+'+09:00'));
+  const card=page.locator('#event-kokuhoukan-closure-2026');
+  await freeze('2026-12-03T23:59:59');
+  await page.goto(home);
+  await expect(card).toBeHidden();
+  await freeze('2026-12-04T00:00:00');
+  await page.reload();
+  await expect(card).toBeVisible();
+  await expect(page.locator('#event-zuisenji700')).toBeVisible();
+  await card.getByRole('link').click();
+  await expect(page).toHaveURL(/knowledge\/g2\.html#notice-kokuhoukan-closure-2026$/);
+  await expect(page.locator('#notice-kokuhoukan-closure-2026 a')).toHaveAttribute('href', /r8_schedule\.pdf$/);
+  await freeze('2027-03-31T23:59:59');
+  await page.goto(home);
+  await expect(card).toBeVisible();
+  await freeze('2027-04-01T00:00:00');
+  await page.reload();
+  await expect(card).toBeHidden();
+  await expect(page.locator('#local-events')).toBeHidden();
 });

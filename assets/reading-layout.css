@@ -8,7 +8,7 @@ html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"
  --reader-width:58rem;
  --reader-gutter:clamp(1.125rem,4vw,2.25rem);
  --reader-note:#951f2b;
- --reader-marker:#f8e6a1;
+ --reader-marker:#FFFF00;
 }
 html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) :is(header.site,main){
  box-sizing:border-box;
@@ -58,12 +58,16 @@ html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"
 html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) :is(mark,.rel-title,.tl-range,.ts-bracket>span,.g-right strong){
  color:var(--ink);
  background-color:var(--reader-marker);
+ border:0;
+ box-shadow:none;
 }
 html[data-theme="monochrome"] body:is([data-page="basics"],[data-page="timeline"],[data-page="persons"],[data-page="changelog"]) header.site .kicker{
  width:fit-content;
  max-width:100%;
  padding-inline:.45em;
  background-color:var(--reader-marker);
+ border:0;
+ box-shadow:none;
 }
 html[data-theme="monochrome"] body[data-page="timeline"] .tl-range{
  width:fit-content;

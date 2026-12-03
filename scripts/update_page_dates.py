@@ -10,7 +10,9 @@ def normalize(s):
  s=re.sub(r'(最終更新：)\d{4}年\d+月\d+日',r'\1@UPDATE_DATE@',s)
  return re.sub(r'("dateModified"\s*:\s*")[^"]+',r'\1@UPDATE_DATE@',s)
 def fingerprint(path):
- h=hashlib.sha256(normalize((ROOT/path).read_text()).encode())
+ source=(ROOT/path).read_text();h=hashlib.sha256(normalize(source).encode())
+ if 'href="assets/reading-layout.css"' in source:
+  h.update(b'assets/reading-layout.css');h.update((ROOT/'assets/reading-layout.css').read_bytes())
  for shared in ['assets/monochrome.css','assets/monochrome.js','assets/brand.css','assets/kuranpo-logo.svg']:
   h.update(shared.encode());h.update((ROOT/shared).read_bytes())
  if path=='index.html':

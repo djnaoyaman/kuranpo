@@ -1,0 +1,28 @@
+[
+  {
+    "path": "index.html",
+    "before": "<link rel=\"stylesheet\" href=\"assets/home-color-photo.css\">\n<script defer src=\"assets/home-color-photo.js\"></script>",
+    "after": "<link rel=\"stylesheet\" href=\"assets/home-color-photo.css?v=parallax-1\">\n<script defer src=\"assets/home-color-photo.js?v=parallax-1\"></script>",
+    "before_offsets": [
+      71829
+    ],
+    "occurrences": 1,
+    "reason": "トップの季節写真だけをゆっくり動かす。動きを減らす設定では静止表示。",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "の紅葉です。</p>",
+    "after": "の紅葉です。画面をスクロールすると写真がゆっくり動きます。</p>",
+    "before_offsets": [
+      32843
+    ],
+    "occurrences": 1,
+    "reason": "トップの季節写真だけをゆっくり動かす。動きを減らす設定では静止表示。",
+    "sources": [
+      "https://djnaoyaman.github.io/kuranpo/"
+    ]
+  }
+]

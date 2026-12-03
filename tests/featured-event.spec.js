@@ -625,3 +625,33 @@ test('Kotoku-in opening exception shows at the exact stops and expires in Japan'
     }
   }
 });
+
+test('Seven Gods walk links to Jochiji, distinguishes the event from the ordinary route and expires at JST midnight', async ({page})=>{
+  await page.setViewportSize({width:320,height:840});
+  const venue='/kuranpo/knowledge/re1.html';
+  const intro='#event-seven-gods-walk-2027';
+  const detail='#event-at-seven-gods-walk-2027';
+  for(const [time,status] of [['2026-12-02T23:59:59',''],['2026-12-03T00:00:00','開催予定'],['2027-01-15T23:59:59','開催予定'],['2027-01-23T23:59:59','本日開催'],['2027-01-24T00:00:00','']]){
+    await page.clock.setFixedTime(new Date(time+'+09:00'));
+    await page.goto(home);
+    const card=page.locator(intro);
+    if(status){
+      await expect(card).toBeVisible();
+      await expect(card.locator('[data-event-status]')).toHaveText(status);
+      const box=await card.boundingBox();
+      expect(box.x).toBeGreaterThanOrEqual(0);
+      expect(box.x+box.width).toBeLessThanOrEqual(321);
+      await card.locator('h3 a').click();
+      await expect(page).toHaveURL(/re1\.html#event-at-seven-gods-walk-2027$/);
+      const note=page.locator(detail);
+      await expect(note).toBeVisible();
+      await expect(note).toContainText('通常コースとは異なります');
+      await expect(note.locator('time[datetime="2027-01-15"]')).toBeVisible();
+      await expect(note.locator('a')).toHaveCount(2);
+    }else{
+      await expect(card).toBeHidden();
+      await page.goto(venue);
+      await expect(page.locator(detail)).toBeHidden();
+    }
+  }
+});

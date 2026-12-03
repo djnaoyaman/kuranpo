@@ -1985,5 +1985,47 @@
     "before_offsets": [
       53454
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "  </div>\n  <script defer src=\"assets/local-events.js?v=20261124a\"></script>\n</section>",
+    "after": "  <article class=\"local-event local-event--brief\" id=\"event-seven-gods-walk-2027\" data-local-event=\"seven-gods-walk-2027\" data-display-from=\"2026-12-03\" data-start=\"2027-01-23\" data-end=\"2027-01-23\" hidden>\n    <h3><a href=\"knowledge/re1.html#event-at-seven-gods-walk-2027\">七福神めぐり謎解きウォーク</a></h3>\n    <p class=\"event-period\"><span data-event-status></span>｜<time data-event-day=\"2027-01-23\" datetime=\"2027-01-23\">2027年1月23日（土）</time></p>\n    <p class=\"event-venue\">鎌倉市役所前庭から。事前申込は1月15日まで。</p>\n  </article>\n  </div>\n  <script defer src=\"assets/local-events.js?v=20261124a\"></script>\n</section>",
+    "reason": "Show the listed event as upcoming on the existing event panel and keep it through its event day, JST.",
+    "sources": [
+      "https://kamakura.jwalking.jp/",
+      "https://jwalking.jp/zenkoku/kamakura7-2027/"
+    ],
+    "occurrences": 1,
+    "before_offsets": [
+      86259
+    ]
+  },
+  {
+    "path": "knowledge/re1.html",
+    "before": "  <script defer src=\"../assets/local-events.js?v=20261124a\"></script>",
+    "after": "  <aside class=\"note-item\" id=\"event-at-seven-gods-walk-2027\" aria-label=\"浄智寺を通る七福神謎解きウォーク\" data-local-event=\"seven-gods-walk-2027\" data-display-from=\"2026-12-03\" data-start=\"2027-01-23\" data-end=\"2027-01-23\" hidden style=\"display:none;scroll-margin-top:72px\">\n    <p><strong>浄智寺を通る別の催し｜鎌倉七福神めぐり謎解きウォーク2027</strong><br><time datetime=\"2027-01-23\">2027年1月23日（土）</time>、受付・スタートは鎌倉市役所前庭で9:30〜10:30。ハーフ・フルとも、この散策コースの立ち寄り先でもある浄智寺で布袋尊を訪ねます。集合場所や歩く順序は、くらんぽの通常コースとは異なります。</p>\n    <p>事前申込は<time datetime=\"2027-01-15\">2027年1月15日（金）</time>まで。<a href=\"https://kamakura.jwalking.jp/\">主催者のコース案内</a> ／ <a href=\"https://jwalking.jp/zenkoku/kamakura7-2027/\">日本ウオーキング協会の申込・参加案内</a></p>\n  </aside>\n  <script defer src=\"../assets/local-events.js?v=20261124a\"></script>",
+    "reason": "Link a confirmed event to the Jochiji stop without changing the existing route or publishing inconsistent ticket rates.",
+    "sources": [
+      "https://kamakura.jwalking.jp/",
+      "https://jwalking.jp/zenkoku/kamakura7-2027/"
+    ],
+    "occurrences": 1,
+    "before_offsets": [
+      43241
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "  <ol class=\"log-list\">",
+    "after": "  <ol class=\"log-list\">\n    <li><span class=\"tag\">催し</span>浄智寺を通る<a href=\"knowledge/re1.html#event-at-seven-gods-walk-2027\">鎌倉七福神めぐり謎解きウォーク2027</a>（2027年1月23日）を案内しました。<time datetime=\"2026-12-03\">2026年12月3日</time></li>",
+    "reason": "Record publication in the public changelog.",
+    "sources": [
+      "https://kamakura.jwalking.jp/",
+      "https://jwalking.jp/zenkoku/kamakura7-2027/"
+    ],
+    "occurrences": 1,
+    "before_offsets": [
+      35441
+    ]
   }
 ]

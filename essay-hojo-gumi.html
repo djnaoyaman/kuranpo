@@ -136,12 +136,23 @@ footer.colophon{border-top:1px solid var(--line); margin-top:48px;}
   .co-dl div, .co-dl dd { min-width: 0; }
   .co-dl dd { overflow-wrap: anywhere; }
   .series, .byline { font-size: .9rem; }
-  .essay-head h1 { font-size: clamp(2rem, 5.5vw, 3.65rem); line-height: 1.3; margin: .45em 0 .35em; }
+  .essay { line-break: strict; }
+  .essay h1, .essay h2 { font-feature-settings: "palt" 1; text-wrap: balance; }
+  .essay-head h1 {
+    font-size: clamp(34px, 9.4vw, 54px);
+    line-height: 1.3;
+    letter-spacing: .06em;
+    margin: .25em 0 .4em;
+  }
+  html[data-theme="monochrome"] .essay-head h1 {
+    font-size: clamp(1.875rem, 5vw, 3.25rem);
+    letter-spacing: -.065em;
+  }
   .byline { margin: 0; color: var(--ink-soft); }
-  .prose { font-size: clamp(1rem, 1.5vw, 1.15rem); line-height: 2.05; }
-  .prose p { margin: 1.5em 0; }
-  .prose .key-line { font-size: 1.3em; font-weight: bold; line-height: 1.65; margin-block: 1.25em; }
-  .essay rt { font-size: .57em; }
+  .prose { margin-top: 1.25rem; font-size: 1rem; }
+  .prose p { margin: 0 0 .75rem; }
+  .prose strong { font-weight: 700; }
+  .essay rt { font-size: .5em; font-weight: 400; letter-spacing: 0; }
   .essay-walk { margin-top: 2.4rem; border-top: 1px solid var(--line); }
   .essay-walk h2 { font-size: 1.2rem; margin: 1.3rem 0 .4rem; }
   .essay-walk p { margin-top: 0; }
@@ -226,13 +237,13 @@ footer.colophon{border-top:1px solid var(--line); margin-top:48px;}
       <p class="byline"><a href="profile.html">クランポック</a>　<time datetime="2026-12-05">2026年12月5日</time></p>
     </header>
     <div class="prose">
-      <p>鎌倉の<ruby>雪ノ下<rt>ゆきのした</rt></ruby>に、<ruby>清泉<rt>せいせん</rt></ruby>小学校がある。その塀ぎわに、<ruby>源頼朝<rt>みなもとのよりとも</rt></ruby>が御所を構えた<ruby>大倉幕府<rt>おおくらばくふ</rt></ruby>の跡を示す石碑が立っている。ここで「鎌倉幕府は何組ですか」と尋ねたら、まず「何年生ですか」と聞き返されそうである。</p>
+      <p>鎌倉の<ruby>雪ノ下<rt>ゆきのした</rt></ruby>に、<ruby>清泉<rt>せいせん</rt></ruby>小学校がある。その塀ぎわに、<ruby>源頼朝<rt>みなもとのよりとも</rt></ruby>が御所を構えた<strong><ruby>大倉幕府<rt>おおくらばくふ</rt></ruby></strong>の跡を示す石碑が立っている。ここで「鎌倉幕府は何組ですか」と尋ねたら、まず「何年生ですか」と聞き返されそうである。</p>
       <p>ところが、組の名を教えてくれた先生がいる。京都大学で日本中世史を講じた<ruby>上横手雅敬<rt>うわよこてまさたか</rt></ruby>さんである。講義を聴いた<ruby>井上章一<rt>いのうえしょういち</rt></ruby>さんがのちに語り、それを<ruby>尾原宏之<rt>おはらひろゆき</rt></ruby>さんが書き留めた。2018年の講演報告には、こうある。</p>
-      <p class="key-line">「広域暴力団関東北条組」</p>
+      <p><strong>「広域暴力団関東北条組」</strong></p>
       <p>頼朝の屋敷を訪ねてきたのに、表札は北条である。「関東源組」のほうが座りがよさそうだが、井上さんがそちらの名を広めたと確かめられる記録は、わたしには見つからなかった。たとえ話の名付け親を戸籍係のように突き止めるのも難しい。ただ、教室で聞いた冗談を学生が覚えていて、別の町の講演で話し、客席にいた人が文章にした。ひとつの言葉が旅をした道筋なら、ここまでたどれる。</p>
       <p>井上さんと中世史家の<ruby>保立道久<rt>ほたてみちひさ</rt></ruby>さんの対談には、もうひとひねりある。保立さんも学生を前に頼朝をやくざの親玉にたとえたところ、強く反発されたという。ご本人の感覚では、<ruby>佐藤進一<rt>さとうしんいち</rt></ruby>さんらの世代にも通じる武士の見方だった。京都の先生が関東にひとこと言ってやった話かと思えば、同じ教室でも教壇と客席で、見えている頼朝が違ったらしい。</p>
-      <p>さて、わたしが当時の農家で、隣の田との境に立っているとする。向こうの言い分は、あの畦までがうちの田だ、というものだ。そこまでは話し合える。困るのは、その人が弓を持ち、後ろの親類も弓を持っていることだ。歴史の本に出てくる「武士団の成長」は、畦のこちら側から見ると、弓を持った親類が去年より二人増えた、という出来事かもしれない。</p>
-      <p>では、両方に弓を持つ親類がいたら、田植えはいつ始められるのか。頼朝の御所には、そういう揉め事を持ち込める場所ができた。1184年に置かれた<ruby>問注所<rt>もんちゅうじょ</rt></ruby>である。訴えを扱った<ruby>三善康信<rt>みよしのやすのぶ</rt></ruby>は、頼朝に招かれて京都から来た役人だった。八年後、頼朝を<ruby>征夷大将軍<rt>せいいたいしょうぐん</rt></ruby>に任じたのも京都の朝廷である。東国の荒くれ者たちだけで配役を決めると、訴えを聞く人も、主役に肩書を授ける人もいなくなる。</p>
+      <p>さて、わたしが当時の農家で、隣の田との境に立っているとする。向こうの言い分は、あの畦までがうちの田だ、というものだ。そこまでは話し合える。困るのは、その人が弓を持ち、後ろの親類も弓を持っていることだ。歴史の本に出てくる<strong>「武士団の成長」</strong>は、畦のこちら側から見ると、弓を持った親類が去年より二人増えた、という出来事かもしれない。</p>
+      <p>では、両方に弓を持つ親類がいたら、田植えはいつ始められるのか。頼朝の御所には、そういう揉め事を持ち込める場所ができた。1184年に置かれた<strong><ruby>問注所<rt>もんちゅうじょ</rt></ruby></strong>である。訴えを扱った<ruby>三善康信<rt>みよしのやすのぶ</rt></ruby>は、頼朝に招かれて京都から来た役人だった。八年後、頼朝を<ruby>征夷大将軍<rt>せいいたいしょうぐん</rt></ruby>に任じたのも<strong>京都の朝廷</strong>である。東国の荒くれ者たちだけで配役を決めると、訴えを聞く人も、主役に肩書を授ける人もいなくなる。</p>
       <p>この話には音がついている。鎌倉駅の西口へ回り、<ruby>御成<rt>おなり</rt></ruby>小学校の向かいに立つ「問注所旧蹟」の碑を読むといい。頼朝のあとを継いだ<ruby>頼家<rt>よりいえ</rt></ruby>は、訴えに来た人々が集まって騒がしくなるのを嫌い、1199年、問注所を屋敷の外へ移した、とある。大正時代に刻まれた文章だから、頼家の肉声まではわからない。わからないのだが、ここだけはどうも、よく聞こえる。</p>
       <p>父は、自宅に裁判所をつくった。息子には、順番待ちの声まで相続するつもりはなかったらしい。</p>
     </div>

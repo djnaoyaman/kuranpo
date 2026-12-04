@@ -88,5 +88,33 @@
       "https://note.com/michihisahotate/n/na5c439adc93f",
       "https://www.kcn-net.org/sisekihi/montyu.htm"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "  <h2 class=\"sec-label\" id=\"essays-heading\">くらんぽ随筆</h2>",
+    "after": "  <header><h2 class=\"sec-label\" id=\"essays-heading\">くらんぽ随筆</h2></header>",
+    "before_offsets": [
+      102264
+    ],
+    "occurrences": 1,
+    "reason": "随筆の欄名を隣の欄名に揃え、本文の組み方と強調の変更を記録する。",
+    "sources": [
+      "index.html#essays",
+      "essay-hojo-gumi.html"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "「鎌倉幕府は何組ですか」</a>を掲載しました。",
+    "after": "「鎌倉幕府は何組ですか」</a>を掲載しました。本文の文字組みを既存の読み物に揃え、要となる言葉を太字にしました。",
+    "before_offsets": [
+      40941
+    ],
+    "occurrences": 1,
+    "reason": "随筆の欄名を隣の欄名に揃え、本文の組み方と強調の変更を記録する。",
+    "sources": [
+      "index.html#essays",
+      "essay-hojo-gumi.html"
+    ]
   }
 ]

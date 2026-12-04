@@ -30,6 +30,7 @@ EDITS+=json.loads((ROOT/'notes/editorial/home-season-photo-20261204.json').read_
 EDITS+=json.loads((ROOT/'notes/editorial/home-photo-parallax-20261204.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/home-photo-parallax-strong-20261204.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/dec04-public-notices-and-layout-ledger.json').read_text())
+EDITS+=json.loads((ROOT/'notes/editorial/essay-hojo-gumi.json').read_text())
 def before_editorial(path,s):
  # Ledgers were recorded against the 2026-10-31 release-date rendering.
  # Date content is checked separately by the date contract; stabilize its
@@ -68,8 +69,9 @@ class Audit(HTMLParser):
   self.tokens.append(('close',t))
  def handle_data(self,s):
   if not self.skip and s.strip():self.tokens.append(('text',s.strip()))
-files=sorted(ROOT.glob('*.html'))+sorted((ROOT/'knowledge').glob('*.html'));assert len(files)==78
+files=sorted(ROOT.glob('*.html'))+sorted((ROOT/'knowledge').glob('*.html'));assert len(files)==79
 for f in files:
+ if f.name=='essay-hojo-gumi.html':continue  # New article, absent from the historical baseline.
  old=subprocess.check_output(['git','show',BASE+':'+str(f.relative_to(ROOT))],cwd=ROOT,text=True);new=f.read_text()
  assert Audit(old).tokens==Audit(before_editorial(str(f.relative_to(ROOT)),new)).tokens,f
  assert new.count('assets/monochrome.css')==new.count('assets/monochrome.js')==1

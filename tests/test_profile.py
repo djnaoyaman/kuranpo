@@ -23,7 +23,7 @@ class Profile(unittest.TestCase):
  def test_no_duplicate_signature(self):
   s=(R/'profile.html').read_text();self.assertNotIn('class="editor-mark-section"',s);self.assertNotIn('企画・編集・デザイン・制作・文責',s)
  def test_all_page_author_credits(self):
-  pages=[*R.glob('*.html'),*(R/'knowledge').glob('*.html')];self.assertEqual(len(pages),78)
+  pages=[*R.glob('*.html'),*(R/'knowledge').glob('*.html')];self.assertEqual(len(pages),79)
   for p in pages:self.assertNotIn('企画・編集・デザイン・制作・文責',p.read_text(),str(p))
  def test_author_schema(self):
   count=0

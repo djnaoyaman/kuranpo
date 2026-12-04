@@ -32,7 +32,7 @@ def check():
   assert all(v==label for v in re.findall(r'最終更新：(\d{4}年\d+月\d+日)',s)),path+' secondary date mismatch'
   assert all(v==entry['modified'] for v in re.findall(r'"dateModified"\s*:\s*"([^"]+)"',s)),path+' JSON-LD date mismatch'
   assert fingerprint(path)==entry['source_sha256'],path+' changed: stamp its real release date before publication'
- print('PASS: 78 page dates, existing JSON-LD and source fingerprints agree')
+ print(f'PASS: {len(data)} page dates, existing JSON-LD and source fingerprints agree')
 def main():
  a=argparse.ArgumentParser(description=__doc__);a.add_argument('--check',action='store_true');a.add_argument('--date');g=a.add_mutually_exclusive_group();g.add_argument('--all',action='store_true');g.add_argument('--paths',nargs='+');args=a.parse_args()
  if args.check:return check()

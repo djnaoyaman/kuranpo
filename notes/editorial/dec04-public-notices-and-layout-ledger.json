@@ -294,5 +294,47 @@
       "https://commons.wikimedia.org/wiki/File:%E9%8E%8C%E5%80%89%E3%81%AE%E5%86%86%E8%A6%9A%E5%AF%BA%E3%81%A7%E6%92%AE%E5%BD%B1%E3%81%97%E3%81%9F%E3%80%8C%E5%85%89%E8%91%89%E3%80%8D_Pcs34560_00012.jpg",
       "https://creativecommons.org/licenses/by-sa/3.0/deed.ja"
     ]
+  },
+  {
+    "path": "knowledge/c7.html",
+    "before": "<span class=\"sname\">光則寺</span>",
+    "after": "<span class=\"sname\"><ruby>光則寺<rt>こうそくじ</rt></ruby></span>",
+    "before_offsets": [
+      41706
+    ],
+    "occurrences": 1,
+    "reason": "Add verified ruby to the named Hase temple and the difficult terms in the C7 route without altering historical text.",
+    "sources": [
+      "https://www.kanagawa-kankou.or.jp/spot/1790",
+      "https://www.trip-kamakura.com/facility/detail.php?id=22"
+    ]
+  },
+  {
+    "path": "knowledge/c7.html",
+    "before": "光則寺の土牢に幽閉されたと伝わります。",
+    "after": "<ruby>光則寺<rt>こうそくじ</rt></ruby>の<ruby>土牢<rt>つちろう</rt></ruby>に<ruby>幽閉<rt>ゆうへい</rt></ruby>されたと伝わります。",
+    "before_offsets": [
+      43392
+    ],
+    "occurrences": 1,
+    "reason": "Add verified ruby to the named Hase temple and the difficult terms in the C7 route without altering historical text.",
+    "sources": [
+      "https://www.kanagawa-kankou.or.jp/spot/1790",
+      "https://www.trip-kamakura.com/facility/detail.php?id=22"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "    <li><span class=\"tag\">更新</span>編者の文章<a href=\"profile.html#kuranpo-origin\">「くらんぽ」のはじまり</a>を更新しました。家族の鎌倉散歩と、株式会社スピックやプロD倶楽部での活動を紹介しています。<time datetime=\"2026-12-04\">2026年12月4日</time></li>\n",
+    "after": "    <li><span class=\"tag\">更新</span>編者の文章<a href=\"profile.html#kuranpo-origin\">「くらんぽ」のはじまり</a>を更新しました。家族の鎌倉散歩と、株式会社スピックやプロD倶楽部での活動を紹介しています。<time datetime=\"2026-12-04\">2026年12月4日</time></li>\n    <li><span class=\"tag\">更新</span><a href=\"knowledge/c7.html\">長谷のコース</a>で、<ruby>光則寺<rt>こうそくじ</rt></ruby>の寺名と<ruby>土牢<rt>つちろう</rt></ruby>などの言葉にふりがなを加えました。<time datetime=\"2026-12-04\">2026年12月4日</time></li>\n",
+    "before_offsets": [
+      40862
+    ],
+    "occurrences": 1,
+    "reason": "Add verified ruby to the named Hase temple and the difficult terms in the C7 route without altering historical text.",
+    "sources": [
+      "https://www.kanagawa-kankou.or.jp/spot/1790",
+      "https://www.trip-kamakura.com/facility/detail.php?id=22"
+    ]
   }
 ]

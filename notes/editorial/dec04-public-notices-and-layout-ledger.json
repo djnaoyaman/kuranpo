@@ -221,5 +221,50 @@
     "sources": [
       "https://djnaoyaman.github.io/kuranpo/changelog.html"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "  <article class=\"local-event\" id=\"event-kenchoji\"",
+    "after": "  <article class=\"local-event local-event--brief\" id=\"event-hasedera-museum-closure-2026\" data-local-event=\"hasedera-museum-closure-2026\" data-start=\"2026-12-07\" data-display-from=\"2026-12-04\" data-end=\"2026-12-11\" hidden>\n    <h3><a href=\"knowledge/g11.html#event-at-hasedera-museum-closure-2026\">長谷寺 観音ミュージアムの<ruby>休館<rt>きゅうかん</rt></ruby></a></h3>\n    <p class=\"event-period\">2026年<time datetime=\"2026-12-07\">12月7日</time>〜<time datetime=\"2026-12-11\">11日</time>。<ruby>展示替<rt>てんじが</rt></ruby>えのため、ミュージアムのみ。</p>\n    <p class=\"event-links\"><a href=\"https://www.kannon-museum.jp/\">公式案内</a></p>\n  </article>\n  <article class=\"local-event local-event--brief\" id=\"event-hasedera-museum-hatsufuku\" data-local-event=\"hasedera-museum-hatsufuku\" data-start=\"2026-12-12\" data-display-from=\"2026-12-10\" data-end=\"2027-03-07\" hidden>\n    <h3><a href=\"knowledge/g11.html#event-at-hasedera-museum-hatsufuku\">長谷寺 観音ミュージアム <ruby>初福<rt>はつふく</rt></ruby></a></h3>\n    <p class=\"event-period\"><span data-event-status></span>｜<time datetime=\"2026-12-12\">2026年12月12日</time>〜<time datetime=\"2027-03-07\">2027年3月7日</time></p>\n    <p class=\"event-links\"><a href=\"https://www.kannon-museum.jp/2026/12/2511/\">公式案内</a></p>\n  </article>\n  <article class=\"local-event\" id=\"event-kenchoji\"",
+    "before_offsets": [
+      82059
+    ],
+    "occurrences": 1,
+    "reason": "観音ミュージアム公式による12月7〜11日の展示替え休館と、新春特集展2026年12月12日〜2027年3月7日の案内。長谷寺の参拝休止とは区別して記載。",
+    "sources": [
+      "https://www.kannon-museum.jp/",
+      "https://www.kannon-museum.jp/2026/12/2511/",
+      "https://www.kannon-museum.jp/exhibition/"
+    ]
+  },
+  {
+    "path": "knowledge/g11.html",
+    "before": "<span class=\"snote stop-event\" id=\"event-at-hasedera-new-year\"",
+    "after": "<span class=\"snote stop-event\" id=\"event-at-hasedera-museum-closure-2026\" data-local-event=\"hasedera-museum-closure-2026\" data-start=\"2026-12-07\" data-display-from=\"2026-12-04\" data-end=\"2026-12-11\" hidden style=\"display:none;scroll-margin-top:72px\"><strong>観音ミュージアムの<ruby>休館<rt>きゅうかん</rt></ruby></strong><br>2026年<time datetime=\"2026-12-07\">12月7日（月）</time>〜<time datetime=\"2026-12-11\">11日（金）</time>は<ruby>展示替<rt>てんじが</rt></ruby>えのため休館します。休むのはミュージアムです。長谷寺の<ruby>拝観<rt>はいかん</rt></ruby>とは別です。 <a href=\"https://www.kannon-museum.jp/\">観音ミュージアムの公式案内</a></span><span class=\"snote stop-event\" id=\"event-at-hasedera-museum-hatsufuku\" data-local-event=\"hasedera-museum-hatsufuku\" data-start=\"2026-12-12\" data-display-from=\"2026-12-10\" data-end=\"2027-03-07\" hidden style=\"display:none;scroll-margin-top:72px\"><strong><span data-event-status></span>｜観音ミュージアム 新春特集展「<ruby>初福<rt>はつふく</rt></ruby>」</strong><br><time datetime=\"2026-12-12\">2026年12月12日（土）</time>〜<time datetime=\"2027-03-07\">2027年3月7日（日）</time>。<ruby>出世大黒天<rt>しゅっせだいこくてん</rt></ruby>・<ruby>出世弁才天<rt>しゅっせべんざいてん</rt></ruby>を特別公開。9:00〜16:30（入館は16:00まで）。入館は中学生以上500円、小学生200円。長谷寺の拝観料は別です。 <a href=\"https://www.kannon-museum.jp/exhibition/\">会期・料金の公式案内</a></span><span class=\"snote stop-event\" id=\"event-at-hasedera-new-year\"",
+    "before_offsets": [
+      45398
+    ],
+    "occurrences": 1,
+    "reason": "観音ミュージアム公式による12月7〜11日の展示替え休館と、新春特集展2026年12月12日〜2027年3月7日の案内。長谷寺の参拝休止とは区別して記載。",
+    "sources": [
+      "https://www.kannon-museum.jp/",
+      "https://www.kannon-museum.jp/2026/12/2511/",
+      "https://www.kannon-museum.jp/exhibition/"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "    <details class=\"changelog-recent\">",
+    "after": "    <p class=\"reading-layout-update\"><time datetime=\"2026-12-04\">2026年12月4日</time>：<a href=\"knowledge/g11.html#event-at-hasedera-museum-closure-2026\">長谷寺の観音ミュージアム</a>の展示替えによる休館（12月7日〜11日）と、12月12日から始まる新春特集展を案内しました。</p>\n    <details class=\"changelog-recent\">",
+    "before_offsets": [
+      33900
+    ],
+    "occurrences": 1,
+    "reason": "観音ミュージアム公式による12月7〜11日の展示替え休館と、新春特集展2026年12月12日〜2027年3月7日の案内。長谷寺の参拝休止とは区別して記載。",
+    "sources": [
+      "https://www.kannon-museum.jp/",
+      "https://www.kannon-museum.jp/2026/12/2511/",
+      "https://www.kannon-museum.jp/exhibition/"
+    ]
   }
 ]

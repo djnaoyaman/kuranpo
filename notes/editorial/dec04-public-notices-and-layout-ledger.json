@@ -471,5 +471,112 @@
       "https://gozuryu.com/access/",
       "https://www.kanagawa-jinja.or.jp/shrine/1206018-000/1206018-001/"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "<ruby>妙典寺<rt>みょうてんじ</rt></ruby>",
+    "after": "<ruby>妙典寺<rt>みょうでんじ</rt></ruby>",
+    "before_offsets": [
+      128614
+    ],
+    "occurrences": 1,
+    "reason": "寺院公式の読みで妙典寺のふりがなを訂正。",
+    "sources": [
+      "https://myodenji.jp/about-temple/"
+    ]
+  },
+  {
+    "path": "history.html",
+    "before": "<ruby>妙典寺<rt>みょうてんじ</rt></ruby>",
+    "after": "<ruby>妙典寺<rt>みょうでんじ</rt></ruby>",
+    "before_offsets": [
+      64884
+    ],
+    "occurrences": 1,
+    "reason": "寺院公式の読みで妙典寺のふりがなを訂正。",
+    "sources": [
+      "https://myodenji.jp/about-temple/"
+    ]
+  },
+  {
+    "path": "knowledge/c8.html",
+    "before": "<ruby>妙典寺<rt>みょうてんじ</rt></ruby>",
+    "after": "<ruby>妙典寺<rt>みょうでんじ</rt></ruby>",
+    "before_offsets": [
+      42734
+    ],
+    "occurrences": 1,
+    "reason": "寺院公式の読みで妙典寺のふりがなを訂正。",
+    "sources": [
+      "https://myodenji.jp/about-temple/"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "龍口寺<ruby>輪番<rt>りんばん</rt></ruby>八ヶ寺以外に残る、腰越浦の寺社群。",
+    "after": "龍口寺<ruby>輪番<rt>りんばん</rt></ruby>の一寺・妙典寺と、腰越浦の寺社群。",
+    "before_offsets": [
+      127907
+    ],
+    "occurrences": 1,
+    "reason": "妙典寺が片瀬八ヶ寺の一寺として輪番を担ったことを受け、旧コースの誤った括りを訂正。",
+    "sources": [
+      "https://myodenji.jp/about-temple/"
+    ]
+  },
+  {
+    "path": "history.html",
+    "before": "龍口寺<ruby>輪番<rt>りんばん</rt></ruby>八ヶ寺以外に残る、腰越浦の寺社群。",
+    "after": "龍口寺<ruby>輪番<rt>りんばん</rt></ruby>の一寺・妙典寺と、腰越浦の寺社群。",
+    "before_offsets": [
+      64175
+    ],
+    "occurrences": 1,
+    "reason": "妙典寺が片瀬八ヶ寺の一寺として輪番を担ったことを受け、旧コースの誤った括りを訂正。",
+    "sources": [
+      "https://myodenji.jp/about-temple/"
+    ]
+  },
+  {
+    "path": "knowledge/c8.html",
+    "before": "<span class=\"sname\"><ruby>妙典寺<rt>みょうでんじ</rt></ruby></span></div></li>",
+    "after": "<span class=\"sname\"><ruby>妙典寺<rt>みょうでんじ</rt></ruby></span></div><span class=\"snote\"><a href=\"https://myodenji.jp/about-temple/\">寺の由来</a>によると、<ruby>片瀬<rt>かたせ</rt></ruby>八ヶ寺の一寺として、龍口寺を当番で守っていました。</span></li>",
+    "before_offsets": [
+      42714
+    ],
+    "occurrences": 1,
+    "reason": "所属を出典付きで明記し、カードとの整合を確保。",
+    "sources": [
+      "https://myodenji.jp/about-temple/"
+    ]
+  },
+  {
+    "path": "knowledge/c8.html",
+    "before": "<span class=\"sname\"><ruby class=\"o2\">龍口明神社<rt>りゅうこうみょうじんしゃ</rt></ruby></span></div></li>",
+    "after": "<span class=\"sname\"><ruby class=\"o2\">龍口明神社<rt>りゅうこうみょうじんしゃ</rt></ruby></span></div><span class=\"snote\">1978年に場所を移しました。<a href=\"https://gozuryu.com/access/\">現在の社殿（腰越1548-4）</a>は西鎌倉側にあります。<a href=\"https://gozuryu.com/about/index.php?p=goyuisho\">神社の由来</a>。ここでは旧地への立ち入りや歩く道を案内していません。</span></li>",
+    "before_offsets": [
+      43123
+    ],
+    "occurrences": 1,
+    "reason": "現社と旧地を取り違えないよう現社の所在地と遷座の年を案内。旧地への立入や徒歩経路は未確認。",
+    "sources": [
+      "https://gozuryu.com/about/index.php?p=goyuisho",
+      "https://gozuryu.com/access/"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "    <li><span class=\"tag\">訂正</span><a href=\"knowledge/c8.html\">腰越のコース</a>に誤って掲載していた<ruby>八坂大神<rt>やさかおおかみ</rt></ruby>を立ち寄り先から外しました。経路・距離・所要時間は再確認中です。<time datetime=\"2026-12-04\">2026年12月4日</time></li>",
+    "after": "    <li><span class=\"tag\">訂正</span><a href=\"knowledge/c8.html\">腰越のコース</a>で<ruby>妙典寺<rt>みょうでんじ</rt></ruby>の読みと由来を確かめ、龍口明神社の現在の場所を明記しました。<time datetime=\"2026-12-04\">2026年12月4日</time></li>\n    <li><span class=\"tag\">訂正</span><a href=\"knowledge/c8.html\">腰越のコース</a>に誤って掲載していた<ruby>八坂大神<rt>やさかおおかみ</rt></ruby>を立ち寄り先から外しました。経路・距離・所要時間は再確認中です。<time datetime=\"2026-12-04\">2026年12月4日</time></li>",
+    "before_offsets": [
+      41051
+    ],
+    "occurrences": 1,
+    "reason": "出典で確認した固有名詞と場所の補足の更新履歴。",
+    "sources": [
+      "https://myodenji.jp/about-temple/",
+      "https://gozuryu.com/about/index.php?p=goyuisho",
+      "https://gozuryu.com/access/"
+    ]
   }
 ]

@@ -22,10 +22,12 @@ for (const width of [390,1440]){
     };
     for(const theme of ['monochrome','traditional']){
       await page.getByLabel('サイトのデザイン').selectOption(theme);
-      await expect(page.locator(theme==='monochrome'?'.type-hero + .home-color-photo':'.hero + .home-color-photo')).toBeVisible();
-      const first=await position(770),last=await position(-100);
+      await expect(page.locator(theme==='monochrome'?'.type-hero > .home-color-photo':'.home-cover > .home-color-photo')).toBeVisible();
+      const first=await position(900);
+      const h=await image.evaluate(el=>el.parentElement.clientHeight);
+      const last=await position(-h*.48);
       expect(first.offset).toBeLessThan(0);
-      expect(last.offset-first.offset).toBeGreaterThan(width===390?55:120);
+      expect(last.offset-first.offset).toBeGreaterThan(width===390?100:220);
       expect(first.covered&&last.covered).toBe(true);
       await expect(image).toHaveCount(1);
     }

@@ -1,58 +1,87 @@
-/* The modern photograph keeps its original color in both page themes. */
-body[data-page="index"] .home-color-photo{
-  box-sizing:border-box;
-  width:min(100%,1440px);
-  padding-inline:clamp(24px,10vw,144px);
-  margin:0 auto clamp(42px,8vw,120px);
-}
-body[data-page="index"] .home-color-photo img{
-  display:block;
-  width:100%;
-  height:auto;
-  aspect-ratio:7/4;
-  object-fit:cover;
-  object-position:center 32%;
-  filter:none;
-}
-body[data-page="index"] .home-color-photo figcaption{
-  display:flex;
-  align-items:baseline;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:8px 22px;
-  padding-block:12px;
-  font-size:14px;
-}
-body[data-page="index"] .home-color-photo a{
-  color:inherit;
-  text-decoration:underline;
-  text-underline-offset:.2em;
-}
-body[data-page="index"] .home-color-photo small{color:var(--ink-soft);font-size:12px}
-@media(max-width:600px){
-  body[data-page="index"] .home-color-photo{padding-inline:7%}
-  body[data-page="index"] .home-color-photo img{aspect-ratio:4/3}
-  body[data-page="index"] .home-color-photo figcaption{align-items:start;flex-direction:column}
-}
-body[data-page="index"] .home-color-photo .home-photo-kicker{
-  color:var(--ink-soft);
-  font-size:11px;
-  letter-spacing:.13em;
-}
-/* Clip only the photograph. Text, credit and keyboard navigation don't move. */
-body[data-page="index"] .home-photo-window{position:relative;overflow:hidden;aspect-ratio:7/4}
+/* Cover: keep the photograph in color in both themes. The copy stays still. */
+body[data-page="index"] :is(.home-cover,.b-scene .type-hero){--cover-gutter:clamp(16px,3.2vw,54px)}
+body[data-page="index"] .home-cover{width:100%;box-sizing:border-box}
+body[data-page="index"] .home-color-photo{min-width:0;margin:0;padding:0}
+body[data-page="index"] .home-photo-window{position:relative;overflow:hidden;isolation:isolate;background:#242b20;aspect-ratio:1.52}
+body[data-page="index"] .home-color-photo img{display:block;width:100%;height:auto;aspect-ratio:1.52;object-fit:cover;object-position:55% center;filter:none}
 body[data-page="index"] .home-photo-window img{width:100%;height:100%;aspect-ratio:auto}
+body[data-page="index"] .home-color-photo figcaption{display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:end;padding:14px 0 0;border-top:1px solid currentColor;font-size:13px;line-height:1.55;letter-spacing:normal}
+body[data-page="index"] .home-color-photo figcaption::before{content:'';display:block;position:absolute;inline-size:24px;block-size:2px;background:var(--vermilion,#941918);transform:translateY(-15px);align-self:start}
+body[data-page="index"] .home-color-photo figcaption a{color:inherit;text-decoration:underline;text-underline-offset:.22em}
+body[data-page="index"] .home-color-photo figcaption>div>a{font-family:"Shippori Mincho","Yu Mincho",serif;font-size:clamp(15px,1.6vw,24px);line-height:1.5;font-weight:700}
+body[data-page="index"] .home-color-photo small{color:var(--ink-soft,#525252);font-size:11px;max-width:29ch}
+body[data-page="index"] .home-photo-kicker{font:10px/1.2 Arial,sans-serif;letter-spacing:.18em;color:var(--vermilion,#941918)}
+body[data-page="index"] .home-photo-kicker::after{content:' / KAMAKURA FIELD NOTES';font-size:9px;letter-spacing:.11em}
+body[data-page="index"] .home-cover>.hero{min-height:0;width:100%;border:0;padding:0;max-width:none;align-content:center}
+html[data-theme="monochrome"] body[data-page="index"] .home-cover>.hero{
+  display:block;min-height:0;padding:clamp(22px,4vw,58px) max(16px,12vw);max-width:none;border-top:1px solid #ddd;background:none
+}
+html[data-theme="monochrome"] body[data-page="index"] .home-cover>.hero .hero-title{display:none}
+html[data-theme="monochrome"] body[data-page="index"] .home-cover>.hero .hero-tag{font-size:24px;line-height:1.5;margin:0;max-width:none}
+html[data-theme="monochrome"] body[data-page="index"] .home-cover>.hero :is(.mono-statement,.mono-context){display:block}
+html[data-theme="monochrome"] body[data-page="index"] .home-cover>.hero :is(.hero-en,.hero-yomi){font-size:12px}
+html[data-theme="monochrome"] body[data-page="index"] .home-cover>.hero .hero-lead{max-width:48em;font-size:14px}
+html[data-theme="monochrome"] body[data-page="index"] .home-cover>.b-scene{grid-column:1/-1}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero{
+  min-height:0;display:grid;grid-template-columns:minmax(200px,1fr) minmax(0,3fr);grid-template-rows:auto auto auto auto;
+  column-gap:clamp(18px,4vw,70px);align-content:start;background:none;
+  padding:clamp(18px,3vw,52px) var(--cover-gutter) 0;max-width:1680px;margin:auto;
+}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .top-note{
+  position:static;grid-area:1/1;margin:0;align-self:center;letter-spacing:.11em;color:#555;font-size:11px;line-height:1.5
+}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero h1{
+  grid-area:2/1;margin:clamp(10px,3vw,46px) 0 14px;font-size:clamp(28px,4.23vw,71px);
+  line-height:1.14;letter-spacing:-.079em;align-self:center
+}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero h1 span:nth-child(n){margin-left:0}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero h1 span:nth-child(2n){margin-left:.3em}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .type-intro{grid-area:3/1;margin:0;max-width:none;font-size:12px}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .type-go{
+  grid-area:4/1;display:flex;justify-content:space-between;gap:10px;align-items:center;
+  margin:10px 0 0;border-block-end:1px solid #101010;color:#101010;font-size:13px;align-self:end
+}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .type-go b{margin:0 3px;font-size:0;display:inline-block;width:13px;height:13px;position:relative;flex-shrink:0}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .type-go b::before{content:'';position:absolute;width:9px;height:9px;inset:2px 0 auto auto;border:solid currentColor;border-width:0 1px 1px 0}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .type-go b::after{content:'';position:absolute;height:1px;width:12px;top:3px;left:2px;background:currentColor;transform-origin:left center;transform:rotate(45deg)}
+html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .home-color-photo{grid-area:1/2/5/3}
+@media (min-width:721px){
+  html:not([data-theme="monochrome"]) body[data-page="index"] .home-cover{
+    display:grid;grid-template-columns:minmax(220px,1fr) minmax(0,3fr);gap:clamp(18px,4vw,70px);align-items:center;
+    max-width:1680px;margin:auto;padding:clamp(18px,3vw,52px) var(--cover-gutter) clamp(34px,6vw,84px)
+  }
+  body[data-page="index"] .home-cover>.hero{column-gap:clamp(8px,1.3vw,20px);grid-template-rows:auto minmax(36px,auto) auto}
+  body[data-page="index"] .home-cover>.hero .hero-title{grid-row:1/3;font-size:clamp(38px,5.4vw,80px);justify-self:end}
+  body[data-page="index"] .home-cover>.hero .hero-tag{grid-row:1/3;font-size:clamp(15px,1.7vw,23px);line-height:1.6}
+  body[data-page="index"] .home-cover>.hero .hero-yomi{grid-row:2;margin-bottom:0}
+  body[data-page="index"] .home-cover>.hero .hero-foot{grid-column:1/-1;grid-row:3;margin-top:22px;padding-top:18px;border-top:1px solid var(--line)}
+}
+@media(max-width:720px){
+  html:not([data-theme="monochrome"]) body[data-page="index"] .home-cover>.hero{padding:0;grid-template-columns:1fr auto;column-gap:11px;grid-template-rows:auto auto auto}
+  body[data-page="index"] .home-cover>.hero .hero-title{grid-area:2/1/3/2;writing-mode:horizontal-tb;font-size:clamp(31px,9.5vw,60px);letter-spacing:.005em;white-space:nowrap;line-height:1.26}
+  body[data-page="index"] .home-cover>.hero .hero-tag{grid-area:1/2/4/3;font-size:clamp(12px,3.6vw,18px);line-height:1.4;align-self:start}
+  body[data-page="index"] .home-cover>.hero .hero-yomi{grid-area:3/1/4/2;display:none}
+  body[data-page="index"] .home-cover>.hero .hero-foot{grid-area:3/1/4/2;margin:7px 0 13px;padding:0;border:0}
+  html:not([data-theme="monochrome"]) body[data-page="index"] .home-cover>.hero .hero-lead{display:none}
+  body[data-page="index"] .home-cover>.hero .hero-go{min-height:36px;align-items:center}
+  html:not([data-theme="monochrome"]) body[data-page="index"] .home-cover{padding:16px var(--cover-gutter) 27px}
+  html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero{grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto auto auto;gap:10px 7px;padding-top:12px}
+  html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .top-note{grid-area:1/1}
+  html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero h1{grid-area:2/1/3/3;display:grid;grid-template-columns:max-content max-content;column-gap:.25em;margin:1px 0 5px;font-size:clamp(30px,9.8vw,57px)}
+  html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero h1 span:nth-child(n){margin-left:0}
+  html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .type-intro{grid-area:4/1;padding-top:6px}
+  html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .type-go{grid-area:4/2;line-height:1.2;margin:0;font-size:11px}
+  html[data-theme="monochrome"] body[data-page="index"] .b-scene .type-hero .home-color-photo{grid-area:3/1/4/3}
+  body[data-page="index"] .home-color-photo figcaption{grid-template-columns:1fr;gap:7px}
+  body[data-page="index"] .home-color-photo small{max-width:none}
+  body[data-page="index"] :is(.home-photo-window,.home-color-photo img){aspect-ratio:.96;object-position:62% center}
+  body[data-page="index"] .home-photo-window img{aspect-ratio:auto}
+}
 @media(prefers-reduced-motion:no-preference){
-  body[data-page="index"] .home-photo-window img{
-    position:absolute;inset:-17% 0 auto;height:134%;object-position:53% center;
-    transform:translateY(var(--home-photo-shift,0px));
-  }
+  body[data-page="index"] .home-photo-window img{position:absolute;inset:-26% 0 auto;height:152%;object-position:56% center;transform:translateY(var(--home-photo-shift,0px))}
+  @media(max-width:720px){body[data-page="index"] .home-photo-window img{object-position:63% center}}
 }
-@media(max-width:600px){
-  body[data-page="index"] .home-photo-window{aspect-ratio:4/3}
-}
-@media(max-width:600px) and (prefers-reduced-motion:no-preference){
-  body[data-page="index"] .home-photo-window img{
-    top:-19%;height:138%;object-position:55% center;
-  }
+/* Don't delay readable title and links: motion belongs to the cover image. */
+html[data-theme="monochrome"] body[data-page="index"] .home-cover .type-hero :is(h1 span,.top-note,.type-intro,.type-go){
+  transform:none!important;clip-path:none!important;opacity:1!important
 }

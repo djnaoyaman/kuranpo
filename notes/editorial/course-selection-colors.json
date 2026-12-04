@@ -1,0 +1,28 @@
+[
+  {
+    "path": "index.html",
+    "before": "    background-color:var(--paper-appendix);\n  }",
+    "after": "    background-color:#fff1c2;\n  }\n  html[data-theme=\"monochrome\"] #chapters{background-color:#fff8ba;}",
+    "before_offsets": [
+      43150
+    ],
+    "occurrences": 1,
+    "reason": "コース選びの全幅背景を、テーマに合わせた明るい黄色に変更する。",
+    "sources": [
+      "index.html#chapters"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "の背景を画面の左右いっぱいに広げ、コースを選ぶ場所が見つけやすくなりました。",
+    "after": "の背景を画面の左右いっぱいに広げました。モノクロ版は明るいレモン色、和紙調は淡いたまご色です。",
+    "before_offsets": [
+      40949
+    ],
+    "occurrences": 1,
+    "reason": "コース選びの全幅背景を、テーマに合わせた明るい黄色に変更する。",
+    "sources": [
+      "index.html#chapters"
+    ]
+  }
+]

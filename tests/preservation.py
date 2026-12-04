@@ -33,6 +33,7 @@ EDITS+=json.loads((ROOT/'notes/editorial/dec04-public-notices-and-layout-ledger.
 EDITS+=json.loads((ROOT/'notes/editorial/essay-hojo-gumi.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/course-selection-background.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/essay-yoritomo-house.json').read_text())
+EDITS+=json.loads((ROOT/'notes/editorial/course-selection-colors.json').read_text())
 # The current list is verified from the manuscripts by render_essays.py --check.
 # Replay the original single-entry list before reversing the historical ledger.
 first_section=next(e['after'] for e in EDITS if e['after'].startswith('<section class="read" id="essays"'))

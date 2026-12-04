@@ -1,0 +1,28 @@
+[
+  {
+    "path": "index.html",
+    "before": "  .choose{max-width:1120px; margin:0 auto; box-sizing:border-box; padding:64px var(--gutter) 24px;}",
+    "after": "  .choose{padding-block:64px 24px;}\n  #chapters{\n    width:100%;\n    max-width:none;\n    padding-inline:max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)));\n    background-color:var(--paper-appendix);\n  }",
+    "before_offsets": [
+      42979
+    ],
+    "occurrences": 1,
+    "reason": "コース選びの背景を画面端まで広げ、操作部分は前後の節と同じ余白に揃える。",
+    "sources": [
+      "index.html#chapters"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "  <ol class=\"log-list\">\n",
+    "after": "  <ol class=\"log-list\">\n    <li><span class=\"tag\">更新</span>トップの<a href=\"index.html#chapters\">「今日は、どう歩きますか。」</a>の背景を画面の左右いっぱいに広げ、コースを選ぶ場所が見つけやすくなりました。<time datetime=\"2026-12-05\">2026年12月5日</time></li>\n",
+    "before_offsets": [
+      40838
+    ],
+    "occurrences": 1,
+    "reason": "コース選びの背景を画面端まで広げ、操作部分は前後の節と同じ余白に揃える。",
+    "sources": [
+      "index.html#chapters"
+    ]
+  }
+]

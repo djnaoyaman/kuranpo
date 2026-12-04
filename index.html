@@ -687,7 +687,13 @@
   .yr-when{flex:0 0 7.5em; font-family:var(--voice); font-style:italic; color:var(--ink-soft);}
   .year-list a{color:var(--ink); text-decoration:none;}
   /* 今日は、どう歩きますか。 */
-  .choose{max-width:1120px; margin:0 auto; box-sizing:border-box; padding:64px var(--gutter) 24px;}
+  .choose{padding-block:64px 24px;}
+  #chapters{
+    width:100%;
+    max-width:none;
+    padding-inline:max(var(--gutter), calc((100% - var(--max)) / 2 + var(--gutter)));
+    background-color:var(--paper-appendix);
+  }
   .choose-q{margin:0 0 24px; font-family:"Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif; font-size:clamp(25px, 6.6vw, 36px); font-weight:500; line-height:1.4; letter-spacing:.02em;}
   .modes{display:flex; gap:30px; border-bottom:1px solid var(--line); margin:0 0 18px;}
   .modes button{appearance:none; background:none; border:none; border-bottom:2px solid transparent; margin:0 0 -1px; padding:0 0 12px; font-family:"Shippori Mincho", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif; font-size:17px; color:var(--ink-soft); cursor:pointer;}

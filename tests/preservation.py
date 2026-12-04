@@ -32,7 +32,15 @@ EDITS+=json.loads((ROOT/'notes/editorial/home-photo-parallax-strong-20261204.jso
 EDITS+=json.loads((ROOT/'notes/editorial/dec04-public-notices-and-layout-ledger.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/essay-hojo-gumi.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/course-selection-background.json').read_text())
+EDITS+=json.loads((ROOT/'notes/editorial/essay-yoritomo-house.json').read_text())
+# The current list is verified from the manuscripts by render_essays.py --check.
+# Replay the original single-entry list before reversing the historical ledger.
+first_section=next(e['after'] for e in EDITS if e['after'].startswith('<section class="read" id="essays"'))
+essay_list=re.compile(r'(<section class="read" id="essays"[^>]*>.*?<ul class="read-list">)(.*?)(</ul>)',re.S)
+first_entries=essay_list.search(first_section)[2]
 def before_editorial(path,s):
+ if path=='index.html':
+  s=essay_list.sub(lambda m:m[1]+first_entries+m[3],s,count=1)
  # Ledgers were recorded against the 2026-10-31 release-date rendering.
  # Date content is checked separately by the date contract; stabilize its
  # length before replaying positional edits, without touching historical dates.
@@ -70,9 +78,11 @@ class Audit(HTMLParser):
   self.tokens.append(('close',t))
  def handle_data(self,s):
   if not self.skip and s.strip():self.tokens.append(('text',s.strip()))
-files=sorted(ROOT.glob('*.html'))+sorted((ROOT/'knowledge').glob('*.html'));assert len(files)==79
+files=sorted(ROOT.glob('*.html'))+sorted((ROOT/'knowledge').glob('*.html'))
+baseline_routes={p for p in subprocess.check_output(['git','ls-tree','-r','--name-only',BASE],cwd=ROOT,text=True).splitlines() if re.fullmatch(r'(?:knowledge/)?[^/]+\.html',p)}
+assert baseline_routes=={f.relative_to(ROOT).as_posix() for f in files if not f.name.startswith('essay-')}
 for f in files:
- if f.name=='essay-hojo-gumi.html':continue  # New article, absent from the historical baseline.
+ if f.relative_to(ROOT).as_posix() not in baseline_routes:continue
  old=subprocess.check_output(['git','show',BASE+':'+str(f.relative_to(ROOT))],cwd=ROOT,text=True);new=f.read_text()
  assert Audit(old).tokens==Audit(before_editorial(str(f.relative_to(ROOT)),new)).tokens,f
  assert new.count('assets/monochrome.css')==new.count('assets/monochrome.js')==1

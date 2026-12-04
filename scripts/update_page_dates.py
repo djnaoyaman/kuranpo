@@ -13,6 +13,8 @@ def fingerprint(path):
  source=(ROOT/path).read_text();h=hashlib.sha256(normalize(source).encode())
  if 'href="assets/reading-layout.css"' in source:
   h.update(b'assets/reading-layout.css');h.update((ROOT/'assets/reading-layout.css').read_bytes())
+ if 'href="assets/essay.css"' in source:
+  h.update(b'assets/essay.css');h.update((ROOT/'assets/essay.css').read_bytes())
  for shared in ['assets/monochrome.css','assets/monochrome.js','assets/brand.css','assets/kuranpo-logo.svg']:
   h.update(shared.encode());h.update((ROOT/shared).read_bytes())
  if path=='index.html':
@@ -24,23 +26,24 @@ def stamp(path,date):
  s=re.sub(r'(最終更新</dt><dd>)[^<]+',lambda m:m[1]+label,s)
  s=re.sub(r'(最終更新：)\d{4}年\d+月\d+日',lambda m:m[1]+label,s)
  s=re.sub(r'("dateModified"\s*:\s*")[^"]+',lambda m:m[1]+date,s);p.write_text(s)
-def check():
+def check(paths=None):
  data=json.loads(MANIFEST.read_text())['pages'];assert set(data)==set(pages()),'Update manifest route set'
- for path,entry in data.items():
+ for path in (data if paths is None else paths):
+  entry=data[path]
   s=(ROOT/path).read_text();d=datetime.date.fromisoformat(entry['modified']);label=f'{d.year}年{d.month}月{d.day}日'
   assert re.findall(r'最終更新</dt><dd>([^<]+)',s)==[label],path+' visible date mismatch'
   assert all(v==label for v in re.findall(r'最終更新：(\d{4}年\d+月\d+日)',s)),path+' secondary date mismatch'
   assert all(v==entry['modified'] for v in re.findall(r'"dateModified"\s*:\s*"([^"]+)"',s)),path+' JSON-LD date mismatch'
   assert fingerprint(path)==entry['source_sha256'],path+' changed: stamp its real release date before publication'
- print(f'PASS: {len(data)} page dates, existing JSON-LD and source fingerprints agree')
+ print(f'PASS: {len(data) if paths is None else len(paths)} page dates, existing JSON-LD and source fingerprints agree')
 def main():
  a=argparse.ArgumentParser(description=__doc__);a.add_argument('--check',action='store_true');a.add_argument('--date');g=a.add_mutually_exclusive_group();g.add_argument('--all',action='store_true');g.add_argument('--paths',nargs='+');args=a.parse_args()
- if args.check:return check()
+ if args.check:return check(args.paths)
  if not args.date or not (args.all or args.paths):a.error('Explicit --date and --all / --paths required; dates never advance merely on build')
  datetime.date.fromisoformat(args.date)
  data=json.loads(MANIFEST.read_text()) if MANIFEST.exists() else {'schema':1,'pages':{}}
  for path in (pages() if args.all else args.paths):
   if path not in pages():a.error('Not a public page: '+path)
   stamp(path,args.date);data['pages'][path]={'modified':args.date,'source_sha256':fingerprint(path)}
- MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n');check()
+ MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n');check(args.paths)
 if __name__=='__main__':main()

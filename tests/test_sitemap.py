@@ -15,6 +15,6 @@ class SitemapTests(unittest.TestCase):
  def test_actual_public_route_set(self):
   root=Path(sitemap.ROOT)
   expected=sorted([p.name for p in root.glob("*.html") if p.name!="404.html"]+["knowledge/"+p.name for p in (root/"knowledge").glob("*.html")])
-  self.assertEqual(len(expected),78)
+  self.assertEqual(sum(not path.startswith("essay-") for path in expected),77)
   self.assertEqual(sitemap.find_html_files(),expected)
 if __name__=="__main__":unittest.main()

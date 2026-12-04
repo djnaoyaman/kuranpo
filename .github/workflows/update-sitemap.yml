@@ -21,6 +21,9 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: Check published essays and their index
+        run: python3 scripts/render_essays.py --check
+
       - name: Generate sitemap.xml
         run: python3 scripts/generate_sitemap.py
 

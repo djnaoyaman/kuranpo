@@ -3,7 +3,7 @@ import unittest,hashlib,re,xml.etree.ElementTree as ET
 R=Path(__file__).resolve().parents[1]
 class Brand(unittest.TestCase):
  def test_all_headers(self):
-  pages=list(R.glob('*.html'))+list((R/'knowledge').glob('*.html'));self.assertEqual(len(pages),79)
+  pages=list(R.glob('*.html'))+list((R/'knowledge').glob('*.html'));self.assertEqual(sum(not p.name.startswith("essay-") for p in pages),78)
   for p in pages:
    s=p.read_text();self.assertEqual(s.count('class="brand-logo"'),1,p);self.assertEqual(s.count('assets/brand.css'),1,p);self.assertIn('alt="鎌・くらんぽ"',s);self.assertIn('鎌・くらんぽ',re.search(r'<title>(.*?)</title>',s)[1])
  def test_adopted_icon_assets(self):

@@ -116,5 +116,57 @@
       "index.html#essays",
       "essay-hojo-gumi.html"
     ]
+  },
+  {
+    "path": "index.html",
+    "before": "<h2 class=\"sec-label\" id=\"essays-heading\">",
+    "after": "<h2 class=\"choose-q\" id=\"essays-heading\">",
+    "before_offsets": [
+      102274
+    ],
+    "occurrences": 1,
+    "reason": "トップの四つの見出しに同じ文字組みを使う。",
+    "sources": [
+      "index.html#chapters"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "<h2 class=\"sec-label\">歩く前に、読む</h2>",
+    "after": "<header><h2 class=\"choose-q\">歩く前に、読む</h2></header>",
+    "before_offsets": [
+      167518
+    ],
+    "occurrences": 1,
+    "reason": "トップの四つの見出しに同じ文字組みを使う。",
+    "sources": [
+      "index.html#chapters"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "要となる言葉を太字にしました。",
+    "after": "要となる言葉を太字にしました。トップの「鎌倉の催し」「くらんぽ随筆」「歩く前に、読む」は「今日は、どう歩きますか。」と同じ書体と大きさに揃えました。",
+    "before_offsets": [
+      40983
+    ],
+    "occurrences": 1,
+    "reason": "トップの四つの見出しに同じ文字組みを使う。",
+    "sources": [
+      "index.html#chapters"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "<h2 class=\"sec-label\" id=\"local-events-heading\">",
+    "after": "<h2 class=\"choose-q\" id=\"local-events-heading\">",
+    "before_offsets": [
+      75997
+    ],
+    "occurrences": 1,
+    "reason": "トップの四つの見出しに同じ文字組みを使う。",
+    "sources": [
+      "index.html#chapters"
+    ]
   }
 ]

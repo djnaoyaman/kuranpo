@@ -29,3 +29,7 @@
 検索からの流入・検索語はSearch Consoleを参照できた期間だけ、AI検索からの訪問は参照元が分かる範囲で集計する。順位、SNSのキャッシュ更新、AIによる採用を公開完了の判定に使わない。
 
 Google Search Central の [AI 検索機能](https://developers.google.com/search/docs/appearance/ai-features?hl=ja)・[記事の構造化データ](https://developers.google.com/search/docs/appearance/structured-data/article?hl=ja)、[Open Graph Protocol](https://ogp.me/)、[OpenAIのクローラー](https://platform.openai.com/docs/bots) を参照する。
+
+## サイト共通のヘッダーとフッター
+
+連載目次と全話は「くらんぽ」のトップページからロゴ、ナビゲーション、メニュー、奥付、編集者署名を取り込む。リンクは連載の階層から正しく移動できるように変換し、奥付には各ページ自身の最終更新日を入れる。「吾妻鏡の目次」と「しおり」は本文の手前に置く。通常の `--write` と `--check` で新刊・既刊に同じ構造を適用する。和紙調のヘッダーや奥付のスタイルをトップで改めたときは、プロジェクトのPlaywrightとChromiumを用意して `node scripts/azuma_frame_css.cjs` でスタイルを取り込む。モノクロ、ロゴ、テーマ切替にはサイト共通のファイルを使う。

@@ -1,4 +1,6 @@
 """Build or verify public discovery metadata for Kuranpo's illustrated Azuma Kagami."""
+from azuma_frame import dated_footer, load_frame
+
 import argparse
 from collections import Counter
 from datetime import date
@@ -208,13 +210,17 @@ def block(source, key, contents, before):
     return source.replace(before,output+before,1)
 
 
-def render(source, e, episodes):
+def render(source, e, episodes, frame):
     structured, crumbs = graph(e,episodes)
     marker = '<link rel="stylesheet" href="reading.css">'
     if "<!-- series:head -->" not in source:
         source,n = re.subn(r"<title>.*?(?="+re.escape(marker)+")","",source,flags=re.S)
         require(n==1,e["name"]+" head のひな型")
     source=block(source,"head",metadata(e,structured),marker)
+    assets, header, footer = frame
+    source=block(source,"site-assets",assets,marker)
+    source=block(source,"site-header",header,'<main id="main"')
+    source=block(source,"site-footer",dated_footer(footer,date_label(e["modified"])),"</body>")
     before='<nav class="nav" aria-label="前後の話">' if e["episode"] else '<details class="saved" id="bookmarks"'
     return block(source,"citation",citation_panel(e,crumbs),before)
 
@@ -231,7 +237,8 @@ def verify(source, e, episodes, sitemap):
                     re.search(r"\b(noindex|none|nosnippet)\b",m.get("content",""),re.I)),e["name"]+" indexing")
     require(len(head.findall("script[@type='application/ld+json']"))==1,e["name"]+" JSON-LD")
     require(sitemap.get(e["url"])==e["modified"],e["name"]+" sitemap のURL・更新日")
-    require(plain(doc.find(".//dl[@class='updated']/dd"))==date_label(e["modified"]),e["name"]+" 表示更新日")
+    dates=[parent.findtext("dd") for parent in doc.findall(".//footer//dl/div") if parent.findtext("dt")=="最終更新"]
+    require(dates==[date_label(e["modified"])],e["name"]+" 表示更新日")
     if not e["episode"]:
         lists=doc.findall(".//ol[@class='toc']")
         require(lists and [a.get("href") for toc in lists for a in toc.iter("a")]==[x["name"] for x in episodes],
@@ -266,8 +273,9 @@ def main():
     sitemap={row.findtext("{*}loc"):row.findtext("{*}lastmod") for row in ET.parse(ROOT/"sitemap.xml").getroot()}
     if args.check:
         require({u for u in sitemap if u.startswith(BASE)} == {e["url"] for e in entries}, "目次・各話とサイトマップが不一致")
+    frame=load_frame((ROOT/"index.html").read_text())
     for e in entries:
-        path=BOOK/e["name"];source=path.read_text();desired=render(source,e,episodes)
+        path=BOOK/e["name"];source=path.read_text();desired=render(source,e,episodes,frame)
         if args.write and source!=desired:
             path.write_text(desired)
         if args.check:

@@ -14,7 +14,8 @@ def normalize(s):
 def fingerprint(path):
  source=(ROOT/path).read_text();h=hashlib.sha256(normalize(source).encode())
  if path.startswith('azumakagami/'):
-  assets = ['azumakagami/reading.css', 'azumakagami/reading.js']
+  assets = ['azumakagami/reading.css', 'azumakagami/reading.js', 'azumakagami/frame.css', 'azumakagami/frame.js',
+            'assets/brand.css', 'assets/kuranpo-logo.svg', 'assets/monochrome.css', 'assets/monochrome.js']
   for image in dict.fromkeys(re.findall(r'<img\b[^>]*?\bsrc="([\w.-]+\.webp)"', source)):
    assets.append("azumakagami/"+image)
   card = re.search(r'<meta property="og:image" content="https://djnaoyaman\.github\.io/kuranpo/(azumakagami/cards/[\w.-]+\.jpg)">', source)

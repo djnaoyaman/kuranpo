@@ -1,59 +1,52 @@
 {
   "version": 1,
-  "execution_id": "azuma-035-064-20261205T225954+0900",
-  "batch_id": "azumakagami-035-064",
+  "execution_id": "azuma-065-094-20261206T003221+0900",
+  "batch_id": "azumakagami-065-094",
   "target_episodes": {
-    "from": 35,
-    "to": 64
+    "from": 65,
+    "to": 94
   },
   "source_start": {
-    "date": "治承四年十月十三日",
-    "official_transcription_id": 946
+    "date": "治承四年十二月四日",
+    "official_transcription_id": 1230
   },
   "source_end": {
-    "date": "治承四年十二月二日",
-    "official_transcription_id": 1229
+    "date": "治承五年閏二月七日",
+    "official_transcription_id": 1449
   },
-  "started_at": "2026-12-05T22:59:54+09:00",
-  "last_updated_at": "2026-12-06T00:29:47+09:00",
-  "state": "completed",
+  "volume_frontmatter": {
+    "official_transcription_ids": [
+      1332,
+      1333
+    ],
+    "status": "included_separately_not_counted_as_episode"
+  },
+  "started_at": "2026-12-06T00:32:21+09:00",
+  "last_updated_at": "2026-12-06T00:32:21+09:00",
+  "state": "working",
   "owner": "Donuts",
-  "work_branch": "automation/azumakagami-035-064-20261205T2300JST",
-  "work_branch_sha": "c43723985a9add37e54ed413cc5dff67f614ec08",
-  "work_in_progress_path": "notes/azumakagami/draft-035-064.md",
-  "base_main_sha": "cad1978bb83ccc5176ae2c2ee71f6440f7e308f2",
+  "work_branch": "automation/azumakagami-065-094-20261206T0032JST",
+  "work_in_progress_path": "notes/azumakagami/draft-065-094.md",
+  "base_main_sha": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
   "intervals": [
     {
-      "started_at": "2026-12-05T22:59:54+09:00",
-      "ended_at": "2026-12-05T23:43:02+09:00",
-      "state": "checkpoint_saved"
-    },
-    {
-      "started_at": "2026-12-06T00:01:46+09:00",
-      "state": "published_and_postflight_passed",
-      "ended_at": "2026-12-06T00:29:47+09:00"
+      "started_at": "2026-12-06T00:32:21+09:00",
+      "state": "working"
     }
   ],
   "progress": {
     "natural_episode_units_confirmed": 30,
-    "official_transcription_rows_saved": 284,
-    "official_scan_range_viewed": [
-      43,
-      55
-    ],
-    "first_translation_drafts_saved": 30,
-    "dedicated_illustrations_saved": 30,
-    "proofreading_passes_completed_per_episode": 5,
-    "revision_passes_completed_per_episode": 5,
-    "episode_json_finalized": 30,
-    "published_episodes_this_batch": 30,
-    "social_cards_1200x630": 30,
-    "responsive_checks_passed": 120,
-    "live_postflight": "passed"
+    "official_transcription_rows_saved": 0,
+    "first_translation_drafts_saved": 0,
+    "dedicated_illustrations_saved": 0,
+    "proofreading_passes_completed_per_episode": 0,
+    "revision_passes_completed_per_episode": 0,
+    "episode_json_finalized": 0,
+    "published_episodes_this_batch": 0
   },
-  "next_step": "次の未公開範囲は治承四年十二月四日・公式翻刻ID1230から。次の毎時起動では競合と本runtimeの完了を確認し、連続30話の新バッチを開始する。",
+  "next_step": "公式翻刻ID1230〜1449を抽出し、原本コマを照合して第65話〜第94話の初訳を作成する。巻二巻頭ID1332〜1333は話数外の巻扉として収録する。",
   "conflict_check": {
-    "checked_at": "2026-12-06T00:01:46+09:00",
+    "checked_at": "2026-12-06T00:32:21+09:00",
     "active_other_tasks": [
       {
         "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
@@ -77,9 +70,10 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "published_main_sha": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
-  "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
-  "public_reflection_confirmed_at": "2026-12-06T00:28:21+09:00",
-  "postflight_completed_at": "2026-12-06T00:29:47+09:00",
-  "lock_released": true
+  "previous_batch": {
+    "batch_id": "azumakagami-035-064",
+    "state": "completed",
+    "published_main_sha": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
+    "lock_released": true
+  }
 }

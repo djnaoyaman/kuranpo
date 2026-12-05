@@ -2,73 +2,49 @@
   "version": 1,
   "execution_id": "azuma-155-184-20261206T040020+0900",
   "batch_id": "azumakagami-155-184",
-  "target_episodes": {
-    "from": 155,
-    "to": 184
-  },
-  "source_start": {
-    "date": "養和元年十一月五日",
-    "official_transcription_id": 1862
-  },
+  "target_episodes": {"from": 155, "to": 184},
+  "source_start": {"date": "養和元年十一月五日", "official_transcription_id": 1862},
+  "source_end": {"date": "寿永元年五月二十六日", "official_transcription_id": 2077},
   "started_at": "2026-12-06T04:00:20+09:00",
-  "last_updated_at": "2026-12-06T04:05:00+09:00",
-  "state": "working",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T04:54:46+09:00",
+  "state": "completed",
+  "lock_released": true,
   "owner": "Donuts",
   "work_branch": "work/azumakagami-155-184",
   "work_in_progress_path": "notes/azumakagami/draft-155-184.md",
-  "base_main_sha": "1e9ccd07e6bb2cba2e6cd0b7d4de174a33766e8b",
+  "base_main_sha": "c3f0ed4cd0e8c4b41ab457f7faf504c829ce0406",
+  "published_main_sha": "6039cc8c589c59c3a7fcb766e339d44b7372eabc",
   "intervals": [
     {
       "started_at": "2026-12-06T04:00:20+09:00",
-      "ended_at": null,
-      "state": "working",
+      "ended_at": "2026-12-06T04:54:46+09:00",
+      "state": "completed",
       "interruption": null
     }
   ],
   "progress": {
-    "natural_episode_units_confirmed": 0,
-    "official_transcription_rows_saved": 0,
-    "first_translation_drafts_saved": 0,
-    "dedicated_illustrations_saved": 0,
-    "proofreading_passes_completed_per_episode": 0,
-    "revision_passes_completed_per_episode": 0,
-    "episode_json_finalized": 0,
-    "published_episodes_this_batch": 0,
-    "ruby_new_episodes_verified": 0,
-    "responsive_pages_checked": 0
+    "natural_episode_units_confirmed": 30,
+    "official_transcription_rows_saved": 216,
+    "first_translation_drafts_saved": 30,
+    "dedicated_illustrations_saved": 30,
+    "proofreading_passes_completed_per_episode": 5,
+    "revision_passes_completed_per_episode": 5,
+    "episode_json_finalized": 30,
+    "published_episodes_this_batch": 30,
+    "ruby_new_episodes_verified": 30,
+    "responsive_pages_checked": 120
+  },
+  "publication": {
+    "deployed_at": "2026-12-06T04:50:52+09:00",
+    "live_confirmed_at": "2026-12-06T04:53:11+09:00",
+    "index_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+    "latest_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/184.html"
   },
   "conflict_check": {
-    "checked_at": "2026-12-06T04:00:20+09:00",
-    "active_other_tasks": [
-      {
-        "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
-        "title": "横浜のポケカ・レアアイテム情報",
-        "next_run_at": "2026-12-06T08:00:00+09:00",
-        "last_run_status": "completed"
-      },
-      {
-        "id": "6ace27c772bc819191eea167de983a62",
-        "title": "重要メールの朝チェック",
-        "next_run_at": "2026-12-06T08:45:55+09:00",
-        "last_run_status": "completed"
-      },
-      {
-        "id": "6ace285a443481918e39c5990a9161dc",
-        "title": "MINERALion市場・競合週報",
-        "next_run_at": "2026-12-07T08:00:00+09:00",
-        "last_run_status": "completed"
-      }
-    ],
+    "checked_at": "2026-12-06T04:46:54+09:00",
     "result": "no_known_automation_conflict_within_75_minutes",
-    "limitation": "別チャットの手動作業は検知対象外"
+    "limitation": "別チャットの手動作業は検知対象外",
+    "main_advance_retained": "c3f0ed4cd0e8c4b41ab457f7faf504c829ce0406"
   },
-  "previous_batch": {
-    "batch_id": "azumakagami-125-154",
-    "state": "completed",
-    "published_main_sha": "b565d6f636b5604ee6791c078905a900e9206784",
-    "postflight_record_sha": "1e9ccd07e6bb2cba2e6cd0b7d4de174a33766e8b",
-    "lock_released": true
-  },
-  "next_step": "養和元年十一月五日・公式翻刻ID1862から、次の自然な30話単位を制作する。巻頭ID1〜235は未訳課題として維持する。"
+  "next_step": "寿永元年五月二十七日・公式翻刻ID2078から、次の自然な30話単位を制作する。巻頭ID1〜235は未訳課題として維持する。"
 }

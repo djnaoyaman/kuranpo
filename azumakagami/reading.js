@@ -9,6 +9,7 @@
   const article = document.querySelector("[data-episode]");
   const paragraphs = [...document.querySelectorAll("[data-passage]")];
   const pageName = article?.dataset.episode;
+  if (article && "scrollRestoration" in history) history.scrollRestoration = "manual";
   let db = null, session = null, storageProblem = "", reference = null;
   let active = null, awaitingChoice = false, ready = false, moving = false;
   let timer, undoItem = null, lock = null, opener = null, autoSaveFailed = false, restoringHistory = false;
@@ -306,8 +307,12 @@
   for (const control of document.querySelectorAll("[data-open-bookmarks]")) control.addEventListener("click", openPanel);
 
   function visible() { return paragraphs.filter(p => p.getClientRects().length && !p.closest("details:not([open])")); }
+  function readingEdge() {
+    const header = document.querySelector(".topbar")?.getBoundingClientRect().bottom || 0;
+    return Math.max(100, header + 40);
+  }
   function currentPassage() {
-    const rows = visible(), anchor = Math.max(100, innerHeight * 0.33);
+    const rows = visible(), anchor = readingEdge();
     return rows.filter(p => p.getBoundingClientRect().top <= anchor).at(-1)
       || rows.find(p => p.getBoundingClientRect().top < innerHeight - bar.getBoundingClientRect().height);
   }
@@ -320,13 +325,14 @@
   function restoreHistoryPosition(state) {
     if (!state || state.page !== pageName) return false;
     setReference(state.reference); awaitingChoice = Boolean(state.awaitingChoice); updateReturn();
-    restoringHistory = true;
-    if (!awaitingChoice && valid(state.view)) reveal(state.view.id);
-    else {
-      moving = true;
-      scrollTo({top:Number.isFinite(state.y) ? state.y : 0,behavior:"instant"});
-    }
-    requestAnimationFrame(() => { moving = false; restoringHistory = false; });
+    moving = restoringHistory = true;
+    // Complete the history traversal before restoring our paragraph. The browser
+    // may otherwise restore the modal's fixed-body scroll position after popstate.
+    setTimeout(() => {
+      if (!awaitingChoice && valid(state.view)) reveal(state.view.id);
+      else scrollTo({top:Number.isFinite(state.y) ? state.y : 0,behavior:"instant"});
+      requestAnimationFrame(() => { moving = false; restoringHistory = false; });
+    }, 0);
     return true;
   }
   function save(p) {
@@ -336,7 +342,7 @@
     active = p.id; rememberHistoryPosition(p);
   }
   function track() {
-    if (!ready || awaitingChoice || moving || lock || dialog.open || !article) return;
+    if (!ready || awaitingChoice || moving || restoringHistory || lock || dialog.open || !article) return;
     save(currentPassage());
   }
   function reveal(id) {
@@ -458,8 +464,8 @@
     else track();
     let queued = false;
     addEventListener("scroll", () => {
-      if (moving || lock || dialog.open || queued) return;
-      if (awaitingChoice && visible()[0]?.getBoundingClientRect().top <= Math.max(100, innerHeight * 0.33)) awaitingChoice = false;
+      if (moving || restoringHistory || lock || dialog.open || queued) return;
+      if (awaitingChoice && visible()[0]?.getBoundingClientRect().top <= readingEdge()) awaitingChoice = false;
       queued = true; requestAnimationFrame(() => { queued = false; track(); });
     }, {passive:true});
     addEventListener("pagehide", track);

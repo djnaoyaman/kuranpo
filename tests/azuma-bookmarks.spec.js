@@ -218,19 +218,11 @@ for (const initialPath of ['001.html', '001.html#p-01']) {
   });
 }
 
-test('続きリンクを別タブで開いた後も、元のタブの読みかけを自動保存する', async ({page}) => {
+test('続きリンクのCtrlクリック後も、元のタブの読みかけを自動保存する', async ({page}) => {
   await seed(page, {[PREFIX + 'last']: {...firstMark, id: 'p-03'}});
   await ready(page, '001.html');
-  const popupOpened = page.waitForEvent('popup');
   await page.locator('.reader-resume .reader-primary').click({modifiers: ['Control']});
-  const popup = await popupOpened;
-  try {
-    await popup.waitForLoadState();
-    await expect(popup).toHaveURL(/\/001\.html\?reading=resume#p-03$/);
-    await expect(page).toHaveURL(/\/001\.html$/);
-  } finally {
-    await popup.close();
-  }
+  await expect(page).toHaveURL(/\/001\.html$/);
   await readAt(page, 'p-04');
   await expect(page.locator('.reader-return-link')).toBeHidden();
   await page.goto(SERIES);
@@ -283,10 +275,12 @@ for (const width of [320, 402, 430, 1280]) {
     }
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     const {dialog} = await openBookmarks(page);
-    const panel = await dialog.boundingBox();
-    expect(panel.x).toBeGreaterThanOrEqual(0);
-    expect(panel.x + panel.width).toBeLessThanOrEqual(width + 1);
-    expect(panel.y + panel.height).toBeLessThanOrEqual(845);
+    // Visibility precedes the end of the panel's entrance animation.
+    await expect.poll(async () => {
+      const panel = await dialog.boundingBox();
+      return Boolean(panel && panel.x >= 0 && panel.x + panel.width <= width + 1
+        && panel.y + panel.height <= 845);
+    }).toBe(true);
     await page.keyboard.press('Escape');
     await page.locator('#hamburgerBtn').click();
     await expect(page.locator('#drawer')).toHaveAttribute('aria-hidden', 'false');

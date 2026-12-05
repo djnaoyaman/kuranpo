@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "batch_id": "azumakagami-035-064",
+  "execution_id": "azuma-035-064-20261205T225954+0900",
+  "status": "published_and_postflight_passed",
+  "published_episodes": {
+    "from": 35,
+    "to": 64,
+    "count": 30,
+    "cumulative": 64
+  },
+  "source_range": {
+    "from": "治承四年十月十三日",
+    "to": "治承四年十二月二日",
+    "official_transcription_ids": [
+      946,
+      1229
+    ],
+    "rows": 284,
+    "scan_frames": [
+      43,
+      55
+    ]
+  },
+  "timing": {
+    "first_production_started_at": "2026-12-05T22:59:54+09:00",
+    "intervals": [
+      {
+        "started_at": "2026-12-05T22:59:54+09:00",
+        "ended_at": "2026-12-05T23:43:02+09:00",
+        "state": "checkpoint_saved"
+      },
+      {
+        "started_at": "2026-12-06T00:01:46+09:00",
+        "ended_at": "2026-12-06T00:28:21+09:00",
+        "state": "publication_and_postflight"
+      }
+    ],
+    "interruption": {
+      "started_at": "2026-12-05T23:43:02+09:00",
+      "ended_at": "2026-12-06T00:01:46+09:00",
+      "seconds": 1124,
+      "reason": "安全な工程境界でチェックポイントを保存し、次の起動機会で再開"
+    },
+    "active_work_seconds": 4183,
+    "elapsed_seconds_to_live_postflight": 5307,
+    "deploy_started_at": "2026-12-06T00:26:16+09:00",
+    "public_reflection_confirmed_at": "2026-12-06T00:28:21+09:00",
+    "deploy_to_public_confirmation_seconds": 125
+  },
+  "deployment": {
+    "main_commit": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
+    "workflow_run_id": 47536200831,
+    "workflow": "Auto-generate sitemap.xml",
+    "workflow_conclusion": "success",
+    "url": "https://djnaoyaman.github.io/kuranpo/azumakagami/"
+  },
+  "quality": {
+    "source_reconciled": true,
+    "proofreading_passes_per_episode": 5,
+    "revision_passes_per_episode": 5,
+    "final_source_recheck_after_revision": true,
+    "dedicated_illustrations": 30,
+    "social_cards_1200x630": 30,
+    "discovery_check": "passed",
+    "unit_tests": "4 passed",
+    "responsive_checks": {
+      "pages": 30,
+      "widths": [
+        320,
+        402,
+        430,
+        1440
+      ],
+      "checks": 120,
+      "result": "passed"
+    },
+    "live_checks": [
+      "目次に第三十五話〜第六十四話",
+      "第三十四話↔第三十五話の前後リンク",
+      "第六十四話本文と次回予告",
+      "挿絵読み込み",
+      "しおり保存・再読み込み・目次の続きから読む",
+      "[新規連載]表示"
+    ]
+  },
+  "known_limitation": "別チャットの手動作業は検知対象外",
+  "next_unpublished": {
+    "date": "治承四年十二月四日",
+    "official_transcription_id": 1230
+  }
+}

@@ -15,8 +15,8 @@
     "official_transcription_id": 1229
   },
   "started_at": "2026-12-05T22:59:54+09:00",
-  "last_updated_at": "2026-12-06T00:01:46+09:00",
-  "state": "working",
+  "last_updated_at": "2026-12-06T00:29:47+09:00",
+  "state": "completed",
   "owner": "Donuts",
   "work_branch": "automation/azumakagami-035-064-20261205T2300JST",
   "work_branch_sha": "c43723985a9add37e54ed413cc5dff67f614ec08",
@@ -30,7 +30,8 @@
     },
     {
       "started_at": "2026-12-06T00:01:46+09:00",
-      "state": "working"
+      "state": "published_and_postflight_passed",
+      "ended_at": "2026-12-06T00:29:47+09:00"
     }
   ],
   "progress": {
@@ -42,12 +43,15 @@
     ],
     "first_translation_drafts_saved": 30,
     "dedicated_illustrations_saved": 30,
-    "proofreading_passes_completed_per_episode": 0,
-    "revision_passes_completed_per_episode": 0,
-    "episode_json_finalized": 0,
-    "published_episodes_this_batch": 0
+    "proofreading_passes_completed_per_episode": 5,
+    "revision_passes_completed_per_episode": 5,
+    "episode_json_finalized": 30,
+    "published_episodes_this_batch": 30,
+    "social_cards_1200x630": 30,
+    "responsive_checks_passed": 120,
+    "live_postflight": "passed"
   },
-  "next_step": "初訳を各話入稿票へ分割し、校正5回と推敲5回、第五推敲後の底本再照合を行う。全30話合格まで公開しない。",
+  "next_step": "次の未公開範囲は治承四年十二月四日・公式翻刻ID1230から。次の毎時起動では競合と本runtimeの完了を確認し、連続30話の新バッチを開始する。",
   "conflict_check": {
     "checked_at": "2026-12-06T00:01:46+09:00",
     "active_other_tasks": [
@@ -72,5 +76,10 @@
     ],
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
-  }
+  },
+  "published_main_sha": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
+  "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+  "public_reflection_confirmed_at": "2026-12-06T00:28:21+09:00",
+  "postflight_completed_at": "2026-12-06T00:29:47+09:00",
+  "lock_released": true
 }

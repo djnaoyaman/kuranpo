@@ -1,56 +1,42 @@
 {
   "version": 1,
-  "execution_id": "azuma-095-124-20261206T015750+0900",
-  "batch_id": "azumakagami-095-124",
+  "execution_id": "azuma-125-154-20261206T025706+0900",
+  "batch_id": "azumakagami-125-154",
   "target_episodes": {
-    "from": 95,
-    "to": 124
+    "from": 125,
+    "to": 154
   },
   "source_start": {
-    "date": "治承五年閏二月十日",
-    "official_transcription_id": 1450
+    "date": "治承五年五月二十八日",
+    "official_transcription_id": 1659
   },
-  "source_end": {
-    "date": "治承五年五月二十四日",
-    "official_transcription_id": 1658
-  },
-  "started_at": "2026-12-06T01:57:50+09:00",
-  "last_updated_at": "2026-12-06T02:43:46+09:00",
-  "state": "completed",
-  "lock_released": true,
+  "started_at": "2026-12-06T02:57:06+09:00",
+  "last_updated_at": "2026-12-06T02:57:06+09:00",
+  "state": "working",
+  "lock_released": false,
   "owner": "Donuts",
-  "work_branch": "automation/azumakagami-095-124-20261206T0157JST",
-  "work_in_progress_path": "notes/azumakagami/draft-095-124.md",
-  "base_main_sha": "8ea75dd4789f34ec2dcb13bf2521d31631bcf723",
-  "published_main_sha": "54d3e27852a8967e9608d3837d66e779d1af402c",
-  "postflight_record_sha": "ecb0ba10402ee9bdb17932efef900754ce011dcd",
+  "work_branch": "automation/azumakagami-125-154-20261206T0257JST",
+  "work_in_progress_path": "notes/azumakagami/draft-125-154.md",
+  "base_main_sha": "ecb0ba10402ee9bdb17932efef900754ce011dcd",
   "intervals": [
     {
-      "started_at": "2026-12-06T01:57:50+09:00",
-      "ended_at": "2026-12-06T02:43:46+09:00",
-      "state": "completed",
-      "interruption": null
+      "started_at": "2026-12-06T02:57:06+09:00",
+      "state": "working"
     }
   ],
   "progress": {
     "natural_episode_units_confirmed": 30,
-    "official_transcription_rows_saved": 209,
-    "first_translation_drafts_saved": 30,
-    "dedicated_illustrations_saved": 30,
-    "proofreading_passes_completed_per_episode": 5,
-    "revision_passes_completed_per_episode": 5,
-    "episode_json_finalized": 30,
-    "published_episodes_this_batch": 30,
-    "ruby_new_episodes_verified": 30,
-    "responsive_pages_checked": 120
+    "official_transcription_rows_saved": 0,
+    "first_translation_drafts_saved": 0,
+    "dedicated_illustrations_saved": 0,
+    "proofreading_passes_completed_per_episode": 0,
+    "revision_passes_completed_per_episode": 0,
+    "episode_json_finalized": 0,
+    "published_episodes_this_batch": 0,
+    "ruby_new_episodes_verified": 0
   },
   "conflict_check": {
-    "checked_at": "2026-12-06T01:57:50+09:00",
-    "predeployment_recheck_window": {
-      "after": "2026-12-06T02:35:41+09:00",
-      "before": "2026-12-06T02:37:22+09:00",
-      "exact_time": "unmeasured"
-    },
+    "checked_at": "2026-12-06T02:57:06+09:00",
     "active_other_tasks": [
       {
         "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
@@ -74,12 +60,12 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "deployment": {
-    "started_at": "2026-12-06T02:37:22+09:00",
-    "initial_direct_push": "failed_authentication_no_repository_change",
-    "api_commit": "54d3e27852a8967e9608d3837d66e779d1af402c",
-    "live_confirmed_at": "2026-12-06T02:43:46+09:00",
-    "postflight_commit": "ecb0ba10402ee9bdb17932efef900754ce011dcd"
+  "previous_batch": {
+    "batch_id": "azumakagami-095-124",
+    "state": "completed",
+    "published_main_sha": "54d3e27852a8967e9608d3837d66e779d1af402c",
+    "postflight_record_sha": "ecb0ba10402ee9bdb17932efef900754ce011dcd",
+    "lock_released": true
   },
-  "next_step": "治承五年五月二十八日・公式翻刻ID1659から、次の自然な30話単位を制作する。巻頭ID1〜235は未訳課題として維持する。"
+  "next_step": "公式翻刻ID1659からID1861までの30日条を翻訳・校正・推敲し、固有挿絵・ルビ・共有画像・公開前検査を完了する。"
 }

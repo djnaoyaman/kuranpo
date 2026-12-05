@@ -218,10 +218,23 @@ for (const initialPath of ['001.html', '001.html#p-01']) {
   });
 }
 
-test('続きリンクのCtrlクリック後も、元のタブの読みかけを自動保存する', async ({page}) => {
+test('Ctrlクリックで開いた別タブを閉じても、元のタブの読みかけを自動保存する', async ({page}) => {
   await seed(page, {[PREFIX + 'last']: {...firstMark, id: 'p-03'}});
   await ready(page, '001.html');
-  await page.locator('.reader-resume .reader-primary').click({modifiers: ['Control']});
+  const [newTab] = await Promise.all([
+    page.context().waitForEvent('page', {timeout: 10000}),
+    page.locator('.reader-resume .reader-primary').click({modifiers: ['Control']}),
+  ]);
+  try {
+    await newTab.waitForLoadState('load');
+    await expect(newTab).toHaveURL(/\/001\.html\?reading=resume#p-03$/);
+    await expectPassageInView(newTab, 'p-03');
+  } finally {
+    // The resumed tab also writes to shared localStorage during initialization.
+    // Finish and close it before checking subsequent saves in the original tab.
+    await newTab.close();
+  }
+  await page.bringToFront();
   await expect(page).toHaveURL(/\/001\.html$/);
   await readAt(page, 'p-04');
   await expect(page.locator('.reader-return-link')).toBeHidden();

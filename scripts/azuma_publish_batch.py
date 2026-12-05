@@ -1,0 +1,218 @@
+"""Render reviewed episode manuscripts without changing the shared reading UI.
+
+Source rows are official transcription lines. A split within one source line is
+recorded with character offsets, so adjacent episodes cannot omit or repeat it.
+The regular azuma_discovery generator remains responsible for public metadata.
+"""
+from __future__ import annotations
+
+import argparse
+from collections import Counter
+from datetime import date
+import hashlib
+from html import escape
+import json
+import math
+from pathlib import Path
+import re
+
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+NOTES = ROOT / "notes/azumakagami"
+BOOK = ROOT / "azumakagami"
+NIJL = "https://kokusho.nijl.ac.jp/biblio/200005040/"
+TEXT = "https://kokubunken.repo.nii.ac.jp/records/4719"
+
+
+def need(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def japanese_number(n):
+    digits = "〇一二三四五六七八九"
+    if n < 10:
+        return digits[n]
+    if n < 100:
+        tens, units = divmod(n, 10)
+        return (digits[tens] if tens > 1 else "") + "十" + (digits[units] if units else "")
+    return str(n)
+
+
+def episode_title(e):
+    return "第" + japanese_number(e["number"]) + "話　" + e["title"]
+
+
+def manuscript_hash(e):
+    body = {k: e[k] for k in ("number", "title", "sections", "notes")}
+    return hashlib.sha256(json.dumps(body, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+
+
+def segment_rows(section, rows):
+    slices = {int(x["id"]): x for x in section.get("source_slices", [])}
+    result = []
+    for ident in range(section["source_start"], section["source_end"] + 1):
+        text = rows[ident]["source"]
+        part = slices.get(ident, {})
+        a, b = part.get("start", 0), part.get("end", len(text))
+        need(0 <= a < b <= len(text), f"ID{ident} の原文分割が不正")
+        result.append((ident, a, b, text[a:b]))
+    return result
+
+
+def validate(episodes, rows, first, last):
+    need([e["number"] for e in episodes] == list(range(first, last + 1)), "話番号に欠落または重複")
+    covered = Counter()
+    summaries, images, titles = [], [], []
+    for e in episodes:
+        tag = f'{e["number"]:03d}'
+        need(e["sections"], tag + " 本文が空")
+        names = [p["id"] for s in e["sections"] for p in s["paragraphs"]]
+        need(names and len(names) == len(set(names)), tag + " 段落IDが重複")
+        need(all(re.fullmatch(r"p-\d+", name) for name in names), tag + " 段落IDの形式")
+        need(e["image"]["after_paragraph"] in names, tag + " 挿絵の掲載位置")
+        need((BOOK / e["image"]["file"]).is_file(), tag + " 専用挿絵が未入稿")
+        with Image.open(BOOK / e["image"]["file"]) as im:
+            need(im.format == "WEBP" and min(im.size) >= 600, tag + " 挿絵の形式・解像度")
+        review = e["review"]
+        for kind in ("校正", "推敲"):
+            need(sorted(r["pass"] for r in review if r["kind"] == kind) == [1, 2, 3, 4, 5], tag + " 十回の編集記録")
+        p5 = next(i for i, r in enumerate(review) if r["kind"] == "推敲" and r["pass"] == 5)
+        c5 = next(i for i, r in enumerate(review) if r["kind"] == "校正" and r["pass"] == 5)
+        need(p5 < c5, tag + " 最終推敲後の最終校正")
+        need(all(r.get("findings", "").strip() and r.get("target", "").strip() for r in review), tag + " 具体的な編集記録")
+        scan = e.get("scan_verification", {})
+        need(scan.get("scans") and scan.get("findings"), tag + " 原本画像の実見記録")
+        need(not any(word in scan["findings"] for word in ("予定", "未実見", "継続中", "確認中")), tag + " 原本画像の照合が未完了")
+        expected_scans = {math.ceil(rows[ident]["page"] / 2) + 2 for s in e["sections"] for ident in range(s["source_start"], s["source_end"] + 1)}
+        need(expected_scans <= set(scan["scans"]), tag + " 原本画像の確認範囲に欠落")
+        need(e.get("final_manuscript_sha256") == manuscript_hash(e), tag + " 最終校正稿のハッシュが未記録または本文変更")
+        for section in e["sections"]:
+            need(section["paragraphs"], tag + " 日条の訳が空")
+            for ident, a, b, _ in segment_rows(section, rows):
+                covered.update((ident, pos) for pos in range(a, b))
+            for p in section["paragraphs"]:
+                need(p["html"].strip(), tag + " 空の訳段落")
+                need(p.get("source_ids"), tag + " 原文と訳段落の対応が未記録")
+                need(all(section["source_start"] <= ident <= section["source_end"] for ident in p["source_ids"]), tag + " 段落の典拠範囲")
+            mapped = {ident for p in section["paragraphs"] for ident in p["source_ids"]}
+            need(mapped == set(range(section["source_start"], section["source_end"] + 1)), tag + " 訳文との対応がない原文行")
+        titles.append(e["title"])
+        summaries.append(e["summary"])
+        images.append(e["image"]["file"])
+    begin, end = episodes[0]["source_start"], episodes[-1]["source_end"]
+    expected = {(ident, pos) for ident in range(begin, end + 1) for pos in range(len(rows[ident]["source"]))}
+    need(set(covered) == expected, "原文に未収録・余分な範囲")
+    need(all(n == 1 for n in covered.values()), "原文の文字が複数話に重複収録")
+    for label, values in (("題", titles), ("紹介文", summaries), ("挿絵", images)):
+        need(len(values) == len(set(values)), label + " が重複")
+    return len(covered)
+
+
+def render_article(e, rows, all_titles):
+    n, title = e["number"], episode_title(e)
+    out = [f'<article class="readcol article" data-date="{escape(e["period"])}" data-episode="{n:03d}.html" data-title="{escape(title)}">',
+           '<header class="headline"><span class="badge">[新規連載]</span>',
+           f'<div class="meta">吾妻鏡　巻一 ／ 第{japanese_number(n)}話</div><h1>{escape(e["title"])}</h1><p class="meta">{escape(e["date_label"])}</p></header>']
+    image = e["image"]
+    with Image.open(BOOK / image["file"]) as im:
+        width, height = im.size
+    for i, section in enumerate(e["sections"], 1):
+        sid = f'entry-{section["source_start"]}'
+        weather = f' <small class="meta">{escape(section.get("weather", ""))}</small>' if section.get("weather") else ""
+        out.append(f'<section id="{sid}" data-entry-date="巻一・治承四年{escape(section["date"])}" aria-labelledby="heading-{sid}"><h2 id="heading-{sid}">{escape(section["heading"])}{weather}</h2>')
+        for p in section["paragraphs"]:
+            out.append(f'<div id="{p["id"]}" class="passage" data-passage><p class="words">{p["html"]}</p></div>')
+            if p["id"] == image["after_paragraph"]:
+                out.append(f'<figure class="episode-print"><img src="{escape(image["file"])}" width="{width}" height="{height}" loading="lazy" decoding="async" alt="{escape(image["alt"])}"><figcaption>{escape(image["caption"])}　<span>創作挿絵</span></figcaption></figure>')
+        out.append('</section>')
+    out.append('<details class="note"><summary>ことばと人物</summary><div class="note-body">' + ''.join('<p>' + text + '</p>' for text in e["notes"]) + '</div></details>')
+    scans = sorted({math.ceil(rows[ident]["page"] / 2) + 2 for s in e["sections"] for ident in range(s["source_start"], s["source_end"] + 1)})
+    refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in scans)
+    out.append('<details class="note"><summary>原文と底本を見る</summary><div class="note-body">')
+    out.append(f'<p>国文学研究資料館蔵、寛永三年刊『東鑑』巻一。原本画像 {refs}。下欄は公式翻刻の「本文領域（該当行）」を収録し、前後行の重複を除いた。改行は翻刻の行に対応し、区切り記号は全角空白に戻した。原本画像との異同や訳に用いた読みは「ことばと人物」に記した。</p>')
+    for section in e["sections"]:
+        parts = segment_rows(section, rows)
+        source = '\n'.join(t.replace('△', '　') for _, _, _, t in parts)
+        split_notes = []
+        for part in section.get("source_slices", []):
+            if part.get("start", 0) > 0:
+                split_notes.append('冒頭の原文行は前話からの続き')
+            if part.get("end", len(rows[part["id"]]["source"])) < len(rows[part["id"]]["source"]):
+                split_notes.append('末尾の原文行は次話へ続く')
+        sliced = '（'+'、'.join(split_notes)+'）' if split_notes else ''
+        out.append(f'<h3>{escape(section["heading"])}</h3><p class="meta">翻刻ID {section["source_start"]}–{section["source_end"]}{sliced}</p><div class="original">{escape(source)}</div>')
+    out.append(f'<p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。翻刻欄は<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">表示・継承</a>。</p></div></details>')
+    navigation = ['<nav class="nav" aria-label="前後の話">']
+    if n - 1 in all_titles:
+        navigation.append(f'<a href="{n-1:03d}.html">← {escape(all_titles[n-1])}</a>')
+    navigation.append('<a href="./">巻一の目次へ</a>')
+    if n + 1 in all_titles:
+        navigation.append(f'<a href="{n+1:03d}.html">{escape(all_titles[n+1])} →</a>')
+    navigation.append('</nav>')
+    out.append(''.join(navigation))
+    out.append('</article>')
+    return '\n'.join(out)
+
+
+def main():
+    cli = argparse.ArgumentParser(description=__doc__)
+    cli.add_argument('--first', type=int, default=5)
+    cli.add_argument('--last', type=int, default=34)
+    cli.add_argument('--date', required=True)
+    cli.add_argument('--source', default='batch-005-034.json')
+    args = cli.parse_args()
+    date.fromisoformat(args.date)
+    source = json.loads((NOTES / 'sources' / args.source).read_text())
+    rows = {r['id']: r for r in source['rows']}
+    episodes = [json.loads((NOTES / 'episodes' / f'{n:03d}.json').read_text()) for n in range(args.first, args.last + 1)]
+    characters = validate(episodes, rows, args.first, args.last)
+    template = (BOOK / f'{args.first-1:03d}.html').read_text()
+    catalog = json.loads((NOTES / 'discovery.json').read_text())
+    anchors = json.loads((NOTES / 'reading-anchors.json').read_text())
+    titles = {}
+    for p in BOOK.glob('[0-9]*.html'):
+        m = re.search(r'data-title="([^"]+)"', p.read_text())
+        if m:
+            titles[int(p.stem)] = m.group(1)
+    titles.update({e['number']: episode_title(e) for e in episodes})
+    for e in episodes:
+        name = f'{e["number"]:03d}.html'
+        article = render_article(e, rows, titles)
+        page, count = re.subn(r'<article\b.*?</article>', lambda _: article, template, flags=re.S)
+        need(count == 1, 'ひな型の本文範囲が不正')
+        (BOOK / name).write_text(page)
+        old = catalog.get(name, {})
+        catalog[name] = dict(summary=e['summary'], year='1180', published=old.get('published', args.date), modified=args.date,
+                             translator='くらんぽ', translated=e['translated'])
+        if 'focus_y' in e['image']:
+            catalog[name]['focus_y'] = e['image']['focus_y']
+        anchors[name] = [p['id'] for s in e['sections'] for p in s['paragraphs']]
+    previous_name = f'{args.first-1:03d}.html'
+    previous = (BOOK / previous_name).read_text()
+    prior_n = args.first - 1
+    navigation = '<nav class="nav" aria-label="前後の話">'
+    if prior_n - 1 in titles:
+        navigation += f'<a href="{prior_n-1:03d}.html">← {escape(titles[prior_n-1])}</a>'
+    navigation += f'<a href="./">巻一の目次へ</a><a href="{args.first:03d}.html">{escape(titles[args.first])} →</a></nav>'
+    previous = re.sub(r'<nav class="nav" aria-label="前後の話">.*?</nav>', lambda _: navigation, previous, flags=re.S)
+    (BOOK / previous_name).write_text(previous)
+    catalog[previous_name]['modified'] = args.date
+    catalog[previous_name].pop('next_at', None)
+    catalog[previous_name].pop('next_preview', None)
+    catalog['index.html']['modified'] = args.date
+    index = (BOOK / 'index.html').read_text()
+    existing = re.search(r'<ol class="toc">(.*?)</ol>', index, re.S).group(1)
+    # Keep the previously published entries and append this batch once.
+    existing = re.sub(r'<li><a href="(\d+)\.html">.*?</li>', lambda m: '' if args.first <= int(m.group(1)) <= args.last else m.group(0), existing, flags=re.S)
+    additions = ''.join(f'<li><a href="{e["number"]:03d}.html"><span class="toc-date">第{japanese_number(e["number"])}話　{escape(e["period"].replace("巻一・", ""))}</span><strong>{escape(e["title"])}</strong></a></li>' for e in episodes)
+    index = re.sub(r'<ol class="toc">.*?</ol>', lambda _: '<ol class="toc">' + existing + additions + '</ol>', index, count=1, flags=re.S)
+    (BOOK / 'index.html').write_text(index)
+    for path, data in ((NOTES / 'discovery.json', catalog), (NOTES / 'reading-anchors.json', anchors)):
+        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
+    print(f'Rendered {len(episodes)} episodes, {characters} source characters, IDs {episodes[0]["source_start"]}–{episodes[-1]["source_end"]}.')
+
+
+if __name__ == '__main__':
+    main()

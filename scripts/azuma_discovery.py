@@ -210,9 +210,11 @@ def block(source, key, contents, before):
     return source.replace(before,output+before,1)
 
 
-def render(source, e, episodes, frame):
+def render(source, e, episodes, frame, style_version):
     structured, crumbs = graph(e,episodes)
-    marker = '<link rel="stylesheet" href="reading.css">'
+    marker = f'<link rel="stylesheet" href="reading.css?v={style_version}">'
+    source, count = re.subn(r'<link rel="stylesheet" href="reading\.css(?:\?v=[0-9a-f]+)?">', marker, source)
+    require(count == 1, e["name"]+" 読書用スタイルシート")
     if "<!-- series:head -->" not in source:
         source,n = re.subn(r"<title>.*?(?="+re.escape(marker)+")","",source,flags=re.S)
         require(n==1,e["name"]+" head のひな型")
@@ -274,8 +276,9 @@ def main():
     if args.check:
         require({u for u in sitemap if u.startswith(BASE)} == {e["url"] for e in entries}, "目次・各話とサイトマップが不一致")
     frame=load_frame((ROOT/"index.html").read_text())
+    style_version=hashlib.sha256((BOOK/"reading.css").read_bytes()).hexdigest()[:12]
     for e in entries:
-        path=BOOK/e["name"];source=path.read_text();desired=render(source,e,episodes,frame)
+        path=BOOK/e["name"];source=path.read_text();desired=render(source,e,episodes,frame,style_version)
         if args.write and source!=desired:
             path.write_text(desired)
         if args.check:

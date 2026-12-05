@@ -1,0 +1,280 @@
+"""Build or verify public discovery metadata for Kuranpo's illustrated Azuma Kagami."""
+import argparse
+from collections import Counter
+from datetime import date
+import hashlib
+from html import escape
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import struct
+from urllib.parse import quote, urlencode, urljoin
+import xml.etree.ElementTree as ET
+
+ROOT = Path(__file__).resolve().parents[1]
+BOOK = ROOT / "azumakagami"
+HOME = "https://djnaoyaman.github.io/kuranpo/"
+BASE = HOME + "azumakagami/"
+NIJL = "https://kokusho.nijl.ac.jp/biblio/200005040/"
+TEXT = "https://kokubunken.repo.nii.ac.jp/records/4719"
+SERIES = "吾妻鏡　くらんぽ現代語訳"
+VOID = set("area base br col embed hr img input link meta param source track wbr".split())
+
+
+def require(condition, reason):
+    if not condition:
+        raise ValueError(reason)
+
+
+class Page(HTMLParser):
+    """Read the series' explicitly closed static HTML without rewriting the prose."""
+    def __init__(self, source):
+        super().__init__()
+        self.builder = ET.TreeBuilder()
+        self.feed(source)
+        self.close()
+        self.root = self.builder.close()
+
+    def handle_starttag(self, tag, attrs):
+        self.builder.start(tag, dict(attrs))
+        if tag in VOID:
+            self.builder.end(tag)
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in VOID:
+            self.builder.end(tag)
+
+    def handle_endtag(self, tag):
+        if tag not in VOID:
+            self.builder.end(tag)
+
+    def handle_data(self, data):
+        self.builder.data(data)
+
+
+def plain(node):
+    return "".join(node.itertext()).strip()
+
+
+def canonical(name):
+    return BASE if name == "index.html" else BASE + name
+
+
+def card_geometry(data):
+    """JPEG SOF with a real end marker. The checker has no imaging dependency."""
+    if not data.startswith(b"\xff\xd8") or not data.endswith(b"\xff\xd9"):
+        raise ValueError("共有画像がJPEGではありません")
+    offset = 2
+    while offset + 9 < len(data) and data[offset] == 255:
+        marker = data[offset + 1]
+        if marker in (192, 193, 194):
+            height, width = struct.unpack_from(">HH", data, offset + 5)
+            return width, height
+        if marker == 218:
+            break
+        offset += 2 + int.from_bytes(data[offset+2:offset+4], "big")
+    raise ValueError("JPEGの画像サイズを確認できません")
+
+
+def share_card(name, source, focus_y, write):
+    require(0 <= focus_y <= 1, name + " 共有画像の構図")
+    digest = hashlib.sha256(f"1200x630-jpeg86-v1:{focus_y}:".encode()+source.read_bytes()).hexdigest()[:12]
+    file = BOOK / "cards" / f"{Path(name).stem}-{digest}.jpg"
+    if write and not file.exists():
+        from PIL import Image, ImageOps
+        file.parent.mkdir(exist_ok=True)
+        with Image.open(source) as image:
+            cropped = ImageOps.fit(image.convert("RGB"), (1200, 630), Image.Resampling.LANCZOS, centering=(0.5, focus_y))
+            cropped.save(file, format="JPEG", quality=86, optimize=True)
+    require(file.is_file() and card_geometry(file.read_bytes()) == (1200, 630), f"共有画像を確認: {file.name}")
+    return BASE + file.relative_to(BOOK).as_posix()
+
+
+def read_page(name, data, write):
+    file = BOOK / name
+    root = Page(file.read_text()).root
+    require(len(root.findall(".//h1")) == 1, name + " 見出しh1")
+    require(date.fromisoformat(data["published"]) <= date.fromisoformat(data["modified"]), name + " 公開日・更新日")
+    entry = dict(data, name=name, url=canonical(name), episode=name != "index.html")
+    if entry["episode"]:
+        article = root.find(".//article")
+        require(article is not None and article.get("data-episode") == name, name + " 話の識別子")
+        title = article.attrib["data-title"]
+        require(plain(article.find(".//h1")) in title, name + " 本文と題が不一致")
+        passages = [e.attrib["id"] for e in article.iter() if "data-passage" in e.attrib]
+        require(passages and len(set(passages)) == len(passages) and all(re.fullmatch(r"p-\d+", x) for x in passages), name + " 段落ID")
+        ids = [e.get("id") for e in root.iter() if "id" in e.attrib]
+        require(len(set(ids)) == len(ids), name + " 重複ID")
+        require(all(plain(e).strip() for e in article.iter() if "data-passage" in e.attrib), name + " 訳文の空段落")
+        if data.get("kind") != "frontmatter" or data.get("year"):
+            require(re.fullmatch(r"[0-9]{4}(?:/[0-9]{4})?", data.get("year", "")), name + " 史料の年代")
+        source_block = next((e for e in article.iter("details") if e.find("summary") is not None and "原文と底本" in plain(e.find("summary"))), None)
+        require(source_block is not None and any(plain(n) for n in source_block.findall(".//*[@class='original']")), name + " 原文")
+        refs = [a.get("href","") for a in source_block.iter("a")]
+        scans = list(dict.fromkeys(u for u in refs if u.startswith(NIJL) and u[len(NIJL):].isdigit()))
+        require(scans and TEXT in refs, name + " 底本コマ・翻刻へのリンク")
+        img = article.find(".//figure[@class='episode-print']/img")
+        entry.update(title=title, period=article.attrib["data-date"], scans=scans, passages=passages)
+    else:
+        entry.update(title=SERIES, scans=[NIJL], passages=[])
+        img = root.find(".//main//figure/img")
+    require(img is not None and img.get("alt","").strip(), name + " 挿絵・代替テキスト")
+    src = img.attrib["src"]
+    require(re.fullmatch(r"[\w.-]+\.webp",src) and (BOOK/src).is_file(), name + " 挿絵へのパス")
+    entry.update(image=BASE+src, alt=img.attrib["alt"], card=share_card(name, BOOK/src, data.get("focus_y", 0.5), write))
+    return entry
+
+
+def graph(e, episodes):
+    org = {"@type":"Organization","@id":HOME+"#editor","name":"くらんぽ","url":HOME}
+    series = {"@type":"CreativeWorkSeries","@id":BASE+"#series","name":SERIES,"url":BASE,"inLanguage":"ja"}
+    crumbs = [("くらんぽ",HOME),("吾妻鏡",BASE)]
+    if e["episode"]:
+        crumbs.append((e["title"],e["url"]))
+    trail = {"@type":"BreadcrumbList","@id":e["url"]+"#breadcrumb","itemListElement":[
+        {"@type":"ListItem","position":i,"name":label,"item":url} for i,(label,url) in enumerate(crumbs,1)]}
+    page = {"@type":"WebPage" if e["episode"] else "CollectionPage","@id":e["url"]+"#page","url":e["url"],
+            "name":e["title"],"description":e["summary"],"inLanguage":"ja","breadcrumb":{"@id":trail["@id"]},
+            "datePublished":e["published"],"dateModified":e["modified"],
+            "isPartOf":{"@id":series["@id"]},"publisher":{"@id":org["@id"]}}
+    if e["episode"]:
+        main = {"@type":"Article","@id":e["url"]+"#article","url":e["url"],"headline":e["title"],"description":e["summary"],
+                "mainEntityOfPage":{"@id":page["@id"]},"isPartOf":{"@id":series["@id"]},
+                "image":[e["image"],e["card"]],"author":{"@id":org["@id"]},"publisher":{"@id":org["@id"]},
+                "inLanguage":"ja","datePublished":e["published"],"dateModified":e["modified"],
+                "articleSection":e["period"],
+                "isBasedOn":{"@type":"Book","name":"東鑑（吾妻鏡）寛永三年刊","url":NIJL},
+                "citation":[*e["scans"],TEXT]}
+        if e.get("year"):
+            main["temporalCoverage"]=e["year"]
+    else:
+        main = {"@type":"ItemList","@id":BASE+"#contents","numberOfItems":len(episodes),
+                "itemListElement":[{"@type":"ListItem","position":i,"name":item["title"],"url":item["url"]}
+                                   for i,item in enumerate(episodes,1)]}
+    page["mainEntity"]={"@id":main["@id"]}
+    return {"@context":"https://schema.org","@graph":[page,main,trail,series,org]}, crumbs
+
+
+def metadata(e, structured):
+    title = e["title"] + ("｜吾妻鏡 現代語訳｜くらんぽ" if e["episode"] else "｜原文・挿絵付き連載目次")
+    props = {"og:type":"article" if e["episode"] else "website","og:site_name":"くらんぽ",
+             "og:locale":"ja_JP","og:url":e["url"],"og:title":title,"og:description":e["summary"],
+             "og:image":e["card"],"og:image:type":"image/jpeg","og:image:width":"1200","og:image:height":"630","og:image:alt":e["alt"]}
+    if e["episode"]:
+        props.update({"article:published_time":e["published"],"article:modified_time":e["modified"]})
+    names = {"description":e["summary"],"robots":"index,follow,max-image-preview:large",
+             "twitter:card":"summary_large_image","twitter:title":title,"twitter:description":e["summary"],
+             "twitter:image":e["card"],"twitter:image:alt":e["alt"]}
+    lines = ["<title>"+escape(title)+"</title>",f'<link rel="canonical" href="{escape(e["url"])}">']
+    for kind, values in (("name",names),("property",props)):
+        lines.extend(f'<meta {kind}="{key}" content="{escape(value,quote=True)}">' for key,value in values.items())
+    js = json.dumps(structured,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")
+    lines.append('<script type="application/ld+json">'+js+'</script>')
+    return "\n".join(lines)
+
+
+def citation_panel(e, crumbs):
+    nav = ' › '.join('<a href="'+escape(url)+'">'+escape(label)+'</a>' for label,url in crumbs[:-1])
+    nav += ' › <span aria-current="page">'+escape(crumbs[-1][0])+'</span>'
+    links = '・'.join(f'<a href="{url}">{url.rsplit("/",1)[-1]}コマ</a>' for url in e["scans"]) if e["episode"] else f'<a href="{NIJL}">書誌と原本画像</a>'
+    dates = f'初公開 <time datetime="{e["published"]}">{e["published"]}</time>　更新 <time datetime="{e["modified"]}">{e["modified"]}</time>'
+    scope = ''
+    if e["episode"]:
+        calendar = '' if e.get("kind") == "frontmatter" else '（旧暦）'
+        scope = '収録範囲　'+escape(e["period"])+calendar+'<br>'
+    paragraphs = ""
+    if e["passages"]:
+        anchors = '　'.join(f'<a href="#{pid}">第{i}段落</a>' for i,pid in enumerate(e["passages"],1))
+        paragraphs = '<p>引用したい段落へのリンク<br>'+anchors+'</p>'
+    x = "https://twitter.com/intent/tweet?"+urlencode({"text":e["title"],"url":e["url"]})
+    line = "https://line.me/R/share?text="+quote(e["title"]+"\n"+e["url"],safe="")
+    return f'''<details class="note edition-info"><summary>出典・引用・共有</summary><div class="note-body">
+<nav aria-label="掲載位置">{nav}</nav><p>{escape(e["summary"])}</p>
+<p>{scope}現代語訳・編集　<a href="{HOME}">くらんぽ</a>。AIを用いて訳し、寛永三年刊本と照合しています。挿絵は各場面の想像図です。</p>
+<p>底本　国文学研究資料館蔵『東鑑』寛永三年刊　{links} ／ <a href="{TEXT}">翻刻データ</a></p>
+<p>{dates}</p>{paragraphs}
+<p><a href="{escape(x,quote=True)}" target="_blank" rel="noopener">Xで共有</a>　<a href="{escape(line,quote=True)}" target="_blank" rel="noopener">LINEで共有</a></p></div></details>'''
+
+
+def block(source, key, contents, before):
+    start, end = f"<!-- series:{key} -->", f"<!-- /series:{key} -->"
+    output = start+"\n"+contents+"\n"+end+"\n"
+    if start in source:
+        require(source.count(start)==source.count(end)==1, key+" 生成範囲")
+        return re.sub(re.escape(start)+r".*?"+re.escape(end)+r"\n?",lambda _:output,source,flags=re.S)
+    require(source.count(before)==1, key+" 挿入位置")
+    return source.replace(before,output+before,1)
+
+
+def render(source, e, episodes):
+    structured, crumbs = graph(e,episodes)
+    marker = '<link rel="stylesheet" href="reading.css">'
+    if "<!-- series:head -->" not in source:
+        source,n = re.subn(r"<title>.*?(?="+re.escape(marker)+")","",source,flags=re.S)
+        require(n==1,e["name"]+" head のひな型")
+    source=block(source,"head",metadata(e,structured),marker)
+    before='<nav class="nav" aria-label="前後の話">' if e["episode"] else '<details class="saved" id="bookmarks"'
+    return block(source,"citation",citation_panel(e,crumbs),before)
+
+
+def verify(source, e, episodes, sitemap):
+    doc=Page(source).root
+    head=doc.find("head")
+    require(head is not None and len(head.findall("title"))==1,e["name"]+" title")
+    tags=[x.get("name") or x.get("property") for x in head.findall("meta")]
+    require(all(count==1 for key,count in Counter(tags).items() if key),e["name"]+" 重複meta")
+    require([x.get("href") for x in head.findall("link[@rel='canonical']")]==[e["url"]],e["name"]+" canonical")
+    for m in head.findall("meta"):
+        require(not (m.get("name","").lower() in ("googlebot","robots","bingbot") and
+                    re.search(r"\b(noindex|none|nosnippet)\b",m.get("content",""),re.I)),e["name"]+" indexing")
+    require(len(head.findall("script[@type='application/ld+json']"))==1,e["name"]+" JSON-LD")
+    require(sitemap.get(e["url"])==e["modified"],e["name"]+" sitemap のURL・更新日")
+    require(plain(doc.find(".//dl[@class='updated']/dd"))==date_label(e["modified"]),e["name"]+" 表示更新日")
+    if not e["episode"]:
+        lists=doc.findall(".//ol[@class='toc']")
+        require(lists and [a.get("href") for toc in lists for a in toc.iter("a")]==[x["name"] for x in episodes],
+                "公開順と目次リンクが一致しません")
+    else:
+        nav=doc.find(".//nav[@aria-label='前後の話']")
+        require(nav is not None, e["name"]+" 話間のナビゲーション")
+        linked={urljoin(e["url"],a.get("href","")) for a in nav.iter("a")}
+        pos=episodes.index(e)
+        require(linked == {BASE} | {x["url"] for x in episodes[max(0,pos-1):pos+2] if x is not e},e["name"]+" 前後の話へのリンク")
+
+
+def date_label(day):
+    d=date.fromisoformat(day)
+    return f"{d.year}年{d.month}月{d.day}日"
+
+
+def main():
+    cli=argparse.ArgumentParser(description=__doc__)
+    mode=cli.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--write",action="store_true")
+    mode.add_argument("--check",action="store_true")
+    args=cli.parse_args()
+    catalog=json.loads((ROOT/"notes/azumakagami/discovery.json").read_text())
+    names={p.name for p in BOOK.glob("*.html")}
+    require(names==set(catalog) and all(n=="index.html" or re.fullmatch(r"\d{3,}\.html",n) for n in names),"公開ページと台帳の差分: "+str(names.symmetric_difference(catalog)))
+    entries=[read_page(n,catalog[n],args.write) for n in sorted(names)]
+    episodes=sorted((e for e in entries if e["episode"]),key=lambda x:int(Path(x["name"]).stem))
+    for field in ("title","summary","image","card"):
+        values=[e[field] for e in entries]
+        require(all(values) and len(values)==len(set(values)),field+" の不足または重複")
+    sitemap={row.findtext("{*}loc"):row.findtext("{*}lastmod") for row in ET.parse(ROOT/"sitemap.xml").getroot()}
+    if args.check:
+        require({u for u in sitemap if u.startswith(BASE)} == {e["url"] for e in entries}, "目次・各話とサイトマップが不一致")
+    for e in entries:
+        path=BOOK/e["name"];source=path.read_text();desired=render(source,e,episodes)
+        if args.write and source!=desired:
+            path.write_text(desired)
+        if args.check:
+            require(source==desired,e["name"]+" の生成内容が古いので --write を実行してください")
+            verify(source,e,episodes,sitemap)
+    print(f'吾妻鏡　目次1・各話{len(episodes)}・共有画像{len(entries)}件 '+("生成済み" if args.write else "検証合格"))
+
+
+if __name__=="__main__":
+    main()

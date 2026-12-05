@@ -9,7 +9,8 @@ class DatesTests(unittest.TestCase):
   manifest=json.loads((ROOT/"page-updates.json").read_text())["pages"]
   tree=ET.parse(ROOT/"sitemap.xml");ns={"s":"http://www.sitemaps.org/schemas/sitemap/0.9"}
   for url in tree.findall("s:url",ns):
-   path=url.find("s:loc",ns).text.removeprefix("https://djnaoyaman.github.io/kuranpo/") or "index.html"
+   path=url.find("s:loc",ns).text.removeprefix("https://djnaoyaman.github.io/kuranpo/")
+   if not path or path.endswith("/"): path += "index.html"
    self.assertEqual(url.find("s:lastmod",ns).text,manifest[path]["modified"])
  def test_normalization_preserves_publication_history(self):
   old='"datePublished": "2026-09-24", "dateModified": "2026-09-25"; 2026年9月25日の記録'

@@ -17,6 +17,9 @@ def fingerprint(path):
   assets = ['azumakagami/reading.css', 'azumakagami/reading.js']
   for image in dict.fromkeys(re.findall(r'<img\b[^>]*?\bsrc="([\w.-]+\.webp)"', source)):
    assets.append("azumakagami/"+image)
+  card = re.search(r'<meta property="og:image" content="https://djnaoyaman\.github\.io/kuranpo/(azumakagami/cards/[\w.-]+\.jpg)">', source)
+  if card:
+   assets.append(card[1])
   for asset in assets:
    h.update(asset.encode());h.update((ROOT/asset).read_bytes())
   return h.hexdigest()

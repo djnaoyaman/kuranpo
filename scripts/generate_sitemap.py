@@ -11,6 +11,8 @@ sitemap.xml 自動生成スクリプト
 import os
 import re
 import json
+import subprocess
+import sys
 import xml.etree.ElementTree as ET
 
 BASE_URL = "https://djnaoyaman.github.io/kuranpo"
@@ -78,6 +80,7 @@ def main():
     ET.indent(tree, space="  ")
     out_path = os.path.join(ROOT, "sitemap.xml")
     tree.write(out_path, encoding="UTF-8", xml_declaration=True)
+    subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "azuma_discovery.py"), "--check"], check=True)
     print(f"sitemap.xml generated with {len(rel_paths)} URLs -> {out_path}")
 
 

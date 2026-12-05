@@ -1,0 +1,77 @@
+{
+  "run_id": "azuma-skip-20261206T065959+0900",
+  "observed_start_at_jst": "2026-12-06T06:59:59+09:00",
+  "decision_at_jst": "2026-12-06T07:00:53+09:00",
+  "outcome": "skipped_before_production",
+  "production_started": false,
+  "produced_episodes": 0,
+  "published_episodes": 0,
+  "reason": "有効な別業務「横浜のポケカ・レアアイテム情報」が2026-12-06T08:00:00+09:00に予定され、開始確認時点から75分以内だったため。",
+  "current_automation_excluded": "Automation_00c6cbc2e91c81919c6f2668c2e96ed9",
+  "runtime_lock": {
+    "previous_execution_id": "azuma-215-244-20261206T055957+0900",
+    "state": "completed",
+    "lock_released": true,
+    "checked_blob_sha": "ffe9ffd9323cc64af91da86545b650326a4f4759"
+  },
+  "checked_other_tasks": [
+    {
+      "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
+      "title": "横浜のポケカ・レアアイテム情報",
+      "enabled": true,
+      "next_run_at": "2026-12-06T08:00:00+09:00",
+      "last_run_status": "completed",
+      "last_run_completed_at": "2026-12-05T08:43:56.832090+09:00",
+      "within_75_minutes": true
+    },
+    {
+      "id": "6ace27c772bc819191eea167de983a62",
+      "title": "重要メールの朝チェック",
+      "enabled": true,
+      "next_run_at": "2026-12-06T08:45:55+09:00",
+      "last_run_status": "completed",
+      "last_run_completed_at": "2026-12-05T08:50:45.279253+09:00",
+      "within_75_minutes": false
+    },
+    {
+      "id": "6ace285a443481918e39c5990a9161dc",
+      "title": "MINERALion市場・競合週報",
+      "enabled": true,
+      "next_run_at": "2026-12-07T08:00:00+09:00",
+      "last_run_status": "completed",
+      "last_run_completed_at": "2026-11-30T08:02:17.533646+09:00",
+      "within_75_minutes": false
+    },
+    {
+      "id": "Automation_c4eaaf582ad88191bb88198fbe9e201c",
+      "title": "DESIGN LINEAGE 代表作の追加公開",
+      "enabled": false,
+      "next_run_at": "2026-12-06T07:30:00+09:00",
+      "last_run_status": "completed",
+      "within_75_minutes": true
+    },
+    {
+      "id": "6ace277c0114819199ef4588cf4c7754",
+      "title": "紫波町100万円空き家速報",
+      "enabled": false,
+      "next_run_at": "2026-12-06T08:00:00+09:00",
+      "last_run_status": "completed",
+      "within_75_minutes": true
+    },
+    {
+      "id": "6ae6e2086d088191903f498dfbb8a085",
+      "title": "うまなり君スーパー 開催日予想",
+      "enabled": false,
+      "next_run_at": "2026-12-06T08:00:00+09:00",
+      "last_run_status": "completed",
+      "within_75_minutes": true
+    }
+  ],
+  "limitation": "別チャットの全手動作業は検知できないため、競合なしとは記録しない。",
+  "carry_forward": {
+    "cumulative_published_episodes": 244,
+    "next_unpublished_source_id": 2499,
+    "next_unpublished_date": "寿永三年二月十六日",
+    "batch_size_next_opportunity": 30
+  }
+}

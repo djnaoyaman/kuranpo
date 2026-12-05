@@ -32,7 +32,7 @@
       },
       {
         "started_at": "2026-12-06T00:01:46+09:00",
-        "ended_at": "2026-12-06T00:28:21+09:00",
+        "ended_at": "2026-12-06T00:29:47+09:00",
         "state": "publication_and_postflight"
       }
     ],
@@ -42,11 +42,14 @@
       "seconds": 1124,
       "reason": "安全な工程境界でチェックポイントを保存し、次の起動機会で再開"
     },
-    "active_work_seconds": 4183,
+    "active_work_seconds": 4269,
     "elapsed_seconds_to_live_postflight": 5307,
     "deploy_started_at": "2026-12-06T00:26:16+09:00",
     "public_reflection_confirmed_at": "2026-12-06T00:28:21+09:00",
-    "deploy_to_public_confirmation_seconds": 125
+    "deploy_to_public_confirmation_seconds": 125,
+    "postflight_completed_at": "2026-12-06T00:29:47+09:00",
+    "elapsed_seconds_to_postflight_complete": 5393,
+    "deploy_to_postflight_complete_seconds": 211
   },
   "deployment": {
     "main_commit": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",

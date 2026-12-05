@@ -10,17 +10,28 @@
     "status": "included_separately_not_counted_as_episode"
   },
   "started_at": "2026-12-06T00:32:21+09:00",
-  "last_updated_at": "2026-12-06T01:33:36+09:00",
-  "state": "deploying",
+  "last_updated_at": "2026-12-06T01:38:45+09:00",
+  "state": "completed",
+  "lock_released": true,
   "owner": "Donuts",
   "work_branch": "automation/azumakagami-065-094-20261206T0032JST",
   "work_in_progress_path": "notes/azumakagami/draft-065-094.md",
   "base_main_sha": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
+  "published_main_sha": "586ab3865efcb459ca812c6c994508d6554c8983",
+  "postflight_record_sha": "8ea75dd4789f34ec2dcb13bf2521d31631bcf723",
   "intervals": [
     {"started_at": "2026-12-06T00:32:21+09:00", "state": "working"},
     {"checked_at": "2026-12-06T01:27:06+09:00", "state": "preflight_complete"},
-    {"started_at": "2026-12-06T01:33:36+09:00", "state": "deploying"}
+    {"started_at": "2026-12-06T01:33:36+09:00", "state": "deploying"},
+    {"live_confirmed_at": "2026-12-06T01:37:07+09:00", "state": "published"},
+    {"ended_at": "2026-12-06T01:38:45+09:00", "state": "completed"}
   ],
+  "timing": {
+    "production_proofreading_illustration_preflight_seconds": 3285,
+    "deployment_to_live_reflection_seconds": 211,
+    "total_to_postflight_check_seconds": 3886,
+    "interruptions": []
+  },
   "progress": {
     "natural_episode_units_confirmed": 30,
     "official_transcription_rows_saved": 220,
@@ -29,11 +40,16 @@
     "proofreading_passes_completed_per_episode": 5,
     "revision_passes_completed_per_episode": 5,
     "episode_json_finalized": 30,
-    "published_episodes_this_batch": 0,
+    "published_episodes_this_batch": 30,
     "ruby_existing_episodes_repaired": 30,
     "ruby_new_episodes_verified": 30
   },
-  "next_step": "mainを条件付き更新し、GitHub Pages完了後に実URLを検査する。",
+  "public_urls": {
+    "index": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+    "first": "https://djnaoyaman.github.io/kuranpo/azumakagami/065.html",
+    "latest": "https://djnaoyaman.github.io/kuranpo/azumakagami/094.html"
+  },
+  "next_step": "治承五年閏二月十日・公式翻刻ID1450から第95話以後の次の30話を、次の競合のない制作機会に開始する。",
   "conflict_check": {
     "checked_at": "2026-12-06T01:29:47+09:00",
     "active_other_tasks": [

@@ -26,6 +26,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python3 -m unittest discover -s tests -p "test_sitemap.py"
+      - run: python3 -m unittest discover -s tests -p "test_essay_voice.py"
       - run: python3 scripts/render_essays.py --check
       - run: python3 scripts/update_page_dates.py --check
       - run: python3 -m unittest discover -s tests -p "test_dates.py"

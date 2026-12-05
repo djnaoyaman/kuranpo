@@ -11,6 +11,7 @@ import tomllib
 from xml.etree import ElementTree as ET
 
 from generate_editorial_ogp import card_svg, essay_card, export_png
+from check_essay_voice import check_reviews
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = 'https://djnaoyaman.github.io/kuranpo/'
@@ -102,12 +103,17 @@ def main():
     manifest = json.loads((ROOT/'page-updates.json').read_text())['pages']
     entries = []
     slugs = set()
+    manuscripts = []
     originals = sorted((ROOT/'notes/essays').glob('*.toml'), key=lambda p: int(p.name.split('-')[0]), reverse=True)
     for path in originals:
         slug, data = read_essay(path)
         if slug in slugs:
             raise ValueError(f'Duplicate article address: {slug}')
         slugs.add(slug)
+        manuscripts.append((path, slug, data))
+    # Check every manuscript before generating even the first article or card.
+    check_reviews(ROOT, manuscripts)
+    for path, slug, data in manuscripts:
         route = f'{slug}.html'
         modified = date.fromisoformat(manifest[route]['modified']) if route in manifest else data['published']
         version = data.get('card_version', data['published'].strftime('%Y%m%d'))

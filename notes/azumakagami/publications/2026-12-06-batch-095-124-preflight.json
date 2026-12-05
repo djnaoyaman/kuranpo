@@ -1,0 +1,45 @@
+{
+  "batch_id": "azumakagami-095-124",
+  "execution_id": "azuma-095-124-20261206T015750+0900",
+  "started_at": "2026-12-06T01:57:50+09:00",
+  "preflight_recorded_at": "2026-12-06T02:35:41+09:00",
+  "episodes": {"from": 95, "to": 124, "count": 30},
+  "source": {
+    "edition": "国文学研究資料館蔵・寛永三年刊『東鑑』",
+    "official_transcription_ids": {"from": 1450, "to": 1658, "row_count": 209},
+    "first_date": "治承五年閏二月十日",
+    "last_date": "治承五年五月二十四日",
+    "next_unpublished": {"date": "治承五年五月二十八日", "official_transcription_id": 1659},
+    "official_scan_frames": {"from": 67, "to": 76, "visual_check": "pass"}
+  },
+  "editorial": {
+    "proofreading_passes_per_episode": 5,
+    "revision_passes_per_episode": 5,
+    "fifth_proofreading_after_fifth_revision": true,
+    "natural_date_units": 30,
+    "ruby_html_verified": 30,
+    "fixed_paragraph_ids": true
+  },
+  "illustrations": {
+    "unique_webp": 30,
+    "share_jpeg_1200x630": 30,
+    "contact_sheet_visual_review": "pass",
+    "reuse_detected": false
+  },
+  "checks": {
+    "azuma_publish_batch_validation": "pass",
+    "azuma_discovery_check": "pass: index 1, episodes 124, share images 125",
+    "page_dates": "pass: 32 paths",
+    "sitemap": "pass: 205 URLs",
+    "python_compile": "pass",
+    "focused_generation_tests": "pass: generation 4, sitemap 3, editorial 16",
+    "responsive_browser": "pass: 30 pages x 4 widths, bookmark persistence, 94-95-96 navigation"
+  },
+  "conflict_check": {
+    "checked_at": "2026-12-06T02:25:07+09:00",
+    "known_other_automation_within_75_minutes": false,
+    "manual_work_in_other_chats_visible": false
+  },
+  "state": "preflight_complete",
+  "published": false
+}

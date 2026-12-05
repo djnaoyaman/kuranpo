@@ -32,6 +32,12 @@ def read_essay(path):
     for key in ('title', 'summary', 'description', 'prose', 'walk', 'sources'):
         if not data[key].strip():
             raise ValueError(f'{path.name}: missing {key}')
+    if 'heading_parts' in data:
+        parts = data['heading_parts']
+        if (not isinstance(parts, list) or not parts or
+                any(not isinstance(part, str) or not part for part in parts) or
+                ''.join(parts) != data['title']):
+            raise ValueError(f'{path.name}: heading_parts must reproduce title exactly')
     for key, selector in [('prose', 'p//strong'), ('walk', 'p//a[@href]'), ('sources', 'li//a[@href]')]:
         if ET.fromstring('<section>'+data[key]+'</section>').find(selector) is None:
             raise ValueError(f'{path.name}: missing {selector} in {key}')
@@ -45,7 +51,9 @@ def article(page, slug, data, modified, version):
               'dateModified': modified.isoformat(), 'inLanguage': 'ja',
               'mainEntityOfPage': f'{BASE}{slug}.html', 'image': f'{BASE}ogp/{slug}.png?v={version}',
               'author': AUTHOR}
-    values = {'TITLE': escape(title), 'DESCRIPTION': escape(desc), 'SLUG': slug,
+    heading = ''.join('<span class="essay-title-part">'+escape(part)+'</span>'
+                      for part in data['heading_parts']) if 'heading_parts' in data else escape(title)
+    values = {'TITLE': escape(title), 'HEADING': heading, 'DESCRIPTION': escape(desc), 'SLUG': slug,
               'CARD_VERSION': version, 'PUBLISHED': published.isoformat(),
               'PUBLICATION_LABEL': jp_date(published), 'MODIFIED_LABEL': jp_date(modified),
               'SCHEMA': json.dumps(schema, ensure_ascii=False, indent=2).replace('<', r'\u003c')}

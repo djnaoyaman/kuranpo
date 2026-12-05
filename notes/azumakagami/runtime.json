@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "execution_id": "azuma-035-064-20261205T225954+0900",
+  "batch_id": "azumakagami-035-064",
+  "target_episodes": {
+    "from": 35,
+    "to": 64
+  },
+  "source_start": {
+    "date": "治承四年十月十三日",
+    "official_transcription_id": 946
+  },
+  "started_at": "2026-12-05T22:59:54+09:00",
+  "last_updated_at": "2026-12-05T23:00:18+09:00",
+  "state": "in_progress",
+  "owner": "Donuts",
+  "work_branch": "automation/azumakagami-035-064-20261205T2300JST",
+  "work_in_progress_path": "notes/azumakagami/batches/035-064/",
+  "base_main_sha": "cad1978bb83ccc5176ae2c2ee71f6440f7e308f2",
+  "intervals": [
+    {
+      "started_at": "2026-12-05T22:59:54+09:00",
+      "ended_at": null,
+      "state": "working"
+    }
+  ],
+  "conflict_check": {
+    "checked_at": "2026-12-05T22:59:54+09:00",
+    "active_other_tasks": [
+      {
+        "id": "6ace27c772bc819191eea167de983a62",
+        "title": "重要メールの朝チェック",
+        "next_run_at": "2026-12-06T08:45:55+09:00",
+        "last_run_status": "completed"
+      },
+      {
+        "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
+        "title": "横浜のポケカ・レアアイテム情報",
+        "next_run_at": "2026-12-06T08:00:00+09:00",
+        "last_run_status": "completed"
+      },
+      {
+        "id": "6ace285a443481918e39c5990a9161dc",
+        "title": "MINERALion市場・競合週報",
+        "next_run_at": "2026-12-07T08:00:00+09:00",
+        "last_run_status": "completed"
+      }
+    ],
+    "result": "no_known_automation_conflict_within_75_minutes",
+    "limitation": "別チャットの手動作業は検知対象外"
+  }
+}

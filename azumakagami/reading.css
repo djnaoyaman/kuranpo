@@ -18,6 +18,7 @@ main :is(h1,h2,h3,p,figure){margin:0}.badge{font-size:.82rem;font-weight:bold;le
 h2{font-size:1.6rem;line-height:1.45;font-weight:550;margin:0 0 .8em}.indexcol{border-top:1px solid var(--line);padding-top:32px}
 .toc,.saved ul{list-style:none;margin:0;padding:0}.toc li+li{border-top:1px solid var(--line)}.toc a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.2em .9em;padding:1rem 0;color:inherit;text-decoration:none}.toc a:hover strong{text-decoration:underline}.toc a::after{content:"→";grid-column:2;grid-row:1/3;color:var(--accent)}
 .toc-date{font-size:.78rem;color:var(--muted)}.toc strong{font-size:1.23rem;font-weight:550;grid-column:1}
+.toc .volume-break{padding:2rem 0 1.25rem;border-top:1px solid var(--line)}.toc .volume-break div{display:grid;gap:.45rem}.toc .volume-break img{display:block;width:100%;height:auto;margin-bottom:.75rem}.toc .volume-break strong{font-size:1.45rem}
 .saved,details.note{margin:1.5rem 0;border-block:1px solid var(--line);padding:14px 0}.saved summary,details.note>summary{color:var(--blue);font-size:.92rem;font-weight:600;min-height:30px}
 .saved p,.saved li,.note-body{font-size:.86rem;color:var(--muted)}.saved li{display:flex;gap:1rem;align-items:center;padding:.65rem 0;border-bottom:1px dotted var(--line)}.saved li a{flex:1}.saved li span,.saved li strong{display:block}.saved button,.mark{color:var(--accent);border:1px solid var(--line);background:transparent;border-radius:3px;padding:.4rem .6rem}.resume{display:inline-block;margin:10px 0;color:var(--accent)}
 [hidden]{display:none!important}.headline{margin:28px 0 35px;border-bottom:1px solid var(--line);padding-bottom:26px}.headline h1{font-size:clamp(29px,5vw,52px);line-height:1.5;font-weight:550;margin:.45rem 0;letter-spacing:.04em}
@@ -40,6 +41,7 @@ html[data-theme]{scroll-padding-top:72px}
 .episode-print img{display:block;width:100%;height:auto}
 .episode-print figcaption{font-size:.79rem;line-height:1.6;color:var(--muted);margin-top:.5em}
 .episode-print figcaption span{font-size:.72rem}
+.volume-print{max-width:610px;margin:1.5em auto 2em}.volume-print img{display:block;width:100%;height:auto}.volume-print figcaption{font-size:.79rem;line-height:1.6;color:var(--muted);margin-top:.5em}
 
 /* Match the homepage colophon, which follows its closing introduction. */
 body[data-page="azumakagami"] .colophon{margin-top:0}

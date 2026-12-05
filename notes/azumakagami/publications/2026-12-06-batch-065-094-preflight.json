@@ -1,0 +1,60 @@
+{
+  "batch_id": "azumakagami-065-094",
+  "execution_id": "azuma-065-094-20261206T003221+0900",
+  "status": "preflight_passed_not_deployed",
+  "first_work_started_at": "2026-12-06T00:32:21+09:00",
+  "preflight_completed_at": "2026-12-06T01:27:06+09:00",
+  "target_episode_range": [65, 94],
+  "source": {
+    "edition": "国文学研究資料館蔵 寛永三年刊『東鑑』巻一・巻二",
+    "official_transcription_ids": [1230, 1449],
+    "volume_two_frontmatter_ids": [1332, 1333],
+    "rows": 220,
+    "official_zip_sha256": "4c08e7193a68682ad7df2f2877fd5bcff43aa815992043f6871a334ad178201b"
+  },
+  "manuscripts": {
+    "episodes": 30,
+    "proofreading_passes_per_episode": 5,
+    "revision_passes_per_episode": 5,
+    "final_proofread_after_fifth_revision": true,
+    "dedicated_webp_illustrations": 30,
+    "share_jpegs_1200x630": 30,
+    "unique_illustration_files": 30
+  },
+  "ruby": {
+    "existing_episodes_repaired": [35, 64],
+    "existing_paragraph_ids_preserved": true,
+    "new_episodes_verified": [65, 94],
+    "new_episode_pages_with_ruby_and_rt": 30,
+    "audit": "notes/azumakagami/ruby-audit-035-094.json"
+  },
+  "checks": {
+    "azuma_publish_batch_validation": "pass",
+    "azuma_discovery_write_and_check": "pass: index 1, episode pages 94, share images 95",
+    "page_dates": "pass",
+    "sitemap": "175 URLs generated and checked",
+    "generation_unittests": "4 pass",
+    "changelog_unittests": "3 pass",
+    "responsive_widths_px": [320, 402, 430, 1440],
+    "responsive_page_checks": 120,
+    "horizontal_overflow": "none",
+    "image_loading": "30 of 30 pass at all four widths",
+    "bookmark_buttons_equal_passages": "pass",
+    "bookmark_save_reload_episode_078_p_00": "pass",
+    "navigation_077_078_079": "pass",
+    "index_story_links": "94 pass",
+    "new_serial_label": "30 of 30 pass"
+  },
+  "conflict_check": {
+    "checked_at": "2026-12-06T01:27:06+09:00",
+    "known_automation_conflict_within_75_minutes": false,
+    "manual_work_in_other_chats_visible": false
+  },
+  "deployment": {
+    "started_at": null,
+    "commit": null,
+    "live_confirmed_at": null,
+    "postdeploy_completed_at": null
+  },
+  "published_episode_count": 0
+}

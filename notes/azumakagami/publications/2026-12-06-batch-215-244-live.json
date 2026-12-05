@@ -1,0 +1,55 @@
+{
+  "batch_id": "azuma-215-244-20261206T055957+0900",
+  "status": "published_and_verified",
+  "episodes": [215, 244],
+  "published_count": 30,
+  "cumulative_published_count": 244,
+  "source_ids": [2268, 2498],
+  "source_date_range": "寿永元年十二月一日〜寿永三年二月十五日",
+  "volume_front_ids": [2292, 2293],
+  "next_unpublished": {
+    "date": "寿永三年二月十六日",
+    "source_id": 2499
+  },
+  "timings_jst": {
+    "production_started_at": "2026-12-06T05:59:57+09:00",
+    "preflight_completed_at": "2026-12-06T06:39:01+09:00",
+    "deployment_first_attempted_at": "2026-12-06T06:39:39+09:00",
+    "public_reflection_confirmed_at": "2026-12-06T06:45:34+09:00",
+    "post_deploy_checks_completed_at": "2026-12-06T06:46:39+09:00"
+  },
+  "durations": {
+    "production_proofreading_art_and_preflight": "PT39M4S",
+    "deployment_to_public_reflection": "PT5M55S",
+    "production_start_to_post_deploy_completion": "PT46M42S",
+    "interruption_time": "PT0S"
+  },
+  "deployment": {
+    "repository": "djnaoyaman/kuranpo",
+    "branch": "main",
+    "commit": "8def0b5f295780a4283441c8cbcb86c0e1b370a4",
+    "index_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+    "first_episode_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/215.html",
+    "last_episode_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/244.html"
+  },
+  "verification": {
+    "official_transcription_rows": 231,
+    "proofreads_per_episode": 5,
+    "revisions_per_episode": 5,
+    "final_proof_after_final_revision": true,
+    "ruby_rt": "30/30 episodes passed before deployment; episodes 215, 221 and 244 confirmed live",
+    "unique_episode_illustrations": 30,
+    "unique_volume_front_illustrations": 1,
+    "share_cards": 30,
+    "responsive_browser_checks": 120,
+    "viewports": [320, 402, 430, 1440],
+    "bookmark_persistence": "passed before deployment",
+    "previous_next_navigation": "214↔215 and 215↔216 confirmed",
+    "volume_front": "episode 221 p-00 and vol-03.webp confirmed live",
+    "fragment_links": "p-00 and p-01 confirmed live",
+    "images": "episode 215, 221 and 244 images loaded with non-zero natural width",
+    "discovery_check": "passed",
+    "sitemap_urls": 325
+  },
+  "known_unrelated_test_failure": "tests.test_dates reports the pre-existing basics.html visible-date mismatch; the Azuma Kagami focused browser test and discovery checks passed."
+}

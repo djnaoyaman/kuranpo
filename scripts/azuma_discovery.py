@@ -64,6 +64,42 @@ def canonical(name):
     return BASE if name == "index.html" else BASE + name
 
 
+def reader_contract(root, name, protected):
+    """Keep the static fallback and the hooks used by the shared reading UI."""
+    def matching(tag, class_name):
+        return [node for node in root.iter(tag) if class_name in node.get("class", "").split()]
+
+    menus = matching("nav", "series-tools")
+    require(len(menus) == 1, name + " 読書メニューの取り付け位置")
+    destinations = {urljoin(canonical(name), link.get("href", "")) for link in menus[0].iter("a")}
+    require(destinations == {BASE, BASE + "#bookmarks"}, name + " 目次・しおりへの通常リンク")
+    statuses = [node for node in root.iter() if "data-status" in node.attrib]
+    require(len(statuses) == 1 and statuses[0].get("role") == "status", name + " 読書操作の通知領域")
+    if name == "index.html":
+        covers = matching("div", "series-cover")
+        require(len(covers) == 1 and covers[0].find("div") is not None, name + " 続きを読むカードの取り付け位置")
+        require(len([node for node in root.iter() if "data-resume" in node.attrib]) == 1, name + " 続きを読むリンクの互換位置")
+        saved = root.find(".//details[@id='bookmarks']")
+        require(saved is not None and saved.find("summary") is not None, name + " しおり一覧")
+        for attribute in ("data-marks", "data-empty"):
+            require(len([node for node in saved.iter() if attribute in node.attrib]) == 1, name + " " + attribute)
+        return
+
+    article = root.find(".//article")
+    require(article is not None and article.get("data-episode") == name, name + " 話の識別子")
+    headlines = [node for node in article if "headline" in node.get("class", "").split()]
+    require(len(headlines) == 1 and headlines[0].find("h1") is not None, name + " 読書カードの取り付け位置")
+    passages = [node for node in article.iter() if "data-passage" in node.attrib]
+    require(all(len([node for node in passage.iter() if "words" in node.get("class", "").split()]) == 1 for passage in passages), name + " しおり対象の本文")
+    require(name in protected, name + " を reading-anchors.json に登録してください")
+    expected = protected[name]
+    require(isinstance(expected, list) and expected and all(isinstance(item, str) and re.fullmatch(r"p-\d+", item) for item in expected)
+            and len(expected) == len(set(expected)), name + " 段落IDの保全台帳")
+    actual = {node.get("id") for node in passages}
+    require(set(expected) <= actual, name + " 公開済みの段落IDを維持してください: " + ", ".join(sorted(set(expected) - actual)))
+    require(actual <= set(expected), name + " 新しい段落IDを reading-anchors.json に追記してください")
+
+
 def card_geometry(data):
     """JPEG SOF with a real end marker. The checker has no imaging dependency."""
     if not data.startswith(b"\xff\xd8") or not data.endswith(b"\xff\xd9"):
@@ -94,9 +130,10 @@ def share_card(name, source, focus_y, write):
     return BASE + file.relative_to(BOOK).as_posix()
 
 
-def read_page(name, data, write):
+def read_page(name, data, write, protected):
     file = BOOK / name
     root = Page(file.read_text()).root
+    reader_contract(root, name, protected)
     require(len(root.findall(".//h1")) == 1, name + " 見出しh1")
     require(date.fromisoformat(data["published"]) <= date.fromisoformat(data["modified"]), name + " 公開日・更新日")
     entry = dict(data, name=name, url=canonical(name), episode=name != "index.html")
@@ -243,11 +280,14 @@ def block(source, key, contents, before):
     return source.replace(before,output+before,1)
 
 
-def render(source, e, episodes, frame, style_version):
+def render(source, e, episodes, frame, style_version, script_version):
     structured, crumbs = graph(e,episodes)
     marker = f'<link rel="stylesheet" href="reading.css?v={style_version}">'
     source, count = re.subn(r'<link rel="stylesheet" href="reading\.css(?:\?v=[0-9a-f]+)?">', marker, source)
     require(count == 1, e["name"]+" 読書用スタイルシート")
+    script = f'<script defer src="reading.js?v={script_version}"></script>'
+    source, count = re.subn(r'<script defer src="reading\.js(?:\?v=[0-9a-f]+)?"></script>', script, source)
+    require(count == 1, e["name"]+" 読書用スクリプト")
     if "<!-- series:head -->" not in source:
         source,n = re.subn(r"<title>.*?(?="+re.escape(marker)+")","",source,flags=re.S)
         require(n==1,e["name"]+" head のひな型")
@@ -301,9 +341,11 @@ def main():
     mode.add_argument("--check",action="store_true")
     args=cli.parse_args()
     catalog=json.loads((ROOT/"notes/azumakagami/discovery.json").read_text())
+    protected=json.loads((ROOT/"notes/azumakagami/reading-anchors.json").read_text())
     names={p.name for p in BOOK.glob("*.html")}
     require(names==set(catalog) and all(n=="index.html" or re.fullmatch(r"\d{3,}\.html",n) for n in names),"公開ページと台帳の差分: "+str(names.symmetric_difference(catalog)))
-    entries=[read_page(n,catalog[n],args.write) for n in sorted(names)]
+    require(set(protected) == names - {"index.html"}, "公開ページと段落IDの保全台帳が不一致")
+    entries=[read_page(n,catalog[n],args.write,protected) for n in sorted(names)]
     episodes=sorted((e for e in entries if e["episode"]),key=lambda x:int(Path(x["name"]).stem))
     for field in ("title","summary","image","card"):
         values=[e[field] for e in entries]
@@ -313,8 +355,9 @@ def main():
         require({u for u in sitemap if u.startswith(BASE)} == {e["url"] for e in entries}, "目次・各話とサイトマップが不一致")
     frame=load_frame((ROOT/"index.html").read_text())
     style_version=hashlib.sha256((BOOK/"reading.css").read_bytes()).hexdigest()[:12]
+    script_version=hashlib.sha256((BOOK/"reading.js").read_bytes()).hexdigest()[:12]
     for e in entries:
-        path=BOOK/e["name"];source=path.read_text();desired=render(source,e,episodes,frame,style_version)
+        path=BOOK/e["name"];source=path.read_text();desired=render(source,e,episodes,frame,style_version,script_version)
         if args.write and source!=desired:
             path.write_text(desired)
         if args.check:

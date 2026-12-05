@@ -22,11 +22,10 @@ h2{font-size:1.6rem;line-height:1.45;font-weight:550;margin:0 0 .8em}.indexcol{b
 .saved p,.saved li,.note-body{font-size:.86rem;color:var(--muted)}.saved li{display:flex;gap:1rem;align-items:center;padding:.65rem 0;border-bottom:1px dotted var(--line)}.saved li a{flex:1}.saved li span,.saved li strong{display:block}.saved button,.mark{color:var(--accent);border:1px solid var(--line);background:transparent;border-radius:3px;padding:.4rem .6rem}.resume{display:inline-block;margin:10px 0;color:var(--accent)}
 [hidden]{display:none!important}.headline{margin:28px 0 35px;border-bottom:1px solid var(--line);padding-bottom:26px}.headline h1{font-size:clamp(29px,5vw,52px);line-height:1.5;font-weight:550;margin:.45rem 0;letter-spacing:.04em}
 .passage{position:relative;margin:0 0 1.1em;scroll-margin-top:2rem}.words{font-size:clamp(17px,2.1vw,20px);line-height:2;text-align:start;line-break:strict;overflow-wrap:anywhere}.words rt{font-size:.55em}
-.mark{font-size:.72rem;min-height:30px;line-height:1.25;display:block;margin:.16rem 0 0 auto}.mark[aria-pressed="true"]{background:var(--accent);color:white}.note .passage{margin:.9em 0}.note .words{font-size:1rem}
+.mark{font-size:.875rem;min-height:44px;line-height:1.5;display:inline-flex;align-items:center;justify-content:center;gap:.45em;max-width:100%;margin:.35rem 0 0 auto}.mark[aria-pressed="true"]{background:var(--accent);color:white}.note .passage{margin:.9em 0}.note .words{font-size:1rem}
 .note-body{margin-top:.8rem}.note-body p+p{margin-top:.7rem}.original{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.95;color:var(--ink);margin:.7rem 0}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:1rem;margin-top:2rem}
 .sr{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.skip{position:absolute;left:1em;top:-100px}.skip:focus{top:4px;background:var(--paper);z-index:2}
-@media(min-width:890px){.article .mark{position:absolute;left:calc(100% + 12px);top:6px;white-space:nowrap;opacity:0}.article .passage:hover .mark,.article .passage:focus-within .mark,.article .mark[aria-pressed=true]{opacity:1}}
 @media(max-width:650px){.wrap{width:calc(100% - 36px)}.series-cover{display:flex;flex-direction:column;align-items:stretch;gap:16px;padding:12px 0 22px}.series-cover p{font-size:.96rem;margin-top:.5rem}.readcol{padding-top:14px}.headline{margin-top:18px;margin-bottom:24px}.indexcol{padding-top:22px}.toc strong{font-size:1.1rem}.words{line-height:1.95}}
 
 html[data-theme]{scroll-padding-top:72px}
@@ -34,7 +33,7 @@ html[data-theme]{scroll-padding-top:72px}
 .skip:focus{z-index:300}
 #main .series-cover h1{font-weight:500;letter-spacing:.08em}
 #main .headline h1{font-weight:550;letter-spacing:.04em}
-#main h2{font-weight:550}#main .mark{min-height:30px}
+#main h2{font-weight:550}#main .mark{min-height:44px}
 @media(max-width:900px){html[data-theme]{scroll-padding-top:60px}}
 
 .episode-print{max-width:610px;margin:1.5em auto 2em}
@@ -45,3 +44,465 @@ html[data-theme]{scroll-padding-top:72px}
 /* Match the homepage colophon, which follows its closing introduction. */
 body[data-page="azumakagami"] .colophon{margin-top:0}
 body[data-page="azumakagami"] .colophon .co-in{padding-top:8px}
+
+/* Reading controls share the paper and ink of the selected site theme. */
+body[data-page="azumakagami"]{
+  --reader-ui:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+  --reader-title-font:"Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --reader-surface:#f9f6ee;
+  --reader-control-ink:#202e36;
+  --reader-control-muted:#515d60;
+  --reader-border:#d2ccbd;
+  --reader-active:#83462d;
+  --reader-highlight:#fff0b8;
+  --reader-bar-height:0px;
+  --reader-bar-offset:0px;
+}
+html[data-theme="monochrome"] body[data-page="azumakagami"]{
+  --reader-surface:#fff;
+  --reader-control-ink:#111;
+  --reader-control-muted:#555;
+  --reader-border:#c4c4c4;
+  --reader-active:#111;
+  --reader-highlight:#fff3bf;
+}
+body[data-page="azumakagami"].reader-ready{
+  padding-bottom:calc(var(--reader-bar-height) + var(--reader-bar-offset) + 24px);
+}
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast),
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast) *{
+  box-sizing:border-box;
+}
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast){
+  color:var(--reader-control-ink);
+  font-family:var(--reader-ui);
+  font-size:.875rem;
+  line-height:1.7;
+  letter-spacing:normal;
+  overflow-wrap:anywhere;
+}
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast) :is(a,button){
+  touch-action:manipulation;
+}
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast) button{
+  appearance:none;
+  min-width:44px;
+  min-height:44px;
+  padding:.55em .85em;
+  border:1px solid var(--reader-border);
+  border-radius:2px;
+  background:var(--reader-surface);
+  color:var(--reader-control-ink);
+  font:inherit;
+  line-height:1.5;
+  white-space:normal;
+  cursor:pointer;
+}
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast) a{
+  color:var(--reader-control-ink);
+  text-underline-offset:.22em;
+}
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast) :focus-visible,
+body[data-page="azumakagami"] #main .mark:focus-visible{
+  outline:3px solid var(--reader-active);
+  outline-offset:3px;
+}
+body[data-page="azumakagami"] :is(.reader-resume,.reader-help,.reader-bar,.reader-dialog,.reader-toast) button:disabled{
+  color:var(--reader-control-muted);
+  cursor:default;
+}
+
+/* Keep every paragraph control visible, without placing text in the side gutter. */
+body[data-page="azumakagami"] #main .mark{
+  position:relative;
+  inset:auto;
+  display:flex;
+  width:fit-content;
+  min-width:44px;
+  min-height:44px;
+  max-width:100%;
+  padding:.5em .7em;
+  border-color:var(--reader-border);
+  color:var(--reader-control-muted);
+  font-family:var(--reader-ui);
+  font-size:.875rem;
+  line-height:1.5;
+  white-space:normal;
+  opacity:1;
+  touch-action:manipulation;
+}
+body[data-page="azumakagami"] #main .mark[aria-pressed="true"]{
+  border-color:var(--reader-active);
+  background:var(--reader-active);
+  color:var(--reader-surface);
+}
+.mark-icon{
+  width:1.05em;
+  height:1.3em;
+  flex:0 0 auto;
+  fill:none;
+  stroke:currentColor;
+  stroke-width:1.6;
+}
+.mark[aria-pressed="true"] .mark-icon{fill:currentColor}
+.mark-label{min-width:0;overflow-wrap:anywhere}
+body[data-page="azumakagami"] .passage{
+  transition:background-color .2s ease,box-shadow .2s ease;
+}
+body[data-page="azumakagami"] .passage.reader-target{
+  background:var(--reader-highlight);
+  box-shadow:0 0 0 .4rem var(--reader-highlight);
+}
+
+/* Resume is a choice, placed before the reader starts the article. */
+body[data-page="azumakagami"] .reader-resume{
+  max-width:680px;
+  margin:1.2rem auto 1.5rem;
+  padding:1.1rem 1.2rem;
+  border:1px solid var(--reader-border);
+  border-inline-start:3px solid var(--reader-active);
+  background:var(--reader-surface);
+}
+body[data-page="azumakagami"] .reader-kicker{
+  margin:0 0 .35rem;
+  color:var(--reader-control-muted);
+  font-size:.8125rem;
+  font-weight:500;
+}
+body[data-page="azumakagami"] .reader-title{
+  margin:0;
+  color:var(--reader-control-ink);
+  font-family:var(--reader-title-font);
+  font-size:1.125rem;
+  font-weight:600;
+  line-height:1.6;
+  letter-spacing:normal;
+}
+body[data-page="azumakagami"] .reader-sample{
+  margin:.45rem 0 0;
+  color:var(--reader-control-muted);
+  font-size:.875rem;
+  line-height:1.8;
+}
+body[data-page="azumakagami"] .reader-actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.5rem .75rem;
+  margin-top:.85rem;
+}
+body[data-page="azumakagami"] .reader-actions :is(a,button){
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-width:44px;
+  min-height:44px;
+  max-width:100%;
+  padding:.6em .95em;
+  border:1px solid var(--reader-border);
+  border-radius:2px;
+  line-height:1.5;
+  text-align:center;
+  text-decoration:none;
+}
+body[data-page="azumakagami"] .reader-actions .reader-primary{
+  background:var(--reader-active);
+  border-color:var(--reader-active);
+  color:var(--reader-surface);
+  font-weight:600;
+}
+body[data-page="azumakagami"] .reader-actions .reader-secondary{
+  border-color:transparent;
+  text-decoration:underline;
+}
+body[data-page="azumakagami"] .reader-help{
+  display:flex;
+  align-items:flex-start;
+  gap:.75rem;
+  max-width:680px;
+  margin:1rem auto 1.5rem;
+  padding:.75rem 0;
+  border-block:1px solid var(--reader-border);
+  color:var(--reader-control-muted);
+}
+body[data-page="azumakagami"] .reader-help p{flex:1;min-width:0;margin:0}
+body[data-page="azumakagami"] .reader-help button{flex:0 0 auto;border-color:transparent}
+
+/* Reserve the measured bar height below the page, including the safe area. */
+body[data-page="azumakagami"] .reader-bar{
+  position:fixed;
+  inset:auto 0 var(--reader-bar-offset);
+  z-index:90;
+  padding:6px max(18px,env(safe-area-inset-right)) max(6px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));
+  border-top:1px solid var(--reader-border);
+  background:var(--reader-surface);
+  max-height:48vh;
+  max-height:48dvh;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+}
+body[data-page="azumakagami"] .reader-bar-actions{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:8px;
+  max-width:680px;
+  margin-inline:auto;
+}
+body[data-page="azumakagami"] .reader-bar-actions :is(a,button){
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:.4em;
+  min-width:0;
+  min-height:44px;
+  padding:.6em .4em;
+  border:0;
+  background:transparent;
+  color:var(--reader-control-ink);
+  font-weight:500;
+  line-height:1.5;
+  text-align:center;
+  text-decoration:none;
+}
+body[data-page="azumakagami"] .reader-bar-actions>:last-child{border-inline-start:1px solid var(--reader-border)}
+body[data-page="azumakagami"] .reader-return{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.5rem;
+  max-width:680px;
+  margin:0 auto .35rem;
+  padding:.5rem 0 .75rem;
+  border-bottom:1px solid var(--reader-border);
+}
+body[data-page="azumakagami"] .reader-return>span{
+  flex-basis:100%;
+  min-width:0;
+  color:var(--reader-control-muted);
+  font-size:.8125rem;
+}
+body[data-page="azumakagami"] .reader-return :is(a,button){
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  flex:1 1 8em;
+  min-width:44px;
+  min-height:44px;
+  padding:.55em .6em;
+  line-height:1.5;
+  text-align:center;
+}
+body[data-page="azumakagami"] .reader-return .reader-return-link{
+  border:1px solid var(--reader-active);
+  border-radius:2px;
+  background:var(--reader-active);
+  color:var(--reader-surface);
+  font-weight:600;
+  text-decoration:none;
+}
+body[data-page="azumakagami"] .reader-return .reader-adopt{background:transparent}
+body[data-page="azumakagami"] .drawer[aria-hidden="false"]~:is(.reader-bar,.reader-toast){visibility:hidden}
+
+/* A modal sheet on phones; the list itself scrolls so Undo stays reachable. */
+body[data-page="azumakagami"] .reader-dialog{
+  position:fixed;
+  inset:auto 0 0;
+  width:100%;
+  max-width:100%;
+  max-height:88vh;
+  max-height:calc(100dvh - max(24px,env(safe-area-inset-top)));
+  margin:0 auto;
+  padding:1.1rem max(18px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));
+  border:1px solid var(--reader-border);
+  border-bottom:0;
+  border-radius:8px 8px 0 0;
+  background:var(--reader-surface);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+}
+body[data-page="azumakagami"] .reader-dialog[open]{display:flex;flex-direction:column}
+body[data-page="azumakagami"] .reader-dialog::backdrop{background:rgba(25,31,35,.32)}
+body[data-page="azumakagami"] .reader-dialog-head{
+  display:flex;
+  flex:0 0 auto;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:.7rem;
+  padding-bottom:.7rem;
+  border-bottom:1px solid var(--reader-border);
+}
+body[data-page="azumakagami"] .reader-dialog-head h2{
+  align-self:center;
+  min-width:0;
+  margin:0;
+  font-family:var(--reader-title-font);
+  font-size:1.25rem;
+  font-weight:600;
+  line-height:1.5;
+  letter-spacing:normal;
+}
+body[data-page="azumakagami"] .reader-dialog-head button{flex:0 0 auto;border-color:transparent}
+body[data-page="azumakagami"] .reader-storage-note{
+  flex:0 0 auto;
+  margin:.85rem 0 1rem;
+  color:var(--reader-control-muted);
+  font-size:.8125rem;
+  line-height:1.8;
+}
+body[data-page="azumakagami"] .reader-marks{
+  flex:1 1 auto;
+  min-height:0;
+  padding:4px;
+  margin:0 -4px;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scrollbar-gutter:stable;
+}
+body[data-page="azumakagami"] .reader-mark-group{margin:0 0 1.3rem}
+body[data-page="azumakagami"] .reader-mark-group h3{
+  margin:0 0 .35rem;
+  padding:.15rem 0 .6rem;
+  border-bottom:1px solid var(--reader-border);
+  font-family:var(--reader-title-font);
+  font-size:1rem;
+  font-weight:600;
+  line-height:1.65;
+  letter-spacing:normal;
+}
+body[data-page="azumakagami"] .reader-mark-group ul{list-style:none;margin:0;padding:0}
+body[data-page="azumakagami"] .reader-mark-row{
+  display:flex;
+  align-items:center;
+  gap:.6rem;
+  min-width:0;
+  margin:0;
+  padding:.6rem 0;
+  border-bottom:1px dotted var(--reader-border);
+}
+body[data-page="azumakagami"] .reader-mark-row>a{
+  display:block;
+  flex:1;
+  min-width:0;
+  min-height:44px;
+  padding:.3rem .1rem;
+  text-decoration:none;
+}
+body[data-page="azumakagami"] .reader-mark-title{
+  display:block;
+  margin-block-end:.25rem;
+  font-weight:600;
+}
+body[data-page="azumakagami"] .reader-mark-number{
+  display:block;
+  color:var(--reader-control-muted);
+  font-size:.8125rem;
+  line-height:1.5;
+}
+body[data-page="azumakagami"] .reader-mark-sample{
+  display:block;
+  margin-top:.2rem;
+  font-family:var(--reader-title-font);
+  font-size:1rem;
+  line-height:1.8;
+  text-decoration:underline;
+  text-decoration-color:var(--reader-border);
+  text-underline-offset:.2em;
+}
+body[data-page="azumakagami"] .reader-mark-row>button{flex:0 0 auto;background:transparent}
+body[data-page="azumakagami"] .reader-empty{
+  margin:0;
+  padding:1.2rem 0 1.8rem;
+  color:var(--reader-control-muted);
+  line-height:1.9;
+}
+
+/* Notifications sit above controls, or inside the active dialog's focus scope. */
+body[data-page="azumakagami"] .reader-toast{
+  position:fixed;
+  inset:auto max(12px,env(safe-area-inset-right)) calc(var(--reader-bar-height) + var(--reader-bar-offset) + 12px) max(12px,env(safe-area-inset-left));
+  z-index:120;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:.35rem .6rem;
+  max-width:680px;
+  margin:0 auto;
+  padding:.6rem .75rem;
+  border:1px solid var(--reader-active);
+  border-radius:3px;
+  background:var(--reader-surface);
+  box-shadow:0 2px 12px rgba(0,0,0,.08);
+}
+body[data-page="azumakagami"] .reader-message{flex:1 1 10em;min-width:0}
+body[data-page="azumakagami"] .reader-toast :is(.reader-undo,.reader-dismiss){flex:0 0 auto}
+body[data-page="azumakagami"] .reader-toast .reader-undo{border-color:var(--reader-active);font-weight:600}
+body[data-page="azumakagami"] .reader-toast .reader-dismiss{border-color:transparent}
+body[data-page="azumakagami"] .reader-dialog .reader-toast{
+  position:relative;
+  inset:auto;
+  flex:0 0 auto;
+  width:100%;
+  max-width:none;
+  margin:.75rem 0 0;
+  box-shadow:none;
+}
+@media(hover:hover){
+  body[data-page="azumakagami"] #main .mark:not([aria-pressed="true"]):hover,
+  body[data-page="azumakagami"] :is(.reader-bar,.reader-dialog,.reader-help,.reader-toast) button:hover{
+    border-color:var(--reader-active);
+    color:var(--reader-active);
+  }
+  body[data-page="azumakagami"] .reader-bar-actions>:hover{text-decoration:underline;text-underline-offset:.22em}
+  body[data-page="azumakagami"] .reader-mark-row>a:hover .reader-mark-sample{text-decoration-color:currentColor}
+}
+@media(max-width:900px){
+  body[data-page="azumakagami"].reader-ready .series-tools{display:none}
+  body[data-page="azumakagami"] .reader-resume{margin-top:1rem;padding:1rem}
+  body[data-page="azumakagami"] .reader-help{gap:.4rem}
+}
+@media(min-width:901px){
+  body[data-page="azumakagami"]{--reader-bar-offset:max(16px,env(safe-area-inset-bottom))}
+  body[data-page="azumakagami"] .reader-bar{
+    left:auto;
+    right:max(24px,env(safe-area-inset-right));
+    width:min(26rem,calc(100% - 48px));
+    padding:6px 14px;
+    border:1px solid var(--reader-border);
+    border-radius:3px;
+  }
+  body[data-page="azumakagami"] .reader-dialog{
+    inset:0 0 0 auto;
+    width:min(30rem,calc(100% - 32px));
+    height:100vh;
+    height:100dvh;
+    max-height:100vh;
+    max-height:100dvh;
+    margin:0;
+    padding:max(24px,env(safe-area-inset-top)) max(24px,env(safe-area-inset-right)) max(24px,env(safe-area-inset-bottom)) 24px;
+    border-block:0;
+    border-inline-end:0;
+    border-radius:0;
+  }
+}
+@media(max-width:360px){
+  body[data-page="azumakagami"] .reader-mark-row{flex-wrap:wrap}
+  body[data-page="azumakagami"] .reader-mark-row>a{flex-basis:calc(100% - 5rem)}
+  body[data-page="azumakagami"] .reader-mark-row>button{margin-inline-start:auto}
+}
+@media(prefers-reduced-motion:no-preference){
+  body[data-page="azumakagami"] .reader-dialog[open]{animation:reader-sheet-in .18s ease-out}
+  @keyframes reader-sheet-in{from{transform:translateY(20px);opacity:0}to{transform:translateY(0);opacity:1}}
+}
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){
+  body[data-page="azumakagami"] .reader-dialog[open]{animation:reader-panel-in .18s ease-out}
+  @keyframes reader-panel-in{from{transform:translateX(20px);opacity:0}to{transform:translateX(0);opacity:1}}
+}
+@media(prefers-reduced-motion:reduce){
+  body[data-page="azumakagami"] .passage{transition:none}
+  body[data-page="azumakagami"] .reader-dialog{animation:none}
+}
+@media print{
+  body[data-page="azumakagami"].reader-ready{padding-bottom:0}
+  body[data-page="azumakagami"] :is(.reader-bar,.reader-dialog,.reader-toast,.reader-help,.reader-resume,.mark){display:none!important}
+  body[data-page="azumakagami"] .passage.reader-target{background:none;box-shadow:none}
+}

@@ -41,6 +41,7 @@ EDITS+=json.loads((ROOT/'notes/editorial/azumakagami-frame.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/azumakagami-mobile.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/essay-azumakagami-mirror.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/essay-voice.json').read_text())
+EDITS+=json.loads((ROOT/'notes/editorial/azumakagami-bookmarks.json').read_text())
 # The current list is verified from the manuscripts by render_essays.py --check.
 # Replay the original single-entry list before reversing the historical ledger.
 first_section=next(e['after'] for e in EDITS if e['after'].startswith('<section class="read" id="essays"'))

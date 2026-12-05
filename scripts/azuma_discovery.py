@@ -3,7 +3,7 @@ from azuma_frame import dated_footer, load_frame
 
 import argparse
 from collections import Counter
-from datetime import date
+from datetime import date, datetime
 import hashlib
 from html import escape
 from html.parser import HTMLParser
@@ -101,6 +101,15 @@ def read_page(name, data, write):
     require(date.fromisoformat(data["published"]) <= date.fromisoformat(data["modified"]), name + " 公開日・更新日")
     entry = dict(data, name=name, url=canonical(name), episode=name != "index.html")
     if entry["episode"]:
+        require(bool(data.get("translator", "").strip()), name + " 訳者")
+        translated = data.get("translated")
+        require(translated is not None or name in {"001.html", "002.html", "003.html"}, name + " 訳稿確定日の登録")
+        if translated is not None:
+            require(date.fromisoformat(translated).isoformat() == translated and translated <= data["modified"], name + " 訳稿確定日")
+        require(bool(data.get("next_preview")) == bool(data.get("next_at")), name + " 次回予告と配信予定の組")
+        if data.get("next_at"):
+            preview_time = datetime.fromisoformat(data["next_at"])
+            require(preview_time.isoformat() == data["next_at"] and preview_time.strftime("%H:%M:%S%z") == "21:00:00+0900" and preview_time.date() >= date.fromisoformat(data["published"]), name + " 配信予定は日本時間21時")
         article = root.find(".//article")
         require(article is not None and article.get("data-episode") == name, name + " 話の識別子")
         title = article.attrib["data-title"]
@@ -200,6 +209,30 @@ def citation_panel(e, crumbs):
 <p><a href="{escape(x,quote=True)}" target="_blank" rel="noopener">Xで共有</a>　<a href="{escape(line,quote=True)}" target="_blank" rel="noopener">LINEで共有</a></p></div></details>'''
 
 
+def episode_end(e, episodes):
+    number = episodes.index(e)
+    translation_date = e.get("translated")
+    date_html = (
+        f'<time datetime="{translation_date}">{date_label(translation_date)}</time>'
+        if translation_date else '訳稿の確定日は記録なし'
+    )
+    head = f'''<section class="note" aria-label="訳者と次回予告">
+<div class="note-body"><p><strong>訳者：</strong>{escape(e["translator"])}（現代語訳・編集）<br>
+<strong>翻訳日：</strong>{date_html}</p>'''
+    if number + 1 < len(episodes):
+        later = episodes[number + 1]
+        more = f'''<p><strong>次の話：</strong><a href="{escape(later['name'])}">{escape(later['title'])}</a><br>
+{escape(later['summary'])}<br>
+公開済み：<time datetime="{later['published']}">{date_label(later['published'])}</time></p>'''
+    elif e.get("next_at"):
+        stamp = datetime.fromisoformat(e["next_at"])
+        more = f'''<p><strong>次回予告：</strong>{escape(e['next_preview'])}<br>
+<strong>配信予定：</strong><time datetime="{escape(e['next_at'])}">{date_label(stamp.date().isoformat())} 21:00</time>（日本時間）</p>'''
+    else:
+        more = '<p><strong>次回予告・配信予定：</strong>決まり次第お知らせします。</p>'
+    return head + "\n" + more + "\n</div></section>"
+
+
 def block(source, key, contents, before):
     start, end = f"<!-- series:{key} -->", f"<!-- /series:{key} -->"
     output = start+"\n"+contents+"\n"+end+"\n"
@@ -224,7 +257,10 @@ def render(source, e, episodes, frame, style_version):
     source=block(source,"site-header",header,'<main id="main"')
     source=block(source,"site-footer",dated_footer(footer,date_label(e["modified"])),"</body>")
     before='<nav class="nav" aria-label="前後の話">' if e["episode"] else '<details class="saved" id="bookmarks"'
-    return block(source,"citation",citation_panel(e,crumbs),before)
+    source = block(source, "citation", citation_panel(e, crumbs), before)
+    if e["episode"]:
+        source = block(source, "episode-end", episode_end(e, episodes), before)
+    return source
 
 
 def verify(source, e, episodes, sitemap):

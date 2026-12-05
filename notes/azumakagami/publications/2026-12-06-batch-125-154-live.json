@@ -1,0 +1,51 @@
+{
+  "batch_id": "azumakagami-125-154",
+  "execution_id": "azuma-125-154-20261206T025706+0900",
+  "status": "published_and_postflight_passed",
+  "episode_range": [125, 154],
+  "cumulative_published_episodes": 154,
+  "official_transcription_ids": [1659, 1861],
+  "timing": {
+    "first_work_started_at": "2026-12-06T02:57:06+09:00",
+    "preflight_completed_at": "2026-12-06T03:38:17+09:00",
+    "deployment_started_at": "2026-12-06T03:40:52+09:00",
+    "live_reflection_confirmed_at": "2026-12-06T03:47:37+09:00",
+    "postflight_completed_at": "2026-12-06T03:47:37+09:00",
+    "production_proofreading_illustration_preflight_seconds": 2471,
+    "deployment_to_live_reflection_seconds": 405,
+    "total_elapsed_seconds": 3031,
+    "total_active_work_seconds": 3031,
+    "interruptions": []
+  },
+  "release": {
+    "main_commit": "b565d6f636b5604ee6791c078905a900e9206784",
+    "tree": "ef1ea562916562ebc18c5c7afb982d5d09e63c77",
+    "base_main_commit": "ecb0ba10402ee9bdb17932efef900754ce011dcd",
+    "public_index": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+    "first_episode": "https://djnaoyaman.github.io/kuranpo/azumakagami/125.html",
+    "latest_episode": "https://djnaoyaman.github.io/kuranpo/azumakagami/154.html"
+  },
+  "live_checks": {
+    "index_episode_links": 154,
+    "episode_125_html": "pass",
+    "episode_154_html": "pass",
+    "episode_154_ruby_rt": "pass: 4 ruby and 4 rt",
+    "episode_154_bookmark_save_reload_and_cleanup": "pass: p-01",
+    "episode_images": "pass: 1536x1024",
+    "share_image_154": "pass: 1200x630",
+    "previous_next_navigation": "pass: 124-125-126 and 153-154",
+    "translator_translation_date_next_content_schedule_fields": "pass",
+    "new_serial_label": "pass"
+  },
+  "ruby": {
+    "episodes_125_154_verified": true,
+    "ruby_and_rt_present_on_all_episodes": true,
+    "unverified_readings_not_guessed": ["髪不捺", "禅■"],
+    "paragraph_ids_preserved": true
+  },
+  "next_unpublished_source": {
+    "date": "養和元年十一月五日",
+    "official_transcription_id": 1862
+  },
+  "untranslated_frontmatter_ids": [1, 235]
+}

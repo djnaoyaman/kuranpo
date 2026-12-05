@@ -43,6 +43,14 @@
     "manual_work_in_other_chats_visible": false,
     "next_known_other_automation": "2026-12-06T08:00:00+09:00"
   },
-  "state": "preflight_passed_not_deployed",
-  "published": false
+  "deployment": {
+    "started_at": "2026-12-06T03:40:52+09:00",
+    "initial_direct_push": "failed_authentication_no_repository_change",
+    "main_commit": "b565d6f636b5604ee6791c078905a900e9206784",
+    "main_tree": "ef1ea562916562ebc18c5c7afb982d5d09e63c77",
+    "live_confirmed_at": "2026-12-06T03:47:37+09:00",
+    "postflight_completed_at": "2026-12-06T03:47:37+09:00"
+  },
+  "state": "published_and_postflight_passed",
+  "published": true
 }

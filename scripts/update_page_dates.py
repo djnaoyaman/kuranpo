@@ -15,7 +15,8 @@ def fingerprint(path):
  source=(ROOT/path).read_text();h=hashlib.sha256(normalize(source).encode())
  if path.startswith('azumakagami/'):
   assets = ['azumakagami/reading.css', 'azumakagami/reading.js']
-  if '<img src="vol-01.webp"' in source: assets.append('azumakagami/vol-01.webp')
+  for image in dict.fromkeys(re.findall(r'<img\b[^>]*?\bsrc="([\w.-]+\.webp)"', source)):
+   assets.append("azumakagami/"+image)
   for asset in assets:
    h.update(asset.encode());h.update((ROOT/asset).read_bytes())
   return h.hexdigest()

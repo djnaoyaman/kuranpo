@@ -42,11 +42,16 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和元年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永元年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
-    year = "1180" if era == "治承四年" else "1181"
+    if era == "治承四年":
+        year = "1180"
+    elif era in ("治承五年", "養和元年"):
+        year = "1181"
+    else:
+        year = "1182"
     return volume, era, year
 
 

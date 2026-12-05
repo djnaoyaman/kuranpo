@@ -1,0 +1,57 @@
+{
+  "batch_id": "azumakagami-155-184",
+  "execution_id": "azuma-155-184-20261206T040020+0900",
+  "started_at": "2026-12-06T04:00:20+09:00",
+  "preflight_completed_at": "2026-12-06T04:45:42+09:00",
+  "episodes": {"from": 155, "to": 184, "count": 30},
+  "source": {
+    "edition": "国文学研究資料館蔵・寛永三年刊『東鑑』",
+    "official_transcription_ids": {"from": 1862, "to": 2077, "row_count": 216},
+    "first_date": "養和元年十一月五日",
+    "last_date": "寿永元年五月二十六日",
+    "next_unpublished": {"date": "寿永元年五月二十七日", "official_transcription_id": 2078},
+    "official_scan_frames": {"from": 85, "to": 94, "visual_check": "pass"}
+  },
+  "editorial": {
+    "proofreading_passes_per_episode": 5,
+    "revision_passes_per_episode": 5,
+    "fifth_proofreading_after_fifth_revision": true,
+    "natural_date_units": 30,
+    "ruby_html_verified": 30,
+    "ruby_rt_elements": 33,
+    "unverified_readings_not_guessed": [],
+    "fixed_paragraph_ids": true
+  },
+  "illustrations": {
+    "unique_webp": 30,
+    "webp_dimensions": "1536x1024",
+    "share_jpeg_1200x630": 30,
+    "contact_sheet_visual_review": "pass",
+    "reuse_detected": false
+  },
+  "checks": {
+    "azuma_publish_batch_validation": "pass: 30 episodes, 4627 source characters, IDs 1862-2077",
+    "azuma_discovery_check": "pass: index 1, episodes 184, share images 185",
+    "page_dates": "pass: 33 paths including changelog",
+    "sitemap": "pass: 265 URLs",
+    "python_compile": "pass",
+    "focused_unittests": "pass: 23",
+    "responsive_browser": "pass: 30 pages x 4 widths, 30 unique illustrations, ruby/rt, bookmark persistence, 154-155-156 and 183-184 navigation"
+  },
+  "conflict_check": {
+    "checked_at": "2026-12-06T04:46:54+09:00",
+    "known_other_automation_within_75_minutes": false,
+    "manual_work_in_other_chats_visible": false,
+    "next_known_other_automation": "2026-12-06T08:00:00+09:00",
+    "main_advanced_during_run": "c3f0ed4cd0e8c4b41ab457f7faf504c829ce0406",
+    "main_advance_review": "knowledge/g13.html and knowledge/g14.html only; no overlap; retained before publication"
+  },
+  "deployment": {
+    "started_at": "2026-12-06T04:50:52+09:00",
+    "main_commit": null,
+    "live_confirmed_at": null,
+    "postflight_completed_at": null
+  },
+  "state": "ready_to_publish",
+  "published": false
+}

@@ -12,5 +12,19 @@
       "scripts/templates/essay.tmpl",
       "index.html#essays"
     ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "著者の署名「文・クランポック」を明記しました。",
+    "after": "著者の署名「文・クランポック」を明記しました。掲載日は第1篇を12月4日、第2篇を12月5日としました。",
+    "before_offsets": [
+      40944
+    ],
+    "occurrences": 1,
+    "reason": "署名の横に記す二篇の掲載日を分けたことを記録する。",
+    "sources": [
+      "notes/essays/001-essay-hojo-gumi.toml",
+      "notes/essays/002-essay-yoritomo-house.toml"
+    ]
   }
 ]

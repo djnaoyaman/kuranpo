@@ -4,13 +4,21 @@ from pathlib import Path
 import argparse,datetime,hashlib,json,re
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST=ROOT/'page-updates.json'
-def pages():return sorted([p.relative_to(ROOT).as_posix() for p in ROOT.glob('*.html')]+[p.relative_to(ROOT).as_posix() for p in (ROOT/'knowledge').glob('*.html')])
+def pages():
+ folders = [ROOT, ROOT/'knowledge', ROOT/'azumakagami']
+ return sorted(p.relative_to(ROOT).as_posix() for folder in folders for p in folder.glob('*.html'))
 def normalize(s):
  s=re.sub(r'(最終更新</dt><dd>)[^<]+',r'\1@UPDATE_DATE@',s)
  s=re.sub(r'(最終更新：)\d{4}年\d+月\d+日',r'\1@UPDATE_DATE@',s)
  return re.sub(r'("dateModified"\s*:\s*")[^"]+',r'\1@UPDATE_DATE@',s)
 def fingerprint(path):
  source=(ROOT/path).read_text();h=hashlib.sha256(normalize(source).encode())
+ if path.startswith('azumakagami/'):
+  assets = ['azumakagami/reading.css', 'azumakagami/reading.js']
+  if '<img src="vol-01.webp"' in source: assets.append('azumakagami/vol-01.webp')
+  for asset in assets:
+   h.update(asset.encode());h.update((ROOT/asset).read_bytes())
+  return h.hexdigest()
  if 'href="assets/reading-layout.css"' in source:
   h.update(b'assets/reading-layout.css');h.update((ROOT/'assets/reading-layout.css').read_bytes())
  if 'href="assets/essay.css"' in source:

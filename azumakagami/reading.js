@@ -38,7 +38,7 @@
     return copy.textContent.replace(/\s+/g, " ");
   }
   function record(p) {
-    return {page: article.dataset.episode, id: p.id, title: article.dataset.title,
+    return {page: article.dataset.episode, id: p.id, title: article.dataset.title, date: article.dataset.date,
       sample: passageText(p).slice(0, 45), at: Date.now()};
   }
   function refresh() {
@@ -46,7 +46,7 @@
     const resume = document.querySelector("[data-resume]");
     if (resume) {
       resume.hidden = !last;
-      if (last) { resume.href = url(last); resume.textContent = "続きから読む　" + last.title; }
+      if (last) { resume.href = url(last); resume.textContent = ["続きから読む", last.date, last.title].filter(Boolean).join("　"); }
     }
     paragraphs.forEach(p => {
       const b = p.querySelector("button");

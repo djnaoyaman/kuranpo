@@ -23,6 +23,7 @@ EXCLUDE_FILES = {"404.html"}  # 404ページはインデックス対象外
 # 優先度とページ更新頻度の目安（パスの先頭一致で判定、無ければデフォルト）
 PRIORITY_RULES = [
     (r"^index\.html$", 1.0, "weekly"),
+    (r"^azumakagami/index\.html$", 0.8, "daily"),
     (r"^(basics|history)\.html$", 0.8, "monthly"),
     (r"^knowledge/", 0.7, "monthly"),
     (r"^profile\.html$", 0.5, "monthly"),
@@ -61,7 +62,7 @@ def build_sitemap(rel_paths):
     for rel in rel_paths:
         prio, freq = priority_for(rel)
         # トップページは index.html を省略したルートURLで出力する
-        loc = f"{BASE_URL}/" if rel == "index.html" else f"{BASE_URL}/{rel}"
+        loc = f"{BASE_URL}/{rel.removesuffix('index.html')}" if rel.rsplit("/", 1)[-1] == "index.html" else f"{BASE_URL}/{rel}"
         url_el = ET.SubElement(urlset, "url")
         ET.SubElement(url_el, "loc").text = loc
         ET.SubElement(url_el, "lastmod").text = dates[rel]["modified"]

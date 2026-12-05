@@ -38,7 +38,7 @@
     return copy.textContent.replace(/\s+/g, " ");
   }
   function record(p) {
-    return {page: article.dataset.episode, id: p.id, title: article.dataset.title, date: article.dataset.date,
+    return {page: article.dataset.episode, id: p.id, title: article.dataset.title, date: p.closest("[data-entry-date]")?.dataset.entryDate || article.dataset.date,
       sample: passageText(p).slice(0, 45), at: Date.now()};
   }
   function refresh() {

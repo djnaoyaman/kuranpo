@@ -54,7 +54,14 @@ for (const width of [320, 402, 430]) {
       const bar = page.locator('.topbar');
       const links = page.locator('.series-tools');
       const header = await bar.boundingBox();
-      expect((await links.boundingBox()).y).toBeGreaterThanOrEqual(header.y+header.height-1);
+      if (await links.isVisible()) {
+        expect((await links.boundingBox()).y).toBeGreaterThanOrEqual(header.y+header.height-1);
+      } else {
+        // The enhanced mobile reader consolidates these links in its bottom bar.
+        await expect(page.locator('.reader-bar')).toBeVisible();
+        expect((await page.locator('.reader-bar').boundingBox()).y).toBeGreaterThanOrEqual(header.y+header.height-1);
+      }
+      expect((await cover.locator('h1').boundingBox()).y).toBeGreaterThanOrEqual(header.y+header.height-1);
       expect((await cover.locator('h1').boundingBox()).y).toBeLessThan(205);
       await page.evaluate(() => window.scrollTo(0, 70));
       await expect(bar).toHaveCSS('background-color', theme === 'monochrome' ? 'rgb(255, 255, 255)' : 'rgb(244, 241, 234)');

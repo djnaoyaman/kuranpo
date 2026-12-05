@@ -1,57 +1,33 @@
 {
   "version": 1,
-  "execution_id": "azuma-065-094-20261206T003221+0900",
-  "batch_id": "azumakagami-065-094",
-  "target_episodes": {"from": 65, "to": 94},
-  "source_start": {"date": "治承四年十二月四日", "official_transcription_id": 1230},
-  "source_end": {"date": "治承五年閏二月七日", "official_transcription_id": 1449},
-  "volume_frontmatter": {
-    "official_transcription_ids": [1332, 1333],
-    "status": "included_separately_not_counted_as_episode"
-  },
-  "started_at": "2026-12-06T00:32:21+09:00",
-  "last_updated_at": "2026-12-06T01:38:45+09:00",
-  "state": "completed",
-  "lock_released": true,
+  "execution_id": "azuma-095-124-20261206T015750+0900",
+  "batch_id": "azumakagami-095-124",
+  "target_episodes": {"from": 95, "to": 124},
+  "source_start": {"date": "治承五年閏二月十日", "official_transcription_id": 1450},
+  "started_at": "2026-12-06T01:57:50+09:00",
+  "last_updated_at": "2026-12-06T01:57:50+09:00",
+  "state": "working",
+  "lock_released": false,
   "owner": "Donuts",
-  "work_branch": "automation/azumakagami-065-094-20261206T0032JST",
-  "work_in_progress_path": "notes/azumakagami/draft-065-094.md",
-  "base_main_sha": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
-  "published_main_sha": "586ab3865efcb459ca812c6c994508d6554c8983",
-  "postflight_record_sha": "8ea75dd4789f34ec2dcb13bf2521d31631bcf723",
+  "work_branch": "automation/azumakagami-095-124-20261206T0157JST",
+  "work_in_progress_path": "notes/azumakagami/draft-095-124.md",
+  "base_main_sha": "8ea75dd4789f34ec2dcb13bf2521d31631bcf723",
   "intervals": [
-    {"started_at": "2026-12-06T00:32:21+09:00", "state": "working"},
-    {"checked_at": "2026-12-06T01:27:06+09:00", "state": "preflight_complete"},
-    {"started_at": "2026-12-06T01:33:36+09:00", "state": "deploying"},
-    {"live_confirmed_at": "2026-12-06T01:37:07+09:00", "state": "published"},
-    {"ended_at": "2026-12-06T01:38:45+09:00", "state": "completed"}
+    {"started_at": "2026-12-06T01:57:50+09:00", "state": "working"}
   ],
-  "timing": {
-    "production_proofreading_illustration_preflight_seconds": 3285,
-    "deployment_to_live_reflection_seconds": 211,
-    "total_to_postflight_check_seconds": 3886,
-    "interruptions": []
-  },
   "progress": {
-    "natural_episode_units_confirmed": 30,
-    "official_transcription_rows_saved": 220,
-    "first_translation_drafts_saved": 30,
-    "dedicated_illustrations_saved": 30,
-    "proofreading_passes_completed_per_episode": 5,
-    "revision_passes_completed_per_episode": 5,
-    "episode_json_finalized": 30,
-    "published_episodes_this_batch": 30,
-    "ruby_existing_episodes_repaired": 30,
-    "ruby_new_episodes_verified": 30
+    "natural_episode_units_confirmed": 0,
+    "official_transcription_rows_saved": 0,
+    "first_translation_drafts_saved": 0,
+    "dedicated_illustrations_saved": 0,
+    "proofreading_passes_completed_per_episode": 0,
+    "revision_passes_completed_per_episode": 0,
+    "episode_json_finalized": 0,
+    "published_episodes_this_batch": 0,
+    "ruby_new_episodes_verified": 0
   },
-  "public_urls": {
-    "index": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
-    "first": "https://djnaoyaman.github.io/kuranpo/azumakagami/065.html",
-    "latest": "https://djnaoyaman.github.io/kuranpo/azumakagami/094.html"
-  },
-  "next_step": "治承五年閏二月十日・公式翻刻ID1450から第95話以後の次の30話を、次の競合のない制作機会に開始する。",
   "conflict_check": {
-    "checked_at": "2026-12-06T01:29:47+09:00",
+    "checked_at": "2026-12-06T01:57:50+09:00",
     "active_other_tasks": [
       {"id": "Automation_20b81b40b1f081919069de8b8fb022bb", "title": "横浜のポケカ・レアアイテム情報", "next_run_at": "2026-12-06T08:00:00+09:00", "last_run_status": "completed"},
       {"id": "6ace27c772bc819191eea167de983a62", "title": "重要メールの朝チェック", "next_run_at": "2026-12-06T08:45:55+09:00", "last_run_status": "completed"},
@@ -61,9 +37,11 @@
     "limitation": "別チャットの手動作業は検知対象外"
   },
   "previous_batch": {
-    "batch_id": "azumakagami-035-064",
+    "batch_id": "azumakagami-065-094",
     "state": "completed",
-    "published_main_sha": "979478fe562ddc2239d49cc2f383bb12c2dbacc9",
+    "published_main_sha": "586ab3865efcb459ca812c6c994508d6554c8983",
+    "postflight_record_sha": "8ea75dd4789f34ec2dcb13bf2521d31631bcf723",
     "lock_released": true
-  }
+  },
+  "next_step": "公式翻刻ID1450から自然な30話単位を確定し、翻訳・校正・推敲・挿絵・公開検査を進める。"
 }

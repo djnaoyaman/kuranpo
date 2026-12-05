@@ -146,7 +146,7 @@ def read_page(name, data, write, protected):
         require(bool(data.get("next_preview")) == bool(data.get("next_at")), name + " 次回予告と配信予定の組")
         if data.get("next_at"):
             preview_time = datetime.fromisoformat(data["next_at"])
-            require(preview_time.isoformat() == data["next_at"] and preview_time.strftime("%H:%M:%S%z") == "21:00:00+0900" and preview_time.date() >= date.fromisoformat(data["published"]), name + " 配信予定は日本時間21時")
+            require(preview_time.isoformat() == data["next_at"] and preview_time.strftime("%M:%S%z") == "00:00+0900" and preview_time.date() >= date.fromisoformat(data["published"]), name + " 次回の制作機会は日本時間の正時")
         article = root.find(".//article")
         require(article is not None and article.get("data-episode") == name, name + " 話の識別子")
         title = article.attrib["data-title"]
@@ -258,15 +258,15 @@ def episode_end(e, episodes):
 <strong>翻訳日：</strong>{date_html}</p>'''
     if number + 1 < len(episodes):
         later = episodes[number + 1]
-        more = f'''<p><strong>次の話：</strong><a href="{escape(later['name'])}">{escape(later['title'])}</a><br>
+        more = f'''<p><strong>次回の内容：</strong><a href="{escape(later['name'])}">{escape(later['title'])}</a><br>
 {escape(later['summary'])}<br>
-公開済み：<time datetime="{later['published']}">{date_label(later['published'])}</time></p>'''
+<strong>配信予定日時（日本時間）：</strong>公開済み <time datetime="{later['published']}">{date_label(later['published'])}</time></p>'''
     elif e.get("next_at"):
         stamp = datetime.fromisoformat(e["next_at"])
-        more = f'''<p><strong>次回予告：</strong>{escape(e['next_preview'])}<br>
-<strong>配信予定：</strong><time datetime="{escape(e['next_at'])}">{date_label(stamp.date().isoformat())} 21:00</time>（日本時間）</p>'''
+        more = f'''<p><strong>次回の内容：</strong>{escape(e['next_preview'])}<br>
+<strong>配信予定日時（日本時間）：</strong><time datetime="{escape(e['next_at'])}">{date_label(stamp.date().isoformat())} {stamp.strftime('%H:%M')}</time>から制作・検証。合格稿のみ公開し、競合または検証未完の場合は次の制作機会へ延期します。</p>'''
     else:
-        more = '<p><strong>次回予告・配信予定：</strong>決まり次第お知らせします。</p>'
+        more = '<p><strong>次回の内容：</strong>未確定<br><strong>配信予定日時（日本時間）：</strong>未定</p>'
     return head + "\n" + more + "\n</div></section>"
 
 

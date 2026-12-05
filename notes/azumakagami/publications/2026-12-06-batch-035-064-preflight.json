@@ -1,0 +1,47 @@
+{
+  "batch_id": "azumakagami-035-064",
+  "execution_id": "azuma-035-064-20261205T225954+0900",
+  "status": "preflight_passed_not_deployed",
+  "first_work_started_at": "2026-12-05T22:59:54+09:00",
+  "this_interval_started_at": "2026-12-06T00:01:46+09:00",
+  "preflight_completed_at": "2026-12-06T00:18:59+09:00",
+  "target_episode_range": [35, 64],
+  "source": {
+    "edition": "国文学研究資料館蔵 寛永三年刊『東鑑』巻一",
+    "official_transcription_ids": [946, 1229],
+    "rows": 284,
+    "source_characters": 6016,
+    "scans": [43, 55]
+  },
+  "manuscripts": {
+    "episodes": 30,
+    "paragraphs": 61,
+    "proofreading_records": 150,
+    "revision_records": 150,
+    "final_proofread_after_fifth_revision": true,
+    "dedicated_webp_illustrations": 30,
+    "share_jpegs_1200x630": 30,
+    "unique_illustration_files": 30
+  },
+  "checks": {
+    "azuma_publish_batch_validation": "pass",
+    "azuma_discovery_write_and_check": "pass",
+    "page_dates": "65 pages pass",
+    "sitemap": "145 URLs generated and checked",
+    "generation_unittests": "4 pass",
+    "responsive_widths_px": [320, 402, 430, 1440],
+    "responsive_page_checks": 120,
+    "horizontal_overflow": "none",
+    "image_loading": "30 of 30 pass at all four widths",
+    "bookmark_save_reload_list": "pass",
+    "reading_progress": "pass",
+    "translator_translation_date_next_content_schedule_fields": "pass",
+    "predeploy_manifest_sha256": "da1b61b7ce3ffc7a8ca3fe97ba6302c28a85d69073fff337e8b503a6502b1589"
+  },
+  "deployment": {
+    "started_at": null,
+    "commit": null,
+    "live_confirmed_at": null,
+    "postdeploy_completed_at": null
+  }
+}

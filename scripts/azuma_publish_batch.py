@@ -162,6 +162,8 @@ def main():
     cli.add_argument('--last', type=int, default=34)
     cli.add_argument('--date', required=True)
     cli.add_argument('--source', default='batch-005-034.json')
+    cli.add_argument('--next-preview')
+    cli.add_argument('--next-at')
     args = cli.parse_args()
     date.fromisoformat(args.date)
     source = json.loads((NOTES / 'sources' / args.source).read_text())
@@ -189,6 +191,11 @@ def main():
         if 'focus_y' in e['image']:
             catalog[name]['focus_y'] = e['image']['focus_y']
         anchors[name] = [p['id'] for s in e['sections'] for p in s['paragraphs']]
+    need(bool(args.next_preview) == bool(args.next_at), '次回の内容と制作機会は一組で指定')
+    if args.next_at:
+        # Full timestamp validation is repeated by azuma_discovery.py.
+        catalog[f'{args.last:03d}.html']['next_preview'] = args.next_preview
+        catalog[f'{args.last:03d}.html']['next_at'] = args.next_at
     previous_name = f'{args.first-1:03d}.html'
     previous = (BOOK / previous_name).read_text()
     prior_n = args.first - 1

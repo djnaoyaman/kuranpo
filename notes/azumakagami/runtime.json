@@ -1,58 +1,48 @@
 {
   "version": 1,
-  "execution_id": "azuma-245-274-20261206T095953+0900",
-  "batch_id": "azumakagami-245-274",
+  "execution_id": "azuma-275-304-20261206T103700+0900",
+  "batch_id": "azumakagami-275-304",
   "target_episodes": {
-    "from": 245,
-    "to": 274
+    "from": 275,
+    "to": 304
   },
   "source_start": {
-    "date": "寿永三年二月十六日",
-    "official_transcription_id": 2499
+    "date": "寿永三年四月十四日",
+    "official_transcription_id": 2778
   },
-  "source_end": {
-    "date": "寿永三年四月十一日",
-    "official_transcription_id": 2777
-  },
-  "started_at": "2026-12-06T09:59:53+09:00",
-  "last_updated_at": "2026-12-06T10:34:02+09:00",
-  "finished_at": "2026-12-06T10:34:02+09:00",
-  "state": "completed",
-  "lock_released": true,
+  "source_end": null,
+  "started_at": "2026-12-06T10:37:00+09:00",
+  "last_updated_at": "2026-12-06T10:37:00+09:00",
+  "finished_at": null,
+  "state": "in_progress",
+  "lock_released": false,
   "owner": "Donuts",
-  "work_branch": "work/azumakagami-245-274",
-  "work_in_progress_path": null,
-  "base_main_sha": "734209236fe4fd8dad581193343a7bee1f36ea5f",
-  "published_main_sha": "c3b10c29a570ac74f46026e36dd675dc01b9162b",
-  "postflight_record_sha": "04c1bdba810f487751f1d1fa91622da0520babc4",
+  "work_branch": "work/azumakagami-275-304",
+  "work_in_progress_path": "notes/azumakagami/work/275-304/",
+  "base_main_sha": "04c1bdba810f487751f1d1fa91622da0520babc4",
+  "previous_runtime_sha": "00c05dae5174cb44566b7aeb99686e3759592c43",
   "intervals": [
     {
-      "started_at": "2026-12-06T09:59:53+09:00",
-      "ended_at": "2026-12-06T10:34:02+09:00",
-      "state": "completed",
+      "started_at": "2026-12-06T10:37:00+09:00",
+      "ended_at": null,
+      "state": "in_progress",
       "interruption": null
     }
   ],
   "progress": {
-    "natural_episode_units_confirmed": 30,
-    "official_transcription_rows_saved": 279,
-    "first_translation_drafts_saved": 30,
-    "dedicated_illustrations_saved": 30,
-    "proofreadings_completed_per_episode": 5,
-    "revision_passes_completed_per_episode": 5,
-    "episode_json_finalized": 30,
-    "published_episodes_this_batch": 30,
-    "cumulative_published_episodes": 274,
-    "ruby_new_episodes_verified": 30,
-    "responsive_pages_checked": 120,
-    "serial_dates_retrofitted": 274,
-    "chapter_structure_retrofitted": 274
+    "natural_episode_units_confirmed": 0,
+    "official_transcription_rows_saved": 0,
+    "first_translation_drafts_saved": 0,
+    "dedicated_illustrations_saved": 0,
+    "proofreadings_completed_per_episode": 0,
+    "revision_passes_completed_per_episode": 0,
+    "episode_json_finalized": 0,
+    "published_episodes_this_batch": 0,
+    "cumulative_published_episodes": 274
   },
   "conflict_check": {
     "checked_at": [
-      "2026-12-06T09:59:53+09:00",
-      "2026-12-06T10:14:00+09:00",
-      "2026-12-06T10:28:04+09:00"
+      "2026-12-06T10:37:00+09:00"
     ],
     "active_other_tasks": [
       {
@@ -74,6 +64,5 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "publication_record": "notes/azumakagami/publications/2026-12-06-batch-245-274-live.json",
-  "next_step": "寿永三年四月十四日・公式翻刻ID2778から次の自然な30話を制作する。連載日と全十章の共通表示を継承し、巻頭ID1〜235は未訳課題として維持する。"
+  "next_step": "公式翻刻ID2778から自然な30話の範囲を確定し、原文照合、翻訳、校正、推敲、挿絵、公開検査を進める。"
 }

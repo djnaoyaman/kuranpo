@@ -923,7 +923,45 @@
 <link rel="stylesheet" href="assets/brand.css">
 <link rel="stylesheet" href="assets/home-color-photo.css?v=parallax-2">
 <script defer src="assets/home-color-photo.js?v=parallax-2"></script>
-<style>.az-book{scroll-margin-top:80px}.az-spread{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px;align-items:start}.az-cover{border:1px solid var(--line,#ccc);background:var(--card,#fafafa);padding:24px;text-align:center}.az-cover h3{font-size:clamp(32px,7vw,52px);font-weight:500;letter-spacing:.12em;margin:18px 0 8px}.az-cover p{font-size:13px;margin:8px 0}.az-cover img{display:block;width:100%;height:auto;margin:24px 0 12px}.az-cover .az-credit{font-size:12px;color:var(--ink-soft,#666)}.az-contents h3{font-size:23px;font-weight:500;margin:8px 0 16px}.az-kicker{font-size:12px;color:var(--ink-soft,#666);margin:0}.az-contents ol{padding:0;margin:0;list-style:none;border-top:1px solid var(--line,#ccc)}.az-contents li>a,.az-contents li>div{display:grid;grid-template-columns:3.5em minmax(0,1fr) 3em;gap:12px;align-items:start;padding:13px 0;border-bottom:1px solid var(--line,#ccc);text-decoration:none;line-height:1.65}.az-num,.az-state{font-size:12px;color:var(--ink-soft,#666);padding-top:3px}.az-state{text-align:right;white-space:nowrap}.az-name{font-size:16px;overflow-wrap:anywhere}.az-name small{display:block;font-size:11px;color:var(--ink-soft,#666);margin-top:3px}.az-all{display:block;margin-top:18px;font-size:14px}.az-contents li>div{color:var(--ink-soft,#666)}@media(max-width:640px){.az-spread{grid-template-columns:1fr;gap:24px}.az-cover{max-width:340px;margin:auto;width:100%}}</style>
+<style>.az-book{scroll-margin-top:80px}
+.az-book .az-spread{display:grid;grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr);gap:clamp(36px,7vw,100px);align-items:start;max-width:1120px;margin:0 auto}
+.az-book .az-jacket-column{min-width:0;max-width:490px;width:100%;margin:0 auto}
+.az-book .az-cover{position:relative;display:block;box-sizing:border-box;background:#182c3a;color:#f5f0e7;padding:clamp(22px,4vw,42px) clamp(22px,4vw,40px) 24px clamp(28px,4.5vw,48px);text-decoration:none;box-shadow:3px 3px 0 #dedbd4,6px 6px 0 #b9b6af,13px 15px 24px rgba(0,0,0,.12);border:1px solid #263b47;isolation:isolate}
+.az-book .az-cover:before{content:"";position:absolute;top:0;bottom:0;left:0;width:12px;border-right:1px solid rgba(245,240,231,.14);background:linear-gradient(90deg,#13232f,#213744);pointer-events:none}
+.az-book .az-cover-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;font-size:11px;line-height:1.5;letter-spacing:.08em;color:#e7dfd2}
+.az-book .az-serial{font-size:10px;white-space:nowrap;letter-spacing:.08em}
+.az-book .az-title-block{margin:clamp(26px,4vw,44px) 0 25px;text-align:center}
+.az-book .az-reading{display:block;font-size:12px;letter-spacing:.4em;padding-left:.4em;line-height:1.6;color:#e3ded5}
+.az-book .az-title-block h3{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(48px,6vw,78px);font-weight:500;line-height:1.18;letter-spacing:.16em;margin:8px 0 10px;padding-left:.16em;color:inherit;white-space:nowrap}
+.az-book .az-roman{font-family:var(--voice);font-size:12px;letter-spacing:.28em;line-height:1.5}
+.az-book .az-cover img{display:block;width:100%;height:auto;margin:0;aspect-ratio:1120/747;object-fit:contain}
+.az-book .az-copy{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-size:clamp(19px,2.6vw,29px);font-weight:500;line-height:1.75;letter-spacing:.06em;margin:25px 0 28px;text-align:left;color:inherit}
+.az-book .az-cover-bottom{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:14px;border-top:1px solid rgba(245,240,231,.3);font-size:10px;line-height:1.6;letter-spacing:.07em;color:#e3ded5;flex-wrap:wrap}
+.az-book .az-cover:focus-visible,.az-book a:focus-visible{outline:2px solid currentColor;outline-offset:4px}
+.az-book .az-cover:focus-visible{outline-color:#182c3a}
+.az-book .az-colophon{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 16px;margin:26px 0 0;font-size:12px;line-height:1.7}
+.az-book .az-colophon p{margin:0;color:var(--ink-soft,#666)}
+.az-book .az-colophon a{font-size:14px;text-underline-offset:5px}
+.az-book .az-contents{min-width:0;padding-top:2px}
+.az-book .az-contents-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:3px 14px;margin:0 0 20px}
+.az-book .az-kicker{grid-column:1/-1;margin:0;font-family:var(--voice);font-size:12px;letter-spacing:.19em;color:var(--ink-soft,#666)}
+.az-book .az-contents-head h3{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-size:30px;font-weight:500;letter-spacing:.11em;line-height:1.4;margin:0}
+.az-book .az-progress{font-size:12px;color:var(--ink-soft,#666);line-height:1.6;margin:0 0 4px;text-align:right}
+.az-book .az-contents ol{list-style:none;padding:0;margin:0;border-top:1px solid var(--ink,#111)}
+.az-book .az-contents li{margin:0}
+.az-book .az-contents li>a,.az-book .az-contents li>div{display:grid;grid-template-columns:3.6em minmax(0,1fr) 3.2em;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line,#ddd);text-decoration:none;line-height:1.6}
+.az-book .az-contents li>a:hover{background:rgba(127,127,127,.055)}
+.az-book .az-num,.az-book .az-state{font-size:12px;line-height:1.6;color:var(--ink-soft,#666)}
+.az-book .az-state{white-space:nowrap;text-align:right;font-size:11px}
+.az-book .az-name{font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif;font-size:17px;line-height:1.6;letter-spacing:.01em;overflow-wrap:break-word}
+.az-book .az-name small{display:block;font-size:11px;line-height:1.6;letter-spacing:0;color:var(--ink-soft,#666);margin-top:4px}
+.az-book .az-contents li>div{color:var(--ink-soft,#666)}
+.az-book .az-all{display:flex;justify-content:space-between;gap:16px;align-items:center;border:1px solid var(--ink,#111);margin:24px 0 0;padding:14px 16px;font-size:14px;line-height:1.6;text-decoration:none}
+.az-book .az-all:hover{background:var(--ink,#111);color:var(--card,#fff)}
+.az-book .az-caption{font-size:11px;line-height:1.7;margin:10px 0 0;color:var(--ink-soft,#666)}
+@media(max-width:800px){.az-book .az-spread{grid-template-columns:1fr;gap:44px}.az-book .az-jacket-column{max-width:390px}.az-book .az-title-block h3{font-size:clamp(48px,12vw,70px)}.az-book .az-cover{padding:24px 22px 20px 30px}.az-book .az-copy{font-size:clamp(20px,5.5vw,27px);margin:21px 0 23px}.az-book .az-contents li>a,.az-book .az-contents li>div{gap:9px;padding:13px 0;grid-template-columns:3.3em minmax(0,1fr) 3.1em}.az-book .az-name{font-size:16px}.az-book .az-contents-head h3{font-size:26px}}
+@media(max-width:360px){.az-book .az-cover-top{font-size:10px;gap:6px}.az-book .az-title-block h3{font-size:45px}.az-book .az-copy{font-size:18px}.az-book .az-contents li>a,.az-book .az-contents li>div{gap:7px;grid-template-columns:3em minmax(0,1fr) 2.8em}.az-book .az-num,.az-book .az-state{font-size:10px}.az-book .az-name{font-size:15px}}
+</style>
 </head>
 <body data-page="index">
 
@@ -1355,7 +1393,34 @@
   <script defer src="assets/local-events.js?v=20261124a"></script>
 </section>
 
-<section class="read az-book" id="azumakagami-book"><header><h2 class="choose-q">吾妻鏡</h2></header><div class="az-spread"><div class="az-cover"><p>[新規連載]</p><h3><ruby>吾妻鏡<rt>あずまかがみ</rt></ruby></h3><p>くらんぽ現代語訳</p><img src="azumakagami/vol-01.webp" alt="吾妻鏡 第一巻の扉絵" width="1120" height="747" loading="lazy"><p class="az-credit">全十章　約2,540話構想</p></div><div class="az-contents"><p class="az-kicker" id="az-home-count">連載中　304話公開</p><h3>目次</h3><ol><li data-az-chapter="1"><a href="azumakagami/#chapter-1"><span class="az-num">第一章</span><span class="az-name">頼朝、鎌倉に立つ<small>1180年</small></span><span class="az-state">読む →</span></a></li><li data-az-chapter="2"><a href="azumakagami/#chapter-2"><span class="az-num">第二章</span><span class="az-name">鎌倉から見た源平合戦<small>1181年〜1185年・壇ノ浦まで</small></span><span class="az-state">読む →</span></a></li><li data-az-chapter="3"><div><span class="az-num">第三章</span><span class="az-name">義経は鎌倉に入れない<small>壇ノ浦後〜1189年末</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="4"><div><span class="az-num">第四章</span><span class="az-name">頼朝、京へ上る<small>1190年〜1195年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="5"><div><span class="az-num">第五章</span><span class="az-name">頼家が継いだもの<small>1199年〜1203年・実朝継承前</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="6"><div><span class="az-num">第六章</span><span class="az-name">実朝と鶴岡の雪<small>1203年・実朝継承〜1219年正月・実朝暗殺まで</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="7"><div><span class="az-num">第七章</span><span class="az-name">政子と承久の乱<small>実朝暗殺後〜1221年末</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="8"><div><span class="az-num">第八章</span><span class="az-name">武士の世に、法をつくる<small>1222年〜1242年・泰時の時代まで</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="9"><div><span class="az-num">第九章</span><span class="az-name">宝治合戦、三浦一族の最期<small>泰時没後〜1252年・宗尊親王就任前</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="10"><div><span class="az-num">第十章</span><span class="az-name">京から来た将軍、京へ帰る<small>1252年・宗尊親王就任〜1266年</small></span><span class="az-state">予定</span></div></li></ol><a class="az-all" href="azumakagami/">総目次・続きから読む →</a></div></div></section>
+<section class="read az-book" id="azumakagami-book" aria-labelledby="az-book-heading">
+  <header><h2 class="choose-q" id="az-book-heading">くらんぽの本</h2></header>
+  <div class="az-spread">
+    <div class="az-jacket-column">
+      <a class="az-cover" href="azumakagami/" aria-label="吾妻鏡 くらんぽ現代語訳を読む">
+        <div class="az-cover-top">
+          <span class="az-edition">くらんぽ現代語訳</span>
+          <span class="az-serial">[新規連載]</span>
+        </div>
+        <div class="az-title-block">
+          <span class="az-reading" aria-hidden="true">あずまかがみ</span>
+          <h3>吾妻鏡</h3>
+          <span class="az-roman" lang="en">AZUMA KAGAMI</span>
+        </div>
+        <img src="azumakagami/vol-01.webp" alt="藍の夜空、月と松、京の門。吾妻鏡第一巻の扉絵" width="1120" height="747" loading="lazy" decoding="async">
+        <p class="az-copy">勝者の論理と、<br>敗北者の声なき声</p>
+        <div class="az-cover-bottom"><span>一一八〇 ― 一二六六</span><span>鎌・くらんぽ</span></div>
+      </a>
+      <div class="az-colophon"><p>全十章・約2,540話構想</p><a href="azumakagami/">この本を読む <span aria-hidden="true">→</span></a></div>
+    </div>
+    <div class="az-contents">
+      <div class="az-contents-head"><p class="az-kicker">CONTENTS</p><h3>目次</h3><p class="az-progress" id="az-home-count">連載中　304話公開</p></div>
+      <ol><li data-az-chapter="1"><a href="azumakagami/#chapter-1"><span class="az-num">第一章</span><span class="az-name">頼朝、鎌倉に立つ<small>1180年</small></span><span class="az-state">読む →</span></a></li><li data-az-chapter="2"><a href="azumakagami/#chapter-2"><span class="az-num">第二章</span><span class="az-name">鎌倉から見た源平合戦<small>1181年〜1185年・壇ノ浦まで</small></span><span class="az-state">読む →</span></a></li><li data-az-chapter="3"><div><span class="az-num">第三章</span><span class="az-name">義経は鎌倉に入れない<small>壇ノ浦後〜1189年末</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="4"><div><span class="az-num">第四章</span><span class="az-name">頼朝、京へ上る<small>1190年〜1195年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="5"><div><span class="az-num">第五章</span><span class="az-name">頼家が継いだもの<small>1199年〜1203年・実朝継承前</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="6"><div><span class="az-num">第六章</span><span class="az-name">実朝と鶴岡の雪<small>1203年・実朝継承〜1219年正月・実朝暗殺まで</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="7"><div><span class="az-num">第七章</span><span class="az-name">政子と承久の乱<small>実朝暗殺後〜1221年末</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="8"><div><span class="az-num">第八章</span><span class="az-name">武士の世に、法をつくる<small>1222年〜1242年・泰時の時代まで</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="9"><div><span class="az-num">第九章</span><span class="az-name">宝治合戦、三浦一族の最期<small>泰時没後〜1252年・宗尊親王就任前</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="10"><div><span class="az-num">第十章</span><span class="az-name">京から来た将軍、京へ帰る<small>1252年・宗尊親王就任〜1266年</small></span><span class="az-state">予定</span></div></li></ol>
+      <a class="az-all" href="azumakagami/"><span>総目次・続きから読む</span><span aria-hidden="true">→</span></a>
+      <p class="az-caption">連載中。未公開の章は「予定」と表示しています。</p>
+    </div>
+  </div>
+</section>
 
 <section class="read">
   <header><h2 class="choose-q">鎌倉を深く知る</h2></header>

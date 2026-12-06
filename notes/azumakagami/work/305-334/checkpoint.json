@@ -1,0 +1,42 @@
+{
+  "batch_id": "azuma-batch-305-334-20261206T160036+0900",
+  "status": "interrupted_at_safe_checkpoint",
+  "started_at": "2026-12-06T16:00:36+09:00",
+  "checkpointed_at": "2026-12-06T16:48:58+09:00",
+  "target_episodes": [305, 334],
+  "official_source_ids": [3003, 3184],
+  "source_rows_extracted": 182,
+  "translation_drafts": 30,
+  "illustration_briefs": 30,
+  "illustrations_generated": [305, 322],
+  "illustrations_pending": [323, 334],
+  "illustration_visual_review": {
+    "method": "18-point contact sheet plus representative full-size inspection",
+    "result": "pass_for_generated_305_322",
+    "contact_sheet": "notes/azumakagami/work/305-334/contact-sheet-305-322.jpg",
+    "checked": [
+      "mature shin-hanga woodblock style",
+      "episode-specific composition",
+      "historical setting and clothing",
+      "natural perspective and lighting",
+      "no geometric placeholder",
+      "no image reuse"
+    ]
+  },
+  "qa": {
+    "Q01_Q04_Q06_Q07_Q09": "not_started_on_final_manuscripts",
+    "Q05_Q08": "not_started",
+    "Q10": "not_applicable_not_deployed",
+    "ruby_source_verification": "pending",
+    "five_proofreads_and_five_revisions": "pending",
+    "bottom_text_scan_verification": "pending"
+  },
+  "local_work_branch": "work/azumakagami-305-334-20261206-1600",
+  "local_commit": "acaf566e428dbb2b443cec6b019040f19e1d1940",
+  "remote_work_branch": "work/azumakagami-305-334-20261206-1600",
+  "remote_text_checkpoint_commit": "b99438cc3b84c9fbc0c4eb370277913db8606ba5",
+  "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
+  "published_episodes_this_run": 0,
+  "cumulative_published_episodes": 304,
+  "resume": "Continue the same batch. Generate episodes 323-334 illustrations, upload all image assets to the work branch, build episode JSON/HTML, complete ruby and Q01-Q10 checks, then recheck conflicts before deployment."
+}

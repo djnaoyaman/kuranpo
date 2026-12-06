@@ -1,8 +1,8 @@
 {
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
-  "status": "deploying",
+  "status": "completed",
   "started_at": "2026-12-06T16:00:36+09:00",
-  "checkpointed_at": "2026-12-06T21:58:11+09:00",
+  "checkpointed_at": "2026-12-06T22:10:13+09:00",
   "target_episodes": [
     305,
     334
@@ -40,7 +40,7 @@
   "qa": {
     "Q01_Q04_Q06_Q07_Q09": "PASS。全30話で公式翻刻・底本・語義・日付・ルビ・章・連載日・署名・公開稿ハッシュを照合。校正5回・推敲5回の記録と一致。",
     "Q05_Q08": "PASS。全30ページ、320・375・390・430pxの120画面と1679件のローカル参照を機械検査。目次4幅と第305・319・334話を実画面確認。",
-    "Q10": "not_applicable_not_deployed",
+    "Q10": "PASS。第305・319・334話を実URLで目視し、全30話のURL・挿絵・前後リンク・ruby/rtを自動検査。遅延読込待ちとなった第322・325話も個別に再確認して正常表示を確認。",
     "ruby_source_verification": "200 structurally valid ruby/rt pairs across 30 published pages; term-by-term verification complete with recorded exceptions; representative rendered-display review PASS",
       "five_proofreads_and_five_revisions": "校正1〜5と推敲1〜5を第305〜334話の全30話で完了。第五校正は第五推敲後、寛永三年刊本132〜140コマとの照合を含めて実施。",
       "bottom_text_scan_verification": "寛永三年刊本132〜140コマを全点目視し、公式翻刻ID3003〜3184・CSV頁140〜155と照合済み。"
@@ -51,8 +51,8 @@
   "remote_work_branch": "work/azumakagami-305-334-20261206-1600",
   "remote_text_checkpoint_commit_before_record_correction": "61ff03b552da52adf44ae027dede15974339a599",
   "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
-  "published_episodes_this_run": 0,
-  "cumulative_published_episodes": 304,
+  "published_episodes_this_run": 30,
+  "cumulative_published_episodes": 334,
   "work_intervals": [
     {
       "execution_id": "azuma-batch-305-334-20261206T170628+0900",
@@ -71,7 +71,14 @@
       "reason": "公式翻刻傍訓と原文語句に基づく読み・語義の修正8件と機械構造検査を保存。実作業秒数はruntimeで確定する。"
     }
   ],
-  "resume": "同一第305〜334話を継続。公開ページ30話、共有画像、discovery、サイトマップ、Q01〜Q09は合格。最新mainを統合し、競合を再確認して一括デプロイ後、Q10を実URLで完了する。",
+  "resume": "第305〜334話は公開・Q10まで完了。次回は最新main、公開目次、共有実行記録を照合し、第335話以降の次の未公開30話を新しい実行として取得する。",
+  "publication": {
+    "main_sha": "6c97d095af8013b3d8a5ba4bfbc7c7bf048ceb6c",
+    "deployment_started_at": "2026-12-06T21:58:11+09:00",
+    "live_confirmed_at": "2026-12-06T22:09:41+09:00",
+    "post_deploy_completed_at": "2026-12-06T22:10:13+09:00",
+    "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/"
+  },
   "recovery_check": {
     "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
     "rulebook": "v1.5 read in full",

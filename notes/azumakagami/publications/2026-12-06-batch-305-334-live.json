@@ -1,0 +1,49 @@
+{
+  "batch_id": "azuma-batch-305-334-20261206T160036+0900",
+  "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+  "range": [305, 334],
+  "published_episodes": 30,
+  "cumulative_published_episodes": 334,
+  "official_source_ids": [3003, 3184],
+  "official_source_rows": 182,
+  "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+  "main_sha": "6c97d095af8013b3d8a5ba4bfbc7c7bf048ceb6c",
+  "times": {
+    "first_started_at": "2026-12-06T16:00:36+09:00",
+    "current_execution_started_at": "2026-12-06T21:06:23+09:00",
+    "deployment_started_at": "2026-12-06T21:58:11+09:00",
+    "live_confirmed_at": "2026-12-06T22:09:41+09:00",
+    "post_deploy_completed_at": "2026-12-06T22:10:13+09:00",
+    "deployment_to_live_seconds": 690,
+    "elapsed_first_start_to_postdeploy_seconds": 22177,
+    "measured_active_seconds": 8062,
+    "unmeasured_interval": {
+      "started_at": "2026-12-06T17:06:28+09:00",
+      "ended_at": "2026-12-06T17:49:50+09:00",
+      "reason": "スケジューラ実行失敗のため実作業時間を確定できない"
+    }
+  },
+  "quality": {
+    "A": "PASS",
+    "B": "PASS",
+    "C": "公開停止となる残件なし",
+    "proofreads_per_episode": 5,
+    "revisions_per_episode": 5,
+    "unique_illustrations": 30,
+    "responsive_views_predeploy": 120,
+    "live_pages_checked": 30,
+    "live_visual_pages": [305, 319, 334, 322, 325],
+    "ruby_pairs": 200,
+    "q10": "PASS"
+  },
+  "live_verification": {
+    "index_lists_305_and_334": true,
+    "chapter_2_published_count": 257,
+    "all_30_html_loaded": true,
+    "all_30_illustrations_loaded": true,
+    "all_30_navigation_links_valid": true,
+    "all_30_ruby_rt_structures_valid": true,
+    "notes": "一括検査時に第322・325話の遅延読込が完了前だったため、個別に再読込・目視し1536×1024の挿絵表示を確認した。"
+  },
+  "publication_state": "published_and_verified"
+}

@@ -4,8 +4,8 @@
   "checked_at": "2026-12-06T21:53:15+09:00",
   "range": [305, 334],
   "source_ids": [3003, 3184],
-  "publication_state": "deploying",
-  "published_episodes": 0,
+  "publication_state": "published_and_verified",
+  "published_episodes": 30,
   "quality_decision": {
     "A": "PASS. 原文範囲、訳意、固有名の読み、必要ルビ、30点の固有挿絵、固定URL、段落ID、しおり、前後リンク、章、連載日、署名を全話で確認。",
     "B": "PASS. 共有画像、構造化データ、320・375・390・430px表示、ruby/rt構造を検査。",
@@ -21,7 +21,7 @@
     "Q07": "PASS — 章、連載日、原史料日付、訳者、翻訳日、次回内容、配信予定の区別を確認。",
     "Q08": "PASS — 320・375・390・430pxの全120画面を機械検査し、目次4幅と代表3話を目視。横溢れなし。",
     "Q09": "PASS — 30話にruby/rtを実装。構造一致200組。訂正した読みを再発防止スクリプトにも反映。",
-    "Q10": "PENDING — デプロイ後に第305・319・334話と異常検出ページを実URLで目視し、全URL・画像・リンクを自動検査する。"
+    "Q10": "PASS — 実URLで第305・319・334話を目視。全30話のHTML、挿絵、前後リンク、ruby/rtを自動検査し、遅延読込待ちとなった第322・325話も個別に再確認して正常表示を確認。"
   },
   "mechanical_results": {
     "responsive_views": 120,
@@ -34,6 +34,8 @@
   },
   "visual_review": "目次を320・375・390・430px、第305・319・334話を390pxでスクリーンショット確認。第319話は遅延読込後にも挿絵表示を再確認。検査用画像は公開物へ混入させない。",
   "deployment_started_at": "2026-12-06T21:58:11+09:00",
-  "live_confirmed_at": null,
-  "post_deploy_completed_at": null
+  "live_confirmed_at": "2026-12-06T22:09:41+09:00",
+  "post_deploy_completed_at": "2026-12-06T22:10:13+09:00",
+  "published_main_sha": "6c97d095af8013b3d8a5ba4bfbc7c7bf048ceb6c",
+  "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/"
 }

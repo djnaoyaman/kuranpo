@@ -1,15 +1,27 @@
 {
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
-  "status": "in_progress",
+  "status": "interrupted",
   "started_at": "2026-12-06T16:00:36+09:00",
   "checkpointed_at": "2026-12-06T17:26:44+09:00",
-  "target_episodes": [305, 334],
-  "official_source_ids": [3003, 3184],
+  "target_episodes": [
+    305,
+    334
+  ],
+  "official_source_ids": [
+    3003,
+    3184
+  ],
   "source_rows_extracted": 182,
   "translation_drafts": 30,
   "illustration_briefs": 30,
-  "illustrations_generated_and_saved": [323, 334],
-  "illustrations_pending": [305, 322],
+  "illustrations_generated_and_saved": [
+    323,
+    334
+  ],
+  "illustrations_pending": [
+    305,
+    322
+  ],
   "illustration_visual_review": {
     "method": "four approved references plus twelve generated images on one contact sheet; full-size inspection for generation output",
     "result": "pass_for_saved_323_334",
@@ -39,5 +51,21 @@
   "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
   "published_episodes_this_run": 0,
   "cumulative_published_episodes": 304,
-  "resume": "Continue the same batch. Regenerate and save episodes 305-322 illustrations, build episode JSON/HTML, complete ruby and Q01-Q10 checks, then recheck conflicts before deployment."
+  "resume": "同じ305〜334話。第305話の修正済み草稿と12点の保存済みWebPを保持。外部生成の残存状態を確認し、未保存18点を補う。コンタクトシート再作成・全点目視、底本照合、校正5回・推敲5回、ルビ典拠、全公開検査の後に公開。最新mainのトップページを保持。",
+  "recovery_check": {
+    "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
+    "rulebook": "v1.5 read in full",
+    "source_git_blob": "76aaad71114e188c62f33b70223c4d7d65064653",
+    "source_rows": 182,
+    "source_ids_contiguous_3003_3184": true,
+    "draft_ranges_match_all_30": true,
+    "translation_draft_commit": "2ced58dc7809c683fe009b4989c8d9df29524d2e",
+    "translation_draft_blob": "9b62ece7a31d685a5396f6686e0496f1bb00f6ac",
+    "episode_305_revision": "暦記載と下文の全文を補う第一段階の翻刻照合。官府・官符、校異、ルビと底本画像の照合は未完了。Q01〜Q03を合格としない。",
+    "saved_webp_323_334": "12ファイルのRIFF/WebPヘッダと宣言長・取得バイト数一致を確認。目視合格は前回台帳の記録。",
+    "contact_sheet": "取得したJPEGは終端マーカーがなく途中までしか表示できなかった。取得時の切断か保存ファイル自体の不具合か未確定。個別画像は維持し、必要ならコンタクトシートを再作成して目視する。",
+    "pending_external_generation_jobs": "IDや実行状態を確認できず。再生成前に照合。重複生成を避ける。",
+    "full_final_qa": "pending",
+    "release": "not_published"
+  }
 }

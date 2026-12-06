@@ -1,0 +1,40 @@
+name: Verify Azumakagami on GitHub Pages
+on:
+  workflow_dispatch:
+    inputs:
+      revision:
+        description: Full main commit SHA with the release files
+        required: true
+        type: string
+      first:
+        description: First episode to check
+        required: true
+        type: number
+      last:
+        description: Last episode to check
+        required: true
+        type: number
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify public files
+        env:
+          RELEASE_SHA: ${{ inputs.revision }}
+          FIRST_EPISODE: ${{ inputs.first }}
+          LAST_EPISODE: ${{ inputs.last }}
+        run: |
+          [[ "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git merge-base --is-ancestor "$RELEASE_SHA" HEAD
+          git checkout --detach "$RELEASE_SHA"
+          python3 scripts/azuma_verify_live.py "$FIRST_EPISODE" "$LAST_EPISODE" "$RELEASE_SHA"

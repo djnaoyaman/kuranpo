@@ -2,7 +2,7 @@
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
   "status": "interrupted",
   "started_at": "2026-12-06T16:00:36+09:00",
-  "checkpointed_at": "2026-12-06T21:11:38+09:00",
+  "checkpointed_at": "2026-12-06T21:12:36+09:00",
   "target_episodes": [
     305,
     334
@@ -42,7 +42,7 @@
     "Q05_Q08": "not_started",
     "Q10": "not_applicable_not_deployed",
     "ruby_source_verification": "first source-note annotation applied; 198 structurally valid ruby elements across 30 episodes; term-by-term completeness and rendered-display review pending",
-    "five_proofreads_and_five_revisions": "校正1/5は第305〜314話の10話を公式翻刻で実施。底本画像照合を含む残り20話と、全30話の校正2〜5・推敲1〜5は未完了。",
+    "five_proofreads_and_five_revisions": "校正1/5は第305〜324話の20話を公式翻刻で実施。底本画像照合を含む残り10話と、全30話の校正2〜5・推敲1〜5は未完了。",
     "bottom_text_scan_verification": "pending"
   },
   "illustration_recovery_note": "The previous checkpoint reported episodes 305-322 as generated, but no assets were present on the remote branch. They were regenerated in this run and are now saved as WebP files with recorded hashes. Episodes 323-334 remain the inspected files saved earlier in this run.",
@@ -71,7 +71,7 @@
       "reason": "公式翻刻傍訓と原文語句に基づく読み・語義の修正8件と機械構造検査を保存。実作業秒数はruntimeで確定する。"
     }
   ],
-  "resume": "同一第305〜334話を継続。校正1/5の第305〜314話を記録済み。次は第315〜324話の校正1を公式翻刻で行い、その後第325〜334話へ進む。底本画像照合・残る校正推敲・ページ生成・Q01〜Q10を省略しない。",
+  "resume": "同一第305〜334話を継続。校正1/5の第305〜324話を記録済み。次は第325〜334話の校正1を公式翻刻で完了する。底本画像照合・残る校正推敲・ページ生成・Q01〜Q10を省略しない。",
   "recovery_check": {
     "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
     "rulebook": "v1.5 read in full",
@@ -185,17 +185,20 @@
       "stage": "公式翻刻との範囲・脱落照合",
       "completed_episodes": [
         305,
-        314
+        324
       ],
-      "episode_pass_records": 10,
+      "episode_pass_records": 20,
       "source_ids": [
         3003,
-        3065
+        3117
       ],
-      "source_rows": 63,
-      "record": "notes/azumakagami/work/305-334/proofread-1-episodes-305-314.json",
+      "source_rows": 115,
+      "records": [
+        "notes/azumakagami/work/305-334/proofread-1-episodes-305-314.json",
+        "notes/azumakagami/work/305-334/proofread-1-episodes-315-324.json"
+      ],
       "bottom_image_collation": "pending",
-      "status": "partial_10_of_30"
+      "status": "partial_20_of_30"
     }
   }
 }

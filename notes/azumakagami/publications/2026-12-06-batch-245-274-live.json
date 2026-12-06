@@ -1,0 +1,56 @@
+{
+  "batch_id": "azuma-245-274-20261206T095953+0900",
+  "status": "published_and_verified",
+  "episodes": [245, 274],
+  "published_count": 30,
+  "cumulative_published_count": 274,
+  "source_ids": [2499, 2777],
+  "source_date_range": "寿永三年二月十六日〜四月十一日",
+  "next_unpublished": {
+    "date": "寿永三年四月十四日",
+    "source_id": 2778
+  },
+  "timings_jst": {
+    "production_started_at": "2026-12-06T09:59:53+09:00",
+    "preflight_completed_at": "2026-12-06T10:21:08+09:00",
+    "deployment_started_at": "2026-12-06T10:28:04+09:00",
+    "public_reflection_confirmed_at": "2026-12-06T10:32:26+09:00",
+    "post_deploy_checks_completed_at": "2026-12-06T10:32:26+09:00"
+  },
+  "durations": {
+    "production_proofreading_art_and_preflight": "PT21M15S",
+    "pre_deploy_packaging_and_conflict_recheck": "PT6M56S",
+    "deployment_to_public_reflection": "PT4M22S",
+    "production_start_to_post_deploy_completion": "PT32M33S",
+    "interruption_time": "PT0S"
+  },
+  "deployment": {
+    "repository": "djnaoyaman/kuranpo",
+    "branch": "main",
+    "commit": "c3b10c29a570ac74f46026e36dd675dc01b9162b",
+    "index_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+    "first_episode_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/245.html",
+    "last_episode_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/274.html"
+  },
+  "verification": {
+    "official_transcription_rows": 279,
+    "base_text_viewer": "continuous target range 111–123 loaded; representative scans 111, 114, 117, 120 and 123 visually checked",
+    "proofreads_per_episode": 5,
+    "revisions_per_episode": 5,
+    "final_proof_after_final_revision": true,
+    "ruby_rt": "30/30 episodes passed before deployment; episodes 245 and 274 confirmed live; repaired-series samples 35 and 64 also confirmed live",
+    "unique_episode_illustrations": 30,
+    "share_cards": "30 generated; episode 274 live card confirmed at 1200×630",
+    "responsive_browser_checks": 120,
+    "viewports": [320, 402, 430, 1440],
+    "bookmark_persistence": "three existing bookmarks remained visible on index and episodes 245 and 274 after navigation and reload",
+    "previous_next_navigation": "244↔245 and 245↔246 confirmed; episode 274 has 273 previous and no link to unpublished episode 275",
+    "fragment_links": "p-01 confirmed live on episodes 245 and 274",
+    "serial_dates": "episodes 1–274 continuous and ascending; episode 1 = 2020-04-17, episode 245 = 2020-12-17, episode 274 = 2021-01-15",
+    "real_publication_dates_preserved": "episode 1 live JSON-LD datePublished 2026-12-05 and dateModified 2026-12-06 remained separate from serial date 2020-04-17",
+    "chapter_navigation": "ten chapter cards live; chapters 1 and 2 linked to fixed anchors; chapters 3–10 show 準備中 without links; chapter 1 has 77 published episodes and chapter 2 has 197",
+    "discovery_check": "passed",
+    "sitemap_urls": 355
+  },
+  "known_unrelated_test_failure": "The site-wide date check reports the pre-existing basics.html visible-date mismatch; all 275 Azuma Kagami pages passed the targeted date check."
+}

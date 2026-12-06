@@ -923,6 +923,7 @@
 <link rel="stylesheet" href="assets/brand.css">
 <link rel="stylesheet" href="assets/home-color-photo.css?v=parallax-2">
 <script defer src="assets/home-color-photo.js?v=parallax-2"></script>
+<style>.az-book{scroll-margin-top:80px}.az-spread{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:32px;align-items:start}.az-cover{border:1px solid var(--line,#ccc);background:var(--card,#fafafa);padding:24px;text-align:center}.az-cover h3{font-size:clamp(32px,7vw,52px);font-weight:500;letter-spacing:.12em;margin:18px 0 8px}.az-cover p{font-size:13px;margin:8px 0}.az-cover img{display:block;width:100%;height:auto;margin:24px 0 12px}.az-cover .az-credit{font-size:12px;color:var(--ink-soft,#666)}.az-contents h3{font-size:23px;font-weight:500;margin:8px 0 16px}.az-kicker{font-size:12px;color:var(--ink-soft,#666);margin:0}.az-contents ol{padding:0;margin:0;list-style:none;border-top:1px solid var(--line,#ccc)}.az-contents li>a,.az-contents li>div{display:grid;grid-template-columns:3.5em minmax(0,1fr) 3em;gap:12px;align-items:start;padding:13px 0;border-bottom:1px solid var(--line,#ccc);text-decoration:none;line-height:1.65}.az-num,.az-state{font-size:12px;color:var(--ink-soft,#666);padding-top:3px}.az-state{text-align:right;white-space:nowrap}.az-name{font-size:16px;overflow-wrap:anywhere}.az-name small{display:block;font-size:11px;color:var(--ink-soft,#666);margin-top:3px}.az-all{display:block;margin-top:18px;font-size:14px}.az-contents li>div{color:var(--ink-soft,#666)}@media(max-width:640px){.az-spread{grid-template-columns:1fr;gap:24px}.az-cover{max-width:340px;margin:auto;width:100%}}</style>
 </head>
 <body data-page="index">
 
@@ -933,7 +934,7 @@
       <a href="#chapters" data-i18n="nav.courses">コース一覧</a>
       <a href="basics.html" data-i18n="nav.basics">基礎知識</a>
       <a href="history.html" data-i18n="nav.history">歴史知識</a>
-      <a href="#essays">随筆</a>
+      <a href="#azumakagami-book">吾妻鏡</a><a href="#essays">随筆</a>
       <a href="profile.html" data-i18n="nav.profile">編者</a>
     </nav>
     <button class="hamburger" id="hamburgerBtn" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
@@ -956,7 +957,7 @@
   <a class="drawer-link dl-set" data-tab="timeline" href="#tab-timeline"><i class="sw sw-timeline"></i><span class="dl-set-t">年表でめぐる</span><span class="n">10</span></a>
   <p class="drawer-label">歩く前に、読む</p>
   <a class="drawer-link" href="#essays">くらんぽ随筆</a>
-  <a class="drawer-link" href="azumakagami/">[新規連載] 吾妻鏡</a>
+  <a class="drawer-link" href="#azumakagami-book">[新規連載] 吾妻鏡</a>
   <a class="drawer-link" href="basics.html">歩く前の基礎知識</a>
   <a class="drawer-link" href="history.html">コース別・歴史の基本知識</a>
   <a class="drawer-link" href="timeline.html">鎌・くらんぽ年表</a>
@@ -990,165 +991,10 @@
   </figcaption>
 </figure>
 
-<section class="local-events" id="local-events" aria-labelledby="local-events-heading" hidden>
-  <h2 class="choose-q" id="local-events-heading">鎌倉の催し</h2>
-  <div class="local-events-grid">
-  <article class="local-event" id="event-amadera" data-local-event="amadera" data-start="2026-09-19" data-end="2026-11-28" hidden>
-    <p class="event-period"><span data-event-status></span>｜企画展｜<time datetime="2026-11-28">2026年11月28日（土）まで</time></p>
-    <h3>鎌倉の尼寺</h3>
-    <p class="event-venue">鎌倉歴史文化交流館</p>
-    <p class="event-links"><a href="knowledge/g10.html#amadera-exhibition-2026" aria-label="「尼寺と女性たちの鎌倉」を読む">関連コース</a><a href="https://www.shonan-sh.jp/events/amadera/">展示案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-reigenkaku" data-local-event="reigenkaku" data-start="2026-11-28" data-end="2026-11-29" hidden>
-    <h3><a href="knowledge/g11.html#event-near-reigenkaku">霊源閣 特別公開 <small>長谷の寄り道</small></a></h3>
-    <p class="event-period"><time datetime="2026-11-28">11月28日（土）</time>・<time datetime="2026-11-29">29日（日）</time>｜10:00〜16:00</p>
-  </article>
-  <article class="local-event local-event--brief" id="event-muju" data-local-event="muju" data-start="2026-12-12" data-display-from="2026-11-29" data-end="2027-02-27" hidden>
-    <h3><a href="knowledge/ti2.html#event-muju-kamakura">生誕800年 無住がみた鎌倉</a></h3>
-    <p class="event-period"><span data-event-status></span>｜<time datetime="2026-12-12">2026年12月12日</time>〜<time datetime="2027-02-27">2027年2月27日</time></p>
-    <p class="event-venue">鎌倉歴史文化交流館 別館</p>
-  </article>
-  <article class="local-event local-event--brief" id="event-zuisenji700" data-local-event="zuisenji700" data-start="2026-10-24" data-display-from="2026-11-25" data-end="2026-12-06" hidden>
-    <h3><a href="knowledge/g2.html#event-at-zuisenji700">瑞泉寺七百年 <small>鎌倉国宝館</small></a></h3>
-    <p class="event-period"><time datetime="2026-12-06">12月6日まで</time></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-kokuhoukan-closure-2026" data-local-event="kokuhoukan-closure-2026" data-start="2026-12-08" data-display-from="2026-12-04" data-end="2027-03-31" hidden>
-    <h3><a href="knowledge/g2.html#notice-kokuhoukan-closure-2026">鎌倉国宝館 <ruby>臨時休館<rt>りんじきゅうかん</rt></ruby></a></h3>
-    <p class="event-period"><time datetime="2026-12-08">12月8日</time>〜<time datetime="2027-03-31">2027年3月31日</time>（工事のため・予定）</p>
-  </article>
-  <article class="local-event" id="event-hasedera" data-local-event="hasedera" data-start="2026-11-21" data-end="2026-12-06" hidden>
-    <p class="event-period"><span data-event-status></span>｜2026年 <time datetime="2026-11-21">11月21日</time>〜<time datetime="2026-12-06">12月6日</time></p>
-    <h3>長谷寺 秋の夜間特別拝観</h3>
-    <p class="event-venue">日没〜19:00閉門（19:30閉山）</p>
-    <p class="event-links"><a href="knowledge/g11.html#event-at-hasedera">コースを見る</a><a href="https://www.hasedera.jp/2026/11/24185/">公式案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-chojuji-autumn" data-local-event="chojuji-autumn" data-start="2026-11-23" data-end="2026-12-07" hidden>
-    <h3><a href="knowledge/c2.html#event-at-chojuji-autumn">長寿寺 秋の特別拝観</a></h3>
-    <p class="event-period"><span data-event-status></span><br><time datetime="2026-12-07">12月7日まで</time></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-sugimotodera-kaicho" data-local-event="sugimotodera-kaicho" data-start="2026-12-05" data-end="2026-12-13" data-display-from="2026-11-25" hidden>
-    <h3><a href="knowledge/g1.html#event-at-sugimotodera-kaicho">杉本寺 午年特別開帳</a></h3>
-    <p class="event-period"><span data-event-status></span><br>12月<time data-event-day="2026-12-05" datetime="2026-12-05">5</time><span class="event-day-separator">・</span><time data-event-day="2026-12-06" datetime="2026-12-06">6</time><span class="event-day-separator">・</span><time data-event-day="2026-12-12" datetime="2026-12-12">12</time><span class="event-day-separator">・</span><time data-event-day="2026-12-13" datetime="2026-12-13">13</time>日</p>
-  </article>
-  <article class="local-event local-event--brief" id="event-hasedera-kaicho" data-local-event="hasedera-kaicho" data-start="2026-11-18" data-end="2026-12-18" hidden>
-    <h3><a href="knowledge/g11.html#event-at-hasedera-kaicho">長谷寺 十一面観音の全身総開帳</a></h3>
-    <p class="event-period"><span data-event-status></span><br><time datetime="2026-12-18">12月18日まで</time></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-engakuji-zazen-pause" data-local-event="engakuji-zazen-pause" data-start="2026-12-26" data-end="2027-01-03" data-display-from="2026-12-23" hidden>
-    <h3><a href="knowledge/re1.html#event-at-engakuji-zazen-pause">円覚寺 居士林の定例坐禅会は休会</a></h3>
-    <p class="event-period"><time datetime="2026-12-26">12月26日</time>〜<time datetime="2027-01-03">1月3日</time>。拝観休止のお知らせではありません。</p>
-    <p class="event-links"><a href="https://www.engakuji.or.jp/news/39301/">公式案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-kotokuin-december-hours" data-local-event="kotokuin-december-hours" data-start="2026-12-12" data-end="2026-12-13" data-display-from="2026-12-03" hidden>
-    <h3><a href="knowledge/g11.html#event-at-kotokuin-december-hours">高徳院（鎌倉大仏） 12月13日は11時開門</a></h3>
-    <p class="event-period">2026年<time datetime="2026-12-13">12月13日（日）</time>は大掃除のため11:00開門。<time datetime="2026-12-12">12月12日（土）</time>は寺務所と直営売店のみ16:15終了。</p>
-    <p class="event-links"><a href="https://www.kotoku-in.jp/site/">公式案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-hasedera-new-year" data-local-event="hasedera-new-year" data-start="2026-12-31" data-end="2027-01-01" data-display-from="2026-12-24" hidden>
-    <h3><a href="knowledge/g11.html#event-at-hasedera-new-year">長谷寺 年越しの拝観</a></h3>
-    <p class="event-period">2026年<time datetime="2026-12-31">12月31日</time> 23:00再開門、2027年<time datetime="2027-01-01">1月1日</time> 8:00まで無料拝観。</p>
-    <p class="event-links"><a href="https://www.hasedera.jp/2026/11/11183/">公式案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-hasedera-kannon-pilgrimage" data-local-event="hasedera-kannon-pilgrimage" data-start="2026-08-29" data-display-from="2026-11-25" data-end="2026-12-06" hidden>
-    <h3><a href="knowledge/g11.html#event-at-hasedera-kannon-pilgrimage">長谷寺 観音ミュージアム 大竹五洋の観音巡礼</a></h3>
-    <p class="event-period"><span data-event-status></span><br><time datetime="2026-12-06">12月6日まで</time></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-hasedera-museum-closure-2026" data-local-event="hasedera-museum-closure-2026" data-start="2026-12-07" data-display-from="2026-12-04" data-end="2026-12-11" hidden>
-    <h3><a href="knowledge/g11.html#event-at-hasedera-museum-closure-2026">長谷寺 観音ミュージアムの<ruby>休館<rt>きゅうかん</rt></ruby></a></h3>
-    <p class="event-period">2026年<time datetime="2026-12-07">12月7日</time>〜<time datetime="2026-12-11">11日</time>。<ruby>展示替<rt>てんじが</rt></ruby>えのため、ミュージアムのみ。</p>
-    <p class="event-links"><a href="https://www.kannon-museum.jp/">公式案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-hasedera-museum-hatsufuku" data-local-event="hasedera-museum-hatsufuku" data-start="2026-12-12" data-display-from="2026-12-10" data-end="2027-03-07" hidden>
-    <h3><a href="knowledge/g11.html#event-at-hasedera-museum-hatsufuku">長谷寺 観音ミュージアム <ruby>初福<rt>はつふく</rt></ruby></a></h3>
-    <p class="event-period"><span data-event-status></span>｜<time datetime="2026-12-12">2026年12月12日</time>〜<time datetime="2027-03-07">2027年3月7日</time></p>
-    <p class="event-links"><a href="https://www.kannon-museum.jp/2026/12/2511/">公式案内</a></p>
-  </article>
-  <article class="local-event" id="event-kenchoji" data-local-event="kenchoji" data-start="2026-10-29" data-end="2026-12-06" hidden>
-    <p class="event-period"><span data-event-status></span>｜2026年 <time datetime="2026-10-29">10月29日</time>〜<time datetime="2026-12-06">12月6日</time></p>
-    <h3>建長寺 ZEN NIGHT KAMAKURA</h3>
-    <p class="event-venue">17:00〜20:00（最終受付19:30）</p>
-    <p class="event-links"><a href="knowledge/g4.html#event-at-kenchoji">コースを見る</a><a href="https://www.viestyle.co.jp/news/vie-presents-zen-night-kamakura/">公式案内</a></p>
-  </article>
-  <article class="local-event" id="event-kakuonji" data-local-event="kakuonji" data-start="2026-11-25" data-end="2026-12-10" data-display-from="2026-11-24" hidden>
-    <p class="event-period"><span data-event-status></span>｜2026年 <time datetime="2026-11-25">11月25日</time>〜<time datetime="2026-12-10">12月10日</time></p>
-    <h3>覚園寺 紅葉特別拝観</h3>
-    <p class="event-venue">9:00〜19:00（最終受付18:40、夕刻から点灯）</p>
-    <p class="event-links"><a href="knowledge/g8.html#event-at-kakuonji">コースを見る</a><a href="https://kamakura894do.com/whatsnew.html">公式案内</a></p>
-  </article>
-  <article class="local-event" id="event-hokokuji" data-local-event="hokokuji" data-start="2026-12-11" data-end="2026-12-19" data-display-from="2026-11-24" hidden>
-    <p class="event-period"><span data-event-status></span>｜2026年 <span data-event-day="2026-12-11"><time datetime="2026-12-11">12月11日（金）</time></span><span class="event-day-separator">・</span><span data-event-day="2026-12-19"><time datetime="2026-12-19">12月19日（土）</time></span>のみ</p>
-    <h3>報国寺 夜間特別拝観</h3>
-    <p class="event-venue">18:00〜20:00・人数限定</p>
-    <p class="event-links"><a href="knowledge/g9.html#event-at-hokokuji">コースを見る</a><a href="https://www.trip-kamakura.com/subsite/topics.php?id=122">公式案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-hokokuji-january" data-local-event="hokokuji-january" data-start="2027-01-08" data-end="2027-01-16" data-display-from="2026-12-20" hidden>
-    <h3><a href="knowledge/g9.html#event-at-hokokuji-january">報国寺 夜間特別拝観</a></h3>
-    <p class="event-period"><span data-event-status></span>｜2027年 <span data-event-day="2027-01-08"><time datetime="2027-01-08">1月8日（金）</time></span> <span class="event-day-separator">・</span><span data-event-day="2027-01-16"><time datetime="2027-01-16">1月16日（土）</time></span>のみ</p>
-    <p class="event-venue">18:00〜20:00・人数限定</p>
-    <p class="event-links"><a href="https://www.trip-kamakura.com/subsite/topics.php?id=122">公式案内</a></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-izakama-kakuonji" data-local-event="izakama-kakuonji" data-start="2026-12-06" data-display-from="2026-11-29" data-end="2026-12-13" hidden>
-    <h3><a href="knowledge/g8.html#event-at-izakama-kakuonji">ガイドと歩く覚園寺</a></h3>
-    <p class="event-period"><span data-event-status></span>｜12月<time data-event-day="2026-12-06" datetime="2026-12-06">6</time><span class="event-day-separator">・</span><time data-event-day="2026-12-13" datetime="2026-12-13">13</time>日</p>
-  </article>
-  <article class="local-event local-event--brief" id="event-engakuji-zazen" data-local-event="engakuji-zazen" data-start="2026-12-09" data-display-from="2026-11-30" data-end="2026-12-09" hidden>
-    <h3><a href="knowledge/re1.html#event-at-engakuji-zazen">円覚寺 夜の初心者向け坐禅会</a></h3>
-    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2026-12-09" datetime="2026-12-09">12月9日（水）</time> 19:00〜20:30・要予約</p>
-  </article>
-  <article class="local-event local-event--brief" id="event-gochinza" data-local-event="gochinza" data-start="2026-12-16" data-display-from="2026-12-10" data-end="2026-12-16" hidden>
-    <h3><a href="knowledge/g2.html#event-at-gochinza">鶴岡八幡宮 御鎮座記念祭</a></h3>
-    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2026-12-16" datetime="2026-12-16">12月16日（水）</time> 17時頃から（予定）</p>
-  </article>
-  <article class="local-event local-event--brief" id="event-kenchoji-butsuga" data-local-event="kenchoji-butsuga" data-start="2026-12-16" data-display-from="2026-12-10" data-end="2026-12-20" hidden>
-    <h3><a href="knowledge/g4.html#event-at-kenchoji-butsuga">建長寺 龍王殿 寺田しのぶ仏画展</a></h3>
-    <p class="event-period"><span data-event-status></span>｜2026年<time datetime="2026-12-16">12月16日</time>〜<time datetime="2026-12-20">20日</time></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-izakama-kita" data-local-event="izakama-kita" data-start="2026-12-20" data-display-from="2026-12-14" data-end="2026-12-20" hidden>
-    <h3><a href="knowledge/g4.html#event-at-izakama-kita">ガイドと歩く明月院・建長寺</a></h3>
-    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2026-12-20" datetime="2026-12-20">12月20日（日）</time></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-kakuonji-winter" data-local-event="kakuonji-winter" data-start="2026-12-20" data-display-from="2026-12-17" data-end="2027-01-07" hidden>
-    <h3><a href="knowledge/g8.html#kakuonji-winter-hours">覚園寺 通常拝観の休止</a></h3>
-    <p class="event-period"><time datetime="2026-12-20">2026年12月20日</time>〜<time datetime="2027-01-07">2027年1月7日</time>。元日から薬師堂まで参拝可</p>
-  </article>
-  <article class="local-event local-event--brief" id="event-koshinpo" data-local-event="koshinpo" data-start="2026-10-09" data-display-from="2026-11-25" data-end="2027-01-24" hidden>
-    <h3><a href="knowledge/g2.html#event-at-koshinpo">鶴岡八幡宮の古神宝展</a></h3>
-    <p class="event-period"><time datetime="2027-01-24">1月24日まで</time></p>
-  </article>
-  <article class="local-event local-event--brief" id="event-seven-gods-walk-2027" data-local-event="seven-gods-walk-2027" data-display-from="2026-12-03" data-start="2027-01-23" data-end="2027-01-23" hidden>
-    <h3><a href="knowledge/re1.html#event-at-seven-gods-walk-2027">七福神めぐり謎解きウォーク</a></h3>
-    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2027-01-23" datetime="2027-01-23">2027年1月23日（土）</time></p>
-    <p class="event-venue">鎌倉市役所前庭から。事前申込は1月15日まで。</p>
-  </article>
-  </div>
-  <script defer src="assets/local-events.js?v=20261124a"></script>
-</section>
-
 <section class="picks" aria-label="はじめての方と、今月のおすすめ">
   <div class="pick"><h2 class="sec-label">はじめての一本</h2><ul class="routes"><li class="route route-pick" data-set="geo" data-dur="1" data-areas="station" data-kids="1" data-spots="杉本寺|大巧寺"><a href="knowledge/g1.html"><span class="r-no">01</span><span class="r-title">古代信仰の基層</span><span class="r-theme"><ruby>杉本寺<rt>すぎもとでら</rt></ruby>の石段には、今も足を乗せられません。頼朝が鎌倉に来るより450年も前——この土地には、もう祈りの場所がありました。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:48.6%"></i><i class="r-dot" style="left:91.3%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>鎌倉駅東口</span><span>鎌倉駅東口</span></span><span class="r-spots">杉本寺・<ruby>大巧寺<rt>だいぎょうじ</rt></ruby></span><span class="r-meta"><span>1時間</span><span>徒歩約3.3km</span></span></a></li></ul></div>
   <div class="pick" id="monthPick"><h2 class="sec-label">今月の一本</h2><ul class="routes"><li class="route route-pick" data-months="2" hidden data-set="geo" data-dur="2.5" data-areas="station" data-spots="勝長寿院跡|大倉幕府跡|法華堂跡|永福寺跡|荏柄天神社"><a href="knowledge/g3.html"><span class="r-no">03</span><span class="r-title">頼朝の<ruby>菩提<rt>ぼだい</rt></ruby>と草創期の鎌倉</span><span class="r-theme"><span class="r-when">2月・梅</span><ruby>荏柄天神社<rt>えがらてんじんしゃ</rt></ruby>は梅の名所。<ruby>祭神<rt>さいじん</rt></ruby>・<ruby class="o1">菅原道真<rt>すがわらのみちざね</rt></ruby>ゆかりの花でもあります。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:29.4%"></i><i class="r-dot" style="left:41.2%"></i><i class="r-dot" style="left:47.1%"></i><i class="r-dot" style="left:64.7%"></i><i class="r-dot" style="left:79.4%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>鎌倉駅東口</span><span><ruby>鎌倉宮<rt>かまくらぐう</rt></ruby>バス停</span></span><span class="r-spots"><ruby class="o2">勝長寿院跡<rt>しょうちょうじゅいんあと</rt></ruby>・<ruby>大倉幕府跡<rt>おおくらばくふあと</rt></ruby>・<ruby>法華堂跡<rt>ほっけどうあと</rt></ruby>・<ruby>永福寺跡<rt>ようふくじあと</rt></ruby>・<ruby>荏柄天神社<rt>えがらてんじんしゃ</rt></ruby></span><span class="r-meta"><span>2.5時間</span><span>徒歩約3.2km</span></span></a></li><li class="route route-pick" data-months="3,4" hidden data-set="geo" data-dur="1.5" data-areas="station" data-kids="1" data-spots="鶴岡八幡宮|段葛|由比若宮（元八幡）"><a href="knowledge/g2.html"><span class="r-no">02</span><span class="r-title">頼朝、鎌倉に入る</span><span class="r-theme"><span class="r-when">3〜4月・桜</span><ruby class="o1">段葛<rt>だんかずら</rt></ruby>・<ruby class="o1">鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>の参道は桜の名所。段葛は舗装が新しくなり、特に歩きやすくなっています。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:35.6%"></i><i class="r-dot" style="left:35.6%"></i><i class="r-dot" style="left:74.0%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>鎌倉駅東口</span><span>鎌倉駅東口</span></span><span class="r-spots">鶴岡八幡宮・段葛・<ruby>由比若宮<rt>ゆいわかみや</rt></ruby>（元八幡）</span><span class="r-meta"><span>1.5時間</span><span>徒歩約2.5km</span></span></a></li><li class="route route-pick" data-months="5" hidden data-set="geo" data-dur="2" data-areas="kitakamakura" data-spots="円覚寺|東慶寺|浄智寺"><a href="knowledge/g5.html"><span class="r-no">05</span><span class="r-title"><ruby>蒙古襲来<rt>もうこしゅうらい</rt></ruby>と鎮魂の寺</span><span class="r-theme"><span class="r-when">5月・新緑</span><ruby>円覚寺<rt>えんがくじ</rt></ruby>・<ruby>東慶寺<rt>とうけいじ</rt></ruby>は、新緑の時期の木漏れ日が特に美しいといわれます。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:16.4%"></i><i class="r-dot" style="left:56.7%"></i><i class="r-dot" style="left:97.0%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>北鎌倉駅</span><span><ruby>浄智寺<rt>じょうちじ</rt></ruby>前</span></span><span class="r-spots">円覚寺・東慶寺・浄智寺</span><span class="r-meta"><span>2時間</span><span>徒歩約0.7km</span></span></a></li><li class="route route-pick" data-months="6" hidden data-set="geo" data-dur="2.5" data-areas="kitakamakura" data-spots="明月院|建長寺|円応寺"><a href="knowledge/g4.html"><span class="r-no">04</span><span class="r-title">北条氏と禅宗の輸入</span><span class="r-theme"><span class="r-when">6月・あじさい</span><ruby>明月院<rt>めいげついん</rt></ruby>はあじさいの名所として知られ、この時期だけ本堂後庭園も特別公開されます。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:29.9%"></i><i class="r-dot" style="left:54.0%"></i><i class="r-dot" style="left:75.5%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>北鎌倉駅</span><span><ruby>建長寺<rt>けんちょうじ</rt></ruby>バス停</span></span><span class="r-spots">明月院・建長寺・<ruby>円応寺<rt>えんのうじ</rt></ruby></span><span class="r-meta"><span>2.5時間</span><span>徒歩約3.5km</span></span></a></li><li class="route route-pick" data-months="6" hidden data-set="geo" data-dur="2" data-areas="hase" data-kids="1" data-spots="高徳院（鎌倉大仏）|長谷寺|甘縄神明神社"><a href="knowledge/g11.html"><span class="r-no">11</span><span class="r-title">江戸期、鎌倉が「名所」になる</span><span class="r-theme"><span class="r-when">6月・あじさい</span><ruby>長谷寺<rt>はせでら</rt></ruby>も紫陽花路が有名。大仏とあわせて歩けます。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:40.6%"></i><i class="r-dot" style="left:55.2%"></i><i class="r-dot" style="left:76.1%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span><ruby>長谷<rt>はせ</rt></ruby>駅</span><span>長谷駅</span></span><span class="r-spots"><ruby>高徳院<rt>こうとくいん</rt></ruby>（鎌倉大仏）・長谷寺・<ruby>甘縄神明神社<rt>あまなわしんめいじんじゃ</rt></ruby></span><span class="r-meta"><span>2時間</span><span>徒歩約2.2km</span></span></a></li><li class="route route-pick" data-months="7,8" hidden data-set="geo" data-dur="1.5" data-areas="hase" data-spots="極楽寺|成就院|星井寺|稲村ヶ崎公園"><a href="knowledge/g13.html"><span class="r-no">13</span><span class="r-title"><ruby>新田義貞<rt>にったよしさだ</rt></ruby>、<ruby>稲村ヶ崎<rt>いなむらがさき</rt></ruby>伝説</span><span class="r-theme"><span class="r-when">7〜8月・海辺</span>稲村ヶ崎は海水浴シーズンの行き帰りにも寄りやすい、海に面したコース。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:11.8%"></i><i class="r-dot" style="left:41.2%"></i><i class="r-dot" style="left:47.1%"></i><i class="r-dot" style="left:88.2%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span><ruby>極楽寺<rt>ごくらくじ</rt></ruby>駅</span><span>稲村ヶ崎駅</span></span><span class="r-spots">極楽寺・<ruby class="o1">成就院<rt>じょうじゅいん</rt></ruby>・<ruby>星井寺<rt>ほしいでら</rt></ruby>・稲村ヶ崎公園</span><span class="r-meta"><span>1.5時間</span><span>徒歩約1.6km</span></span></a></li><li class="route route-pick" data-months="9,10" data-set="geo" data-dur="3" data-areas="station" data-spots="宝戒寺|東勝寺跡|鎌倉宮|覚園寺|瑞泉寺"><a href="knowledge/g8.html"><span class="r-no">08</span><span class="r-title">幕府滅亡と<ruby class=o1>南北朝<rt>なんぼくちょう</rt></ruby>の悲劇</span><span class="r-theme"><span class="r-when">9〜10月・彼岸花</span><ruby>覚園寺<rt>かくおんじ</rt></ruby>周辺は彼岸花（曼珠沙華）が見られることで知られる時期。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:21.2%"></i><i class="r-dot" style="left:35.3%"></i><i class="r-dot" style="left:60.5%"></i><i class="r-dot" style="left:71.7%"></i><i class="r-dot" style="left:97.0%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>鎌倉駅東口</span><span><ruby>瑞泉寺<rt>ずいせんじ</rt></ruby>バス停</span></span><span class="r-spots"><ruby>宝戒寺<rt>ほうかいじ</rt></ruby>・<ruby>東勝寺跡<rt>とうしょうじあと</rt></ruby>・鎌倉宮・<ruby>覚園寺<rt>かくおんじ</rt></ruby>・瑞泉寺</span><span class="r-meta"><span>3時間</span><span>徒歩約3.4km</span></span></a></li><li class="route route-pick" data-months="11,12" hidden data-set="geo" data-dur="2" data-areas="kanazawa" data-spots="浄妙寺|報国寺|明王院"><a href="knowledge/g9.html"><span class="r-no">09</span><span class="r-title">足利氏と<ruby>金沢街道<rt>かなざわかいどう</rt></ruby></span><span class="r-theme"><span class="r-when">11〜12月・紅葉</span><ruby>報国寺<rt>ほうこくじ</rt></ruby>の竹林と紅葉の組み合わせが見どころ。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:12.1%"></i><i class="r-dot" style="left:36.4%"></i><i class="r-dot" style="left:78.8%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span><ruby class="o1">浄明寺<rt>じょうみょうじ</rt></ruby>バス停</span><span><ruby>十二所<rt>じゅうにそ</rt></ruby>バス停</span></span><span class="r-spots"><ruby class="o1">浄妙寺<rt>じょうみょうじ</rt></ruby>・報国寺・<ruby class="o1">明王院<rt>みょうおういん</rt></ruby></span><span class="r-meta"><span>2時間</span><span>徒歩約1.6km</span></span></a></li><li class="route route-pick" data-months="11,12" hidden data-set="geo" data-dur="3" data-areas="station" data-spots="宝戒寺|東勝寺跡|鎌倉宮|覚園寺|瑞泉寺"><a href="knowledge/g8.html"><span class="r-no">08</span><span class="r-title">幕府滅亡と<ruby class=o1>南北朝<rt>なんぼくちょう</rt></ruby>の悲劇</span><span class="r-theme"><span class="r-when">11〜12月・紅葉</span>覚園寺・瑞泉寺は、紅葉の名所としても知られています。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:21.2%"></i><i class="r-dot" style="left:35.3%"></i><i class="r-dot" style="left:60.5%"></i><i class="r-dot" style="left:71.7%"></i><i class="r-dot" style="left:97.0%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>鎌倉駅東口</span><span>瑞泉寺バス停</span></span><span class="r-spots">宝戒寺・東勝寺跡・鎌倉宮・<ruby>覚園寺<rt>かくおんじ</rt></ruby>・瑞泉寺</span><span class="r-meta"><span>3時間</span><span>徒歩約3.4km</span></span></a></li><li class="route route-pick" data-months="1" hidden data-set="complete" data-dur="2" data-areas="station" data-kids="1" data-spots="佐助稲荷神社|銭洗弁財天宇賀福神社|葛原岡神社"><a href="knowledge/c1.html"><span class="r-no">C1</span><span class="r-title"><ruby>源氏山<rt>げんじやま</rt></ruby>・銭洗弁天エリア</span><span class="r-theme"><span class="r-when">1月・初詣</span><ruby>佐助<rt>さすけ</rt></ruby>稲荷・<ruby class="o1">銭洗弁財天<rt>ぜにあらいべんざいてん</rt></ruby>は初詣や一年の計を立てる参拝先として人気。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:31.2%"></i><i class="r-dot" style="left:45.3%"></i><i class="r-dot" style="left:61.8%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>鎌倉駅西口</span><span>鎌倉駅西口</span></span><span class="r-spots"><ruby>佐助稲荷神社<rt>さすけいなりじんじゃ</rt></ruby>・<ruby>銭洗弁財天宇賀福神社<rt>ぜにあらいべんざいてんうがふくじんじゃ</rt></ruby>・<ruby>葛原岡神社<rt>くずはらおかじんじゃ</rt></ruby></span><span class="r-meta"><span>2時間</span><span>徒歩約4.0km</span></span></a></li><li class="route route-pick" data-months="1" hidden data-set="geo" data-dur="2.5" data-areas="ofuna" data-spots="龍宝寺|常楽寺|大船観音寺"><a href="knowledge/g12.html"><span class="r-no">12</span><span class="r-title"><ruby>玉縄<rt>たまなわ</rt></ruby>北条氏と昭和への接続</span><span class="r-theme"><span class="r-when">1月・初詣</span><ruby>大船<rt>おおふな</rt></ruby>観音は、除夜の鐘や初詣で賑わいます。</span><span class="r-line" aria-hidden="true"><i class="r-end" style="left:3%"></i><i class="r-dot" style="left:27.5%"></i><i class="r-dot" style="left:58.2%"></i><i class="r-dot" style="left:84.7%"></i><i class="r-end" style="left:97%"></i></span><span class="r-ends"><span>大船駅</span><span>大船駅</span></span><span class="r-spots"><ruby>龍宝寺<rt>りゅうほうじ</rt></ruby>・<ruby>常楽寺<rt>じょうらくじ</rt></ruby>・<ruby>大船観音寺<rt>おおふなかんのんじ</rt></ruby></span><span class="r-meta"><span>2.5時間</span><span>徒歩約4.6km</span></span></a></li></ul>
     <details class="year"><summary>季節ごとの一本を、一年分見る</summary><ul class="year-list"><li><span class="yr-when">2月・梅</span><a href="knowledge/g3.html">頼朝の菩提と草創期の鎌倉</a></li><li><span class="yr-when">3〜4月・桜</span><a href="knowledge/g2.html">頼朝、鎌倉に入る</a></li><li><span class="yr-when">5月・新緑</span><a href="knowledge/g5.html">蒙古襲来と鎮魂の寺</a></li><li><span class="yr-when">6月・あじさい</span><a href="knowledge/g4.html">北条氏と禅宗の輸入</a></li><li><span class="yr-when">6月・あじさい</span><a href="knowledge/g11.html">江戸期、鎌倉が「名所」になる</a></li><li><span class="yr-when">7〜8月・海辺</span><a href="knowledge/g13.html"><ruby>新田義貞<rt>にったよしさだ</rt></ruby>、稲村ヶ崎伝説</a></li><li><span class="yr-when">9〜10月・彼岸花</span><a href="knowledge/g8.html">幕府滅亡と<ruby class=o1>南北朝<rt>なんぼくちょう</rt></ruby>の悲劇</a></li><li><span class="yr-when">11〜12月・紅葉</span><a href="knowledge/g9.html">足利氏と金沢街道</a></li><li><span class="yr-when">11〜12月・紅葉</span><a href="knowledge/g8.html">幕府滅亡と<ruby class=o1>南北朝<rt>なんぼくちょう</rt></ruby>の悲劇</a></li><li><span class="yr-when">1月・初詣</span><a href="knowledge/c1.html">源氏山・銭洗弁天エリア</a></li><li><span class="yr-when">1月・初詣</span><a href="knowledge/g12.html">玉縄北条氏と昭和への接続</a></li></ul></details></div>
-</section>
-
-<section class="read" id="essays" aria-labelledby="essays-heading">
-  <header><h2 class="choose-q" id="essays-heading">くらんぽ随筆</h2></header>
-  <ul class="read-list">
-    <li><a href="essay-azumakagami-mirror.html">
-      <span class="rd-t">「難しかった」から始まる吾妻鏡</span>
-      <span class="rd-d">仲間が買った一冊と、「難しかった」という感想。八百年前の人間に会うために、現代語訳の連載を始める。</span>
-      <span class="rd-go" aria-hidden="true">→</span>
-    </a></li>
-    <li><a href="essay-yoritomo-house.html">
-      <span class="rd-t">頼朝の家は、いつ幕府になったのか</span>
-      <span class="rd-d">大蔵幕府の石碑に刻まれた「後」の一字から、五人の歴史家が考えた幕府の始まりをたどる。</span>
-      <span class="rd-go" aria-hidden="true">→</span>
-    </a></li>
-    <li><a href="essay-hojo-gumi.html">
-      <span class="rd-t">鎌倉幕府は何組ですか</span>
-      <span class="rd-d">京都の教室で幕府についたあだ名を追って、鎌倉の小学校の前に立つ。</span>
-      <span class="rd-go" aria-hidden="true">→</span>
-    </a></li>
-  </ul>
 </section>
 
 <section class="choose" id="chapters">
@@ -1375,11 +1221,170 @@
   </ol>
 </section>
 
-<section class="read">
-  <header><h2 class="choose-q">歩く前に、読む</h2></header>
-  <ul class="read-list"><li><a href="azumakagami/"><span class="rd-t">[新規連載] 吾妻鏡　くらんぽ現代語訳</span><span class="rd-d">京で発せられた令旨が、伊豆の頼朝のもとへ。巻一を第一話から読む。</span><span class="rd-go">→</span></a></li><li><a href="basics.html"><span class="rd-t">歩く前の基礎知識</span><span class="rd-d"><ruby class="o1">切通<rt>きりどおし</rt></ruby>・谷戸・鎌倉五山など、コースに断りなく出てくる言葉。</span><span class="rd-go">→</span></a></li><li><a href="history.html"><span class="rd-t">コース別・歴史の基本知識</span><span class="rd-d">神社仏閣を見る7つの視点と、エリア別・コンプリート版の歴史解説。</span><span class="rd-go">→</span></a></li><li><a href="timeline.html"><span class="rd-t">鎌・くらんぽ年表</span><span class="rd-d">7つの時期と、その頃に建てられた寺社。</span><span class="rd-go">→</span></a></li><li><a href="persons.html"><span class="rd-t">鎌・くらんぽ人物相関図</span><span class="rd-d">源氏・北条氏・足利氏など、一族と人の関係。</span><span class="rd-go">→</span></a></li><li><a href="religions.html"><span class="rd-t">鎌・くらんぽ宗教関係図</span><span class="rd-d">新しい仏教が次々に生まれた理由と、宗派どうしに起きた出来事。</span><span class="rd-go">→</span></a></li><li><a href="photos.html"><span class="rd-t">古写真で歩く鎌倉</span><span class="rd-d">幕末から明治の大仏と、取り壊される前の八幡宮の塔。</span><span class="rd-go">→</span></a></li><li><a href="quiz.html"><span class="rd-t">鎌・くらんぽクイズ</span><span class="rd-d">歩いた後に、テーマごとの「編」で確かめるドリル。</span><span class="rd-go">→</span></a></li></ul>
-<figure class="plate"><div class="pl-frame"><img src="img/old/ndl-meisho-daibutsu.jpg" data-fb="https://ndlsearch.ndl.go.jp/files/imagebank/dc/762809_180a.jpg|https://ndlsearch.ndl.go.jp/files/imagebank/dc_t/762809_180a.webp" alt="『日本之名勝』の「大仏」｜鎌・くらんぽ（クランポック制作）" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="var f=(this.dataset.fb||'').split('|').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0]}else{this.closest('figure').classList.add('pl-fail')}"><a class="pl-alt" href="https://dl.ndl.go.jp/pid/762809/1/180" target="_blank" rel="noopener">画像を読み込めませんでした。国立国会図書館デジタルコレクションで見る</a></div><figcaption><span class="pl-cap">1900年（明治33年）の写真帖『日本之名勝』に載った「大仏」です。ほかの古写真は、<a href="photos.html">古写真で歩く鎌倉</a>で見られます。</span><span class="pl-cr">国立国会図書館所蔵。出典：国立国会図書館「錦絵と写真でめぐる日本の名所」。<a href="https://dl.ndl.go.jp/pid/762809/1/180" target="_blank" rel="noopener">国立国会図書館デジタルコレクションで見る</a></span></figcaption></figure>
+<section class="local-events" id="local-events" aria-labelledby="local-events-heading" hidden>
+  <h2 class="choose-q" id="local-events-heading">鎌倉の催し</h2>
+  <div class="local-events-grid">
+  <article class="local-event" id="event-amadera" data-local-event="amadera" data-start="2026-09-19" data-end="2026-11-28" hidden>
+    <p class="event-period"><span data-event-status></span>｜企画展｜<time datetime="2026-11-28">2026年11月28日（土）まで</time></p>
+    <h3>鎌倉の尼寺</h3>
+    <p class="event-venue">鎌倉歴史文化交流館</p>
+    <p class="event-links"><a href="knowledge/g10.html#amadera-exhibition-2026" aria-label="「尼寺と女性たちの鎌倉」を読む">関連コース</a><a href="https://www.shonan-sh.jp/events/amadera/">展示案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-reigenkaku" data-local-event="reigenkaku" data-start="2026-11-28" data-end="2026-11-29" hidden>
+    <h3><a href="knowledge/g11.html#event-near-reigenkaku">霊源閣 特別公開 <small>長谷の寄り道</small></a></h3>
+    <p class="event-period"><time datetime="2026-11-28">11月28日（土）</time>・<time datetime="2026-11-29">29日（日）</time>｜10:00〜16:00</p>
+  </article>
+  <article class="local-event local-event--brief" id="event-muju" data-local-event="muju" data-start="2026-12-12" data-display-from="2026-11-29" data-end="2027-02-27" hidden>
+    <h3><a href="knowledge/ti2.html#event-muju-kamakura">生誕800年 無住がみた鎌倉</a></h3>
+    <p class="event-period"><span data-event-status></span>｜<time datetime="2026-12-12">2026年12月12日</time>〜<time datetime="2027-02-27">2027年2月27日</time></p>
+    <p class="event-venue">鎌倉歴史文化交流館 別館</p>
+  </article>
+  <article class="local-event local-event--brief" id="event-zuisenji700" data-local-event="zuisenji700" data-start="2026-10-24" data-display-from="2026-11-25" data-end="2026-12-06" hidden>
+    <h3><a href="knowledge/g2.html#event-at-zuisenji700">瑞泉寺七百年 <small>鎌倉国宝館</small></a></h3>
+    <p class="event-period"><time datetime="2026-12-06">12月6日まで</time></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-kokuhoukan-closure-2026" data-local-event="kokuhoukan-closure-2026" data-start="2026-12-08" data-display-from="2026-12-04" data-end="2027-03-31" hidden>
+    <h3><a href="knowledge/g2.html#notice-kokuhoukan-closure-2026">鎌倉国宝館 <ruby>臨時休館<rt>りんじきゅうかん</rt></ruby></a></h3>
+    <p class="event-period"><time datetime="2026-12-08">12月8日</time>〜<time datetime="2027-03-31">2027年3月31日</time>（工事のため・予定）</p>
+  </article>
+  <article class="local-event" id="event-hasedera" data-local-event="hasedera" data-start="2026-11-21" data-end="2026-12-06" hidden>
+    <p class="event-period"><span data-event-status></span>｜2026年 <time datetime="2026-11-21">11月21日</time>〜<time datetime="2026-12-06">12月6日</time></p>
+    <h3>長谷寺 秋の夜間特別拝観</h3>
+    <p class="event-venue">日没〜19:00閉門（19:30閉山）</p>
+    <p class="event-links"><a href="knowledge/g11.html#event-at-hasedera">コースを見る</a><a href="https://www.hasedera.jp/2026/11/24185/">公式案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-chojuji-autumn" data-local-event="chojuji-autumn" data-start="2026-11-23" data-end="2026-12-07" hidden>
+    <h3><a href="knowledge/c2.html#event-at-chojuji-autumn">長寿寺 秋の特別拝観</a></h3>
+    <p class="event-period"><span data-event-status></span><br><time datetime="2026-12-07">12月7日まで</time></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-sugimotodera-kaicho" data-local-event="sugimotodera-kaicho" data-start="2026-12-05" data-end="2026-12-13" data-display-from="2026-11-25" hidden>
+    <h3><a href="knowledge/g1.html#event-at-sugimotodera-kaicho">杉本寺 午年特別開帳</a></h3>
+    <p class="event-period"><span data-event-status></span><br>12月<time data-event-day="2026-12-05" datetime="2026-12-05">5</time><span class="event-day-separator">・</span><time data-event-day="2026-12-06" datetime="2026-12-06">6</time><span class="event-day-separator">・</span><time data-event-day="2026-12-12" datetime="2026-12-12">12</time><span class="event-day-separator">・</span><time data-event-day="2026-12-13" datetime="2026-12-13">13</time>日</p>
+  </article>
+  <article class="local-event local-event--brief" id="event-hasedera-kaicho" data-local-event="hasedera-kaicho" data-start="2026-11-18" data-end="2026-12-18" hidden>
+    <h3><a href="knowledge/g11.html#event-at-hasedera-kaicho">長谷寺 十一面観音の全身総開帳</a></h3>
+    <p class="event-period"><span data-event-status></span><br><time datetime="2026-12-18">12月18日まで</time></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-engakuji-zazen-pause" data-local-event="engakuji-zazen-pause" data-start="2026-12-26" data-end="2027-01-03" data-display-from="2026-12-23" hidden>
+    <h3><a href="knowledge/re1.html#event-at-engakuji-zazen-pause">円覚寺 居士林の定例坐禅会は休会</a></h3>
+    <p class="event-period"><time datetime="2026-12-26">12月26日</time>〜<time datetime="2027-01-03">1月3日</time>。拝観休止のお知らせではありません。</p>
+    <p class="event-links"><a href="https://www.engakuji.or.jp/news/39301/">公式案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-kotokuin-december-hours" data-local-event="kotokuin-december-hours" data-start="2026-12-12" data-end="2026-12-13" data-display-from="2026-12-03" hidden>
+    <h3><a href="knowledge/g11.html#event-at-kotokuin-december-hours">高徳院（鎌倉大仏） 12月13日は11時開門</a></h3>
+    <p class="event-period">2026年<time datetime="2026-12-13">12月13日（日）</time>は大掃除のため11:00開門。<time datetime="2026-12-12">12月12日（土）</time>は寺務所と直営売店のみ16:15終了。</p>
+    <p class="event-links"><a href="https://www.kotoku-in.jp/site/">公式案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-hasedera-new-year" data-local-event="hasedera-new-year" data-start="2026-12-31" data-end="2027-01-01" data-display-from="2026-12-24" hidden>
+    <h3><a href="knowledge/g11.html#event-at-hasedera-new-year">長谷寺 年越しの拝観</a></h3>
+    <p class="event-period">2026年<time datetime="2026-12-31">12月31日</time> 23:00再開門、2027年<time datetime="2027-01-01">1月1日</time> 8:00まで無料拝観。</p>
+    <p class="event-links"><a href="https://www.hasedera.jp/2026/11/11183/">公式案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-hasedera-kannon-pilgrimage" data-local-event="hasedera-kannon-pilgrimage" data-start="2026-08-29" data-display-from="2026-11-25" data-end="2026-12-06" hidden>
+    <h3><a href="knowledge/g11.html#event-at-hasedera-kannon-pilgrimage">長谷寺 観音ミュージアム 大竹五洋の観音巡礼</a></h3>
+    <p class="event-period"><span data-event-status></span><br><time datetime="2026-12-06">12月6日まで</time></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-hasedera-museum-closure-2026" data-local-event="hasedera-museum-closure-2026" data-start="2026-12-07" data-display-from="2026-12-04" data-end="2026-12-11" hidden>
+    <h3><a href="knowledge/g11.html#event-at-hasedera-museum-closure-2026">長谷寺 観音ミュージアムの<ruby>休館<rt>きゅうかん</rt></ruby></a></h3>
+    <p class="event-period">2026年<time datetime="2026-12-07">12月7日</time>〜<time datetime="2026-12-11">11日</time>。<ruby>展示替<rt>てんじが</rt></ruby>えのため、ミュージアムのみ。</p>
+    <p class="event-links"><a href="https://www.kannon-museum.jp/">公式案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-hasedera-museum-hatsufuku" data-local-event="hasedera-museum-hatsufuku" data-start="2026-12-12" data-display-from="2026-12-10" data-end="2027-03-07" hidden>
+    <h3><a href="knowledge/g11.html#event-at-hasedera-museum-hatsufuku">長谷寺 観音ミュージアム <ruby>初福<rt>はつふく</rt></ruby></a></h3>
+    <p class="event-period"><span data-event-status></span>｜<time datetime="2026-12-12">2026年12月12日</time>〜<time datetime="2027-03-07">2027年3月7日</time></p>
+    <p class="event-links"><a href="https://www.kannon-museum.jp/2026/12/2511/">公式案内</a></p>
+  </article>
+  <article class="local-event" id="event-kenchoji" data-local-event="kenchoji" data-start="2026-10-29" data-end="2026-12-06" hidden>
+    <p class="event-period"><span data-event-status></span>｜2026年 <time datetime="2026-10-29">10月29日</time>〜<time datetime="2026-12-06">12月6日</time></p>
+    <h3>建長寺 ZEN NIGHT KAMAKURA</h3>
+    <p class="event-venue">17:00〜20:00（最終受付19:30）</p>
+    <p class="event-links"><a href="knowledge/g4.html#event-at-kenchoji">コースを見る</a><a href="https://www.viestyle.co.jp/news/vie-presents-zen-night-kamakura/">公式案内</a></p>
+  </article>
+  <article class="local-event" id="event-kakuonji" data-local-event="kakuonji" data-start="2026-11-25" data-end="2026-12-10" data-display-from="2026-11-24" hidden>
+    <p class="event-period"><span data-event-status></span>｜2026年 <time datetime="2026-11-25">11月25日</time>〜<time datetime="2026-12-10">12月10日</time></p>
+    <h3>覚園寺 紅葉特別拝観</h3>
+    <p class="event-venue">9:00〜19:00（最終受付18:40、夕刻から点灯）</p>
+    <p class="event-links"><a href="knowledge/g8.html#event-at-kakuonji">コースを見る</a><a href="https://kamakura894do.com/whatsnew.html">公式案内</a></p>
+  </article>
+  <article class="local-event" id="event-hokokuji" data-local-event="hokokuji" data-start="2026-12-11" data-end="2026-12-19" data-display-from="2026-11-24" hidden>
+    <p class="event-period"><span data-event-status></span>｜2026年 <span data-event-day="2026-12-11"><time datetime="2026-12-11">12月11日（金）</time></span><span class="event-day-separator">・</span><span data-event-day="2026-12-19"><time datetime="2026-12-19">12月19日（土）</time></span>のみ</p>
+    <h3>報国寺 夜間特別拝観</h3>
+    <p class="event-venue">18:00〜20:00・人数限定</p>
+    <p class="event-links"><a href="knowledge/g9.html#event-at-hokokuji">コースを見る</a><a href="https://www.trip-kamakura.com/subsite/topics.php?id=122">公式案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-hokokuji-january" data-local-event="hokokuji-january" data-start="2027-01-08" data-end="2027-01-16" data-display-from="2026-12-20" hidden>
+    <h3><a href="knowledge/g9.html#event-at-hokokuji-january">報国寺 夜間特別拝観</a></h3>
+    <p class="event-period"><span data-event-status></span>｜2027年 <span data-event-day="2027-01-08"><time datetime="2027-01-08">1月8日（金）</time></span> <span class="event-day-separator">・</span><span data-event-day="2027-01-16"><time datetime="2027-01-16">1月16日（土）</time></span>のみ</p>
+    <p class="event-venue">18:00〜20:00・人数限定</p>
+    <p class="event-links"><a href="https://www.trip-kamakura.com/subsite/topics.php?id=122">公式案内</a></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-izakama-kakuonji" data-local-event="izakama-kakuonji" data-start="2026-12-06" data-display-from="2026-11-29" data-end="2026-12-13" hidden>
+    <h3><a href="knowledge/g8.html#event-at-izakama-kakuonji">ガイドと歩く覚園寺</a></h3>
+    <p class="event-period"><span data-event-status></span>｜12月<time data-event-day="2026-12-06" datetime="2026-12-06">6</time><span class="event-day-separator">・</span><time data-event-day="2026-12-13" datetime="2026-12-13">13</time>日</p>
+  </article>
+  <article class="local-event local-event--brief" id="event-engakuji-zazen" data-local-event="engakuji-zazen" data-start="2026-12-09" data-display-from="2026-11-30" data-end="2026-12-09" hidden>
+    <h3><a href="knowledge/re1.html#event-at-engakuji-zazen">円覚寺 夜の初心者向け坐禅会</a></h3>
+    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2026-12-09" datetime="2026-12-09">12月9日（水）</time> 19:00〜20:30・要予約</p>
+  </article>
+  <article class="local-event local-event--brief" id="event-gochinza" data-local-event="gochinza" data-start="2026-12-16" data-display-from="2026-12-10" data-end="2026-12-16" hidden>
+    <h3><a href="knowledge/g2.html#event-at-gochinza">鶴岡八幡宮 御鎮座記念祭</a></h3>
+    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2026-12-16" datetime="2026-12-16">12月16日（水）</time> 17時頃から（予定）</p>
+  </article>
+  <article class="local-event local-event--brief" id="event-kenchoji-butsuga" data-local-event="kenchoji-butsuga" data-start="2026-12-16" data-display-from="2026-12-10" data-end="2026-12-20" hidden>
+    <h3><a href="knowledge/g4.html#event-at-kenchoji-butsuga">建長寺 龍王殿 寺田しのぶ仏画展</a></h3>
+    <p class="event-period"><span data-event-status></span>｜2026年<time datetime="2026-12-16">12月16日</time>〜<time datetime="2026-12-20">20日</time></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-izakama-kita" data-local-event="izakama-kita" data-start="2026-12-20" data-display-from="2026-12-14" data-end="2026-12-20" hidden>
+    <h3><a href="knowledge/g4.html#event-at-izakama-kita">ガイドと歩く明月院・建長寺</a></h3>
+    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2026-12-20" datetime="2026-12-20">12月20日（日）</time></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-kakuonji-winter" data-local-event="kakuonji-winter" data-start="2026-12-20" data-display-from="2026-12-17" data-end="2027-01-07" hidden>
+    <h3><a href="knowledge/g8.html#kakuonji-winter-hours">覚園寺 通常拝観の休止</a></h3>
+    <p class="event-period"><time datetime="2026-12-20">2026年12月20日</time>〜<time datetime="2027-01-07">2027年1月7日</time>。元日から薬師堂まで参拝可</p>
+  </article>
+  <article class="local-event local-event--brief" id="event-koshinpo" data-local-event="koshinpo" data-start="2026-10-09" data-display-from="2026-11-25" data-end="2027-01-24" hidden>
+    <h3><a href="knowledge/g2.html#event-at-koshinpo">鶴岡八幡宮の古神宝展</a></h3>
+    <p class="event-period"><time datetime="2027-01-24">1月24日まで</time></p>
+  </article>
+  <article class="local-event local-event--brief" id="event-seven-gods-walk-2027" data-local-event="seven-gods-walk-2027" data-display-from="2026-12-03" data-start="2027-01-23" data-end="2027-01-23" hidden>
+    <h3><a href="knowledge/re1.html#event-at-seven-gods-walk-2027">七福神めぐり謎解きウォーク</a></h3>
+    <p class="event-period"><span data-event-status></span>｜<time data-event-day="2027-01-23" datetime="2027-01-23">2027年1月23日（土）</time></p>
+    <p class="event-venue">鎌倉市役所前庭から。事前申込は1月15日まで。</p>
+  </article>
+  </div>
+  <script defer src="assets/local-events.js?v=20261124a"></script>
 </section>
+
+<section class="read az-book" id="azumakagami-book"><header><h2 class="choose-q">吾妻鏡</h2></header><div class="az-spread"><div class="az-cover"><p>[新規連載]</p><h3><ruby>吾妻鏡<rt>あずまかがみ</rt></ruby></h3><p>くらんぽ現代語訳</p><img src="azumakagami/vol-01.webp" alt="吾妻鏡 第一巻の扉絵" width="1120" height="747" loading="lazy"><p class="az-credit">全十章　約2,540話構想</p></div><div class="az-contents"><p class="az-kicker" id="az-home-count">連載中</p><h3>目次</h3><ol><li data-az-chapter="1"><div><span class="az-num">第一章</span><span class="az-name">頼朝、鎌倉に立つ<small>1180年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="2"><div><span class="az-num">第二章</span><span class="az-name">鎌倉から見た源平合戦<small>1181〜1185年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="3"><div><span class="az-num">第三章</span><span class="az-name">義経は鎌倉に入れない<small>1185〜1189年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="4"><div><span class="az-num">第四章</span><span class="az-name">頼朝、京へ上る<small>1190〜1195年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="5"><div><span class="az-num">第五章</span><span class="az-name">頼家が継いだもの<small>1199〜1203年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="6"><div><span class="az-num">第六章</span><span class="az-name">実朝と鶴岡の雪<small>1203〜1219年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="7"><div><span class="az-num">第七章</span><span class="az-name">政子と承久の乱<small>1219〜1221年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="8"><div><span class="az-num">第八章</span><span class="az-name">武士の世に、法をつくる<small>1222〜1242年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="9"><div><span class="az-num">第九章</span><span class="az-name">宝治合戦、三浦一族の最期<small>1242〜1252年</small></span><span class="az-state">予定</span></div></li><li data-az-chapter="10"><div><span class="az-num">第十章</span><span class="az-name">京から来た将軍、京へ帰る<small>1252〜1266年</small></span><span class="az-state">予定</span></div></li></ol><a class="az-all" href="azumakagami/">総目次・続きから読む →</a></div></div></section>
+
+<section class="read">
+  <header><h2 class="choose-q">鎌倉を深く知る</h2></header>
+  <ul class="read-list"><li><a href="basics.html"><span class="rd-t">歩く前の基礎知識</span><span class="rd-d"><ruby class="o1">切通<rt>きりどおし</rt></ruby>・谷戸・鎌倉五山など、コースに断りなく出てくる言葉。</span><span class="rd-go">→</span></a></li><li><a href="history.html"><span class="rd-t">コース別・歴史の基本知識</span><span class="rd-d">神社仏閣を見る7つの視点と、エリア別・コンプリート版の歴史解説。</span><span class="rd-go">→</span></a></li><li><a href="timeline.html"><span class="rd-t">鎌・くらんぽ年表</span><span class="rd-d">7つの時期と、その頃に建てられた寺社。</span><span class="rd-go">→</span></a></li><li><a href="persons.html"><span class="rd-t">鎌・くらんぽ人物相関図</span><span class="rd-d">源氏・北条氏・足利氏など、一族と人の関係。</span><span class="rd-go">→</span></a></li><li><a href="religions.html"><span class="rd-t">鎌・くらんぽ宗教関係図</span><span class="rd-d">新しい仏教が次々に生まれた理由と、宗派どうしに起きた出来事。</span><span class="rd-go">→</span></a></li></ul>
+
+</section>
+
+<section class="read" id="essays" aria-labelledby="essays-heading">
+  <header><h2 class="choose-q" id="essays-heading">くらんぽ随筆</h2></header>
+  <ul class="read-list">
+    <li><a href="essay-azumakagami-mirror.html">
+      <span class="rd-t">「難しかった」から始まる吾妻鏡</span>
+      <span class="rd-d">仲間が買った一冊と、「難しかった」という感想。八百年前の人間に会うために、現代語訳の連載を始める。</span>
+      <span class="rd-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a href="essay-yoritomo-house.html">
+      <span class="rd-t">頼朝の家は、いつ幕府になったのか</span>
+      <span class="rd-d">大蔵幕府の石碑に刻まれた「後」の一字から、五人の歴史家が考えた幕府の始まりをたどる。</span>
+      <span class="rd-go" aria-hidden="true">→</span>
+    </a></li>
+    <li><a href="essay-hojo-gumi.html">
+      <span class="rd-t">鎌倉幕府は何組ですか</span>
+      <span class="rd-d">京都の教室で幕府についたあだ名を追って、鎌倉の小学校の前に立つ。</span>
+      <span class="rd-go" aria-hidden="true">→</span>
+    </a></li>
+  </ul>
+</section>
+
+<section class="read" id="photos-quiz"><header><h2 class="choose-q">古写真とクイズ</h2></header><ul class="read-list"><li><a href="photos.html"><span class="rd-t">古写真で歩く鎌倉</span><span class="rd-d">幕末から明治の大仏と、取り壊される前の八幡宮の塔。</span><span class="rd-go">→</span></a></li><li><a href="quiz.html"><span class="rd-t">鎌・くらんぽクイズ</span><span class="rd-d">歩いた後に、テーマごとの「編」で確かめるドリル。</span><span class="rd-go">→</span></a></li></ul><figure class="plate"><div class="pl-frame"><img src="img/old/ndl-meisho-daibutsu.jpg" data-fb="https://ndlsearch.ndl.go.jp/files/imagebank/dc/762809_180a.jpg|https://ndlsearch.ndl.go.jp/files/imagebank/dc_t/762809_180a.webp" alt="『日本之名勝』の「大仏」｜鎌・くらんぽ（クランポック制作）" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="var f=(this.dataset.fb||'').split('|').filter(Boolean);if(f.length){this.dataset.fb=f.slice(1).join('|');this.src=f[0]}else{this.closest('figure').classList.add('pl-fail')}"><a class="pl-alt" href="https://dl.ndl.go.jp/pid/762809/1/180" target="_blank" rel="noopener">画像を読み込めませんでした。国立国会図書館デジタルコレクションで見る</a></div><figcaption><span class="pl-cap">1900年（明治33年）の写真帖『日本之名勝』に載った「大仏」です。ほかの古写真は、<a href="photos.html">古写真で歩く鎌倉</a>で見られます。</span><span class="pl-cr">国立国会図書館所蔵。出典：国立国会図書館「錦絵と写真でめぐる日本の名所」。<a href="https://dl.ndl.go.jp/pid/762809/1/180" target="_blank" rel="noopener">国立国会図書館デジタルコレクションで見る</a></span></figcaption></figure></section>
 
 <div class="intro">
   <h2 class="mincho">見方について</h2>
@@ -1414,7 +1419,7 @@
         <div><dt>所在</dt><dd>djnaoyaman.github.io/kuranpo</dd></div>
       </dl>
     </div>
-    <nav class="co-links" aria-label="サイトの中のページ"><a href="index.html">トップ</a><a href="#essays">くらんぽ随筆</a><a href="basics.html">歩く前の基礎知識</a><a href="history.html">コース別・歴史の基本知識</a><a href="timeline.html">鎌・くらんぽ年表</a><a href="persons.html">鎌・くらんぽ人物相関図</a><a href="religions.html">鎌・くらんぽ宗教関係図</a><a href="quiz.html">鎌・くらんぽクイズ</a><a href="profile.html">編者プロフィール</a><a href="changelog.html">修正履歴</a></nav>
+    <nav class="co-links" aria-label="サイトの中のページ"><a href="index.html">トップ</a><a href="#azumakagami-book">吾妻鏡</a><a href="#essays">くらんぽ随筆</a><a href="basics.html">歩く前の基礎知識</a><a href="history.html">コース別・歴史の基本知識</a><a href="timeline.html">鎌・くらんぽ年表</a><a href="persons.html">鎌・くらんぽ人物相関図</a><a href="religions.html">鎌・くらんぽ宗教関係図</a><a href="quiz.html">鎌・くらんぽクイズ</a><a href="profile.html">編者プロフィール</a><a href="changelog.html">修正履歴</a></nav>
   </div>
 </footer>
 <section class="editor-mark-section">
@@ -1632,6 +1637,7 @@ function switchTab(t){ if(window.selectSet) window.selectSet(t); }
 })();
 </script>
 <script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-mode],button[data-v]');if(!b||b.disabled)return;window.NaoyamanAnalytics&&window.NaoyamanAnalytics.track('walk_filter',{filter_group:b.hasAttribute('data-mode')?'planning_mode':'route_option'});});</script><script src="assets/monochrome.js" defer></script><link rel="stylesheet" href="assets/walk-gallery.css?v=20261105-calm-1"><script src="assets/walk-motion.js?v=20261125-depth-1" defer></script><script src="assets/walk-gallery.js?v=20261125-depth-1" defer></script>
+<script>(async function(){try{var r=await fetch('azumakagami/index.html',{cache:'no-cache'});if(!r.ok)return;var d=new DOMParser().parseFromString(await r.text(),'text/html');var toc=d.querySelector('ol.toc');if(!toc)return;var links=new Set(Array.from(toc.querySelectorAll('a[href]')).map(function(a){return a.getAttribute('href')}).filter(function(h){return /^\d+\.html$/.test(h)}));if(links.size)document.getElementById('az-home-count').textContent='連載中　'+links.size+'話公開';document.querySelectorAll('[data-az-chapter]').forEach(function(li){var n=li.dataset.azChapter,mark=toc.querySelector('#chapter-'+n);if(!mark)return;var next=mark.nextElementSibling,found=false;while(next&&!next.classList.contains('chapter-break')){if(next.querySelector('a[href$=".html"]')){found=true;break}next=next.nextElementSibling}if(!found)return;var div=li.firstElementChild,a=document.createElement('a');a.href='azumakagami/#chapter-'+n;while(div.firstChild)a.appendChild(div.firstChild);a.querySelector('.az-state').textContent='読む →';div.replaceWith(a)})}catch(e){}})();</script>
 </body>
 </html>
 

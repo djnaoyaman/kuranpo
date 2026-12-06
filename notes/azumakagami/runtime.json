@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "execution_id": "azuma-batch-305-334-20261206T170628+0900",
+  "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
   "batch_id": "azumakagami-305-334",
   "target_episodes": {
     "from": 305,
     "to": 334
   },
   "first_started_at": "2026-12-06T16:00:36+09:00",
-  "started_at": "2026-12-06T17:06:28+09:00",
-  "last_updated_at": "2026-12-06T17:49:59+09:00",
-  "finished_at": "2026-12-06T17:49:50+09:00",
-  "state": "interrupted",
-  "lock_released": true,
+  "started_at": "2026-12-06T17:51:45+09:00",
+  "last_updated_at": "2026-12-06T17:51:45+09:00",
+  "finished_at": null,
+  "state": "in_progress",
+  "lock_released": false,
   "owner": "Donuts",
   "work_branch": "work/azumakagami-305-334-20261206-1600",
   "work_in_progress_path": "notes/azumakagami/work/305-334/checkpoint.json",
   "base_main_sha": "4f40e0cf7fbb43684338cd519ad65eda3d3a127c",
-  "previous_runtime_sha": "8516caf23114d58c0c3ae09809a0262d8f791acf",
+  "previous_runtime_sha": "ae4c1f9e335bf4aa4be5e4b7ce2eeab9db8efe88",
   "intervals": [
     {
       "started_at": "2026-12-06T16:00:36+09:00",
@@ -31,6 +31,13 @@
       "state": "interrupted",
       "seconds": null,
       "interruption": "スケジューラ実行失敗。終了時刻はスケジューラの記録であり、最終作業時刻や実作業時間とは区別する。"
+    },
+    {
+      "started_at": "2026-12-06T17:51:45+09:00",
+      "ended_at": null,
+      "state": "in_progress",
+      "seconds": null,
+      "reason": "本人指示による手動復旧・保存データの再検査"
     }
   ],
   "progress": {
@@ -85,5 +92,6 @@
     "checkpoint_path": "notes/azumakagami/work/305-334/checkpoint.json",
     "checkpoint_sha": "a5a5884df15e2d4fcaed15cb9f39c6233e766be2",
     "checkpoint_commit": "e32a2798b7ceba6f9bbda8ec5086760498a97ccb"
-  }
+  },
+  "previous_execution_id": "azuma-batch-305-334-20261206T170628+0900"
 }

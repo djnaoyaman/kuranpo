@@ -1,0 +1,38 @@
+{
+  "batch_id": "azuma-batch-305-334-20261206T160036+0900",
+  "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+  "pass": 2,
+  "stage": "人名・地名・官職・異名・ルビ典拠確認",
+  "episodes": [315, 324],
+  "source_ids": [3066, 3117],
+  "evidence": [
+    "notes/azumakagami/sources/batch-305-334.json",
+    "notes/azumakagami/terms.md",
+    "国文学研究資料館公式翻刻のreading・reading_notes・memo"
+  ],
+  "checked_at": "2026-12-06T21:19:35+09:00",
+  "results": [
+    {"episode": 315, "result": "reviewed", "notes": "三河守範頼、足利蔵人、武田兵衛尉、常胤、餞別を公式翻刻と照合。"},
+    {"episode": 316, "result": "reviewed_with_exceptions", "notes": "公式翻刻の従軍名簿ID3071〜3090を一名ずつ照合。朝家／知家、土左房／土佐房の本文・読み下し差を記録し、確定読みのない三名はルビを保留。"},
+    {"episode": 317, "result": "reviewed", "notes": "鹿島社、常陸国奥郡、社領を公式翻刻と照合。"},
+    {"episode": 318, "result": "reviewed_with_variant", "notes": "義経、左衛門少尉、使宣旨、範頼、義信、受領を照合。ID3099の校異『企／令』は語義校正へ引き継ぐ。"},
+    {"episode": 319, "result": "reviewed", "notes": "甘糟野次広忠、武蔵国、西海を公式傍訓と照合。"},
+    {"episode": 320, "result": "reviewed", "notes": "絵師・下総権守為久と餞別を公式傍訓と照合。"},
+    {"episode": 321, "result": "reviewed", "notes": "安芸介広元、掃部頭、安倍季弘朝臣を公式傍訓と照合。原注『木曽祈師』を内容校正へ引き継ぐ。"},
+    {"episode": 322, "result": "reviewed", "notes": "公文所、大夫属入道、主計允を照合。主計允はID3111の傍訓『カズヘ・スケ』により『かずえのすけ』を採用。"},
+    {"episode": 323, "result": "reviewed", "notes": "源廷尉、信兼、兼衡、信衡、兼時、解官宣旨を公式翻刻と照合。源廷尉を義経とする異名対応は本文中に明示。"},
+    {"episode": 324, "result": "reviewed", "notes": "安芸介、大夫属入道、足立右馬允、筑前三郎、大庭平太景能を公式傍訓と照合。景能の採用読みは『かげよし』。"}
+  ],
+  "ruby_exceptions": [
+    {"episode": 316, "term": "大多和次郎義成", "reason": "公式翻刻に確定読みの傍訓がなく、推測読みを付けない"},
+    {"episode": 316, "term": "同三郎祐茂", "reason": "公式翻刻に確定読みの傍訓がなく、推測読みを付けない"},
+    {"episode": 316, "term": "大河戸氏の同三郎", "reason": "個人名を欠き、確定読みを割り当てない"}
+  ],
+  "textual_variants": [
+    {"episode": 316, "source": "朝家", "reading": "知家", "adopted": "知家・ともいえ"},
+    {"episode": 316, "source": "土左房", "reading": "土佐房", "adopted": "土佐房・とさぼう"},
+    {"episode": 318, "source": "企", "variant": "令", "status": "語義校正へ引き継ぎ"}
+  ],
+  "status": "complete_for_episodes_315_324",
+  "publication_gate": "not_met; proofread pass 2 remains for episodes 325-334 and later passes are pending"
+}

@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "execution_id": "azuma-batch-305-334-20261206T180525+0900",
+  "execution_id": "azuma-manual-305-334-20261206T204100+0900",
   "batch_id": "azumakagami-305-334",
   "target_episodes": {
     "from": 305,
     "to": 334
   },
   "first_started_at": "2026-12-06T16:00:36+09:00",
-  "started_at": "2026-12-06T18:05:25+09:00",
-  "last_updated_at": "2026-12-06T18:21:37+09:00",
-  "finished_at": "2026-12-06T18:21:37+09:00",
-  "state": "interrupted",
-  "lock_released": true,
-  "owner": "Donuts",
+  "started_at": "2026-12-06T20:41:00+09:00",
+  "last_updated_at": "2026-12-06T20:41:00+09:00",
+  "finished_at": null,
+  "state": "in_progress",
+  "lock_released": false,
+  "owner": "azumakagami-dedicated-task",
   "work_branch": "work/azumakagami-305-334-20261206-1600",
   "work_in_progress_path": "notes/azumakagami/work/305-334/checkpoint.json",
   "base_main_sha": "4f40e0cf7fbb43684338cd519ad65eda3d3a127c",
-  "previous_runtime_sha": "90ab6f655ff79932e95c26bda26bd4594fa54f9e",
+  "previous_runtime_sha": "dcfad6fe9d1a1fc433328d95ed6bff8250455d91",
   "intervals": [
     {
       "started_at": "2026-12-06T16:00:36+09:00",
@@ -47,6 +47,13 @@
       "state": "interrupted",
       "seconds": 972,
       "interruption": "公式翻刻182行との範囲構造確認、本文差分修正、典拠付きルビ第一回反映を共有ブランチへ保存。底本画像照合と校正・推敲が未完了のため公開せず、安全な区切りで終了。"
+    },
+    {
+      "execution_id": "azuma-manual-305-334-20261206T204100+0900",
+      "started_at": "2026-12-06T20:41:00+09:00",
+      "ended_at": null,
+      "state": "in_progress",
+      "seconds": null
     }
   ],
   "progress": {
@@ -76,16 +83,16 @@
     "ruby_structural_check": "PASS"
   },
   "conflict_check": {
-    "checked_at": "2026-12-06T18:21:37+09:00",
+    "checked_at": "2026-12-06T20:41:00+09:00",
     "active_other_tasks": [
-      {
-        "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
-        "next_run_at": "2026-12-07T08:00:00+09:00",
-        "last_run_status": "completed"
-      },
       {
         "id": "6ace27c772bc819191eea167de983a62",
         "next_run_at": "2026-12-07T08:45:55+09:00",
+        "last_run_status": "completed"
+      },
+      {
+        "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
+        "next_run_at": "2026-12-07T08:00:00+09:00",
         "last_run_status": "completed"
       },
       {
@@ -94,8 +101,8 @@
         "last_run_status": "completed"
       }
     ],
-    "result": "no_known_automation_conflict_at_safe_boundary",
-    "limitation": "別チャットの手動作業は検知対象外"
+    "result": "no_known_active_automation_conflict",
+    "limitation": "Donuts独立業務は待機対象外。手動作業の全状態は検知不可。"
   },
   "ancestry_check": {
     "main_sha": "4f40e0cf7fbb43684338cd519ad65eda3d3a127c",
@@ -103,17 +110,7 @@
     "merge_base_sha": "cad1978bb83ccc5176ae2c2ee71f6440f7e308f2",
     "note": "公開前に最新mainへ安全に統合し、他担当の変更を保持する"
   },
-  "result": {
-    "status": "interrupted",
-    "published_episodes": 0,
-    "cumulative_published_episodes": 304,
-    "saved_work_commit": "8af92b5dca379d9c89e49180971d9d7bc84ff2b6",
-    "official_source_rows_checked": 182,
-    "ruby_elements": 198,
-    "ruby_structural_check": "PASS",
-    "editorial_result": "PENDING",
-    "reason": "公開必須工程が未完了のため公開しない"
-  },
+  "result": null,
   "next_step": "同じ第305〜334話を継続し、底本画像照合、ルビの人手確認、校正5回・推敲5回、ページ生成、Q01〜Q09を完了する。新しい30話へ進まない。",
   "work_checkpoint_commit": "8af92b5dca379d9c89e49180971d9d7bc84ff2b6",
   "recovery": {
@@ -129,5 +126,5 @@
     "manual_verification_completed_at": "2026-12-06T17:54:16+09:00",
     "resume_checkpoint_commit": "04b970338115ad60c7520afd7ffc10874f2dbe9a"
   },
-  "previous_execution_id": "azuma-recovery-305-334-20261206T175145+0900"
+  "previous_execution_id": "azuma-batch-305-334-20261206T180525+0900"
 }

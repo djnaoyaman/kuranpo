@@ -1,0 +1,293 @@
+{
+  "batch_id": "azuma-batch-305-334-20261206T160036+0900",
+  "status": "deploying",
+  "started_at": "2026-12-06T16:00:36+09:00",
+  "checkpointed_at": "2026-12-06T21:58:11+09:00",
+  "target_episodes": [
+    305,
+    334
+  ],
+  "official_source_ids": [
+    3003,
+    3184
+  ],
+  "source_rows_extracted": 182,
+  "translation_drafts": 30,
+  "illustration_briefs": 30,
+  "illustrations_generated_and_saved": [
+    305,
+    334
+  ],
+  "illustrations_pending": [],
+  "illustration_visual_review": {
+    "method": "four approved references plus all thirty generated images on three readable contact sheets; generation outputs were also inspected before conversion",
+    "result": "pass_for_saved_305_334",
+    "contact_sheets": [
+      "notes/azumakagami/work/305-334/contact-sheet-305-314.jpg",
+      "notes/azumakagami/work/305-334/contact-sheet-315-324.jpg",
+      "notes/azumakagami/work/305-334/contact-sheet-325-334.jpg"
+    ],
+    "checked": [
+      "mature shin-hanga woodblock style",
+      "episode-specific composition",
+      "historical setting and clothing",
+      "natural perspective and lighting",
+      "season and time expression",
+      "no geometric placeholder",
+      "no image reuse"
+    ]
+  },
+  "qa": {
+    "Q01_Q04_Q06_Q07_Q09": "PASS。全30話で公式翻刻・底本・語義・日付・ルビ・章・連載日・署名・公開稿ハッシュを照合。校正5回・推敲5回の記録と一致。",
+    "Q05_Q08": "PASS。全30ページ、320・375・390・430pxの120画面と1679件のローカル参照を機械検査。目次4幅と第305・319・334話を実画面確認。",
+    "Q10": "not_applicable_not_deployed",
+    "ruby_source_verification": "200 structurally valid ruby/rt pairs across 30 published pages; term-by-term verification complete with recorded exceptions; representative rendered-display review PASS",
+      "five_proofreads_and_five_revisions": "校正1〜5と推敲1〜5を第305〜334話の全30話で完了。第五校正は第五推敲後、寛永三年刊本132〜140コマとの照合を含めて実施。",
+      "bottom_text_scan_verification": "寛永三年刊本132〜140コマを全点目視し、公式翻刻ID3003〜3184・CSV頁140〜155と照合済み。"
+  },
+  "illustration_recovery_note": "The previous checkpoint reported episodes 305-322 as generated, but no assets were present on the remote branch. They were regenerated in this run and are now saved as WebP files with recorded hashes. Episodes 323-334 remain the inspected files saved earlier in this run.",
+  "local_work_branch": "work/azumakagami-305-334-20261206-1600",
+  "local_commit_before_record_correction": "e3c44a5870d798d1fb6a7465994378f97ab8f9a7",
+  "remote_work_branch": "work/azumakagami-305-334-20261206-1600",
+  "remote_text_checkpoint_commit_before_record_correction": "61ff03b552da52adf44ae027dede15974339a599",
+  "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
+  "published_episodes_this_run": 0,
+  "cumulative_published_episodes": 304,
+  "work_intervals": [
+    {
+      "execution_id": "azuma-batch-305-334-20261206T170628+0900",
+      "started_at": "2026-12-06T17:06:28+09:00",
+      "ended_at": "2026-12-06T18:02:33+09:00",
+      "elapsed_seconds": 3365,
+      "state": "interrupted",
+      "reason": "共有ブランチに別の復旧実行を検知。相手の第305話加筆と復旧記録を保持し、挿絵30点の保存・目視検査を統合した安全な区切りで終了。"
+    },
+    {
+      "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+      "started_at": "2026-12-06T21:06:23+09:00",
+      "ended_at": "2026-12-06T21:10:14+09:00",
+      "elapsed_seconds": null,
+      "state": "interrupted",
+      "reason": "公式翻刻傍訓と原文語句に基づく読み・語義の修正8件と機械構造検査を保存。実作業秒数はruntimeで確定する。"
+    }
+  ],
+  "resume": "同一第305〜334話を継続。公開ページ30話、共有画像、discovery、サイトマップ、Q01〜Q09は合格。最新mainを統合し、競合を再確認して一括デプロイ後、Q10を実URLで完了する。",
+  "recovery_check": {
+    "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
+    "rulebook": "v1.5 read in full",
+    "source_git_blob": "76aaad71114e188c62f33b70223c4d7d65064653",
+    "source_rows": 182,
+    "source_ids_contiguous_3003_3184": true,
+    "draft_ranges_match_all_30": true,
+    "translation_draft_commit": "2ced58dc7809c683fe009b4989c8d9df29524d2e",
+    "translation_draft_blob": "9b62ece7a31d685a5396f6686e0496f1bb00f6ac",
+    "episode_305_revision": "暦記載と下文の全文を補う第一段階の翻刻照合。官府・官符、校異、ルビと底本画像の照合は未完了。Q01〜Q03を合格としない。",
+    "saved_webp_323_334": "12ファイルのRIFF/WebPヘッダと宣言長・取得バイト数一致を確認。目視合格は前回台帳の記録。",
+    "contact_sheet": "当時取得したJPEGは途中までしか表示できず再作成が必要と判定した。",
+    "pending_external_generation_jobs": "当時はIDや実行状態を確認できず。後続実行で未保存18点を再生成した。",
+    "full_final_qa": "pending",
+    "release": "not_published"
+  },
+  "image_completion_check": {
+    "execution_id": "azuma-batch-305-334-20261206T170628+0900",
+    "completed_at": "2026-12-06T17:56:57+09:00",
+    "regenerated_webp_305_322": 18,
+    "preserved_webp_323_334": 12,
+    "all_30_sha256_recorded": true,
+    "three_contact_sheets_readable": true,
+    "all_30_visual_review": "PASS",
+    "publication_gate": "not_met; manuscript and page QA remain pending"
+  },
+  "official_transcription_and_ruby_precheck": {
+    "execution_id": "azuma-batch-305-334-20261206T180525+0900",
+    "checked_at": "2026-12-06T18:18:42+09:00",
+    "official_rows": 182,
+    "source_ids_contiguous_3003_3184": true,
+    "all_30_draft_ranges_match_source_manifest": true,
+    "ruby_elements": 198,
+    "all_30_episodes_have_ruby": true,
+    "ruby_html_structure": "PASS",
+    "editorial_result": "PENDING",
+    "corrections": [
+      "第308話の本文『吾香』と校異『吉香』の関係を訂正し、未確認の読みは保留",
+      "第308話の蒲原駅を『かんばらえき』へ修正",
+      "第313話の八月大を復旧",
+      "第316話の軍勢と馬の列を復旧し、村濃の読みを反映",
+      "第325話の九月小を復旧",
+      "第329話の大山寺を『だいせんじ』へ修正",
+      "第330話の掠め取る意味を復旧",
+      "第331話の院宣署名と校異を復旧",
+      "第333話の十月大を復旧"
+    ],
+    "record": "notes/azumakagami/work/305-334/review-progress-2026-12-06-1800.md",
+    "publication_gate": "not_met; bottom-image collation, five proofreads, five revisions, final QA and page generation remain pending"
+  },
+  "manual_draft_revision": {
+    "execution_id": "azuma-manual-305-334-20261206T204100+0900",
+    "counts": {
+      "modified": 30,
+      "dates": 29,
+      "edits": 40,
+      "episodes": 30,
+      "source_rows": 182,
+      "unmatched": []
+    },
+    "review_path": "notes/azumakagami/work/305-334/review-progress-2026-12-06-2041.json",
+    "stage": "翻刻ベース中間稿修正。完成校正・推敲回として計上しない",
+    "source_blob": "76aaad71114e188c62f33b70223c4d7d65064653",
+    "input_draft_blob": "d2525155864304c640a22027eb802e8d245af60e"
+  },
+  "official_reading_correction_2106": {
+    "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+    "checked_at": "2026-12-06T21:10:14+09:00",
+    "corrections": 8,
+    "episodes": [
+      310,
+      311,
+      322,
+      329,
+      333
+    ],
+    "mechanical_checks": {
+      "episode_headings": {
+        "count": 30,
+        "unique": 30,
+        "result": "PASS"
+      },
+      "source_manifest": {
+        "rows": 182,
+        "ids": [
+          3003,
+          3184
+        ],
+        "result": "PASS"
+      },
+      "draft_id_ranges": {
+        "checked": 30,
+        "result": "PASS"
+      },
+      "sexagenary_cycles": {
+        "checked": 30,
+        "result": "PASS"
+      },
+      "ruby_structure": {
+        "ruby": 217,
+        "rt": 217,
+        "result": "PASS"
+      }
+    },
+    "review_path": "notes/azumakagami/work/305-334/review-progress-2026-12-06-2106.json",
+    "output_draft_blob": "6c93b8bc06e81e06afc21a0b6eb52ce21e083abc",
+    "publication_gate": "not_met; full collation, ten editorial passes, final QA and page generation remain pending"
+  },
+  "proofreading_progress": {
+    "pass_1": {
+      "stage": "公式翻刻との範囲・脱落照合",
+      "completed_episodes": [
+        305,
+        334
+      ],
+      "episode_pass_records": 30,
+      "source_ids": [
+        3003,
+        3184
+      ],
+      "source_rows": 182,
+      "records": [
+        "notes/azumakagami/work/305-334/proofread-1-episodes-305-314.json",
+        "notes/azumakagami/work/305-334/proofread-1-episodes-315-324.json",
+        "notes/azumakagami/work/305-334/proofread-1-episodes-325-334.json"
+      ],
+      "bottom_image_collation": "complete; scans 132-140",
+      "status": "complete"
+    },
+    "pass_2": {
+      "stage": "人名・地名・官職・異名・ルビ典拠確認",
+      "completed_episodes": [
+        305,
+        334
+      ],
+      "episode_pass_records": 30,
+      "records": [
+        "notes/azumakagami/work/305-334/proofread-2-episodes-305-314.json",
+        "notes/azumakagami/work/305-334/proofread-2-episodes-315-324.json",
+        "notes/azumakagami/work/305-334/proofread-2-episodes-325-334.json"
+      ],
+      "ruby_exceptions": [
+        "第308話 吾香／吉香は確定読みの根拠がなくルビ保留",
+        "第312話 小河原雲藤三／小河原雲藤三郎は語形・読み未確定のためルビ保留",
+        "第316話 大多和次郎義成・同三郎祐茂ほかは確定読みまたは個人名を欠くためルビ保留",
+        "第330話 三野九郎有忠・三野首領太郎・同次郎・大麻藤太の家人は確定読みまたは個人名を欠くためルビ保留"
+      ],
+      "status": "complete"
+    },
+    "pass_3": {
+      "stage": "年月日・数・動作主の照合",
+      "completed_episodes": [
+        305,
+        334
+      ],
+      "episode_pass_records": 30,
+      "records": [
+        "notes/azumakagami/work/305-334/proofread-3-episodes-305-334.json"
+      ],
+      "bottom_image_collation": "complete; scans 132-140",
+      "status": "complete"
+    },
+    "pass_4": {
+      "stage": "語義・異読・伝聞・因果の照合",
+      "completed_episodes": [
+        305,
+        334
+      ],
+      "episode_pass_records": 30,
+      "records": [
+        "notes/azumakagami/work/305-334/proofread-4-episodes-305-334.json"
+      ],
+      "bottom_image_collation": "complete; scans 132-140",
+      "status": "complete"
+    },
+    "pass_5": {
+      "stage": "第五推敲後の確定稿・底本画像・誤字・表記の最終照合",
+      "completed_episodes": [305, 334],
+      "episode_pass_records": 30,
+      "source_ids": [3003, 3184],
+      "scans": [132, 140],
+      "records": ["notes/azumakagami/work/305-334/proofread-5-episodes-305-334.json"],
+      "draft_sha256": "b81a3ee94a6fc8d24768e4c7a5880fb81577c385b4462d19923fd012c8ffd5db",
+      "status": "complete"
+    }
+  },
+  "revision_progress": {
+    "stage": "推敲1〜5（出来事順・初読理解・音読・余韻重複・通読と結び）",
+    "completed_episodes": [305, 334],
+    "episode_pass_records": 150,
+    "records": ["notes/azumakagami/work/305-334/revision-passes-1-5-episodes-305-334.json"],
+    "status": "complete"
+  },
+  "bottom_image_collation": {
+    "edition": "国文学研究資料館蔵 寛永三年刊 東鑑（書誌200005040）",
+    "manifest": "https://kokusho.nijl.ac.jp/biblio/200005040/manifest",
+    "csv_pages": [140, 155],
+    "scans": [132, 140],
+    "method": "全9コマを取得し、連続表示と各頁の原寸相当表示で目視",
+    "checked_at": "2026-12-06T21:35:18+09:00",
+    "status": "complete"
+  },
+  "terminology_correction_2118": {
+    "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+    "checked_at": "2026-12-06T21:18:34+09:00",
+    "draft_blob": "0bd187d492542c0a53222c9794361b904b6ac685",
+    "corrections": [
+      "第333話の主計允を、同巻ID3111の公式傍訓に合わせ『かずえのすけ』へ統一",
+      "第333話の野剣に、検証済み用語表の採用読み『のだち』を復旧",
+      "第325話の小山小四郎朝政を、公式読み下しに合わせ『おやまのこしろうともまさ』へ修正"
+    ],
+    "ruby_structure": {
+      "ruby": 218,
+      "rt": 218,
+      "result": "PASS"
+    },
+    "publication_gate": "not_met"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "batch_id": "azuma-batch-305-334-20261206T160036+0900",
+  "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+  "pass": 2,
+  "stage": "人名・地名・官職・異名・ルビ典拠確認",
+  "episodes": [305, 314],
+  "source_ids": [3003, 3065],
+  "evidence": [
+    "notes/azumakagami/sources/batch-305-334.json",
+    "notes/azumakagami/terms.md",
+    "国文学研究資料館公式翻刻のreading・reading_notes・memo"
+  ],
+  "checked_at": "2026-12-06T21:17:54+09:00",
+  "results": [
+    {"episode": 305, "result": "reviewed", "notes": "成就院僧正房、寂楽寺、高野山、阿弖河荘、筑後権守俊兼を公式傍訓と照合。本文『官府』・読み下し『官符』は校異事項として保留し、採用語の読みはかんぷ。"},
+    {"episode": 306, "result": "reviewed", "notes": "前内府を現代語で前内大臣とし、源九郎主を義経として示す呼び替えを確認。"},
+    {"episode": 307, "result": "reviewed", "notes": "大内冠者惟義、伊賀国、鎌倉の読みを公式傍訓と照合。"},
+    {"episode": 308, "result": "reviewed_with_exception", "notes": "井上太郎光盛、蒲原、船越、忠頼を照合。底本文字『吾香』・校異『吉香』は確定読みの根拠がないためルビを付けず、例外理由を本文メモに保持。"},
+    {"episode": 309, "result": "reviewed", "notes": "渋谷次郎高重、上野国黒河郷、国衙、別納、藤九郎盛長を公式傍訓・既刊用語表と照合。"},
+    {"episode": 310, "result": "reviewed", "notes": "景員は公式傍訓『カゲカス』により『かげかす』、宗重は『ムネシケ』により『むねしけ』へ前段階で修正済み。滝口三郎経俊、友行も照合。"},
+    {"episode": 311, "result": "reviewed", "notes": "鶴岡若宮、熱田大明神、武蔵守義信、駿河守広綱、河勾三郎実政を公式傍訓と照合。結城七郎朝光は既刊用語表の採用読み『ともみつ』を適用。"},
+    {"episode": 312, "result": "reviewed_with_exception", "notes": "井上太郎光盛、保科太郎、藤内朝宗を照合。本文『小河原雲藤三』・校異『小河原雲藤三郎』は語形差を残し、個人名の確定読みを推測しないためルビを保留。"},
+    {"episode": 313, "result": "reviewed_with_variant", "notes": "富田進士家助、前兵衛尉家能、家清、平田太郎家継、信兼、忠清、義清を照合。本文『秀能』に対して公式読み下しと既刊用語表は『秀義・ひでよし』を採るため、本文メモに異同を残して採用。"},
+    {"episode": 314, "result": "reviewed", "notes": "大内冠者惟義、出羽守信兼、源九郎主＝義経、安達新三郎を公式翻刻と照合。"}
+  ],
+  "ruby_exceptions": [
+    {"episode": 308, "term": "吾香／吉香", "reason": "底本文字と校異が分かれ、傍訓に確定読みがない"},
+    {"episode": 312, "term": "小河原雲藤三／小河原雲藤三郎", "reason": "本文と校異の語形が分かれ、個人名の確定読みを推測しない"}
+  ],
+  "corrections_in_current_draft": [
+    {"episode": 310, "term": "景員", "from": "かげかず", "to": "かげかす"},
+    {"episode": 310, "term": "宗重", "from": "むねしげ", "to": "むねしけ"}
+  ],
+  "status": "complete_for_episodes_305_314",
+  "publication_gate": "not_met; proofread pass 2 remains for episodes 315-334 and later passes are pending"
+}

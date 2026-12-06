@@ -1,0 +1,47 @@
+{
+  "batch_id": "azuma-batch-305-334-20261206T160036+0900",
+  "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+  "pass": 2,
+  "stage": "人名・地名・官職・異名・ルビ典拠確認",
+  "episodes": [325, 334],
+  "source_ids": [3118, 3184],
+  "evidence": [
+    "notes/azumakagami/sources/batch-305-334.json",
+    "notes/azumakagami/terms.md",
+    "国文学研究資料館公式翻刻のreading・reading_notes・memo"
+  ],
+  "checked_at": "2026-12-06T21:20:44+09:00",
+  "results": [
+    {"episode": 325, "result": "reviewed_and_corrected", "notes": "小山小四郎朝政、三河守範頼、兵衛尉を照合。公式読み下し『小山ノ小四郎』に合わせ、複合人名ルビへ『の』を補った。"},
+    {"episode": 326, "result": "reviewed", "notes": "出羽前司信兼入道、平氏、源廷尉＝義経、院を公式翻刻と照合。"},
+    {"episode": 327, "result": "reviewed_with_variant", "notes": "三河守範頼、追討使、西海を照合。本文『官府』・読み下し『官符』は校異事項として記録し、読みは『かんぷ』を採用。"},
+    {"episode": 328, "result": "reviewed", "notes": "河越太郎重頼、源廷尉＝義経、郎従を公式翻刻と照合。"},
+    {"episode": 329, "result": "reviewed", "notes": "相模国大山寺は公式傍訓『ダイセン』により『だいせんじ』、免田も照合。"},
+    {"episode": 330, "result": "reviewed_with_exceptions", "notes": "下文と注進状の名簿ID3134〜3158を一名ずつ照合。能員／能資、三野／野、太麻／大麻の異同を記録し、傍訓のない名はルビを保留。"},
+    {"episode": 331, "result": "reviewed_with_variants", "notes": "玉井四郎は本文『資重』・読み下し『助重』のため『助重・すけしげ』を採用。院宣、能盛法師、右衛門権佐／右兵衛権佐の校異を記録。"},
+    {"episode": 332, "result": "reviewed", "notes": "安倍季弘朝臣、仙洞＝院、源廷尉＝義経、鎌倉を照合。"},
+    {"episode": 333, "result": "reviewed_and_corrected", "notes": "公文所、広元、親能、行政、遠元、秋家、邦通、寄人、椀飯を照合。主計允はID3111の傍訓に合わせ『かずえのすけ』へ統一し、野剣は検証済み用語表の『のだち』を復旧。"},
+    {"episode": 334, "result": "reviewed", "notes": "三河守範頼、安芸国、山方介為綱、勲功を公式傍訓と照合。"}
+  ],
+  "ruby_exceptions": [
+    {"episode": 330, "term": "三野九郎有忠", "reason": "公式翻刻に確定読みの傍訓がなく、推測読みを付けない"},
+    {"episode": 330, "term": "三野首領太郎", "reason": "個人名を欠き、確定読みを割り当てない"},
+    {"episode": 330, "term": "同次郎", "reason": "個人名を欠き、確定読みを割り当てない"},
+    {"episode": 330, "term": "大麻藤太の家人", "reason": "家人の個人名を欠き、確定読みを割り当てない"}
+  ],
+  "textual_variants": [
+    {"episode": 327, "source": "官府", "reading": "官符", "adopted": "官符・かんぷ"},
+    {"episode": 330, "source": "能員", "variant": "能資", "status": "本文形を採用し校異を併記"},
+    {"episode": 330, "source": "三野", "variant": "野", "status": "本文形を採用し異同を注記"},
+    {"episode": 330, "source": "太麻", "reading": "大麻", "status": "読み下し形を採用し異同を注記"},
+    {"episode": 331, "source": "資重", "reading": "助重", "adopted": "助重・すけしげ"},
+    {"episode": 331, "source": "右衛門権佐", "variant": "右兵衛権佐", "status": "本文形を採用し校異を注記"}
+  ],
+  "corrections_in_current_draft": [
+    {"episode": 325, "term": "小山小四郎朝政", "from": "おやまこしろうともまさ", "to": "おやまのこしろうともまさ"},
+    {"episode": 333, "term": "主計允藤原行政", "from": "かずえのじょうふじわらのゆきまさ", "to": "かずえのすけふじわらのゆきまさ"},
+    {"episode": 333, "term": "野剣", "from": "rubyなし", "to": "のだち"}
+  ],
+  "status": "complete_for_episodes_325_334",
+  "publication_gate": "not_met; proofread pass 2 is complete, but bottom-image collation and later passes are pending"
+}

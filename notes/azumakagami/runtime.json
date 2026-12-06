@@ -4,17 +4,17 @@
   "batch_id": "azumakagami-illustration-repair-245-274",
   "target_episodes": {"from": 245, "to": 274},
   "started_at": "2026-12-06T12:00:21+09:00",
-  "last_updated_at": "2026-12-06T12:00:21+09:00",
-  "finished_at": null,
-  "state": "in_progress",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T12:11:48+09:00",
+  "finished_at": "2026-12-06T12:11:48+09:00",
+  "state": "checkpoint",
+  "lock_released": true,
   "owner": "Donuts",
   "work_branch": "fix/azumakagami-illustration-gate-20261206",
   "work_in_progress_path": "notes/azumakagami/illustration-reviews.json",
   "base_main_sha": "5f1f374d348f8c44c36da934a2038d3e1ebbc4cd",
   "previous_runtime_sha": "153d809373e664e8401d0f7730cb3dd8644877e3",
   "intervals": [
-    {"started_at": "2026-12-06T12:00:21+09:00", "ended_at": null, "state": "in_progress", "interruption": null}
+    {"started_at": "2026-12-06T12:00:21+09:00", "ended_at": "2026-12-06T12:11:48+09:00", "state": "checkpoint", "interruption": "承認済み置換挿絵が0点のため公開せず、再発防止ゲートと監査記録をmainへ反映"}
   ],
   "progress": {
     "contact_sheet_reviewed": 60,
@@ -34,5 +34,10 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "next_step": "第245〜274話の本格的な新版画調挿絵を各話固有の構図で制作し、基準4点との目視比較後に承認SHAを登録する。第305〜334話の本文・原本照合・ルビ確認は並行可能。"
+  "checkpoint": {
+    "main_sha": "91d3682d2dd7667f24fe438cf1ade3cac7144495",
+    "public_site_changed": false,
+    "repair_remaining": 60
+  },
+  "next_step": "第245〜274話の本格的な新版画調挿絵を各話固有の構図で制作し、基準4点との目視比較後に承認SHAを登録する。続いて第275〜304話を修復する。第305〜334話の本文・原本照合・ルビ確認は並行可能。"
 }

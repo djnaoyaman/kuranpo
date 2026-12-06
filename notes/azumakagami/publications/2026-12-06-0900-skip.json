@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "record_type": "skip",
+  "run_id": "azuma-skip-20261206T090345+0900",
+  "automation_id": "Automation_00c6cbc2e91c81919c6f2668c2e96ed9",
+  "observed_start_at": "2026-12-06T09:03:45+09:00",
+  "decision_at": "2026-12-06T09:04:45+09:00",
+  "timezone": "Asia/Tokyo",
+  "result": {
+    "production_started": false,
+    "produced_episodes": 0,
+    "published_episodes": 0,
+    "cumulative_published_episodes": 244
+  },
+  "skip_reason": "重要メールの朝チェックは2026-12-06T08:45:55+09:00に予定されていたが、ID指定の確認で今回分の開始・完了記録を取得できず、予定時刻を過ぎた他業務の完了が未確認のため。",
+  "checked_tasks": [
+    {
+      "id": "6ace27c772bc819191eea167de983a62",
+      "title": "重要メールの朝チェック",
+      "scheduled_for": "2026-12-06T08:45:55+09:00",
+      "observed_status": "completion_unconfirmed",
+      "last_confirmed_run": {
+        "status": "completed",
+        "scheduled_for": "2026-12-05T08:45:55+09:00",
+        "completed_at": "2026-12-05T08:50:45+09:00"
+      }
+    },
+    {
+      "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
+      "title": "横浜のポケカ・レアアイテム情報",
+      "scheduled_for": "2026-12-06T08:00:00+09:00",
+      "observed_status": "completed",
+      "completed_at": "2026-12-06T08:04:43+09:00",
+      "next_run_at": "2026-12-07T08:00:00+09:00"
+    },
+    {
+      "id": "6ace285a443481918e39c5990a9161dc",
+      "title": "MINERALion市場・競合週報",
+      "observed_status": "completed_previous_run",
+      "next_run_at": "2026-12-07T08:00:00+09:00"
+    }
+  ],
+  "runtime_check": {
+    "ref": "editorial/azumakagami",
+    "path": "notes/azumakagami/runtime.json",
+    "blob_sha": "ffe9ffd9323cc64af91da86545b650326a4f4759",
+    "state": "completed",
+    "lock_released": true,
+    "previous_batch": "azumakagami-215-244"
+  },
+  "carry_forward": {
+    "batch_size": 30,
+    "next_episode_from": 245,
+    "next_episode_to": 274,
+    "next_source_date": "寿永三年二月十六日",
+    "next_official_transcription_id": 2499,
+    "untranslated_preface_ids": "1–235"
+  },
+  "limitation": "別チャットで行われる手動作業の全状況は検知できないため、競合なし確認済みとは記録しない。",
+  "automation_state": "継続。次回の毎時起動機会に同じ30話を再判定する。"
+}

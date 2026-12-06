@@ -1,20 +1,21 @@
 {
   "version": 1,
-  "execution_id": "azuma-illustration-repair-245-274-20261206T120021+0900",
+  "execution_id": "azuma-illustration-repair-245-274-20261206T125733+0900",
   "batch_id": "azumakagami-illustration-repair-245-274",
   "target_episodes": {"from": 245, "to": 274},
-  "started_at": "2026-12-06T12:00:21+09:00",
-  "last_updated_at": "2026-12-06T12:11:48+09:00",
-  "finished_at": "2026-12-06T12:11:48+09:00",
-  "state": "checkpoint",
-  "lock_released": true,
+  "started_at": "2026-12-06T12:57:33+09:00",
+  "last_updated_at": "2026-12-06T12:57:33+09:00",
+  "finished_at": null,
+  "state": "in_progress",
+  "lock_released": false,
   "owner": "Donuts",
-  "work_branch": "fix/azumakagami-illustration-gate-20261206",
+  "work_branch": "fix/azumakagami-illustrations-245-274-20261206-1257",
   "work_in_progress_path": "notes/azumakagami/illustration-reviews.json",
-  "base_main_sha": "5f1f374d348f8c44c36da934a2038d3e1ebbc4cd",
-  "previous_runtime_sha": "153d809373e664e8401d0f7730cb3dd8644877e3",
+  "base_main_sha": "91d3682d2dd7667f24fe438cf1ade3cac7144495",
+  "previous_runtime_sha": "76001791e865d3bd97a3752f2cad43354f09befc",
   "intervals": [
-    {"started_at": "2026-12-06T12:00:21+09:00", "ended_at": "2026-12-06T12:11:48+09:00", "state": "checkpoint", "interruption": "承認済み置換挿絵が0点のため公開せず、再発防止ゲートと監査記録をmainへ反映"}
+    {"started_at": "2026-12-06T12:00:21+09:00", "ended_at": "2026-12-06T12:11:48+09:00", "state": "checkpoint", "interruption": "承認済み置換挿絵が0点のため公開せず、再発防止ゲートと監査記録をmainへ反映"},
+    {"started_at": "2026-12-06T12:57:33+09:00", "ended_at": null, "state": "in_progress", "interruption": null}
   ],
   "progress": {
     "contact_sheet_reviewed": 60,
@@ -25,7 +26,7 @@
     "cumulative_published_episodes": 304
   },
   "conflict_check": {
-    "checked_at": "2026-12-06T12:00:21+09:00",
+    "checked_at": "2026-12-06T12:57:33+09:00",
     "active_other_tasks": [
       {"id": "Automation_20b81b40b1f081919069de8b8fb022bb", "next_run_at": "2026-12-07T08:00:00+09:00", "last_run_status": "completed"},
       {"id": "6ace27c772bc819191eea167de983a62", "next_run_at": "2026-12-07T08:45:55+09:00", "last_run_status": "completed"},
@@ -34,7 +35,7 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "checkpoint": {
+  "previous_checkpoint": {
     "main_sha": "91d3682d2dd7667f24fe438cf1ade3cac7144495",
     "public_site_changed": false,
     "repair_remaining": 60

@@ -2,35 +2,28 @@
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
   "status": "interrupted",
   "started_at": "2026-12-06T16:00:36+09:00",
-  "checkpointed_at": "2026-12-06T17:26:44+09:00",
-  "target_episodes": [
-    305,
-    334
-  ],
-  "official_source_ids": [
-    3003,
-    3184
-  ],
+  "checkpointed_at": "2026-12-06T17:56:57+09:00",
+  "target_episodes": [305, 334],
+  "official_source_ids": [3003, 3184],
   "source_rows_extracted": 182,
   "translation_drafts": 30,
   "illustration_briefs": 30,
-  "illustrations_generated_and_saved": [
-    323,
-    334
-  ],
-  "illustrations_pending": [
-    305,
-    322
-  ],
+  "illustrations_generated_and_saved": [305, 334],
+  "illustrations_pending": [],
   "illustration_visual_review": {
-    "method": "four approved references plus twelve generated images on one contact sheet; full-size inspection for generation output",
-    "result": "pass_for_saved_323_334",
-    "contact_sheet": "notes/azumakagami/work/305-334/contact-sheet-refs-323-334.jpg",
+    "method": "four approved references plus all thirty generated images on three readable contact sheets; generation outputs were also inspected before conversion",
+    "result": "pass_for_saved_305_334",
+    "contact_sheets": [
+      "notes/azumakagami/work/305-334/contact-sheet-305-314.jpg",
+      "notes/azumakagami/work/305-334/contact-sheet-315-324.jpg",
+      "notes/azumakagami/work/305-334/contact-sheet-325-334.jpg"
+    ],
     "checked": [
       "mature shin-hanga woodblock style",
       "episode-specific composition",
       "historical setting and clothing",
       "natural perspective and lighting",
+      "season and time expression",
       "no geometric placeholder",
       "no image reuse"
     ]
@@ -43,7 +36,7 @@
     "five_proofreads_and_five_revisions": "pending",
     "bottom_text_scan_verification": "pending"
   },
-  "illustration_recovery_note": "The previous checkpoint reported episodes 305-322 as generated, but no image assets or contact sheet were present on the remote work branch. They are therefore not treated as saved or complete and must be regenerated. Episodes 323-334 are now present as PNG and WebP files with recorded hashes.",
+  "illustration_recovery_note": "The previous checkpoint reported episodes 305-322 as generated, but no assets were present on the remote branch. They were regenerated in this run and are now saved as WebP files with recorded hashes. Episodes 323-334 remain the inspected files saved earlier in this run.",
   "local_work_branch": "resume/azumakagami-305-334-20261206-1706",
   "local_commit_before_record_correction": "e3c44a5870d798d1fb6a7465994378f97ab8f9a7",
   "remote_work_branch": "work/azumakagami-305-334-20261206-1600",
@@ -51,7 +44,7 @@
   "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
   "published_episodes_this_run": 0,
   "cumulative_published_episodes": 304,
-  "resume": "同じ305〜334話。第305話の修正済み草稿と12点の保存済みWebPを保持。外部生成の残存状態を確認し、未保存18点を補う。コンタクトシート再作成・全点目視、底本照合、校正5回・推敲5回、ルビ典拠、全公開検査の後に公開。最新mainのトップページを保持。",
+  "resume": "同じ305〜334話を継続。全30点の挿絵は保存・目視済み。第305話の修正済み草稿と他29話の草稿を保持し、底本照合、校正5回・推敲5回、典拠付きルビ、ページ生成、Q01〜Q10の後に競合を再確認して公開する。最新mainのトップページを保持する。",
   "recovery_check": {
     "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
     "rulebook": "v1.5 read in full",
@@ -63,9 +56,19 @@
     "translation_draft_blob": "9b62ece7a31d685a5396f6686e0496f1bb00f6ac",
     "episode_305_revision": "暦記載と下文の全文を補う第一段階の翻刻照合。官府・官符、校異、ルビと底本画像の照合は未完了。Q01〜Q03を合格としない。",
     "saved_webp_323_334": "12ファイルのRIFF/WebPヘッダと宣言長・取得バイト数一致を確認。目視合格は前回台帳の記録。",
-    "contact_sheet": "取得したJPEGは終端マーカーがなく途中までしか表示できなかった。取得時の切断か保存ファイル自体の不具合か未確定。個別画像は維持し、必要ならコンタクトシートを再作成して目視する。",
-    "pending_external_generation_jobs": "IDや実行状態を確認できず。再生成前に照合。重複生成を避ける。",
+    "contact_sheet": "当時取得したJPEGは途中までしか表示できず再作成が必要と判定した。",
+    "pending_external_generation_jobs": "当時はIDや実行状態を確認できず。後続実行で未保存18点を再生成した。",
     "full_final_qa": "pending",
     "release": "not_published"
+  },
+  "image_completion_check": {
+    "execution_id": "azuma-batch-305-334-20261206T170628+0900",
+    "completed_at": "2026-12-06T17:56:57+09:00",
+    "regenerated_webp_305_322": 18,
+    "preserved_webp_323_334": 12,
+    "all_30_sha256_recorded": true,
+    "three_contact_sheets_readable": true,
+    "all_30_visual_review": "PASS",
+    "publication_gate": "not_met; manuscript and page QA remain pending"
   }
 }

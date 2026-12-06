@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "execution_id": "azuma-275-304-20261206T103700+0900",
+  "batch_id": "azumakagami-275-304",
+  "result": "published_and_verified",
+  "published": {
+    "episodes": 30,
+    "from": 275,
+    "to": 304,
+    "cumulative": 304,
+    "source_from": {
+      "date": "寿永三年四月十四日",
+      "official_transcription_id": 2778
+    },
+    "source_to": {
+      "date": "元暦元年六月二十七日",
+      "official_transcription_id": 3002
+    },
+    "next": {
+      "episode": 305,
+      "date": "元暦元年七月二日",
+      "official_transcription_id": 3003
+    }
+  },
+  "urls": {
+    "index": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+    "first": "https://djnaoyaman.github.io/kuranpo/azumakagami/275.html",
+    "last": "https://djnaoyaman.github.io/kuranpo/azumakagami/304.html"
+  },
+  "timing": {
+    "started_at": "2026-12-06T10:37:00+09:00",
+    "deployment_started_at": "2026-12-06T10:57:20+09:00",
+    "public_reflected_at": "2026-12-06T11:02:14+09:00",
+    "postflight_completed_at": "2026-12-06T11:02:27+09:00",
+    "active_work_seconds": 1527,
+    "elapsed_seconds": 1527,
+    "interruption_seconds": 0,
+    "deployment_to_reflection_seconds": 294
+  },
+  "deployment": {
+    "main_sha": "5f1f374d348f8c44c36da934a2038d3e1ebbc4cd",
+    "base_main_sha": "04c1bdba810f487751f1d1fa91622da0520babc4"
+  },
+  "source_verification": {
+    "official_rows": 225,
+    "official_transcription_ids": "2778-3002",
+    "original_scan_frames": "123-132",
+    "representative_frames_visually_checked": [
+      123,
+      126,
+      129,
+      132
+    ],
+    "transcription_sha256": "81a7363930a2e3b815a28734a5a592faaca75390d4fc12363f1710dfb5747e79"
+  },
+  "quality": {
+    "proofreadings_per_episode": 5,
+    "revision_passes_per_episode": 5,
+    "final_proofreading_after_fifth_revision": true,
+    "unique_illustrations": 30,
+    "unique_share_cards": 30,
+    "ruby_checked_all_episodes": true,
+    "responsive_widths": [
+      320,
+      402,
+      430,
+      1440
+    ],
+    "responsive_pages_checked": 120,
+    "serial_dates_contiguous": true,
+    "chapter": "第二章　鎌倉から見た源平合戦",
+    "bookmark_paragraph_ids_preserved": true,
+    "discovery_check": "passed",
+    "sitemap_updated": true,
+    "page_dates_updated": true
+  },
+  "live_checks": {
+    "toc_has_episode_275": true,
+    "toc_has_episode_304": true,
+    "chapter_two_public_count": 227,
+    "first_page_ruby": true,
+    "last_page_ruby": true,
+    "first_page_images_loaded": true,
+    "last_page_images_loaded": true,
+    "last_share_card_loaded": true,
+    "last_share_card_dimensions": "1200x630",
+    "links_274_275_276": true,
+    "links_303_304": true,
+    "unpublished_305_link_absent": true
+  },
+  "test_note": "全56テスト中、既存mainにも存在する既知の2件のみ不一致。今回対象の120画面検査と30話の静的監査は全件合格。",
+  "conflict_check": {
+    "result": "no_known_automation_conflict_within_75_minutes",
+    "limitation": "別チャットの手動作業は検知対象外"
+  }
+}

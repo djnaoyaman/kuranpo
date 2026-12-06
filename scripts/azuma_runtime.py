@@ -78,6 +78,17 @@ def verify_conflicts(gate, observed_at):
                 raise ValueError("another task is inside the protected scheduling window")
 
 
+def verify_next_batch(batch):
+    """Use the current published tree as the authority for new production."""
+    head = fetch_head("refs/heads/main")
+    paths = git("ls-tree", "--name-only", f"{head}:azumakagami").decode().splitlines()
+    numbers = sorted(int(name[:-5]) for name in paths if re.fullmatch(r"[0-9]{3,}\.html", name))
+    if not numbers or numbers != list(range(1, numbers[-1] + 1)):
+        raise ValueError("main has an incomplete or ambiguous publication sequence")
+    if batch["from"] != numbers[-1] + 1:
+        raise ValueError(f"main is already published through episode {numbers[-1]}; expected episode {numbers[-1] + 1}")
+
+
 def transition(current, action, request):
     """Calculate a transition. Unknown or inconsistent evidence blocks writes."""
     run = request["execution_id"]
@@ -199,6 +210,8 @@ def apply(branch, expected, action, request):
         raise ValueError("runtime branch SHA changed")
     current = read(expected)
     updated = transition(current, action, request)
+    if action == "acquire":
+        verify_next_batch(updated["target_episodes"])
     saved = updated["work_checkpoint_commit"]
     saving = action == "save"
     checkpoint = verify_checkpoint(

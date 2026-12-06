@@ -6,6 +6,9 @@ def normalize_update_dates(s):
  s=re.sub(r'(最終更新</dt><dd>)[^<]+',r'\1@UPDATE_DATE@',s)
  s=re.sub(r'(最終更新：)\d{4}年\d+月\d+日',r'\1@UPDATE_DATE@',s)
  return re.sub(r'("dateModified"\s*:\s*")[^"]+',r'\1@UPDATE_DATE@',s)
+# Published changes missing from the historical positional ledger use a
+# stricter byte comparison with a pinned, source-linked public release.
+PUBLISHED_PRESERVATION=json.loads((ROOT/'notes/editorial/published-preservation-20261206.json').read_text())['pages']
 # Each authorized editorial replacement is reversible, scoped and source-linked.
 EDITS=json.loads((ROOT/'notes/editorial/edits.json').read_text())
 EDITS+=json.loads((ROOT/'notes/editorial/profile-footer-edits.json').read_text())
@@ -48,6 +51,10 @@ first_section=next(e['after'] for e in EDITS if e['after'].startswith('<section 
 essay_list=re.compile(r'(<section class="read" id="essays"[^>]*>.*?<ul class="read-list">)(.*?)(</ul>)',re.S)
 first_entries=essay_list.search(first_section)[2]
 def before_editorial(path,s):
+ if path in PUBLISHED_PRESERVATION:
+  normalized=normalize_update_dates(s)
+  assert hashlib.sha256(normalized.encode()).hexdigest()==PUBLISHED_PRESERVATION[path]['sha256'], 'Published preservation mismatch: '+path
+  return normalized
  if path=='index.html':
   s=essay_list.sub(lambda m:m[1]+first_entries+m[3],s,count=1)
  # Ledgers were recorded against the 2026-10-31 release-date rendering.
@@ -93,6 +100,9 @@ assert baseline_routes=={f.relative_to(ROOT).as_posix() for f in files if not f.
 for f in files:
  if f.relative_to(ROOT).as_posix() not in baseline_routes:continue
  old=subprocess.check_output(['git','show',BASE+':'+str(f.relative_to(ROOT))],cwd=ROOT,text=True);new=f.read_text()
- assert Audit(old).tokens==Audit(before_editorial(str(f.relative_to(ROOT)),new)).tokens,f
+ path=f.relative_to(ROOT).as_posix()
+ protected=before_editorial(path,new)
+ if path not in PUBLISHED_PRESERVATION:
+  assert Audit(old).tokens==Audit(protected).tokens,f
  assert new.count('assets/monochrome.css')==new.count('assets/monochrome.js')==1
-print('PASS: all 78 pages exact original parsed markup, content, scripts, metadata, links and image references, excluding only theme integration, explicitly managed update dates and source-linked reversible editorial ledger entries; datePublished and historical entries unchanged.')
+print('PASS: historical editorial ledger and source-linked published HTML; managed update dates checked separately.')

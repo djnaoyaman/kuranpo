@@ -69,6 +69,8 @@ def episode_title(e):
 
 def manuscript_hash(e):
     body = {k: e[k] for k in ("number", "title", "sections", "notes")}
+    if "title_html" in e:
+        body["title_html"] = e["title_html"]
     return hashlib.sha256(json.dumps(body, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
 
@@ -144,9 +146,10 @@ def validate(episodes, rows, first, last):
 def render_article(e, rows, all_titles):
     n, title = e["number"], episode_title(e)
     volume, era, _year = volume_info(e)
+    heading = e.get("title_html", escape(e["title"]))
     out = [f'<article class="readcol article" data-date="{escape(e["period"])}" data-episode="{n:03d}.html" data-title="{escape(title)}">',
            '<header class="headline"><span class="badge">[新規連載]</span>',
-           f'<div class="meta">吾妻鏡　巻{japanese_number(volume)} ／ 第{japanese_number(n)}話</div><h1>{escape(e["title"])}</h1><p class="meta">{escape(e["date_label"])}</p></header>']
+           f'<div class="meta">吾妻鏡　巻{japanese_number(volume)} ／ 第{japanese_number(n)}話</div><h1>{heading}</h1><p class="meta">{escape(e["date_label"])}</p></header>']
     image = e["image"]
     with Image.open(BOOK / image["file"]) as im:
         width, height = im.size
@@ -163,7 +166,10 @@ def render_article(e, rows, all_titles):
         weather = f' <small class="meta">{escape(section.get("weather", ""))}</small>' if section.get("weather") else ""
         out.append(f'<section id="{sid}" data-entry-date="巻{volume}・{era}{escape(section["date"])}" aria-labelledby="heading-{sid}"><h2 id="heading-{sid}">{escape(section["heading"])}{weather}</h2>')
         for p in section["paragraphs"]:
-            out.append(f'<div id="{p["id"]}" class="passage" data-passage><p class="words">{p["html"]}</p></div>')
+            words = f'<p class="words">{p["html"]}</p>'
+            if p.get("quoted_document"):
+                words = f'<blockquote>{words}</blockquote>'
+            out.append(f'<div id="{p["id"]}" class="passage" data-passage>{words}</div>')
             if p["id"] == image["after_paragraph"]:
                 out.append(f'<figure class="episode-print"><img src="{escape(image["file"])}" width="{width}" height="{height}" loading="lazy" decoding="async" alt="{escape(image["alt"])}"><figcaption>{escape(image["caption"])}　<span>創作挿絵</span></figcaption></figure>')
         out.append('</section>')
@@ -226,6 +232,9 @@ def main():
     date.fromisoformat(args.date)
     need(bool(args.next_preview) == bool(args.next_at), '次回の内容と制作機会は一組で指定')
     need(1 < args.first <= args.last, '話番号の範囲が不正')
+    published = [int(path.stem) for path in BOOK.glob("*.html") if re.fullmatch(r"[0-9]{3,}", path.stem)]
+    need(published and max(published) == args.first - 1,
+         "既に存在する話、または直前の話を欠く範囲は生成できません")
     source = json.loads((NOTES / 'sources' / args.source).read_text())
     source_rows = source['rows'] if isinstance(source, dict) else source
     rows = {r['id']: r for r in source_rows}

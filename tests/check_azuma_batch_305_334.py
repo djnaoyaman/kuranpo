@@ -2,6 +2,7 @@
 """Focused browser and link QA for the Azuma Kagami 305–334 release."""
 from datetime import date, timedelta
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import os
 from pathlib import Path
 from threading import Thread
 from urllib.parse import urljoin, urlparse
@@ -12,7 +13,7 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = "http://127.0.0.1:4173/azumakagami/"
 SERIAL_START = date(2020, 4, 17)
-SCREENSHOTS = ROOT / "notes/azumakagami/work/305-334/qa-screens"
+SCREENSHOTS = Path(os.environ.get("AZUMA_QA_SCREENSHOTS", ROOT / "notes/azumakagami/work/305-334/qa-screens"))
 
 
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -61,7 +62,7 @@ def main() -> None:
         with sync_playwright() as runner:
             browser = runner.chromium.launch(
                 headless=True,
-                executable_path="/workspace/scratch/9061c8761ce4/qa-browser/chrome-headless-shell-linux64/chrome-headless-shell",
+                executable_path=os.environ.get("AZUMA_QA_CHROMIUM"),
             )
             page = browser.new_page()
             checked = 0
@@ -103,8 +104,8 @@ def main() -> None:
                 assert page.locator(".chapter-card").count() == 10
                 assert page.locator('.chapter-card[data-chapter="2"] a[href="#chapter-2"]').count() == 1
                 serials = page.locator(".toc .serial-date").evaluate_all("nodes => nodes.map(n => n.dateTime)")
-                assert serials == [(SERIAL_START + timedelta(days=i)).isoformat() for i in range(334)]
-                assert len(serials) == len(set(serials))
+                assert len(serials) >= 334
+                assert serials == [(SERIAL_START + timedelta(days=i)).isoformat() for i in range(len(serials))]
                 assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
                 page.screenshot(path=str(SCREENSHOTS / f"index-{width}.png"), full_page=True)
             for number in (305, 319, 334):

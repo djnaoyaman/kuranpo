@@ -29,10 +29,14 @@ class RuntimeTests(unittest.TestCase):
         path = Path("notes/azumakagami/work/305-334/checkpoint.json")
         path.parent.mkdir(parents=True)
         path.write_text(json.dumps({"target_episodes": [305, 334]}))
-        self.git("add", str(path))
+        book = Path("azumakagami")
+        book.mkdir()
+        for i in range(1, 305):
+            (book / f"{i:03}.html").touch()
+        self.git("add", str(path), str(book))
         self.git("commit", "-qm", "Save work")
         self.base = self.git("rev-parse", "HEAD")
-        self.git("push", "-q", "origin", f"HEAD:refs/heads/{self.branch}", f"HEAD:refs/heads/{self.work}")
+        self.git("push", "-q", "origin", f"HEAD:refs/heads/{self.branch}", f"HEAD:refs/heads/{self.work}", "HEAD:refs/heads/main")
         self.request = dict(
             execution_id="run-one",
             target_episodes={"from": 305, "to": 334},
@@ -137,6 +141,17 @@ class RuntimeTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "SHA changed"):
             self.apply(acquired, "save", work_checkpoint_commit=late)
         self.assertEqual(self.git("ls-remote", "origin", work_ref).split()[0], saved)
+
+    def test_already_published_batch_is_rejected(self):
+        for i in range(305, 335):
+            Path(f"azumakagami/{i:03}.html").touch()
+        self.git("add", "azumakagami")
+        self.git("commit", "-qm", "Publish through 334")
+        self.git("push", "-q", "origin", "HEAD:refs/heads/main")
+        with self.assertRaisesRegex(ValueError, "expected episode 335"):
+            self.apply(self.base, "acquire")
+        self.assertEqual(self.head(), self.base)
+        runtime.verify_next_batch({"from": 335, "to": 364})
 
     def test_unsaved_checkpoint_is_rejected(self):
         self.git("commit", "--allow-empty", "-qm", "Unsaved work")

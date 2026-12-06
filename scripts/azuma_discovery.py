@@ -64,6 +64,16 @@ def plain(node):
     return "".join(node.itertext()).strip()
 
 
+def title_text(node):
+    """Read the title's base characters without duplicating ruby readings."""
+    text = [node.text or ""]
+    for child in node:
+        if child.tag not in {"rt", "rp"}:
+            text.append(title_text(child))
+        text.append(child.tail or "")
+    return "".join(text)
+
+
 def canonical(name):
     return BASE if name == "index.html" else BASE + name
 
@@ -177,7 +187,7 @@ def read_page(name, data, write, protected):
         article = root.find(".//article")
         require(article is not None and article.get("data-episode") == name, name + " 話の識別子")
         title = article.attrib["data-title"]
-        require(plain(article.find(".//h1")) in title, name + " 本文と題が不一致")
+        require(title_text(article.find(".//h1")).strip() in title, name + " 本文と題が不一致")
         passages = [e.attrib["id"] for e in article.iter() if "data-passage" in e.attrib]
         require(passages and len(set(passages)) == len(passages) and all(re.fullmatch(r"p-\d+", x) for x in passages), name + " 段落ID")
         ids = [e.get("id") for e in root.iter() if "id" in e.attrib]

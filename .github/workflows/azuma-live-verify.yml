@@ -36,5 +36,6 @@ jobs:
         run: |
           [[ "$RELEASE_SHA" =~ ^[0-9a-f]{40}$ ]]
           git merge-base --is-ancestor "$RELEASE_SHA" HEAD
-          git checkout --detach "$RELEASE_SHA"
-          python3 scripts/azuma_verify_live.py "$FIRST_EPISODE" "$LAST_EPISODE" "$RELEASE_SHA"
+          expected="$(mktemp -d)"
+          git worktree add --detach "$expected" "$RELEASE_SHA"
+          python3 scripts/azuma_verify_live.py "$FIRST_EPISODE" "$LAST_EPISODE" "$RELEASE_SHA" --root "$expected"

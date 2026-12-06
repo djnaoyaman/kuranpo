@@ -56,7 +56,11 @@ def main():
             assert page.locator('.chapter-card[data-chapter="3"] a').count() == 0
             assert page.locator("#chapter-1").count() == 1 and page.locator("#chapter-2").count() == 1
             serials = page.locator(".toc .serial-date").evaluate_all("nodes => nodes.map(n => n.dateTime)")
-            assert serials == [(SERIAL_START + timedelta(days=i)).isoformat() for i in range(274)]
+            # Later batches may already be present when this repair test is rerun.
+            # Validate the complete live table instead of freezing the count at 274.
+            assert len(serials) >= 274
+            assert serials == [(SERIAL_START + timedelta(days=i)).isoformat() for i in range(len(serials))]
+            assert len(serials) == len(set(serials))
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
 
             page.goto(f"{ORIGIN}274.html#p-01", wait_until="load")

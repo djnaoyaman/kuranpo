@@ -136,6 +136,9 @@ class RuntimeTests(unittest.TestCase):
         work_ref = f"refs/heads/{self.work}"
         self.assertEqual(self.git("ls-remote", "origin", work_ref).split()[0], saved)
         self.assertEqual(runtime.read(published)["work_checkpoint_commit"], saved)
+        self.assertEqual(self.apply(acquired, "save", work_checkpoint_commit=saved), published)
+        with self.assertRaisesRegex(ValueError, "SHA changed"):
+            self.apply(acquired, "update", work_checkpoint_commit=saved)
         self.git("commit", "--allow-empty", "-qm", "Late work receipt")
         late = self.git("rev-parse", "HEAD")
         with self.assertRaisesRegex(ValueError, "SHA changed"):

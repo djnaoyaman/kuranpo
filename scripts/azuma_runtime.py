@@ -177,6 +177,7 @@ def transition(current, action, request):
     result.update(
         version=1, execution_id=run, phase=phase, work_checkpoint_commit=saved, milestones=milestones,
         last_updated_at=request["observed_at"], state=state, lock_released=state != "in_progress",
+        last_action=action,
     )
     return result
 

@@ -8,10 +8,10 @@
   },
   "first_started_at": "2026-12-06T16:00:36+09:00",
   "started_at": "2026-12-06T20:41:00+09:00",
-  "last_updated_at": "2026-12-06T20:41:00+09:00",
-  "finished_at": null,
-  "state": "in_progress",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T20:43:41+09:00",
+  "finished_at": "2026-12-06T20:43:41+09:00",
+  "state": "interrupted",
+  "lock_released": true,
   "owner": "azumakagami-dedicated-task",
   "work_branch": "work/azumakagami-305-334-20261206-1600",
   "work_in_progress_path": "notes/azumakagami/work/305-334/checkpoint.json",
@@ -51,9 +51,10 @@
     {
       "execution_id": "azuma-manual-305-334-20261206T204100+0900",
       "started_at": "2026-12-06T20:41:00+09:00",
-      "ended_at": null,
-      "state": "in_progress",
-      "seconds": null
+      "ended_at": "2026-12-06T20:43:41+09:00",
+      "state": "interrupted",
+      "seconds": 161,
+      "interruption": "30話の翻刻ベース中間稿修正を保存。底本画像照合、必須の校正・推敲、読みの確認と公開検査は未完了。"
     }
   ],
   "progress": {
@@ -68,19 +69,48 @@
     "illustrations_pending": 0,
     "partial_revision_episodes": [
       305,
+      306,
+      307,
       308,
+      309,
+      310,
+      311,
+      312,
       313,
+      314,
+      315,
       316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
       325,
+      326,
+      327,
+      328,
       329,
       330,
       331,
-      333
+      332,
+      333,
+      334
     ],
     "outstanding": "底本画像照合、ルビの語別網羅性・読み・実表示確認、各話5回の校正・5回の推敲、Q01-Q09の最終判定、ページ生成、Q10",
     "official_source_rows_checked": 182,
     "ruby_elements": 198,
-    "ruby_structural_check": "PASS"
+    "ruby_structural_check": "PASS",
+    "manual_draft_revision": {
+      "modified": 30,
+      "dates": 29,
+      "edits": 40,
+      "episodes": 30,
+      "source_rows": 182,
+      "unmatched": []
+    }
   },
   "conflict_check": {
     "checked_at": "2026-12-06T20:41:00+09:00",
@@ -110,9 +140,16 @@
     "merge_base_sha": "cad1978bb83ccc5176ae2c2ee71f6440f7e308f2",
     "note": "公開前に最新mainへ安全に統合し、他担当の変更を保持する"
   },
-  "result": null,
-  "next_step": "同じ第305〜334話を継続し、底本画像照合、ルビの人手確認、校正5回・推敲5回、ページ生成、Q01〜Q09を完了する。新しい30話へ進まない。",
-  "work_checkpoint_commit": "8af92b5dca379d9c89e49180971d9d7bc84ff2b6",
+  "result": {
+    "status": "interrupted",
+    "published_episodes": 0,
+    "cumulative_published_episodes": 304,
+    "saved_work_commit": "b2f825da547038bb41055491caa2251b384a161d",
+    "editorial_result": "PENDING",
+    "reason": "30話の翻刻ベース修正を保存。原本画像照合・校正推敲・ルビ確認が必要。"
+  },
+  "next_step": "同一第305〜334話を継続。20時台の翻刻ベース中間稿修正済み（review-progress-2026-12-06-2041.json）。30話の底本画像照合、ルビの典拠・網羅性、校正5回・推敲5回、ページ生成・Q01〜Q10を完了する。未確認項目は公開しない。新しい30話に進まない。",
+  "work_checkpoint_commit": "b2f825da547038bb41055491caa2251b384a161d",
   "recovery": {
     "recovered_at": "2026-12-06T17:49:59+09:00",
     "failed_run_id": "3141f40d-6de4-8332-b59d-87d66e57b1e0",

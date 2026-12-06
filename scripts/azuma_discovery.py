@@ -3,7 +3,7 @@ from azuma_frame import dated_footer, load_frame
 
 import argparse
 from collections import Counter
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 import hashlib
 from html import escape
 from html.parser import HTMLParser
@@ -22,6 +22,10 @@ NIJL = "https://kokusho.nijl.ac.jp/biblio/200005040/"
 TEXT = "https://kokubunken.repo.nii.ac.jp/records/4719"
 SERIES = "吾妻鏡　くらんぽ現代語訳"
 VOID = set("area base br col embed hr img input link meta param source track wbr".split())
+CHAPTER_CONFIG = json.loads((ROOT / "notes/azumakagami/chapters.json").read_text())
+CHAPTERS = CHAPTER_CONFIG["chapters"]
+SERIAL_START = date.fromisoformat(CHAPTER_CONFIG["serial_start"])
+KANJI_CHAPTERS = "一二三四五六七八九十"
 
 
 def require(condition, reason):
@@ -62,6 +66,28 @@ def plain(node):
 
 def canonical(name):
     return BASE if name == "index.html" else BASE + name
+
+
+def serial_date(number):
+    return SERIAL_START + timedelta(days=number - 1)
+
+
+def chapter_for(entry):
+    """Assign only unambiguous years automatically; boundary years require a checked override."""
+    if entry.get("chapter"):
+        number = int(entry["chapter"])
+        require(1 <= number <= len(CHAPTERS), entry["name"] + " 章番号")
+        return CHAPTERS[number - 1]
+    year = int(entry["year"].split("/")[0])
+    ambiguous = {1185, 1203, 1219, 1242, 1252}
+    require(year not in ambiguous, entry["name"] + " は章境界の日条を照合し discovery.json に chapter を登録してください")
+    matches = [chapter for chapter in CHAPTERS if year in chapter.get("years", [])]
+    require(len(matches) == 1, entry["name"] + " 章を一意に確定できません")
+    return matches[0]
+
+
+def chapter_label(chapter):
+    return f"第{KANJI_CHAPTERS[chapter['number'] - 1]}章　{chapter['name']}"
 
 
 def reader_contract(root, name, protected):
@@ -138,6 +164,7 @@ def read_page(name, data, write, protected):
     require(date.fromisoformat(data["published"]) <= date.fromisoformat(data["modified"]), name + " 公開日・更新日")
     entry = dict(data, name=name, url=canonical(name), episode=name != "index.html")
     if entry["episode"]:
+        entry["number"] = int(Path(name).stem)
         require(bool(data.get("translator", "").strip()), name + " 訳者")
         translated = data.get("translated")
         require(translated is not None or name in {"001.html", "002.html", "003.html"}, name + " 訳稿確定日の登録")
@@ -165,6 +192,8 @@ def read_page(name, data, write, protected):
         require(scans and TEXT in refs, name + " 底本コマ・翻刻へのリンク")
         img = article.find(".//figure[@class='episode-print']/img")
         entry.update(title=title, period=article.attrib["data-date"], scans=scans, passages=passages)
+        entry["chapter_data"] = chapter_for(entry)
+        entry["serial_date"] = serial_date(entry["number"]).isoformat()
     else:
         entry.update(title=SERIES, scans=[NIJL], passages=[])
         img = root.find(".//main//figure/img")
@@ -280,6 +309,64 @@ def block(source, key, contents, before):
     return source.replace(before,output+before,1)
 
 
+def episode_hierarchy(e):
+    chapter = e["chapter_data"]
+    volume = re.search(r"巻\s*(\d+)", e["period"])
+    volume_label = f"巻{volume.group(1)}" if volume else "巻区分は原典参照"
+    return f'''<nav class="series-hierarchy" aria-label="章・巻・話">
+<a href="./#chapter-{chapter['number']}">{escape(chapter_label(chapter))}</a>
+<span>{escape(volume_label)}／第{e['number']}話</span>
+<time datetime="{e['serial_date']}" data-serial-date>連載日 {e['serial_date']}</time>
+</nav>'''
+
+
+def chapter_guide(episodes):
+    counts = Counter(e["chapter_data"]["number"] for e in episodes)
+    cards = []
+    for chapter in CHAPTERS:
+        count = counts.get(chapter["number"], 0)
+        title = escape(chapter_label(chapter))
+        if count:
+            heading = f'<h3><a href="#chapter-{chapter["number"]}">{title}</a></h3>'
+            status = f'公開済み {count}話'
+        else:
+            heading = f'<h3>{title}</h3>'
+            status = '準備中'
+        cards.append(f'''<article class="chapter-card" data-chapter="{chapter['number']}">
+{heading}<p class="chapter-period">{escape(chapter['period'])}</p>
+<p>{escape(chapter['summary'])}</p><p class="chapter-status">{status}</p></article>''')
+    return '''<section class="chapter-guide" aria-labelledby="chapter-guide-title">
+<h2 id="chapter-guide-title">全十章で読む『吾妻鏡』</h2>
+<p class="chapter-guide-note">原典の巻を残したまま、時代の流れを見渡すための読書案内です。章名とあらすじは、くらんぽ独自の編集区分です。</p>
+<div class="chapter-grid">''' + "\n".join(cards) + '''</div>
+<p class="chapter-gap-note">原典に記事が伝わらない期間は、架空の日条で補わず欠落として案内します。</p>
+</section>'''
+
+
+def decorate_toc(source, episodes):
+    """Add serial dates and chapter anchors without disturbing original volume dividers."""
+    source = re.sub(r'<li class="chapter-break".*?</li>', '', source, flags=re.S)
+    source = re.sub(r'<time class="serial-date"[^>]*>.*?</time>', '', source, flags=re.S)
+    previous = None
+    for e in episodes:
+        chapter = e["chapter_data"]
+        anchor = f'<li><a href="{e["name"]}">'
+        require(source.count(anchor) == 1, e["name"] + " 目次項目")
+        prefix = ""
+        if chapter["number"] != previous:
+            prefix = (f'<li class="chapter-break" id="chapter-{chapter["number"]}">'
+                      f'<span>第{KANJI_CHAPTERS[chapter["number"] - 1]}章</span>'
+                      f'<strong>{escape(chapter["name"])}</strong>'
+                      f'<small>{escape(chapter["period"])}</small></li>')
+            previous = chapter["number"]
+        source = source.replace(
+            anchor,
+            prefix + anchor + f'<time class="serial-date" datetime="{e["serial_date"]}">連載日 {e["serial_date"]}</time>',
+            1,
+        )
+    return source
+
+
 def render(source, e, episodes, frame, style_version, script_version):
     structured, crumbs = graph(e,episodes)
     marker = f'<link rel="stylesheet" href="reading.css?v={style_version}">'
@@ -299,7 +386,11 @@ def render(source, e, episodes, frame, style_version, script_version):
     before='<nav class="nav" aria-label="前後の話">' if e["episode"] else '<details class="saved" id="bookmarks"'
     source = block(source, "citation", citation_panel(e, crumbs), before)
     if e["episode"]:
+        source = block(source, "structure", episode_hierarchy(e), '<header class="headline">')
         source = block(source, "episode-end", episode_end(e, episodes), before)
+    else:
+        source = block(source, "structure", chapter_guide(episodes), '<ol class="toc">')
+        source = decorate_toc(source, episodes)
     return source
 
 
@@ -321,7 +412,28 @@ def verify(source, e, episodes, sitemap):
         lists=doc.findall(".//ol[@class='toc']")
         require(lists and [a.get("href") for toc in lists for a in toc.iter("a")]==[x["name"] for x in episodes],
                 "公開順と目次リンクが一致しません")
+        cards = doc.findall(".//article[@class='chapter-card']")
+        require(len(cards) == 10 and [int(card.get("data-chapter")) for card in cards] == list(range(1, 11)),
+                "全十章の読書案内")
+        published = {x["chapter_data"]["number"] for x in episodes}
+        for card in cards:
+            number = int(card.get("data-chapter"))
+            links = list(card.iter("a"))
+            require((len(links) == 1 and links[0].get("href") == f"#chapter-{number}") if number in published else not links,
+                    f"第{number}章の公開・準備中リンク")
+        serials = [node.get("datetime") for toc in lists for node in toc.iter("time") if "serial-date" in node.get("class", "").split()]
+        expected = [x["serial_date"] for x in episodes]
+        require(serials == expected and len(serials) == len(set(serials)), "連載日の連続性・重複・昇順")
+        breaks = {node.get("id") for toc in lists for node in toc if "chapter-break" in node.get("class", "").split()}
+        require(breaks == {f"chapter-{number}" for number in published}, "公開済み章の固定アンカー")
     else:
+        hierarchy = doc.find(".//nav[@class='series-hierarchy']")
+        require(hierarchy is not None, e["name"] + " 章・巻・話の階層")
+        stamps = [node for node in hierarchy.iter("time") if "data-serial-date" in node.attrib]
+        require(len(stamps) == 1 and stamps[0].get("datetime") == e["serial_date"], e["name"] + " 連載日")
+        chapter = e["chapter_data"]
+        chapter_links = [a.get("href") for a in hierarchy.iter("a")]
+        require(chapter_links == [f"./#chapter-{chapter['number']}"], e["name"] + " 章への目次リンク")
         nav=doc.find(".//nav[@aria-label='前後の話']")
         require(nav is not None, e["name"]+" 話間のナビゲーション")
         linked={urljoin(e["url"],a.get("href","")) for a in nav.iter("a")}
@@ -347,6 +459,9 @@ def main():
     require(set(protected) == names - {"index.html"}, "公開ページと段落IDの保全台帳が不一致")
     entries=[read_page(n,catalog[n],args.write,protected) for n in sorted(names)]
     episodes=sorted((e for e in entries if e["episode"]),key=lambda x:int(Path(x["name"]).stem))
+    require([e["number"] for e in episodes] == list(range(1, len(episodes) + 1)), "話番号の連続性")
+    require(serial_date(CHAPTER_CONFIG["serial_planned_last_episode"]).isoformat() == CHAPTER_CONFIG["serial_planned_end"],
+            "全2,540話の連載日計画")
     for field in ("title","summary","image","card"):
         values=[e[field] for e in entries]
         require(all(values) and len(values)==len(set(values)),field+" の不足または重複")

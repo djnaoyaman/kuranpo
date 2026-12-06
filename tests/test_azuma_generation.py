@@ -40,6 +40,7 @@ class AzumaGenerationTests(unittest.TestCase):
         for relative in (
             "index.html", "sitemap.xml", "scripts/azuma_discovery.py", "scripts/azuma_frame.py",
             "notes/azumakagami/discovery.json", "notes/azumakagami/reading-anchors.json",
+            "notes/azumakagami/chapters.json",
         ):
             target = self.site / relative
             target.parent.mkdir(parents=True, exist_ok=True)

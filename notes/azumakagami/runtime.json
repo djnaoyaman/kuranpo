@@ -4,10 +4,10 @@
   "batch_id": "azumakagami-illustration-repair-245-274",
   "target_episodes": {"from": 245, "to": 274},
   "started_at": "2026-12-06T12:57:33+09:00",
-  "last_updated_at": "2026-12-06T12:57:33+09:00",
-  "finished_at": null,
-  "state": "in_progress",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T13:58:26+09:00",
+  "finished_at": "2026-12-06T13:58:26+09:00",
+  "state": "completed",
+  "lock_released": true,
   "owner": "Donuts",
   "work_branch": "fix/azumakagami-illustrations-245-274-20261206-1257",
   "work_in_progress_path": "notes/azumakagami/illustration-reviews.json",
@@ -15,18 +15,18 @@
   "previous_runtime_sha": "76001791e865d3bd97a3752f2cad43354f09befc",
   "intervals": [
     {"started_at": "2026-12-06T12:00:21+09:00", "ended_at": "2026-12-06T12:11:48+09:00", "state": "checkpoint", "interruption": "承認済み置換挿絵が0点のため公開せず、再発防止ゲートと監査記録をmainへ反映"},
-    {"started_at": "2026-12-06T12:57:33+09:00", "ended_at": null, "state": "in_progress", "interruption": null}
+    {"started_at": "2026-12-06T12:57:33+09:00", "ended_at": "2026-12-06T13:58:26+09:00", "state": "completed", "interruption": null}
   ],
   "progress": {
     "contact_sheet_reviewed": 60,
     "confirmed_programmatic_placeholders": 60,
-    "replacement_illustrations_approved": 0,
-    "replacement_illustrations_published": 0,
+    "replacement_illustrations_approved": 30,
+    "replacement_illustrations_published": 30,
     "new_episodes_published_this_run": 0,
     "cumulative_published_episodes": 304
   },
   "conflict_check": {
-    "checked_at": "2026-12-06T12:57:33+09:00",
+    "checked_at": "2026-12-06T13:46:03+09:00",
     "active_other_tasks": [
       {"id": "Automation_20b81b40b1f081919069de8b8fb022bb", "next_run_at": "2026-12-07T08:00:00+09:00", "last_run_status": "completed"},
       {"id": "6ace27c772bc819191eea167de983a62", "next_run_at": "2026-12-07T08:45:55+09:00", "last_run_status": "completed"},
@@ -35,10 +35,18 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "previous_checkpoint": {
-    "main_sha": "91d3682d2dd7667f24fe438cf1ade3cac7144495",
-    "public_site_changed": false,
-    "repair_remaining": 60
+  "result": {
+    "main_sha": "18662c95b539e6eedf49bc0de4e95f91ee88e592",
+    "public_site_changed": true,
+    "deploy_ref_started_at": "2026-12-06T13:50:51+09:00",
+    "public_bytes_verified_at": "2026-12-06T13:55:42+09:00",
+    "post_deploy_visual_check_completed_at": "2026-12-06T13:58:26+09:00",
+    "active_work_seconds": 4340,
+    "elapsed_seconds": 7085,
+    "interruption_seconds": 2745,
+    "repair_remaining": 30,
+    "new_episodes_published": 0,
+    "cumulative_published_episodes": 304
   },
-  "next_step": "第245〜274話の本格的な新版画調挿絵を各話固有の構図で制作し、基準4点との目視比較後に承認SHAを登録する。続いて第275〜304話を修復する。第305〜334話の本文・原本照合・ルビ確認は並行可能。"
+  "next_step": "第275〜304話の30点を同じ基準で修復する。第305〜334話の本文・原本照合・ルビ確認は並行可能。既刊C項目は新作の公開停止理由にしない。"
 }

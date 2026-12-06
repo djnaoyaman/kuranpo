@@ -1,0 +1,36 @@
+{
+  "batch_id": "azumakagami-illustration-repair-245-274",
+  "kind": "published_episode_illustration_repair",
+  "rulebook": "azumakagami-editorial-rulebook-v1.5.md",
+  "episodes": {"from": 245, "to": 274, "count": 30},
+  "new_episodes_published": 0,
+  "cumulative_published_episodes": 304,
+  "main_sha": "18662c95b539e6eedf49bc0de4e95f91ee88e592",
+  "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+  "started_at": "2026-12-06T12:00:21+09:00",
+  "intervals": [
+    {"started_at": "2026-12-06T12:00:21+09:00", "ended_at": "2026-12-06T12:11:48+09:00", "seconds": 687, "result": "checkpoint"},
+    {"started_at": "2026-12-06T12:57:33+09:00", "ended_at": "2026-12-06T13:58:26+09:00", "seconds": 3653, "result": "completed"}
+  ],
+  "active_work_seconds": 4340,
+  "elapsed_seconds": 7085,
+  "interruption_seconds": 2745,
+  "interruption_reason": "前回起動で監査台帳と公開ゲートを保存し、次の安全な起動で同じ30話を再開した。",
+  "deploy_ref_started_at": "2026-12-06T13:50:51+09:00",
+  "public_reflection_confirmed_at": "2026-12-06T13:55:42+09:00",
+  "deploy_to_reflection_seconds": 291,
+  "post_deploy_check_completed_at": "2026-12-06T13:58:26+09:00",
+  "qa": {
+    "approved_original_images": 30,
+    "remaining_placeholders": 30,
+    "contact_sheet_review": "30点と基準4点を並列目視。第254・257話は季節不一致の初稿を不採用とし、早春表現で再制作。",
+    "illustration_gate": "245-274 approved 30, failures 0",
+    "responsive_pages": "320・402・430・1440pxで計120表示を検査",
+    "protected_content": "本文、固定URL、段落ID、しおり、ルビ、実初公開日を保持",
+    "live_automatic": "30ページ・30 WebP・30共有JPEGを実URLから取得し、公開版と承認版のSHA-256一致を確認",
+    "live_visual": "第245話ページと第254・257話の公開画像を実ブラウザで目視確認"
+  },
+  "known_unrelated_test_failures": [
+    "tests/test_dates.py と tests/preservation.py は既存 basics.html の台帳位置不一致で失敗。今回差分外で、修復対象245-274の検査は合格。"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "execution_id": "azuma-skip-20261206T190303+0900",
+  "batch_id": "azumakagami-305-334",
+  "scheduled_for": "2026-12-06T19:00:00+09:00",
+  "actual_start_at": "2026-12-06T19:03:03+09:00",
+  "decision_at": "2026-12-06T19:03:41+09:00",
+  "state": "skipped_before_production",
+  "target_episodes": {
+    "from": 305,
+    "to": 334
+  },
+  "conflict_check": {
+    "automation_checks": [
+      {
+        "id": "6ace27c772bc819191eea167de983a62",
+        "title": "重要メールの朝チェック",
+        "last_run_status": "completed",
+        "completed_at": "2026-12-06T09:15:31+09:00",
+        "next_run_at": "2026-12-07T08:45:55+09:00"
+      },
+      {
+        "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
+        "title": "横浜のポケカ・レアアイテム情報",
+        "last_run_status": "completed",
+        "completed_at": "2026-12-06T08:04:43+09:00",
+        "next_run_at": "2026-12-07T08:00:00+09:00"
+      },
+      {
+        "id": "6ace285a443481918e39c5990a9161dc",
+        "title": "MINERALion市場・競合週報",
+        "last_run_status": "completed",
+        "completed_at": "2026-11-30T08:02:17+09:00",
+        "next_run_at": "2026-12-07T08:00:00+09:00"
+      }
+    ],
+    "manual_work": {
+      "title": "くらんぽ版『玉葉』のDonutsへの引継ぎと非公開制作",
+      "instruction_observed_at": "2026-12-06T18:56:00+09:00",
+      "status": "unknown_or_in_progress",
+      "completion_confirmed": false,
+      "source_note": "別チャットで正式引継ぎ後に『非公開で作成してよい』との本人指示を確認。別チャットの全手動工程は見通せないため、完了未確認として扱う。"
+    },
+    "result": "conflict_or_unknown_manual_work_within_75_minutes",
+    "reason": "本人指示の別業務を優先し、完了状態が確認できないため着手しない。"
+  },
+  "runtime_check": {
+    "state": "interrupted",
+    "lock_released": true,
+    "last_execution_id": "azuma-batch-305-334-20261206T180525+0900",
+    "checked_runtime_blob_sha": "dcfad6fe9d1a1fc433328d95ed6bff8250455d91"
+  },
+  "ancestry_check": {
+    "main_sha": "4f40e0cf7fbb43684338cd519ad65eda3d3a127c",
+    "editorial_status": "diverged",
+    "editorial_ahead_by": 49,
+    "editorial_behind_by": 31,
+    "editorial_merge_base_sha": "cad1978bb83ccc5176ae2c2ee71f6440f7e308f2",
+    "work_branch_status": "diverged",
+    "work_branch_ahead_by": 13,
+    "work_branch_behind_by": 7,
+    "note": "制作・統合・デプロイは行わず、既存変更を保持した。"
+  },
+  "checkpoint": {
+    "branch": "work/azumakagami-305-334-20261206-1600",
+    "path": "notes/azumakagami/work/305-334/checkpoint.json",
+    "blob_sha": "f36e8f10260bf22c7425de2b82d1c17962ce8717",
+    "checkpointed_at": "2026-12-06T18:18:42+09:00",
+    "status": "interrupted",
+    "drafted_episodes": 30,
+    "illustrations_saved": 30,
+    "published": false,
+    "outstanding": "底本画像照合、語別ルビ確認、校正5回・推敲5回、ページ生成、Q01〜Q09、Q10"
+  },
+  "result": {
+    "produced_episodes": 0,
+    "published_episodes": 0,
+    "cumulative_published_episodes": 304,
+    "deployment_started_at": null,
+    "live_reflection_confirmed_at": null,
+    "post_publish_check_completed_at": null,
+    "status": "skipped",
+    "backlog_accumulated": false
+  },
+  "next_step": "別業務の完了を確認できる次の安全な起動で、同じ第305〜334話を保存済みチェックポイントから再開する。第335話以降へ進まない。"
+}

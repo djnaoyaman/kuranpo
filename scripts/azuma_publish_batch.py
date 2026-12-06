@@ -224,6 +224,8 @@ def main():
     cli.add_argument('--next-at')
     args = cli.parse_args()
     date.fromisoformat(args.date)
+    need(bool(args.next_preview) == bool(args.next_at), '次回の内容と制作機会は一組で指定')
+    need(1 < args.first <= args.last, '話番号の範囲が不正')
     source = json.loads((NOTES / 'sources' / args.source).read_text())
     source_rows = source['rows'] if isinstance(source, dict) else source
     rows = {r['id']: r for r in source_rows}
@@ -232,11 +234,7 @@ def main():
     template = (BOOK / f'{args.first-1:03d}.html').read_text()
     catalog = json.loads((NOTES / 'discovery.json').read_text())
     anchors = json.loads((NOTES / 'reading-anchors.json').read_text())
-    # An early batch draft used a separate volume-front URL.  The final design
-    # keeps the front matter in episode 78 so it is part of the reading flow.
-    catalog.pop("vol-02.html", None)
-    anchors.pop("vol-02.html", None)
-    (BOOK / "vol-02.html").unlink(missing_ok=True)
+    pending = {}
     titles = {}
     for p in BOOK.glob('[0-9]*.html'):
         m = re.search(r'data-title="([^"]+)"', p.read_text())
@@ -248,17 +246,17 @@ def main():
         article = render_article(e, rows, titles)
         page, count = re.subn(r'<article\b.*?</article>', lambda _: article, template, flags=re.S)
         need(count == 1, 'ひな型の本文範囲が不正')
-        (BOOK / name).write_text(page)
-        old = catalog.get(name, {})
+        need(name not in catalog and name not in anchors and not (BOOK / name).exists(),
+             name + " は既に存在するため隔離作業ツリーで保存版を確認してください")
+        pending[BOOK / name] = page
         _volume, _era, year = volume_info(e)
-        catalog[name] = dict(summary=e['summary'], year=year, published=old.get('published', args.date), modified=args.date,
+        catalog[name] = dict(summary=e['summary'], year=year, published=args.date, modified=args.date,
                              translator='くらんぽ', translated=e['translated'])
         if 'focus_y' in e['image']:
             catalog[name]['focus_y'] = e['image']['focus_y']
         anchors[name] = [p['id'] for s in e['sections'] for p in s['paragraphs']]
         if e["number"] in (78, 221):
             anchors[name].insert(0, "p-00")
-    need(bool(args.next_preview) == bool(args.next_at), '次回の内容と制作機会は一組で指定')
     if args.next_at:
         # Full timestamp validation is repeated by azuma_discovery.py.
         catalog[f'{args.last:03d}.html']['next_preview'] = args.next_preview
@@ -272,7 +270,7 @@ def main():
     prior_volume, _prior_era, _prior_year = volume_info(episodes[0])
     navigation += f'<a href="./">巻{japanese_number(prior_volume)}の目次へ</a><a href="{args.first:03d}.html">{escape(titles[args.first])} →</a></nav>'
     previous = re.sub(r'<nav class="nav" aria-label="前後の話">.*?</nav>', lambda _: navigation, previous, flags=re.S)
-    (BOOK / previous_name).write_text(previous)
+    pending[BOOK / previous_name] = previous
     catalog[previous_name]['modified'] = args.date
     catalog[previous_name].pop('next_at', None)
     catalog[previous_name].pop('next_preview', None)
@@ -280,7 +278,6 @@ def main():
     index = (BOOK / 'index.html').read_text()
     existing = re.search(r'<ol class="toc">(.*?)</ol>', index, re.S).group(1)
     # Keep the previously published entries and append this batch once.
-    existing = re.sub(r'<li class="volume-break">(?:(?!</li>).)*vol-03\.webp.*?</li>', '', existing, flags=re.S)
     existing = re.sub(r'<li><a href="(\d+)\.html">.*?</li>', lambda m: '' if args.first <= int(m.group(1)) <= args.last else m.group(0), existing, flags=re.S)
     additions = ''
     for e in episodes:
@@ -296,9 +293,11 @@ def main():
         label = e["period"].replace(f"巻{volume}・", "")
         additions += f'<li><a href="{e["number"]:03d}.html"><span class="toc-date">第{japanese_number(e["number"])}話　{escape(label)}</span><strong>{escape(e["title"])}</strong></a></li>'
     index = re.sub(r'<ol class="toc">.*?</ol>', lambda _: '<ol class="toc">' + existing + additions + '</ol>', index, count=1, flags=re.S)
-    (BOOK / 'index.html').write_text(index)
+    pending[BOOK / 'index.html'] = index
     for path, data in ((NOTES / 'discovery.json', catalog), (NOTES / 'reading-anchors.json', anchors)):
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
+        pending[path] = json.dumps(data, ensure_ascii=False, indent=2) + '\n'
+    for path, content in pending.items():
+        path.write_text(content, encoding='utf-8')
     print(f'Rendered {len(episodes)} episodes, {characters} source characters, IDs {episodes[0]["source_start"]}–{episodes[-1]["source_end"]}.')
 
 

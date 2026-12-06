@@ -1,31 +1,32 @@
 {
   "version": 1,
-  "execution_id": "azuma-illustration-repair-275-304-20261206T145744+0900",
-  "batch_id": "azumakagami-illustration-repair-275-304",
-  "target_episodes": {"from": 275, "to": 304},
-  "started_at": "2026-12-06T14:57:44+09:00",
-  "last_updated_at": "2026-12-06T15:51:26+09:00",
-  "finished_at": "2026-12-06T15:51:26+09:00",
-  "state": "completed",
-  "lock_released": true,
+  "execution_id": "azuma-batch-305-334-20261206T160036+0900",
+  "batch_id": "azumakagami-305-334",
+  "target_episodes": {"from": 305, "to": 334},
+  "started_at": "2026-12-06T16:00:36+09:00",
+  "last_updated_at": "2026-12-06T16:00:36+09:00",
+  "finished_at": null,
+  "state": "in_progress",
+  "lock_released": false,
   "owner": "Donuts",
-  "work_branch": "fix/azumakagami-illustrations-275-304-20261206-1457",
-  "work_in_progress_path": "notes/azumakagami/illustration-reviews.json",
-  "base_main_sha": "18662c95b539e6eedf49bc0de4e95f91ee88e592",
-  "previous_runtime_sha": "62b6363bb093ab90e3cb21c59b5215812932b523",
+  "work_branch": "work/azumakagami-305-334-20261206-1600",
+  "work_in_progress_path": "notes/azumakagami/episodes/305.json",
+  "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
+  "previous_runtime_sha": "47c434a540316a9127a64a8a2ecfdd4f23876195",
   "intervals": [
-    {"started_at": "2026-12-06T14:57:44+09:00", "ended_at": "2026-12-06T15:51:26+09:00", "state": "completed", "interruption": null, "seconds": 3222}
+    {"started_at": "2026-12-06T16:00:36+09:00", "ended_at": null, "state": "in_progress", "interruption": null, "seconds": null}
   ],
   "progress": {
-    "contact_sheet_reviewed": 30,
-    "confirmed_programmatic_placeholders": 30,
-    "replacement_illustrations_approved": 30,
-    "replacement_illustrations_published": 30,
+    "source_range_confirmed": false,
+    "drafted_episodes": 0,
+    "proofread_episodes": 0,
+    "illustrations_approved": 0,
+    "preflight_passed": false,
     "new_episodes_published_this_run": 0,
     "cumulative_published_episodes": 304
   },
   "conflict_check": {
-    "checked_at": "2026-12-06T14:57:44+09:00",
+    "checked_at": "2026-12-06T16:00:36+09:00",
     "active_other_tasks": [
       {"id": "Automation_20b81b40b1f081919069de8b8fb022bb", "next_run_at": "2026-12-07T08:00:00+09:00", "last_run_status": "completed"},
       {"id": "6ace27c772bc819191eea167de983a62", "next_run_at": "2026-12-07T08:45:55+09:00", "last_run_status": "completed"},
@@ -34,21 +35,6 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "result": {
-    "main_sha": "6c7e6b05ac948163ead571fc69ce3bb485993c28",
-    "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
-    "deploy_ref_started_at": "2026-12-06T15:46:26+09:00",
-    "public_reflection_confirmed_at": "2026-12-06T15:47:39+09:00",
-    "all_public_assets_verified_at": "2026-12-06T15:49:17+09:00",
-    "post_publish_checks_completed_at": "2026-12-06T15:51:26+09:00",
-    "active_work_seconds": 3222,
-    "elapsed_seconds": 3222,
-    "interruption_seconds": 0,
-    "new_episodes_published": 0,
-    "repaired_episodes_republished": 30,
-    "repair_range": "275-304",
-    "remaining_programmatic_placeholders_245_304": 0,
-    "live_verification": "全30ページ・WebP・共有JPEGの公開版SHA-256一致。第275・298・304話を実ブラウザで目視。"
-  },
-  "next_step": "第305話以降の新規バッチは、競合確認とv1.5のA・B判定を経て着手する。"
+  "result": null,
+  "next_step": "第305話、元暦元年七月二日、公式翻刻ID3003から原本範囲を確定する。"
 }

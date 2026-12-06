@@ -15,10 +15,10 @@
     "official_transcription_id": 3002
   },
   "started_at": "2026-12-06T10:37:00+09:00",
-  "last_updated_at": "2026-12-06T10:53:21+09:00",
-  "finished_at": null,
-  "state": "in_progress",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T11:02:27+09:00",
+  "finished_at": "2026-12-06T11:02:27+09:00",
+  "state": "completed",
+  "lock_released": true,
   "owner": "Donuts",
   "work_branch": "work/azumakagami-275-304",
   "work_in_progress_path": "notes/azumakagami/work/275-304/",
@@ -27,8 +27,8 @@
   "intervals": [
     {
       "started_at": "2026-12-06T10:37:00+09:00",
-      "ended_at": null,
-      "state": "in_progress",
+      "ended_at": "2026-12-06T11:02:27+09:00",
+      "state": "completed",
       "interruption": null
     }
   ],
@@ -40,8 +40,8 @@
     "proofreadings_completed_per_episode": 5,
     "revision_passes_completed_per_episode": 5,
     "episode_json_finalized": 30,
-    "published_episodes_this_batch": 0,
-    "cumulative_published_episodes": 274
+    "published_episodes_this_batch": 30,
+    "cumulative_published_episodes": 304
   },
   "conflict_check": {
     "checked_at": [
@@ -68,5 +68,14 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "next_step": "デプロイ直前のmain先祖関係と変更差分を再確認し、検証済み30話を一括公開する。"
+  "next_step": "次回の安全な起動機会に、第305話・元暦元年七月二日・公式翻刻ID3003から連続30話を制作する。",
+  "deployment_started_at": "2026-12-06T10:57:20+09:00",
+  "public_reflected_at": "2026-12-06T11:02:14+09:00",
+  "postflight_completed_at": "2026-12-06T11:02:27+09:00",
+  "deployed_main_sha": "5f1f374d348f8c44c36da934a2038d3e1ebbc4cd",
+  "next_unpublished": {
+    "episode": 305,
+    "date": "元暦元年七月二日",
+    "official_transcription_id": 3003
+  }
 }

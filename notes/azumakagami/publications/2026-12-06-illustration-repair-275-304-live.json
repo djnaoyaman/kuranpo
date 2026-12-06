@@ -1,0 +1,38 @@
+{
+  "batch_id": "azumakagami-illustration-repair-275-304",
+  "kind": "published_episode_illustration_repair",
+  "rulebook": "azumakagami-editorial-rulebook-v1.5.md",
+  "episodes": {"from": 275, "to": 304, "count": 30},
+  "new_episodes_published": 0,
+  "cumulative_published_episodes": 304,
+  "main_sha": "6c7e6b05ac948163ead571fc69ce3bb485993c28",
+  "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/",
+  "started_at": "2026-12-06T14:57:44+09:00",
+  "intervals": [
+    {"started_at": "2026-12-06T14:57:44+09:00", "ended_at": "2026-12-06T15:51:26+09:00", "seconds": 3222, "result": "completed"}
+  ],
+  "active_work_seconds": 3222,
+  "elapsed_seconds": 3222,
+  "interruption_seconds": 0,
+  "interruption_reason": null,
+  "deploy_ref_started_at": "2026-12-06T15:46:26+09:00",
+  "public_reflection_confirmed_at": "2026-12-06T15:47:39+09:00",
+  "deploy_to_reflection_seconds": 73,
+  "all_public_assets_verified_at": "2026-12-06T15:49:17+09:00",
+  "deploy_to_all_assets_verified_seconds": 171,
+  "post_deploy_check_completed_at": "2026-12-06T15:51:26+09:00",
+  "qa": {
+    "approved_original_images": 30,
+    "remaining_placeholders_275_304": 0,
+    "remaining_placeholders_245_304": 0,
+    "contact_sheet_review": "30点と基準4点を並列目視し、疑義4点を原寸確認。全30点で本文固有性、画風、季節・時刻、構図を確認。",
+    "illustration_gate": "245-304 approved 60, failures 0",
+    "responsive_pages": "275-304と245-274について320・402・430・1440px、各120表示を機械検査",
+    "protected_content": "本文、固定URL、段落ID、しおり、ルビ、実初公開日を保持",
+    "live_automatic": "30ページ・30 WebP・30共有JPEGを実URLから取得し、公開版と承認版のSHA-256一致を確認",
+    "live_visual": "第275・298・304話を実ブラウザで目視確認"
+  },
+  "known_unrelated_test_failures": [
+    "tests/test_dates.py と tests/preservation.py は既存 basics.html、tests.test_preservation_dates は既存 persons.html の台帳位置不一致で失敗。今回差分外で、修復対象275-304の検査は合格。"
+  ]
+}

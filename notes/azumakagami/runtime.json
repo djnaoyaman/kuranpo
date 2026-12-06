@@ -8,10 +8,10 @@
   },
   "first_started_at": "2026-12-06T16:00:36+09:00",
   "started_at": "2026-12-06T17:51:45+09:00",
-  "last_updated_at": "2026-12-06T17:51:45+09:00",
-  "finished_at": null,
-  "state": "in_progress",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T17:54:16+09:00",
+  "finished_at": "2026-12-06T17:54:16+09:00",
+  "state": "interrupted",
+  "lock_released": true,
   "owner": "Donuts",
   "work_branch": "work/azumakagami-305-334-20261206-1600",
   "work_in_progress_path": "notes/azumakagami/work/305-334/checkpoint.json",
@@ -34,10 +34,11 @@
     },
     {
       "started_at": "2026-12-06T17:51:45+09:00",
-      "ended_at": null,
-      "state": "in_progress",
-      "seconds": null,
-      "reason": "本人指示による手動復旧・保存データの再検査"
+      "ended_at": "2026-12-06T17:54:16+09:00",
+      "state": "interrupted",
+      "seconds": 151,
+      "reason": "本人指示による手動復旧・保存データの再検査",
+      "interruption": "手動復旧・保存データ再検査を完了し、同じバッチの定時再開に引き継ぐ。"
     }
   ],
   "progress": {
@@ -49,7 +50,11 @@
     "new_episodes_published_this_run": 0,
     "cumulative_published_episodes": 304,
     "illustrations_saved": 12,
-    "illustrations_pending": 18
+    "illustrations_pending": 18,
+    "recovery_structural_verification": "30 draft ranges match 182 consecutive transcription rows; 12 WebP containers complete; contact sheet verification pending",
+    "partial_revision_episodes": [
+      305
+    ]
   },
   "conflict_check": {
     "checked_at": "2026-12-06T17:05:04+09:00",
@@ -80,8 +85,8 @@
     "note": "公開前に最新mainへ安全に統合し、他担当の変更を保持する"
   },
   "result": null,
-  "next_step": "第305〜334話の既存チェックポイントから再開する。保存済み第323〜334話の挿絵を保護し、第305〜322話の未保存・進行中の生成ジョブを確認してから不足分のみ制作。最新mainに安全に統合し、校正・推敲・ルビ・Q01〜Q10を完了する。新しい30話を開始しない。",
-  "work_checkpoint_commit": "e32a2798b7ceba6f9bbda8ec5086760498a97ccb",
+  "next_step": "更新したチェックポイントから第305〜334話を再開。未保存18点と外部生成状態の確認、全点目視、校正・推敲・ルビ・底本照合。公開済み304話・トップページの最新デザインを保持する。",
+  "work_checkpoint_commit": "04b970338115ad60c7520afd7ffc10874f2dbe9a",
   "recovery": {
     "recovered_at": "2026-12-06T17:49:59+09:00",
     "failed_run_id": "3141f40d-6de4-8332-b59d-87d66e57b1e0",
@@ -91,7 +96,9 @@
     "reason": "スケジューラが当該17時枠をfailedで終了したことを確認。作業ブランチのチェックポイントと公開目次304話を確認し、本人の復旧指示に基づき未完の同一バッチを再開可能にする。時間経過のみでのロック解除ではない。外部生成ジョブの残存状態は未確認のため、再開時に重複を防ぐため確認する。",
     "checkpoint_path": "notes/azumakagami/work/305-334/checkpoint.json",
     "checkpoint_sha": "a5a5884df15e2d4fcaed15cb9f39c6233e766be2",
-    "checkpoint_commit": "e32a2798b7ceba6f9bbda8ec5086760498a97ccb"
+    "checkpoint_commit": "e32a2798b7ceba6f9bbda8ec5086760498a97ccb",
+    "manual_verification_completed_at": "2026-12-06T17:54:16+09:00",
+    "resume_checkpoint_commit": "04b970338115ad60c7520afd7ffc10874f2dbe9a"
   },
   "previous_execution_id": "azuma-batch-305-334-20261206T170628+0900"
 }

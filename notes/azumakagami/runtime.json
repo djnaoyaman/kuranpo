@@ -1,22 +1,22 @@
 {
   "version": 1,
-  "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
+  "execution_id": "azuma-batch-305-334-20261206T180525+0900",
   "batch_id": "azumakagami-305-334",
   "target_episodes": {
     "from": 305,
     "to": 334
   },
   "first_started_at": "2026-12-06T16:00:36+09:00",
-  "started_at": "2026-12-06T17:51:45+09:00",
-  "last_updated_at": "2026-12-06T17:54:16+09:00",
-  "finished_at": "2026-12-06T17:54:16+09:00",
-  "state": "interrupted",
-  "lock_released": true,
+  "started_at": "2026-12-06T18:05:25+09:00",
+  "last_updated_at": "2026-12-06T18:10:00+09:00",
+  "finished_at": null,
+  "state": "in_progress",
+  "lock_released": false,
   "owner": "Donuts",
   "work_branch": "work/azumakagami-305-334-20261206-1600",
   "work_in_progress_path": "notes/azumakagami/work/305-334/checkpoint.json",
   "base_main_sha": "4f40e0cf7fbb43684338cd519ad65eda3d3a127c",
-  "previous_runtime_sha": "ae4c1f9e335bf4aa4be5e4b7ce2eeab9db8efe88",
+  "previous_runtime_sha": "90ab6f655ff79932e95c26bda26bd4594fa54f9e",
   "intervals": [
     {
       "started_at": "2026-12-06T16:00:36+09:00",
@@ -39,25 +39,32 @@
       "seconds": 151,
       "reason": "本人指示による手動復旧・保存データの再検査",
       "interruption": "手動復旧・保存データ再検査を完了し、同じバッチの定時再開に引き継ぐ。"
+    },
+    {
+      "execution_id": "azuma-batch-305-334-20261206T180525+0900",
+      "started_at": "2026-12-06T18:05:25+09:00",
+      "ended_at": null,
+      "state": "in_progress",
+      "seconds": null
     }
   ],
   "progress": {
     "source_range_confirmed": true,
     "drafted_episodes": 30,
     "proofread_episodes": 0,
-    "illustrations_approved": 12,
+    "illustrations_approved": 30,
     "preflight_passed": false,
     "new_episodes_published_this_run": 0,
     "cumulative_published_episodes": 304,
-    "illustrations_saved": 12,
-    "illustrations_pending": 18,
-    "recovery_structural_verification": "30 draft ranges match 182 consecutive transcription rows; 12 WebP containers complete; contact sheet verification pending",
+    "illustrations_saved": 30,
+    "illustrations_pending": 0,
     "partial_revision_episodes": [
       305
-    ]
+    ],
+    "outstanding": "Q01-Q03 and Q05-Q09 pending on final manuscripts; Q10 not applicable before deploy"
   },
   "conflict_check": {
-    "checked_at": "2026-12-06T17:05:04+09:00",
+    "checked_at": "2026-12-06T18:05:25+09:00",
     "active_other_tasks": [
       {
         "id": "Automation_20b81b40b1f081919069de8b8fb022bb",
@@ -85,8 +92,8 @@
     "note": "公開前に最新mainへ安全に統合し、他担当の変更を保持する"
   },
   "result": null,
-  "next_step": "更新したチェックポイントから第305〜334話を再開。未保存18点と外部生成状態の確認、全点目視、校正・推敲・ルビ・底本照合。公開済み304話・トップページの最新デザインを保持する。",
-  "work_checkpoint_commit": "04b970338115ad60c7520afd7ffc10874f2dbe9a",
+  "next_step": "第305〜334話の公式翻刻・底本照合、校正5回・推敲5回、典拠付きルビ、ページ生成とQ01〜Q09を継続する。新しい30話へ進まない。",
+  "work_checkpoint_commit": "0f385957c84b565d2932f8aca1636846b8bf6891",
   "recovery": {
     "recovered_at": "2026-12-06T17:49:59+09:00",
     "failed_run_id": "3141f40d-6de4-8332-b59d-87d66e57b1e0",
@@ -100,5 +107,5 @@
     "manual_verification_completed_at": "2026-12-06T17:54:16+09:00",
     "resume_checkpoint_commit": "04b970338115ad60c7520afd7ffc10874f2dbe9a"
   },
-  "previous_execution_id": "azuma-batch-305-334-20261206T170628+0900"
+  "previous_execution_id": "azuma-recovery-305-334-20261206T175145+0900"
 }

@@ -1,0 +1,40 @@
+{
+  "reviewed_at": "2026-12-06T17:26:44+09:00",
+  "scope": [323, 334],
+  "references": [
+    "azumakagami/001-sanjo.webp",
+    "azumakagami/034-kobayashi-shrine.webp",
+    "azumakagami/064-road-turns-back.webp",
+    "azumakagami/244-battle-record-kamakura.webp"
+  ],
+  "contact_sheet": "notes/azumakagami/work/305-334/contact-sheet-refs-323-334.jpg",
+  "method": "All twelve images were compared with the four approved references on one contact sheet. Each generated output was also inspected at full size before conversion.",
+  "checks": {
+    "shin_hanga_woodblock_texture": "PASS",
+    "episode_specific_composition": "PASS",
+    "historical_setting_and_clothing": "PASS",
+    "natural_perspective_and_lighting": "PASS",
+    "no_geometric_placeholder": "PASS",
+    "no_image_reuse": "PASS"
+  },
+  "files": {
+    "323-nobukane-sons-report.webp": "cfd02548918afbfe7dd011a94db86b70da80b379e54aeb9b33772457a122315c",
+    "324-kumonjo-gate.webp": "60d8e43480696a61e87bc1faf5c9dffcc374b1238fad39c496e8773ac8e4d9a9",
+    "325-tomomasa-westward.webp": "fd75c5e5f0223b5e505f3bf22342e76f837d651c18d25356894831e5d4e574fc",
+    "326-kyoto-house-lots.webp": "6b5718dd97c213a112a17cc84e257ab94847eb1268463bd86a7b52b05cb899b2",
+    "327-noriyori-from-kyoto.webp": "7877b6d553abbaf7a33422cda709e6e7d02f961e80cb9325a06c8364ca8a94d3",
+    "328-bride-to-yoshitsune.webp": "f380bf1e8d026e8be317473d543fd8846efa05208cbcbeab9d896a2c8874d304",
+    "329-oyamadera-fields.webp": "181ad0a6213985a42fab0fe67b82a450cb22932d7ee880a6ba523876dcb00afc",
+    "330-sanuki-retainer-list.webp": "4920e0e7d34ff2853879dc326689f0b7e9ee15b2df1946a1debfb62cee18b1ab",
+    "331-tamanoi-encroachment.webp": "85a9dfbd561df314fdad2d60ecab889aa1c88def795e06e83e03547340474d2a",
+    "332-suehiro-office-stopped.webp": "870754dac85be3c1dbcd7c1bfef5ded800632c69b45b4923b1e598276eae778b",
+    "333-kumonjo-first-writing.webp": "08744339e91ce9221f7e8777b67606a6162ea6477b961e754ea5770481bf16a1",
+    "334-aki-rewards.webp": "c6906c2e6ca5594aafab8e6405fa45a6d71519de92a7e775a931d19d8e62c1a5"
+  },
+  "exceptions": [
+    "Episode 326 required a neutral rewording of the image prompt after the first input was rejected; the depicted land-boundary review remains consistent with the brief."
+  ],
+  "unresolved": [
+    "Episodes 305-322 were reported as generated in the previous checkpoint but their image assets were not present on the remote branch. They remain pending regeneration and are not counted as approved."
+  ]
+}

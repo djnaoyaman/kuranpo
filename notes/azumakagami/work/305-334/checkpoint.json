@@ -1,19 +1,19 @@
 {
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
-  "status": "interrupted_at_safe_checkpoint",
+  "status": "in_progress",
   "started_at": "2026-12-06T16:00:36+09:00",
-  "checkpointed_at": "2026-12-06T16:48:58+09:00",
+  "checkpointed_at": "2026-12-06T17:26:44+09:00",
   "target_episodes": [305, 334],
   "official_source_ids": [3003, 3184],
   "source_rows_extracted": 182,
   "translation_drafts": 30,
   "illustration_briefs": 30,
-  "illustrations_generated": [305, 322],
-  "illustrations_pending": [323, 334],
+  "illustrations_generated_and_saved": [323, 334],
+  "illustrations_pending": [305, 322],
   "illustration_visual_review": {
-    "method": "18-point contact sheet plus representative full-size inspection",
-    "result": "pass_for_generated_305_322",
-    "contact_sheet": "notes/azumakagami/work/305-334/contact-sheet-305-322.jpg",
+    "method": "four approved references plus twelve generated images on one contact sheet; full-size inspection for generation output",
+    "result": "pass_for_saved_323_334",
+    "contact_sheet": "notes/azumakagami/work/305-334/contact-sheet-refs-323-334.jpg",
     "checked": [
       "mature shin-hanga woodblock style",
       "episode-specific composition",
@@ -31,12 +31,13 @@
     "five_proofreads_and_five_revisions": "pending",
     "bottom_text_scan_verification": "pending"
   },
-  "local_work_branch": "work/azumakagami-305-334-20261206-1600",
+  "illustration_recovery_note": "The previous checkpoint reported episodes 305-322 as generated, but no image assets or contact sheet were present on the remote work branch. They are therefore not treated as saved or complete and must be regenerated. Episodes 323-334 are now present as PNG and WebP files with recorded hashes.",
+  "local_work_branch": "resume/azumakagami-305-334-20261206-1706",
   "local_commit_before_record_correction": "e3c44a5870d798d1fb6a7465994378f97ab8f9a7",
   "remote_work_branch": "work/azumakagami-305-334-20261206-1600",
   "remote_text_checkpoint_commit_before_record_correction": "61ff03b552da52adf44ae027dede15974339a599",
   "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
   "published_episodes_this_run": 0,
   "cumulative_published_episodes": 304,
-  "resume": "Continue the same batch. Generate episodes 323-334 illustrations, upload all image assets to the work branch, build episode JSON/HTML, complete ruby and Q01-Q10 checks, then recheck conflicts before deployment."
+  "resume": "Continue the same batch. Regenerate and save episodes 305-322 illustrations, build episode JSON/HTML, complete ruby and Q01-Q10 checks, then recheck conflicts before deployment."
 }

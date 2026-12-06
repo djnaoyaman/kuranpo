@@ -1,0 +1,93 @@
+{
+  "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+  "started_at": "2026-12-06T21:06:23+09:00",
+  "checkpointed_at": "2026-12-06T21:10:14+09:00",
+  "rulebook": "azumakagami-editorial-rulebook-v1.5.md",
+  "source_blob": "76aaad71114e188c62f33b70223c4d7d65064653",
+  "input_draft_blob": "27982dfe2b1a0a46f0a70988d2dc5862d2bda82c",
+  "output_draft_blob": "6c93b8bc06e81e06afc21a0b6eb52ce21e083abc",
+  "stage": "公式翻刻傍訓と原文語句による第一回校正の部分実施。各話5回校正・5回推敲の完了としては計上しない。",
+  "applied_corrections": [
+    {
+      "from": "<ruby>景員<rt>かげかず</rt></ruby>",
+      "to": "<ruby>景員<rt>かげかす</rt></ruby>",
+      "reason": "第310話・公式翻刻傍訓「カゲカス」に一致"
+    },
+    {
+      "from": "<ruby>宗重<rt>むねしげ</rt></ruby>",
+      "to": "<ruby>宗重<rt>むねしけ</rt></ruby>",
+      "reason": "第310話・公式翻刻傍訓「ムネシケ」に一致"
+    },
+    {
+      "from": "<ruby>大夫属入道<rt>たいふのさかんにゅうどう</rt></ruby>と主計允らが担当した。",
+      "to": "<ruby>大夫属入道<rt>たいふのさかんにゅうどう</rt></ruby>と<ruby>主計允<rt>かずえのすけ</rt></ruby>らが担当した。",
+      "reason": "第322話・官職の公式翻刻傍訓を実装"
+    },
+    {
+      "from": "<ruby>寄人<rt>よりゅうど</rt></ruby>",
+      "to": "<ruby>寄人<rt>よりうど</rt></ruby>",
+      "reason": "第333話・公式翻刻傍訓「ヨリフト」に基づく"
+    },
+    {
+      "from": "<ruby>野剣<rt>のだち</rt></ruby>一柄",
+      "to": "野剣一柄",
+      "reason": "第333話・典拠未確認の読みを削除"
+    },
+    {
+      "from": "が武具を持った。",
+      "to": "が御調度を帯びた。",
+      "reason": "第311話・原文「懸御調度」の語を保持"
+    },
+    {
+      "from": "先例どおり寺領へ組み入れるよう",
+      "to": "先例どおり寺領に引き加えるよう",
+      "reason": "第329話・原文「引募」の動きを保持"
+    },
+    {
+      "from": "千葉介が支度を担当し、引出物として",
+      "to": "千葉介が公私にわたる支度を取り仕切り、引出物として",
+      "reason": "第333話・原文「経営公私」を復旧"
+    }
+  ],
+  "mechanical_checks": {
+    "episode_headings": {
+      "count": 30,
+      "unique": 30,
+      "result": "PASS"
+    },
+    "source_manifest": {
+      "rows": 182,
+      "ids": [
+        3003,
+        3184
+      ],
+      "result": "PASS"
+    },
+    "draft_id_ranges": {
+      "checked": 30,
+      "result": "PASS"
+    },
+    "sexagenary_cycles": {
+      "checked": 30,
+      "result": "PASS"
+    },
+    "ruby_structure": {
+      "ruby": 217,
+      "rt": 217,
+      "result": "PASS"
+    }
+  },
+  "editorial_gate": "PENDING",
+  "outstanding": [
+    "底本画像と全182行の最終照合",
+    "固有語ルビの語別網羅性・読み・実表示確認",
+    "各話5回の校正・5回の推敲",
+    "Q01〜Q09最終判定",
+    "ページ生成、共有画像、目次、しおり、スマホ表示検査",
+    "デプロイ後Q10"
+  ],
+  "publication": {
+    "published_episodes": 0,
+    "cumulative_published_episodes": 304
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "execution_id": "azuma-manual-check-20261206T182842+0900",
+  "trigger": "user_requested_run_now",
+  "started_at": "2026-12-06T18:28:42+09:00",
+  "decision_at": "2026-12-06T18:29:55+09:00",
+  "target_episodes": [
+    305,
+    334
+  ],
+  "rulebook": "v1.5 read in full",
+  "state": "skipped_before_production",
+  "reason": "GitHub mainの目次では第304話まで確認したが、公開URLへの取得がWebおよび実行環境の双方で失敗し、実際の公開目次を照合できなかったため。",
+  "main_sha": "4f40e0cf7fbb43684338cd519ad65eda3d3a127c",
+  "editorial_sha_at_check": "72e43def38a5bf96d76b262db5e1ce828c61ccbe",
+  "work_checkpoint_commit": "8af92b5dca379d9c89e49180971d9d7bc84ff2b6",
+  "previous_lock": "interrupted and released",
+  "other_tasks": [
+    {
+      "title": "重要メールの朝チェック",
+      "status": "completed",
+      "next": "2026-12-07T08:45:55+09:00"
+    },
+    {
+      "title": "横浜のポケカ・レアアイテム情報",
+      "status": "completed",
+      "next": "2026-12-07T08:00:00+09:00"
+    },
+    {
+      "title": "MINERALion市場・競合週報",
+      "status": "completed",
+      "next": "2026-12-07T08:00:00+09:00"
+    }
+  ],
+  "limitation": "別チャットの手動作業は検知対象外。本人は別チャットでは当該制作をしないと指示。",
+  "new_episodes_produced": 0,
+  "new_episodes_published": 0,
+  "cumulative_in_main": 304,
+  "live_cumulative": "未確認",
+  "next_step": "既存の第305〜334話を再開し、公開目次・底本照合等を確認する。公開必須工程は未完了。"
+}

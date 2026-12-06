@@ -2,7 +2,7 @@
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
   "status": "interrupted",
   "started_at": "2026-12-06T16:00:36+09:00",
-  "checkpointed_at": "2026-12-06T21:13:31+09:00",
+  "checkpointed_at": "2026-12-06T21:18:34+09:00",
   "target_episodes": [
     305,
     334
@@ -41,7 +41,7 @@
     "Q01_Q04_Q06_Q07_Q09": "official transcription range precheck complete; final-manuscript decisions pending",
     "Q05_Q08": "not_started",
     "Q10": "not_applicable_not_deployed",
-    "ruby_source_verification": "first source-note annotation applied; 198 structurally valid ruby elements across 30 episodes; term-by-term completeness and rendered-display review pending",
+    "ruby_source_verification": "218 structurally valid ruby elements across 30 episodes; term-by-term verification complete for episodes 305-314 and pending for episodes 315-334; rendered-display review pending",
     "five_proofreads_and_five_revisions": "校正1/5は第305〜334話の全30話・公式翻刻182行で実施。寛永三年刊本の画像照合、校正2〜5、推敲1〜5は未完了。",
     "bottom_text_scan_verification": "pending"
   },
@@ -71,7 +71,7 @@
       "reason": "公式翻刻傍訓と原文語句に基づく読み・語義の修正8件と機械構造検査を保存。実作業秒数はruntimeで確定する。"
     }
   ],
-  "resume": "同一第305〜334話を継続。校正1/5の公式翻刻照合は全30話・182行で記録済み。次は校正2/5の人名・地名・官職・異名・ルビ典拠確認を進める。底本画像照合・残る校正推敲・ページ生成・Q01〜Q10を省略しない。",
+  "resume": "同一第305〜334話を継続。校正1/5は全30話、校正2/5は第305〜314話まで記録済み。次は第315〜334話の人名・地名・官職・異名・ルビ典拠確認を進める。底本画像照合・残る校正推敲・ページ生成・Q01〜Q10を省略しない。",
   "recovery_check": {
     "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
     "rulebook": "v1.5 read in full",
@@ -200,6 +200,37 @@
       ],
       "bottom_image_collation": "pending",
       "status": "complete_for_official_transcription; bottom_image_not_yet_collated"
+    },
+    "pass_2": {
+      "stage": "人名・地名・官職・異名・ルビ典拠確認",
+      "completed_episodes": [
+        305,
+        314
+      ],
+      "episode_pass_records": 10,
+      "records": [
+        "notes/azumakagami/work/305-334/proofread-2-episodes-305-314.json"
+      ],
+      "ruby_exceptions": [
+        "第308話 吾香／吉香は確定読みの根拠がなくルビ保留",
+        "第312話 小河原雲藤三／小河原雲藤三郎は語形・読み未確定のためルビ保留"
+      ],
+      "status": "in_progress"
     }
+  },
+  "terminology_correction_2118": {
+    "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+    "checked_at": "2026-12-06T21:18:34+09:00",
+    "draft_blob": "b5613c319a4a66f68bd2dd284c6a8e742366c60c",
+    "corrections": [
+      "第333話の主計允を、同巻ID3111の公式傍訓に合わせ『かずえのすけ』へ統一",
+      "第333話の野剣に、検証済み用語表の採用読み『のだち』を復旧"
+    ],
+    "ruby_structure": {
+      "ruby": 218,
+      "rt": 218,
+      "result": "PASS"
+    },
+    "publication_gate": "not_met"
   }
 }

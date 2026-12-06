@@ -2,7 +2,7 @@
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
   "status": "interrupted",
   "started_at": "2026-12-06T16:00:36+09:00",
-  "checkpointed_at": "2026-12-06T17:56:57+09:00",
+  "checkpointed_at": "2026-12-06T18:02:33+09:00",
   "target_episodes": [305, 334],
   "official_source_ids": [3003, 3184],
   "source_rows_extracted": 182,
@@ -44,6 +44,16 @@
   "base_main_sha": "4f8e9cf39b7af255015bd998e8badbe0fe7426d2",
   "published_episodes_this_run": 0,
   "cumulative_published_episodes": 304,
+  "work_intervals": [
+    {
+      "execution_id": "azuma-batch-305-334-20261206T170628+0900",
+      "started_at": "2026-12-06T17:06:28+09:00",
+      "ended_at": "2026-12-06T18:02:33+09:00",
+      "elapsed_seconds": 3365,
+      "state": "interrupted",
+      "reason": "共有ブランチに別の復旧実行を検知。相手の第305話加筆と復旧記録を保持し、挿絵30点の保存・目視検査を統合した安全な区切りで終了。"
+    }
+  ],
   "resume": "同じ305〜334話を継続。全30点の挿絵は保存・目視済み。第305話の修正済み草稿と他29話の草稿を保持し、底本照合、校正5回・推敲5回、典拠付きルビ、ページ生成、Q01〜Q10の後に競合を再確認して公開する。最新mainのトップページを保持する。",
   "recovery_check": {
     "execution_id": "azuma-recovery-305-334-20261206T175145+0900",

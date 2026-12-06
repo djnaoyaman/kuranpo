@@ -13,7 +13,7 @@ import sys
 
 EPISODE_RE = re.compile(
     r"^## 第(?P<number>\d+)話[^\n]*\n\n"
-    r"(?P<era>[^｜\n]+)｜ID(?P<start>\d+)〜(?P<end>\d+)\n\n"
+    r"(?P<era>[^｜\n]+)｜ID(?P<start>\d+)〜(?P<end>\d+)[^\n]*\n\n"
     r"(?P<body>.*?)(?=^## 第\d+話|^## 次回範囲|\Z)",
     re.MULTILINE | re.DOTALL,
 )

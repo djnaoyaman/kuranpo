@@ -2,7 +2,7 @@
   "batch_id": "azuma-batch-305-334-20261206T160036+0900",
   "status": "interrupted",
   "started_at": "2026-12-06T16:00:36+09:00",
-  "checkpointed_at": "2026-12-06T18:02:33+09:00",
+  "checkpointed_at": "2026-12-06T18:18:42+09:00",
   "target_episodes": [305, 334],
   "official_source_ids": [3003, 3184],
   "source_rows_extracted": 182,
@@ -29,15 +29,15 @@
     ]
   },
   "qa": {
-    "Q01_Q04_Q06_Q07_Q09": "not_started_on_final_manuscripts",
+    "Q01_Q04_Q06_Q07_Q09": "official transcription range precheck complete; final-manuscript decisions pending",
     "Q05_Q08": "not_started",
     "Q10": "not_applicable_not_deployed",
-    "ruby_source_verification": "pending",
+    "ruby_source_verification": "first source-note annotation applied; 198 structurally valid ruby elements across 30 episodes; term-by-term completeness and rendered-display review pending",
     "five_proofreads_and_five_revisions": "pending",
     "bottom_text_scan_verification": "pending"
   },
   "illustration_recovery_note": "The previous checkpoint reported episodes 305-322 as generated, but no assets were present on the remote branch. They were regenerated in this run and are now saved as WebP files with recorded hashes. Episodes 323-334 remain the inspected files saved earlier in this run.",
-  "local_work_branch": "resume/azumakagami-305-334-20261206-1706",
+  "local_work_branch": "work/azumakagami-305-334-20261206-1600",
   "local_commit_before_record_correction": "e3c44a5870d798d1fb6a7465994378f97ab8f9a7",
   "remote_work_branch": "work/azumakagami-305-334-20261206-1600",
   "remote_text_checkpoint_commit_before_record_correction": "61ff03b552da52adf44ae027dede15974339a599",
@@ -54,7 +54,7 @@
       "reason": "共有ブランチに別の復旧実行を検知。相手の第305話加筆と復旧記録を保持し、挿絵30点の保存・目視検査を統合した安全な区切りで終了。"
     }
   ],
-  "resume": "同じ305〜334話を継続。全30点の挿絵は保存・目視済み。第305話の修正済み草稿と他29話の草稿を保持し、底本照合、校正5回・推敲5回、典拠付きルビ、ページ生成、Q01〜Q10の後に競合を再確認して公開する。最新mainのトップページを保持する。",
+  "resume": "同じ305〜334話を継続。全30点の挿絵は保存・目視済み。第一訳稿30話は公式翻刻182行との範囲構造確認と第一回の典拠付きルビ反映まで完了。底本画像照合、ルビの語別確認、校正5回・推敲5回、ページ生成、Q01〜Q10の後に競合を再確認して公開する。最新mainのトップページを保持する。",
   "recovery_check": {
     "execution_id": "azuma-recovery-305-334-20261206T175145+0900",
     "rulebook": "v1.5 read in full",
@@ -80,5 +80,29 @@
     "three_contact_sheets_readable": true,
     "all_30_visual_review": "PASS",
     "publication_gate": "not_met; manuscript and page QA remain pending"
+  },
+  "official_transcription_and_ruby_precheck": {
+    "execution_id": "azuma-batch-305-334-20261206T180525+0900",
+    "checked_at": "2026-12-06T18:18:42+09:00",
+    "official_rows": 182,
+    "source_ids_contiguous_3003_3184": true,
+    "all_30_draft_ranges_match_source_manifest": true,
+    "ruby_elements": 198,
+    "all_30_episodes_have_ruby": true,
+    "ruby_html_structure": "PASS",
+    "editorial_result": "PENDING",
+    "corrections": [
+      "第308話の本文『吾香』と校異『吉香』の関係を訂正し、未確認の読みは保留",
+      "第308話の蒲原駅を『かんばらえき』へ修正",
+      "第313話の八月大を復旧",
+      "第316話の軍勢と馬の列を復旧し、村濃の読みを反映",
+      "第325話の九月小を復旧",
+      "第329話の大山寺を『だいせんじ』へ修正",
+      "第330話の掠め取る意味を復旧",
+      "第331話の院宣署名と校異を復旧",
+      "第333話の十月大を復旧"
+    ],
+    "record": "notes/azumakagami/work/305-334/review-progress-2026-12-06-1800.md",
+    "publication_gate": "not_met; bottom-image collation, five proofreads, five revisions, final QA and page generation remain pending"
   }
 }

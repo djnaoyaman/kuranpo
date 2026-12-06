@@ -9,11 +9,30 @@
   "first_source_id": 3185,
   "provisional_last_source_id": 3551,
   "source_rows": 367,
-  "source_intake_sha256": "3c615d55dbdc6638ff25ffb4e2bf8cb5a1373039a3706977046228f223bbd82b",
-  "production_rulebook": "Version 1.5 canonical text not located in the repository or connected Drive.",
+  "source_intake_sha256": "938f381a36ef86c1ebb7a82b75fb265d4cda79d80a9564ece3a7f5f09a188f23",
+  "production_rulebook": {
+    "title": "くらんぽ版『吾妻鏡』 編集ルールブック",
+    "version": "1.5",
+    "revision_date": "2026-12-06",
+    "source": "依頼者添付の正本",
+    "sha256": "3d02bd88561051f02cfad559cf2a91cd4bacd6bf2369ba70dfc545d6fe1b9f82"
+  },
   "blockers": [
-    "Confirm episode boundaries and year at ID3357–3360 against facsimile.",
-    "Confirm complete volume-four scan mapping and extend batch rendering for era and volume-four front matter.",
-    "Obtain canonical editorial rulebook and complete translation, art, editorial passes and QA."
-  ]
+    "底本と翻刻の逐行照合、ID3357〜3360の年・巻末扱い、長日条の分割を確定する。",
+    "巻四の本文コマを照合して verified_scan を記録し、巻四巻頭訳と承認済み巻扉を入稿する。",
+    "既存外部制作ジョブの終了と共有資源の空きの証跡を確認してから実運用ロックを取得する。",
+    "30話分の訳文、固有挿絵、校正・推敲各5回、Q01〜Q09の記録を揃える。"
+  ],
+  "qa": {
+    "Q01": "PENDING",
+    "Q02": "PENDING",
+    "Q03": "PENDING",
+    "Q04": "PENDING",
+    "Q05": "PENDING",
+    "Q06": "PENDING",
+    "Q07": "PENDING",
+    "Q08": "PENDING",
+    "Q09": "PENDING",
+    "Q10": "PENDING"
+  }
 }

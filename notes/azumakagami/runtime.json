@@ -8,9 +8,9 @@
   },
   "first_started_at": "2026-12-06T16:00:36+09:00",
   "started_at": "2026-12-06T21:06:23+09:00",
-  "last_updated_at": "2026-12-06T21:06:23+09:00",
-  "state": "in_progress",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T22:12:58+09:00",
+  "state": "completed",
+  "lock_released": true,
   "owner": "azumakagami-dedicated-task",
   "work_branch": "work/azumakagami-305-334-20261206-1600",
   "work_in_progress_path": "notes/azumakagami/work/305-334/checkpoint.json",
@@ -54,16 +54,24 @@
       "state": "interrupted",
       "seconds": 161,
       "interruption": "30話の翻刻ベース中間稿修正を保存。底本画像照合、必須の校正・推敲、読みの確認と公開検査は未完了。"
+    },
+    {
+      "execution_id": "azuma-batch-305-334-20261206T210623+0900",
+      "started_at": "2026-12-06T21:06:23+09:00",
+      "ended_at": "2026-12-06T22:10:13+09:00",
+      "state": "completed",
+      "seconds": 3830,
+      "reason": "第305〜334話の全検査、非強制デプロイ、実URLでの公開反映・公開後検査を完了"
     }
   ],
   "progress": {
     "source_range_confirmed": true,
     "drafted_episodes": 30,
-    "proofread_episodes": 0,
+    "proofread_episodes": 30,
     "illustrations_approved": 30,
-    "preflight_passed": false,
-    "new_episodes_published_this_run": 0,
-    "cumulative_published_episodes": 304,
+    "preflight_passed": true,
+    "new_episodes_published_this_run": 30,
+    "cumulative_published_episodes": 334,
     "illustrations_saved": 30,
     "illustrations_pending": 0,
     "partial_revision_episodes": [
@@ -98,7 +106,7 @@
       333,
       334
     ],
-    "outstanding": "底本画像照合、ルビの語別網羅性・読み・実表示確認、各話5回の校正・5回の推敲、Q01-Q09の最終判定、ページ生成、Q10",
+    "outstanding": "当該バッチなし。既存39ページの共有アセット日付フィンガープリント差は新作へ波及しない既存改善台帳として維持。",
     "official_source_rows_checked": 182,
     "ruby_elements": 198,
     "ruby_structural_check": "PASS",
@@ -109,7 +117,11 @@
       "episodes": 30,
       "source_rows": 182,
       "unmatched": []
-    }
+    },
+    "q10": "PASS",
+    "live_pages_checked": 30,
+    "measured_active_seconds": 8062,
+    "unmeasured_interval": "2026-12-06T17:06:28+09:00〜17:49:50+09:00（スケジューラ失敗のため未計測）"
   },
   "conflict_check": {
     "checked_at": "2026-12-06T21:06:23+09:00",
@@ -134,18 +146,18 @@
     "limitation": "Donuts独立業務は待機対象外。別チャットの手動作業すべては検知できない。"
   },
   "ancestry_check": {
-    "main_sha": "4f40e0cf7fbb43684338cd519ad65eda3d3a127c",
-    "editorial_status": "diverged",
+    "main_sha": "0108c9ba0c67070a941ca586d92f3e785e960f3f",
+    "editorial_status": "runtime lock released after publication",
     "merge_base_sha": "cad1978bb83ccc5176ae2c2ee71f6440f7e308f2",
-    "note": "公開前に最新mainへ安全に統合し、他担当の変更を保持する"
+    "note": "公開本体6c97d095、公開記録0108c9baをmainへ期待SHA条件で非強制更新。"
   },
   "result": {
-    "status": "in_progress",
-    "published_episodes": 0,
-    "cumulative_published_episodes": 304,
-    "reason": "第305〜334話の保存済みチェックポイントから校正・原文照合を再開。"
+    "status": "completed",
+    "published_episodes": 30,
+    "cumulative_published_episodes": 334,
+    "reason": "第305〜334話を公開し、全30話の実URL・挿絵・前後リンク・ルビ構造と代表・異常候補ページの目視検査を完了。"
   },
-  "next_step": "同一第305〜334話を継続。20時台の翻刻ベース中間稿修正済み（review-progress-2026-12-06-2041.json）。30話の底本画像照合、ルビの典拠・網羅性、校正5回・推敲5回、ページ生成・Q01〜Q10を完了する。未確認項目は公開しない。新しい30話に進まない。",
+  "next_step": "次回は最新main・公開目次・共有実行記録を照合し、第335話以降の次の未公開30話を新しい実行として取得する。",
   "work_checkpoint_commit": "b2f825da547038bb41055491caa2251b384a161d",
   "recovery": {
     "recovered_at": "2026-12-06T17:49:59+09:00",
@@ -160,5 +172,15 @@
     "manual_verification_completed_at": "2026-12-06T17:54:16+09:00",
     "resume_checkpoint_commit": "04b970338115ad60c7520afd7ffc10874f2dbe9a"
   },
-  "previous_execution_id": "azuma-manual-305-334-20261206T204100+0900"
+  "previous_execution_id": "azuma-manual-305-334-20261206T204100+0900",
+  "finished_at": "2026-12-06T22:10:13+09:00",
+  "lock_released_at": "2026-12-06T22:12:58+09:00",
+  "deployment": {
+    "content_commit": "6c97d095af8013b3d8a5ba4bfbc7c7bf048ceb6c",
+    "record_commit": "0108c9ba0c67070a941ca586d92f3e785e960f3f",
+    "started_at": "2026-12-06T21:58:11+09:00",
+    "live_confirmed_at": "2026-12-06T22:09:41+09:00",
+    "post_deploy_completed_at": "2026-12-06T22:10:13+09:00",
+    "public_url": "https://djnaoyaman.github.io/kuranpo/azumakagami/"
+  }
 }

@@ -11,6 +11,7 @@ import random
 
 import prepare_azuma_episodes_245_274 as shared
 from PIL import Image, ImageDraw
+from azuma_illustration_gate import require_reviewed_source
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTES = ROOT / "notes/azumakagami"
@@ -193,6 +194,7 @@ def _house(d, x, y, w, h, open_door=False):
 
 def image_for(number, title, path):
     """Render a quiet, episode-specific shin-hanga-inspired scene."""
+    raise RuntimeError("幾何学的な代用画像の生成は禁止されています")
     rng=random.Random(number*2654435761)
     sky,far,paper,accent,deep=PALETTES[number%len(PALETTES)]
     scene=SCENES[number]
@@ -343,7 +345,7 @@ def main():
         assert mapped==set(range(start,end+1)),(n,sorted(set(range(start,end+1))-mapped))
         slug=f"{n:03d}-{SLUGS[n]}"
         png=BOOK/f"{slug}.png"; webp=BOOK/f"{slug}.webp"
-        image_for(n,title,png)
+        require_reviewed_source(n,png)
         with Image.open(png) as im: im.save(webp,"WEBP",quality=90,method=6)
         scans=sorted({shared.scan_for({"book":by_id[i]["冊数名"],"page":by_id[i]["頁数"]}) for i in range(start,end+1)})
         basis=f"{era}{day}条の場面を、画題『{title}』として構成した。"

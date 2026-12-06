@@ -11,6 +11,7 @@ import random
 import re
 
 from PIL import Image, ImageDraw
+from azuma_illustration_gate import require_reviewed_source
 
 ROOT = Path(__file__).resolve().parents[1]
 NOTES = ROOT / "notes/azumakagami"
@@ -116,6 +117,7 @@ def plain(text):
     return re.sub(r"<[^>]+>", "", text)
 
 def image_for(number, title, path):
+    raise RuntimeError("幾何学的な代用画像の生成は禁止されています")
     rng=random.Random(number*104729)
     palettes=[("#17354a","#7394a2","#d8c7a2","#9b5a3c"),("#243b35","#78917c","#d8c4a4","#8e503c"),("#2d3047","#777da7","#e0c3a0","#a45c40")]
     sky,far,paper,accent=palettes[number%len(palettes)]
@@ -193,7 +195,7 @@ def main():
         mapped={x for p in paragraphs for x in p["source_ids"]}
         assert mapped==set(range(start,end+1)),(n,sorted(set(range(start,end+1))-mapped))
         slug=f"{n:03d}-{SLUGS[n]}"; png=BOOK/f"{slug}.png"; webp=BOOK/f"{slug}.webp"
-        image_for(n,title,png)
+        require_reviewed_source(n,png)
         with Image.open(png) as im: im.save(webp,"WEBP",quality=90,method=6)
         scans=sorted({scan_for({"book":by_id[i]["冊数名"],"page":by_id[i]["頁数"]}) for i in range(start,end+1)})
         basis=f"{day}条の場面を、画題『{title}』として構成した。"

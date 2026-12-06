@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "run_id": "azuma-illustration-repair-245-274-20261206T120021+0900",
+  "started_at": "2026-12-06T12:00:21+09:00",
+  "checkpoint_at": "2026-12-06T12:09:59+09:00",
+  "state": "checkpoint",
+  "scope": {
+    "visual_audit": "episodes 245-304",
+    "active_repair_batch": "episodes 245-274"
+  },
+  "result": {
+    "new_public_episodes": 0,
+    "cumulative_public_episodes": 304,
+    "visually_reviewed_images": 60,
+    "confirmed_placeholders": 60,
+    "approved_replacements": 0,
+    "remaining_repairs": 60,
+    "site_deployed": false
+  },
+  "evidence": {
+    "comparison_baselines": [
+      "001-sanjo.webp",
+      "034-kobayashi-shrine.webp",
+      "064-road-turns-back.webp",
+      "244-battle-record-kamakura.webp"
+    ],
+    "audit_method": "245-304の60点を一覧で目視比較し、疑義点を実画像で確認",
+    "root_cause": [
+      "scripts/prepare_azuma_episodes_245_274.py のPIL ImageDrawによる代用画像生成",
+      "scripts/prepare_azuma_episodes_275_304.py のPIL ImageDrawによる代用画像生成"
+    ]
+  },
+  "prevention": {
+    "gate": "scripts/azuma_illustration_gate.py",
+    "ledger": "notes/azumakagami/illustration-reviews.json",
+    "rule": "承認済み画像、照合済みSHA256、1200x800以上、本文・画風の目視記録が揃わない限り生成処理を停止"
+  },
+  "publication": {
+    "public_urls_changed": [],
+    "note": "承認済み置換挿絵が0点のため、公開サイトは変更していない"
+  },
+  "next": [
+    "第245-274話の固有挿絵を本文に沿って作り直し、1点ずつ目視承認する",
+    "続いて第275-304話を修復する",
+    "新規第305-334話は原文照合・訳・ルビ作業を並行できるが、挿絵を含むA/B判定合格前には公開しない"
+  ]
+}

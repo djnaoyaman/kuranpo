@@ -8,10 +8,10 @@
   },
   "first_started_at": "2026-12-06T16:00:36+09:00",
   "started_at": "2026-12-06T17:06:28+09:00",
-  "last_updated_at": "2026-12-06T17:29:50+09:00",
-  "finished_at": null,
-  "state": "in_progress",
-  "lock_released": false,
+  "last_updated_at": "2026-12-06T17:49:59+09:00",
+  "finished_at": "2026-12-06T17:49:50+09:00",
+  "state": "interrupted",
+  "lock_released": true,
   "owner": "Donuts",
   "work_branch": "work/azumakagami-305-334-20261206-1600",
   "work_in_progress_path": "notes/azumakagami/work/305-334/checkpoint.json",
@@ -27,9 +27,10 @@
     },
     {
       "started_at": "2026-12-06T17:06:28+09:00",
-      "ended_at": null,
-      "state": "in_progress",
-      "seconds": null
+      "ended_at": "2026-12-06T17:49:50+09:00",
+      "state": "interrupted",
+      "seconds": null,
+      "interruption": "スケジューラ実行失敗。終了時刻はスケジューラの記録であり、最終作業時刻や実作業時間とは区別する。"
     }
   ],
   "progress": {
@@ -72,6 +73,17 @@
     "note": "公開前に最新mainへ安全に統合し、他担当の変更を保持する"
   },
   "result": null,
-  "next_step": "同じ第305〜334話を継続。第305〜322話の18点を再生成・保存し、全30話の校正・推敲・ルビ典拠・Q01〜Q10を完了する。",
-  "work_checkpoint_commit": "e32a2798b7ceba6f9bbda8ec5086760498a97ccb"
+  "next_step": "第305〜334話の既存チェックポイントから再開する。保存済み第323〜334話の挿絵を保護し、第305〜322話の未保存・進行中の生成ジョブを確認してから不足分のみ制作。最新mainに安全に統合し、校正・推敲・ルビ・Q01〜Q10を完了する。新しい30話を開始しない。",
+  "work_checkpoint_commit": "e32a2798b7ceba6f9bbda8ec5086760498a97ccb",
+  "recovery": {
+    "recovered_at": "2026-12-06T17:49:59+09:00",
+    "failed_run_id": "3141f40d-6de4-8332-b59d-87d66e57b1e0",
+    "failed_run_completed_at": "2026-12-06T17:49:50+09:00",
+    "previous_runtime_sha": "d09aafeeee5c591cd8807c8b0b7d69e9b91460b6",
+    "previous_state": "in_progress",
+    "reason": "スケジューラが当該17時枠をfailedで終了したことを確認。作業ブランチのチェックポイントと公開目次304話を確認し、本人の復旧指示に基づき未完の同一バッチを再開可能にする。時間経過のみでのロック解除ではない。外部生成ジョブの残存状態は未確認のため、再開時に重複を防ぐため確認する。",
+    "checkpoint_path": "notes/azumakagami/work/305-334/checkpoint.json",
+    "checkpoint_sha": "a5a5884df15e2d4fcaed15cb9f39c6233e766be2",
+    "checkpoint_commit": "e32a2798b7ceba6f9bbda8ec5086760498a97ccb"
+  }
 }

@@ -10,9 +10,12 @@
     "date": "寿永三年四月十四日",
     "official_transcription_id": 2778
   },
-  "source_end": null,
+  "source_end": {
+    "date": "元暦元年六月二十七日",
+    "official_transcription_id": 3002
+  },
   "started_at": "2026-12-06T10:37:00+09:00",
-  "last_updated_at": "2026-12-06T10:37:00+09:00",
+  "last_updated_at": "2026-12-06T10:53:21+09:00",
   "finished_at": null,
   "state": "in_progress",
   "lock_released": false,
@@ -30,19 +33,20 @@
     }
   ],
   "progress": {
-    "natural_episode_units_confirmed": 0,
-    "official_transcription_rows_saved": 0,
-    "first_translation_drafts_saved": 0,
-    "dedicated_illustrations_saved": 0,
-    "proofreadings_completed_per_episode": 0,
-    "revision_passes_completed_per_episode": 0,
-    "episode_json_finalized": 0,
+    "natural_episode_units_confirmed": 30,
+    "official_transcription_rows_saved": 225,
+    "first_translation_drafts_saved": 30,
+    "dedicated_illustrations_saved": 30,
+    "proofreadings_completed_per_episode": 5,
+    "revision_passes_completed_per_episode": 5,
+    "episode_json_finalized": 30,
     "published_episodes_this_batch": 0,
     "cumulative_published_episodes": 274
   },
   "conflict_check": {
     "checked_at": [
-      "2026-12-06T10:37:00+09:00"
+      "2026-12-06T10:37:00+09:00",
+      "2026-12-06T10:52:00+09:00"
     ],
     "active_other_tasks": [
       {
@@ -64,5 +68,5 @@
     "result": "no_known_automation_conflict_within_75_minutes",
     "limitation": "別チャットの手動作業は検知対象外"
   },
-  "next_step": "公式翻刻ID2778から自然な30話の範囲を確定し、原文照合、翻訳、校正、推敲、挿絵、公開検査を進める。"
+  "next_step": "デプロイ直前のmain先祖関係と変更差分を再確認し、検証済み30話を一括公開する。"
 }

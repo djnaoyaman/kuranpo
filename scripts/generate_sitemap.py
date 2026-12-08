@@ -20,7 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # 除外するディレクトリ・ファイル
 EXCLUDE_DIRS = {".git", "scripts", "node_modules", ".github", "tests", "test-results", "playwright-report"}
-EXCLUDE_FILES = {"404.html"}  # 404ページはインデックス対象外
+EXCLUDE_FILES = {"404.html"}  # 直下の404エラーページだけを除外
 
 # 優先度とページ更新頻度の目安（パスの先頭一致で判定、無ければデフォルト）
 PRIORITY_RULES = [
@@ -41,11 +41,9 @@ def find_html_files():
         for fn in filenames:
             if not fn.endswith(".html"):
                 continue
-            if fn in EXCLUDE_FILES and os.path.dirname(dirpath) == ROOT:
-                continue
             full = os.path.join(dirpath, fn)
             rel = os.path.relpath(full, ROOT).replace(os.sep, "/")
-            if fn in EXCLUDE_FILES and "/" not in rel:
+            if rel in EXCLUDE_FILES:
                 continue
             result.append(rel)
     return sorted(result)

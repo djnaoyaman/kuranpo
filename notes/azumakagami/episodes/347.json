@@ -1,0 +1,121 @@
+{
+  "number": 347,
+  "title": "葦毛の一頭",
+  "title_html": "<ruby>葦毛<rt>あしげ</rt></ruby>の一頭",
+  "period": "巻3・元暦元年十二月二日",
+  "date_label": "元暦元年（一一八四）十二月二日",
+  "chapter": 2,
+  "source_start": 3314,
+  "source_end": 3316,
+  "sections": [
+    {
+      "source_start": 3314,
+      "source_end": 3316,
+      "date": "十二月二日",
+      "heading": "十二月二日",
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>元暦<rt>げんりゃく</rt></ruby>元年（1184）十二月二日、丁巳。頼朝は佐々木三郎<ruby>盛綱<rt>もりつな</rt></ruby>に、馬を一頭送った。<ruby>葦毛<rt>あしげ</rt></ruby>だった。盛綱は平家を追うため、そのころ西海にいた。ちょうど乗る馬がないと申し出たので、頼朝はわざわざ<ruby>雑色<rt>ざつしき</rt></ruby>を立てて、馬を送り出したという。",
+          "source_ids": [
+            3314,
+            3315,
+            3316
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "西海で平家を追う佐々木三郎盛綱から、乗る馬がないと申し出があった。頼朝は葦毛の馬を一頭送った。",
+  "notes": [
+    "「葦毛」は馬の毛色を示す底本の割注です。「熊」にはワザトの傍訓があり、標準領域は「態」に訂しています。「わざわざ」はここに対応します（翻刻ID3314・3316）。",
+    "「雑色」はこの文脈では馬を届ける使いに立てられた者を指します（翻刻ID3316）。"
+  ],
+  "translated": "2026-12-08",
+  "image": {
+    "file": "347-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "盛綱のもとへ送られた葦毛の一頭。",
+    "alt": "冬の道で一人が綱を引き、灰色と白の毛が交じる馬が歩く。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "7ab75d9d26412b3ff683f62b3921df41c8e29da07530ae113793e92a9c49e739",
+      "findings": "146右、ID3314〜3316。馬一疋と葦毛の割注、盛綱の西海での追討と乗馬不足、雑色による送遣と「云云」が対応。",
+      "result_sha256": "7ab75d9d26412b3ff683f62b3921df41c8e29da07530ae113793e92a9c49e739"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "7ab75d9d26412b3ff683f62b3921df41c8e29da07530ae113793e92a9c49e739",
+      "findings": "馬を送った記事の直後に、申し出から使いに至った経緯を原順で置く。馬の届け先以降の結果を補わず、短編の区切りを保つ。",
+      "result_sha256": "7ab75d9d26412b3ff683f62b3921df41c8e29da07530ae113793e92a9c49e739"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "7ab75d9d26412b3ff683f62b3921df41c8e29da07530ae113793e92a9c49e739",
+      "findings": "武衛は頼朝、馬の受け手と乗馬不足の申出の主体は佐々木三郎盛綱。雑色は使いに立つ役で実名は無い。葦毛・盛綱の傍訓を確認。",
+      "result_sha256": "7ab75d9d26412b3ff683f62b3921df41c8e29da07530ae113793e92a9c49e739"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "7ab75d9d26412b3ff683f62b3921df41c8e29da07530ae113793e92a9c49e739",
+      "findings": "馬が先に登場し、続いて受け手、平家追討の目的が出るよう維持。紹介は受け手と動作が分かる順に直した。",
+      "result_sha256": "1bdc695f6ae702a329ce74035b5244eb95e6f07bbeba59e27ac6ba5630a81809"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "1bdc695f6ae702a329ce74035b5244eb95e6f07bbeba59e27ac6ba5630a81809",
+      "findings": "二日・丁巳、馬一疋、西海、言上したことを照合。使者の人数と到着時刻は本文にない。",
+      "result_sha256": "1bdc695f6ae702a329ce74035b5244eb95e6f07bbeba59e27ac6ba5630a81809"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "1bdc695f6ae702a329ce74035b5244eb95e6f07bbeba59e27ac6ba5630a81809",
+      "findings": "日付を旧暦で出し、割注の毛色を短く挟む。盛綱の駐在と頼朝の判断を別の文にした。",
+      "result_sha256": "46c4b53c0f0f7fb82e5cc3cee23d0ddce0c547f407df76eb0194419955c7e436"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "46c4b53c0f0f7fb82e5cc3cee23d0ddce0c547f407df76eb0194419955c7e436",
+      "findings": "3316の版本「熊」にワザトの傍訓、翻刻注が「態」を採用することを確認。雑色のザツシキと通用読みの異同を保留し、記事自体の云云は「という」に残した。",
+      "result_sha256": "46c4b53c0f0f7fb82e5cc3cee23d0ddce0c547f407df76eb0194419955c7e436"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "46c4b53c0f0f7fb82e5cc3cee23d0ddce0c547f407df76eb0194419955c7e436",
+      "findings": "使いを立てる動作と馬を遣る動作を短くつなぐ。使いが到着し盛綱が乗ったと受け取られないよう、発送を述べて結んだ。",
+      "result_sha256": "75d762dca2e2d2e3b0c667a3a9707f48893c6518c8285fddcdba8da72dff12e3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "75d762dca2e2d2e3b0c667a3a9707f48893c6518c8285fddcdba8da72dff12e3",
+      "findings": "前話の寄進や次話の使者と関連づけず通読。出典側の書誌情報と現代語の読みの採否の区別が分かるよう保留を絞った。",
+      "result_sha256": "2a4a73642934c0e8e31b99d4edf8e88eea746d8b40d4dec89b5d2bbc3a5a29a4"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "2a4a73642934c0e8e31b99d4edf8e88eea746d8b40d4dec89b5d2bbc3a5a29a4",
+      "findings": "第五推敲後の最終稿を146右のID3314〜3316へ戻した。丁巳、葦毛、追討、西海、乗馬不足、使いの発送の順が一致。割注の毛色には訳注からも戻れる。",
+      "result_sha256": "2a4a73642934c0e8e31b99d4edf8e88eea746d8b40d4dec89b5d2bbc3a5a29a4"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      146
+    ],
+    "findings": "底本の目視記録と入稿候補の原文ID 3314–3316 を照合した。"
+  },
+  "final_manuscript_sha256": "0897d9b02fbc070ad2e04219de22c5fd36c63a466d8006f5a2d1d33c1e4bb612",
+  "date_label_html": "<ruby>元暦<rt>げんりゃく</rt></ruby>元年（一一八四）十二月二日"
+}

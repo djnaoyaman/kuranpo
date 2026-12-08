@@ -1,0 +1,120 @@
+{
+  "number": 359,
+  "title": "栗浜の明神へ",
+  "title_html": "<ruby>栗浜<rt>くりはま</rt></ruby>の<ruby>明神<rt>みょうじん</rt></ruby>へ",
+  "period": "巻4・元暦二年正月二十一日",
+  "date_label": "元暦二年（一一八五）正月二十一日",
+  "chapter": 2,
+  "source_start": 3494,
+  "source_end": 3495,
+  "sections": [
+    {
+      "source_start": 3494,
+      "source_end": 3495,
+      "date": "正月二十一日",
+      "heading": "正月二十一日",
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十一日、<ruby>乙巳<rt>きのとみ</rt></ruby>。<ruby>頼朝<rt>よりとも</rt></ruby>はかねての願いから、<ruby>栗浜<rt>くりはま</rt></ruby>の<ruby>明神<rt>みょうじん</rt></ruby>に参った。<ruby>御台所<rt>みだいどころ</rt></ruby>を伴ったという。",
+          "source_ids": [
+            3494,
+            3495
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "頼朝はかねての願いから、栗浜の明神に参った。御台所も同行したという。",
+  "notes": [
+    "底本の「栗濱」にはクリハマの傍訓があります。明神の所在地と宿願の中身は、この日条ではわかりません（翻刻ID3494）。",
+    "同行者は原文の呼称「御臺所」のままにしました。寛永本の傍訓はダイドコロ、訳文の読みは国語辞典が『吾妻鏡』の用例とともに挙げる「みだいどころ」です（翻刻ID3494〜3495、日本国語大辞典「御台所」）。"
+  ],
+  "translated": "2026-12-08",
+  "image": {
+    "file": "359-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "栗浜の明神へ向かう道（想像図）。",
+    "alt": "薄い日の差す林の小道を、二人が奥へ歩く。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "fe2ee6d1eed43f73ee86e1ee8a67d755420eac8e98dd424a36fab336d7de9eae",
+      "findings": "157右3494〜3495を開き、廿一日乙巳・武衛依御宿願・參栗濱明神給・御臺所同令伴給と伝聞末尾を確認。",
+      "result_sha256": "fe2ee6d1eed43f73ee86e1ee8a67d755420eac8e98dd424a36fab336d7de9eae"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "fe2ee6d1eed43f73ee86e1ee8a67d755420eac8e98dd424a36fab336d7de9eae",
+      "findings": "本文の範囲内で異なる二つの動き（頼朝が参拝し御台所が同行）に概要の息を分けた。",
+      "result_sha256": "0ff8485c3c2a467b3084a7367d557731795e9952cd3db78e066241b5bd17eb47"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "0ff8485c3c2a467b3084a7367d557731795e9952cd3db78e066241b5bd17eb47",
+      "findings": "武衛と頼朝の対応を維持。御臺所の傍訓ダイドコロと日本国語大辞典にあるみだいどころを分け、栗浜はクリハマの傍訓、明神は辞書項目を根拠にした。",
+      "result_sha256": "f13f3ce50082f37d79b6bd936a3726c2162d1fcf5c037a2205e279d002d7ad88"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "f13f3ce50082f37d79b6bd936a3726c2162d1fcf5c037a2205e279d002d7ad88",
+      "findings": "行く先の栗浜と、何をしたかの参拝を『明神に参った』でつなげた。御台所は史料の呼称で続く次文を維持。",
+      "result_sha256": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be",
+      "findings": "廿一日乙巳に比定される月を源データの正月から確認。引用の同を別個の到着・複数人の同時行動に広げず、頼朝が伴った動作を維持。",
+      "result_sha256": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be",
+      "findings": "短い一話なので本文の二文は変えず、依御宿願から参拝へ息を運ばせた。正月の積雪・時刻・神前の手順は書き加えない。",
+      "result_sha256": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be",
+      "findings": "宿願の内容と明神の所在地がないこと、云云は御臺所の記事の末尾にあることを再確認。史料にない比定を注に断定しない。",
+      "result_sha256": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "6c24220d0380ea0f1145eaca4c55183ad9051ec1d3f0bea336118ec2dd0014be",
+      "findings": "語注は所在と願いの中身を短く述べ、御臺所の表記と底本傍訓・通用読みの差に別の注を割り当てた。",
+      "result_sha256": "8637f69de51b91e1cf5e64edff6bbc1da17f3ab17ea029b788042eb3eb66de33"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "8637f69de51b91e1cf5e64edff6bbc1da17f3ab17ea029b788042eb3eb66de33",
+      "findings": "通読し、読者を引く余韻は同行の一文で残した。読みの典拠が得られた御台所を未確定事項から外した。",
+      "result_sha256": "2f417bf1e75dcba3872947e421e8b59f8aa7fcd8805ee83f22f90479dafeed10"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "2f417bf1e75dcba3872947e421e8b59f8aa7fcd8805ee83f22f90479dafeed10",
+      "findings": "157右の該当二列を最終稿と再読。栗濱、御臺所との同行と伝聞、日付を確認。個人名や具体的社名を補っていない。",
+      "result_sha256": "2f417bf1e75dcba3872947e421e8b59f8aa7fcd8805ee83f22f90479dafeed10"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      157
+    ],
+    "findings": "底本の目視記録と入稿候補の原文ID 3494–3495 を照合した。"
+  },
+  "final_manuscript_sha256": "63d875a98e4542d1789d3a8e9a7366ac649ca4e2011775bae78ae4565c411420",
+  "date_label_html": "<ruby>元暦<rt>げんりゃく</rt></ruby>二年（一一八五）正月二十一日"
+}

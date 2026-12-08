@@ -38,7 +38,8 @@ def check(opener, url, expected, revision):
 
 def assets(root, first, last):
     files = {"azumakagami/index.html": "azumakagami/", "sitemap.xml": "sitemap.xml"}
-    for number in range(first, last + 1):
+    # The preceding published page gets the link into the new batch.
+    for number in range(max(1, first - 1), last + 1):
         page = f"azumakagami/{number:03d}.html"
         files[page] = page
     for page in tuple(files):
@@ -51,12 +52,17 @@ def assets(root, first, last):
             raise ValueError(f"{page}: expected a local JPEG in og:image")
         files[match[1]] = match[1]
         if page != "azumakagami/index.html":
-            image = Page(html).root.find(".//figure[@class='episode-print']/img")
-            src = image.get("src", "") if image is not None else ""
-            if not re.fullmatch(r"[\w.-]+\.webp", src):
+            root_node = Page(html).root
+            illustration = root_node.find(".//figure[@class='episode-print']/img")
+            if illustration is None:
                 raise ValueError(f"{page}: expected a local episode illustration")
-            illustration = f"azumakagami/{src}"
-            files[illustration] = illustration
+            volume_covers = root_node.findall(".//figure[@class='volume-print']/img")
+            for image in [illustration, *volume_covers]:
+                src = image.get("src", "")
+                if not re.fullmatch(r"[\w.-]+\.webp", src):
+                    raise ValueError(f"{page}: expected a local WebP illustration")
+                relative_path = f"azumakagami/{src}"
+                files[relative_path] = relative_path
     return files
 
 

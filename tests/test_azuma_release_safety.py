@@ -38,13 +38,43 @@ class ReleaseSafetyTests(unittest.TestCase):
                 patch.object(publish, "render_article", return_value="<article>draft</article>"),
                 patch.object(sys, "argv", args),
             ):
-                publish.main()
+                episode_path = notes / "episodes/305.json"
+                episode_path.write_text(json.dumps(dict(episode, dry_run_only=True)))
+                saved = {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
+                with self.assertRaisesRegex(ValueError, "公開用には使えません"):
+                    publish.main()
+                self.assertEqual(saved, {p: p.read_bytes() for p in root.rglob("*") if p.is_file()})
+                episode_path.write_text(json.dumps(episode))
+                with patch.object(sys, "argv", args + ["--preview"]):
+                    with self.assertRaisesRegex(ValueError, "隔離試験専用"):
+                        publish.main()
+                episode_path.write_text(json.dumps(dict(episode, dry_run_only=True)))
+                with patch.object(sys, "argv", args + ["--preview"]):
+                    publish.main()
                 self.assertIn(volume, (book / "index.html").read_text())
                 self.assertEqual(json.loads((notes / "discovery.json").read_text())["304.html"]["published"], "old")
                 saved = {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
                 with self.assertRaisesRegex(ValueError, "既に存在"):
                     publish.main()
                 self.assertTrue(all(p.read_bytes() == data for p, data in saved.items()))
+
+    def test_live_assets_include_previous_episode_and_volume_cover(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            book = root / "azumakagami"
+            book.mkdir()
+            for name in ("index", "055", "056"):
+                page = f'<html><head><meta property="og:image" content="{live.HOME}azumakagami/cards/{name}.jpg"></head><body>'
+                if name != "index":
+                    page += f'<figure class="episode-print"><img src="{name}.webp"></figure>'
+                if name == "056":
+                    page += '<figure class="volume-print"><img src="vol-04.webp"></figure>'
+                (book / f"{name}.html").write_text(page + "</body></html>")
+            assets = live.assets(root, 56, 56)
+            self.assertEqual(assets["azumakagami/055.html"], "azumakagami/055.html")
+            self.assertIn("azumakagami/vol-04.webp", assets)
+            self.assertIn("azumakagami/056.webp", assets)
+            self.assertIn("azumakagami/cards/055.jpg", assets)
 
     def test_live_check_distinguishes_transport_and_content(self):
         opener = Mock()

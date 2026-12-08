@@ -1,0 +1,121 @@
+{
+  "number": 351,
+  "title": "京からの請文",
+  "title_html": "<ruby>京<rt>きょう</rt></ruby>からの<ruby>請文<rt>うけぶみ</rt></ruby>",
+  "period": "巻3・元暦元年十二月二十日",
+  "date_label": "元暦元年（一一八四）十二月二十日",
+  "chapter": 2,
+  "source_start": 3342,
+  "source_end": 3343,
+  "sections": [
+    {
+      "source_start": 3342,
+      "source_end": 3343,
+      "date": "十二月二十日",
+      "heading": "十二月二十日",
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>元暦<rt>げんりゃく</rt></ruby>元年（1184）十二月二十日、<ruby>乙亥<rt>きのとい</rt></ruby>。<ruby>源廷尉<rt>げんていい</rt></ruby>の<ruby>請文<rt>うけぶみ</rt></ruby>が<ruby>京<rt>きょう</rt></ruby>から届いた。<ruby>西国<rt>さいごく</rt></ruby>で<ruby>所領<rt>しょりょう</rt></ruby>を与えられた者たちへ、その地を仰せどおり引き渡す趣旨だったという。",
+          "source_ids": [
+            3342,
+            3343
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "京から届いた源廷尉の返書は、西国で与えられた所領の引き渡しについて伝えていた。",
+  "notes": [
+    "請文は、仰せを承ったことを伝える返書です。「源廷尉」は、<ruby>検非違使<rt>けびいし</rt></ruby>を務めた<ruby>源義経<rt>みなもとのよしつね</rt></ruby>を指すとみられます。本文はこの日条の呼び方を残しました（ID3342）。",
+    "「沙汰付之由」は、与えられた所領の引き渡しについて仰せのとおりに取り計らう趣旨です。記事は請文が届いた日を記し、引き渡しの具体的な日は記しません（ID3342〜3343）。",
+    "国文学研究資料館の校異は「輩」の後に「事」がある本文を挙げます。訳は寛永本をもとにしました（ID3343）。"
+  ],
+  "translated": "2026-12-08",
+  "image": {
+    "file": "351-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "西国の所領の沙汰を伝える請文。",
+    "alt": "木の床の縁に一枚の文が広げられ、奥へ廊が続く。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "ca62845cf0e843b587b1ddad7e2d3e15becad6e47591425891b4343fed268f69",
+      "findings": "寛永本147右7〜8列、ID3342〜3343をp-01に照合。到着の報告、引き渡しの趣旨と末尾の伝聞を確認。署名・末尾日付や書状の全文はこの日条にない。",
+      "result_sha256": "ca62845cf0e843b587b1ddad7e2d3e15becad6e47591425891b4343fed268f69"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "ca62845cf0e843b587b1ddad7e2d3e15becad6e47591425891b4343fed268f69",
+      "findings": "日付→受領→返書の内容の順は維持。日条の直後の「この日」を整理し、京から届く動作から始める。",
+      "result_sha256": "a58f2b336a777b48b018caec6aa7eacac22a72116cbf8f063fd6c2cc1b3be1b1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "a58f2b336a777b48b018caec6aa7eacac22a72116cbf8f063fd6c2cc1b3be1b1",
+      "findings": "同日条3342のテイイ・ウケブミと第342話3218の同じ宛先を照合。加藤の同日訓は「げんていい」。源義経の検非違使の官歴は辞典で確認。本文は源廷尉とする。",
+      "result_sha256": "a58f2b336a777b48b018caec6aa7eacac22a72116cbf8f063fd6c2cc1b3be1b1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "a58f2b336a777b48b018caec6aa7eacac22a72116cbf8f063fd6c2cc1b3be1b1",
+      "findings": "通知を受ける行為と通知した側を混ぜず、官称から人名への橋渡しを訳注に置いた。請文は短い定義だけ添えた。",
+      "result_sha256": "8db9eec12ae0b52b23235d9adaa01777d907ebbe405be7f9e1db85ac59fadcad"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "8db9eec12ae0b52b23235d9adaa01777d907ebbe405be7f9e1db85ac59fadcad",
+      "findings": "二十日乙亥を影印と暦日欄で一致確認。「今日」は京からの到着にかかる。引き渡しを同日の実施として読まない。受け手は西国で所領を賜った複数の者。",
+      "result_sha256": "8db9eec12ae0b52b23235d9adaa01777d907ebbe405be7f9e1db85ac59fadcad"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "8db9eec12ae0b52b23235d9adaa01777d907ebbe405be7f9e1db85ac59fadcad",
+      "findings": "「仰せのとおり」を埋もれさせず、受益者を先に置いた。引き渡しの済否を文の時制で確定しないよう「趣旨だった」とした。",
+      "result_sha256": "4e4b56105237c4115788f3565657f1c618c1dcd6fd74286a31fdca5e590daaa2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "4e4b56105237c4115788f3565657f1c618c1dcd6fd74286a31fdca5e590daaa2",
+      "findings": "寛永本3343の「沙汰付之由」と、別本が「輩」の後に「事」を添える校異を確認。加藤の同日訓読も「沙汰し付ける之由」。本文を請文の要旨として保ち、口頭発言や全文を作らない。",
+      "result_sha256": "4e4b56105237c4115788f3565657f1c618c1dcd6fd74286a31fdca5e590daaa2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "4e4b56105237c4115788f3565657f1c618c1dcd6fd74286a31fdca5e590daaa2",
+      "findings": "概要を、京からの返書とそれが伝える引き渡しの順に整えた。本文と概要で、既了に見える語を繰り返さない。",
+      "result_sha256": "b61f7ef139c01d1fa1d9f0a678f00e910e5a2fe98ea2815c1d440bbe7f260dcc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "b61f7ef139c01d1fa1d9f0a678f00e910e5a2fe98ea2815c1d440bbe7f260dcc",
+      "findings": "前話で送られた解状と当話の請文は別件で、次話は公文所の別日条。訳注に当日の出来事の境界と校異を置き、本文の結びを請文の内容に戻した。",
+      "result_sha256": "4c212461f1878c942c38f306f246ef55612b0885a189aef3896393e5bfd27c8c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "4c212461f1878c942c38f306f246ef55612b0885a189aef3896393e5bfd27c8c",
+      "findings": "第五推敲後の題・本文・概要・訳注を147右7〜8列に再照合。乙亥、源廷尉と請文、京から到着、西国と仰せに従うこと、伝聞を確認。源廷尉の全称の読みの統一と画面検査は別途。",
+      "result_sha256": "4c212461f1878c942c38f306f246ef55612b0885a189aef3896393e5bfd27c8c"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      147
+    ],
+    "findings": "底本の目視記録と入稿候補の原文ID 3342–3343 を照合した。"
+  },
+  "final_manuscript_sha256": "0decafad508af3b52547c3fd1ea8f4b36235c5ef019dfa794ce5aa47d535bceb",
+  "date_label_html": "<ruby>元暦<rt>げんりゃく</rt></ruby>元年（一一八四）十二月二十日"
+}

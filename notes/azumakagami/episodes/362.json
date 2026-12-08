@@ -1,0 +1,131 @@
+{
+  "number": 362,
+  "title": "韋屋の浦で出会う",
+  "title_html": "<ruby>韋屋<rt>あしや</rt></ruby>の浦で出会う",
+  "period": "巻4・元暦二年二月一日",
+  "date_label": "元暦二年（一一八五）二月一日",
+  "chapter": 2,
+  "source_start": 3534,
+  "source_end": 3539,
+  "sections": [
+    {
+      "source_start": 3534,
+      "source_end": 3539,
+      "date": "二月一日",
+      "heading": "二月一日",
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二月は小の月。一日、<ruby>乙卯<rt>きのとう</rt></ruby>。<ruby>範頼<rt>のりより</rt></ruby>は<ruby>豊後国<rt>ぶんごのくに</rt></ruby>に渡り、<ruby>北条小四郎<rt>ほうじょうのこしろう</rt></ruby>、<ruby>下河辺<rt>しもこうべ</rt></ruby><ruby>庄司<rt>しょうじ</rt></ruby>、<ruby>渋谷<rt>しぶや</rt></ruby>庄司、<ruby>品河<rt>しながわ</rt></ruby><ruby>三郎<rt>さぶろう</rt></ruby>らを先陣とした。この日、<ruby>大宰少弐<rt>だざいのしょうに</rt></ruby>の<ruby>種直<rt>たねなお</rt></ruby>と、その子の<ruby>賀摩<rt>かま</rt></ruby><ruby>兵衛尉<rt>ひょうえのじょう</rt></ruby>らが、兵を率い、<ruby>韋屋<rt>あしや</rt></ruby>の浦で範頼の先陣に出会って、戦いを挑んだ。",
+          "source_ids": [
+            3534,
+            3535,
+            3536,
+            3537
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>行平<rt>ゆきひら</rt></ruby>、<ruby>重国<rt>しげくに</rt></ruby>らは、駆け回って相手に矢を放った。相手も攻め戦ったが、重国に射られた。行平は、<ruby>美気<rt>みげ</rt></ruby>三郎<ruby>敦種<rt>あつたね</rt></ruby>を討ったという。",
+          "source_ids": [
+            3538,
+            3539
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "範頼は豊後国に渡る。その先陣は韋屋の浦で、種直が率いる一行の挑戦を受ける。",
+  "notes": [
+    "韋屋の傍訓はアシヤです。現在の地名との比定は保留します。賀摩はカマ、美気は底本のミゲに従いました。国史大系本には美気にミケと読みがあります（翻刻ID3536〜3539）。",
+    "「懸廻」には「廻懸」の異文があります。「爲重國被射」の主語は戦いを挑んだ側と読みました。射られた人物の名は本文にありません（翻刻ID3538〜3539）。"
+  ],
+  "translated": "2026-12-08",
+  "image": {
+    "file": "362-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "豊後へ渡った一行（想像図）。",
+    "alt": "浅い浜に寄せた舟から、人々が岸へ渡る。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "d6f379a6a64b5d84dac01489512601c86642270e773348a616313db12e42432e",
+      "findings": "158左末〜159右頭で二月小、一日乙卯、範頼の先陣、韋屋浦の挑戦、双方の矢戦、敦種討伐と云云を照合。",
+      "result_sha256": "d6f379a6a64b5d84dac01489512601c86642270e773348a616313db12e42432e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "d6f379a6a64b5d84dac01489512601c86642270e773348a616313db12e42432e",
+      "findings": "概要に範頼の渡航を示し、戦いの方向を『挑戦を受ける』と明確にした。後半の戦果は概要で先取りしない。",
+      "result_sha256": "047e834c9e817e28580e5b9487fa5e982217bd8d662fbbbda0dfb85b1b3dffb0"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "047e834c9e817e28580e5b9487fa5e982217bd8d662fbbbda0dfb85b1b3dffb0",
+      "findings": "アシヤ・カマ・シナガハ・ミゲ・アツタネを傍訓で確認。乙卯と共通する官職・名乗りの典拠を補った。賀摩兵衛尉の名は推測しない。",
+      "result_sha256": "e10cc99248f2b8d7088166523f28d191e003b3f7334226590fdabf3cb5b86d0b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "e10cc99248f2b8d7088166523f28d191e003b3f7334226590fdabf3cb5b86d0b",
+      "findings": "出会う相手が範頼の先陣だと明示。『先陣』が両側を指して動作主が曖昧にならないよう整えた。",
+      "result_sha256": "d03ec8c51017347a7dfbc112a27b6a5985fb995e86f7f41dfec4854e4933c437"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "d03ec8c51017347a7dfbc112a27b6a5985fb995e86f7f41dfec4854e4933c437",
+      "findings": "日付と人数の書かれ方を確認。北条・下河辺・渋谷・品河の列名の順、種直と子息の順を維持。被射者の個人名は補わない。",
+      "result_sha256": "d03ec8c51017347a7dfbc112a27b6a5985fb995e86f7f41dfec4854e4933c437"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "d03ec8c51017347a7dfbc112a27b6a5985fb995e86f7f41dfec4854e4933c437",
+      "findings": "行平と重国らを『行平、重国ら』として底本の二名＋等の範囲を明確にした。矢を放つ先は文脈の相手とした。",
+      "result_sha256": "e14a39b00367bdf217380324bcaebeb97d272087fee7ec51ffc4ddbb7b6bb451"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "e14a39b00367bdf217380324bcaebeb97d272087fee7ec51ffc4ddbb7b6bb451",
+      "findings": "懸廻／廻懸、美氣ミゲ／ミケ、被射畢のページ境界と誅美氣の別文を照合。地理・系統の保留を維持。",
+      "result_sha256": "e14a39b00367bdf217380324bcaebeb97d272087fee7ec51ffc4ddbb7b6bb451"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "e14a39b00367bdf217380324bcaebeb97d272087fee7ec51ffc4ddbb7b6bb451",
+      "findings": "地名の未比定と傍訓の事実を分け、被射の主体を個人名と断定しない語注に整えた。",
+      "result_sha256": "f7bcc17ef7f0e63e81234b8d6cbd66a7aef46d8d2075a4ca6618378723938856"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "f7bcc17ef7f0e63e81234b8d6cbd66a7aef46d8d2075a4ca6618378723938856",
+      "findings": "戦いの結びを通読し、行平が敦種を討つ一文は別の動作として残す。次話の使節派遣の原因と結びつけない。",
+      "result_sha256": "9b88b7f2f0ff232735bc2257141da6d2f6fec46bcd8c13b68af5acb4db85428b"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "9b88b7f2f0ff232735bc2257141da6d2f6fec46bcd8c13b68af5acb4db85428b",
+      "findings": "最終稿を158左・159右と再照合した。二月小・先陣の列名・親子、被射の文と敦種を討つ文、出典注と固定段落を確認。",
+      "result_sha256": "9b88b7f2f0ff232735bc2257141da6d2f6fec46bcd8c13b68af5acb4db85428b"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      158,
+      159
+    ],
+    "findings": "底本の目視記録と入稿候補の原文ID 3534–3539 を照合した。"
+  },
+  "final_manuscript_sha256": "7651b50258d9a0e2c61e65ce2debb2fa5f3c6707be1507f3b0fc1f4e496aaf99",
+  "date_label_html": "<ruby>元暦<rt>げんりゃく</rt></ruby>二年（一一八五）二月一日"
+}

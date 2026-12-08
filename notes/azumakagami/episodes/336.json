@@ -1,0 +1,130 @@
+{
+  "number": 336,
+  "title": "廂に掲げた額",
+  "title_html": "<ruby>廂<rt>ひさし</rt></ruby>に掲げた額",
+  "period": "巻3・元暦元年十月二十日",
+  "date_label": "元暦元年（一一八四）十月二十日",
+  "chapter": 2,
+  "source_start": 3187,
+  "source_end": 3190,
+  "sections": [
+    {
+      "source_start": 3187,
+      "source_end": 3190,
+      "date": "十月二十日",
+      "heading": "十月二十日",
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十日、<ruby>乙亥<rt>きのとい</rt></ruby>。<ruby>俊兼<rt>としかね</rt></ruby>や<ruby>盛時<rt>もりとき</rt></ruby>らを伴い、訴えを出した人々を呼んで争いを裁いた。<ruby>大夫<rt>たいふ</rt></ruby><ruby>入道<rt>にゅうどう</rt></ruby><ruby>善信<rt>ぜんしん</rt></ruby>には、訴えの言葉を書き留め、その扱いを申し上げるよう命じたという。",
+          "source_ids": [
+            3187,
+            3188,
+            3189
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>御所<rt>ごしょ</rt></ruby>の東に面した<ruby>廂<rt>ひさし</rt></ruby>の二間を、訴えを扱う場所とした。<ruby>門注所<rt>もんじゅうしょ</rt></ruby>と名づけ、額を掲げたという。",
+          "source_ids": [
+            3189,
+            3190
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "元暦元年（一一八四）十月二十日。訴えを裁いたのち、御所の東の廂に訴えを扱う場所を定め、そこに額を掲げた。",
+  "notes": [
+    "底本は訴えを裁いた人物の名を記していません。俊兼にはこの日条で「トシカヌ」、別の日条で「トシカネ」の傍訓があり、訳文では人物辞典に従って「としかね」と読みます（翻刻ID3187・3227）。",
+    "底本は善信を「大夫入道」と記し、異本は「属」を入れて「大夫属入道」と記します。同じ刊本の別の日条には「大夫屬入道善信」に「サクワン」の傍訓がつきます。底本の「大夫入道」全体の古い訓は未詳です（翻刻ID3188〜3189・12624）。",
+    "「門注所」は底本の表記と傍訓に従いました。裁判をつかさどった役所で、制度名は一般に「<ruby>問注所<rt>もんちゅうじょ</rt></ruby>」と表記します。廂の使い方を記す箇所には、「就」に対し「點」という異文もあります（翻刻ID3189）。"
+  ],
+  "translated": "2026-12-08",
+  "image": {
+    "file": "336-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "御亭の東廂に掛ける額。",
+    "alt": "木造の廂で、人物が両手で木の額を掲げる。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "80e6ef86f4a3ee7eaa7ae6857b91ed72c61bb67bca92339883aa655ef431da57",
+      "findings": "ID3187〜3190。140コマ左の訴論・裁決、善信への仰せ、御亭の東面廂、門注所の名と額、二箇所の云云を確認。3189を二段落の接点とした。",
+      "result_sha256": "80e6ef86f4a3ee7eaa7ae6857b91ed72c61bb67bca92339883aa655ef431da57"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "80e6ef86f4a3ee7eaa7ae6857b91ed72c61bb67bca92339883aa655ef431da57",
+      "findings": "裁決と東廂への掲額を分段し、告げられた内容と場所の説明の関係が見えるようにした。",
+      "result_sha256": "80e6ef86f4a3ee7eaa7ae6857b91ed72c61bb67bca92339883aa655ef431da57"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "80e6ef86f4a3ee7eaa7ae6857b91ed72c61bb67bca92339883aa655ef431da57",
+      "findings": "俊兼と盛時は相具の相手、善信は仰せを受ける人。裁決者の実名は補わない。俊兼の同日傍訓と別箇所との差、善信の官名の異同は訳注に残した。",
+      "result_sha256": "80e6ef86f4a3ee7eaa7ae6857b91ed72c61bb67bca92339883aa655ef431da57"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "80e6ef86f4a3ee7eaa7ae6857b91ed72c61bb67bca92339883aa655ef431da57",
+      "findings": "訴えの言葉の記録と扱いの報告を二つの動作として読める文に整えた。",
+      "result_sha256": "6e8afc8653478c0f2816871d29f387718caceb28342afe5ff53bd6f3dbf3c0d9"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "6e8afc8653478c0f2816871d29f387718caceb28342afe5ff53bd6f3dbf3c0d9",
+      "findings": "「廿日 乙亥」「二箇間」「東面」「召決之」の日付、数、向き、動作を実画像で確認。誰が額を掲げたかは書き足さない。",
+      "result_sha256": "6e8afc8653478c0f2816871d29f387718caceb28342afe5ff53bd6f3dbf3c0d9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "6e8afc8653478c0f2816871d29f387718caceb28342afe5ff53bd6f3dbf3c0d9",
+      "findings": "訴えを扱う場所を東に面する廂の二間に絞り、門注所の命名と掲額を一文で結び記事の末尾に置いた。",
+      "result_sha256": "a0e6546c9460b2b65b15c5a3a76f4993be46b90d20aaff69e7868fba5c80f61a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "a0e6546c9460b2b65b15c5a3a76f4993be46b90d20aaff69e7868fba5c80f61a",
+      "findings": "主文は寛永本の「就」。校異「點」は訳注に留め、本文は方角と二間の用途を示す。「大夫入道」の間に属を補わず、門注所と一般の問注所の読みを区別。",
+      "result_sha256": "a0e6546c9460b2b65b15c5a3a76f4993be46b90d20aaff69e7868fba5c80f61a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "a0e6546c9460b2b65b15c5a3a76f4993be46b90d20aaff69e7868fba5c80f61a",
+      "findings": "「そこを」を省き、文の末尾を打額の動作で結んだ。伝聞の「という」は原文の云云二箇所に対応するため残した。",
+      "result_sha256": "a0e6546c9460b2b65b15c5a3a76f4993be46b90d20aaff69e7868fba5c80f61a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "a0e6546c9460b2b65b15c5a3a76f4993be46b90d20aaff69e7868fba5c80f61a",
+      "findings": "紅葉の十五日、訴論の二十日、朝廷からの報告の二十四日を各自の日条として通読。二話の因果は加えず、要確認事項を台帳に送った。",
+      "result_sha256": "681b2bd09dd4296d55efec51c3e557d400f7a96800f38b143097edf25fb48309"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "681b2bd09dd4296d55efec51c3e557d400f7a96800f38b143097edf25fb48309",
+      "findings": "第五推敲後に140コマ左の四列を再確認。「大夫入道」「善信」「御亭東面廂二箇間」「號門注所」「打額」および二箇所の云云を最終本文と比較し、保留を維持。",
+      "result_sha256": "681b2bd09dd4296d55efec51c3e557d400f7a96800f38b143097edf25fb48309"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      140
+    ],
+    "findings": "底本の目視記録と入稿候補の原文ID 3187–3190 を照合した。"
+  },
+  "final_manuscript_sha256": "aa4475b9512d80875cf08ea1cd99e9957feb0604ba8ad38d569945e5fdb45a67",
+  "date_label_html": "<ruby>元暦<rt>げんりゃく</rt></ruby>元年（一一八四）十月二十日"
+}

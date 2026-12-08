@@ -152,11 +152,12 @@ test('しおりパネルを閉じると読書位置と操作フォーカスが�
   await page.keyboard.press('Escape');
   await expect(dialog).toBeHidden();
   await expect(trigger).toBeFocused();
-  expect(Math.abs(await page.evaluate(() => scrollY) - before)).toBeLessThan(2);
+  await expect.poll(async () => Math.abs(await page.evaluate(() => scrollY) - before)).toBeLessThan(2);
   await trigger.click();
   await dialog.getByRole('button', {name: 'しおり一覧を閉じる', exact: true}).click();
+  await expect(dialog).toBeHidden();
   await expect(trigger).toBeFocused();
-  expect(Math.abs(await page.evaluate(() => scrollY) - before)).toBeLessThan(2);
+  await expect.poll(async () => Math.abs(await page.evaluate(() => scrollY) - before)).toBeLessThan(2);
 });
 
 test('保存が見える通知で分かり、再読み込み後も残り、一覧での解除を取り消せる', async ({page}) => {

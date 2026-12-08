@@ -1,0 +1,305 @@
+{
+  "number": 392,
+  "title": "京に届いた報告",
+  "title_html": "京に届いた報告",
+  "summary": "義経の使いが平家を討ち滅ぼしたと京都に伝えた。その翌日、死傷者と捕虜の名簿が院の御所に届く。",
+  "period": "巻4・元暦二年四月四日",
+  "date_label": "元暦二年（一一八五）四月四日",
+  "date_label_html": "<ruby>元暦<rt>げんりゃく</rt></ruby>二年（一一八五）四月四日",
+  "chapter": 3,
+  "source_start": 3792,
+  "source_end": 3795,
+  "sections": [
+    {
+      "date": "四月四日",
+      "heading": "四月四日",
+      "source_start": 3792,
+      "source_end": 3795,
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "四月は小の月。",
+          "source_ids": [
+            3792
+          ],
+          "source_spans": [
+            {
+              "source_id": 3792,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "四月四日、<ruby>丁巳<rt>ひのとみ</rt></ruby>。昨夜、<ruby>義経<rt>よしつね</rt></ruby>の使いが京へ駆けつけ、<ruby>平家<rt>へいけ</rt></ruby>をことごとく討ち滅ぼしたと伝えた。",
+          "source_ids": [
+            3793,
+            3794
+          ],
+          "source_spans": [
+            {
+              "source_id": 3793,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 3794,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "この日、源<ruby>兵衛尉<rt>ひょうえのじょう</rt></ruby><ruby>弘綱<rt>ひろつな</rt></ruby>を通じて、負傷した者、死んだ者、生け捕りにした者を記した名簿が、院の御所である<ruby>仙洞<rt>せんとう</rt></ruby>に届けられたという。",
+          "source_ids": [
+            3794,
+            3795
+          ],
+          "source_spans": [
+            {
+              "source_id": 3794,
+              "start": 6,
+              "end": 23
+            },
+            {
+              "source_id": 3795,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ],
+      "weather": "丁巳"
+    }
+  ],
+  "notes": [
+    "小の月は二十九日まである月。義経の名は「廷尉」に添う底本の割注に従った。",
+    "「<ruby>交名<rt>きょうみょう</rt></ruby>」は人の名を列ねた名簿。<ruby>仙洞<rt>せんとう</rt></ruby>はここでは院の御所を指す。「兵衛尉」は既刊第325話の官職の読みに従った。「源兵衛尉」全体を一続きに読ませる典拠は保留した。名の弘綱には「ヒロツナ」の傍訓がある。"
+  ],
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "f71873040f9b8d8a769f849f44bbf131331ddaa417c94d098bbed99d1d4f9796",
+      "result_sha256": "82371d3df633d15b677fb69e37b21db7d24fb29d0f0befc689f2e9d65b3bef3c",
+      "findings": "先行全行照合に従い「四月小」を一段として採録。第3794行の「今日」で夜の使者と当日の名簿を切り、義経の割注を本文へ反映。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "82371d3df633d15b677fb69e37b21db7d24fb29d0f0befc689f2e9d65b3bef3c",
+      "result_sha256": "82371d3df633d15b677fb69e37b21db7d24fb29d0f0befc689f2e9d65b3bef3c",
+      "findings": "月見出しから前夜の報告、続いて当日の名簿と進む構成を保持。月の説明は訳注に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "82371d3df633d15b677fb69e37b21db7d24fb29d0f0befc689f2e9d65b3bef3c",
+      "result_sha256": "faf208a99efed080877248464a72d648375cbcb522962535dcac410f76974e25",
+      "findings": "弘綱を傍訓ヒロツナと照合し、前版の未確定扱いを解消。官職の全訓は本文で推定しない。丁巳・元暦・平家・義経を典拠と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "faf208a99efed080877248464a72d648375cbcb522962535dcac410f76974e25",
+      "result_sha256": "b26d6fcd715632d4dfd5ecb90fc58023cc2725918836fd69e96cf360cb338107",
+      "findings": "役所名の仙洞に「院の御所」を添え、弘綱と名簿の関係を「通じて」で表した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "b26d6fcd715632d4dfd5ecb90fc58023cc2725918836fd69e96cf360cb338107",
+      "result_sha256": "b26d6fcd715632d4dfd5ecb90fc58023cc2725918836fd69e96cf360cb338107",
+      "findings": "四日丁巳、去夜・今日、傷・死・生虜と献上先を照合。弘綱を文書の筆者にしていないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "b26d6fcd715632d4dfd5ecb90fc58023cc2725918836fd69e96cf360cb338107",
+      "result_sha256": "b26d6fcd715632d4dfd5ecb90fc58023cc2725918836fd69e96cf360cb338107",
+      "findings": "名簿の三分類を並列にし、固有語が続く文でも主たる動作「届けられた」を追える語順に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "b26d6fcd715632d4dfd5ecb90fc58023cc2725918836fd69e96cf360cb338107",
+      "result_sha256": "58193688ca38578d31c8b8175f6120b22a21aa3f5f1a4f7db05afd9c1e7f9df0",
+      "findings": "公式本文「弘綱」「交名」「仙洞」を保持。討滅は使者の報告で、後半の「云云」を訳末「という」に残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "58193688ca38578d31c8b8175f6120b22a21aa3f5f1a4f7db05afd9c1e7f9df0",
+      "result_sha256": "58193688ca38578d31c8b8175f6120b22a21aa3f5f1a4f7db05afd9c1e7f9df0",
+      "findings": "語義の補足と保留の理由を注に移し、史料が述べる出来事の流れに割り込まない配置を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "58193688ca38578d31c8b8175f6120b22a21aa3f5f1a4f7db05afd9c1e7f9df0",
+      "result_sha256": "6f34dbce44d6994c8385eba375c14d6ba70bd5c6bc3f20a71879c1ad1acddf7b",
+      "findings": "前話の関東に届く写しと今回の京都の報告を混同しない紹介文にし、次の長門への勅使へつながる報告で閉じた。 源兵衛尉のうち、既刊第325話の官職の読みを兵衛尉だけに実装し、複合呼称全体の保留を明示した。",
+      "final_rendering_check_sha256": "6f34dbce44d6994c8385eba375c14d6ba70bd5c6bc3f20a71879c1ad1acddf7b",
+      "previous_result_sha256": "cdabd7c6603a34564bba8c4f4e78040fb3fc3b2108c9abece533559a42d6409d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-08",
+      "scope": "episode_text",
+      "target": "6f34dbce44d6994c8385eba375c14d6ba70bd5c6bc3f20a71879c1ad1acddf7b",
+      "result_sha256": "6f34dbce44d6994c8385eba375c14d6ba70bd5c6bc3f20a71879c1ad1acddf7b",
+      "findings": "第五推敲後の最終本文を先行実見の第169コマ左・ID3792〜3795の本文、割注、月の見出しと順に再突合。欠落・重複なし。 この変更箇所の底本照合所見・行対応を再突合し、版ハッシュを生成器と照合した。",
+      "previous_editorial_target": "cdabd7c6603a34564bba8c4f4e78040fb3fc3b2108c9abece533559a42d6409d",
+      "formal_manuscript_sha256": "6f34dbce44d6994c8385eba375c14d6ba70bd5c6bc3f20a71879c1ad1acddf7b",
+      "previous_formal_target": "05c2126d29c34af79f22b96c2c6271adaa6926359b59b5580e4c3ffeebf856b7"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "元暦",
+      "reading": "げんりゃく",
+      "source": "https://kotobank.jp/word/元暦-493287",
+      "reading_basis": "辞典の見出し",
+      "locations": "date_label_html",
+      "checked_at": "2026-12-08",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁巳",
+      "reading": "ひのとみ",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館『日本の暦』六十干支",
+      "locations": "p-02",
+      "checked_at": "2026-12-08",
+      "status": "confirmed",
+      "source_id": 3793,
+      "canvas": 169
+    },
+    {
+      "term": "義経",
+      "reading": "よしつね",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "第21頁ID3603の傍訓ヨシツネ。本文ID3793細字の人名と同一表記",
+      "locations": "p-02",
+      "checked_at": "2026-12-08",
+      "status": "confirmed",
+      "source_id": 3793,
+      "canvas": 169
+    },
+    {
+      "term": "平家",
+      "reading": "へいけ",
+      "source": "https://kotobank.jp/word/平家-623924",
+      "reading_basis": "デジタル大辞泉等の見出し",
+      "locations": "p-02",
+      "checked_at": "2026-12-08",
+      "status": "confirmed",
+      "source_id": 3793,
+      "canvas": 169
+    },
+    {
+      "term": "弘綱",
+      "reading": "ひろつな",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "ID3794の傍訓ヒロツナ",
+      "locations": "p-03",
+      "checked_at": "2026-12-08",
+      "status": "confirmed",
+      "source_id": 3794,
+      "canvas": 169
+    },
+    {
+      "term": "仙洞",
+      "reading": "せんとう",
+      "source": "https://kotobank.jp/word/仙洞-550789",
+      "reading_basis": "デジタル大辞泉の見出しとID3795の部分訓セン",
+      "locations": "p-03、訳注",
+      "checked_at": "2026-12-08",
+      "status": "confirmed",
+      "source_id": 3795,
+      "canvas": 169
+    },
+    {
+      "term": "交名",
+      "reading": "きょうみょう",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "ID3795の傍訓ケウミヤウの現代表記",
+      "locations": "訳注",
+      "checked_at": "2026-12-08",
+      "status": "confirmed",
+      "source_id": 3795,
+      "canvas": 169
+    },
+    {
+      "term": "源兵衛尉",
+      "reading": "",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "ID3794「源兵衛ノ尉」。加藤同日条も同じ官称と人名を記す。",
+      "locations": "p-03、訳注",
+      "checked_at": "2026-12-08",
+      "status": "held",
+      "source_id": 3794,
+      "canvas": 169,
+      "reason": "複合呼称全体の読み未確定。官職部分は第325話と照合して実装した。"
+    },
+    {
+      "term": "兵衛尉",
+      "reading": "ひょうえのじょう",
+      "locations": "p-03",
+      "reading_basis": "既刊第325話の同じ官職に、ひょうえのじょうの掲載ルビを確認。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/325.html",
+      "source_id": 3794,
+      "canvas": 169,
+      "checked_at": "2026-12-08",
+      "status": "confirmed"
+    }
+  ],
+  "scan_verification": {
+    "evidence_file": "facsimile-review-384-394.md",
+    "evidence_sha256": "7e68c15b97ae7a41b1c97b92fbd63de60ae83b5b32cfcc69e45d5b5609db6cd6",
+    "scans": [
+      169
+    ],
+    "scan_sha256": {
+      "169": "720aee4ac0fa8c8d8ac11391ea6751dbd9432f52ddf2670ad95314e783f57bde"
+    },
+    "findings": "前版の第169コマ左の全行実見所見とID3792〜3795を照合。"
+  },
+  "evidence_hashes": {
+    "previous_draft_sha256": "f71873040f9b8d8a769f849f44bbf131331ddaa417c94d098bbed99d1d4f9796",
+    "source_intake_sha256": "94471fdad8994786e6c578f4d65bfa12febced63235ad04dc1b6daa9ef3b97de",
+    "rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "editorial_content_sha256": "f9fc2ed8f5dcf27f1a1cbd6a8bb0f28531c01312ddad6039fa5d0e53be8e8c5c",
+    "formal_manuscript_sha256": "6f34dbce44d6994c8385eba375c14d6ba70bd5c6bc3f20a71879c1ad1acddf7b"
+  },
+  "development_status": "isolated_text_ten_passes_completed_pending_full_release_checks",
+  "image": {
+    "file": "392-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "夜の京へ向かう使い",
+    "alt": "夜の広い道に小さな騎馬の影が見える。木立の右手には灯りのともる門がある。"
+  },
+  "translated": "2026-12-08",
+  "final_manuscript_sha256": "6f34dbce44d6994c8385eba375c14d6ba70bd5c6bc3f20a71879c1ad1acddf7b"
+}

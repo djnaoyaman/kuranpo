@@ -1,0 +1,293 @@
+{
+  "number": 373,
+  "title": "屋島に着いた船と賀茂の神楽",
+  "title_html": "<ruby>屋島<rt>やしま</rt></ruby>に着いた船と賀茂の<ruby>神楽<rt>かぐら</rt></ruby>",
+  "summary": "東国の武士たちが船で屋島に着く。別の日の夜、賀茂の社で平家を討つための祈りが行われる。",
+  "period": "巻4・元暦二年二月二十二日〜二十七日",
+  "date_label": "元暦二年（一一八五）二月二十二日〜二月二十七日",
+  "date_label_html": "元暦二年（一一八五）二月二十二日〜二月二十七日",
+  "chapter": 2,
+  "source_start": 3625,
+  "source_end": 3628,
+  "sections": [
+    {
+      "date": "二月二十二日",
+      "heading": "二月二十二日",
+      "source_start": 3625,
+      "source_end": 3626,
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "丙子。<ruby>梶原<rt>かじわら</rt></ruby>平三<ruby>景時<rt>かげとき</rt></ruby>ら東国の武士が、百四十余艘の船で<ruby>屋島<rt>やしま</rt></ruby>の<ruby>磯<rt>いそ</rt></ruby>に着いたという。",
+          "source_ids": [
+            3625,
+            3626
+          ],
+          "source_spans": [
+            {
+              "source_id": 3625,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 3626,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ],
+      "weather": "丙子",
+      "source_slices": []
+    },
+    {
+      "date": "二月二十七日",
+      "heading": "二月二十七日",
+      "source_start": 3627,
+      "source_end": 3628,
+      "paragraphs": [
+        {
+          "id": "p-02",
+          "html": "辛巳。夜に入って、賀茂の社で、<ruby>平家<rt>へいけ</rt></ruby>を討つ祈りのために<ruby>御神楽<rt>みかぐら</rt></ruby>が行われた。「宮人」の曲があったという。",
+          "source_ids": [
+            3627,
+            3628
+          ],
+          "source_spans": [
+            {
+              "source_id": 3627,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 3628,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ],
+      "weather": "辛巳",
+      "source_slices": []
+    }
+  ],
+  "notes": [
+    "二十二日条の「百四」は次の行の「十餘艘」へ続く。船の数は百四十余艘。",
+    "二十七日の「宮人」は<ruby>御神楽<rt>みかぐら</rt></ruby>の曲名。この記事の曲名の読みと、賀茂のどの社で行われたかは保留した。平三は<ruby>景時<rt>かげとき</rt></ruby>の通称で、通称を含む名の全体の読みは保留した。"
+  ],
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "a5e3f504610777b76d97e3ee6b051098f6e2f2dfc5977403a0bf184d7230f12e",
+      "result_sha256": "8d213ac2e7feccc869c9fa21fe2a0d1d6d0dbd110bed2e76a9063f473d36571c",
+      "findings": "実見記録にすでにあるID3625〜3628を段落単位に対応させ、固有の読みに関わる本文・割注を拾った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "8d213ac2e7feccc869c9fa21fe2a0d1d6d0dbd110bed2e76a9063f473d36571c",
+      "result_sha256": "8d213ac2e7feccc869c9fa21fe2a0d1d6d0dbd110bed2e76a9063f473d36571c",
+      "findings": "着船と神楽を日付別に置き、四十余が一行をまたぐ話でも一続きの数として訳した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "8d213ac2e7feccc869c9fa21fe2a0d1d6d0dbd110bed2e76a9063f473d36571c",
+      "result_sha256": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "findings": "梶原・景時を人名辞典に照合。屋島・磯・御神楽は傍訓。平三と宮人曲の確定読みには別の裏付けが必要と記録。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "result_sha256": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "findings": "両日条の主語と動作を冒頭に置き、船の着いた知らせから神楽の夜へ、因果を挟まず移るようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "result_sha256": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "findings": "3625末「百四」と3626頭「十餘艘」を連結。丙子・辛巳と二十二日・二十七日、辛巳の夜と追討祈願、伝聞を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "result_sha256": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "findings": "固有名が続く一文を短く保ち、賀茂の社で行われたことと曲名を二つの文に配置。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "result_sha256": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "findings": "3625〜3628の着船と御神楽は個々の云云の範囲に収める。神楽の当事者、奏された曲の内容、賀茂の具体的な社名は補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "85dd6a85ec8a5bd13ebb147e6e09f6784385aa7e1f9465c83c3202886da8406e",
+      "result_sha256": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a",
+      "findings": "二十七日の小さな記事には曲名の一文をそのまま残し、解釈の留保は訳注の一文に置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a",
+      "result_sha256": "179251a205c0036c96fc9e7a35f757075660255b423eb5ea79a22bb7f9abec49",
+      "findings": "第372話の志度での兵船とは別の百四十余艘で始まる。二十七日の夜を独立した場面として閉じ、父が来る二十九日のできごとを先取りしない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "179251a205c0036c96fc9e7a35f757075660255b423eb5ea79a22bb7f9abec49",
+      "result_sha256": "179251a205c0036c96fc9e7a35f757075660255b423eb5ea79a22bb7f9abec49",
+      "findings": "影印162左3〜6列を最終稿と再照合。廿二日丙子と百四の行またぎ、屋嶋礒、廿七日辛巳、追討御祈、賀茂社、宮人曲とそれぞれの云云を確認。 正式生成器の原文範囲・版ハッシュで再照合した。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      162
+    ],
+    "scan_sha256": {
+      "162": "90bc1a70058b68b6575260bc6268add183ead3306e6bb0045051ec30f76aef30"
+    },
+    "findings": "保存済み実見記録（facsimile-review-369-375.md）と翻刻ID3625〜3628を段落ごとに突合。",
+    "evidence_file": "facsimile-review-369-375.md",
+    "evidence_sha256": "1e0a44895570324d96f6474d95d7fb4fd23b47580ddd6d0edbc3e43dacd88755",
+    "final_read_state": "final_text_compared_to_facsimile"
+  },
+  "reading_ledger": [
+    {
+      "term": "平家",
+      "reading": "へいけ",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/310.html",
+      "reading_basis": "既刊第310話",
+      "status": "confirmed"
+    },
+    {
+      "term": "梶原",
+      "reading": "かじわら",
+      "source": "https://kotobank.jp/word/梶原景時-44466",
+      "reading_basis": "精選版日本国語大辞典・デジタル大辞泉等",
+      "status": "confirmed"
+    },
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source": "https://kotobank.jp/word/梶原景時-44466",
+      "reading_basis": "精選版日本国語大辞典・デジタル大辞泉等",
+      "status": "confirmed"
+    },
+    {
+      "term": "屋島",
+      "reading": "やしま",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3626,
+      "reading_basis": "ヤシマ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "磯",
+      "reading": "いそ",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3626,
+      "reading_basis": "イソ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "御神楽",
+      "reading": "みかぐら",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3628,
+      "reading_basis": "ミカグラ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "神楽",
+      "reading": "かぐら",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3628,
+      "reading_basis": "ミカグラ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "梶原平三景時",
+      "reading": "",
+      "status": "held",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_ids": [
+        3625
+      ],
+      "canvases": [
+        162
+      ],
+      "reason": "辞典で梶原・景時と通称「平三」の表記は確認。底本はカヂとカゲの部分傍訓。通称を含めた当該史料の全訓は保留。"
+    },
+    {
+      "term": "賀茂の社",
+      "reading": "",
+      "status": "held",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_ids": [
+        3627
+      ],
+      "canvases": [
+        162
+      ],
+      "reason": "底本は賀茂社、「ヤシロ」の傍訓。どの社を指すか当該日条からは保留。"
+    },
+    {
+      "term": "宮人",
+      "reading": "",
+      "status": "held",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_ids": [
+        3628
+      ],
+      "canvases": [
+        162
+      ],
+      "reason": "辞典の一般名詞「みやびと」には古くは「みやひと」とある。この記事の神楽曲の訓は一般名詞の読みと区別し、保留。"
+    }
+  ],
+  "evidence_hashes": {
+    "previous_draft_sha256": "a5e3f504610777b76d97e3ee6b051098f6e2f2dfc5977403a0bf184d7230f12e",
+    "source_intake_sha256": "94471fdad8994786e6c578f4d65bfa12febced63235ad04dc1b6daa9ef3b97de",
+    "rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "editorial_content_sha256": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a",
+    "original_text_rendering_review": {
+      "generator_sha256": "b1cb0ae2c3d16aab59fe4e7b2676cb35b93961faa1ebcd5aef14a9cc72f4ed18",
+      "compiler_manuscript_sha256": "179251a205c0036c96fc9e7a35f757075660255b423eb5ea79a22bb7f9abec49",
+      "preserved_editorial_review_hashes": {
+        "prior_json_sha256": "280944d22a41b9da59850b91430e6c64069b7edd736dbb44727e32db713eec59",
+        "editorial_content_sha256": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a",
+        "fifth_polish_target": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a",
+        "fifth_polish_result": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a",
+        "fifth_proof_target": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a",
+        "fifth_proof_result": "5bdcea5afaf45528a528fe73848218967dc455ffddc756419548448bae3a1f7a"
+      },
+      "checked_source_rows": [
+        3625,
+        3626,
+        3627,
+        3628
+      ]
+    }
+  },
+  "development_status": "isolated_editorial_text_reviewed_pending_full_release_checks",
+  "final_manuscript_sha256": "179251a205c0036c96fc9e7a35f757075660255b423eb5ea79a22bb7f9abec49",
+  "image": {
+    "file": "373-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "賀茂の社の御神楽",
+    "alt": "夜の社で、灯明に照らされた板の間に装束を着た二人が座っている。"
+  },
+  "translated": "2026-12-08"
+}

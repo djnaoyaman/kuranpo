@@ -295,15 +295,20 @@ def render_article(e, rows, all_titles):
     refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in scans)
     out.append('<details class="note"><summary>原文と底本を見る</summary><div class="note-body">')
     out.append(f'<p>国文学研究資料館蔵、寛永三年刊『東鑑』巻{japanese_number(volume)}。原本画像 {refs}。下欄は公式翻刻の「本文領域（該当行）」を収録し、前後行の重複を除いた。改行は翻刻の行に対応し、区切り記号は全角空白に戻した。原本画像との異同や訳に用いた読みは「ことばと人物」に記した。</p>')
-    for section in e["sections"]:
+    sections = e["sections"]
+    for index, section in enumerate(sections):
         parts = segment_rows(section, rows)
         source = '\n'.join(t.replace('△', '　') for _, _, _, t in parts)
         split_notes = []
         for part in section.get("source_slices", []):
+            source_id = int(part["id"])
             if part.get("start", 0) > 0:
-                split_notes.append('冒頭の原文行は前話からの続き')
-            if part.get("end", len(rows[part["id"]]["source"])) < len(rows[part["id"]]["source"]):
-                split_notes.append('末尾の原文行は次話へ続く')
+                previous = "前節" if index > 0 and sections[index - 1]["source_end"] == source_id else "前話"
+                split_notes.append(f"冒頭の原文行は{previous}からの続き")
+            source_length = len(rows[source_id]["source"])
+            if part.get("end", source_length) < source_length:
+                following = "次節" if index + 1 < len(sections) and sections[index + 1]["source_start"] == source_id else "次話"
+                split_notes.append(f"末尾の原文行は{following}へ続く")
         sliced = '（'+'、'.join(split_notes)+'）' if split_notes else ''
         out.append(f'<h3>{escape(section["heading"])}</h3><p class="meta">翻刻ID {section["source_start"]}–{section["source_end"]}{sliced}</p><div class="original">{escape(source)}</div>')
     out.append(f'<p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。翻刻欄は<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.ja">表示・継承</a>。</p></div></details>')

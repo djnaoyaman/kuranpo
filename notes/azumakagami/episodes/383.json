@@ -1,0 +1,138 @@
+{
+  "number": 383,
+  "title": "兵糧米を積む舟",
+  "title_html": "<ruby>兵糧米<rt>ひょうろうまい</rt></ruby>を積む舟",
+  "summary": "伊豆の沖と港に控える三十二艘へ、兵糧の米を積んだ。舟を早く出すよう仰せが下る。",
+  "period": "巻4・元暦二年三月十二日",
+  "date_label": "元暦二年（一一八五）三月十二日",
+  "date_label_html": "<ruby>元暦<rt>げんりゃく</rt></ruby>二年（一一八五）三月十二日",
+  "chapter": 2,
+  "source_start": 3721,
+  "source_end": 3723,
+  "sections": [
+    {
+      "date": "三月十二日",
+      "heading": "三月十二日",
+      "source_start": 3721,
+      "source_end": 3723,
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十二日、<ruby>乙未<rt>きのとひつじ</rt></ruby>。<ruby>平氏<rt>へいし</rt></ruby>を討つための舟三十二<ruby>艘<rt>そう</rt></ruby>が、このところ<ruby>伊豆国<rt>いずのくに</rt></ruby>の<ruby>鯉名<rt>こいな</rt></ruby>の沖と<ruby>妻郎<rt>めら</rt></ruby>の港に浮かんでいた。そこへ<ruby>兵糧<rt>ひょうろう</rt></ruby>の米が積み込まれた。",
+          "source_ids": [
+            3721,
+            3722
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "早く舟を出すよう仰せが下った。<ruby>俊兼<rt>としかね</rt></ruby>がこれを取り仕切った。",
+          "source_ids": [
+            3722,
+            3723
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「鯉名奥、并妻郎津」。鯉名にコイナ、奥にヲキ、妻郎にメラの傍訓があります。現代の地名との比定は保留します（ID3722）。",
+    "俊兼は既刊で「としかね」とした人物で、底本ではこの日条にトシカヌ、別の日条にトシカネの傍訓があります（ID3723・3227）。この記事が伝えるのは出帆を命じたところまでです。"
+  ],
+  "scan_verification": {
+    "scans": [
+      166
+    ],
+    "findings": "前版facsimile-review-376-383.mdの166左・31頁第3〜5行の目視所見に従い、舟数・地名・奉行を稿と照合。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "3eb412487de5c362dcfd2d467ef82d2ac875672a0fff38a7e21e71a7a58c7d37",
+      "result_sha256": "3eb412487de5c362dcfd2d467ef82d2ac875672a0fff38a7e21e71a7a58c7d37",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "前版影印所見から十二日条3721〜3723の舟数、二地名、積み荷、出帆命令と奉行を各段落に対応付けた。割注の挿入はない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "3eb412487de5c362dcfd2d467ef82d2ac875672a0fff38a7e21e71a7a58c7d37",
+      "result_sha256": "3eb412487de5c362dcfd2d467ef82d2ac875672a0fff38a7e21e71a7a58c7d37",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "初稿の積み荷→命令→俊兼を保持し、紹介文の舟の位置と命令を先に並べた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "3eb412487de5c362dcfd2d467ef82d2ac875672a0fff38a7e21e71a7a58c7d37",
+      "result_sha256": "740f74e0f0754c4d3cb7f9dd4715cb4b9cf9549944b728d37a0d8adf8925bbdb",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "コイナ・ヲキ・メラと傍訓トシカヌを照合。俊兼の採用読は同日比較訓「としかね」と別条3227に結び、読者注に異読を併記した。干支は暦資料。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "740f74e0f0754c4d3cb7f9dd4715cb4b9cf9549944b728d37a0d8adf8925bbdb",
+      "result_sha256": "c808d500fac9d0386498fe57a85d20eecb6df6ce8cb65a5416eef23bc2186053",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "船を意味する「舟」が続くところを「そこへ」でつなぎ、鯉名と妻郎を二つの場所として読み取れる文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "c808d500fac9d0386498fe57a85d20eecb6df6ce8cb65a5416eef23bc2186053",
+      "result_sha256": "c808d500fac9d0386498fe57a85d20eecb6df6ce8cb65a5416eef23bc2186053",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "日付乙未、32艘、日来、無主語の積み荷と命令、明示される俊兼の役を確認。各港への配分と出帆時刻は不明。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "c808d500fac9d0386498fe57a85d20eecb6df6ce8cb65a5416eef23bc2186053",
+      "result_sha256": "4517275cb4796f1f23bd1e37eca215d8adfe7562857f65d3d4daabb7ecd83676",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "最後は「役を取り仕切った」より文中の担当が分かるよう、俊兼の文を短くした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "4517275cb4796f1f23bd1e37eca215d8adfe7562857f65d3d4daabb7ecd83676",
+      "result_sha256": "4517275cb4796f1f23bd1e37eca215d8adfe7562857f65d3d4daabb7ecd83676",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "「解纜」は命令中の出帆で、実際の出帆の完了ではない。主語を頼朝と本文に追加せず、奉行の動作だけを俊兼に置く。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "4517275cb4796f1f23bd1e37eca215d8adfe7562857f65d3d4daabb7ecd83676",
+      "result_sha256": "00eb29a60cd0711c0d23e107ef2acb8340d4e5b74af83b9c4eb168e794dab83b",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "注の結びを命じたことと実際の出帆の区別に絞った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "00eb29a60cd0711c0d23e107ef2acb8340d4e5b74af83b9c4eb168e794dab83b",
+      "result_sha256": "00eb29a60cd0711c0d23e107ef2acb8340d4e5b74af83b9c4eb168e794dab83b",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "前後の十一日条と十三日条を区切り、舟の記事を俊兼の担当で閉じることを通読した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "00eb29a60cd0711c0d23e107ef2acb8340d4e5b74af83b9c4eb168e794dab83b",
+      "result_sha256": "00eb29a60cd0711c0d23e107ef2acb8340d4e5b74af83b9c4eb168e794dab83b",
+      "checked_at": "2026-12-08T06:40:45+00:00",
+      "findings": "仕上がり版と166左・31頁3〜5行の照合所見を再確認。鯉名奥、妻郎津、兵糧米と奉行を維持。次の日条に入らない。"
+    }
+  ],
+  "image": {
+    "file": "383-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "兵糧米を船へ",
+    "alt": "岸に係留した木造船へ、人々が渡し板を通って俵を運ぶ。手前にも俵が積まれている。"
+  },
+  "translated": "2026-12-08",
+  "final_manuscript_sha256": "00eb29a60cd0711c0d23e107ef2acb8340d4e5b74af83b9c4eb168e794dab83b"
+}

@@ -1,0 +1,322 @@
+{
+  "number": 372,
+  "title": "志度へ追う",
+  "title_html": "<ruby>志度<rt>しど</rt></ruby>へ追う",
+  "summary": "義経は八十騎で平家を追う。志度で、三十艘の兵船をそろえた河野四郎道信が加わる。",
+  "period": "巻4・元暦二年二月二十一日",
+  "date_label": "元暦二年（一一八五）二月二十一日",
+  "date_label_html": "元暦二年（一一八五）二月二十一日",
+  "chapter": 2,
+  "source_start": 3620,
+  "source_end": 3624,
+  "sections": [
+    {
+      "date": "二月二十一日",
+      "heading": "二月二十一日",
+      "source_start": 3620,
+      "source_end": 3624,
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "乙亥。<ruby>平家<rt>へいけ</rt></ruby>は<ruby>讃岐国<rt>さぬきのくに</rt></ruby>の<ruby>志度<rt>しど</rt></ruby>の<ruby>道場<rt>どうじょう</rt></ruby>にこもった。<ruby>義経<rt>よしつね</rt></ruby>は八十騎を率いて追い、そこに着いた。平氏の家人、田内左衛門尉は<ruby>義経<rt>よしつね</rt></ruby>に降った。<ruby>河野<rt>こうの</rt></ruby>四郎<ruby>道信<rt>みちのぶ</rt></ruby>も、兵船三十艘をそろえて加わった。",
+          "source_ids": [
+            3620,
+            3621,
+            3622,
+            3623
+          ],
+          "source_spans": [
+            {
+              "source_id": 3620,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 3621,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 3622,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 3623,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、京に伝わった話がある。<ruby>義経<rt>よしつね</rt></ruby>はすでに<ruby>阿波国<rt>あわのくに</rt></ruby>に渡っており、<ruby>熊野<rt>くまの</rt></ruby>の<ruby>別当<rt>べっとう</rt></ruby>の<ruby>湛増<rt>たんぞう</rt></ruby>も、源氏に加勢するため同じく海を渡ったという。",
+          "source_ids": [
+            3623,
+            3624
+          ],
+          "source_spans": [
+            {
+              "source_id": 3623,
+              "start": 1,
+              "end": 23
+            },
+            {
+              "source_id": 3624,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ],
+      "weather": "乙亥",
+      "source_slices": []
+    }
+  ],
+  "notes": [
+    "<ruby>河野<rt>こうの</rt></ruby>四郎<ruby>道信<rt>みちのぶ</rt></ruby>は、採用底本と公式翻刻の本文領域の表記。傍訓は「ミチノブ」。国文研の標準領域と『日本人名大辞典』は「通信（みちのぶ）」とする。田内左衛門尉の名の全体の読みは保留した。",
+    "義経と湛増の渡海は京に伝わった話として、同日の<ruby>志度<rt>しど</rt></ruby>での出来事とは段落を分けた。<ruby>熊野<rt>くまの</rt></ruby>の<ruby>別当<rt>べっとう</rt></ruby>の<ruby>湛増<rt>たんぞう</rt></ruby>は、十九日条に出る湛快とは別の名で記される。"
+  ],
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "target": "c647fc441ac11df7b93ade468e537937c930ae015b3c4fc50dc8f726603e0362",
+      "result_sha256": "c647fc441ac11df7b93ade468e537937c930ae015b3c4fc50dc8f726603e0362",
+      "scope": "previous_batch_markdown",
+      "findings": "前回校閲稿の話別ID突合。本文・割注・異文を校正。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "target": "c647fc441ac11df7b93ade468e537937c930ae015b3c4fc50dc8f726603e0362",
+      "result_sha256": "c647fc441ac11df7b93ade468e537937c930ae015b3c4fc50dc8f726603e0362",
+      "scope": "previous_batch_markdown",
+      "findings": "前回校閲稿で出来事の順序、同日条の境界と伝聞を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "target": "deadfda210715d48b4cffc3fe057c1ba15adc78a4760dab107eea7543de5daf2",
+      "result_sha256": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "findings": "ID3622本文「道信」と傍訓ミチノブを底本採用。別伝「通信」は人名辞典の読みと確認し注記。志度、湛増、義経も傍訓を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "target": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "result_sha256": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "findings": "誰が平家から離れ、誰が兵船を率いて加わったかを二文に分け、京の風聞を明示してから阿波渡海に進めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "target": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "result_sha256": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "findings": "八十騎は義経、三十艘は道信。二十一日、乙亥。京の風聞は義経と湛増の渡海を一続きの話として扱う。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "target": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "result_sha256": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "findings": "追跡・帰伏・加勢の動詞を分け、後半の舞台が京へ移る際に一度息を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "target": "46825fa0c7e25b04b76847d0ab0014d93fef797b5258e3bd8371ecc8b216e5a2",
+      "result_sha256": "b47c6ab68d0459d424ba5a9dc98e08f6e51c7e2fcfff4eaece7c277da7540d2f",
+      "findings": "3622は影印と本文領域が道信、国文研標準領域と人名辞典の表記は通信。3623・3624の渡海二件は同じ風聞とし、田内・名乗り全体の読みは保留。両国名と別当を辞典に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "target": "b47c6ab68d0459d424ba5a9dc98e08f6e51c7e2fcfff4eaece7c277da7540d2f",
+      "result_sha256": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161",
+      "findings": "湛増を将と呼ぶ余計な説明を削り、訳注も本文と同様に二人を名前で指した。風聞は一段を取り、志度の追跡と同じ場所の話と読ませない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "target": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161",
+      "result_sha256": "9176055a6b7336861452844aa0ddf9d1377b969711e6579024e9253e1f9d2625",
+      "findings": "第371話の奏聞を引きずらず、二十一日乙亥の追跡で始めた。次の二十二日条へ向け、京の風聞のまま閉じることと、渡海を志度の後と断定していないことを通読。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "target": "9176055a6b7336861452844aa0ddf9d1377b969711e6579024e9253e1f9d2625",
+      "result_sha256": "9176055a6b7336861452844aa0ddf9d1377b969711e6579024e9253e1f9d2625",
+      "findings": "影印162右10〜12列、左1〜2列を最終稿に突合。志度道場、八十騎、田内の帰伏、河野四郎道信、三十艘、義経と湛増の阿波渡海、京の風聞まで確認。 正式生成器の原文範囲・版ハッシュで再照合した。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      162
+    ],
+    "scan_sha256": {
+      "162": "90bc1a70058b68b6575260bc6268add183ead3306e6bb0045051ec30f76aef30"
+    },
+    "findings": "保存済み実見記録（facsimile-review-369-375.md）と翻刻ID3620〜3624を段落ごとに突合。",
+    "evidence_file": "facsimile-review-369-375.md",
+    "evidence_sha256": "1e0a44895570324d96f6474d95d7fb4fd23b47580ddd6d0edbc3e43dacd88755",
+    "final_read_state": "final_text_compared_to_facsimile"
+  },
+  "reading_ledger": [
+    {
+      "term": "平家",
+      "reading": "へいけ",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/310.html",
+      "reading_basis": "既刊第310話",
+      "status": "confirmed"
+    },
+    {
+      "term": "志度",
+      "reading": "しど",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3620,
+      "reading_basis": "シド",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "義経",
+      "reading": "よしつね",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3623,
+      "reading_basis": "ヨシツネ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "道場",
+      "reading": "どうじょう",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3620,
+      "reading_basis": "ダウジヤウ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "河野",
+      "reading": "こうの",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3622,
+      "reading_basis": "カウノ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "道信",
+      "reading": "みちのぶ",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3622,
+      "reading_basis": "ミチノブ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "熊野",
+      "reading": "くまの",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3623,
+      "reading_basis": "クマノ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "湛増",
+      "reading": "たんぞう",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_id": 3623,
+      "reading_basis": "タンソウ",
+      "canvas": 162,
+      "status": "confirmed"
+    },
+    {
+      "term": "田内左衛門尉",
+      "reading": "",
+      "status": "held",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_ids": [
+        3621
+      ],
+      "canvases": [
+        162
+      ],
+      "reason": "田内の傍訓はタまで。田内と官職を含む呼称の全体は同日記事を追加照会。"
+    },
+    {
+      "term": "河野四郎道信",
+      "reading": "",
+      "status": "held",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "source_ids": [
+        3622
+      ],
+      "canvases": [
+        162
+      ],
+      "reason": "河野、道信の読みを確かめた。官職ではなく「四郎」の通称を含む名乗りの助詞は保留。"
+    },
+    {
+      "term": "讃岐国",
+      "reading": "さぬきのくに",
+      "source": "https://kotobank.jp/word/讃岐国-69432",
+      "reading_basis": "デジタル大辞泉掲載の見出しまたは同人の例示",
+      "status": "confirmed",
+      "confirmed_at": "2026-12-08"
+    },
+    {
+      "term": "阿波国",
+      "reading": "あわのくに",
+      "source": "https://kotobank.jp/word/阿波国-28995",
+      "reading_basis": "デジタル大辞泉掲載の見出しまたは同人の例示",
+      "status": "confirmed",
+      "confirmed_at": "2026-12-08"
+    },
+    {
+      "term": "別当",
+      "reading": "べっとう",
+      "source": "https://kotobank.jp/word/別当-129626",
+      "reading_basis": "デジタル大辞泉掲載の見出しまたは同人の例示",
+      "status": "confirmed",
+      "confirmed_at": "2026-12-08"
+    }
+  ],
+  "evidence_hashes": {
+    "previous_draft_sha256": "c647fc441ac11df7b93ade468e537937c930ae015b3c4fc50dc8f726603e0362",
+    "source_intake_sha256": "94471fdad8994786e6c578f4d65bfa12febced63235ad04dc1b6daa9ef3b97de",
+    "rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "editorial_content_sha256": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161",
+    "original_text_rendering_review": {
+      "generator_sha256": "b1cb0ae2c3d16aab59fe4e7b2676cb35b93961faa1ebcd5aef14a9cc72f4ed18",
+      "compiler_manuscript_sha256": "9176055a6b7336861452844aa0ddf9d1377b969711e6579024e9253e1f9d2625",
+      "preserved_editorial_review_hashes": {
+        "prior_json_sha256": "52f942214b4ee428425c456b9cd06db2691a947a070def2dc6a73e6700f0a909",
+        "editorial_content_sha256": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161",
+        "fifth_polish_target": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161",
+        "fifth_polish_result": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161",
+        "fifth_proof_target": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161",
+        "fifth_proof_result": "a0e34415a2d228466c52f89c7dc576d46e86c2c671235475aae85810f55bb161"
+      },
+      "checked_source_rows": [
+        3620,
+        3621,
+        3622,
+        3623,
+        3624
+      ]
+    }
+  },
+  "development_status": "isolated_editorial_text_reviewed_pending_full_release_checks",
+  "final_manuscript_sha256": "9176055a6b7336861452844aa0ddf9d1377b969711e6579024e9253e1f9d2625",
+  "image": {
+    "file": "372-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "志度の道場へ",
+    "alt": "入り江を望む道を騎馬の一行が進み、木立の先に堂が見える。"
+  },
+  "translated": "2026-12-08"
+}

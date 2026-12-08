@@ -1,0 +1,52 @@
+name: Submit Azumakagami release PR
+
+on:
+  push:
+    branches:
+      - codex/kuranpo-release-pr-setup-335-364
+    paths:
+      - .github/workflows/submit-kuranpo-release-pr.yml
+
+permissions: {}
+
+concurrency:
+  group: kuranpo-release-pr-335-364
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'djnaoyaman/kuranpo' && github.actor == 'djnaoyaman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Mint a repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: '6110289'
+          private-key: ${{ secrets.KURANPO_RELEASE_PR_APP_KEY }}
+          owner: djnaoyaman
+          repositories: kuranpo
+          permission-pull-requests: write
+      - name: Submit the checked release candidate as a draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo=djnaoyaman/kuranpo
+          branch=release/azumakagami-335-364
+          base_sha=348283118e88ad90950d478f5eb8536335be35db
+          head_sha=6decbace02bfbd8cb32729d3492ec42ad4a6ccf4
+          base=$(curl -fsS https://api.github.com/repos/djnaoyaman/kuranpo/branches/main | jq -r '.commit.sha')
+          head=$(curl -fsS https://api.github.com/repos/djnaoyaman/kuranpo/branches/release%2Fazumakagami-335-364 | jq -r '.commit.sha')
+          [[ "$base" == "$base_sha" && "$head" == "$head_sha" ]]
+          prs=$(gh api --method GET "repos/$repo/pulls" -f state=open -f base=main -f "head=djnaoyaman:$branch")
+          [[ "$(jq length <<<"$prs")" == 0 ]]
+          pr=$(gh api --method POST "repos/$repo/pulls" -f "head=$branch" -f base=main -F draft=true \
+            -f 'title=吾妻鏡 第335〜364話を公開' \
+            -f 'body=編集ルールブック第1.6版に基づく第335〜364話・巻四扉の公開候補です。既刊334話の保全、スマホ4幅120表示、固有挿絵30点、回帰検査16件を確認しました。公開後は実URLで97件を照合します。')
+          jq -e --arg head "$head_sha" --arg base "$base_sha" \
+            '.user.login == "kuranpo-release-pr[bot]" and .user.type == "Bot" and .draft and .head.sha == $head and .base.sha == $base' \
+            <<<"$pr" >/dev/null
+          jq -r '.html_url' <<<"$pr"

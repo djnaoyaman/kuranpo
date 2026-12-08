@@ -3,7 +3,7 @@ name: Submit Azumakagami release PR
 on:
   push:
     branches:
-      - codex/kuranpo-release-pr-setup-478-480
+      - codex/kuranpo-release-pr-setup-478-480-retry
     paths:
       - .github/workflows/submit-kuranpo-release-pr.yml
 
@@ -38,8 +38,9 @@ jobs:
           branch=release/azumakagami-478-480
           base_sha=e15ed632de77bd26c26eb9ddc9c711edb20860c2
           head_sha=373955cbb40d3dde95d2d5e6cb7efa7ccc367038
-          base=$(curl -fsS https://api.github.com/repos/djnaoyaman/kuranpo/branches/main | jq -r '.commit.sha')
-          head=$(curl -fsS https://api.github.com/repos/djnaoyaman/kuranpo/branches/release%2Fazumakagami-478-480 | jq -r '.commit.sha')
+          refs=$(git ls-remote --exit-code --heads "https://github.com/$repo.git" refs/heads/main "refs/heads/$branch")
+          base=$(awk '$2 == "refs/heads/main" { print $1 }' <<<"$refs")
+          head=$(awk -v branch_ref="refs/heads/$branch" '$2 == branch_ref { print $1 }' <<<"$refs")
           [[ "$base" == "$base_sha" && "$head" == "$head_sha" ]]
           prs=$(gh api --method GET "repos/$repo/pulls" -f state=open -f base=main -f "head=djnaoyaman:$branch")
           [[ "$(jq length <<<"$prs")" == 0 ]]

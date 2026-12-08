@@ -1,0 +1,265 @@
+{
+  "number": 501,
+  "title": "実平、一族と京へ",
+  "title_html": "<ruby>実平<rt>さねひら</rt></ruby>、一族と京へ",
+  "summary": "文治元年十一月十九日、土肥次郎実平は一族の者たちを連れて、関東から京に入った。",
+  "period": "巻5・文治元年十一月十九日",
+  "date_label": "文治元年（一一八五）十一月十九日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>元年（一一八五）十一月十九日",
+  "chapter": 3,
+  "source_start": 4906,
+  "source_end": 4907,
+  "sections": [
+    {
+      "date": "十一月十九日",
+      "heading": "十一月十九日",
+      "weather": "戊戌",
+      "source_start": 4906,
+      "source_end": 4907,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            4906,
+            4907
+          ],
+          "source_spans": [
+            {
+              "source_id": 4906,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 4907,
+              "start": 0,
+              "end": 3
+            }
+          ],
+          "html": "十一月十九日、<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。<ruby>土肥<rt>どい</rt></ruby>次郎<ruby>実平<rt>さねひら</rt></ruby>が、一族の者たちを連れて<ruby>関東<rt>かんとう</rt></ruby>から京に入った。"
+        },
+        {
+          "id": "p-02",
+          "source_ids": [
+            4907
+          ],
+          "source_spans": [
+            {
+              "source_id": 4907,
+              "start": 3,
+              "end": 24
+            }
+          ],
+          "html": "このたび国々に配された腕の立つ武士の中でも、とりわけすぐれていたという。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "訳は「国々に配された武士の中」と読んだ。国史大系本では返り点が異なり、「配属された国々の精兵の中」と読む。 <a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">国文学研究資料館の翻刻データ</a>"
+  ],
+  "image": {
+    "file": "501-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "実平の一族、京へ（想像図）",
+    "alt": "初冬の山あいで、斜めに伸びる尾根の向こうに小さな人影が続いている。",
+    "focus_y": 0.53
+  },
+  "translated": "2026-12-09",
+  "spelling_record": {
+    "source_form": "土肥次郎實平",
+    "modern_form": "土肥次郎実平",
+    "comparison": "同人の既刊第490話に土肥二郎実平。当日の底本表記に従い、次郎を使った。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "bd5fb529a7772c8a072390ea1699468045cdbfe61a28d65e7433ff7b537d9259",
+      "result_sha256": "e11a7842e52c1b243e9f1f04c19205d0cdf8ffe07559b3b26806cf3cb01af727",
+      "target_snapshot": "versions/501-01-before.json",
+      "result_snapshot": "versions/501-01-after.json",
+      "findings": "影印の二列で日付、干支、名、一族の同行、出発地、上洛、精兵中の評価と伝聞を確かめて復元。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e11a7842e52c1b243e9f1f04c19205d0cdf8ffe07559b3b26806cf3cb01af727",
+      "result_sha256": "693ad1235bf866f5dc7ee79fd52acdd0d32709ca1c76e6442d986fc18a574d4c",
+      "target_snapshot": "versions/501-02-before.json",
+      "result_snapshot": "versions/501-02-after.json",
+      "findings": "「引き連れ」「上洛した」を日常語に置き換え、一族同行から入京まで一息で読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "693ad1235bf866f5dc7ee79fd52acdd0d32709ca1c76e6442d986fc18a574d4c",
+      "result_sha256": "693ad1235bf866f5dc7ee79fd52acdd0d32709ca1c76e6442d986fc18a574d4c",
+      "target_snapshot": "versions/501-03-before.json",
+      "result_snapshot": "versions/501-03-after.json",
+      "findings": "実平と東の底本傍訓、干支典拠、土肥の姓の既刊ルビを照合。当日の次郎と既刊の二郎の異同を記録。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "693ad1235bf866f5dc7ee79fd52acdd0d32709ca1c76e6442d986fc18a574d4c",
+      "result_sha256": "3213a92b7d15ca5745e8571e7729a97b6d6652b4e96b166e971f621875132364",
+      "target_snapshot": "versions/501-04-before.json",
+      "result_snapshot": "versions/501-04-after.json",
+      "findings": "「精兵」を腕の立つ武士に。「専一」の評価をとりわけすぐれていたとし、比較の順位を加えなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3213a92b7d15ca5745e8571e7729a97b6d6652b4e96b166e971f621875132364",
+      "result_sha256": "edc2d50d866ce10488669d316718cbffbaff739a64548bf9b63199ab041d6175",
+      "target_snapshot": "versions/501-05-before.json",
+      "result_snapshot": "versions/501-05-after.json",
+      "findings": "公式訓読の支配を確認し、返り点の異なる国史大系本と読みを区別して記録。比較訓も参照した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "edc2d50d866ce10488669d316718cbffbaff739a64548bf9b63199ab041d6175",
+      "result_sha256": "ffe413348bb9bb426aca407a348fddd8f49b6462f7d266bbed7608fcbc78faaf",
+      "target_snapshot": "versions/501-06-before.json",
+      "result_snapshot": "versions/501-06-after.json",
+      "findings": "「京へ来た」を「京に入った」とし、関東を出た後に到った地を明瞭にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ffe413348bb9bb426aca407a348fddd8f49b6462f7d266bbed7608fcbc78faaf",
+      "result_sha256": "ffe413348bb9bb426aca407a348fddd8f49b6462f7d266bbed7608fcbc78faaf",
+      "target_snapshot": "versions/501-07-before.json",
+      "result_snapshot": "versions/501-07-after.json",
+      "findings": "文治元年の和暦・暦日注、列をまたぐ関東と上洛、前後の日条境界を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ffe413348bb9bb426aca407a348fddd8f49b6462f7d266bbed7608fcbc78faaf",
+      "result_sha256": "2363e77e15915f03a2d820c09b896835c6359511ce7409c85a27bb1826d37714",
+      "target_snapshot": "versions/501-08-before.json",
+      "result_snapshot": "versions/501-08-after.json",
+      "findings": "返り点差の注を訳文の語句から始め、初見でも対照できる長さに整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2363e77e15915f03a2d820c09b896835c6359511ce7409c85a27bb1826d37714",
+      "result_sha256": "ec70a48ca941e4206af4d7125fcebc74045e659daa7e313c68090b8b8a105c3b",
+      "target_snapshot": "versions/501-09-before.json",
+      "result_snapshot": "versions/501-09-after.json",
+      "findings": "題と紹介文を一族と京へ向かう初段に揃え、評価を本文の結びに置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ec70a48ca941e4206af4d7125fcebc74045e659daa7e313c68090b8b8a105c3b",
+      "result_sha256": "ec70a48ca941e4206af4d7125fcebc74045e659daa7e313c68090b8b8a105c3b",
+      "target_snapshot": "versions/501-10-before.json",
+      "result_snapshot": "versions/501-10-after.json",
+      "findings": "全文2行46字、段落境界、当日の名前表記、評価の伝聞、返り点差、挿絵位置を再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 4906,
+      "canvas": 216,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "公式翻刻の和暦欄と暦日注がともに文治元年。年号の読みは改元を扱った既刊第450話。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 4906,
+      "canvas": 216,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "底本の日付の干支。国立国会図書館「暦の中のことば　十干十二支」。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "locations": "p-01"
+    },
+    {
+      "term": "土肥",
+      "reading": "どい",
+      "source_id": 4906,
+      "canvas": 216,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/490.html",
+      "reading_basis": "同じ土肥実平の姓に既刊第490話でルビ。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "実平",
+      "reading": "さねひら",
+      "source_id": 4906,
+      "canvas": 216,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/216",
+      "reading_basis": "第216コマ右2列の実平への傍訓サネヒラ。傍訓欄（１２）。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01"
+    },
+    {
+      "term": "関東",
+      "reading": "かんとう",
+      "source_id": 4907,
+      "canvas": 216,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/216",
+      "reading_basis": "4906の關と4907の東。底本の東への傍訓トウ、通常の地名読み。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      216
+    ],
+    "scan_sha256": {
+      "216": "29e6e51e75e2238ba83ed984857b3b2a02ed6afc08de9a3f7f83d801459fd2f1"
+    },
+    "evidence_file": "501-facsimile-review.md",
+    "evidence_sha256": "1e6521a7011aa47b05feda0689492129dd65a14ceadf3f3efc05cb5ea3e8852c",
+    "viewport_sha256": "9f9aa22d56a11013bc4aa2d0e7f0104d1af0b7cc9c20154c7cfbd6bfa8afbfee",
+    "findings": "影印216右130頁2〜3列を実見。2行46字、上下文、第500話末と第502話始、土肥次郎実平と先頭の干支を照合。"
+  },
+  "evidence_hashes": {
+    "official_csv_sha256": "81a7363930a2e3b815a28734a5a592faaca75390d4fc12363f1710dfb5747e79",
+    "boundary_intake_sha256": "d759f0ea801c579ed36221e68fa19e992655d8d1c296b0fb9c603b62d4e79cfa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_november_sha256": "8dc1abd9041cf28faa7af6aecdb907fbb13c01e414cf5b79183a78c1cad1a488",
+    "formal_manuscript_sha256": "ec70a48ca941e4206af4d7125fcebc74045e659daa7e313c68090b8b8a105c3b"
+  },
+  "final_manuscript_sha256": "ec70a48ca941e4206af4d7125fcebc74045e659daa7e313c68090b8b8a105c3b",
+  "development_status": "editorial_ten_passes_complete_pending_independent_illustration_review_and_release_checks"
+}

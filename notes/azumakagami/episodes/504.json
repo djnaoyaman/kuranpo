@@ -1,0 +1,348 @@
+{
+  "number": 504,
+  "title": "国の安らぎを願って",
+  "title_html": "国の安らぎを願って",
+  "summary": "文治元年十一月二十四日、国の平穏を願う頼朝は、伊勢神宮への願書を神主に託し、各地の寺社にも願書を納めた。",
+  "period": "巻5・文治元年十一月二十四日",
+  "date_label": "文治元年（一一八五）十一月二十四日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>元年（一一八五）十一月二十四日",
+  "chapter": 3,
+  "source_start": 4918,
+  "source_end": 4921,
+  "sections": [
+    {
+      "date": "十一月二十四日",
+      "heading": "十一月二十四日",
+      "weather": "癸卯",
+      "source_start": 4918,
+      "source_end": 4921,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            4918,
+            4919
+          ],
+          "source_spans": [
+            {
+              "source_id": 4918,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 4919,
+              "start": 0,
+              "end": 1
+            }
+          ],
+          "html": "十一月二十四日、<ruby>癸卯<rt>みずのとう</rt></ruby>。国じゅうが安らかであるようにと、<ruby>頼朝<rt>よりとも</rt></ruby>がいくつもの神社に<ruby>願書<rt>がんしょ</rt></ruby>を納めた。"
+        },
+        {
+          "id": "p-02",
+          "source_ids": [
+            4919
+          ],
+          "source_spans": [
+            {
+              "source_id": 4919,
+              "start": 1,
+              "end": 23
+            }
+          ],
+          "html": "まず、<ruby>伊勢神宮<rt>いせじんぐう</rt></ruby>に納める分を、<ruby>神主<rt>かんぬし</rt></ruby>の<ruby>生倫<rt>なりとも</rt></ruby>に託した。ほかに、近隣の国々の<ruby>一宮<rt>いちのみや</rt></ruby>にも納めたという。"
+        },
+        {
+          "id": "p-03",
+          "source_ids": [
+            4919,
+            4920,
+            4921
+          ],
+          "source_spans": [
+            {
+              "source_id": 4919,
+              "start": 23,
+              "end": 24
+            },
+            {
+              "source_id": 4920,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 4921,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "html": "<ruby>相模<rt>さがみ</rt></ruby>では、十五か所の寺と十一か所の神社、そのすべてに願書を納めたという。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "本文の<ruby>二品<rt>にほん</rt></ruby>は従二位の頼朝を、太神宮は<ruby>伊勢神宮<rt>いせじんぐう</rt></ruby>を指す。",
+    "願書を納めたとした箇所は底本に「奉」とある。翻刻の校異には「奏」も挙がる。 <a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">国文学研究資料館の翻刻</a>"
+  ],
+  "image": {
+    "file": "504-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "太神宮へ届ける願書（想像図）",
+    "alt": "常緑の木々が並ぶ小道の先に、光の方へ進む人影が小さく見える。",
+    "focus_y": 0.56
+  },
+  "translated": "2026-12-09",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9ec71d51574dc304e607a8fb1b8b97c39e8130d24978179ca51fb4067ad96c92",
+      "result_sha256": "85c585bd1d1818ae7e052436eede45c9e484a07aa335e7ba249cf350ee0084fa",
+      "target_snapshot": "versions/504-01-before.json",
+      "result_snapshot": "versions/504-01-after.json",
+      "findings": "日付、干支、国土泰平、神主の名、諸社への願書、相模国内の寺社それぞれの数を底本から復元した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "85c585bd1d1818ae7e052436eede45c9e484a07aa335e7ba249cf350ee0084fa",
+      "result_sha256": "0309bad1d9d224ddd4a5f39046f0606e6f0261c1fb2f2c55547a73082705c217",
+      "target_snapshot": "versions/504-02-before.json",
+      "result_snapshot": "versions/504-02-after.json",
+      "findings": "願いを先に置いて冒頭一文の読み口を整え、願書を納める動作を日常語にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0309bad1d9d224ddd4a5f39046f0606e6f0261c1fb2f2c55547a73082705c217",
+      "result_sha256": "869cb7d19dbe9b3c8d47ed6ef40384a4611e41375090ab0c0e153d1211df595a",
+      "target_snapshot": "versions/504-03-before.json",
+      "result_snapshot": "versions/504-03-after.json",
+      "findings": "生倫・神主の傍訓、日付の干支の典拠、神宮・一宮、二品の名乗りを照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "869cb7d19dbe9b3c8d47ed6ef40384a4611e41375090ab0c0e153d1211df595a",
+      "result_sha256": "29b78517a45bb2983e230b53fe88ecd67cada981108b2cc26ab5ee48ef447b85",
+      "target_snapshot": "versions/504-04-before.json",
+      "result_snapshot": "versions/504-04-after.json",
+      "findings": "どの願書をだれに託したかを先に言い、一宮には別の文を割り当てた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "29b78517a45bb2983e230b53fe88ecd67cada981108b2cc26ab5ee48ef447b85",
+      "result_sha256": "1e1e899c878e8509b16a444d7978bdeaf8b3bbed0aa0f54568ceca5cc2e7a264",
+      "target_snapshot": "versions/504-05-before.json",
+      "result_snapshot": "versions/504-05-after.json",
+      "findings": "願書の「奉」と「奏」の校異を公式翻刻と比較訓で確認し、底本の字と訳を明示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1e1e899c878e8509b16a444d7978bdeaf8b3bbed0aa0f54568ceca5cc2e7a264",
+      "result_sha256": "65a817d3696821d0888d7b95e1c823965e35a6493d409a7a0c3ad54b9ad8c267",
+      "target_snapshot": "versions/504-06-before.json",
+      "result_snapshot": "versions/504-06-after.json",
+      "findings": "相模の寺と神社にそれぞれ数を置き、「悉く」の範囲を声に出して読める形に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "65a817d3696821d0888d7b95e1c823965e35a6493d409a7a0c3ad54b9ad8c267",
+      "result_sha256": "65a817d3696821d0888d7b95e1c823965e35a6493d409a7a0c3ad54b9ad8c267",
+      "target_snapshot": "versions/504-07-before.json",
+      "result_snapshot": "versions/504-07-after.json",
+      "findings": "底本の干支・和暦・暦日に加え、「云云」二か所と前後の日条を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "65a817d3696821d0888d7b95e1c823965e35a6493d409a7a0c3ad54b9ad8c267",
+      "result_sha256": "d8b91251b7252fc1fcbbe789709cf802bcc4ff3fa619ecc084ad380011d32307",
+      "target_snapshot": "versions/504-08-before.json",
+      "result_snapshot": "versions/504-08-after.json",
+      "findings": "二段目の「願書」の重なりを取り、太神宮と他の一宮を「ほかに」で分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d8b91251b7252fc1fcbbe789709cf802bcc4ff3fa619ecc084ad380011d32307",
+      "result_sha256": "ce81da874446d4dfa6fa65de8a28865e95a175122da5bedf411274d8863f6d0b",
+      "target_snapshot": "versions/504-09-before.json",
+      "result_snapshot": "versions/504-09-after.json",
+      "findings": "国の平穏を祈った日に題を揃えた。紹介文には願書の行き先を端的に残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ce81da874446d4dfa6fa65de8a28865e95a175122da5bedf411274d8863f6d0b",
+      "result_sha256": "ce81da874446d4dfa6fa65de8a28865e95a175122da5bedf411274d8863f6d0b",
+      "target_snapshot": "versions/504-10-before.json",
+      "result_snapshot": "versions/504-10-after.json",
+      "findings": "4列77字と原文区分、寺社の数、伝聞、読み、訳注、挿絵の直前段を最終確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 4918,
+      "canvas": 216,
+      "source": "https://kotobank.jp/word/%E6%96%87%E6%B2%BB-623223",
+      "reading_basis": "暦日注・和暦欄および辞典の元号見出し。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "07796e179d8bc9a3d3cfc2cf23ebdd0a0d83796ed690f09addd175bc22011451",
+      "locations": "date_label"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 4918,
+      "canvas": 216,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "影印の日付に続く干支。国立国会図書館「暦の中のことば　十干十二支」。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "locations": "p-01"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 4918,
+      "canvas": 216,
+      "source": "https://kotobank.jp/word/%E6%BA%90%E9%A0%BC%E6%9C%9D-139240",
+      "reading_basis": "二品は従二位の頼朝。既刊第415話の叙位。源頼朝の辞典項。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "b240e75d885a3daddc25e7d703f3703ca94d1a807d15513413f6ded5c6e857e7",
+      "locations": "p-01"
+    },
+    {
+      "term": "願書",
+      "reading": "がんしょ",
+      "source_id": 4918,
+      "canvas": 216,
+      "source": "https://kotobank.jp/word/%E9%A1%98%E6%9B%B8-470129",
+      "reading_basis": "祈願を書き記す文書。既刊第455話と辞典見出し。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "337711e377a7deb5fd78d0c033b299535446a5572e6a3c45242f2d36568fe0de",
+      "locations": "p-01"
+    },
+    {
+      "term": "伊勢神宮",
+      "reading": "いせじんぐう",
+      "source_id": 4919,
+      "canvas": 216,
+      "source": "https://kotobank.jp/word/%E4%BC%8A%E5%8B%A2%E7%A5%9E%E5%AE%AE-30959",
+      "reading_basis": "当条の太神宮に用いた現行の通称。既刊第474話にも太神宮が現れ、同じ名称で訳す。伊勢神宮の辞典項。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "9d5b6e15a538e854e5c6ac24fd5348896f7ca6507365e0a4b7cb2a05263ebd91",
+      "locations": "p-02、訳注1"
+    },
+    {
+      "term": "神主",
+      "reading": "かんぬし",
+      "source_id": 4919,
+      "canvas": 216,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/216",
+      "reading_basis": "左3列の神への底本傍訓カンヌシ、公式傍訓欄（１２）。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "生倫",
+      "reading": "なりとも",
+      "source_id": 4919,
+      "canvas": 216,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/216",
+      "reading_basis": "左3列の生への底本傍訓ナリトモ、公式傍訓欄（１０）。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "一宮",
+      "reading": "いちのみや",
+      "source_id": 4919,
+      "canvas": 216,
+      "source": "https://kotobank.jp/word/%E9%B9%BF%E5%B3%B6%E7%A5%9E%E5%AE%AE-44339",
+      "reading_basis": "公式訓読は一ノ宮。日本大百科全書「鹿島神宮」に常陸国一宮（いちのみや）の読み。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "6ce968608d9f92a9f6d0c8eaecc5e35bc7b2ab9abd9b2cd9d4d8e598d392231b",
+      "locations": "p-02"
+    },
+    {
+      "term": "相模",
+      "reading": "さがみ",
+      "source_id": 4920,
+      "canvas": 216,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/490.html",
+      "reading_basis": "底本相摸、公式訓読相模。既刊第490話と同じ旧国名。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 4918,
+      "canvas": 216,
+      "source": "https://kotobank.jp/word/%E4%BA%8C%E5%93%81-592645",
+      "reading_basis": "従二位の当時の称。既刊第455話の傍訓と辞典の見出し。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_sha256": "a14f9c0a3f7b916808cd7c3fa78c3491ec0d8395ec2aab7803b1d6ac0634b992",
+      "locations": "訳注1"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      216
+    ],
+    "scan_sha256": {
+      "216": "29e6e51e75e2238ba83ed984857b3b2a02ed6afc08de9a3f7f83d801459fd2f1"
+    },
+    "evidence_file": "504-facsimile-review.md",
+    "evidence_sha256": "7f2e94c28e4589e36279ac6cd1bb8fe8c6cb7ce0d6cbf6c5e4e36e202fae96a8",
+    "viewport_sha256": "b01714551992882bda33a7f3702b05dfaa109ebe9abefdcc9d3d4598ea8b42e1",
+    "findings": "影印216左131頁2〜5列を実見。4行77字、前後日条、傍訓、願書、太神宮、一宮と相模、奉・奏の校異と員数を照合。"
+  },
+  "evidence_hashes": {
+    "official_csv_sha256": "81a7363930a2e3b815a28734a5a592faaca75390d4fc12363f1710dfb5747e79",
+    "boundary_intake_sha256": "baefffe1e8269216d0acdd848bfe5863e47d8693d70ae909f0c9d2fbc973edda",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_november_sha256": "8dc1abd9041cf28faa7af6aecdb907fbb13c01e414cf5b79183a78c1cad1a488",
+    "formal_manuscript_sha256": "ce81da874446d4dfa6fa65de8a28865e95a175122da5bedf411274d8863f6d0b"
+  },
+  "final_manuscript_sha256": "ce81da874446d4dfa6fa65de8a28865e95a175122da5bedf411274d8863f6d0b",
+  "development_status": "editorial_ten_passes_complete_pending_independent_illustration_review_and_release_checks"
+}

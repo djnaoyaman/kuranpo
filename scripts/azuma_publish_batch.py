@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
+from dataclasses import dataclass
 from datetime import date
 import hashlib
 from html import escape
@@ -42,7 +43,7 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
@@ -54,6 +55,8 @@ def volume_info(e):
         year = "1182"
     elif era == "元暦二年":
         year = "1185"
+    elif era.startswith("文治"):
+        year = str(1185 + "元二三四五六".index(era[2]))
     else:
         year = "1184"
     return volume, era, year
@@ -70,6 +73,47 @@ def scan_number(row):
     return scan
 
 
+@dataclass(frozen=True)
+class VolumeFront:
+    volume: int
+    era: str
+    source_ids: tuple[int, int]
+    scans: tuple[int, int]
+    first_body_scan: int | None = None
+
+    @property
+    def label(self):
+        return f"巻{japanese_number(self.volume)}"
+
+    @property
+    def image_file(self):
+        return f"vol-{self.volume:02d}.webp"
+
+
+# 書誌200005040、公式翻刻ID4484–4487。巻四末題は198コマ右、
+# 巻五扉二行と日条冒頭は198コマ左。
+# 照合台帳SHA-256 35a6f6c2c6dc2cac747a677ba6da7fe30f7900b055f2a72e727e746d464c4fd6
+VOLUME_TRANSITION_SCANS: tuple[int, int, int, int] | None = (198, 198, 198, 198)
+VOLUME_FOUR_END = 4484
+VOLUME_FIVE_START = 4487
+
+
+def volume_front_spec(episode):
+    source_start = episode["source_start"]
+    if source_start == 3363:
+        return VolumeFront(4, "元暦二年", (3361, 3362), (151, 151))
+    is_volume_five = episode["period"].startswith("巻5・")
+    if not is_volume_five:
+        need(source_start != VOLUME_FIVE_START, "ID4487は巻五の日条開始")
+        return None
+    need(VOLUME_TRANSITION_SCANS is not None, "巻五の扉と日条開始の底本コマが未照合")
+    need(source_start >= VOLUME_FIVE_START, "巻五の巻扉は日条に含めない")
+    if source_start == VOLUME_FIVE_START:
+        _end, front_a, front_b, body = VOLUME_TRANSITION_SCANS
+        return VolumeFront(5, "文治元年", (4485, 4486), (front_a, front_b), body)
+    return None
+
+
 def episode_title(e):
     return "第" + japanese_number(e["number"]) + "話　" + e["title"]
 
@@ -79,8 +123,9 @@ def manuscript_hash(e):
     for key in ("title_html", "date_label_html"):
         if key in e:
             body[key] = e[key]
-    if "volume_front" in e:
-        body["volume_front"] = e["volume_front"]
+    for key in ("volume_front", "volume_end"):
+        if key in e:
+            body[key] = e[key]
     return hashlib.sha256(json.dumps(body, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 
 
@@ -113,19 +158,41 @@ def validate(episodes, rows, first, last):
         need((BOOK / e["image"]["file"]).is_file(), tag + " 専用挿絵が未入稿")
         with Image.open(BOOK / e["image"]["file"]) as im:
             need(im.format == "WEBP" and min(im.size) >= 600, tag + " 挿絵の形式・解像度")
-        if e["source_start"] == 3363:
+        spec = volume_front_spec(e)
+        if spec is not None:
             front = e.get("volume_front", {})
-            need(front.get("source_ids") == [3361, 3362], "巻四巻頭の収録が必要")
+            need(front.get("source_ids") == list(spec.source_ids), f"{spec.label}巻頭の収録が必要")
             need(all(front.get(key, "").strip() for key in ("translation", "caption", "alt", "review_evidence")),
-                 "巻四扉の訳文・挿絵・審査根拠が必要")
-            cover = BOOK / "vol-04.webp"
-            need(cover.is_file() and hashlib.sha256(cover.read_bytes()).hexdigest() == front.get("approved_sha256"),
-                 "巻四扉の承認済み挿絵が必要")
+                 f"{spec.label}扉の訳文・挿絵・審査根拠が必要")
+            need("p-00" not in names, f"{spec.label}扉の段落IDが本文と重複")
+            cover = BOOK / spec.image_file
+            need(e["image"]["file"] != spec.image_file and cover.is_file()
+                 and hashlib.sha256(cover.read_bytes()).hexdigest() == front.get("approved_sha256"),
+                 f"{spec.label}扉の承認済み専用挿絵が必要")
             with Image.open(cover) as cover_image:
-                need(cover_image.format == "WEBP" and min(cover_image.size) >= 600, "巻四扉の挿絵の形式・解像度")
-            need([scan_number(rows[i]) for i in front["source_ids"]] == [151, 151],
-                 "巻四巻頭の底本コマが不一致")
-            separate_rows.update(front["source_ids"])
+                need(cover_image.format == "WEBP" and min(cover_image.size) >= 600,
+                     f"{spec.label}扉の挿絵の形式・解像度")
+            need(all(ident in rows for ident in spec.source_ids)
+                 and tuple(scan_number(rows[i]) for i in spec.source_ids) == spec.scans,
+                 f"{spec.label}巻頭の底本コマが不一致")
+            if spec.first_body_scan is not None:
+                need(scan_number(rows[e["source_start"]]) == spec.first_body_scan,
+                     f"{spec.label}日条開始の底本コマが不一致")
+            separate_rows.update(spec.source_ids)
+        else:
+            need("volume_front" not in e, "巻扉を同じ巻の初話に登録してください")
+        if e["source_end"] == VOLUME_FOUR_END - 1:
+            end = e.get("volume_end", {})
+            need(VOLUME_TRANSITION_SCANS is not None, "巻四末題の底本コマが未照合")
+            need(e["period"].startswith("巻4・") and end.get("source_id") == VOLUME_FOUR_END
+                 and all(end.get(key, "").strip() for key in ("translation", "review_evidence")),
+                 "巻四末題の訳・審査根拠と翻刻ID4484が必要")
+            need(VOLUME_FOUR_END in rows
+                 and scan_number(rows[VOLUME_FOUR_END]) == VOLUME_TRANSITION_SCANS[0],
+                 "巻四末題の底本コマが不一致")
+            separate_rows.add(VOLUME_FOUR_END)
+        else:
+            need("volume_end" not in e, "巻四末題を巻の最終話に登録してください")
         review = e["review"]
         for kind in ("校正", "推敲"):
             need(sorted(r["pass"] for r in review if r["kind"] == kind) == [1, 2, 3, 4, 5], tag + " 十回の編集記録")
@@ -186,13 +253,15 @@ def render_article(e, rows, all_titles):
         out.append('<section id="entry-2292" data-entry-date="巻三・寿永三年巻頭" aria-labelledby="heading-entry-2292"><h2 id="heading-entry-2292">巻三のはじまり</h2>')
         out.append('<div id="p-00" class="passage" data-passage><p class="words">新刊『吾妻鏡』巻第三。寿永三年。四月十六日から元暦元年と改元される。</p></div>')
         out.append('<figure class="volume-print"><img src="vol-03.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="木版画調の創作挿絵。雪の鎌倉から京へ続く夜明けの道。"><figcaption>時代の夜明けへ　<span>巻三扉・創作挿絵</span></figcaption></figure></section>')
-    front = e.get("volume_front") if e["source_start"] == 3363 else None
-    if front:
-        with Image.open(BOOK / "vol-04.webp") as cover:
+    spec = volume_front_spec(e)
+    if spec is not None:
+        front = e["volume_front"]
+        front_entry = spec.source_ids[0]
+        with Image.open(BOOK / spec.image_file) as cover:
             front_width, front_height = cover.size
-        out.append('<section id="entry-3361" data-entry-date="巻四・元暦二年巻頭" aria-labelledby="heading-entry-3361"><h2 id="heading-entry-3361">巻四のはじまり</h2>')
+        out.append(f'<section id="entry-{front_entry}" data-entry-date="{spec.label}・{spec.era}巻頭" aria-labelledby="heading-entry-{front_entry}"><h2 id="heading-entry-{front_entry}">{spec.label}のはじまり</h2>')
         out.append(f'<div id="p-00" class="passage" data-passage><p class="words">{front["translation"]}</p></div>')
-        out.append(f'<figure class="volume-print"><img src="vol-04.webp" width="{front_width}" height="{front_height}" loading="lazy" decoding="async" alt="{escape(front["alt"])}"><figcaption>{escape(front["caption"])}　<span>巻四扉・創作挿絵</span></figcaption></figure></section>')
+        out.append(f'<figure class="volume-print"><img src="{spec.image_file}" width="{front_width}" height="{front_height}" loading="lazy" decoding="async" alt="{escape(front["alt"])}"><figcaption>{escape(front["caption"])}　<span>{spec.label}扉・創作挿絵</span></figcaption></figure></section>')
     for i, section in enumerate(e["sections"], 1):
         sid = f'entry-{section["source_start"]}'
         weather = f' <small class="meta">{escape(section.get("weather", ""))}</small>' if section.get("weather") else ""
@@ -212,9 +281,16 @@ def render_article(e, rows, all_titles):
     if n == 221:
         front_original = '\n'.join(rows[i]["source"].replace('△', '　') for i in (2292, 2293))
         out.append(f'<details class="note"><summary>巻三扉の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』巻三、<a href="{NIJL}103">103コマ</a>。翻刻ID 2292–2293。</p><div class="original">{escape(front_original)}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
-    if front:
-        original = '\n'.join(rows[i]["source"].replace('△', '　') for i in front["source_ids"])
-        out.append(f'<details class="note"><summary>巻四扉の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』巻四、<a href="{NIJL}151">151コマ</a>。翻刻ID 3361–3362。</p><div class="original">{escape(original)}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
+    if spec is not None:
+        original = '\n'.join(rows[i]["source"].replace('△', '　') for i in spec.source_ids)
+        refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in dict.fromkeys(spec.scans))
+        first_id, last_id = spec.source_ids
+        out.append(f'<details class="note"><summary>{spec.label}扉の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』{spec.label}、{refs}。翻刻ID {first_id}–{last_id}。</p><div class="original">{escape(original)}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
+    if "volume_end" in e:
+        line = rows[VOLUME_FOUR_END]
+        canvas = scan_number(line)
+        source = escape(line["source"].replace('△', '　'))
+        out.append(f'<details class="note"><summary>巻四の末題</summary><div class="note-body"><p>{e["volume_end"]["translation"]}</p><p>寛永三年刊『東鑑』巻四、<a href="{NIJL}{canvas}">{canvas}コマ</a>。翻刻ID {VOLUME_FOUR_END}。</p><div class="original">{source}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
     scans = sorted({scan_number(rows[ident]) for s in e["sections"] for ident in range(s["source_start"], s["source_end"] + 1)})
     refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in scans)
     out.append('<details class="note"><summary>原文と底本を見る</summary><div class="note-body">')
@@ -255,6 +331,24 @@ def render_volume_two_front(rows):
 </article>'''
 
 
+def append_next_link(previous, number, title, *, preview_menu=""):
+    expected_hrefs = [f"{number-2:03d}.html", "./"] if number > 2 else ["./"]
+    link = f'<a href="{number:03d}.html">{escape(title)} →</a>'
+
+    def append(match):
+        start, contents, close = match.groups()
+        if not contents.strip() and preview_menu:
+            return start + preview_menu + link + close
+        need(re.findall(r'<a\b[^>]*\s+href="([^"]+)"', contents) == expected_hrefs,
+             "直前話の前後リンク構成が不正")
+        return start + contents + link + close
+
+    page, count = re.subn(r'(<nav class="nav" aria-label="前後の話">)(.*?)(</nav>)',
+                          append, previous, flags=re.S)
+    need(count == 1, "直前話の前後リンク範囲が不正")
+    return page
+
+
 def main():
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--first', type=int, default=5)
@@ -281,6 +375,13 @@ def main():
         need(not any(e.get('dry_run_only') for e in episodes), '隔離試験専用の入稿稿は公開用には使えません')
     characters = validate(episodes, rows, args.first, args.last)
     template = (BOOK / f'{args.first-1:03d}.html').read_text()
+    prior_volume = re.search(r'<article\b[^>]*\bdata-date="巻([0-9]+)・', template)
+    previous_volume = prior_volume[1] if prior_volume else None
+    for episode in episodes:
+        volume, _era, _year = volume_info(episode)
+        if volume == 5 and previous_volume != "5":
+            need(episode["source_start"] == VOLUME_FIVE_START, "巻五の開始は扉直後のID4487から")
+        previous_volume = str(volume)
     catalog = json.loads((NOTES / 'discovery.json').read_text())
     anchors = json.loads((NOTES / 'reading-anchors.json').read_text())
     pending = {}
@@ -306,22 +407,22 @@ def main():
         if 'focus_y' in e['image']:
             catalog[name]['focus_y'] = e['image']['focus_y']
         anchors[name] = [p['id'] for s in e['sections'] for p in s['paragraphs']]
-        if e["number"] in (78, 221) or e["source_start"] == 3363:
+        if e["number"] in (78, 221) or volume_front_spec(e) is not None:
             anchors[name].insert(0, "p-00")
     if args.next_at:
         # Full timestamp validation is repeated by azuma_discovery.py.
         catalog[f'{args.last:03d}.html']['next_preview'] = args.next_preview
         catalog[f'{args.last:03d}.html']['next_at'] = args.next_at
     previous_name = f'{args.first-1:03d}.html'
-    previous = (BOOK / previous_name).read_text()
-    prior_n = args.first - 1
-    navigation = '<nav class="nav" aria-label="前後の話">'
-    if prior_n - 1 in titles:
-        navigation += f'<a href="{prior_n-1:03d}.html">← {escape(titles[prior_n-1])}</a>'
-    prior_volume, _prior_era, _prior_year = volume_info(episodes[0])
-    navigation += f'<a href="./">巻{japanese_number(prior_volume)}の目次へ</a><a href="{args.first:03d}.html">{escape(titles[args.first])} →</a></nav>'
-    previous = re.sub(r'<nav class="nav" aria-label="前後の話">.*?</nav>', lambda _: navigation, previous, flags=re.S)
-    pending[BOOK / previous_name] = previous
+    preview_menu = ""
+    if args.preview:
+        prior_number = args.first - 2
+        if prior_number in titles:
+            preview_menu = f'<a href="{prior_number:03d}.html">← {escape(titles[prior_number])}</a>'
+        prior_volume, _era, _year = volume_info(episodes[0])
+        preview_menu += f'<a href="./">巻{japanese_number(prior_volume)}の目次へ</a>'
+    pending[BOOK / previous_name] = append_next_link(template, args.first, titles[args.first],
+                                                     preview_menu=preview_menu)
     catalog[previous_name]['modified'] = args.date
     catalog[previous_name].pop('next_at', None)
     catalog[previous_name].pop('next_preview', None)
@@ -340,10 +441,11 @@ def main():
             additions += ('<li class="volume-break"><div>'
                           '<img src="vol-03.webp" width="1536" height="1024" loading="lazy" decoding="async" alt="木版画調の創作挿絵。雪の鎌倉から京へ続く夜明けの道。">'
                           '<span class="toc-date">巻三扉　寿永三年</span><strong>時代の夜明けへ</strong></div></li>')
-        if e["source_start"] == 3363:
+        spec = volume_front_spec(e)
+        if spec is not None:
             front = e["volume_front"]
-            additions += (f'<li class="volume-break"><div><img src="vol-04.webp" loading="lazy" decoding="async" alt="{escape(front["alt"])}">'
-                          f'<span class="toc-date">巻四扉　元暦二年</span><strong>{escape(front["caption"])}</strong></div></li>')
+            additions += (f'<li class="volume-break"><div><img src="{spec.image_file}" loading="lazy" decoding="async" alt="{escape(front["alt"])}">'
+                          f'<span class="toc-date">{spec.label}扉　{spec.era}</span><strong>{escape(front["caption"])}</strong></div></li>')
         volume, _era, _year = volume_info(e)
         label = e["period"].replace(f"巻{volume}・", "")
         additions += f'<li><a href="{e["number"]:03d}.html"><span class="toc-date">第{japanese_number(e["number"])}話　{escape(label)}</span><strong>{escape(e["title"])}</strong></a></li>'

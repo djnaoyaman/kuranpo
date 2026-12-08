@@ -1,0 +1,344 @@
+{
+  "number": 489,
+  "title": "三崎荘は常胤へ",
+  "sections": [
+    {
+      "date": "十月二十八日",
+      "heading": "十月二十八日",
+      "weather": "丁丑",
+      "source_start": 4783,
+      "source_end": 4785,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>片岡<rt>かたおか</rt></ruby>八郎<ruby>常春<rt>つねはる</rt></ruby>は、妻の父である<ruby>佐竹<rt>さたけ</rt></ruby>太郎と心を合わせ、<ruby>謀反<rt>むほん</rt></ruby>を企てたとされた。このため、所領だった<ruby>下総の国<rt>しもうさのくに</rt></ruby>の<ruby>三崎荘<rt>みさきのしょう</rt></ruby>は取り上げられた。",
+          "source_ids": [
+            4783,
+            4784
+          ],
+          "source_spans": [
+            {
+              "source_id": 4783,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "source_id": 4784,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、三崎荘は<ruby>千葉介<rt>ちばのすけ</rt></ruby>の<ruby>常胤<rt>つねたね</rt></ruby>に与えられた。これまでの奉公などが認められたためである。",
+          "source_ids": [
+            4785
+          ],
+          "source_spans": [
+            {
+              "source_id": 4785,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>丁丑<rt>ひのとうし</rt></ruby>は日の干支です。",
+    "底本の割注「常春舅」は、常春に対する佐竹太郎の関係を記しています。佐竹太郎の実名は補っていません。",
+    "底本の表記は「下総國三崎庄」。今の地名や荘園の境界は特定しません。"
+  ],
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>元年（一一八五）十月二十八日",
+  "title_html": "<ruby>三崎荘<rt>みさきのしょう</rt></ruby>は常胤へ",
+  "chapter": 3,
+  "period": "巻5・文治元年十月二十八日",
+  "date_label": "文治元年（一一八五）十月二十八日",
+  "summary": "片岡常春たちが謀反を企てたとして取り上げられた下総の三崎荘が、千葉常胤に与えられた。",
+  "source_start": 4783,
+  "source_end": 4785,
+  "translated": "2026-12-09",
+  "image": {
+    "file": "489-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "下総の三崎荘（想像図）",
+    "alt": "稲の刈株が残る平らな田に細い畦が続き、その先に木立が見える。",
+    "focus_y": 0.82
+  },
+  "scan_verification": {
+    "scans": [
+      210,
+      211
+    ],
+    "scan_sha256": {
+      "210": "e716f0dcb37b132b37135e75cb885494182e2b18b3808765129579db1fd2bc87",
+      "211": "4df7e7d268ed053bec1b446a5a40e2ffac98fe8fe579c912d4352d19db03d5f8"
+    },
+    "evidence_file": "489-facsimile-review.md",
+    "evidence_sha256": "9eff92d771105ce19231afa17606426ef16dcd17db27fa83907d72380690bb21",
+    "version": "寛永三年刊『東鑑』 国文学研究資料館所蔵 巻五",
+    "findings": "210左119頁第11〜12列、211右120頁第1列の全3行65字と前後各1列を実見照合。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "da7197075808b8bcddb2f3e2e52d36a12d716ebe5b43d39682b8ddb24827d52f",
+      "target_snapshot": "versions/489-da7197075808b8bcddb2f3e2e52d36a12d716ebe5b43d39682b8ddb24827d52f.json",
+      "result_sha256": "da7197075808b8bcddb2f3e2e52d36a12d716ebe5b43d39682b8ddb24827d52f",
+      "result_snapshot": "versions/489-da7197075808b8bcddb2f3e2e52d36a12d716ebe5b43d39682b8ddb24827d52f.json",
+      "findings": "影印210左119頁11〜12列と211右120頁1列に該当する3行65字を確認し、前後の日条から切り分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "da7197075808b8bcddb2f3e2e52d36a12d716ebe5b43d39682b8ddb24827d52f",
+      "target_snapshot": "versions/489-da7197075808b8bcddb2f3e2e52d36a12d716ebe5b43d39682b8ddb24827d52f.json",
+      "result_sha256": "68ee1bcdb4fd6a698fd72cc5892c93f647d4518a9fc1319b179efee5b1e4f891",
+      "result_snapshot": "versions/489-68ee1bcdb4fd6a698fd72cc5892c93f647d4518a9fc1319b179efee5b1e4f891.json",
+      "findings": "常春と佐竹太郎の関係、企てと所領の処分、常胤への給付を別々の文にして追えるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "68ee1bcdb4fd6a698fd72cc5892c93f647d4518a9fc1319b179efee5b1e4f891",
+      "target_snapshot": "versions/489-68ee1bcdb4fd6a698fd72cc5892c93f647d4518a9fc1319b179efee5b1e4f891.json",
+      "result_sha256": "15a1e552fadf2ec2c62ec8a0d890594dbe297ce5c860df69596465b89cf219df",
+      "result_snapshot": "versions/489-15a1e552fadf2ec2c62ec8a0d890594dbe297ce5c860df69596465b89cf219df.json",
+      "findings": "片岡・常春・三崎・常胤の底本傍訓と、佐竹・下総・千葉介の読み、丁丑の六十干支表を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "15a1e552fadf2ec2c62ec8a0d890594dbe297ce5c860df69596465b89cf219df",
+      "target_snapshot": "versions/489-15a1e552fadf2ec2c62ec8a0d890594dbe297ce5c860df69596465b89cf219df.json",
+      "result_sha256": "0a0c794697f13933028c4ebbcfb90b2b9a2aac090dc6a958c3f497a463b503df",
+      "result_snapshot": "versions/489-0a0c794697f13933028c4ebbcfb90b2b9a2aac090dc6a958c3f497a463b503df.json",
+      "findings": "題を三崎荘と与えられた先に絞った。割注の「舅」は妻の父として本文の一文の中で示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0a0c794697f13933028c4ebbcfb90b2b9a2aac090dc6a958c3f497a463b503df",
+      "target_snapshot": "versions/489-0a0c794697f13933028c4ebbcfb90b2b9a2aac090dc6a958c3f497a463b503df.json",
+      "result_sha256": "8fa7d1e1e6ce70a5a02bbb1a22add1f66bc780cf4956e53d607202b428514cdc",
+      "result_snapshot": "versions/489-8fa7d1e1e6ce70a5a02bbb1a22add1f66bc780cf4956e53d607202b428514cdc.json",
+      "findings": "4783末の常春と4784頭の舅をつなぎ、割注の係り先を確認した。本文で根拠のない佐竹太郎の実名を補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8fa7d1e1e6ce70a5a02bbb1a22add1f66bc780cf4956e53d607202b428514cdc",
+      "target_snapshot": "versions/489-8fa7d1e1e6ce70a5a02bbb1a22add1f66bc780cf4956e53d607202b428514cdc.json",
+      "result_sha256": "e68021b614ef5fffda059dabf99ff2da59d2a5a711211c76815e391b3e386032",
+      "result_snapshot": "versions/489-e68021b614ef5fffda059dabf99ff2da59d2a5a711211c76815e391b3e386032.json",
+      "findings": "給付の根拠を、原文の「勤節等」に合わせて奉公などが認められたこととした。具体的な功績は加えなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e68021b614ef5fffda059dabf99ff2da59d2a5a711211c76815e391b3e386032",
+      "target_snapshot": "versions/489-e68021b614ef5fffda059dabf99ff2da59d2a5a711211c76815e391b3e386032.json",
+      "result_sha256": "531f8c2d48268fa405bbede034e250c588d6e0f96194e5ea8814bd2e0866d851",
+      "result_snapshot": "versions/489-531f8c2d48268fa405bbede034e250c588d6e0f96194e5ea8814bd2e0866d851.json",
+      "findings": "下総國三崎庄の字面と境界を再照合。彼領所の所有者名や、地図上の位置を新たに本文に加えていないことを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "531f8c2d48268fa405bbede034e250c588d6e0f96194e5ea8814bd2e0866d851",
+      "target_snapshot": "versions/489-531f8c2d48268fa405bbede034e250c588d6e0f96194e5ea8814bd2e0866d851.json",
+      "result_sha256": "ce7f9b5dac3ccb958bf6578ca0111ec44cf12111531043f198aea87adc07552c",
+      "result_snapshot": "versions/489-ce7f9b5dac3ccb958bf6578ca0111ec44cf12111531043f198aea87adc07552c.json",
+      "findings": "この日の記録が二段に分かれるため、給付をこの日と分かるように読み直し、日にちを明示する案を試した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ce7f9b5dac3ccb958bf6578ca0111ec44cf12111531043f198aea87adc07552c",
+      "target_snapshot": "versions/489-ce7f9b5dac3ccb958bf6578ca0111ec44cf12111531043f198aea87adc07552c.json",
+      "result_sha256": "4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680",
+      "result_snapshot": "versions/489-4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680.json",
+      "findings": "第1〜10話を手本に読み返し、日付の繰り返しを避けて「この日」とし、給付の理由で記録を閉じた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680",
+      "target_snapshot": "versions/489-4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680.json",
+      "result_sha256": "4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680",
+      "result_snapshot": "versions/489-4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680.json",
+      "findings": "第五推敲稿を三列65字に照らし、常春側の企て、取り上げ、常胤への給付、奉公などへの評価、二段落と10組のルビを確認。"
+    }
+  ],
+  "final_manuscript_sha256": "4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680",
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "locations": "date_label_html",
+      "source_id": 4783,
+      "related_source_ids": [],
+      "canvas": 210,
+      "source": "https://kotobank.jp/word/%E6%96%87%E6%B2%BB-623223",
+      "reading_basis": "公式暦日注と大辞泉の元号。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "07796e179d8bc9a3d3cfc2cf23ebdd0a0d83796ed690f09addd175bc22011451"
+    },
+    {
+      "term": "丁丑",
+      "reading": "ひのとうし",
+      "locations": "notes[0]",
+      "source_id": 4783,
+      "related_source_ids": [],
+      "canvas": 210,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "底本の丁丑と国立国会図書館六十干支表の和訓。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "片岡",
+      "reading": "かたおか",
+      "locations": "p-01",
+      "source_id": 4783,
+      "related_source_ids": [],
+      "canvas": 210,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/210",
+      "reading_basis": "影印のカタヲカを現代仮名遣いにした。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "常春",
+      "reading": "つねはる",
+      "locations": "p-01",
+      "source_id": 4783,
+      "related_source_ids": [],
+      "canvas": 210,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/210",
+      "reading_basis": "当該列のツネハル。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "佐竹",
+      "reading": "さたけ",
+      "locations": "p-01",
+      "source_id": 4783,
+      "related_source_ids": [
+        1107
+      ],
+      "canvas": 210,
+      "source": "https://kotobank.jp/word/%E4%BD%90%E7%AB%B9%E6%B0%8F",
+      "reading_basis": "当該列はサが見える。公式本文の別日条1107にサタケ。姓の読みだけを国史大辞典等で裏付けた。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_snapshot": "references/佐竹氏.html",
+      "source_sha256": "617d2bdbec1c7c45c1d03f4a8b75252011444adf048caf36fefdf5a0cfc873b2"
+    },
+    {
+      "term": "謀反",
+      "reading": "むほん",
+      "locations": "p-01",
+      "source_id": 4784,
+      "related_source_ids": [],
+      "canvas": 210,
+      "source": "https://kotobank.jp/word/%E8%AC%80%E5%8F%8D",
+      "reading_basis": "字面は謀叛。傍訓ムホン、現代の見出し表記は謀反。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_snapshot": "references/謀反.html",
+      "source_sha256": "97f63ecd96e66a31f16570ea637d083718dddfd4fd61aa9dfb315b3d7846a7d1"
+    },
+    {
+      "term": "下総の国",
+      "reading": "しもうさのくに",
+      "locations": "p-01",
+      "source_id": 4784,
+      "related_source_ids": [],
+      "canvas": 210,
+      "source": "https://kotobank.jp/word/%E4%B8%8B%E7%B7%8F%E5%9B%BD",
+      "reading_basis": "公式標準領域「下総ノ国」。辞書の旧国の読み「しもうさ」を使用。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_snapshot": "references/下総国.html",
+      "source_sha256": "ca00fa0005e29094ffc8e89215d09b53de6d5be12ad26d94816d14a8a5746288"
+    },
+    {
+      "term": "三崎荘",
+      "reading": "みさきのしょう",
+      "locations": "title_html, p-01",
+      "source_id": 4784,
+      "related_source_ids": [],
+      "canvas": 210,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/210",
+      "reading_basis": "原字は三崎庄。ミサキ・シヤウと標準領域「三崎ノ庄」を対照。「荘」に整え、所在地は比定しない。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "千葉介",
+      "reading": "ちばのすけ",
+      "locations": "p-02",
+      "source_id": 4785,
+      "related_source_ids": [],
+      "canvas": 211,
+      "source": "https://kotobank.jp/word/%E5%8D%83%E8%91%89%E5%B8%B8%E8%83%A4",
+      "reading_basis": "チバの傍訓、公式標準領域「千葉ノ介」と人物辞典。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_snapshot": "references/千葉常胤.html",
+      "source_sha256": "0346b6060040f60bed35cd0c1c77321293d1547b52f82e75ee75f085cda860c2"
+    },
+    {
+      "term": "常胤",
+      "reading": "つねたね",
+      "locations": "p-02",
+      "source_id": 4785,
+      "related_source_ids": [],
+      "canvas": 211,
+      "source": "https://kotobank.jp/word/%E5%8D%83%E8%91%89%E5%B8%B8%E8%83%A4",
+      "reading_basis": "底本ツネタネと人名辞典の見出し。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "source_snapshot": "references/千葉常胤.html",
+      "source_sha256": "0346b6060040f60bed35cd0c1c77321293d1547b52f82e75ee75f085cda860c2"
+    }
+  ],
+  "development_status": "editorial_ten_passes_complete_pending_illustration_and_release_checks",
+  "evidence_hashes": {
+    "official_csv_sha256": "81a7363930a2e3b815a28734a5a592faaca75390d4fc12363f1710dfb5747e79",
+    "source_intake_sha256": "9efcb1161dc74a010fd4c65e40ce9ca9f66d141f6f818d432678e28d96a877e1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_october_sha256": "077e798f12cd90719ff82c9bd8458478a9157bfd92085cdc9c4c0fef6a771a6f",
+    "formal_manuscript_sha256": "4614fb342353917080f9a6dad978ed421c85b2660b494a712a9903fb3656a680"
+  }
+}

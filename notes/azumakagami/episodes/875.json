@@ -1,0 +1,256 @@
+{
+  "number": 875,
+  "title": "六条殿の勤めを喜ぶ",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）十二月三十日",
+  "summary": "六条殿の造営を丁寧に勤めたとして、親能が褒められる。報せを受けた頼朝は、公にも私にも名誉だと喜んだ。",
+  "period": "巻8・文治四年十二月三十日",
+  "translated": "2026-12-10",
+  "source_start": 8508,
+  "source_end": 8510,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "底本の「所役屋々」は、造営の役を課された各所として訳した。別の本では「所役」を「所課」とする。",
+    "<ruby>二品<rt>にほん</rt></ruby>は、従二位だった源頼朝を指す。ここでは親能からの報せを受けて喜んだ人。",
+    "公式データの年の欄では文治五年と付くが、同じデータの暦日注と底本の巻境を照合して、文治四年の年末とした。文治五年の年記は次の巻九扉にある。"
+  ],
+  "image": {
+    "file": "875-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "六条殿の造営に寄せて（想像図）",
+    "alt": "木の柱が続く縁から、冬の庭が見えている。",
+    "focus_y": 0.53
+  },
+  "sections": [
+    {
+      "date": "十二月三十日",
+      "heading": "親能からの報せ",
+      "weather": "",
+      "source_start": 8508,
+      "source_end": 8510,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>親能<rt>ちかよし</rt></ruby>が申し送ってきた。六条殿の造営にあたり、役を割り当てられた各所の仕事を丁寧に勤めたとのことで、格別にお褒めの仰せを受けたという。",
+          "source_ids": [
+            8508,
+            8509
+          ],
+          "source_spans": [
+            {
+              "source_id": 8508,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8509,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "公にも私にも名誉になることだろうと、<ruby>二品<rt>にほん</rt></ruby>はたいそうお喜びになったという。",
+          "source_ids": [
+            8509,
+            8510
+          ],
+          "source_spans": [
+            {
+              "source_id": 8509,
+              "start": 20,
+              "end": 22
+            },
+            {
+              "source_id": 8510,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "volume_end": {
+    "source_id": 8511,
+    "translation": "新刊『吾妻鏡』巻第八。",
+    "review_evidence": "国書DB200005040、373コマ左152頁6列。三列の空白を挟む末題8511を、巻八最後の日条と分けて収録。"
+  },
+  "title_html": "六条殿の勤めを喜ぶ",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）十二月三十日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0d1f40da8756f06aa8b77fbfc1c8fffd28ce07eef957ac6a8812e3e2decc20f4",
+      "result_sha256": "94b417d676f1731cbaa89c31ed6ca6c283e48c8e9a5d95c92257005e1a76a131",
+      "target_snapshot": "versions/875-01-before.json",
+      "result_snapshot": "versions/875-01-after.json",
+      "findings": "8508–8510の月日・干支と左右頁の続き、文治四年の暦日注を確認。「爲公」と「私眉目」は分けずp-02へ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "94b417d676f1731cbaa89c31ed6ca6c283e48c8e9a5d95c92257005e1a76a131",
+      "result_sha256": "0c472bc0eb3df374a6f437949464652556cf22c6ed572166e399f09053e8f536",
+      "target_snapshot": "versions/875-02-before.json",
+      "result_snapshot": "versions/875-02-after.json",
+      "findings": "親能の申送を地の文で紹介し、造営の勤めと褒めの伝聞をその順に記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0c472bc0eb3df374a6f437949464652556cf22c6ed572166e399f09053e8f536",
+      "result_sha256": "0c472bc0eb3df374a6f437949464652556cf22c6ed572166e399f09053e8f536",
+      "target_snapshot": "versions/875-03-before.json",
+      "result_snapshot": "versions/875-03-after.json",
+      "findings": "8508末「所」と8509先頭「役屋々」は一続き。別本「所課」も同じ仕事の分担に関わる。屋数や完成を足さない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0c472bc0eb3df374a6f437949464652556cf22c6ed572166e399f09053e8f536",
+      "result_sha256": "f86def04d8ac8d8166beeb5e3fe9e6565bdccd6e0fdbb24c4916ff12ea711ef5",
+      "target_snapshot": "versions/875-04-before.json",
+      "result_snapshot": "versions/875-04-after.json",
+      "findings": "「眉目」を名誉とし、「公私」と喜びの程度を生かした。p-01の重い「ことさらに」を「格別に」とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f86def04d8ac8d8166beeb5e3fe9e6565bdccd6e0fdbb24c4916ff12ea711ef5",
+      "result_sha256": "f86def04d8ac8d8166beeb5e3fe9e6565bdccd6e0fdbb24c4916ff12ea711ef5",
+      "target_snapshot": "versions/875-05-before.json",
+      "result_snapshot": "versions/875-05-after.json",
+      "findings": "褒めた人は本文で名指しされない。「二品」は喜んだ人である。旧暦の年の境目を次巻扉8513と照らした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f86def04d8ac8d8166beeb5e3fe9e6565bdccd6e0fdbb24c4916ff12ea711ef5",
+      "result_sha256": "bbbeeb868b984f8761ea2dfcf846d9f252557f00b3d173d05a4e2e705fe84d03",
+      "target_snapshot": "versions/875-06-before.json",
+      "result_snapshot": "versions/875-06-after.json",
+      "findings": "造営一般より、勤めを聞いた頼朝の反応を題に出す。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bbbeeb868b984f8761ea2dfcf846d9f252557f00b3d173d05a4e2e705fe84d03",
+      "result_sha256": "bbbeeb868b984f8761ea2dfcf846d9f252557f00b3d173d05a4e2e705fe84d03",
+      "target_snapshot": "versions/875-07-before.json",
+      "result_snapshot": "versions/875-07-after.json",
+      "findings": "8511は本文末8510の後に空白三列を隔てる末題で別欄。末題の底本字形「卷」を記録した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bbbeeb868b984f8761ea2dfcf846d9f252557f00b3d173d05a4e2e705fe84d03",
+      "result_sha256": "b6d07249fc346dde578aa9b64c5f60fc4399e8a018634ec3ac91aa68aa2996d1",
+      "target_snapshot": "versions/875-08-before.json",
+      "result_snapshot": "versions/875-08-after.json",
+      "findings": "分担の原語と人物名に加え、日付の年が跳ぶように見える場合に備えて底本との照合結果を読者注に入れた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b6d07249fc346dde578aa9b64c5f60fc4399e8a018634ec3ac91aa68aa2996d1",
+      "result_sha256": "810a913110a81fe88f73138dc9f17e4b0acbcf7e7bdfb6a14827a82aeed07188",
+      "target_snapshot": "versions/875-09-before.json",
+      "result_snapshot": "versions/875-09-after.json",
+      "findings": "親能と二品を本文に、文治を日付にルビ化し、人物注も同一表記にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "810a913110a81fe88f73138dc9f17e4b0acbcf7e7bdfb6a14827a82aeed07188",
+      "result_sha256": "810a913110a81fe88f73138dc9f17e4b0acbcf7e7bdfb6a14827a82aeed07188",
+      "target_snapshot": "versions/875-10-before.json",
+      "result_snapshot": "versions/875-10-after.json",
+      "findings": "8508–8510の全字対応、両頁を挟む挿絵根拠、年記、末題8511の隔離、最終ハッシュ対象を照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "親能",
+      "reading": "ちかよし",
+      "source_id": 8508,
+      "canvas": 373,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/373",
+      "reading_basis": "刊本373コマ右151頁12列に「チカヨシ」。",
+      "source_snapshot": "references/canvas-373.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "d9e04db6a40475acfa93fb449ff6f66c817b25adebeef1317ec4569c1325eb41"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 8510,
+      "canvas": 373,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/707.html",
+      "reading_basis": "刊本373コマ左152頁2列の「ホン」と、既刊第707話に掲載された頼朝の称呼のルビを照合。",
+      "source_snapshot": "references/published-707.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02、notes[2]",
+      "source_sha256": "f2d21b16dc0fae490d1ee92d5505e5f9a458605e3677ce59362638c64d5c4aba"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8508,
+      "canvas": 373,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話で同年号の確認済みルビを照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      373
+    ],
+    "scan_sha256": {
+      "373": "d9e04db6a40475acfa93fb449ff6f66c817b25adebeef1317ec4569c1325eb41"
+    },
+    "evidence_file": "875-facsimile-review.md",
+    "evidence_sha256": "d123d730b12238ee4fc77d914f20f6fb89d4b01e3ad3eac3269ecb684e0f2a15",
+    "findings": "373コマ右151頁12列から左152頁1・2列。卅日・辛卯。親能から二品の喜悦まで照合。8509に「所役／所課」の異同あり。8511は同左152頁6列の巻八末題で本文外。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "09d78eb1c3954585c0787c5202c39cd1368266b41e12e4f4fd74b7bc2512d60c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "4bfa6548646dbb6dcb1529f81ac4fe751b8ce3c961a332854435992ed8da4d89"
+  },
+  "final_manuscript_sha256": "810a913110a81fe88f73138dc9f17e4b0acbcf7e7bdfb6a14827a82aeed07188",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

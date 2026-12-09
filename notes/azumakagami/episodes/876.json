@@ -1,0 +1,241 @@
+{
+  "number": 876,
+  "title": "元日、鶴岡八幡宮へ",
+  "chapter": 3,
+  "date_label": "文治五年（一一八九）正月一日",
+  "summary": "文治五年の正月が明け、頼朝は元日に鶴岡八幡宮へ参った。底本の巻九は、この短い日条から始まる。",
+  "period": "巻9・文治五年正月一日",
+  "translated": "2026-12-10",
+  "source_start": 8514,
+  "source_end": 8515,
+  "source_volume": 9,
+  "physical_book": 6,
+  "notes": [
+    "「小」は小の月。旧暦では二十九日までの月をいう。元日は旧暦の正月一日。",
+    "<ruby>二品<rt>にほん</rt></ruby>は、従二位だった源頼朝を指す。底本の<ruby>鶴岡<rt>つるがおか</rt></ruby>の傍訓は「ツルガヲカ」。"
+  ],
+  "image": {
+    "file": "876-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "元日の鶴岡参詣（想像図）",
+    "alt": "烏帽子姿の人が木造の社の前へ歩いている。",
+    "focus_y": 0.6
+  },
+  "sections": [
+    {
+      "date": "正月一日",
+      "heading": "正月一日の参詣",
+      "weather": "",
+      "source_start": 8514,
+      "source_end": 8515,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "正月は小の月である。元日、<ruby>二品<rt>にほん</rt></ruby>は<ruby>鶴岡<rt>つるがおか</rt></ruby>八幡宮にお参りになった。",
+          "source_ids": [
+            8514,
+            8515
+          ],
+          "source_spans": [
+            {
+              "source_id": 8514,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 8515,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "volume_front": {
+    "source_ids": [
+      8512,
+      8513
+    ],
+    "translation": "新刊『吾妻鏡』巻第九。文治五年、己酉。",
+    "caption": "正月、鶴岡へ続く道（想像図）",
+    "alt": "冬の木立に囲まれた道の先に、木造の屋根が見える。",
+    "review_evidence": "国書DB200005040、377コマ左1頁1・2列。巻題8512・年記8513と正月一日条8515。巻九扉画の作者票を別に添付。",
+    "approved_sha256": "dfb0b7abc40cdba7bdedeca1d137834116d37567dc183d08ac964ac974d12d44"
+  },
+  "title_html": "元日、<ruby>鶴岡<rt>つるがおか</rt></ruby>八幡宮へ",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）正月一日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b829dffa90ff6c2be9bbf7ea1c6f1201c9862510226502ae8b779e74c376961a",
+      "result_sha256": "ab516e6be4a9a7b5e95958c4da2c06a4c6a6bc1078d993555bb30bafc3f89612",
+      "target_snapshot": "versions/876-01-before.json",
+      "result_snapshot": "versions/876-01-after.json",
+      "findings": "377コマ左の巻九巻題8512・年記8513、月首8514「正月小」、元日条8515を分け、本文2列をp-01に対応させた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ab516e6be4a9a7b5e95958c4da2c06a4c6a6bc1078d993555bb30bafc3f89612",
+      "result_sha256": "37f2e0e9985bdf538c2c7e6dee9826b7bf513852c10ab17224500eceaf6756b8",
+      "target_snapshot": "versions/876-02-before.json",
+      "result_snapshot": "versions/876-02-after.json",
+      "findings": "時刻や行列を補わず、月の記録と元日の参詣を二つの文に起こした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "37f2e0e9985bdf538c2c7e6dee9826b7bf513852c10ab17224500eceaf6756b8",
+      "result_sha256": "37f2e0e9985bdf538c2c7e6dee9826b7bf513852c10ab17224500eceaf6756b8",
+      "target_snapshot": "versions/876-03-before.json",
+      "result_snapshot": "versions/876-03-after.json",
+      "findings": "文治五年の正月一日は壬辰。前の文治四年十二月三十日辛卯の翌日に当たる。次の正月三日8516を混ぜない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "37f2e0e9985bdf538c2c7e6dee9826b7bf513852c10ab17224500eceaf6756b8",
+      "result_sha256": "f348ab03149be19c89777f18331a54024ef9d497db419941819dac5b1fa6d37e",
+      "target_snapshot": "versions/876-04-before.json",
+      "result_snapshot": "versions/876-04-after.json",
+      "findings": "正月の反復を減らして元日とし、刊本の「小」を本文の暦のひとこととして残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f348ab03149be19c89777f18331a54024ef9d497db419941819dac5b1fa6d37e",
+      "result_sha256": "f348ab03149be19c89777f18331a54024ef9d497db419941819dac5b1fa6d37e",
+      "target_snapshot": "versions/876-05-before.json",
+      "result_snapshot": "versions/876-05-after.json",
+      "findings": "底本は「鶴岡八幡宮」と明記する。前の巻の正月にあった雨の描写を持ち込まない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f348ab03149be19c89777f18331a54024ef9d497db419941819dac5b1fa6d37e",
+      "result_sha256": "f658784f85a82b8ab09c13a803520b3d11e16b5e8ea8f36baf3125e4b90f160e",
+      "target_snapshot": "versions/876-06-before.json",
+      "result_snapshot": "versions/876-06-after.json",
+      "findings": "題に参詣先を明示して短い日条の入り口とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f658784f85a82b8ab09c13a803520b3d11e16b5e8ea8f36baf3125e4b90f160e",
+      "result_sha256": "f658784f85a82b8ab09c13a803520b3d11e16b5e8ea8f36baf3125e4b90f160e",
+      "target_snapshot": "versions/876-07-before.json",
+      "result_snapshot": "versions/876-07-after.json",
+      "findings": "巻題は底本の「卷」、年記は「己酉」の小字の体裁。8512・8513を本文の出典範囲から外して扉に添えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f658784f85a82b8ab09c13a803520b3d11e16b5e8ea8f36baf3125e4b90f160e",
+      "result_sha256": "f6aa8305b513ca689b32dcaf4d5d97305690712c30bf4912c7fb31a7de2afb82",
+      "target_snapshot": "versions/876-08-before.json",
+      "result_snapshot": "versions/876-08-after.json",
+      "findings": "本文の簡潔さを保つため小の月、二品、鶴岡の傍訓の説明を注に置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f6aa8305b513ca689b32dcaf4d5d97305690712c30bf4912c7fb31a7de2afb82",
+      "result_sha256": "eb232828f8d2df86b0ca2019729a1ca6d0e36e6837ca32dc47a959595d1bb4a6",
+      "target_snapshot": "versions/876-09-before.json",
+      "result_snapshot": "versions/876-09-after.json",
+      "findings": "鶴岡・二品を根拠付きでルビ化し、日付に既刊どおりの文治を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "eb232828f8d2df86b0ca2019729a1ca6d0e36e6837ca32dc47a959595d1bb4a6",
+      "result_sha256": "eb232828f8d2df86b0ca2019729a1ca6d0e36e6837ca32dc47a959595d1bb4a6",
+      "target_snapshot": "versions/876-10-before.json",
+      "result_snapshot": "versions/876-10-after.json",
+      "findings": "本文2列の全字、題・日付と人物注、扉の源と絵のハッシュ、次の日条の境界まで照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 8515,
+      "canvas": 377,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/707.html",
+      "reading_basis": "刊本377コマ左1頁4列の「ホン」と、既刊第707話に掲載された同じ称呼のルビを照合。",
+      "source_snapshot": "references/published-707.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01、notes[2]",
+      "source_sha256": "f2d21b16dc0fae490d1ee92d5505e5f9a458605e3677ce59362638c64d5c4aba"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 8515,
+      "canvas": 377,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/377",
+      "reading_basis": "刊本377コマ左1頁4列に「ツルガヲカ」。現代仮名遣いで「つるがおか」。",
+      "source_snapshot": "references/canvas-377.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "title、p-01、notes[2]",
+      "source_sha256": "8e2a2296997095e0f07109578a990054f6f8a129aa5d03fcfa060e77f757484d"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8515,
+      "canvas": 377,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話と同じ年号の確認済みルビを参照。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      377
+    ],
+    "scan_sha256": {
+      "377": "8e2a2296997095e0f07109578a990054f6f8a129aa5d03fcfa060e77f757484d"
+    },
+    "evidence_file": "876-facsimile-review.md",
+    "evidence_sha256": "9af6644ed477ef438794abd75e8510001670ac6abbc75c015d21c200f13de21a",
+    "findings": "377コマ左1頁3・4列。月首「正月小」、一日・壬辰、「二品、御參鶴岡八幡宮」を照合。巻九巻題8512と年記8513は同左1・2列で本文外。前日は別冊373コマの文治四年末。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "09d78eb1c3954585c0787c5202c39cd1368266b41e12e4f4fd74b7bc2512d60c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "d179be5f20fa80bdcdade43d1434e144fbb78effe57baaf52eff4db13c8b9820"
+  },
+  "final_manuscript_sha256": "eb232828f8d2df86b0ca2019729a1ca6d0e36e6837ca32dc47a959595d1bb4a6",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

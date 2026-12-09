@@ -117,13 +117,19 @@ VOLUME_EIGHT_START = 7671
 VOLUME_NINE_TRANSITION_SCANS = (373, 377, 377, 377)
 VOLUME_EIGHT_END = 8511
 VOLUME_NINE_START = 8514
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END}
+# 書誌200005040。巻九末題9987は439コマ右。巻十扉9988–9989と
+# 日条の月見出し9990は442コマ左。巻境の葉は日条に含めない。
+VOLUME_TEN_TRANSITION_SCANS = (439, 442, 442, 442)
+VOLUME_NINE_END = 9987
+VOLUME_TEN_START = 9990
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END}
 VOLUME_STARTS = {
     5: (VOLUME_FIVE_START, "文治元年"),
     6: (VOLUME_SIX_START, "文治二年"),
     7: (VOLUME_SEVEN_START, "文治三年"),
     8: (VOLUME_EIGHT_START, "文治四年"),
     9: (VOLUME_NINE_START, "文治五年"),
+    10: (VOLUME_TEN_START, "文治六年"),
 }
 
 
@@ -135,6 +141,7 @@ def transition_scans(volume):
         7: VOLUME_SEVEN_TRANSITION_SCANS,
         8: VOLUME_EIGHT_TRANSITION_SCANS,
         9: VOLUME_NINE_TRANSITION_SCANS,
+        10: VOLUME_TEN_TRANSITION_SCANS,
     }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
@@ -179,6 +186,12 @@ def paratext_original(line):
         printed = line.get("printed_reading")
         need(printed == source.replace("巻", "卷") and printed != source, "巻八末題・巻九巻題の底本字形が未照合")
         source = printed
+    if line.get("id") == VOLUME_NINE_END:
+        printed = line.get("printed_reading")
+        need(source == "新刊吾妻鏡巻第九" and printed == "新刊吾妻鏡卷第九", "巻九末題の底本字形が未照合")
+        source = printed
+    if line.get("id") == VOLUME_TEN_START - 2:
+        need(source == "新刊吾妻鏡卷第十", "巻十巻題の底本字形が未照合")
     return source.replace("△", "　")
 
 

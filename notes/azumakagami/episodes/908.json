@@ -1,0 +1,295 @@
+{
+  "number": 908,
+  "chapter": 3,
+  "title": "塔の工事を見に行く",
+  "period": "巻9・文治五年閏四月八日",
+  "date_label": "文治五年（一一八九）閏四月八日",
+  "summary": "頼朝が鶴岡の宮で、できあがりに近づいた塔を見た。工人には六月上旬に供養を行うと伝えた。",
+  "translated": "2026-12-10",
+  "source_start": 8793,
+  "source_end": 8795,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "閏四月八日",
+      "heading": "閏四月八日",
+      "weather": "丁酉",
+      "source_start": 8793,
+      "source_end": 8795,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝（<ruby>二品<rt>にほん</rt></ruby>）は<ruby>鶴岡<rt>つるがおか</rt></ruby>の宮に参った。建てている塔を見るためだった。工事はほぼできあがっていた。",
+          "source_ids": [
+            8793,
+            8794
+          ],
+          "source_spans": [
+            {
+              "source_id": 8793,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 8794,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "頼朝は工人たちを呼び、面前で、来る六月上旬に<ruby>供養<rt>くよう</rt></ruby>を行うから遅れないようにと伝えた。一人ひとりに白い布を<ruby>二端<rt>にたん</rt></ruby>ずつ与えたという。",
+          "source_ids": [
+            8794,
+            8795
+          ],
+          "source_spans": [
+            {
+              "source_id": 8794,
+              "start": 7,
+              "end": 24
+            },
+            {
+              "source_id": 8795,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "閏四月八日の干支は<ruby>丁酉<rt>ひのととり</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "二品はこの日条での頼朝の呼び名です。ここでの供養は、塔の完成にあたって営む仏事です。",
+    "「端」は布を数える単位です。白布は工人それぞれに二端ずつと記されています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/389\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の宮の塔の工事に寄せて（想像図）",
+    "alt": "深い軒のある木造建物の前で、二人が木材を持っている。",
+    "focus_y": 0.62,
+    "file": "908-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）閏四月八日",
+  "title_html": "塔の工事を見に行く",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4149d7378cf21ca344a59f10c80ab4d0d1d5f8bc781250dae4e64daa798f934a",
+      "result_sha256": "6a547400db0bcf27f43fa1ae172f775ad30e4a9c447b1931f6de3cdff001f923",
+      "target_snapshot": "versions/908-01-before.json",
+      "result_snapshot": "versions/908-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、日付、本文と前後境界を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6a547400db0bcf27f43fa1ae172f775ad30e4a9c447b1931f6de3cdff001f923",
+      "result_sha256": "64d8e0f1789990ea928e6272ee10cfad2c87a69a5b60a17c9496a47b950cdbcf",
+      "target_snapshot": "versions/908-02-before.json",
+      "result_snapshot": "versions/908-02-after.json",
+      "findings": "冒頭でその日に起きたことが読めるよう、語順と間を調整した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "64d8e0f1789990ea928e6272ee10cfad2c87a69a5b60a17c9496a47b950cdbcf",
+      "result_sha256": "877462f1ad6a53d05302de3443fed1da9242200bda8646d636d9b83b11c79f13",
+      "target_snapshot": "versions/908-03-before.json",
+      "result_snapshot": "versions/908-03-after.json",
+      "findings": "日条の干支と本文の呼称・用語を影印・典拠と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "877462f1ad6a53d05302de3443fed1da9242200bda8646d636d9b83b11c79f13",
+      "result_sha256": "e1f5b1e5b3c332de3debcd4d5a34496ea5e9a3f3910d3e4c9a1a5e3408b79459",
+      "target_snapshot": "versions/908-04-before.json",
+      "result_snapshot": "versions/908-04-after.json",
+      "findings": "役職・文書と史料中の呼び名を読者向けの日本語で説明した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e1f5b1e5b3c332de3debcd4d5a34496ea5e9a3f3910d3e4c9a1a5e3408b79459",
+      "result_sha256": "e1f5b1e5b3c332de3debcd4d5a34496ea5e9a3f3910d3e4c9a1a5e3408b79459",
+      "target_snapshot": "versions/908-05-before.json",
+      "result_snapshot": "versions/908-05-after.json",
+      "findings": "寛永刊本と別本の校異、見開きをまたぐ原文を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e1f5b1e5b3c332de3debcd4d5a34496ea5e9a3f3910d3e4c9a1a5e3408b79459",
+      "result_sha256": "9a6ef96538fcad2df14978502492fa350e4e2ca5824b6433c1ff808a809c5fca",
+      "target_snapshot": "versions/908-06-before.json",
+      "result_snapshot": "versions/908-06-after.json",
+      "findings": "判断の根拠を短い訳注にして、底本に戻れるリンクを添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9a6ef96538fcad2df14978502492fa350e4e2ca5824b6433c1ff808a809c5fca",
+      "result_sha256": "9a6ef96538fcad2df14978502492fa350e4e2ca5824b6433c1ff808a809c5fca",
+      "target_snapshot": "versions/908-07-before.json",
+      "result_snapshot": "versions/908-07-after.json",
+      "findings": "伝聞・文書の条件と行為の区切りから段落の字の位置まで確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9a6ef96538fcad2df14978502492fa350e4e2ca5824b6433c1ff808a809c5fca",
+      "result_sha256": "e477b1de6a81cd06a711538f1e8ff088b1c7143ed0fc5a7302ca978357530bb9",
+      "target_snapshot": "versions/908-08-before.json",
+      "result_snapshot": "versions/908-08-after.json",
+      "findings": "本文で最初に動く場面を見出しにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e477b1de6a81cd06a711538f1e8ff088b1c7143ed0fc5a7302ca978357530bb9",
+      "result_sha256": "7a45bc1bef7ef4644532833c42b9672211718793f2a0963ebbdd8fcbbb154ee2",
+      "target_snapshot": "versions/908-09-before.json",
+      "result_snapshot": "versions/908-09-after.json",
+      "findings": "結びの余韻と目次の要約を本文に合わせて整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7a45bc1bef7ef4644532833c42b9672211718793f2a0963ebbdd8fcbbb154ee2",
+      "result_sha256": "7a45bc1bef7ef4644532833c42b9672211718793f2a0963ebbdd8fcbbb154ee2",
+      "target_snapshot": "versions/908-10-before.json",
+      "result_snapshot": "versions/908-10-after.json",
+      "findings": "最終版の全文、訳注、校閲版ハッシュ、全ルビと原文字位置を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8793,
+      "canvas": 389,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁酉",
+      "reading": "ひのととり",
+      "source_id": 8793,
+      "canvas": 389,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 8793,
+      "canvas": 389,
+      "locations": "p-01",
+      "reading_basis": "位階の呼称。影印389コマ右24頁7列に二品とあり、既出話と同じ呼称。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/389",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "9b915f90c181797ead827a4187cd4c4c97d4bee41d8d411f2b5f0568ba4d6699",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 8793,
+      "canvas": 389,
+      "locations": "p-01",
+      "reading_basis": "影印389コマ右24頁7列の「鶴岳」。「ツルガ」の傍訓と既出の社名を照合。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/389",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "9b915f90c181797ead827a4187cd4c4c97d4bee41d8d411f2b5f0568ba4d6699",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "供養",
+      "reading": "くよう",
+      "source_id": 8795,
+      "canvas": 389,
+      "locations": "p-02",
+      "reading_basis": "影印389コマ右24頁9列の傍訓クヤウの現代仮名遣い。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/389",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "9b915f90c181797ead827a4187cd4c4c97d4bee41d8d411f2b5f0568ba4d6699",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "二端",
+      "reading": "にたん",
+      "source_id": 8795,
+      "canvas": 389,
+      "locations": "p-02",
+      "reading_basis": "影印389コマ右24頁9列の傍訓タン。端は布地を数える単位。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/389",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "9b915f90c181797ead827a4187cd4c4c97d4bee41d8d411f2b5f0568ba4d6699",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      389
+    ],
+    "scan_sha256": {
+      "389": "f0e8cb5ecc6b8220dcd9f4100325a6db56d8434d8f256699215e72b6cf75f31b"
+    },
+    "evidence_file": "908-facsimile-review.md",
+    "evidence_sha256": "15a0413bdf217aa3aa0518ff2f243af77e584d29fb08f22a41a772c6ed403024",
+    "findings": "国書DBの影印[389]で8793〜8795の全3列65字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "41b90964e8a9c5dd0bb1a241357bf48a8e27578cc5ab747b982e59a7411bb0b7",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-389-overview.jpg": "9627a2009735058bc18c1dfbd1ede0721dfd0d1467aa665c2a6df89dbbe63f36",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "9b915f90c181797ead827a4187cd4c4c97d4bee41d8d411f2b5f0568ba4d6699"
+    }
+  },
+  "final_manuscript_sha256": "7a45bc1bef7ef4644532833c42b9672211718793f2a0963ebbdd8fcbbb154ee2",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,248 @@
+{
+  "number": 898,
+  "chapter": 3,
+  "title": "白い気が北斗を貫く",
+  "period": "巻9・文治五年三月三十日",
+  "date_label": "文治五年（一一八九）三月三十日",
+  "summary": "空を渡る白い気が北斗の鬼星を貫き、長さは五丈余りだったという。",
+  "translated": "2026-12-10",
+  "source_start": 8699,
+  "source_end": 8700,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "三月三十日",
+      "heading": "空を渡る白い気",
+      "weather": "壬申",
+      "source_start": 8699,
+      "source_end": 8700,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "空を渡る白い気が、<ruby>北斗<rt>ほくと</rt></ruby>の鬼星を貫いた。長さは五丈余りだったという。",
+          "source_ids": [
+            8699,
+            8700
+          ],
+          "source_spans": [
+            {
+              "source_id": 8699,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8700,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "三月三十日の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "日付に添えた「霽」は晴れです。底本は「鬼星」とし、翻刻の校異には「魁星」とあります。ここでは底本の字を保ち、読みと天体の同定は保留します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/385\">底本影印</a>",
+    "「丈」はここでは記録にある、空に伸びた白い気の見かけの長さの表現です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/385\">底本影印</a>"
+  ],
+  "image": {
+    "file": "898-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "空を渡った白い気に寄せて（想像図）",
+    "alt": "暗い空に、白く淡い筋が伸びている。",
+    "focus_y": 0.48
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）三月三十日",
+  "title_html": "白い気が北斗を貫く",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6c6eb9843f546a7ec7185af34406e7171ade151689cad651756be32997a29ac1",
+      "result_sha256": "b75d18d6663f5143c5448d45c3e3c146e7f245ad35c9bf436032207dee4840ef",
+      "target_snapshot": "versions/898-01-before.json",
+      "result_snapshot": "versions/898-01-after.json",
+      "findings": "全列の影印と翻刻を見比べ、段落の全字対応と前後の日条を確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b75d18d6663f5143c5448d45c3e3c146e7f245ad35c9bf436032207dee4840ef",
+      "result_sha256": "2a94fe24e8d5bd6d622c780742a992e9f844cb85afebaa96ece68a469908cce3",
+      "target_snapshot": "versions/898-02-before.json",
+      "result_snapshot": "versions/898-02-after.json",
+      "findings": "白い気が広がった先を北斗の鬼星と明示。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2a94fe24e8d5bd6d622c780742a992e9f844cb85afebaa96ece68a469908cce3",
+      "result_sha256": "ea8280723fc9cad228c3f5af1a008dc5da3c0ca848946c7bd76530cdc7b2bbd7",
+      "target_snapshot": "versions/898-03-before.json",
+      "result_snapshot": "versions/898-03-after.json",
+      "findings": "日付と干支、用語や名の傍訓を台帳と典拠に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ea8280723fc9cad228c3f5af1a008dc5da3c0ca848946c7bd76530cdc7b2bbd7",
+      "result_sha256": "6c2c5caa07d6dec9d5147bd2c2f5f3b7637edc14580f95396e964b507542b05d",
+      "target_snapshot": "versions/898-04-before.json",
+      "result_snapshot": "versions/898-04-after.json",
+      "findings": "記録上の五丈余の長さと伝聞を保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6c2c5caa07d6dec9d5147bd2c2f5f3b7637edc14580f95396e964b507542b05d",
+      "result_sha256": "784fc2faa1335b16866bc1a4e55af23e191e35c829e4dabee1ab7ea51543cabb",
+      "target_snapshot": "versions/898-05-before.json",
+      "result_snapshot": "versions/898-05-after.json",
+      "findings": "本文全字の範囲と日条の前後を照合して、読者向けの注を構成した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "784fc2faa1335b16866bc1a4e55af23e191e35c829e4dabee1ab7ea51543cabb",
+      "result_sha256": "5edd5da5276b9c4d10f407b5acb88745f35a3e0960066a4a076b505a09c5eee6",
+      "target_snapshot": "versions/898-06-before.json",
+      "result_snapshot": "versions/898-06-after.json",
+      "findings": "既刊に合わせ、空の様子を表す寸法と校異を注に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5edd5da5276b9c4d10f407b5acb88745f35a3e0960066a4a076b505a09c5eee6",
+      "result_sha256": "5edd5da5276b9c4d10f407b5acb88745f35a3e0960066a4a076b505a09c5eee6",
+      "target_snapshot": "versions/898-07-before.json",
+      "result_snapshot": "versions/898-07-after.json",
+      "findings": "各話の固有の異文、地頭職と文書の区切り、法会の人数と小字を影印と翻刻に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5edd5da5276b9c4d10f407b5acb88745f35a3e0960066a4a076b505a09c5eee6",
+      "result_sha256": "2b74b1e6e3b929baac6067433885f0471d740aee55d084e279b42122699c2bc7",
+      "target_snapshot": "versions/898-08-before.json",
+      "result_snapshot": "versions/898-08-after.json",
+      "findings": "既刊の形に合わせて人物または場所と出来事を示す題を付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2b74b1e6e3b929baac6067433885f0471d740aee55d084e279b42122699c2bc7",
+      "result_sha256": "98a73acc495fad2093bbe4c049c5715e0fe42aec09efb8f0010b34fc4cbdf21c",
+      "target_snapshot": "versions/898-09-before.json",
+      "result_snapshot": "versions/898-09-after.json",
+      "findings": "長さを実測と限定せず、割注の伝聞で結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "98a73acc495fad2093bbe4c049c5715e0fe42aec09efb8f0010b34fc4cbdf21c",
+      "result_sha256": "98a73acc495fad2093bbe4c049c5715e0fe42aec09efb8f0010b34fc4cbdf21c",
+      "target_snapshot": "versions/898-10-before.json",
+      "result_snapshot": "versions/898-10-after.json",
+      "findings": "全字の段落対応、原文の主要論点と、表示ルビの台帳との一致を確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8699,
+      "canvas": 385,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 8699,
+      "canvas": 385,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "北斗",
+      "reading": "ほくと",
+      "source_id": 8699,
+      "canvas": 385,
+      "locations": "p-01",
+      "reading_basis": "底本の天文上の「北斗」を採り、天文用語の通用読みに従う。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/385",
+      "source_snapshot": "references/385-right-review.jpg",
+      "source_sha256": "b66165b4e142dbc69a39a17b048b1e8a605eb0f9743eefb4e8f14d1f22f02139",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "鬼星",
+      "source_id": 8699,
+      "canvas": 385,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/385",
+      "source_snapshot": "references/385-right-review.jpg",
+      "source_sha256": "b66165b4e142dbc69a39a17b048b1e8a605eb0f9743eefb4e8f14d1f22f02139",
+      "reason": "底本の字は鬼。翻刻には「魁星」の異文があり、現代の天体名と読みの同定は保留する。",
+      "note": "根拠のある本文表記を保つ。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      385
+    ],
+    "scan_sha256": {
+      "385": "5574f666da77e1fbd9623c9bcfa0136cb0f7d30856efb7f50a154e4d47c2a50f"
+    },
+    "evidence_file": "898-facsimile-review.md",
+    "evidence_sha256": "34eb46c5b1de3e5d3b7e087de334cd9cb309e03c9864278f7db442e55673d775",
+    "findings": "国書DBの影印[385]で8699〜8700の全2列26字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8e52425c09581390dfa4734101ded8be7440ffecc42c413c6984ca29db2ce765",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "385-right-review.jpg": "b66165b4e142dbc69a39a17b048b1e8a605eb0f9743eefb4e8f14d1f22f02139",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "dc93c3b83dd3bf80ea25c754d84ce803acb998e35f8299e4bd5bd0fcd6f74860"
+    }
+  },
+  "final_manuscript_sha256": "98a73acc495fad2093bbe4c049c5715e0fe42aec09efb8f0010b34fc4cbdf21c",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

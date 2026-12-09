@@ -1,0 +1,321 @@
+{
+  "number": 927,
+  "chapter": 3,
+  "title": "鶴岡の臨時祭",
+  "period": "巻9・文治五年六月二十日",
+  "date_label": "文治五年（一一八九）六月二十日",
+  "summary": "鶴岡の臨時祭で、馬長、流鏑馬、競馬、相撲が例のように行われた。軽服の期間にあたり、祭の手配は宮寺に委ねられた。",
+  "translated": "2026-12-10",
+  "source_start": 8963,
+  "source_end": 8965,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "六月二十日",
+      "heading": "祭の催しと奉幣",
+      "weather": "戊申",
+      "source_start": 8963,
+      "source_end": 8965,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "この日は鶴岡の<ruby>臨時祭<rt>りんじさい</rt></ruby>だった。<ruby>馬長<rt>あげうま</rt></ruby>二騎、<ruby>流鏑馬<rt>やぶさめ</rt></ruby>十六騎、<ruby>競馬<rt>けいば</rt></ruby>二十番、相撲十六番と、例のように催された。",
+          "source_ids": [
+            8963,
+            8964
+          ],
+          "source_spans": [
+            {
+              "source_id": 8963,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 8964,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "二品は<ruby>軽服<rt>けいふく</rt></ruby>の日数のうちだったため、参宮は見合わせた。また<ruby>奉幣<rt>ほうへい</rt></ruby>の使いを立てず、宮寺に任せてその手配をしたという。",
+          "source_ids": [
+            8964,
+            8965
+          ],
+          "source_spans": [
+            {
+              "source_id": 8964,
+              "start": 18,
+              "end": 28
+            },
+            {
+              "source_id": 8965,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "六月二十日の干支は<ruby>戊申<rt>つちのえさる</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "寛永刊本では競馬が「二十番」です。翻刻の校異欄には「三番」も載ります。馬長の傍訓は「アゲムマ」です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396\">底本影印</a>",
+    "二品は頼朝の位の呼び名です。軽服は服喪の期間を指し、奉幣は神に品をささげる儀礼です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "臨時祭の競馬に寄せて（想像図）",
+    "alt": "木立の向こうの広い土の道を、二騎が同じ方へ駆けている。",
+    "focus_y": 0.55,
+    "file": "927-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）六月二十日",
+  "title_html": "鶴岡の臨時祭",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "746d740d81ca9ce39e820aee4133e282c9b0209922b89d63d329d64180f22e24",
+      "result_sha256": "42129884c8e0f23573c5e9c2d6f8090fd4fb3d2adfe6665b0e326546125c7d6c",
+      "target_snapshot": "versions/927-01-before.json",
+      "result_snapshot": "versions/927-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、原文の字位置と前後の日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "42129884c8e0f23573c5e9c2d6f8090fd4fb3d2adfe6665b0e326546125c7d6c",
+      "result_sha256": "c3f6f4dc6fe5bf3841c089d3d3c5024b112feb72f88f3d55985a177ae7d7ceb8",
+      "target_snapshot": "versions/927-02-before.json",
+      "result_snapshot": "versions/927-02-after.json",
+      "findings": "人物と行為、記事と引用の順をたどれる文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c3f6f4dc6fe5bf3841c089d3d3c5024b112feb72f88f3d55985a177ae7d7ceb8",
+      "result_sha256": "3103fb81631427f71d64bdac3b6e7f52149542fc74c5903844e4b7949dafcdb7",
+      "target_snapshot": "versions/927-03-before.json",
+      "result_snapshot": "versions/927-03-after.json",
+      "findings": "日付・干支・人名の読みを刊本の傍訓、暦表や元号辞典で点検。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3103fb81631427f71d64bdac3b6e7f52149542fc74c5903844e4b7949dafcdb7",
+      "result_sha256": "c2a86e15f3fb3e8540d8d75d3e8ea7735c21f944c1c69d33d797e3cbd46ab936",
+      "target_snapshot": "versions/927-04-before.json",
+      "result_snapshot": "versions/927-04-after.json",
+      "findings": "儀礼、手続き、贈答の初出を読者に案内する注を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c2a86e15f3fb3e8540d8d75d3e8ea7735c21f944c1c69d33d797e3cbd46ab936",
+      "result_sha256": "c2a86e15f3fb3e8540d8d75d3e8ea7735c21f944c1c69d33d797e3cbd46ab936",
+      "target_snapshot": "versions/927-05-before.json",
+      "result_snapshot": "versions/927-05-after.json",
+      "findings": "底本字、標準欄と別本の異同、割注や補字の有無を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c2a86e15f3fb3e8540d8d75d3e8ea7735c21f944c1c69d33d797e3cbd46ab936",
+      "result_sha256": "c5ef366832c09e6bb5131c996254efd53cc919950a07e551c96a91c1cc87d2c4",
+      "target_snapshot": "versions/927-06-before.json",
+      "result_snapshot": "versions/927-06-after.json",
+      "findings": "用語や保留読みを伝える注に、根拠の影印を付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c5ef366832c09e6bb5131c996254efd53cc919950a07e551c96a91c1cc87d2c4",
+      "result_sha256": "c5ef366832c09e6bb5131c996254efd53cc919950a07e551c96a91c1cc87d2c4",
+      "target_snapshot": "versions/927-07-before.json",
+      "result_snapshot": "versions/927-07-after.json",
+      "findings": "神馬の割注、運送と品数、各競技数と祭の手配を本文に照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c5ef366832c09e6bb5131c996254efd53cc919950a07e551c96a91c1cc87d2c4",
+      "result_sha256": "9d999c801acd23144db6974866ec6bf2c5e845162d5ddd1236af1d95173ada5b",
+      "target_snapshot": "versions/927-08-before.json",
+      "result_snapshot": "versions/927-08-after.json",
+      "findings": "本文の動きが伝わる短い題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9d999c801acd23144db6974866ec6bf2c5e845162d5ddd1236af1d95173ada5b",
+      "result_sha256": "63a5dcba9a25d19e126b532ec4aee837068dd4766251009805be23c650ba3345",
+      "target_snapshot": "versions/927-09-before.json",
+      "result_snapshot": "versions/927-09-after.json",
+      "findings": "原文の結びを踏まえ、末段の言い回しと目次要約を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "63a5dcba9a25d19e126b532ec4aee837068dd4766251009805be23c650ba3345",
+      "result_sha256": "63a5dcba9a25d19e126b532ec4aee837068dd4766251009805be23c650ba3345",
+      "target_snapshot": "versions/927-10-before.json",
+      "result_snapshot": "versions/927-10-after.json",
+      "findings": "最終版の全文、改行、全ルビと注、原文字位置の対応を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8963,
+      "canvas": 396,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊申",
+      "reading": "つちのえさる",
+      "source_id": 8963,
+      "canvas": 396,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "臨時祭",
+      "reading": "りんじさい",
+      "source_id": 8963,
+      "canvas": 396,
+      "locations": "p-01",
+      "reading_basis": "「臨時ノ祭」の構成と傍訓「リン」「マツリ」。連続見出しには一般の祭名「りんじさい」を用いる。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8a68552305189202ef15a48e07c7533c45deed59119d4789aade488ac7250df2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "馬長",
+      "reading": "あげうま",
+      "source_id": 8963,
+      "canvas": 396,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「アゲムマ」を現代仮名遣いにした。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8a68552305189202ef15a48e07c7533c45deed59119d4789aade488ac7250df2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 8963,
+      "canvas": 396,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「ヤブサメ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8a68552305189202ef15a48e07c7533c45deed59119d4789aade488ac7250df2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "競馬",
+      "reading": "けいば",
+      "source_id": 8964,
+      "canvas": 396,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「ケイバ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8a68552305189202ef15a48e07c7533c45deed59119d4789aade488ac7250df2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "軽服",
+      "reading": "けいふく",
+      "source_id": 8964,
+      "canvas": 396,
+      "locations": "p-02",
+      "reading_basis": "底本の表記「輕服」の傍訓「ケイフク」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8a68552305189202ef15a48e07c7533c45deed59119d4789aade488ac7250df2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "source_id": 8965,
+      "canvas": 396,
+      "locations": "p-02",
+      "reading_basis": "底本傍訓「ホウヘイ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8a68552305189202ef15a48e07c7533c45deed59119d4789aade488ac7250df2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      396
+    ],
+    "scan_sha256": {
+      "396": "25e3e8db2974d4c2491713a433dd5bfcba72bd25353aceaa929f894dda536fd1"
+    },
+    "evidence_file": "927-facsimile-review.md",
+    "evidence_sha256": "b03ffef083eb300beaf198260c89f99dd1548b0e37a9f4db87e814d69c3bf804",
+    "findings": "国書DBの影印[396]で8963〜8965の全3列76字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7f21a400b2d97792eae70ed6e7eab03d8abb037fcc04ed604a1fc35cc0a42d18",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-396-overview.jpg": "ff8495260d2369ee16391d4e2f8abdb222c64ce5a11dcce3d265da855d5886b1",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "8a68552305189202ef15a48e07c7533c45deed59119d4789aade488ac7250df2"
+    }
+  },
+  "final_manuscript_sha256": "63a5dcba9a25d19e126b532ec4aee837068dd4766251009805be23c650ba3345",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

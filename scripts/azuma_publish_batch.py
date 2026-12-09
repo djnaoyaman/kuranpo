@@ -97,20 +97,52 @@ VOLUME_TRANSITION_SCANS: tuple[int, int, int, int] | None = (198, 198, 198, 198)
 VOLUME_FOUR_END = 4484
 VOLUME_FIVE_START = 4487
 
+# 書誌200005040、公式翻刻ID5154–5157。巻五末題は226コマ右、
+# 巻六扉二行と日条冒頭は229コマ左。227–228コマには本文なし。
+VOLUME_SIX_TRANSITION_SCANS = (226, 229, 229, 229)
+VOLUME_FIVE_END = 5154
+VOLUME_SIX_START = 5157
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END}
+VOLUME_STARTS = {5: (VOLUME_FIVE_START, "文治元年"), 6: (VOLUME_SIX_START, "文治二年")}
+
+
+def transition_scans(volume):
+    label = f"巻{japanese_number(volume)}"
+    scans = {5: VOLUME_TRANSITION_SCANS, 6: VOLUME_SIX_TRANSITION_SCANS}[volume]
+    need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
+    return scans
+
 
 def volume_front_spec(episode):
     source_start = episode["source_start"]
     if source_start == 3363:
         return VolumeFront(4, "元暦二年", (3361, 3362), (151, 151))
-    is_volume_five = episode["period"].startswith("巻5・")
-    if not is_volume_five:
-        need(source_start != VOLUME_FIVE_START, "ID4487は巻五の日条開始")
+    volume, manuscript_era, _ = volume_info(episode)
+    for target, (start, _era) in VOLUME_STARTS.items():
+        need(source_start != start or volume == target, f"ID{start}は巻{japanese_number(target)}の日条開始")
+    if volume not in VOLUME_STARTS:
         return None
-    need(VOLUME_TRANSITION_SCANS is not None, "巻五の扉と日条開始の底本コマが未照合")
-    need(source_start >= VOLUME_FIVE_START, "巻五の巻扉は日条に含めない")
-    if source_start == VOLUME_FIVE_START:
-        _end, front_a, front_b, body = VOLUME_TRANSITION_SCANS
-        return VolumeFront(5, "文治元年", (4485, 4486), (front_a, front_b), body)
+    start, era = VOLUME_STARTS[volume]
+    label = f"巻{japanese_number(volume)}"
+    _end, front_a, front_b, body = transition_scans(volume)
+    need(source_start >= start, f"{label}の巻扉は日条に含めない")
+    if volume == 5 or source_start == start:
+        need(manuscript_era == era, f"{label}の日条年記は{era}")
+    if source_start == start:
+        return VolumeFront(volume, era, (start - 2, start - 1), (front_a, front_b), body)
+    return None
+
+
+def volume_end_spec(episode):
+    volume, _, _ = volume_info(episode)
+    source_end = episode["source_end"]
+    if volume in VOLUME_ENDS:
+        need(source_end < VOLUME_ENDS[volume], f"巻{japanese_number(volume)}の末題は日条に含めない")
+    for ending_volume, source_id in VOLUME_ENDS.items():
+        if source_end == source_id - 1:
+            label = f"巻{japanese_number(ending_volume)}"
+            need(volume == ending_volume, f"ID{source_id}は{label}の末題")
+            return source_id, label, transition_scans(ending_volume + 1)[0]
     return None
 
 
@@ -181,18 +213,18 @@ def validate(episodes, rows, first, last):
             separate_rows.update(spec.source_ids)
         else:
             need("volume_front" not in e, "巻扉を同じ巻の初話に登録してください")
-        if e["source_end"] == VOLUME_FOUR_END - 1:
+        end_spec = volume_end_spec(e)
+        if end_spec is not None:
+            source_id, label, canvas = end_spec
             end = e.get("volume_end", {})
-            need(VOLUME_TRANSITION_SCANS is not None, "巻四末題の底本コマが未照合")
-            need(e["period"].startswith("巻4・") and end.get("source_id") == VOLUME_FOUR_END
+            need(end.get("source_id") == source_id
                  and all(end.get(key, "").strip() for key in ("translation", "review_evidence")),
-                 "巻四末題の訳・審査根拠と翻刻ID4484が必要")
-            need(VOLUME_FOUR_END in rows
-                 and scan_number(rows[VOLUME_FOUR_END]) == VOLUME_TRANSITION_SCANS[0],
-                 "巻四末題の底本コマが不一致")
-            separate_rows.add(VOLUME_FOUR_END)
+                 f"{label}末題の訳・審査根拠と翻刻ID{source_id}が必要")
+            need(source_id in rows and scan_number(rows[source_id]) == canvas,
+                 f"{label}末題の底本コマが不一致")
+            separate_rows.add(source_id)
         else:
-            need("volume_end" not in e, "巻四末題を巻の最終話に登録してください")
+            need("volume_end" not in e, "末題を巻の最終話に登録してください")
         review = e["review"]
         for kind in ("校正", "推敲"):
             need(sorted(r["pass"] for r in review if r["kind"] == kind) == [1, 2, 3, 4, 5], tag + " 十回の編集記録")
@@ -287,10 +319,10 @@ def render_article(e, rows, all_titles):
         first_id, last_id = spec.source_ids
         out.append(f'<details class="note"><summary>{spec.label}扉の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』{spec.label}、{refs}。翻刻ID {first_id}–{last_id}。</p><div class="original">{escape(original)}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
     if "volume_end" in e:
-        line = rows[VOLUME_FOUR_END]
-        canvas = scan_number(line)
+        source_id, label, canvas = volume_end_spec(e)
+        line = rows[source_id]
         source = escape(line["source"].replace('△', '　'))
-        out.append(f'<details class="note"><summary>巻四の末題</summary><div class="note-body"><p>{e["volume_end"]["translation"]}</p><p>寛永三年刊『東鑑』巻四、<a href="{NIJL}{canvas}">{canvas}コマ</a>。翻刻ID {VOLUME_FOUR_END}。</p><div class="original">{source}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
+        out.append(f'<details class="note"><summary>{label}の末題</summary><div class="note-body"><p>{e["volume_end"]["translation"]}</p><p>寛永三年刊『東鑑』{label}、<a href="{NIJL}{canvas}">{canvas}コマ</a>。翻刻ID {source_id}。</p><div class="original">{source}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
     scans = sorted({scan_number(rows[ident]) for s in e["sections"] for ident in range(s["source_start"], s["source_end"] + 1)})
     refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in scans)
     out.append('<details class="note"><summary>原文と底本を見る</summary><div class="note-body">')
@@ -384,8 +416,10 @@ def main():
     previous_volume = prior_volume[1] if prior_volume else None
     for episode in episodes:
         volume, _era, _year = volume_info(episode)
-        if volume == 5 and previous_volume != "5":
-            need(episode["source_start"] == VOLUME_FIVE_START, "巻五の開始は扉直後のID4487から")
+        if volume in VOLUME_STARTS and previous_volume != str(volume):
+            start, _first_era = VOLUME_STARTS[volume]
+            need(episode["source_start"] == start,
+                 f"巻{japanese_number(volume)}の開始は扉直後のID{start}から")
         previous_volume = str(volume)
     catalog = json.loads((NOTES / 'discovery.json').read_text())
     anchors = json.loads((NOTES / 'reading-anchors.json').read_text())

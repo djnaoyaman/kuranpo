@@ -1,0 +1,347 @@
+{
+  "number": 1046,
+  "chapter": 3,
+  "title": "兼任は逃れたとの知らせ",
+  "period": "巻10・文治六年二月二十三日",
+  "date_label": "文治六年（一一九〇）二月二十三日",
+  "summary": "奥州の合戦について、胤正らが急使を送った。相手方の主立つ者の多くが敗れ、兼任は逃れ、能直らは策を尽くしたという。",
+  "translated": "2026-12-10",
+  "source_start": 10212,
+  "source_end": 10214,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "二月二十三日",
+      "heading": "奥州から急使が来る",
+      "weather": "戊戌",
+      "source_start": 10212,
+      "source_end": 10214,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>奥州<rt>おうしゅう</rt></ruby>の合戦について、<ruby>胤正<rt>たねまさ</rt></ruby>、<ruby>清重<rt>きよしげ</rt></ruby>、<ruby>親家<rt>ちかいえ</rt></ruby>らが<ruby>飛脚<rt>ひきゃく</rt></ruby>を送りました。",
+          "source_ids": [
+            10212,
+            10213
+          ],
+          "source_spans": [
+            {
+              "source_id": 10212,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 10213,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "使いはこう申し上げました。「賊徒の主だった者たちは、おおかた敗れました。<ruby>兼任<rt>かねとう</rt></ruby>は逃げ去りました。その間、<ruby>能直<rt>よしなお</rt></ruby>、<ruby>国平<rt>くにひら</rt></ruby>らは戦いに策を尽くしました。」",
+          "source_ids": [
+            10213,
+            10214
+          ],
+          "source_spans": [
+            {
+              "source_id": 10213,
+              "start": 3,
+              "end": 22
+            },
+            {
+              "source_id": 10214,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月二十三日の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「賊徒」は飛脚を通じて記された相手方への呼称です。「大底」は底本の字で、ここでは「おおかた」と訳しました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "奥州の合戦を知らせに行く飛脚に寄せて（想像図）",
+    "alt": "雪の残る野で、荷をつけた馬に乗る旅人が浅い水辺にさしかかる。",
+    "focus_y": 0.56,
+    "file": "1046-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）二月二十三日",
+  "title_html": "兼任は逃れたとの知らせ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "384aeea3137b51dc56a32034e0d3f43fdcca6e6f7cd50df01596e1f28baf2602",
+      "result_sha256": "acb33f41f250770ef763ad0713ca0cb1a5c11be7c080a1719cec83bd4122fea9",
+      "target_snapshot": "versions/1046-01-before.json",
+      "result_snapshot": "versions/1046-01-after.json",
+      "findings": "寛永刊本450〜452コマの該当する列を実見。日頭・列末・次話頭を確認し、一列ごとの対応を記録。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "acb33f41f250770ef763ad0713ca0cb1a5c11be7c080a1719cec83bd4122fea9",
+      "result_sha256": "fdd33983976200aebfb242aad7e5f7f5fdafed568f554098aee6aa8a85896c99",
+      "target_snapshot": "versions/1046-02-before.json",
+      "result_snapshot": "versions/1046-02-after.json",
+      "findings": "主語と一日の始まりを先に置き、冒頭で出来事の方向を示す文章に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fdd33983976200aebfb242aad7e5f7f5fdafed568f554098aee6aa8a85896c99",
+      "result_sha256": "892e51d6daf51c125c8dd678b1226287e3d2408ef07785d2eb1ec9ca5f6c38be",
+      "target_snapshot": "versions/1046-03-before.json",
+      "result_snapshot": "versions/1046-03-after.json",
+      "findings": "日付を底本、干支の読みを六十干支表、役名・固有名の読みを版面の傍訓・採用済み根拠に照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "892e51d6daf51c125c8dd678b1226287e3d2408ef07785d2eb1ec9ca5f6c38be",
+      "result_sha256": "f38a48d136a9160e53241b1d5f0b630bec35683146ca0dc57fc0b31d5f221063",
+      "target_snapshot": "versions/1046-04-before.json",
+      "result_snapshot": "versions/1046-04-after.json",
+      "findings": "本文の運びを止めないよう、役名と読みにくい語、異なる版の読みを訳注として配置。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f38a48d136a9160e53241b1d5f0b630bec35683146ca0dc57fc0b31d5f221063",
+      "result_sha256": "f38a48d136a9160e53241b1d5f0b630bec35683146ca0dc57fc0b31d5f221063",
+      "target_snapshot": "versions/1046-05-before.json",
+      "result_snapshot": "versions/1046-05-after.json",
+      "findings": "「大底」と比較欄の「大抵」、兼任と能直のそれぞれの傍訓を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f38a48d136a9160e53241b1d5f0b630bec35683146ca0dc57fc0b31d5f221063",
+      "result_sha256": "51371ba172e4152149aad900d7c06770143d7e27563c5c64fc9d3a87c800fd91",
+      "target_snapshot": "versions/1046-06-before.json",
+      "result_snapshot": "versions/1046-06-after.json",
+      "findings": "相手方の敗北、兼任の逃走、能直らの策を分け、使者の報告であることが伝わる形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "51371ba172e4152149aad900d7c06770143d7e27563c5c64fc9d3a87c800fd91",
+      "result_sha256": "51371ba172e4152149aad900d7c06770143d7e27563c5c64fc9d3a87c800fd91",
+      "target_snapshot": "versions/1046-07-before.json",
+      "result_snapshot": "versions/1046-07-after.json",
+      "findings": "等進から飛脚、其間から能直への接続を確認。日条の前後を含め、三列の報告から外れない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "51371ba172e4152149aad900d7c06770143d7e27563c5c64fc9d3a87c800fd91",
+      "result_sha256": "8599d5ab3f356cbeb57f5312794a91c97cdeb23a49318e8bb5aeb3f152558ba3",
+      "target_snapshot": "versions/1046-08-before.json",
+      "result_snapshot": "versions/1046-08-after.json",
+      "findings": "記事内の一つの動きに沿って題を付け直し、現代の言葉でも元の日条までたどれるようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8599d5ab3f356cbeb57f5312794a91c97cdeb23a49318e8bb5aeb3f152558ba3",
+      "result_sha256": "924eafaf6785260013ade06ffbe3501311f37ff2c95650862af036e3cd9c5930",
+      "target_snapshot": "versions/1046-09-before.json",
+      "result_snapshot": "versions/1046-09-after.json",
+      "findings": "各場面を音読するつもりで文を切り、分からない目的や主体は断定せずに目次要約を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "924eafaf6785260013ade06ffbe3501311f37ff2c95650862af036e3cd9c5930",
+      "result_sha256": "924eafaf6785260013ade06ffbe3501311f37ff2c95650862af036e3cd9c5930",
+      "target_snapshot": "versions/1046-10-before.json",
+      "result_snapshot": "versions/1046-10-after.json",
+      "findings": "最終版で列の字位置を全件再検証。原文を要約で置き換えていないこと、全ルビと訳注に証拠があることを検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10212,
+      "canvas": 451,
+      "locations": "date_label_html",
+      "reading_basis": "底本年月と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 10212,
+      "canvas": 451,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 10212,
+      "canvas": 451,
+      "locations": "p-01",
+      "reading_basis": "陸奥の通称の通用訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "胤正",
+      "reading": "たねまさ",
+      "source_id": 10212,
+      "canvas": 451,
+      "locations": "p-01",
+      "reading_basis": "当該列にタネマサの傍訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "清重",
+      "reading": "きよしげ",
+      "source_id": 10212,
+      "canvas": 451,
+      "locations": "p-01",
+      "reading_basis": "当該列にキヨシゲの傍訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "親家",
+      "reading": "ちかいえ",
+      "source_id": 10212,
+      "canvas": 451,
+      "locations": "p-01",
+      "reading_basis": "当該列のチカイヱを現代仮名遣いにする。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 10213,
+      "canvas": 451,
+      "locations": "p-01",
+      "reading_basis": "急使をいう通用訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "兼任",
+      "reading": "かねとう",
+      "source_id": 10213,
+      "canvas": 451,
+      "locations": "p-02",
+      "reading_basis": "当該列のカネタフを現代仮名遣いにする。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "能直",
+      "reading": "よしなお",
+      "source_id": 10214,
+      "canvas": 451,
+      "locations": "p-02",
+      "reading_basis": "当該列のヨシナフを現代仮名遣いにする。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "国平",
+      "reading": "くにひら",
+      "source_id": 10214,
+      "canvas": 451,
+      "locations": "p-02",
+      "reading_basis": "底本は國平、当該列の傍訓クニヒラに従う。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/451",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      451
+    ],
+    "scan_sha256": {
+      "451": "eae3777665464364ac0b4dabe0f2658d488d5c6ed442eebf2a22993802233d12"
+    },
+    "evidence_file": "1046-facsimile-review.md",
+    "evidence_sha256": "4dd6a9e8023f2e64e8bcfc9f7a0ced36c9e57b11f8a1bdf065b59731002e3b77",
+    "findings": "国書DBの影印[451]で10212〜10214の全3列58字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "e4459e379d57d307b4990914f211621dc818a8082c7a9b9f67342951c4872ae5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "451-left.jpg": "724bbf7ab60a6a270b2e313035dbc5db1bc4f3079e63adbd7a241a93a3c0f448",
+      "451-right.jpg": "4293361989cbcadaf6e1dbdf2177495e9a007ca7189c9f67f763e235491ca13d",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "45dc7cc9a6990451c255180a5e7e819f1dc37f2b39952ee6c64f344de9d955cd"
+    }
+  },
+  "final_manuscript_sha256": "924eafaf6785260013ade06ffbe3501311f37ff2c95650862af036e3cd9c5930",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

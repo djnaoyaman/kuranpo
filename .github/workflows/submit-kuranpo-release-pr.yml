@@ -1,0 +1,53 @@
+name: Submit Azumakagami release PR
+
+on:
+  push:
+    branches:
+      - codex/kuranpo-release-pr-setup-1024-1026
+    paths:
+      - .github/workflows/submit-kuranpo-release-pr.yml
+
+permissions: {}
+
+concurrency:
+  group: kuranpo-release-pr-1024-1026
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'djnaoyaman/kuranpo' && github.actor == 'djnaoyaman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Mint a repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: '6110289'
+          private-key: ${{ secrets.KURANPO_RELEASE_PR_APP_KEY }}
+          owner: djnaoyaman
+          repositories: kuranpo
+          permission-pull-requests: write
+      - name: Submit the checked release candidate as a draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo=djnaoyaman/kuranpo
+          branch=release/azumakagami-1024-1026
+          base_sha=076bcd8ceb004a8dc25b0b0e6c9715c72816616b
+          head_sha=c31bacd3c577c4500c85e6840195049d634598a5
+          refs=$(git ls-remote --exit-code --heads "https://github.com/$repo.git" refs/heads/main "refs/heads/$branch")
+          base=$(awk '$2 == "refs/heads/main" { print $1 }' <<<"$refs")
+          head=$(awk -v branch_ref="refs/heads/$branch" '$2 == branch_ref { print $1 }' <<<"$refs")
+          [[ "$base" == "$base_sha" && "$head" == "$head_sha" ]]
+          prs=$(gh api --method GET "repos/$repo/pulls" -f state=open -f base=main -f "head=djnaoyaman:$branch")
+          [[ "$(jq length <<<"$prs")" == 0 ]]
+          pr=$(gh api --method POST "repos/$repo/pulls" -f "head=$branch" -f base=main -F draft=true \
+            -f 'title=吾妻鏡 第1024〜1026話を公開' \
+            -f 'body=編集ルールブック第1.6版に基づく第1024〜1026話の公開候補です。既刊1023話の保全、底本29行、3話の校正と挿絵、5画面幅、回帰検査を確認しました。挿絵と共有画像6点は画像専用配信の実URLと承認版SHA-256を照合しました。')
+          jq -e --arg head "$head_sha" --arg base "$base_sha" \
+            '.user.login == "kuranpo-release-pr[bot]" and .user.type == "Bot" and .draft and .head.sha == $head and .base.sha == $base' \
+            <<<"$pr" >/dev/null
+          jq -r '.html_url' <<<"$pr"

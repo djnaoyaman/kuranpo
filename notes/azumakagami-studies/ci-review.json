@@ -1,0 +1,29 @@
+{
+  "checked_on": "2026-12-09",
+  "tested_commit": "a34857a54ebc7ff51832193d7465014d2e8cff8c",
+  "baseline_commit": "6cf564e16bc7cbd16e44d7a95ba97f139d84ffec",
+  "baseline_parent": "88d42191284501fbcfc2ebaa5751143482ef81c0",
+  "source_studies_generation": "passed in CI",
+  "sitemap_and_page_dates": "passed in CI",
+  "azumakagami_reader": "passed in CI",
+  "responsive_suite": {
+    "passed": 146,
+    "failed": 8,
+    "all_failure_names_match_baseline": true,
+    "baseline_job_url": "https://github.com/djnaoyaman/kuranpo/actions/runs/48219125146/job/148014478547",
+    "current_job_url": "https://github.com/djnaoyaman/kuranpo/actions/runs/48228361538/job/148045638264",
+    "failures": [
+      "tests/featured-event.spec.js:9:3 › featured event fits the 320px viewport and opens the archived note",
+      "tests/featured-event.spec.js:9:3 › featured event fits the 1024px viewport and opens the archived note",
+      "tests/featured-event.spec.js:48:1 › home advertises active and upcoming visits separately while remaining compact",
+      "tests/featured-event.spec.js:72:1 › JST independently switches temple notices and expiries on home and direct routes",
+      "tests/featured-event.spec.js:148:1 › Sugimoto-dera shows only the four official dates, in the four stopping routes and compact home",
+      "tests/featured-event.spec.js:295:1 › Tsurugaoka sacred treasures listing links to G2, shows closures and lasts through Jan 24 JST",
+      "tests/featured-event.spec.js:331:1 › Muju notice follows Amadera and expires after its own JST last day",
+      "tests/responsive.spec.js:9:62 › viewport 320"
+    ]
+  },
+  "scope": "既存のイベント欄の配置・件数・ルビを含む表示、既存人物ページの320px幅に関する不一致。該当する既存HTML・共通CSS・JavaScript・当該テストは本PRで変更していない。全体検査の完全合格とは報告しない。",
+  "new_pages": "別途、Firefoxで320・390・1440pxの一覧・代表記事・出典台帳・読み方の表示と操作を確認済み。",
+  "handling": "既存の検査を削除・緩和せず、不一致を記録。GitHubの通常のPRマージ手順で公開を行い、保護設定は変更しない。"
+}

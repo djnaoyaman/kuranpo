@@ -1,0 +1,328 @@
+{
+  "number": 751,
+  "title": "稲荷と祇園の社の修理",
+  "chapter": 3,
+  "date_label": "文治三年（一一八七）八月二十六日",
+  "summary": "文治三年八月二十六日。義定に稲荷の社の修理が命じられた。稲荷と祇園の両社は傷み、成功の仕組みで修理を進めることになった。",
+  "period": "巻7・文治三年八月二十六日",
+  "translated": "2026-12-09",
+  "source_start": 7275,
+  "source_end": 7278,
+  "source_volume": 7,
+  "physical_book": 5,
+  "notes": [
+    "「権黄門」は、ここでは<ruby>権中納言<rt>ごんちゅうなごん</rt></ruby>の呼び名です。「重仕」は底本の字で、『国史大系』では「重任」とあります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/321\">底本49頁2列</a>",
+    "<ruby>成功<rt>じょうごう</rt></ruby>は、寺社の修理など朝廷の事業に費用や働きを負担し、その功により官職を得たり重ねて任じられたりする仕組みです。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/321\">底本49頁2〜4列</a>・<a href=\"https://djnaoyaman.github.io/kuranpo/azumakagami/541.html\">既刊第541話</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "傷んだ社の軒（想像図）",
+    "alt": "古びた木の軒を下から見上げると、材の端が不揃いで、屋根に苔が見える。",
+    "focus_y": 0.54,
+    "file": "751-episode.webp"
+  },
+  "sections": [
+    {
+      "date": "八月二十六日",
+      "heading": "八月二十六日",
+      "weather": "甲午",
+      "source_start": 7275,
+      "source_end": 7278,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>遠江<rt>とおとうみ</rt></ruby>の<ruby>守<rt>かみ</rt></ruby><ruby>義定<rt>よしさだ</rt></ruby>に<ruby>稲荷<rt>いなり</rt></ruby>の社を修理させるよう、<ruby>権中納言<rt>ごんちゅうなごん</rt></ruby>の<ruby>経房<rt>つねふさ</rt></ruby>を通じて命じられた。これは、再びその役を務める際の功績となる奉仕を募るものであった。",
+          "source_ids": [
+            7275,
+            7276
+          ],
+          "source_spans": [
+            {
+              "source_id": 7275,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 7276,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "稲荷と<ruby>祇園<rt>ぎおん</rt></ruby>の両社が傷んでいたため、いずれも<ruby>成功<rt>じょうごう</rt></ruby>の仕組みで修理を成し遂げることになった。",
+          "source_ids": [
+            7277,
+            7278
+          ],
+          "source_spans": [
+            {
+              "source_id": 7277,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "source_id": 7278,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>稲荷<rt>いなり</rt></ruby>と<ruby>祇園<rt>ぎおん</rt></ruby>の社の修理",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年（一一八七）八月二十六日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7399f2a066d4161b767e651a16627c8e60b0185d427ab37dc1058ee51f14a5b6",
+      "result_sha256": "dc3bd0b3d9ddd93f76ed94f000f336d20c27ae413d6e48be2cbe1097af6728c5",
+      "target_snapshot": "versions/751-01-before.json",
+      "result_snapshot": "versions/751-01-after.json",
+      "findings": "321コマ左49頁1〜4列を実見。命令と重仕の趣旨、両社と成功の二つの内容を73字の段落対応にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "dc3bd0b3d9ddd93f76ed94f000f336d20c27ae413d6e48be2cbe1097af6728c5",
+      "result_sha256": "6300679098ad90780e102a116513acb577bb2e444a055648b4d0659084de143d",
+      "target_snapshot": "versions/751-02-before.json",
+      "result_snapshot": "versions/751-02-after.json",
+      "findings": "修理の対象と人名を先に出し、経房を介して命令が伝えられたと分かる文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6300679098ad90780e102a116513acb577bb2e444a055648b4d0659084de143d",
+      "result_sha256": "87e84a55c08eb95dc31b6e4b860a03fa8360cf7f0bcdc03ce8c2149e44655b6a",
+      "target_snapshot": "versions/751-03-before.json",
+      "result_snapshot": "versions/751-03-after.json",
+      "findings": "経房の割注を保持。権黄門の呼び名と重仕・重任の字の違いを注に記録した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "87e84a55c08eb95dc31b6e4b860a03fa8360cf7f0bcdc03ce8c2149e44655b6a",
+      "result_sha256": "2a17548ec06c4f035c7e98d86532d1d1de63438a4b8e5674693a07f9973e7dd4",
+      "target_snapshot": "versions/751-04-before.json",
+      "result_snapshot": "versions/751-04-after.json",
+      "findings": "稲荷と祇園の両方が傷んでいたと述べてから、成功による修理の方針を示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2a17548ec06c4f035c7e98d86532d1d1de63438a4b8e5674693a07f9973e7dd4",
+      "result_sha256": "3e6ad4dd0caa5f2fe9de0beb8841eae4dd59d2f9ab01e79f6cf57be50bea83c8",
+      "target_snapshot": "versions/751-05-before.json",
+      "result_snapshot": "versions/751-05-after.json",
+      "findings": "成功が単なる成否の語ではなく負担と官職に関わる制度を指すことを既刊で照合し、簡潔な訳注を置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3e6ad4dd0caa5f2fe9de0beb8841eae4dd59d2f9ab01e79f6cf57be50bea83c8",
+      "result_sha256": "86439e439ea357811fb19eefdbbb00fd301325107d7472e70a4b3445f375eed0",
+      "target_snapshot": "versions/751-06-before.json",
+      "result_snapshot": "versions/751-06-after.json",
+      "findings": "重仕の功を募る目的を「再びその役を務める際の功績となる奉仕」と簡潔にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "86439e439ea357811fb19eefdbbb00fd301325107d7472e70a4b3445f375eed0",
+      "result_sha256": "86439e439ea357811fb19eefdbbb00fd301325107d7472e70a4b3445f375eed0",
+      "target_snapshot": "versions/751-07-before.json",
+      "result_snapshot": "versions/751-07-after.json",
+      "findings": "修造の命令は稲荷、両社の修治は成功を通じて行う方針と照合。直後の二十七日条と混同せず、既に修理が終わったとはしていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "86439e439ea357811fb19eefdbbb00fd301325107d7472e70a4b3445f375eed0",
+      "result_sha256": "9065e8418a5ba1caf15097a4a8fe90e13b71a3532777a90ac18cff746eb91db2",
+      "target_snapshot": "versions/751-08-before.json",
+      "result_snapshot": "versions/751-08-after.json",
+      "findings": "後段で述べられる祇園も題に含め、稲荷だけの話にならないよう整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9065e8418a5ba1caf15097a4a8fe90e13b71a3532777a90ac18cff746eb91db2",
+      "result_sha256": "7735baf59fdca395adc372802df45c04eed96ca204397236b86a31e0b469fc2d",
+      "target_snapshot": "versions/751-09-before.json",
+      "result_snapshot": "versions/751-09-after.json",
+      "findings": "人名、社名、制度語の初出を中心に九つの読みを添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7735baf59fdca395adc372802df45c04eed96ca204397236b86a31e0b469fc2d",
+      "result_sha256": "7735baf59fdca395adc372802df45c04eed96ca204397236b86a31e0b469fc2d",
+      "target_snapshot": "versions/751-10-before.json",
+      "result_snapshot": "versions/751-10-after.json",
+      "findings": "八月二十六日甲午、経房の割注、重仕、成功と修治の末尾を全四列復照合。挿絵は両社の傷みを述べるp-02に対応。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7275,
+      "canvas": 321,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "遠江",
+      "reading": "とおとうみ",
+      "source_id": 7275,
+      "canvas": 321,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/589.html",
+      "reading_basis": "既刊第589話に同じ遠江の義定。",
+      "source_snapshot": "references/published-589.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "3477bcb28442c08ec67b0db5dc70bac179f6ce253527e1dcb8f43f3345c5f072"
+    },
+    {
+      "term": "守",
+      "reading": "かみ",
+      "source_id": 7275,
+      "canvas": 321,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/523.html",
+      "reading_basis": "既刊第523話の国司の職名。",
+      "source_snapshot": "references/published-523.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0681ead1fc3ade636d322ecf27aab129a8856879805286844d4e7928e093d648"
+    },
+    {
+      "term": "義定",
+      "reading": "よしさだ",
+      "source_id": 7275,
+      "canvas": 321,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/589.html",
+      "reading_basis": "既刊第589話の同じ人物と底本49頁1列のヨシサダ。",
+      "source_snapshot": "references/published-589.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "3477bcb28442c08ec67b0db5dc70bac179f6ce253527e1dcb8f43f3345c5f072"
+    },
+    {
+      "term": "稲荷",
+      "reading": "いなり",
+      "source_id": 7275,
+      "canvas": 321,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/321",
+      "reading_basis": "底本49頁1・3列にイナリの傍訓。",
+      "source_snapshot": "references/canvas-321.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "bdb25444d721aa8673fdaf921ed0e6b9f9bc518c7098350f74d341c7c24a0294"
+    },
+    {
+      "term": "経房",
+      "reading": "つねふさ",
+      "source_id": 7276,
+      "canvas": 321,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/510.html",
+      "reading_basis": "既刊第510話の同じ権中納言経房、底本49頁2列にツネフサ。",
+      "source_snapshot": "references/published-510.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "14f70bb0b8f9d56e7f1fe80bc68c6e8ede66bf369b92f0f721a1b353d8299492"
+    },
+    {
+      "term": "権中納言",
+      "reading": "ごんちゅうなごん",
+      "source_id": 7276,
+      "canvas": 321,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/510.html",
+      "reading_basis": "既刊第510話の同じ人物の職名。同巻の本文は権黄門。",
+      "source_snapshot": "references/published-510.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01、notes[1]",
+      "source_sha256": "14f70bb0b8f9d56e7f1fe80bc68c6e8ede66bf369b92f0f721a1b353d8299492"
+    },
+    {
+      "term": "祇園",
+      "reading": "ぎおん",
+      "source_id": 7277,
+      "canvas": 321,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/321",
+      "reading_basis": "底本49頁3列の傍訓ギヲン。",
+      "source_snapshot": "references/canvas-321.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-02",
+      "source_sha256": "bdb25444d721aa8673fdaf921ed0e6b9f9bc518c7098350f74d341c7c24a0294"
+    },
+    {
+      "term": "成功",
+      "reading": "じょうごう",
+      "source_id": 7277,
+      "canvas": 321,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/541.html",
+      "reading_basis": "既刊第541話に同じ官職・事業についての制度語。",
+      "source_snapshot": "references/published-541.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02、notes[2]",
+      "source_sha256": "31db5061866b0154f39e9eab5ab0d132e2e9954ab047748852d89bfa46490cf3"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      321
+    ],
+    "scan_sha256": {
+      "321": "5e174d553f2ade1d0ecf62df1b53dce6be7022f1eb128309a0b8dbd928ce74e2"
+    },
+    "evidence_file": "751-facsimile-review.md",
+    "evidence_sha256": "5a4581253687aca2bac9f1b5304417d4dfe633e719321ba795b0aebaa58a7e73",
+    "findings": "321コマ左49頁1〜4列を実見。八月二十六日甲午、経房の割注、義定の稲荷修造、重仕、稲荷・祇園両社の破壊、成功と修治の結びを全行照合。重仕は大系本の重任と分けた。次は二十七日。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fba3505a76bad813d0f5e8d4b64baea1fd4e2b0bca2e7ef3e3c9a13f59ac9a1d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "3ff4820642ddcfa4ef2b11317b59eb9f8d8f713bb2050bebb0ad093e4522e515"
+  },
+  "final_manuscript_sha256": "7735baf59fdca395adc372802df45c04eed96ca204397236b86a31e0b469fc2d",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,304 @@
+{
+  "number": 664,
+  "chapter": 3,
+  "title": "日光山に田を十五町",
+  "date_label": "文治二年（一一八六）九月三十日",
+  "period": "巻6・文治二年九月三十日",
+  "source_start": 6540,
+  "source_end": 6542,
+  "translated": "2026-12-09",
+  "summary": "下野国の寒河郡で、十五町の田地が日光山の三昧田に充てられた。郡は前年に野木の宮へ寄進されており、今回の十五町については国領との区分を改めるという。",
+  "notes": [
+    "「町」はここでは田地の広さの単位です。三昧田は、寺での仏事などを支えるための田です。",
+    "「国領」は国の支配下にある土地です。記事の「切改」は、十五町について国領との区分を改める趣旨に取りました。",
+    "<ruby>癸酉<rt>みずのととり</rt></ruby>はこの日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>"
+  ],
+  "sections": [
+    {
+      "date": "九月三十日",
+      "heading": "九月三十日",
+      "weather": "癸酉",
+      "source_start": 6540,
+      "source_end": 6542,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>下野<rt>しもつけ</rt></ruby>国<ruby>寒河郡<rt>さむかわぐん</rt></ruby>の田地十五町が、日光山の<ruby>三昧田<rt>さんまいでん</rt></ruby>に充てられた。",
+          "quoted_document": false,
+          "source_ids": [
+            6540,
+            6541
+          ],
+          "source_spans": [
+            {
+              "source_id": 6540,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 6541,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この郡は、前年に<ruby>野木の宮<rt>のぎのみや</rt></ruby>へ寄進されていた。",
+          "quoted_document": false,
+          "source_ids": [
+            6541
+          ],
+          "source_spans": [
+            {
+              "source_id": 6541,
+              "start": 7,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そのうち、今回の十五町は、国領との区分を改めるべきだという。",
+          "quoted_document": false,
+          "source_ids": [
+            6541,
+            6542
+          ],
+          "source_spans": [
+            {
+              "source_id": 6541,
+              "start": 20,
+              "end": 22
+            },
+            {
+              "source_id": 6542,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）九月三十日",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0d63474d003b7165e785afbb3053ff537165872f9752a8ae4598a6d68c674488",
+      "result_sha256": "13b01d1abf4dc868d376eeed098bbf7d05c257ce6caa132f46bba2398cea575b",
+      "target_snapshot": "versions/664-01-before.json",
+      "result_snapshot": "versions/664-01-after.json",
+      "findings": "最初の文で国と郡、土地と広さをまとめた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "13b01d1abf4dc868d376eeed098bbf7d05c257ce6caa132f46bba2398cea575b",
+      "result_sha256": "94bf9a38174363d0512fa5b40dc2a3ee881c41e252f597f513e3d271a5893101",
+      "target_snapshot": "versions/664-02-before.json",
+      "result_snapshot": "versions/664-02-after.json",
+      "findings": "287右116頁6列、卅日、癸酉、下野國寒河郡内、田地十五町と7列初頭の日光山三昧田を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "94bf9a38174363d0512fa5b40dc2a3ee881c41e252f597f513e3d271a5893101",
+      "result_sha256": "acdbf7097811ec28c115a20ea9b29e40f200793e2d063cf09e53ce7d300d40c0",
+      "target_snapshot": "versions/664-03-before.json",
+      "result_snapshot": "versions/664-03-after.json",
+      "findings": "「付」の対象が三昧田であり、土地用途の説明として読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "acdbf7097811ec28c115a20ea9b29e40f200793e2d063cf09e53ce7d300d40c0",
+      "result_sha256": "be65911ba05708e50c333113ccc9633488a3a30af11a598690b41c8d2b8e58b7",
+      "target_snapshot": "versions/664-04-before.json",
+      "result_snapshot": "versions/664-04-after.json",
+      "findings": "287右116頁7列の當郡・去年・被寄進・野木宮を確認。先行する寄進の時期を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "be65911ba05708e50c333113ccc9633488a3a30af11a598690b41c8d2b8e58b7",
+      "result_sha256": "654cf1bf8de2ca89810b2bf792afe7ef35a4d521cc1b13c30c322fb80fd21a9b",
+      "target_snapshot": "versions/664-05-before.json",
+      "result_snapshot": "versions/664-05-after.json",
+      "findings": "前年の郡の寄進から今回の十五町に話を絞り、簡潔な伝聞の結びを残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "654cf1bf8de2ca89810b2bf792afe7ef35a4d521cc1b13c30c322fb80fd21a9b",
+      "result_sha256": "490447e60a8daf87a23c7db76150d9bccd2a9d7373293091bbfbef8fbe97e2cc",
+      "target_snapshot": "versions/664-06-before.json",
+      "result_snapshot": "versions/664-06-after.json",
+      "findings": "287右116頁7列末〜8列。於件十五町、可被切改國領、云々を照合。変更の対象を十五町とし、具体の線引きや手続は付け加えない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "490447e60a8daf87a23c7db76150d9bccd2a9d7373293091bbfbef8fbe97e2cc",
+      "result_sha256": "4bcc1b1868576f1b9289b4c6081604efad71ead9a0549e681e5c569810e87d22",
+      "target_snapshot": "versions/664-07-before.json",
+      "result_snapshot": "versions/664-07-after.json",
+      "findings": "「当郡」と「件十五町」の範囲の関係が読み取れるつなぎにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4bcc1b1868576f1b9289b4c6081604efad71ead9a0549e681e5c569810e87d22",
+      "result_sha256": "d98b769f7b5673ccf80000791199754211d9d9d22da55da83fe4f5c67c731951",
+      "target_snapshot": "versions/664-08-before.json",
+      "result_snapshot": "versions/664-08-after.json",
+      "findings": "「可被」と末尾の小字「云々」を照合し、実施が確認されたとは訳さず、扱いを改める旨の伝聞とした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d98b769f7b5673ccf80000791199754211d9d9d22da55da83fe4f5c67c731951",
+      "result_sha256": "95b47925151752ea8d56ea9406db39be1dba74d10a2aa12af98aa02a0233e8cf",
+      "target_snapshot": "versions/664-09-before.json",
+      "result_snapshot": "versions/664-09-after.json",
+      "findings": "語順を整え、受け手が話の中で読めるようにして通読した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "95b47925151752ea8d56ea9406db39be1dba74d10a2aa12af98aa02a0233e8cf",
+      "result_sha256": "7384a472271d452d27ef6a22481460bb3a943280f2cfe32e4d058545a41caca0",
+      "target_snapshot": "versions/664-10-before.json",
+      "result_snapshot": "versions/664-10-after.json",
+      "findings": "第五推敲後、287右116頁6〜8列の全3列61字と前後を再確認。九月三十日癸酉、前年の寄進、今回の十五町、末尾の伝聞を分け、次の十月大と一日条を混ぜない。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "下野",
+      "reading": "しもつけ",
+      "source_id": 6540,
+      "canvas": 287,
+      "source": "https://kotobank.jp/word/%E4%B8%8B%E9%87%8E-491080",
+      "source_snapshot": "references/lex-下野.html",
+      "source_sha256": "a7f32796f6f1b7f11c28888a946d61faa77828548d1d3b5f9c9f2ac21a198e74",
+      "reading_basis": "辞典の旧国名「下野」。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "寒河郡",
+      "reading": "さむかわぐん",
+      "source_id": 6540,
+      "canvas": 287,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/287",
+      "source_snapshot": "references/287.jpg",
+      "source_sha256": "547817551fa6e7ba196f2e1bf8a0cc0d92085d0ce9aebaad18f275805fb0395c",
+      "reading_basis": "底本傍訓サムカハ・グン。現代仮名に直して原表記を残す。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "三昧田",
+      "reading": "さんまいでん",
+      "source_id": 6541,
+      "canvas": 287,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/287",
+      "source_snapshot": "references/287.jpg",
+      "source_sha256": "547817551fa6e7ba196f2e1bf8a0cc0d92085d0ce9aebaad18f275805fb0395c",
+      "reading_basis": "底本傍訓マイ・デン。仏事の費用に充てる田の呼称。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "野木の宮",
+      "reading": "のぎのみや",
+      "source_id": 6541,
+      "canvas": 287,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/287",
+      "source_snapshot": "references/287.jpg",
+      "source_sha256": "547817551fa6e7ba196f2e1bf8a0cc0d92085d0ce9aebaad18f275805fb0395c",
+      "reading_basis": "底本傍訓ノギと標準欄「野木ノ宮」。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "日光山",
+      "reading": "",
+      "source_id": 6541,
+      "canvas": 287,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/287",
+      "source_snapshot": "references/287.jpg",
+      "source_sha256": "547817551fa6e7ba196f2e1bf8a0cc0d92085d0ce9aebaad18f275805fb0395c",
+      "reading_basis": "影印に日光山。本条には全体の読みの傍訓がない。史料上の呼称を保持し、山を含む読みは補わない。",
+      "status": "held",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6540,
+      "canvas": 287,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号の事典項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "癸酉",
+      "reading": "みずのととり",
+      "source_id": 6540,
+      "canvas": 287,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と記事冒頭。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "final_manuscript_sha256": "7384a472271d452d27ef6a22481460bb3a943280f2cfe32e4d058545a41caca0",
+  "development_status": "editorial_complete_art_review_pending",
+  "scan_verification": {
+    "scans": [
+      287
+    ],
+    "scan_sha256": {
+      "287": "547817551fa6e7ba196f2e1bf8a0cc0d92085d0ce9aebaad18f275805fb0395c"
+    },
+    "evidence_file": "664-facsimile-review.md",
+    "evidence_sha256": "3bc123ad38d1fbe31cbc104ef85c4e1c1d83c65c6de4d8b7e87e36075a509e64",
+    "findings": "翻刻6540〜6542を画像で全列照合し、段落の文字範囲を検査。"
+  },
+  "image": {
+    "file": "664-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "三昧田に充てられた田地（想像図）",
+    "alt": "低い畦が曲がり、稲の刈り株が残る田が奥へ続く。",
+    "focus_y": 0.54
+  }
+}

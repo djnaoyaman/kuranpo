@@ -1,0 +1,349 @@
+{
+  "number": 621,
+  "chapter": 3,
+  "title": "矢野別府をめぐる命令",
+  "date_label": "文治二年（一一八六）六月二十五日",
+  "period": "巻6・文治二年六月二十五日",
+  "source_start": 6219,
+  "source_end": 6222,
+  "translated": "2026-12-09",
+  "summary": "播磨の矢野別府で、地頭を名乗る海老名の能季が寺側に従わないとされた。院宣を受け、頼朝も不当な介入をやめるように命じた。",
+  "notes": [
+    "別府は、この話では歓喜光院の所領の一部です。底本には「播磨」とあり、「播磨国」とする校異があります。「矢野」は傍訓に従い、「別府」の地名としての読みは保留しました。",
+    "人名は、影印と公式翻刻の本文欄に「能季」とあります。標準欄は「義季」としていますが、ここでは影印の字を採り、傍訓「ヨシズヱ」に従いました。",
+    "寺側の扱いについて、底本は「不堪」と記し、別の本には「不随」とする校異があります。具体にどのような争いだったかは、この条からは分かりません。",
+    "院宣は上皇や法皇の意向を伝える命令です。押妨は土地などへの不当な介入や妨害を指します。",
+    "<ruby>辛未<rt>かのとひつじ</rt></ruby>はこの日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>"
+  ],
+  "sections": [
+    {
+      "date": "六月二十五日",
+      "heading": "六月二十五日",
+      "weather": "辛未",
+      "source_start": 6219,
+      "source_end": 6222,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>播磨<rt>はりま</rt></ruby>に、<ruby>歓喜光院<rt>かんぎこういん</rt></ruby>の所領である<ruby>矢野<rt>やの</rt></ruby>別府があった。",
+          "quoted_document": false,
+          "source_ids": [
+            6219
+          ],
+          "source_spans": [
+            {
+              "source_id": 6219,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>海老名<rt>えびな</rt></ruby>の四郎、<ruby>能季<rt>よしずえ</rt></ruby>が<ruby>地頭<rt>じとう</rt></ruby>を名乗り、寺側の定めに従わなかったとされた。",
+          "quoted_document": false,
+          "source_ids": [
+            6219,
+            6220
+          ],
+          "source_spans": [
+            {
+              "source_id": 6219,
+              "start": 21,
+              "end": 22
+            },
+            {
+              "source_id": 6220,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "この件で<ruby>院宣<rt>いんぜん</rt></ruby>が下り、頼朝も、今後は不当に土地へ介入することをやめるよう、重ねて命じたという。",
+          "quoted_document": false,
+          "source_ids": [
+            6220,
+            6221,
+            6222
+          ],
+          "source_spans": [
+            {
+              "source_id": 6220,
+              "start": 20,
+              "end": 23
+            },
+            {
+              "source_id": 6221,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 6222,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>矢野<rt>やの</rt></ruby>別府をめぐる命令",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）六月二十五日",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "10fd3f870af200e94a5e06be17705cd7df57c17d5862258135c3fb86cd5aad55",
+      "result_sha256": "d7119d55c796d8a00733327d140fcd35cba7d406da72dc365c4316407f6e5c9e",
+      "target_snapshot": "versions/621-01-before.json",
+      "result_snapshot": "versions/621-01-after.json",
+      "findings": "地名と土地を領する寺を冒頭の一文で伝え、紛争の前に場所を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d7119d55c796d8a00733327d140fcd35cba7d406da72dc365c4316407f6e5c9e",
+      "result_sha256": "3ac1b2220751081c106f1f49a3ff2678217d62f27690c09da06ae32eee9509ed",
+      "target_snapshot": "versions/621-02-before.json",
+      "result_snapshot": "versions/621-02-after.json",
+      "findings": "273左89頁9列、廿五日・辛未・歓喜光院領・播磨矢野別府。六月二十二日条の終わりと、次の六月二十八日条を分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3ac1b2220751081c106f1f49a3ff2678217d62f27690c09da06ae32eee9509ed",
+      "result_sha256": "544e4ac7bd79fc89dfe498c5ba2068a0674da29785bfb4c8aacc36c87e21394a",
+      "target_snapshot": "versions/621-03-before.json",
+      "result_snapshot": "versions/621-03-after.json",
+      "findings": "「称」の機能を平明にし、寺と地頭の立場を混同させない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "544e4ac7bd79fc89dfe498c5ba2068a0674da29785bfb4c8aacc36c87e21394a",
+      "result_sha256": "6d53c4d65a42892ba327ad78289202daad16b562880058427bb689be9f94e4a2",
+      "target_snapshot": "versions/621-04-before.json",
+      "result_snapshot": "versions/621-04-after.json",
+      "findings": "273左89頁9列末から10列の海老名・四郎、能季の字とヨシズヱを拡大して照合した。任官済みとは言い切らない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6d53c4d65a42892ba327ad78289202daad16b562880058427bb689be9f94e4a2",
+      "result_sha256": "b164dfd0c4f17807e977fed4551ceef4c757ac10c766a338bd1e08425015164e",
+      "target_snapshot": "versions/621-05-before.json",
+      "result_snapshot": "versions/621-05-after.json",
+      "findings": "院宣に至った事情を記事の伝える主張として訳し、服従しなかった具体事情を補わない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b164dfd0c4f17807e977fed4551ceef4c757ac10c766a338bd1e08425015164e",
+      "result_sha256": "91cce034371d5a07623ce09a6367da589db2bc358520c04afd80edc4150e96fd",
+      "target_snapshot": "versions/621-06-before.json",
+      "result_snapshot": "versions/621-06-after.json",
+      "findings": "273左89頁10列の「不堪寺家所堪」の両方の堪、標準欄の随の校異を読み合わせた。内容の未詳を読者注記に残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "91cce034371d5a07623ce09a6367da589db2bc358520c04afd80edc4150e96fd",
+      "result_sha256": "850f2774ca65a8f91d403fb01661b2658017785cd19e5e2774017b8bf0f20abf",
+      "target_snapshot": "versions/621-07-before.json",
+      "result_snapshot": "versions/621-07-after.json",
+      "findings": "舞台から当事者、院宣の到来へ短くつなぐ。院宣を全文引用した形にはしない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "850f2774ca65a8f91d403fb01661b2658017785cd19e5e2774017b8bf0f20abf",
+      "result_sha256": "bc6206c860c03a32f1976a404519986567ae994fe8a79645a3d96c8ae49869a0",
+      "target_snapshot": "versions/621-08-before.json",
+      "result_snapshot": "versions/621-08-after.json",
+      "findings": "273左89頁11〜12列、院宣、非分押妨、二品、加下知、云々を確認。院宣と頼朝の命令を区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "bc6206c860c03a32f1976a404519986567ae994fe8a79645a3d96c8ae49869a0",
+      "result_sha256": "ae5826c01bf2907cd9a3ba20873b1601ae012e95d1a9ac32ef7f2af6144388c8",
+      "target_snapshot": "versions/621-09-before.json",
+      "result_snapshot": "versions/621-09-after.json",
+      "findings": "初回から通読して「令加下知」の追加の命令を明瞭にし、現地で実際にやめたとまでは書かなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ae5826c01bf2907cd9a3ba20873b1601ae012e95d1a9ac32ef7f2af6144388c8",
+      "result_sha256": "0b4d2506320fcafdbabf87a0fec25f2e180bd229d675358919728433e953e97c",
+      "target_snapshot": "versions/621-10-before.json",
+      "result_snapshot": "versions/621-10-after.json",
+      "findings": "第五推敲後、273左89頁9〜12列4列72字を確認。廿五日辛未、寺の所領、能季の表記、院宣と命令の順、末尾の伝聞を照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "播磨",
+      "reading": "はりま",
+      "source_id": 6219,
+      "canvas": 273,
+      "source": "https://kotobank.jp/word/%E6%92%AD%E7%A3%A8%E5%9B%BD-117030",
+      "source_snapshot": "references/播磨国.html",
+      "source_sha256": "3a545ac583a14c2489b21fbd2603797dbc5c23903489aea41f000c52e63785ae",
+      "reading_basis": "旧国名の辞書項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "矢野",
+      "reading": "やの",
+      "source_id": 6219,
+      "canvas": 273,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/273",
+      "source_snapshot": "references/273.jpg",
+      "source_sha256": "d4af1497e0b1351b4db74a1f64dc3106842f84b92bd16f5c73e9caf51ea8103d",
+      "reading_basis": "底本の地名の傍訓ヤノ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "歓喜光院",
+      "reading": "かんぎこういん",
+      "source_id": 6219,
+      "canvas": 273,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/273",
+      "source_snapshot": "references/273.jpg",
+      "source_sha256": "d4af1497e0b1351b4db74a1f64dc3106842f84b92bd16f5c73e9caf51ea8103d",
+      "reading_basis": "底本の院号「歡喜光院」、歓喜の傍訓クワンギ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "海老名",
+      "reading": "えびな",
+      "source_id": 6219,
+      "canvas": 273,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/273",
+      "source_snapshot": "references/273.jpg",
+      "source_sha256": "d4af1497e0b1351b4db74a1f64dc3106842f84b92bd16f5c73e9caf51ea8103d",
+      "reading_basis": "底本傍訓エヒナ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "能季",
+      "reading": "よしずえ",
+      "source_id": 6220,
+      "canvas": 273,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/273",
+      "source_snapshot": "references/273.jpg",
+      "source_sha256": "d4af1497e0b1351b4db74a1f64dc3106842f84b92bd16f5c73e9caf51ea8103d",
+      "reading_basis": "底本の能季と傍訓ヨシズヱ。標準欄の漢字表記は義季。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "地頭",
+      "reading": "じとう",
+      "source_id": 6220,
+      "canvas": 273,
+      "source": "https://kotobank.jp/word/地頭",
+      "source_snapshot": "references/jito.html",
+      "source_sha256": "4db842ddb006e5f6b4adf216228722d3e4b5e9ac679b5a858c8259685f78447c",
+      "reading_basis": "辞書に中世の職の見出し。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "院宣",
+      "reading": "いんぜん",
+      "source_id": 6221,
+      "canvas": 273,
+      "source": "https://kotobank.jp/word/%E9%99%A2%E5%AE%A3-32950",
+      "source_snapshot": "references/院宣.html",
+      "source_sha256": "54218d20782b6d4c1da83586e896055fc0b35b6f263fafd3d4af2b579c9c5add",
+      "reading_basis": "辞書の歴史語の見出し。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "矢野別府の別府",
+      "reading": "",
+      "source_id": 6219,
+      "canvas": 273,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/273",
+      "source_snapshot": "references/273.jpg",
+      "source_sha256": "d4af1497e0b1351b4db74a1f64dc3106842f84b92bd16f5c73e9caf51ea8103d",
+      "reading_basis": "影印は「矢野」にヤノの傍訓があり、「別府」には読みが記されない。当該所領の地名としての音を確定せず、本文では資料に従い表記。",
+      "status": "held",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6219,
+      "canvas": 273,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号の事典項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "辛未",
+      "reading": "かのとひつじ",
+      "source_id": 6219,
+      "canvas": 273,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と記事冒頭。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "final_manuscript_sha256": "0b4d2506320fcafdbabf87a0fec25f2e180bd229d675358919728433e953e97c",
+  "development_status": "editorial_complete_art_review_pending",
+  "scan_verification": {
+    "scans": [
+      273
+    ],
+    "scan_sha256": {
+      "273": "d4af1497e0b1351b4db74a1f64dc3106842f84b92bd16f5c73e9caf51ea8103d"
+    },
+    "evidence_file": "621-facsimile-review.md",
+    "evidence_sha256": "db351e7fd6ede60cb60b1a7e0eb264343e8225a5fbdef3aca424146de8148e2e",
+    "findings": "翻刻6219〜6222を画像で全列照合し、段落の文字範囲を検査。"
+  },
+  "image": {
+    "file": "621-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "矢野別府の田畑（想像図）",
+    "alt": "田畑の間で土道が二手に分かれ、奥に木立が見える。",
+    "focus_y": 0.64
+  }
+}

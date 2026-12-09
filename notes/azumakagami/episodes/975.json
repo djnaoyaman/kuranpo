@@ -1,0 +1,351 @@
+{
+  "number": 975,
+  "chapter": 3,
+  "title": "厨河に御館を定める",
+  "period": "巻9・文治五年九月十二日",
+  "date_label": "文治五年（一一八九）九月十二日",
+  "summary": "頼朝は厨河の南西に宿を定めた。岩井郡を与えられることになった工藤行光が、酒と椀飯を献じた。",
+  "translated": "2026-12-10",
+  "source_start": 9570,
+  "source_end": 9573,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "九月十二日",
+      "heading": "九月十二日",
+      "weather": "己巳",
+      "source_start": 9570,
+      "source_end": 9573,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>岩井郡<rt>いわいのこおり</rt></ruby>の<ruby>厨河<rt>くりやがわ</rt></ruby>で、頼朝はこの地の<ruby>坤<rt>ひつじさる</rt></ruby>の角、兼仗次の波気に目を付け、泊まる館に定めた。",
+          "source_ids": [
+            9570,
+            9571
+          ],
+          "source_spans": [
+            {
+              "source_id": 9570,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 9571,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、<ruby>工藤<rt>くどう</rt></ruby>小次郎<ruby>行光<rt>ゆきみつ</rt></ruby>が、杯の酒と<ruby>椀飯<rt>おうばん</rt></ruby>を差し上げた。",
+          "source_ids": [
+            9571,
+            9572
+          ],
+          "source_spans": [
+            {
+              "source_id": 9571,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "source_id": 9572,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "行光はこの郡を拝領するよう特に仰せを受けていたため、こうしてもてなしたのだという。",
+          "source_ids": [
+            9572,
+            9573
+          ],
+          "source_spans": [
+            {
+              "source_id": 9572,
+              "start": 2,
+              "end": 23
+            },
+            {
+              "source_id": 9573,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "九月十二日の干支は<ruby>己巳<rt>つちのとみ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "坤は南西。底本「■仗次之波氣」の最初の字は人偏に兼で、翻刻の標準欄を参照し「兼仗次の波気」と表した。読みは保留した。",
+    "椀飯はここでは酒とともに出したもてなしの食事をいう。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "行光が献じた酒と椀飯に寄せて（想像図）",
+    "alt": "低い木の台に、赤い浅い杯とふた付きの黒い椀が置かれている。",
+    "focus_y": 0.62,
+    "file": "975-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）九月十二日",
+  "title_html": "<ruby>厨河<rt>くりやがわ</rt></ruby>に御館を定める",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8f1c88644634a57171511d3cc865bb01bd09e444eed90a0264c02c448378be93",
+      "result_sha256": "78b181345af3314093a806fc852f276965850a07e8ccd22dd0a9bc67076ee3e6",
+      "target_snapshot": "versions/975-01-before.json",
+      "result_snapshot": "versions/975-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、動作と原文の字位置、前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "78b181345af3314093a806fc852f276965850a07e8ccd22dd0a9bc67076ee3e6",
+      "result_sha256": "06542b5b5406b60e8941e2af547719fbb3fe846c5aca65d6a11fe23fdf0a8cec",
+      "target_snapshot": "versions/975-02-before.json",
+      "result_snapshot": "versions/975-02-after.json",
+      "findings": "最初の段落を読み直し、起こったことから順にたどれる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "06542b5b5406b60e8941e2af547719fbb3fe846c5aca65d6a11fe23fdf0a8cec",
+      "result_sha256": "2b5670721069e1d0050c300f684a1c079c4981de49c8465a613b668f9de47bdd",
+      "target_snapshot": "versions/975-03-before.json",
+      "result_snapshot": "versions/975-03-after.json",
+      "findings": "記事の日付と干支、固有名と文書用語の読みを底本、読みに対応する資料と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2b5670721069e1d0050c300f684a1c079c4981de49c8465a613b668f9de47bdd",
+      "result_sha256": "cd9f3541a8d56dd841035674cad6b418effedb66caada0c01eb6b99d4774254c",
+      "target_snapshot": "versions/975-04-before.json",
+      "result_snapshot": "versions/975-04-after.json",
+      "findings": "職名と文書、社名の説明を読みどころの近くに案内した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cd9f3541a8d56dd841035674cad6b418effedb66caada0c01eb6b99d4774254c",
+      "result_sha256": "cd9f3541a8d56dd841035674cad6b418effedb66caada0c01eb6b99d4774254c",
+      "target_snapshot": "versions/975-05-before.json",
+      "result_snapshot": "versions/975-05-after.json",
+      "findings": "割注および表記の異同を確認。記事ごとに底本の文と標準欄・別本を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cd9f3541a8d56dd841035674cad6b418effedb66caada0c01eb6b99d4774254c",
+      "result_sha256": "f36ab415c701597fcf0d23d175f65e1b7381505074fc3d1916e91f541d116cbf",
+      "target_snapshot": "versions/975-06-before.json",
+      "result_snapshot": "versions/975-06-after.json",
+      "findings": "注に底本への入口を付け、本文と別本の差が読めるよう記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f36ab415c701597fcf0d23d175f65e1b7381505074fc3d1916e91f541d116cbf",
+      "result_sha256": "f36ab415c701597fcf0d23d175f65e1b7381505074fc3d1916e91f541d116cbf",
+      "target_snapshot": "versions/975-07-before.json",
+      "result_snapshot": "versions/975-07-after.json",
+      "findings": "行為と目的、固有名、祭礼、嘆願、領地の境、下文、出立と宿の切れ目を訳文と底本で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f36ab415c701597fcf0d23d175f65e1b7381505074fc3d1916e91f541d116cbf",
+      "result_sha256": "85250b6b2156fefdd06accc7b4e35ecc2af403b6c5f7f247091152933435daa7",
+      "target_snapshot": "versions/975-08-before.json",
+      "result_snapshot": "versions/975-08-after.json",
+      "findings": "本文に書かれた場面が先に伝わる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "85250b6b2156fefdd06accc7b4e35ecc2af403b6c5f7f247091152933435daa7",
+      "result_sha256": "a4ae0b6261411918558354ec1ba231e59fdd7ebea88d3bc9f34107ede2566812",
+      "target_snapshot": "versions/975-09-before.json",
+      "result_snapshot": "versions/975-09-after.json",
+      "findings": "各話の結びが原文の調子を残すよう文を整え、目次要約を併せて改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a4ae0b6261411918558354ec1ba231e59fdd7ebea88d3bc9f34107ede2566812",
+      "result_sha256": "a4ae0b6261411918558354ec1ba231e59fdd7ebea88d3bc9f34107ede2566812",
+      "target_snapshot": "versions/975-10-before.json",
+      "result_snapshot": "versions/975-10-after.json",
+      "findings": "最終版の全文と段落の字位置、全ルビ、示した注、本文の前後境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9570,
+      "canvas": 421,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "己巳",
+      "reading": "つちのとみ",
+      "source_id": 9570,
+      "canvas": 421,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "岩井郡",
+      "reading": "いわいのこおり",
+      "source_id": 9570,
+      "canvas": 421,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓イハヰ、コオリを現代仮名遣いにした。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "57fa0e6656c26843407f704d732689cbf8c1abd06d0450f81b550fbb2c8d5e80",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "厨河",
+      "reading": "くりやがわ",
+      "source_id": 9570,
+      "canvas": 421,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本傍訓クリヤガハの現代仮名遣い。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "57fa0e6656c26843407f704d732689cbf8c1abd06d0450f81b550fbb2c8d5e80",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "坤",
+      "reading": "ひつじさる",
+      "source_id": 9570,
+      "canvas": 421,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓ヒツジサル。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "57fa0e6656c26843407f704d732689cbf8c1abd06d0450f81b550fbb2c8d5e80",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "工藤",
+      "reading": "くどう",
+      "source_id": 9571,
+      "canvas": 421,
+      "locations": "p-02",
+      "reading_basis": "底本傍訓クドウ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "57fa0e6656c26843407f704d732689cbf8c1abd06d0450f81b550fbb2c8d5e80",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "行光",
+      "reading": "ゆきみつ",
+      "source_id": 9571,
+      "canvas": 421,
+      "locations": "p-02",
+      "reading_basis": "底本傍訓ユキミツ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "57fa0e6656c26843407f704d732689cbf8c1abd06d0450f81b550fbb2c8d5e80",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "椀飯",
+      "reading": "おうばん",
+      "source_id": 9572,
+      "canvas": 421,
+      "locations": "p-02",
+      "reading_basis": "刊本傍訓ワウバンを現代仮名遣いとし、国書DB標準欄の椀飯を用いた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "57fa0e6656c26843407f704d732689cbf8c1abd06d0450f81b550fbb2c8d5e80",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "兼仗次の波気",
+      "source_id": 9570,
+      "canvas": 421,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/421",
+      "reason": "底本の「■」は影印で人偏に兼。標準欄の兼仗に拠った。地名全体の読みと実地の同定を保留。",
+      "note": "底本の表記を保持し、確定していない読みにはルビを付けない。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      421
+    ],
+    "scan_sha256": {
+      "421": "49140f8e7d06bf6d60d0b5cc8a8154fd680b362c0ecc6af33d10eee0bca6aebd"
+    },
+    "evidence_file": "975-facsimile-review.md",
+    "evidence_sha256": "c9aab9567dca8c953926c9169f26660b25b4b1b90d0cd1ac0863936b3e89af2a",
+    "findings": "国書DBの影印[421]で9570〜9573の全4列73字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c17ae214810e14df3e9134ab3a4b6b113a1a985599d176f45f19375d9cc7633b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-421-overview.jpg": "d56e63102a50c099915d0c99d2b2840cad806950933d208c44ac20948607cc75",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "57fa0e6656c26843407f704d732689cbf8c1abd06d0450f81b550fbb2c8d5e80"
+    }
+  },
+  "final_manuscript_sha256": "a4ae0b6261411918558354ec1ba231e59fdd7ebea88d3bc9f34107ede2566812",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

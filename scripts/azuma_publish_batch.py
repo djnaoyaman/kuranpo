@@ -102,13 +102,40 @@ VOLUME_FIVE_START = 4487
 VOLUME_SIX_TRANSITION_SCANS = (226, 229, 229, 229)
 VOLUME_FIVE_END = 5154
 VOLUME_SIX_START = 5157
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END}
-VOLUME_STARTS = {5: (VOLUME_FIVE_START, "文治元年"), 6: (VOLUME_SIX_START, "文治二年")}
+# 書誌200005040。巻六末題6699は293コマ左、巻七扉6700–6701と
+# 巻七の日条先頭6702は297コマ左。巻境の間の葉は日条に数えない。
+VOLUME_SEVEN_TRANSITION_SCANS = (293, 297, 297, 297)
+VOLUME_SIX_END = 6699
+VOLUME_SEVEN_START = 6702
+# 書誌200005040。巻七末題7668は337コマ左、巻八扉と年号7669–7670と
+# 巻八の日条先頭7671は338コマ左。
+VOLUME_EIGHT_TRANSITION_SCANS = (337, 338, 338, 338)
+VOLUME_SEVEN_END = 7668
+VOLUME_EIGHT_START = 7671
+# 書誌200005040。巻八末題8511は373コマ左、巻九扉8512–8513と
+# 巻九の日条先頭8514は377コマ左。見返し・表紙は話数外。
+VOLUME_NINE_TRANSITION_SCANS = (373, 377, 377, 377)
+VOLUME_EIGHT_END = 8511
+VOLUME_NINE_START = 8514
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END}
+VOLUME_STARTS = {
+    5: (VOLUME_FIVE_START, "文治元年"),
+    6: (VOLUME_SIX_START, "文治二年"),
+    7: (VOLUME_SEVEN_START, "文治三年"),
+    8: (VOLUME_EIGHT_START, "文治四年"),
+    9: (VOLUME_NINE_START, "文治五年"),
+}
 
 
 def transition_scans(volume):
     label = f"巻{japanese_number(volume)}"
-    scans = {5: VOLUME_TRANSITION_SCANS, 6: VOLUME_SIX_TRANSITION_SCANS}[volume]
+    scans = {
+        5: VOLUME_TRANSITION_SCANS,
+        6: VOLUME_SIX_TRANSITION_SCANS,
+        7: VOLUME_SEVEN_TRANSITION_SCANS,
+        8: VOLUME_EIGHT_TRANSITION_SCANS,
+        9: VOLUME_NINE_TRANSITION_SCANS,
+    }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
 
@@ -144,6 +171,15 @@ def volume_end_spec(episode):
             need(volume == ending_volume, f"ID{source_id}は{label}の末題")
             return source_id, label, transition_scans(ending_volume + 1)[0]
     return None
+
+
+def paratext_original(line):
+    source = line["source"]
+    if line.get("id") in (VOLUME_EIGHT_END, VOLUME_NINE_START - 2):
+        printed = line.get("printed_reading")
+        need(printed == source.replace("巻", "卷") and printed != source, "巻八末題・巻九巻題の底本字形が未照合")
+        source = printed
+    return source.replace("△", "　")
 
 
 def episode_title(e):
@@ -314,14 +350,14 @@ def render_article(e, rows, all_titles):
         front_original = '\n'.join(rows[i]["source"].replace('△', '　') for i in (2292, 2293))
         out.append(f'<details class="note"><summary>巻三扉の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』巻三、<a href="{NIJL}103">103コマ</a>。翻刻ID 2292–2293。</p><div class="original">{escape(front_original)}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
     if spec is not None:
-        original = '\n'.join(rows[i]["source"].replace('△', '　') for i in spec.source_ids)
+        original = '\n'.join(paratext_original(rows[i]) for i in spec.source_ids)
         refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in dict.fromkeys(spec.scans))
         first_id, last_id = spec.source_ids
         out.append(f'<details class="note"><summary>{spec.label}扉の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』{spec.label}、{refs}。翻刻ID {first_id}–{last_id}。</p><div class="original">{escape(original)}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
     if "volume_end" in e:
         source_id, label, canvas = volume_end_spec(e)
         line = rows[source_id]
-        source = escape(line["source"].replace('△', '　'))
+        source = escape(paratext_original(line))
         out.append(f'<details class="note"><summary>{label}の末題</summary><div class="note-body"><p>{e["volume_end"]["translation"]}</p><p>寛永三年刊『東鑑』{label}、<a href="{NIJL}{canvas}">{canvas}コマ</a>。翻刻ID {source_id}。</p><div class="original">{source}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
     scans = sorted({scan_number(rows[ident]) for s in e["sections"] for ident in range(s["source_start"], s["source_end"] + 1)})
     refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in scans)

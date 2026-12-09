@@ -1,0 +1,263 @@
+{
+  "number": 801,
+  "title": "大風で揺れた鶴岡宮の御戸",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）二月十四日",
+  "summary": "文治四年二月十四日。大雨のなか鶴岡宮で問答講を行うと、大風が木を根こそぎにし、正殿の戸が揺れた。",
+  "period": "巻8・文治四年二月十四日",
+  "translated": "2026-12-09",
+  "source_start": 7737,
+  "source_end": 7738,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "問答講は、問いと答えを交わしながら仏教の教えを講じる会です。底本には鶴岡宮へ移る前の会場の名はありません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341\">底本87頁9〜10列</a>"
+  ],
+  "image": {
+    "file": "801-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "大風に揺れる鶴岡宮（想像図）",
+    "alt": "斜めに雨が降りしきり、根が浮いた木が閉じた木造の社殿の戸の脇で大きく傾いている。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "二月十四日",
+      "heading": "二月十四日",
+      "weather": "庚辰、大雨",
+      "source_start": 7737,
+      "source_end": 7738,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "激しい雨が降った。<ruby>鶴岡<rt>つるがおか</rt></ruby>宮に場所を移し、<ruby>問答講<rt>もんどうこう</rt></ruby>を行った。",
+          "source_ids": [
+            7737
+          ],
+          "source_spans": [
+            {
+              "source_id": 7737,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "講のさなか、大風が木を根こそぎにした。そのため、<ruby>正殿<rt>しょうでん</rt></ruby>の<ruby>御戸<rt>みと</rt></ruby>が揺れ、大きく傾いたという。",
+          "source_ids": [
+            7738
+          ],
+          "source_spans": [
+            {
+              "source_id": 7738,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "大風で揺れた<ruby>鶴岡<rt>つるがおか</rt></ruby>宮の<ruby>御戸<rt>みと</rt></ruby>",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）二月十四日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ab4de9419f14799119197480ea970ad110e4226ede675f9f725740d07cae50b8",
+      "result_sha256": "2f5c8f33fd703e26ca9d8bc07b73bb98bb73c2d619700fa793aace104529239d",
+      "target_snapshot": "versions/801-01-before.json",
+      "result_snapshot": "versions/801-01-after.json",
+      "findings": "影印341コマ右87頁9・10列43字を実見。十四日の大雨と問答講、大風と戸の被害を二段落に割り付け。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2f5c8f33fd703e26ca9d8bc07b73bb98bb73c2d619700fa793aace104529239d",
+      "result_sha256": "3317db5acd80a04b06bb84984649a46b17d6bcd15f7bcb0561c3d62f12b3d774",
+      "target_snapshot": "versions/801-02-before.json",
+      "result_snapshot": "versions/801-02-after.json",
+      "findings": "甚雨を「激しい雨」とし、鶴岡宮での講と分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3317db5acd80a04b06bb84984649a46b17d6bcd15f7bcb0561c3d62f12b3d774",
+      "result_sha256": "3317db5acd80a04b06bb84984649a46b17d6bcd15f7bcb0561c3d62f12b3d774",
+      "target_snapshot": "versions/801-03-before.json",
+      "result_snapshot": "versions/801-03-after.json",
+      "findings": "十四日庚辰の前は八日条、次は十八日甲申。別の記事を巻き込んでいないことを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3317db5acd80a04b06bb84984649a46b17d6bcd15f7bcb0561c3d62f12b3d774",
+      "result_sha256": "50f64874c739d60d3006f4928b1f38d6545a7587d7e3eb97fd5e9b08b613446c",
+      "target_snapshot": "versions/801-04-before.json",
+      "result_snapshot": "versions/801-04-after.json",
+      "findings": "講の最中だと示し、嵐と戸を別々の文にして、出来事を原文の順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "50f64874c739d60d3006f4928b1f38d6545a7587d7e3eb97fd5e9b08b613446c",
+      "result_sha256": "e1ed1bc67234a5b03d1675ee6283e9387a440013325eb85c80bf0be7a773685c",
+      "target_snapshot": "versions/801-05-before.json",
+      "result_snapshot": "versions/801-05-after.json",
+      "findings": "「遷」「抜樹」「正殿御戸動揺、頗傾」を確認。元の会場、人身被害、社殿倒壊を補わず、問答講だけ注で説明した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e1ed1bc67234a5b03d1675ee6283e9387a440013325eb85c80bf0be7a773685c",
+      "result_sha256": "8b9bccc683f26a2e2f6bd29a11866982d15875a9ef1df56c425cac6f8497df05",
+      "target_snapshot": "versions/801-06-before.json",
+      "result_snapshot": "versions/801-06-after.json",
+      "findings": "木を抜いた大風と御戸の揺れの関係が伝わるよう、因果と語り口を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8b9bccc683f26a2e2f6bd29a11866982d15875a9ef1df56c425cac6f8497df05",
+      "result_sha256": "8b9bccc683f26a2e2f6bd29a11866982d15875a9ef1df56c425cac6f8497df05",
+      "target_snapshot": "versions/801-07-before.json",
+      "result_snapshot": "versions/801-07-after.json",
+      "findings": "傾いた対象は直前に挙がる御戸として扱い、原文の主語から社殿全体の損壊を推定していないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8b9bccc683f26a2e2f6bd29a11866982d15875a9ef1df56c425cac6f8497df05",
+      "result_sha256": "f6c1b2598b510030c0c62a5d40bcef4f427d2716c5784bc6f7945f2084d07133",
+      "target_snapshot": "versions/801-08-before.json",
+      "result_snapshot": "versions/801-08-after.json",
+      "findings": "題を、本文に記された風と御戸へ絞った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f6c1b2598b510030c0c62a5d40bcef4f427d2716c5784bc6f7945f2084d07133",
+      "result_sha256": "34d942d682af969e60c45f2fe9242c2aa53218c790900e386b17f9a03f952220",
+      "target_snapshot": "versions/801-09-before.json",
+      "result_snapshot": "versions/801-09-after.json",
+      "findings": "鶴岡宮の地名に既刊、講と建物の語に底本の傍訓から読みを付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "34d942d682af969e60c45f2fe9242c2aa53218c790900e386b17f9a03f952220",
+      "result_sha256": "34d942d682af969e60c45f2fe9242c2aa53218c790900e386b17f9a03f952220",
+      "target_snapshot": "versions/801-10-before.json",
+      "result_snapshot": "versions/801-10-after.json",
+      "findings": "大雨、鶴岡宮への移動、問答講、大風が木を抜き御戸が揺れた経過、ルビ五組を復照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7737,
+      "canvas": 341,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。同年二月十四日の公式翻刻を照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 7737,
+      "canvas": 341,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/712.html",
+      "reading_basis": "既刊第712話の同じ鶴岡宮。",
+      "source_snapshot": "references/published-712.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "460829852fd84086ecaa0f497b1977275e8c70076fb97a079ee106173feb8478"
+    },
+    {
+      "term": "問答講",
+      "reading": "もんどうこう",
+      "source_id": 7737,
+      "canvas": 341,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341",
+      "reading_basis": "底本87頁9列のモンダフコウを現代仮名遣いにした。",
+      "source_snapshot": "references/canvas-341.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0df9a37f42ac786246d9665f44ee2ffcad5e66ebe2511c366e78a5fc4781820c"
+    },
+    {
+      "term": "正殿",
+      "reading": "しょうでん",
+      "source_id": 7738,
+      "canvas": 341,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341",
+      "reading_basis": "底本87頁10列のシヤウデンを現代仮名遣いにした。",
+      "source_snapshot": "references/canvas-341.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "0df9a37f42ac786246d9665f44ee2ffcad5e66ebe2511c366e78a5fc4781820c"
+    },
+    {
+      "term": "御戸",
+      "reading": "みと",
+      "source_id": 7738,
+      "canvas": 341,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341",
+      "reading_basis": "底本87頁10列のミト。",
+      "source_snapshot": "references/canvas-341.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-02",
+      "source_sha256": "0df9a37f42ac786246d9665f44ee2ffcad5e66ebe2511c366e78a5fc4781820c"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      341
+    ],
+    "scan_sha256": {
+      "341": "0df9a37f42ac786246d9665f44ee2ffcad5e66ebe2511c366e78a5fc4781820c"
+    },
+    "evidence_file": "801-facsimile-review.md",
+    "evidence_sha256": "f9c5f8cfa440b08510d91af7a012cbc4783230b80f062ed49d3c6794ca3d7787",
+    "findings": "341コマ右87頁9〜10列を実見。十四日庚辰・甚雨・遷・問答講・大風抜樹・正殿御戸動揺頗傾を全行照合。前八日、次十八日。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "cd7c19d86f91f2598d211e3c8e671405d75c7028b407fea006ecd677df777c02",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "2c1e24ff2bb57a27b8e0eb419c7a2d089517497ccca1b62e3401174218c5d11b"
+  },
+  "final_manuscript_sha256": "34d942d682af969e60c45f2fe9242c2aa53218c790900e386b17f9a03f952220",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

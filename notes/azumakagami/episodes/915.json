@@ -1,0 +1,335 @@
+{
+  "number": 915,
+  "chapter": 3,
+  "title": "届いた一通の願文",
+  "period": "巻9・文治五年五月二十九日",
+  "date_label": "文治五年（一一八九）五月二十九日",
+  "summary": "帥中納言経房の使者が塔供養の願文を持って着いた。兼光が下書きし、忠親が清書したという。錦と綾の被物も贈られた。",
+  "translated": "2026-12-10",
+  "source_start": 8852,
+  "source_end": 8854,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "五月二十九日",
+      "heading": "願文と贈り物",
+      "weather": "戊子",
+      "source_start": 8852,
+      "source_end": 8854,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>帥中納言<rt>そちちゅうなごん</rt></ruby>、<ruby>経房<rt>つねふさ</rt></ruby>卿の使者が着いた。届けられたのは、塔の供養の<ruby>願文<rt>がんもん</rt></ruby>一通だった。",
+          "source_ids": [
+            8852,
+            8853
+          ],
+          "source_spans": [
+            {
+              "source_id": 8852,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 8853,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "新藤中納言の<ruby>兼光<rt>かねみつ</rt></ruby>卿が下書きし、堀河大納言の<ruby>忠親<rt>ただちか</rt></ruby>卿が清書したという。",
+          "source_ids": [
+            8853,
+            8854
+          ],
+          "source_spans": [
+            {
+              "source_id": 8853,
+              "start": 8,
+              "end": 24
+            },
+            {
+              "source_id": 8854,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "また、錦の<ruby>被物<rt>かづけもの</rt></ruby>が一重、綾の被物が二重、贈られたという。",
+          "source_ids": [
+            8854
+          ],
+          "source_spans": [
+            {
+              "source_id": 8854,
+              "start": 10,
+              "end": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "五月二十九日の干支は<ruby>戊子<rt>つちのえね</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「被物」は、褒美や贈り物として渡す衣です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391\">底本影印</a>",
+    "錦は文様を織り出した絹織物、綾は斜めの織り目が現れる織物です。底本の数え方「一重」「二重」を残しました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-03",
+    "caption": "願文と被物に寄せて（想像図）",
+    "alt": "板張りの縁の木の盆に白い紙があり、朱色、緑色、藍色の布が重ねて置かれている。",
+    "focus_y": 0.59,
+    "file": "915-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）五月二十九日",
+  "title_html": "届いた一通の願文",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9bf02d6c29616f5389972e6e23825f8a651b5fdb52a85eff81983d3d8b804cea",
+      "result_sha256": "29d237d6fea7d8cf101c6af0b6fc4a6c4790399328ceb202b60bcd6b26e5cb42",
+      "target_snapshot": "versions/915-01-before.json",
+      "result_snapshot": "versions/915-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、原文の字位置と前後の日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "29d237d6fea7d8cf101c6af0b6fc4a6c4790399328ceb202b60bcd6b26e5cb42",
+      "result_sha256": "5c20ad941a7a3e0d232cd26e1722f962559691956620ad152a4a5dd43bcdcfeb",
+      "target_snapshot": "versions/915-02-before.json",
+      "result_snapshot": "versions/915-02-after.json",
+      "findings": "人物と行為、記事と引用の順をたどれる文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5c20ad941a7a3e0d232cd26e1722f962559691956620ad152a4a5dd43bcdcfeb",
+      "result_sha256": "a384b536edfe3bbe7886d1066841eca5d2eab5ff662f34a9d536a992d97476e2",
+      "target_snapshot": "versions/915-03-before.json",
+      "result_snapshot": "versions/915-03-after.json",
+      "findings": "日付・干支・人名の読みを刊本の傍訓、暦表や元号辞典で点検。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a384b536edfe3bbe7886d1066841eca5d2eab5ff662f34a9d536a992d97476e2",
+      "result_sha256": "8fd8e2e8f770647130c89950374a3516fb08d0a3f1d4fe801d0f728e3bf1ae8f",
+      "target_snapshot": "versions/915-04-before.json",
+      "result_snapshot": "versions/915-04-after.json",
+      "findings": "儀礼、手続き、贈答の初出を読者に案内する注を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8fd8e2e8f770647130c89950374a3516fb08d0a3f1d4fe801d0f728e3bf1ae8f",
+      "result_sha256": "8fd8e2e8f770647130c89950374a3516fb08d0a3f1d4fe801d0f728e3bf1ae8f",
+      "target_snapshot": "versions/915-05-before.json",
+      "result_snapshot": "versions/915-05-after.json",
+      "findings": "底本字、標準欄と別本の異同、割注や補字の有無を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8fd8e2e8f770647130c89950374a3516fb08d0a3f1d4fe801d0f728e3bf1ae8f",
+      "result_sha256": "b990fda8a7f7be9e39977d54e52d1f06f046e2ce686f8e21b8dbfb91bf78bd88",
+      "target_snapshot": "versions/915-06-before.json",
+      "result_snapshot": "versions/915-06-after.json",
+      "findings": "用語や保留読みを伝える注に、根拠の影印を付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b990fda8a7f7be9e39977d54e52d1f06f046e2ce686f8e21b8dbfb91bf78bd88",
+      "result_sha256": "b990fda8a7f7be9e39977d54e52d1f06f046e2ce686f8e21b8dbfb91bf78bd88",
+      "target_snapshot": "versions/915-07-before.json",
+      "result_snapshot": "versions/915-07-after.json",
+      "findings": "献上者の順、報告と文書の境、署名の独立または贈答の点数を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b990fda8a7f7be9e39977d54e52d1f06f046e2ce686f8e21b8dbfb91bf78bd88",
+      "result_sha256": "8feab8784919b60a3ee73da9c96ce89900031d4841bb36d08c02a13a262a384d",
+      "target_snapshot": "versions/915-08-before.json",
+      "result_snapshot": "versions/915-08-after.json",
+      "findings": "本文の動きが伝わる短い題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8feab8784919b60a3ee73da9c96ce89900031d4841bb36d08c02a13a262a384d",
+      "result_sha256": "35f3c8b8c77236ec6dd24c73dce16cc940ff642d67c9923fd39818a1003db6b0",
+      "target_snapshot": "versions/915-09-before.json",
+      "result_snapshot": "versions/915-09-after.json",
+      "findings": "原文の結びを踏まえ、末段の言い回しと目次要約を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "35f3c8b8c77236ec6dd24c73dce16cc940ff642d67c9923fd39818a1003db6b0",
+      "result_sha256": "35f3c8b8c77236ec6dd24c73dce16cc940ff642d67c9923fd39818a1003db6b0",
+      "target_snapshot": "versions/915-10-before.json",
+      "result_snapshot": "versions/915-10-after.json",
+      "findings": "最終版の全文、改行、全ルビと注、原文字位置の対応を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8852,
+      "canvas": 391,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊子",
+      "reading": "つちのえね",
+      "source_id": 8852,
+      "canvas": 391,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "帥中納言",
+      "reading": "そちちゅうなごん",
+      "source_id": 8852,
+      "canvas": 391,
+      "locations": "p-01",
+      "reading_basis": "影印391左29頁「ソチ」と「中納言」の一般の官名の読み。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e9b9695a3841e45e51ed415016297f2eed290d00b0b50fd23bbfbf0f9f1127da",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "経房",
+      "reading": "つねふさ",
+      "source_id": 8852,
+      "canvas": 391,
+      "locations": "p-01",
+      "reading_basis": "底本割注「經房卿」の傍訓「ツネフサ」による。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e9b9695a3841e45e51ed415016297f2eed290d00b0b50fd23bbfbf0f9f1127da",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "願文",
+      "reading": "がんもん",
+      "source_id": 8853,
+      "canvas": 391,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「グワン」に願文の「もん」を合わせる。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e9b9695a3841e45e51ed415016297f2eed290d00b0b50fd23bbfbf0f9f1127da",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "兼光",
+      "reading": "かねみつ",
+      "source_id": 8853,
+      "canvas": 391,
+      "locations": "p-02",
+      "reading_basis": "底本割注「兼光卿」の傍訓「カネミツ」による。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e9b9695a3841e45e51ed415016297f2eed290d00b0b50fd23bbfbf0f9f1127da",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "忠親",
+      "reading": "ただちか",
+      "source_id": 8854,
+      "canvas": 391,
+      "locations": "p-02",
+      "reading_basis": "底本割注「忠親卿」の傍訓「タヾチカ」による。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e9b9695a3841e45e51ed415016297f2eed290d00b0b50fd23bbfbf0f9f1127da",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "被物",
+      "reading": "かづけもの",
+      "source_id": 8854,
+      "canvas": 391,
+      "locations": "p-03",
+      "reading_basis": "底本傍訓「カヅケモノ」を歴史的仮名遣いで残す。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/391",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e9b9695a3841e45e51ed415016297f2eed290d00b0b50fd23bbfbf0f9f1127da",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      391
+    ],
+    "scan_sha256": {
+      "391": "e28b5185e59cc00a754c551861fead2d884a2833e0aab81247eb1bc296b68578"
+    },
+    "evidence_file": "915-facsimile-review.md",
+    "evidence_sha256": "c7762c2fc9fddac95c3ef1bd50194514fe8da8af2e8b5c0b2dd83d5dc84e0aa3",
+    "findings": "国書DBの影印[391]で8852〜8854の全3列77字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8cd0600ff1f0bd21960690af6d3dcb743155cba0f4ca2102582be515e33f6a74",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-391-overview.jpg": "29e5b422f5b029be8ac69bf9ac026f5c443c804f0bef88b848211332aa08e094",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "e9b9695a3841e45e51ed415016297f2eed290d00b0b50fd23bbfbf0f9f1127da"
+    }
+  },
+  "final_manuscript_sha256": "35f3c8b8c77236ec6dd24c73dce16cc940ff642d67c9923fd39818a1003db6b0",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

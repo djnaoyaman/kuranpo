@@ -1,0 +1,315 @@
+{
+  "number": 825,
+  "title": "持仏堂で始まった法華経の講読",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）四月二十三日",
+  "summary": "文治四年四月二十三日。持仏堂で法華経の講読が始まった。唱導を務めたのは阿闍梨の義慶で、この日は御台所の祖母の命日だった。",
+  "period": "巻8・文治四年四月二十三日",
+  "translated": "2026-12-09",
+  "source_start": 8011,
+  "source_end": 8013,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "持仏堂はふだん拝む仏を安置するお堂、唱導は法会で教えを説く役です。義慶はその役を務めた阿闍梨です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352\">底本110頁7〜8列</a>",
+    "底本には「講讀」「毎月廿三日哉」とあり、校異では「講讃」「毎月廿三日式」とする形があります。本文は底本に従って訳しました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352\">底本110頁7〜9列</a>"
+  ],
+  "image": {
+    "file": "825-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御持仏堂の法華経（想像図）",
+    "alt": "明るい板敷きの奥に、濃い色の衣を着て、広げた紙に向かう人が座っている。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "四月二十三日",
+      "heading": "四月二十三日",
+      "weather": "己丑",
+      "source_start": 8011,
+      "source_end": 8013,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>持仏堂<rt>じぶつどう</rt></ruby>で<ruby>法華経<rt>ほけきょう</rt></ruby>の<ruby>講読<rt>こうどく</rt></ruby>が始まった。<ruby>唱導<rt>しょうどう</rt></ruby>を務めたのは、<ruby>阿闍梨<rt>あじゃり</rt></ruby>の<ruby>義慶<rt>ぎきょう</rt></ruby>である。",
+          "source_ids": [
+            8011,
+            8012
+          ],
+          "source_spans": [
+            {
+              "source_id": 8011,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8012,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "今後は毎月二十三日に行うことになるのか、と記されている。この日は<ruby>御台所<rt>みだいどころ</rt></ruby>の祖母の命日だった。",
+          "source_ids": [
+            8012,
+            8013
+          ],
+          "source_spans": [
+            {
+              "source_id": 8012,
+              "start": 9,
+              "end": 25
+            },
+            {
+              "source_id": 8013,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>持仏堂<rt>じぶつどう</rt></ruby>で始まった<ruby>法華経<rt>ほけきょう</rt></ruby>の<ruby>講読<rt>こうどく</rt></ruby>",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）四月二十三日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ce86b5f57ae8e35fd085ef7d4c97a9a7ff4232c6d2a3d0a17d497621b0604859",
+      "result_sha256": "a96758c2e20d0259f7df7044b1b2591d994090e86177513c57e44c74ca3fdafe",
+      "target_snapshot": "versions/825-01-before.json",
+      "result_snapshot": "versions/825-01-after.json",
+      "findings": "352コマ左110頁7〜9列56字を実見。「是可」より前の講読と義慶、以後の月例と忌日を二段落に割り付け。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a96758c2e20d0259f7df7044b1b2591d994090e86177513c57e44c74ca3fdafe",
+      "result_sha256": "2c1793bdf898ef6dddcc31c3a03dd426a67d12cf8a4b17bc6e6b421c0e24daf9",
+      "target_snapshot": "versions/825-02-before.json",
+      "result_snapshot": "versions/825-02-after.json",
+      "findings": "始めた場所と経典名を先にし、唱導の役と僧名を別の文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2c1793bdf898ef6dddcc31c3a03dd426a67d12cf8a4b17bc6e6b421c0e24daf9",
+      "result_sha256": "b3d297c1ed3de77210f336850602413c0e8751c638621dc2b59d2edad244c3a6",
+      "target_snapshot": "versions/825-03-before.json",
+      "result_snapshot": "versions/825-03-after.json",
+      "findings": "底本の御持佛堂、講讀、阿闍梨義慶を確認。僧名や位は現代の姓名に置き換えず、役の説明だけ注に入れた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b3d297c1ed3de77210f336850602413c0e8751c638621dc2b59d2edad244c3a6",
+      "result_sha256": "3328ae4ca32d75f8f8beb2d62f91f8f98e118c28f1cbd62c4e32f3b77adf8b74",
+      "target_snapshot": "versions/825-04-before.json",
+      "result_snapshot": "versions/825-04-after.json",
+      "findings": "底本が疑いを表す「哉」を保てるよう、毎月行うことになるのかという形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3328ae4ca32d75f8f8beb2d62f91f8f98e118c28f1cbd62c4e32f3b77adf8b74",
+      "result_sha256": "ef3542fd53fef5a16eec1ac43088e40b9cb11e667995e901182957122020d0a9",
+      "target_snapshot": "versions/825-05-before.json",
+      "result_snapshot": "versions/825-05-after.json",
+      "findings": "講讀／講讃と廿三日哉／廿三日式を照合。いずれの異同も本文の読み方と混同しないよう注に記した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ef3542fd53fef5a16eec1ac43088e40b9cb11e667995e901182957122020d0a9",
+      "result_sha256": "9616f447950cb36196bece712f45f0e8514b6224f9b4af53db1d4220ed55cffb",
+      "target_snapshot": "versions/825-06-before.json",
+      "result_snapshot": "versions/825-06-after.json",
+      "findings": "月例への言及が記録の中の問いと分かる短い形にし、祖母の命日を独立文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9616f447950cb36196bece712f45f0e8514b6224f9b4af53db1d4220ed55cffb",
+      "result_sha256": "9616f447950cb36196bece712f45f0e8514b6224f9b4af53db1d4220ed55cffb",
+      "target_snapshot": "versions/825-07-before.json",
+      "result_snapshot": "versions/825-07-after.json",
+      "findings": "二十三日己丑、毎月二十三日、前の二十二日戊子と後の二十五日辛卯を分けて照合。祖母の名や忌年を補わなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9616f447950cb36196bece712f45f0e8514b6224f9b4af53db1d4220ed55cffb",
+      "result_sha256": "0e7ce2c8a9db4630ee9ecec04ae6601858a9e77a95a26ef6e0caad442d54440a",
+      "target_snapshot": "versions/825-08-before.json",
+      "result_snapshot": "versions/825-08-after.json",
+      "findings": "題を持仏堂と講読に絞り、儀礼の始まりが伝わるようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0e7ce2c8a9db4630ee9ecec04ae6601858a9e77a95a26ef6e0caad442d54440a",
+      "result_sha256": "a040d74dcaa80417c35827b4cb5af2e710780ca2573411f625efbdec5d4995b6",
+      "target_snapshot": "versions/825-09-before.json",
+      "result_snapshot": "versions/825-09-after.json",
+      "findings": "堂・経典・唱導・僧位・僧名・御台所と元号の読みを底本傍訓または既刊の根拠と結び付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a040d74dcaa80417c35827b4cb5af2e710780ca2573411f625efbdec5d4995b6",
+      "result_sha256": "a040d74dcaa80417c35827b4cb5af2e710780ca2573411f625efbdec5d4995b6",
+      "target_snapshot": "versions/825-10-before.json",
+      "result_snapshot": "versions/825-10-after.json",
+      "findings": "三列56字、講読と唱導、義慶、月例の可能性、御台所の祖母の忌日、ルビ八組を再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8011,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。底本の暦日を照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "持仏堂",
+      "reading": "じぶつどう",
+      "source_id": 8011,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "底本110頁7列のヂブツダウを現代仮名遣いにした。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    {
+      "term": "法華経",
+      "reading": "ほけきょう",
+      "source_id": 8011,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/458.html",
+      "reading_basis": "既刊第458話の経典名。底本の傍訓ギヤウは経に添う。",
+      "source_snapshot": "references/published-458.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "9a666166c5ba4619fe50a809683d953199d1dfd85a054540d5ecf2cb90b8a6be"
+    },
+    {
+      "term": "講読",
+      "reading": "こうどく",
+      "source_id": 8011,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "底本110頁7列のカウドクを現代仮名遣いにした。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    {
+      "term": "唱導",
+      "reading": "しょうどう",
+      "source_id": 8012,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "底本110頁8列のシヤウダウを現代仮名遣いにした。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    {
+      "term": "阿闍梨",
+      "reading": "あじゃり",
+      "source_id": 8012,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/686.html",
+      "reading_basis": "既刊第686話に同じ僧位の表記と読み。底本110頁8列のアジヤリ。",
+      "source_snapshot": "references/published-686.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "59ef11c657417aa3a642dd3e88e1d8b8ee19fae4531b57d2f7f3b5b4f1a8726b"
+    },
+    {
+      "term": "義慶",
+      "reading": "ぎきょう",
+      "source_id": 8012,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "底本110頁8列のギキヤウを現代仮名遣いにした。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 8013,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/720.html",
+      "reading_basis": "既刊第720話で同じ御台所の呼称。底本110頁9列のミダイ。",
+      "source_snapshot": "references/published-720.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "8cef225ea4373019e923c50ad356f31c74755520fac457b7d958f6bba99ec4a2"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      352
+    ],
+    "scan_sha256": {
+      "352": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    "evidence_file": "825-facsimile-review.md",
+    "evidence_sha256": "588f2aaef6b9342a63c47728e96c158f9973443cd2e8d35901ddd7a649998ffa",
+    "findings": "352コマ左110頁7〜9列実見。二十三日己丑から御持佛堂、法華經講讀、阿闍梨義慶、毎月廿三日哉、御臺所御祖母の忌日まで全行照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2c9e0b392bf8bea67010a7fceaedf57c605d001a042f05035fa01ef6fee7e205",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "cf8bfcfab1c3c3adbf8fafa981c07029675a34581a24dca13e4b88132523869a"
+  },
+  "final_manuscript_sha256": "a040d74dcaa80417c35827b4cb5af2e710780ca2573411f625efbdec5d4995b6",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

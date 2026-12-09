@@ -1,0 +1,330 @@
+{
+  "number": 871,
+  "chapter": 3,
+  "title": "山門の俊章を呼び出す",
+  "period": "巻8・文治四年十二月十六日",
+  "date_label": "文治四年（一一八八）十二月十六日",
+  "summary": "義経に同調した俊章を取り調べるため、山門の僧たちに俊章を差し出すよう命じた。善信が書いた御書の一節が残る。",
+  "translated": "2026-12-10",
+  "source_start": 8493,
+  "source_end": 8497,
+  "source_volume": 8,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "十二月十六日",
+      "heading": "俊章を呼び出す命令",
+      "weather": "丁丑",
+      "source_start": 8493,
+      "source_end": 8495,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>予州<rt>よしゅう</rt></ruby>に同調した<ruby>山門<rt>さんもん</rt></ruby>の僧、<ruby>俊章<rt>しゅんしょう</rt></ruby>を取り調べて処断することになった。早く俊章を呼び出して差し出すよう、<ruby>衆徒<rt>しゅと</rt></ruby>に命じた。その御書は<ruby>善信<rt>ぜんしん</rt></ruby>が書いた。そこにはこうある。",
+          "source_ids": [
+            8493,
+            8494,
+            8495
+          ],
+          "source_spans": [
+            {
+              "source_id": 8493,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8494,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 8495,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "十二月十六日",
+      "heading": "御書のことば",
+      "weather": "",
+      "source_start": 8496,
+      "source_end": 8497,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-02",
+          "html": "「一人や二人がたくらんだからといって、どうして徳のある方々まで企てをめぐらせましょうか。これから先、たちの悪い者を選んで退けてくだされば、善良な方々まで悪人と並べて呼ばれることも、きっとなくなるでしょう」といった内容だったという。",
+          "source_ids": [
+            8496,
+            8497
+          ],
+          "source_spans": [
+            {
+              "source_id": 8496,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8497,
+              "start": 0,
+              "end": 24
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十二月十六日の干支は<ruby>丁丑<rt>ひのとうし</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「予州」は、伊予守だった源義経を指します。「山門」は比叡山延暦寺です。底本は俊章を「悪僧」と記します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/372\">底本影印</a>",
+    "底本は「被仰」。翻刻の校異には「被仰遣」とあります。続く御書の引用は、影印でも字下げして示されています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/372\">底本影印</a>"
+  ],
+  "image": {
+    "file": "871-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "俊章の件を伝えた御書に寄せて（想像図）",
+    "alt": "板の上に、開いた和紙と筆が置かれている。",
+    "focus_y": 0.59
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）十二月十六日",
+  "title_html": "<ruby>山門<rt>さんもん</rt></ruby>の<ruby>俊章<rt>しゅんしょう</rt></ruby>を呼び出す",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "be04a758ea69592b7ac331bf2073092ed61fb1551a6ba1af65ca1b8659dcecc1",
+      "result_sha256": "ef4ae5cd4cde720323dc66a6151e8be99326858b29180586b00371c9e4d27918",
+      "target_snapshot": "versions/871-01-before.json",
+      "result_snapshot": "versions/871-01-after.json",
+      "findings": "全列の影印と翻刻を見比べ、段落の全字対応と前後の日条を確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ef4ae5cd4cde720323dc66a6151e8be99326858b29180586b00371c9e4d27918",
+      "result_sha256": "149209c7837a73034cebaddf02e0e2e999c327d23b3268917726ee7bd14e1d7f",
+      "target_snapshot": "versions/871-02-before.json",
+      "result_snapshot": "versions/871-02-after.json",
+      "findings": "義経に同調したとする底本の語と、俊章を取り調べるための呼び出しの命令を別の文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "149209c7837a73034cebaddf02e0e2e999c327d23b3268917726ee7bd14e1d7f",
+      "result_sha256": "638b2c8f81c21e00f6bb100fb818f10e9e35fa0869d3c7e88ce12b71f19a6a74",
+      "target_snapshot": "versions/871-03-before.json",
+      "result_snapshot": "versions/871-03-after.json",
+      "findings": "日付と干支、用語や名の傍訓を台帳と典拠に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "638b2c8f81c21e00f6bb100fb818f10e9e35fa0869d3c7e88ce12b71f19a6a74",
+      "result_sha256": "3c1e7cfef360f14d101ac4d0bedccb3e947b022004da1151bc85eb33616d7c33",
+      "target_snapshot": "versions/871-04-before.json",
+      "result_snapshot": "versions/871-04-after.json",
+      "findings": "御書本文は引用の段落に置き、少数者の陰謀と山門の人々の非難が分かれるように表現した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3c1e7cfef360f14d101ac4d0bedccb3e947b022004da1151bc85eb33616d7c33",
+      "result_sha256": "66cb861480de5a449523d7ddfdd2ee6c791e4ac2311fc426a7096550a7ad2c57",
+      "target_snapshot": "versions/871-05-before.json",
+      "result_snapshot": "versions/871-05-after.json",
+      "findings": "本文全字の範囲と日条の前後を照合して、読者向けの注を構成した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "66cb861480de5a449523d7ddfdd2ee6c791e4ac2311fc426a7096550a7ad2c57",
+      "result_sha256": "75ca85a39bee80f2a97417d05c56d0de66c2678120e6fd9181ac6f3dd7a07dbf",
+      "target_snapshot": "versions/871-06-before.json",
+      "result_snapshot": "versions/871-06-after.json",
+      "findings": "翻刻校異と底本における引用の字下げを訳注で確認できるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "75ca85a39bee80f2a97417d05c56d0de66c2678120e6fd9181ac6f3dd7a07dbf",
+      "result_sha256": "75ca85a39bee80f2a97417d05c56d0de66c2678120e6fd9181ac6f3dd7a07dbf",
+      "target_snapshot": "versions/871-07-before.json",
+      "result_snapshot": "versions/871-07-after.json",
+      "findings": "御書の引用、任官と初出仕の日付、走湯山の臈次のうち、各話の固有の語と本文差異を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "75ca85a39bee80f2a97417d05c56d0de66c2678120e6fd9181ac6f3dd7a07dbf",
+      "result_sha256": "e578f09e999e6f3f8c964bb0df2da332beb8a55bba10fe55d46863b7c10442f7",
+      "target_snapshot": "versions/871-08-before.json",
+      "result_snapshot": "versions/871-08-after.json",
+      "findings": "既刊の形に合わせて人物または場所と出来事を示す題を付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e578f09e999e6f3f8c964bb0df2da332beb8a55bba10fe55d46863b7c10442f7",
+      "result_sha256": "1bc4298d04f9054582b92ad0d06a8cd77a323762b6067266b792e13766a47797",
+      "target_snapshot": "versions/871-09-before.json",
+      "result_snapshot": "versions/871-09-after.json",
+      "findings": "「給歟」の見込みと割注の伝聞を結び、善人まで悪評を受けるという戒めを維持した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1bc4298d04f9054582b92ad0d06a8cd77a323762b6067266b792e13766a47797",
+      "result_sha256": "1bc4298d04f9054582b92ad0d06a8cd77a323762b6067266b792e13766a47797",
+      "target_snapshot": "versions/871-10-before.json",
+      "result_snapshot": "versions/871-10-after.json",
+      "findings": "全字の段落対応、原文の主要論点と、表示ルビの台帳との一致を確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8493,
+      "canvas": 372,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁丑",
+      "reading": "ひのとうし",
+      "source_id": 8493,
+      "canvas": 372,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "予州",
+      "reading": "よしゅう",
+      "source_id": 8493,
+      "canvas": 372,
+      "locations": "p-01",
+      "reading_basis": "既刊第548話と同じ官名由来の「予州」の読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/548.html",
+      "source_snapshot": "references/published-548.json",
+      "source_sha256": "b47bc6f7c83c62e51b942d9b5d449ac511c054771525517af1f0acf8ea8deab0",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "山門",
+      "reading": "さんもん",
+      "source_id": 8493,
+      "canvas": 372,
+      "locations": "p-01、title_html",
+      "reading_basis": "既刊第707話の同じ比叡山延暦寺を指す「山門」の採用読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/707.html",
+      "source_snapshot": "references/published-707.json",
+      "source_sha256": "16c0459efd39ab271d939c6079feb0b37cde3e7ef851a49cb54421b56d19e63d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "俊章",
+      "reading": "しゅんしょう",
+      "source_id": 8493,
+      "canvas": 372,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本の傍訓「シユンシヤウ」を現代仮名遣いに整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/372",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8b044da9f4e36e0a1350520a3170c562e0a153ded92db4e9b58ef0a12cf56d7d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "衆徒",
+      "reading": "しゅと",
+      "source_id": 8494,
+      "canvas": 372,
+      "locations": "p-01",
+      "reading_basis": "底本の傍訓「シユト」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/372",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8b044da9f4e36e0a1350520a3170c562e0a153ded92db4e9b58ef0a12cf56d7d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "善信",
+      "reading": "ぜんしん",
+      "source_id": 8495,
+      "canvas": 372,
+      "locations": "p-01",
+      "reading_basis": "底本の傍訓「ゼンシン」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/372",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "8b044da9f4e36e0a1350520a3170c562e0a153ded92db4e9b58ef0a12cf56d7d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      372,
+      373
+    ],
+    "scan_sha256": {
+      "372": "1890c243ccb8635a864b1715e1772543e8ee0853724ec81e1790525cb8a65008",
+      "373": "d9e04db6a40475acfa93fb449ff6f66c817b25adebeef1317ec4569c1325eb41"
+    },
+    "evidence_file": "871-facsimile-review.md",
+    "evidence_sha256": "af4b2cddcf82dd8a6496f76e1c8369b99c03c8ece9d3e1d96b049977202e4417",
+    "findings": "国書DBの影印[372, 373]で8493〜8497の全5列100字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9a47431283db8203de40bf81feaba448995b494cb6b724f364d0195b7e65ef84",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "372-left-review.jpg": "b6aea4be52cd1f2da7aa62c42399e50e7c91abdf209eda78e583de765716b17f",
+      "373-right-review.jpg": "e84c1e5f0cbe30b9902dd91091e7b1f86ecab41b8f9b448aa3c636b291198264",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "published-548.json": "b47bc6f7c83c62e51b942d9b5d449ac511c054771525517af1f0acf8ea8deab0",
+      "published-707.json": "16c0459efd39ab271d939c6079feb0b37cde3e7ef851a49cb54421b56d19e63d",
+      "source-lines.json": "8b044da9f4e36e0a1350520a3170c562e0a153ded92db4e9b58ef0a12cf56d7d"
+    }
+  },
+  "final_manuscript_sha256": "1bc4298d04f9054582b92ad0d06a8cd77a323762b6067266b792e13766a47797",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

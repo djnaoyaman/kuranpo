@@ -1,0 +1,293 @@
+{
+  "number": 830,
+  "title": "夜番の噂と鎌倉の道",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）五月二十日",
+  "summary": "文治四年五月二十日。夜番が不十分だとの風聞を受け、定綱は庄司太郎を役所へ送るよう命じられた。朝家には鎌倉の道の整備を命じた。",
+  "period": "巻8・文治四年五月二十日",
+  "translated": "2026-12-09",
+  "source_start": 8036,
+  "source_end": 8039,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "底本は「朝家」と書き、傍訓は「トモイヱ」です。異本の「知家」は同じ人物を指します。<ruby>大内<rt>おおうち</rt></ruby>は京都の御所、<ruby>使庁<rt>しちょう</rt></ruby>は検非違使が務める役所です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353\">底本112頁8〜11列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma08-05.htm\">五月二十日条の比較訓</a>"
+  ],
+  "image": {
+    "file": "830-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "手入れを命じられた鎌倉の道（想像図）",
+    "alt": "木陰から曲がる土の道が、低い家並みと山の方へ続いている。",
+    "focus_y": 0.58
+  },
+  "sections": [
+    {
+      "date": "五月二十日",
+      "heading": "五月二十日",
+      "weather": "",
+      "source_start": 8036,
+      "source_end": 8039,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五月二十日、<ruby>丙辰<rt>ひのえたつ</rt></ruby>。八田右衛門尉<ruby>朝家<rt>ともいえ</rt></ruby>の家来、<ruby>庄司太郎<rt>しょうじたろう</rt></ruby>は<ruby>大内<rt>おおうち</rt></ruby>の夜番に出されていた。番を怠っているとの噂が届いたため、今日、<ruby>定綱<rt>さだつな</rt></ruby>は太郎を早く<ruby>使庁<rt>しちょう</rt></ruby>に差し出すよう命じられた。その上で朝家には、鎌倉中の道路を整えるよう仰せがあったという。",
+          "source_ids": [
+            8036,
+            8037,
+            8038,
+            8039
+          ],
+          "source_spans": [
+            {
+              "source_id": 8036,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8037,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 8038,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8039,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "夜番の噂と鎌倉の道",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）五月二十日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "dc136036fc93cd0dcf42f23b42490f942797939de1aa878661b4917f9893dc93",
+      "result_sha256": "ce9befaeafbb867d434a2e38651db8ff46bdc353dfe95611b3757cb32ebef696",
+      "target_snapshot": "versions/830-01-before.json",
+      "result_snapshot": "versions/830-01-after.json",
+      "findings": "353左112頁8〜11列を実見。朝家の字面は二か所、定綱と庄司太郎の役、鎌倉中道路、云云、次の六月大を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ce9befaeafbb867d434a2e38651db8ff46bdc353dfe95611b3757cb32ebef696",
+      "result_sha256": "d07e41b0d679e6588cec9fcb9d59b17cf46d3035933ae8ecf283ee61826246fe",
+      "target_snapshot": "versions/830-02-before.json",
+      "result_snapshot": "versions/830-02-after.json",
+      "findings": "太郎が夜番に出され、勤めに関する噂が届いたという時間順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d07e41b0d679e6588cec9fcb9d59b17cf46d3035933ae8ecf283ee61826246fe",
+      "result_sha256": "53beb42c97463ce1b423b64d34a933f232acc621f0a53ee6fd48bd3e37c3a928",
+      "target_snapshot": "versions/830-03-before.json",
+      "result_snapshot": "versions/830-03-after.json",
+      "findings": "冒頭と末尾の朝家を異本の知家と照合し、底本と傍訓を訳と注に記録。大内・使庁の注を追加。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "53beb42c97463ce1b423b64d34a933f232acc621f0a53ee6fd48bd3e37c3a928",
+      "result_sha256": "ad14c7b5f36e94fc0ec89c1d18e0dbddd329cfe3bb98701fda408884b3808d76",
+      "target_snapshot": "versions/830-04-before.json",
+      "result_snapshot": "versions/830-04-after.json",
+      "findings": "太郎の噂への対応と朝家の道路命令を二文に分け、履行が記事に無いことが分かるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ad14c7b5f36e94fc0ec89c1d18e0dbddd329cfe3bb98701fda408884b3808d76",
+      "result_sha256": "ad14c7b5f36e94fc0ec89c1d18e0dbddd329cfe3bb98701fda408884b3808d76",
+      "target_snapshot": "versions/830-05-before.json",
+      "result_snapshot": "versions/830-05-after.json",
+      "findings": "太郎の懈緩は風聞であるため実行事実を断定しない。道路整備を誰が現場で行ったかは補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ad14c7b5f36e94fc0ec89c1d18e0dbddd329cfe3bb98701fda408884b3808d76",
+      "result_sha256": "769a36133ef6fa371c6bfd6406101b80e87e810e50a2b2f00bf9d509d0ae3356",
+      "target_snapshot": "versions/830-06-before.json",
+      "result_snapshot": "versions/830-06-after.json",
+      "findings": "処分済みと誤読されないよう「太郎を差し出すよう命じられた」を使庁と定綱の表現の中心にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "769a36133ef6fa371c6bfd6406101b80e87e810e50a2b2f00bf9d509d0ae3356",
+      "result_sha256": "769a36133ef6fa371c6bfd6406101b80e87e810e50a2b2f00bf9d509d0ae3356",
+      "target_snapshot": "versions/830-07-before.json",
+      "result_snapshot": "versions/830-07-after.json",
+      "findings": "干支、朝家、庄司太郎、使庁、定綱、大内に関わる根拠を見直し、姓や職能の推測は加えず。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "769a36133ef6fa371c6bfd6406101b80e87e810e50a2b2f00bf9d509d0ae3356",
+      "result_sha256": "df39ce2960548b8ec28e263c1dd63d75258c03174acb0fae88cd40bce84b75e7",
+      "target_snapshot": "versions/830-08-before.json",
+      "result_snapshot": "versions/830-08-after.json",
+      "findings": "日条後半の道路命令まで題へ反映。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "df39ce2960548b8ec28e263c1dd63d75258c03174acb0fae88cd40bce84b75e7",
+      "result_sha256": "0f39dd9a0591a2549b870b69f9ecd331016feca6eabae098483bf5976fc3eb52",
+      "target_snapshot": "versions/830-09-before.json",
+      "result_snapshot": "versions/830-09-after.json",
+      "findings": "自然な文の順序を保ったまま、国衙・人物の必要な項目に訓を入れた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0f39dd9a0591a2549b870b69f9ecd331016feca6eabae098483bf5976fc3eb52",
+      "result_sha256": "0f39dd9a0591a2549b870b69f9ecd331016feca6eabae098483bf5976fc3eb52",
+      "target_snapshot": "versions/830-10-before.json",
+      "result_snapshot": "versions/830-10-after.json",
+      "findings": "夜番を務めるはずの人、身柄の処置を命じられた人、道の整備を命じられた人を原文順に照合。p-01は道路の二列を含む。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8036,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号の表記。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "babd5c80e17144b2a6490b751f86bc8b9b86a55f4ec48605071a969c21326c72"
+    },
+    {
+      "term": "丙辰",
+      "reading": "ひのえたつ",
+      "source_id": 8036,
+      "canvas": 353,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館六十干支表、第53番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "朝家",
+      "reading": "ともいえ",
+      "source_id": 8036,
+      "canvas": 353,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353",
+      "reading_basis": "底本112頁8列、傍訓トモイヱ。現代仮名遣い。異本「知家」。",
+      "source_snapshot": "references/canvas-353.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92"
+    },
+    {
+      "term": "庄司太郎",
+      "reading": "しょうじたろう",
+      "source_id": 8036,
+      "canvas": 353,
+      "source": "https://adumakagami.web.fc2.com/aduma08-05.htm",
+      "reading_basis": "文治四年5月二十日条の比較訓しょうじたろう。",
+      "source_snapshot": "references/kato-118805.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "a4f8e2c74e5504a8a0049c31878f27d70c8509532bcb0dccf049bad41268a77b"
+    },
+    {
+      "term": "大内",
+      "reading": "おおうち",
+      "source_id": 8037,
+      "canvas": 353,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353",
+      "reading_basis": "底本112頁9列傍訓オホウチ、現代仮名遣い。",
+      "source_snapshot": "references/canvas-353.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01、notes[1]",
+      "source_sha256": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92"
+    },
+    {
+      "term": "使庁",
+      "reading": "しちょう",
+      "source_id": 8038,
+      "canvas": 353,
+      "source": "https://adumakagami.web.fc2.com/aduma08-05.htm",
+      "reading_basis": "文治四年5月二十日条の比較訓しちょう。",
+      "source_snapshot": "references/kato-118805.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01、notes[1]",
+      "source_sha256": "a4f8e2c74e5504a8a0049c31878f27d70c8509532bcb0dccf049bad41268a77b"
+    },
+    {
+      "term": "定綱",
+      "reading": "さだつな",
+      "source_id": 8038,
+      "canvas": 353,
+      "source": "https://adumakagami.web.fc2.com/aduma08-05.htm",
+      "reading_basis": "文治四年5月二十日条の比較訓さだつな。",
+      "source_snapshot": "references/kato-118805.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "a4f8e2c74e5504a8a0049c31878f27d70c8509532bcb0dccf049bad41268a77b"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      353
+    ],
+    "scan_sha256": {
+      "353": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92"
+    },
+    "evidence_file": "830-facsimile-review.md",
+    "evidence_sha256": "ebdeffc41d519229f1d3bfde1552bf7ee57e9b00d4d9553af096f62883021e17",
+    "findings": "353コマ左112頁8〜11列。八田右衛門尉朝家郎従、庄司太郎、大内夜行番の懈緩風聞、使庁に身を召し進ずる命令を定綱、鎌倉道路を朝家。次列は六月大。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "93dba5a3b43888b7545524ff47cdb56014da885f3fc930f2571f5ff3f7a4b6ed",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "6485a1b68cc7294ed9a711dd188bcfc4812a058b717d1f384207d39ddd6287ec"
+  },
+  "final_manuscript_sha256": "0f39dd9a0591a2549b870b69f9ecd331016feca6eabae098483bf5976fc3eb52",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

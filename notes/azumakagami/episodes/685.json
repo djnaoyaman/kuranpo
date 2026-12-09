@@ -1,0 +1,322 @@
+{
+  "number": 685,
+  "chapter": 3,
+  "title": "頼朝と若君、年初の外出",
+  "date_label": "文治三年（一一八七）正月十二日",
+  "period": "巻7・文治三年正月十二日",
+  "source_start": 6706,
+  "source_end": 6708,
+  "translated": "2026-12-09",
+  "summary": "年が明け、頼朝と若君が初めて外出し、八田右衛門尉知家の邸へ入った。千葉小太郎が御剣を奉持し、知家は馬や剣などを献じたという。",
+  "notes": [
+    "底本の「二品」は頼朝を指します。「若公」は「若君」と訳しました。",
+    "「南の御門の邸」は底本の「南御門宅」を訳したものです。",
+    "<ruby>甲寅<rt>きのえとら</rt></ruby>はこの日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>"
+  ],
+  "sections": [
+    {
+      "date": "正月十二日",
+      "heading": "正月十二日",
+      "weather": "甲寅",
+      "source_start": 6706,
+      "source_end": 6708,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝と若君は年が明けて初めての外出となる<ruby>御行始<rt>みゆきはじめ</rt></ruby>で、八田右衛門尉<ruby>知家<rt>ともいえ</rt></ruby>の「南の御門の邸」へ入った。",
+          "quoted_document": false,
+          "source_ids": [
+            6706,
+            6707
+          ],
+          "source_spans": [
+            {
+              "source_id": 6706,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 6707,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>千葉<rt>ちば</rt></ruby>小太郎が<ruby>御剣<rt>ぎょけん</rt></ruby>を奉持する役を務めた。",
+          "quoted_document": false,
+          "source_ids": [
+            6707
+          ],
+          "source_spans": [
+            {
+              "source_id": 6707,
+              "start": 13,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "知家は馬や剣などを献じたという。",
+          "quoted_document": false,
+          "source_ids": [
+            6708
+          ],
+          "source_spans": [
+            {
+              "source_id": 6708,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年（一一八七）正月十二日",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6b5d7c4dcb36642fe4a52fc2636a8ec99dfc3f2a5cafa8b1f12d3ce7f4f25701",
+      "result_sha256": "07b3992ee742218601f7fa9ac742cf83131e8dc3e8b05090013566531f667c57",
+      "target_snapshot": "versions/685-01-before.json",
+      "result_snapshot": "versions/685-01-after.json",
+      "findings": "御行始が年初の外出に当たることを短い言葉で示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "07b3992ee742218601f7fa9ac742cf83131e8dc3e8b05090013566531f667c57",
+      "result_sha256": "09e063df1c6502647099cf84517fb627f47eec193bac200d1cc277c80b6409c3",
+      "target_snapshot": "versions/685-02-before.json",
+      "result_snapshot": "versions/685-02-after.json",
+      "findings": "297左1頁7列の十二日・甲寅、二品と若公、御行始、列末の八をそれぞれ確認した。「若公」に本文の書かない実名を添えない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "09e063df1c6502647099cf84517fb627f47eec193bac200d1cc277c80b6409c3",
+      "result_sha256": "42c96e52bcce292f15fc0929e6485efb868d08e12bb5827dba0c33ed7611a223",
+      "target_snapshot": "versions/685-03-before.json",
+      "result_snapshot": "versions/685-03-after.json",
+      "findings": "底本の南御門宅を邸の位置や建築を説明する語に広げず、そのまま読める形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "42c96e52bcce292f15fc0929e6485efb868d08e12bb5827dba0c33ed7611a223",
+      "result_sha256": "2637c0c3200478ffc9b9c272c211577854cc4c34f863e1e8ccd47221b4a8ce32",
+      "target_snapshot": "versions/685-04-before.json",
+      "result_snapshot": "versions/685-04-after.json",
+      "findings": "297左1頁7列末の「八」と8列頭の「田」を接続。知家の官名・屋敷であることと入御の対象を確認した。屋敷の実際の所在地は記さない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2637c0c3200478ffc9b9c272c211577854cc4c34f863e1e8ccd47221b4a8ce32",
+      "result_sha256": "ec71ca9a06f1533eb47cfaf882ea0ee999769494f6ecac297f8990fdf701deab",
+      "target_snapshot": "versions/685-05-before.json",
+      "result_snapshot": "versions/685-05-after.json",
+      "findings": "小太郎の役目を一文に置き、次の段の献上を行った知家とは取り違えないようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ec71ca9a06f1533eb47cfaf882ea0ee999769494f6ecac297f8990fdf701deab",
+      "result_sha256": "ecdca6b92a6aaf1dd53b63302df76975cafa8b180e31ebe29f72eadb9f92a6aa",
+      "target_snapshot": "versions/685-06-before.json",
+      "result_snapshot": "versions/685-06-after.json",
+      "findings": "297左1頁8列末の「役御劒」は剣を持つ係。「ささげ持つ」から想像される具体的な持ち方を除いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ecdca6b92a6aaf1dd53b63302df76975cafa8b180e31ebe29f72eadb9f92a6aa",
+      "result_sha256": "fd8ba6afd9bc3730cf85f9580ef8c69e193c51e518ad50b93f7ff3e1db3a3ec6",
+      "target_snapshot": "versions/685-07-before.json",
+      "result_snapshot": "versions/685-07-after.json",
+      "findings": "例示を「や」「など」で明確にし、簡潔な一文とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "fd8ba6afd9bc3730cf85f9580ef8c69e193c51e518ad50b93f7ff3e1db3a3ec6",
+      "result_sha256": "cb7904c6f59c51640fd54bf15e6721b9193b1f82c096ae3c6d71cd48cad44e66",
+      "target_snapshot": "versions/685-08-before.json",
+      "result_snapshot": "versions/685-08-after.json",
+      "findings": "297左1頁9列「知家、献御馬御劒等」と割注「云々」を確認。献上の主語は知家のまま、伝聞の結びを残す。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "cb7904c6f59c51640fd54bf15e6721b9193b1f82c096ae3c6d71cd48cad44e66",
+      "result_sha256": "c1183558359412c3472a0a1bb4887cf0e1a8ca7b2bd4eceebea5939f117cb57e",
+      "target_snapshot": "versions/685-09-before.json",
+      "result_snapshot": "versions/685-09-after.json",
+      "findings": "日常語のリズムを調整し、頼朝と若君がこの日に出向いたことを文頭で読み取れるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c1183558359412c3472a0a1bb4887cf0e1a8ca7b2bd4eceebea5939f117cb57e",
+      "result_sha256": "049f382b9cf8408ea38e70fd4b91e326ee83e27652ee72b546b07be939f8536f",
+      "target_snapshot": "versions/685-10-before.json",
+      "result_snapshot": "versions/685-10-after.json",
+      "findings": "297左1頁7〜9列の全3列を再照合。十二日甲寅・二品と若公・南御門宅・千葉小太郎の御剣役・知家の献馬等と云々を確認。八日条と十五日条を分離し、字や傍訓に従ってルビを確定した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御行始",
+      "reading": "みゆきはじめ",
+      "source_id": 6706,
+      "canvas": 297,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297",
+      "source_snapshot": "references/297.jpg",
+      "source_sha256": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446",
+      "reading_basis": "逐字傍訓ミユキハジメ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "知家",
+      "reading": "ともいえ",
+      "source_id": 6707,
+      "canvas": 297,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297",
+      "source_snapshot": "references/297.jpg",
+      "source_sha256": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446",
+      "reading_basis": "逐字傍訓トモイエ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "千葉",
+      "reading": "ちば",
+      "source_id": 6707,
+      "canvas": 297,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297",
+      "source_snapshot": "references/297.jpg",
+      "source_sha256": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446",
+      "reading_basis": "逐字傍訓チバ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "御剣",
+      "reading": "ぎょけん",
+      "source_id": 6707,
+      "canvas": 297,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297",
+      "source_snapshot": "references/297.jpg",
+      "source_sha256": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446",
+      "reading_basis": "底本御劒の傍訓ギヨケン。字形を現行の剣とした。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "若公",
+      "reading": "",
+      "source_id": 6706,
+      "canvas": 297,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297",
+      "source_snapshot": "references/297.jpg",
+      "source_sha256": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446",
+      "reading_basis": "「若君」と訳す。個人名を明示しない原文のため、名や若公全体の原文読みを補わない。",
+      "status": "held",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "南御門宅",
+      "reading": "",
+      "source_id": 6707,
+      "canvas": 297,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297",
+      "source_snapshot": "references/297.jpg",
+      "source_sha256": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446",
+      "reading_basis": "逐字傍訓は御にゴ、宅にイヱ。全体の読みや固有呼称と確定せず、「南の御門の邸」と訳した。",
+      "status": "held",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "千葉小太郎",
+      "reading": "",
+      "source_id": 6707,
+      "canvas": 297,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297",
+      "source_snapshot": "references/297.jpg",
+      "source_sha256": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446",
+      "reading_basis": "千葉の傍訓チバは採用。小太郎の指す人物と名の読みを特定する典拠は今回未確定。",
+      "status": "held",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6706,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号の事典項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 6706,
+      "canvas": 297,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と記事冒頭。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "final_manuscript_sha256": "049f382b9cf8408ea38e70fd4b91e326ee83e27652ee72b546b07be939f8536f",
+  "development_status": "editorial_complete_art_review_pending",
+  "scan_verification": {
+    "scans": [
+      297
+    ],
+    "scan_sha256": {
+      "297": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446"
+    },
+    "evidence_file": "685-facsimile-review.md",
+    "evidence_sha256": "f69db9609465125ce189cb2b77077574a1c4cacb02ad8190cfb13ac634f7677a",
+    "findings": "翻刻6706〜6708を画像で全列照合し、段落の文字範囲を検査。"
+  },
+  "image": {
+    "file": "685-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "知家が献じた馬（想像図）",
+    "alt": "枯れ草の向こうに低い丘が見え、手前に栗毛の馬がいる。",
+    "focus_y": 0.34
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "number": 789,
+  "chapter": 3,
+  "title": "二所参詣の供を定める",
+  "title_html": "二所参詣の供を定める",
+  "date_label": "文治三年十二月二十七日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年十二月二十七日",
+  "summary": "文治三年十二月二十七日。翌年の二所参詣の供が決まり、潔斎するよう指示があった。俊兼と盛時らが支度を取り仕切った。",
+  "period": "巻7・文治三年十二月二十七日",
+  "translated": "2026-12-09",
+  "source_start": 7665,
+  "source_end": 7667,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "十二月二十七日",
+      "heading": "十二月二十七日",
+      "weather": "",
+      "source_start": 7665,
+      "source_end": 7667,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十七日、<ruby>甲午<rt>きのえうま</rt></ruby>。来春の正月に、二所への参詣が予定されていた。",
+          "source_ids": [
+            7665
+          ],
+          "source_spans": [
+            {
+              "source_id": 7665,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そのため、この日、供をする人々が定められた。一人ひとりに、<ruby>潔斎<rt>けっさい</rt></ruby>するよう仰せが下った。",
+          "source_ids": [
+            7666
+          ],
+          "source_spans": [
+            {
+              "source_id": 7666,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>筑後権守<rt>ちくごのごんのかみ</rt></ruby>の<ruby>俊兼<rt>としかね</rt></ruby>、平五<ruby>盛時<rt>もりとき</rt></ruby>らがこの支度を取り仕切ったという。",
+          "source_ids": [
+            7666,
+            7667
+          ],
+          "source_spans": [
+            {
+              "source_id": 7666,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 7667,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "潔斎とは、神事に向けて身を清めることです。比較訓では、二所参詣の二所を箱根と伊豆山としています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337\">底本81頁7〜9列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma07-12.htm\">同日の比較訓</a>",
+    "この十二月二十七日条で巻七の本文は終わります。巻七の末題は別欄に収めます。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337\">底本81頁7〜12列</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/338\">巻八の扉と文治四年の年記</a>"
+  ],
+  "image": {
+    "file": "789-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "参詣に備える支度（想像図）",
+    "alt": "木の戸口のそばに、水を入れた浅い器と畳んだ布が置かれている。",
+    "focus_y": 0.54
+  },
+  "volume_end": {
+    "source_id": 7668,
+    "translation": "新刊『吾妻鏡』巻第七。",
+    "review_evidence": "国書DB200005040、337左81頁12列。巻末の末題7668を最終日条7667から分け、巻八扉7669〜7670は別話数外と確認。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "bd9d811bce69825ab69e5cdabbe7285180935a13b52ae81799a2f277b054b19d",
+      "result_sha256": "fd26dcc8f8a1b6c6fb54a3a8bdf3207b2f06c0434ff87efc83b4fd20578eac8c",
+      "target_snapshot": "versions/789-01-before.json",
+      "result_snapshot": "versions/789-01-after.json",
+      "findings": "337左81頁7〜9列を影印で照合し、甲午、末題7668を区別。CSV年欄の文治四年に対し、暦日注は文治三年であり、同巻の十二月の順を採用した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "fd26dcc8f8a1b6c6fb54a3a8bdf3207b2f06c0434ff87efc83b4fd20578eac8c",
+      "result_sha256": "72e774eb3920dd42f6aa508f98beba20c2ba85cd4d62c18662276a9fd42b4f4e",
+      "target_snapshot": "versions/789-02-before.json",
+      "result_snapshot": "versions/789-02-after.json",
+      "findings": "文治三年十二月の「明春」を翌年の計画とし、正月の記事に移さなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "72e774eb3920dd42f6aa508f98beba20c2ba85cd4d62c18662276a9fd42b4f4e",
+      "result_sha256": "72e774eb3920dd42f6aa508f98beba20c2ba85cd4d62c18662276a9fd42b4f4e",
+      "target_snapshot": "versions/789-03-before.json",
+      "result_snapshot": "versions/789-03-after.json",
+      "findings": "「明春正月」と「今日」の段階、翌年の参詣予定と、本日決めた供奉人を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "72e774eb3920dd42f6aa508f98beba20c2ba85cd4d62c18662276a9fd42b4f4e",
+      "result_sha256": "c98cd1e6a22e1a44421890f75d703dca453132b9095e087b7177a76995632a67",
+      "target_snapshot": "versions/789-04-before.json",
+      "result_snapshot": "versions/789-04-after.json",
+      "findings": "「之間」の理由と当日の役の決定を結び、供奉人を平易に訳した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c98cd1e6a22e1a44421890f75d703dca453132b9095e087b7177a76995632a67",
+      "result_sha256": "c98cd1e6a22e1a44421890f75d703dca453132b9095e087b7177a76995632a67",
+      "target_snapshot": "versions/789-05-before.json",
+      "result_snapshot": "versions/789-05-after.json",
+      "findings": "二所参詣と潔斎の比較訓、俊兼・盛時の傍訓と既刊の名前、甲午を確認。二所の名は本文に補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c98cd1e6a22e1a44421890f75d703dca453132b9095e087b7177a76995632a67",
+      "result_sha256": "d28c22ac58d9c6b9d300edf32438cd1cc99d497c9c2660fa083459c9e9a34c41",
+      "target_snapshot": "versions/789-06-before.json",
+      "result_snapshot": "versions/789-06-after.json",
+      "findings": "各の範囲と潔斎の指示を残し、その方法や儀式の進行は補わなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d28c22ac58d9c6b9d300edf32438cd1cc99d497c9c2660fa083459c9e9a34c41",
+      "result_sha256": "aad2035c0cdf8dec63b9e3daea5ace7cb9cb4a41eb9f1a22127b4836ab2bded9",
+      "target_snapshot": "versions/789-07-before.json",
+      "result_snapshot": "versions/789-07-after.json",
+      "findings": "本文末「奉行〈云云〉」を保持。異本の「奉行之」、巻七末題、次コマの巻八扉と文治四年年記を別記。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "aad2035c0cdf8dec63b9e3daea5ace7cb9cb4a41eb9f1a22127b4836ab2bded9",
+      "result_sha256": "c0d10e0b97c676f0252add023962834163d59412a30e9e122ac1712888367470",
+      "target_snapshot": "versions/789-08-before.json",
+      "result_snapshot": "versions/789-08-after.json",
+      "findings": "奉行を担当の意味にし、俊兼と盛時の名の順序および末尾伝聞を保った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c0d10e0b97c676f0252add023962834163d59412a30e9e122ac1712888367470",
+      "result_sha256": "b3c608082b477c2b84ef61df59b2a96c23f78f29044fec05a20cb55d32f600ba",
+      "target_snapshot": "versions/789-09-before.json",
+      "result_snapshot": "versions/789-09-after.json",
+      "findings": "題を本文の主題に合わせ、日付、本文の初出と訳注に典拠を照合したルビを実装した。読み保留の表記を維持。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b3c608082b477c2b84ef61df59b2a96c23f78f29044fec05a20cb55d32f600ba",
+      "result_sha256": "b3c608082b477c2b84ef61df59b2a96c23f78f29044fec05a20cb55d32f600ba",
+      "target_snapshot": "versions/789-10-before.json",
+      "result_snapshot": "versions/789-10-after.json",
+      "findings": "第五推敲後に三列と三段落、巻七末題欄の出典、年記、潔斎の指示とp-02の図を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 7665,
+      "canvas": 337,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表、第31番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "潔斎",
+      "reading": "けっさい",
+      "source_id": 7666,
+      "canvas": 337,
+      "source": "https://adumakagami.web.fc2.com/aduma07-12.htm",
+      "reading_basis": "同日比較訓けっさい、底本81頁8列ケツサイ。",
+      "source_snapshot": "references/kato-118712.txt",
+      "source_sha256": "b6aff554ae493bc0568632a458f8b895c8d187f56306d4914a13c512bf5a273d",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "筑後権守",
+      "reading": "ちくごのごんのかみ",
+      "source_id": 7667,
+      "canvas": 337,
+      "source": "https://adumakagami.web.fc2.com/aduma07-12.htm",
+      "reading_basis": "同日比較訓。筑後／権守は81頁8〜9列をまたぎ、傍訓ゴン・カミ。",
+      "source_snapshot": "references/kato-118712.txt",
+      "source_sha256": "b6aff554ae493bc0568632a458f8b895c8d187f56306d4914a13c512bf5a273d",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "俊兼",
+      "reading": "としかね",
+      "source_id": 7667,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/705.html",
+      "reading_basis": "既刊第705話と同日比較訓のとしかね。底本のトシカヌを照合。",
+      "source_snapshot": "references/episode-705.json",
+      "source_sha256": "7d989b8a4c5ae0b37b7c6b43a701f8e4344f24e602b6b8f6a48ab2e493e75ea4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "盛時",
+      "reading": "もりとき",
+      "source_id": 7667,
+      "canvas": 337,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337",
+      "reading_basis": "底本81頁9列モリトキ。",
+      "source_snapshot": "references/facsimile-line-review.tsv",
+      "source_sha256": "2d5729ac5c3f85d002b8e47091a84a9e2e97061de4e4ba9fe6fce3fa7a2cac0b",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7665,
+      "canvas": 337,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "デジタル大辞泉の元号項。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      337
+    ],
+    "scan_sha256": {
+      "337": "6de7ab3c14c704a6fd4af4698e9371a430e147f42388d34ab2f8ccb14850ef6e"
+    },
+    "evidence_file": "789-facsimile-review.md",
+    "evidence_sha256": "964d252ccca560ddd4b5925b84fd434ddbe005911f2ecad76ee3df0c7fbdf435",
+    "findings": "337左81頁7〜9列。十二月二十七日甲午、明春正月、二所参詣の供の指定、潔斎の命、俊兼・盛時を実見。末題「新刊吾妻鏡卷第七」は同じ81頁12列に離れて載る。奥付は本文に含めず、別欄に収録。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ef87e453b0772cc64d061caf8b4f9ec1f7fa92bd8b1fdae8481d84bb4fac196a",
+    "initial_draft_sha256": "cc02544c3cb41cc74bbb28f65535fd3fe526d060a9d5bed30667177bf134e02f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "b6aff554ae493bc0568632a458f8b895c8d187f56306d4914a13c512bf5a273d",
+    "comparison_biglobe_sha256": "f6437f6af623c0cae3a4836046b830c8043e2979e7cb642a5eff4aa56b72b5c6"
+  },
+  "final_manuscript_sha256": "b3c608082b477c2b84ef61df59b2a96c23f78f29044fec05a20cb55d32f600ba",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,287 @@
+{
+  "number": 991,
+  "chapter": 3,
+  "title": "赦された捕虜がそれぞれの土地へ帰る",
+  "period": "巻9・文治五年十月二日",
+  "date_label": "文治五年（一一八九）十月二日",
+  "summary": "捕らえられていた佐藤庄司、名取の郡司と熊野別当は赦しを受け、それぞれ元いた所へ帰った。",
+  "translated": "2026-12-10",
+  "source_start": 9791,
+  "source_end": 9792,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十月二日",
+      "heading": "十月二日",
+      "weather": "戊子",
+      "source_start": 9791,
+      "source_end": 9792,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "捕らえられていた<ruby>佐藤庄司<rt>さとうのしょうじ</rt></ruby>、<ruby>名取<rt>なとり</rt></ruby>の<ruby>郡司<rt>ぐんじ</rt></ruby>、<ruby>熊野<rt>くまの</rt></ruby>の<ruby>別当<rt>べっとう</rt></ruby>は、寛大な赦しを受け、それぞれ元いた所へ帰ったという。",
+          "source_ids": [
+            9791,
+            9792
+          ],
+          "source_spans": [
+            {
+              "source_id": 9791,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 9792,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十月二日の干支は<ruby>戊子<rt>つちのえね</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "庄司、郡司、別当はそれぞれ役目を示す呼び名。この記事には三者の個人名は記されていない。「本処」は元いた場所を指す。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/430\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "それぞれの帰り道に寄せて（想像図）",
+    "alt": "草に囲まれた細い道が、なだらかな丘の向こうへ続いている。",
+    "focus_y": 0.58,
+    "file": "991-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十月二日",
+  "title_html": "赦された捕虜がそれぞれの土地へ帰る",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "83ac1d59db149262b66737cfb664a1c191c09ad875bc23149028b2c347c6b3b8",
+      "result_sha256": "33477ab975c14e37a2fef9877a6645defa1895666a1464d5984cbeb67d9bf4f3",
+      "target_snapshot": "versions/991-01-before.json",
+      "result_snapshot": "versions/991-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、動作と原文の字位置、前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "33477ab975c14e37a2fef9877a6645defa1895666a1464d5984cbeb67d9bf4f3",
+      "result_sha256": "4ee81efccc2f1973f0c2b49ae841a33c26d73f844a1bfd94d41acc983cd6e852",
+      "target_snapshot": "versions/991-02-before.json",
+      "result_snapshot": "versions/991-02-after.json",
+      "findings": "最初の段落を読み直し、起こったことから順にたどれる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4ee81efccc2f1973f0c2b49ae841a33c26d73f844a1bfd94d41acc983cd6e852",
+      "result_sha256": "3fb7e69d124f672f3e540cd6e03f18b7032907bfbed1e0b7e8f8459eda7cb4e7",
+      "target_snapshot": "versions/991-03-before.json",
+      "result_snapshot": "versions/991-03-after.json",
+      "findings": "記事の日付と干支、固有名と文書用語の読みを底本、読みに対応する資料と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3fb7e69d124f672f3e540cd6e03f18b7032907bfbed1e0b7e8f8459eda7cb4e7",
+      "result_sha256": "638136022be96bea1cc5de6f5704d66444b6b08b9d2caa7c603bbab1ab63ce9a",
+      "target_snapshot": "versions/991-04-before.json",
+      "result_snapshot": "versions/991-04-after.json",
+      "findings": "職名と文書、社名の説明を読みどころの近くに案内した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "638136022be96bea1cc5de6f5704d66444b6b08b9d2caa7c603bbab1ab63ce9a",
+      "result_sha256": "638136022be96bea1cc5de6f5704d66444b6b08b9d2caa7c603bbab1ab63ce9a",
+      "target_snapshot": "versions/991-05-before.json",
+      "result_snapshot": "versions/991-05-after.json",
+      "findings": "割注および表記の異同を確認。記事ごとに底本の文と標準欄・別本を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "638136022be96bea1cc5de6f5704d66444b6b08b9d2caa7c603bbab1ab63ce9a",
+      "result_sha256": "d86906ec6ba81253ee0e21b89199a6686d24021d7e4e74d3704770291dd82164",
+      "target_snapshot": "versions/991-06-before.json",
+      "result_snapshot": "versions/991-06-after.json",
+      "findings": "注に底本への入口を付け、本文と別本の差が読めるよう記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d86906ec6ba81253ee0e21b89199a6686d24021d7e4e74d3704770291dd82164",
+      "result_sha256": "d86906ec6ba81253ee0e21b89199a6686d24021d7e4e74d3704770291dd82164",
+      "target_snapshot": "versions/991-07-before.json",
+      "result_snapshot": "versions/991-07-after.json",
+      "findings": "行為と目的、固有名、赦免と帰還、恩賞の願いと処分、馬の到着と若君の閲覧、帰り支度を訳文と底本で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d86906ec6ba81253ee0e21b89199a6686d24021d7e4e74d3704770291dd82164",
+      "result_sha256": "f9d759176174bff1609686ba322a449c2035e0c67182b86c5914826b3a193e48",
+      "target_snapshot": "versions/991-08-before.json",
+      "result_snapshot": "versions/991-08-after.json",
+      "findings": "本文に書かれた場面が先に伝わる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f9d759176174bff1609686ba322a449c2035e0c67182b86c5914826b3a193e48",
+      "result_sha256": "ec7aa057f2ec8a7e2b2f7f048b9af9f23242d457ac3843f7224e6f1e8bc94292",
+      "target_snapshot": "versions/991-09-before.json",
+      "result_snapshot": "versions/991-09-after.json",
+      "findings": "各話の結びが原文の調子を残すよう文を整え、目次要約を併せて改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ec7aa057f2ec8a7e2b2f7f048b9af9f23242d457ac3843f7224e6f1e8bc94292",
+      "result_sha256": "ec7aa057f2ec8a7e2b2f7f048b9af9f23242d457ac3843f7224e6f1e8bc94292",
+      "target_snapshot": "versions/991-10-before.json",
+      "result_snapshot": "versions/991-10-after.json",
+      "findings": "最終版の全文と段落の字位置、全ルビ、示した注、本文の前後境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9791,
+      "canvas": 430,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊子",
+      "reading": "つちのえね",
+      "source_id": 9791,
+      "canvas": 430,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "佐藤庄司",
+      "reading": "さとうのしょうじ",
+      "source_id": 9791,
+      "canvas": 430,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓サトウ、シヤウジと氏・職名の読法。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/430",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c3886fda808089c413eac3cf11c6085dcfab08f407a26bda230a482846026000",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "名取",
+      "reading": "なとり",
+      "source_id": 9791,
+      "canvas": 430,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓ナトリ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/430",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c3886fda808089c413eac3cf11c6085dcfab08f407a26bda230a482846026000",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "郡司",
+      "reading": "ぐんじ",
+      "source_id": 9791,
+      "canvas": 430,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓グンジ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/430",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c3886fda808089c413eac3cf11c6085dcfab08f407a26bda230a482846026000",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "熊野",
+      "reading": "くまの",
+      "source_id": 9791,
+      "canvas": 430,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓クマノ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/430",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c3886fda808089c413eac3cf11c6085dcfab08f407a26bda230a482846026000",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "別当",
+      "reading": "べっとう",
+      "source_id": 9791,
+      "canvas": 430,
+      "locations": "p-01",
+      "reading_basis": "社寺を預かる役名の通用読。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/430",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c3886fda808089c413eac3cf11c6085dcfab08f407a26bda230a482846026000",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      430
+    ],
+    "scan_sha256": {
+      "430": "1e16a7e6c0d8aea95678ae516832d5b620d197304d4ecaa8163194faf5f410a7"
+    },
+    "evidence_file": "991-facsimile-review.md",
+    "evidence_sha256": "4d41a4d1dbfa545e1cd7dd344c6b5f50e9010cd53d6428a376545cd88e5747d6",
+    "findings": "国書DBの影印[430]で9791〜9792の全2列34字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fb1bbab929868fd6e054954d2f6624f4950f5213927d2bbe078954b12b1e3467",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-430-overview.jpg": "1dcf766bc92972acf181575e51dc299a6abce45f4dd158d7ec78f9b8b2d3100d",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "c3886fda808089c413eac3cf11c6085dcfab08f407a26bda230a482846026000"
+    }
+  },
+  "final_manuscript_sha256": "ec7aa057f2ec8a7e2b2f7f048b9af9f23242d457ac3843f7224e6f1e8bc94292",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

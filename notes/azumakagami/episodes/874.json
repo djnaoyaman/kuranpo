@@ -1,0 +1,272 @@
+{
+  "number": 874,
+  "title": "大神宮の造営米を急ぐ",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）十二月二十四日",
+  "summary": "大神宮の造営にあてる米について、関東の分を早く取り計らうよう書状が届く。勅免を受けた土地も、その中に交じっていた。",
+  "period": "巻8・文治四年十二月二十四日",
+  "translated": "2026-12-10",
+  "source_start": 8504,
+  "source_end": 8507,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "役夫工米は、造営の人夫や工事にあてる米。底本には「役夫工米」とあり、「役夫」と「米」の傍訓が残る。",
+    "<ruby>勅免<rt>ちょくめん</rt></ruby>は、勅命による免除。ここでは造営米の負担を指す。",
+    "「參著」は字面どおりに照合した。ほかの本では「參着」とする。"
+  ],
+  "image": {
+    "file": "874-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "大神宮の造営にあてる米（想像図）",
+    "alt": "木の升と、口を開いた藁の袋に米が見えている。",
+    "focus_y": 0.59
+  },
+  "sections": [
+    {
+      "date": "十二月二十四日",
+      "heading": "関東方が納める米",
+      "weather": "",
+      "source_start": 8504,
+      "source_end": 8507,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "権右中弁の<ruby>親経<rt>ちかつね</rt></ruby>が発した奉書と、帥中納言の書状などが届いた。",
+          "source_ids": [
+            8504,
+            8505
+          ],
+          "source_spans": [
+            {
+              "source_id": 8504,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8505,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "大神宮の造営にあてる役夫工米のことだ。関東方の分を受け持つ国々が納める米は、早く取り計らうようにとのことだった。ただし、その中には<ruby>勅免<rt>ちょくめん</rt></ruby>を受けた所も交じっているという。",
+          "source_ids": [
+            8505,
+            8506,
+            8507
+          ],
+          "source_spans": [
+            {
+              "source_id": 8505,
+              "start": 6,
+              "end": 21
+            },
+            {
+              "source_id": 8506,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8507,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "大神宮の造営米を急ぐ",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）十二月二十四日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3322ff4cab249d51d4cd01c23bd13ea11e938e78b0090a7c956c8e6408e92dbb",
+      "result_sha256": "7ad09a2287cefc8d17b64f6edafbdf178205bf8617c5cfb388e5711706a190fe",
+      "target_snapshot": "versions/874-01-before.json",
+      "result_snapshot": "versions/874-01-after.json",
+      "findings": "前話8503と次話8508を照合。8505の「是造」から米の説明を始め、到着の文末までをp-01に対応させた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7ad09a2287cefc8d17b64f6edafbdf178205bf8617c5cfb388e5711706a190fe",
+      "result_sha256": "d620920432c1bfa1114831b3743b2a073c86639f86a2a6d700c880333e86e0f9",
+      "target_snapshot": "versions/874-02-before.json",
+      "result_snapshot": "versions/874-02-after.json",
+      "findings": "発信者と届いた文書を先に示す。「並びに」「参着する」を読みやすくした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d620920432c1bfa1114831b3743b2a073c86639f86a2a6d700c880333e86e0f9",
+      "result_sha256": "d620920432c1bfa1114831b3743b2a073c86639f86a2a6d700c880333e86e0f9",
+      "target_snapshot": "versions/874-03-before.json",
+      "result_snapshot": "versions/874-03-after.json",
+      "findings": "右中弁の前に「權」があり、帥中納言は書状の差出人である。身元の補足を本文に足さない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d620920432c1bfa1114831b3743b2a073c86639f86a2a6d700c880333e86e0f9",
+      "result_sha256": "600f0cc9b339167843906b07f9767b602ce7ccd6af6c9a7bc88cec13ea6f6d00",
+      "target_snapshot": "versions/874-04-before.json",
+      "result_snapshot": "versions/874-04-after.json",
+      "findings": "「沙汰」を取り計らいとし、米の負担の対象と免除の但し書きを短文に分けた。伝聞は「という」で残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "600f0cc9b339167843906b07f9767b602ce7ccd6af6c9a7bc88cec13ea6f6d00",
+      "result_sha256": "600f0cc9b339167843906b07f9767b602ce7ccd6af6c9a7bc88cec13ea6f6d00",
+      "target_snapshot": "versions/874-05-before.json",
+      "result_snapshot": "versions/874-05-after.json",
+      "findings": "「國々所濟」と「所處相交」に照らし、全ての所が免除されたとも、全ての米が納入済みともしていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "600f0cc9b339167843906b07f9767b602ce7ccd6af6c9a7bc88cec13ea6f6d00",
+      "result_sha256": "d615bbfafa2846f6719e9259b021bd15a390045921630622d685bfae8a6a40c2",
+      "target_snapshot": "versions/874-06-before.json",
+      "result_snapshot": "versions/874-06-after.json",
+      "findings": "題を米の用向きと急がせる指示が分かる形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d615bbfafa2846f6719e9259b021bd15a390045921630622d685bfae8a6a40c2",
+      "result_sha256": "d615bbfafa2846f6719e9259b021bd15a390045921630622d685bfae8a6a40c2",
+      "target_snapshot": "versions/874-07-before.json",
+      "result_snapshot": "versions/874-07-after.json",
+      "findings": "乙酉を含む十二月二十四日の日条。天気は書かれておらず、見出しに補わない。「參著／參着」の異同は注記対象。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d615bbfafa2846f6719e9259b021bd15a390045921630622d685bfae8a6a40c2",
+      "result_sha256": "d2097412b3fdda99288261da8f9972da22bb1de4c4ae6d95a1c197116c8bdaeb",
+      "target_snapshot": "versions/874-08-before.json",
+      "result_snapshot": "versions/874-08-after.json",
+      "findings": "役夫工米と勅免の短い注を添え、到着の異体を読者が照合できるようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d2097412b3fdda99288261da8f9972da22bb1de4c4ae6d95a1c197116c8bdaeb",
+      "result_sha256": "3dc51b82371a79e4766b41ff1d12d97e94e6dce1b40b8ceaac427cb7e8e07303",
+      "target_snapshot": "versions/874-09-before.json",
+      "result_snapshot": "versions/874-09-after.json",
+      "findings": "親経・勅免を底本傍訓、文治を既刊根拠でルビ化した。役夫工米は用字を保持した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3dc51b82371a79e4766b41ff1d12d97e94e6dce1b40b8ceaac427cb7e8e07303",
+      "result_sha256": "3dc51b82371a79e4766b41ff1d12d97e94e6dce1b40b8ceaac427cb7e8e07303",
+      "target_snapshot": "versions/874-10-before.json",
+      "result_snapshot": "versions/874-10-after.json",
+      "findings": "本文4列と2段落の全字対応、ルビ・文末、文治四年の日付、挿絵位置p-02の米を最終照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "親経",
+      "reading": "ちかつね",
+      "source_id": 8504,
+      "canvas": 373,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/373",
+      "reading_basis": "刊本373コマ右151頁8列に「チカツネ」。",
+      "source_snapshot": "references/canvas-373.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "d9e04db6a40475acfa93fb449ff6f66c817b25adebeef1317ec4569c1325eb41"
+    },
+    {
+      "term": "勅免",
+      "reading": "ちょくめん",
+      "source_id": 8506,
+      "canvas": 373,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/373",
+      "reading_basis": "刊本373コマ右151頁10列に「チヨクメン」。",
+      "source_snapshot": "references/canvas-373.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02、notes[2]",
+      "source_sha256": "d9e04db6a40475acfa93fb449ff6f66c817b25adebeef1317ec4569c1325eb41"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8504,
+      "canvas": 373,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の日付表示で同じ年号の確認済みルビを照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "役夫工米",
+      "reading": null,
+      "source_id": 8505,
+      "canvas": 373,
+      "location": "151頁9列",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/373",
+      "locations": "p-02、ことばと人物",
+      "reading_basis": "底本で「ヤクブ」と「マイ」を確認した。「工」を含む語全体の読みは、この箇所の傍訓だけで確定しない。",
+      "source_snapshot": "references/canvas-373.jpg",
+      "source_sha256": "d9e04db6a40475acfa93fb449ff6f66c817b25adebeef1317ec4569c1325eb41",
+      "checked_at": "2026-12-10",
+      "status": "deferred"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      373
+    ],
+    "scan_sha256": {
+      "373": "d9e04db6a40475acfa93fb449ff6f66c817b25adebeef1317ec4569c1325eb41"
+    },
+    "evidence_file": "874-facsimile-review.md",
+    "evidence_sha256": "c1457439acc34fd3801082252cc61f5e6d015f0a07a9d7ceaa224c42173fefe0",
+    "findings": "373コマ右151頁8〜11列。廿四日・乙酉。親經と帥中納言・參著の字を照合し、後半の役夫工米・勅免・云云までを同じ日条とした。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "09d78eb1c3954585c0787c5202c39cd1368266b41e12e4f4fd74b7bc2512d60c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "12a248e790a5b861ee2bf40cc04a9d91ed3227ab5879debb1b8c66a3329a3be9"
+  },
+  "final_manuscript_sha256": "3dc51b82371a79e4766b41ff1d12d97e94e6dce1b40b8ceaac427cb7e8e07303",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

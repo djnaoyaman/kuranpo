@@ -1,0 +1,320 @@
+{
+  "number": 865,
+  "chapter": 3,
+  "title": "雪の庭の狐と、隠岐の訴え",
+  "period": "巻8・文治四年十一月十八日",
+  "date_label": "文治四年（一一八八）十一月十八日",
+  "summary": "西風のなか雪が降り、大庭景能の屋敷で狐が死んでいた。この日、隠岐守仲国の申し出を調べて処置するようにとの奉書も届いた。",
+  "translated": "2026-12-10",
+  "source_start": 8389,
+  "source_end": 8392,
+  "source_volume": 8,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "十一月十八日",
+      "heading": "雪の明け方、庭の狐",
+      "weather": "己酉",
+      "source_start": 8389,
+      "source_end": 8390,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "西風が激しく吹き、雪が降った。今朝の明け方、大庭平太<ruby>景能<rt>かげよし</rt></ruby>の屋敷の庭で狐が死んでいたという。ふだんとは違う出来事とみて、占いをしたという。",
+          "source_ids": [
+            8389,
+            8390
+          ],
+          "source_spans": [
+            {
+              "source_id": 8389,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 8390,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "十一月十八日",
+      "heading": "隠岐からの訴え",
+      "weather": "",
+      "source_start": 8391,
+      "source_end": 8392,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-02",
+          "html": "この日、<ruby>帥の中納言<rt>そちのちゅうなごん</rt></ruby>の<ruby>奉書<rt>ほうしょ</rt></ruby>が届いた。<ruby>隠岐<rt>おき</rt></ruby>守<ruby>仲国<rt>なかくに</rt></ruby>が国の政務について申し出た諸件を、調べて裁定するようにとのことだったという。",
+          "source_ids": [
+            8391,
+            8392
+          ],
+          "source_spans": [
+            {
+              "source_id": 8391,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8392,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十一月十八日の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本は「卜」としており、占いをしたと訳します。翻刻の校異には「以閇門」として門を閉じたとする本文があります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368\">底本影印</a>",
+    "「成敗」はここでは訴えを調べて裁定することです。景能の屋敷の狐については、十一月二十七日条に再び言及があります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368\">底本影印</a>"
+  ],
+  "image": {
+    "file": "865-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "西風に雪が吹く庭（想像図）",
+    "alt": "雪の吹く土の庭に板塀があり、細い枝が風に揺れている。",
+    "focus_y": 0.48
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）十一月十八日",
+  "title_html": "雪の庭の狐と、<ruby>隠岐<rt>おき</rt></ruby>の訴え",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "533b575879831b1b46d6370fae74c116a813d77aa8214441e45cea95861d9333",
+      "result_sha256": "f6609352e688ce96575822705f84c3525fe2753afd7c2dcf4d2fd1d33fcc5705",
+      "target_snapshot": "versions/865-01-before.json",
+      "result_snapshot": "versions/865-01-after.json",
+      "findings": "底本の全列を実見し、字下げと割注、日条前後の境と段落の全字対応を確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f6609352e688ce96575822705f84c3525fe2753afd7c2dcf4d2fd1d33fcc5705",
+      "result_sha256": "bb940c822fdded0d37537cfe005bd128a87b050437f108e017de1d43600a0372",
+      "target_snapshot": "versions/865-02-before.json",
+      "result_snapshot": "versions/865-02-after.json",
+      "findings": "強い西風と降雪、明け方の屋敷の庭、狐と占いを底本の順に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bb940c822fdded0d37537cfe005bd128a87b050437f108e017de1d43600a0372",
+      "result_sha256": "220ce644210b2f87826c228f438709b2861d5357f867f7674bf0693055242bbd",
+      "target_snapshot": "versions/865-03-before.json",
+      "result_snapshot": "versions/865-03-after.json",
+      "findings": "日付・干支と人名、地名、官職の読みを底本と比較文献の保存画像・本文に照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "220ce644210b2f87826c228f438709b2861d5357f867f7674bf0693055242bbd",
+      "result_sha256": "ace901a7a6a3de07c0e6a050b356f99d2a15749da0a099b7c6d1f8cfef48f913",
+      "target_snapshot": "versions/865-04-before.json",
+      "result_snapshot": "versions/865-04-after.json",
+      "findings": "国務に関する仲国の申し出と、帥中納言が送った奉書の目的を読みやすく分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ace901a7a6a3de07c0e6a050b356f99d2a15749da0a099b7c6d1f8cfef48f913",
+      "result_sha256": "e83b1bf642f81dfd80ffe114bea4814807f65e5ca1a3a3bc3bc9ee7ed530ee4a",
+      "target_snapshot": "versions/865-05-before.json",
+      "result_snapshot": "versions/865-05-after.json",
+      "findings": "記事の日時、列の切れ目、前後の日条、および主要な語句自体を原文と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e83b1bf642f81dfd80ffe114bea4814807f65e5ca1a3a3bc3bc9ee7ed530ee4a",
+      "result_sha256": "e87a7aca7e811707bbaef7416be23f4edd5c78ffcdf12a0d911013b2bce92564",
+      "target_snapshot": "versions/865-06-before.json",
+      "result_snapshot": "versions/865-06-after.json",
+      "findings": "成敗を裁定とすることと、二十七日条への参照を訳注から確認できるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e87a7aca7e811707bbaef7416be23f4edd5c78ffcdf12a0d911013b2bce92564",
+      "result_sha256": "e87a7aca7e811707bbaef7416be23f4edd5c78ffcdf12a0d911013b2bce92564",
+      "target_snapshot": "versions/865-07-before.json",
+      "result_snapshot": "versions/865-07-after.json",
+      "findings": "当該話固有の資料差異、書状の宛先または葬送の記録の語句を機械検査と実見の両方で再照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e87a7aca7e811707bbaef7416be23f4edd5c78ffcdf12a0d911013b2bce92564",
+      "result_sha256": "796a76c95b15afbda659ab6485b3339296ab999ae05e1cb518d675d3d8a2bfb9",
+      "target_snapshot": "versions/865-08-before.json",
+      "result_snapshot": "versions/865-08-after.json",
+      "findings": "読者が出来事を見つけやすい題に整え、記事日と資料の順序を保った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "796a76c95b15afbda659ab6485b3339296ab999ae05e1cb518d675d3d8a2bfb9",
+      "result_sha256": "b3f98213f2f8c86e393440355b5c1972fb1bbe5f09ff072ed1231b2c17452291",
+      "target_snapshot": "versions/865-09-before.json",
+      "result_snapshot": "versions/865-09-after.json",
+      "findings": "既刊の段落の息に合わせ、奉書の命について云云の伝聞を残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b3f98213f2f8c86e393440355b5c1972fb1bbe5f09ff072ed1231b2c17452291",
+      "result_sha256": "b3f98213f2f8c86e393440355b5c1972fb1bbe5f09ff072ed1231b2c17452291",
+      "target_snapshot": "versions/865-10-before.json",
+      "result_snapshot": "versions/865-10-after.json",
+      "findings": "底本全字の段落対応、最終訳文の論点、表示ルビと典拠台帳の一致を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8389,
+      "canvas": 368,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "己酉",
+      "reading": "つちのととり",
+      "source_id": 8389,
+      "canvas": 368,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "景能",
+      "reading": "かげよし",
+      "source_id": 8390,
+      "canvas": 368,
+      "locations": "p-01",
+      "reading_basis": "寛永三年刊本の傍訓「カケヨシ」を現代表記に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "54370b3405deab1ba3246464609b2d49f6d22a8622cdcf3ee63a30b9e8c560de",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "帥の中納言",
+      "reading": "そちのちゅうなごん",
+      "source_id": 8391,
+      "canvas": 368,
+      "locations": "p-02",
+      "reading_basis": "同じ官職の第546話の採用読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/546.html",
+      "source_snapshot": "references/published-546.json",
+      "source_sha256": "086e91dce17ebfa593a2d90d19fc2914692c496dce443b6ff0d2a2ce7c528907",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奉書",
+      "reading": "ほうしょ",
+      "source_id": 8391,
+      "canvas": 368,
+      "locations": "p-02",
+      "reading_basis": "底本「奉書」の傍訓と第562話の同語の採用読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/562.html",
+      "source_snapshot": "references/published-562.json",
+      "source_sha256": "a672d1a3369e87b7c41214ea9df008f518238edded59132561c0ea180fd5e764",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "隠岐",
+      "reading": "おき",
+      "source_id": 8391,
+      "canvas": 368,
+      "locations": "p-02、title_html",
+      "reading_basis": "「隱岐」の傍訓「ヲキ」を現代仮名遣いに整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "54370b3405deab1ba3246464609b2d49f6d22a8622cdcf3ee63a30b9e8c560de",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "仲国",
+      "reading": "なかくに",
+      "source_id": 8391,
+      "canvas": 368,
+      "locations": "p-02",
+      "reading_basis": "底本「仲國」の傍訓「ナカクニ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "54370b3405deab1ba3246464609b2d49f6d22a8622cdcf3ee63a30b9e8c560de",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      368
+    ],
+    "scan_sha256": {
+      "368": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    },
+    "evidence_file": "865-facsimile-review.md",
+    "evidence_sha256": "3299dce8f69fa9e6b3418a8ecaf5dbfc7d038d2fdebd4348a0cc6f2c9ad524c1",
+    "findings": "国書DBの影印[368]で8389〜8392の全4列75字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1185912cee76505223be0a8dc309e1d9f77467c3ffb00fc0ff282c3cdfe5a925",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "368-left-review.jpg": "80f114f41e6ca3fc1ee4f2c1e4536b438cd7233ba9435d3992ea204cd8442382",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "published-546.json": "086e91dce17ebfa593a2d90d19fc2914692c496dce443b6ff0d2a2ce7c528907",
+      "published-562.json": "a672d1a3369e87b7c41214ea9df008f518238edded59132561c0ea180fd5e764",
+      "source-lines.json": "54370b3405deab1ba3246464609b2d49f6d22a8622cdcf3ee63a30b9e8c560de"
+    }
+  },
+  "final_manuscript_sha256": "b3f98213f2f8c86e393440355b5c1972fb1bbe5f09ff072ed1231b2c17452291",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

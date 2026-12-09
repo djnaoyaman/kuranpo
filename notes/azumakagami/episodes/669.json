@@ -1,0 +1,311 @@
+{
+  "number": 669,
+  "chapter": 3,
+  "title": "若君を抱いて身を隠す",
+  "date_label": "文治二年（一一八六）十月二十三日",
+  "period": "巻6・文治二年十月二十三日",
+  "source_start": 6589,
+  "source_end": 6591,
+  "translated": "2026-12-09",
+  "summary": "側室の若君を世話していたことが明るみに出て、景国は御台所の不興を買った。景国は若君を抱き、深沢のあたりに身を隠したという。",
+  "notes": [
+    "御台所は、ここでは頼朝の正妻を指す呼称です。「江太」は底本の字を残し、読みは保留しました。",
+    "「若君」は底本では「若公」と書かれています。「隠居」は、この場面では身を隠すという意味に取りました。",
+    "<ruby>丙申<rt>ひのえさる</rt></ruby>はこの日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>"
+  ],
+  "sections": [
+    {
+      "date": "十月二十三日",
+      "heading": "十月二十三日",
+      "weather": "丙申",
+      "source_start": 6589,
+      "source_end": 6591,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>長門<rt>ながと</rt></ruby>の江太<ruby>景国<rt>かげくに</rt></ruby>は、<ruby>御台所<rt>みだいどころ</rt></ruby>の不興を買った。",
+          "quoted_document": false,
+          "source_ids": [
+            6589
+          ],
+          "source_spans": [
+            {
+              "source_id": 6589,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "側室の<ruby>若君<rt>わかぎみ</rt></ruby>を世話していたことが、明るみに出たためである。若君が生まれたのは、この年の二月だった。",
+          "quoted_document": false,
+          "source_ids": [
+            6590
+          ],
+          "source_spans": [
+            {
+              "source_id": 6590,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "この日、景国は若君を抱き、<ruby>深沢<rt>ふかざわ</rt></ruby>のあたりに身を隠したという。",
+          "quoted_document": false,
+          "source_ids": [
+            6590,
+            6591
+          ],
+          "source_spans": [
+            {
+              "source_id": 6590,
+              "start": 22,
+              "end": 25
+            },
+            {
+              "source_id": 6591,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>若君<rt>わかぎみ</rt></ruby>を抱いて身を隠す",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）十月二十三日",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7ed128b9e7a5951d0ff996e5c38002fccd7645938ca8b73e0f447f0c9c90879a",
+      "result_sha256": "63a42b72f53f27b49be713e2d46fa4c784c77e743479a4820cfa24c80b9ca94a",
+      "target_snapshot": "versions/669-01-before.json",
+      "result_snapshot": "versions/669-01-after.json",
+      "findings": "御台所との関係が変わったと分かる言い方に整え、理由は次の段落に渡した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "63a42b72f53f27b49be713e2d46fa4c784c77e743479a4820cfa24c80b9ca94a",
+      "result_sha256": "af70051d71c52bc9aacdb25a36ff0eded4610a8454c58dc3216eab4bd8f12e09",
+      "target_snapshot": "versions/669-02-before.json",
+      "result_snapshot": "versions/669-02-after.json",
+      "findings": "289右120頁7列の十月廿三日丙申、長門江太景國と御臺所御氣色を照合。江太には傍訓がない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "af70051d71c52bc9aacdb25a36ff0eded4610a8454c58dc3216eab4bd8f12e09",
+      "result_sha256": "95e491d8fd771b7f4841d04c87d6301b5202e576fa80a5d08331e6800b70e762",
+      "target_snapshot": "versions/669-03-before.json",
+      "result_snapshot": "versions/669-03-after.json",
+      "findings": "扶持と顕露を日常の語で訳し、世話の具体やその場所は補わない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "95e491d8fd771b7f4841d04c87d6301b5202e576fa80a5d08331e6800b70e762",
+      "result_sha256": "dad5dd3a1b3fdc9065b6436bd4dbe1d62b5ab24df35b2cf9544062b18fdb985f",
+      "target_snapshot": "versions/669-04-before.json",
+      "result_snapshot": "versions/669-04-after.json",
+      "findings": "289右120頁8列の「御妾若公〈去二月誕生〉」。十月条に先立つ同じ年の二月であり、若君の名は本文にない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "dad5dd3a1b3fdc9065b6436bd4dbe1d62b5ab24df35b2cf9544062b18fdb985f",
+      "result_sha256": "7a86475d0147fed7461f189b9c9ea5d29088a044b70f1b17c644f458e7ca01e3",
+      "target_snapshot": "versions/669-05-before.json",
+      "result_snapshot": "versions/669-05-after.json",
+      "findings": "隠居を世を退く意味で読ませず、抱いて身を隠す場面として簡潔にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7a86475d0147fed7461f189b9c9ea5d29088a044b70f1b17c644f458e7ca01e3",
+      "result_sha256": "0cf1723de9734cae4217ea1df4c1fec0365fecdaeee45352141b503c0bbda785",
+      "target_snapshot": "versions/669-06-before.json",
+      "result_snapshot": "versions/669-06-after.json",
+      "findings": "289右120頁8列末〜9列。今日、抱若公、隠居深澤邊、小字云々を合わせ、深沢のあたりと伝聞を保った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0cf1723de9734cae4217ea1df4c1fec0365fecdaeee45352141b503c0bbda785",
+      "result_sha256": "b219b306e8e4a6809bb81d44bfcd4218fe18611a75d2eb3754d97ca26dee8073",
+      "target_snapshot": "versions/669-07-before.json",
+      "result_snapshot": "versions/669-07-after.json",
+      "findings": "御妾と若君の関係が読めるようにし、見出しから通読した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b219b306e8e4a6809bb81d44bfcd4218fe18611a75d2eb3754d97ca26dee8073",
+      "result_sha256": "e882cdcdb1cb4f92cabe3182249cfadd1a15e1faca2a08b0cfe1043ba462cbb6",
+      "target_snapshot": "versions/669-08-before.json",
+      "result_snapshot": "versions/669-08-after.json",
+      "findings": "見出し文治二年十月二十三日と原文「今日」の照応を確認。文中の誕生から同日の行動までの時間を区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e882cdcdb1cb4f92cabe3182249cfadd1a15e1faca2a08b0cfe1043ba462cbb6",
+      "result_sha256": "6e751a79673d396ae4df350874e7ce1291abcb98c5e747fc7066f6f72b3b3dc3",
+      "target_snapshot": "versions/669-09-before.json",
+      "result_snapshot": "versions/669-09-after.json",
+      "findings": "原因と出生日を別の文で伝え、産まれたことを重ねて述べずに整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6e751a79673d396ae4df350874e7ce1291abcb98c5e747fc7066f6f72b3b3dc3",
+      "result_sha256": "9d7b2ba43caa969ce41397f613d504781dc8dc4b1194d4bf92fd9ad1ffc30c13",
+      "target_snapshot": "versions/669-10-before.json",
+      "result_snapshot": "versions/669-10-after.json",
+      "findings": "第五推敲後、289右120頁7〜9列の全3列61字。前後の日条を分け、丙申、長門江太景国、御台所、小字去二月誕生、深沢辺を再確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "長門",
+      "reading": "ながと",
+      "source_id": 6589,
+      "canvas": 289,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/289",
+      "source_snapshot": "references/289.jpg",
+      "source_sha256": "226b76d95a89e98fce93440825f8224067395fea2b86785c7cdc105bb3370d3c",
+      "reading_basis": "当該底本にナガトの傍訓。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "景国",
+      "reading": "かげくに",
+      "source_id": 6589,
+      "canvas": 289,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/289",
+      "source_snapshot": "references/289.jpg",
+      "source_sha256": "226b76d95a89e98fce93440825f8224067395fea2b86785c7cdc105bb3370d3c",
+      "reading_basis": "当該底本の人名の傍訓カゲクニ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 6589,
+      "canvas": 289,
+      "source": "https://kotobank.jp/word/御台所",
+      "source_snapshot": "references/御台所.html",
+      "source_sha256": "1837589eef2fc246f2e16468a3810f9bacb311464d92695b1299e3bf0190fc33",
+      "reading_basis": "底本のミタイドコロと辞典の歴史語項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "若君",
+      "reading": "わかぎみ",
+      "source_id": 6590,
+      "canvas": 289,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/289",
+      "source_snapshot": "references/289.jpg",
+      "source_sha256": "226b76d95a89e98fce93440825f8224067395fea2b86785c7cdc105bb3370d3c",
+      "reading_basis": "底本「若公」、傍訓ワカギミ。訳は現代的な表記「若君」。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "深沢",
+      "reading": "ふかざわ",
+      "source_id": 6591,
+      "canvas": 289,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/289",
+      "source_snapshot": "references/289.jpg",
+      "source_sha256": "226b76d95a89e98fce93440825f8224067395fea2b86785c7cdc105bb3370d3c",
+      "reading_basis": "底本「深澤」、傍訓フカザハ。現代仮名遣いに直した。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "江太",
+      "reading": "",
+      "source_id": 6589,
+      "canvas": 289,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/289",
+      "source_snapshot": "references/289.jpg",
+      "source_sha256": "226b76d95a89e98fce93440825f8224067395fea2b86785c7cdc105bb3370d3c",
+      "reading_basis": "底本「長門江太景國」。長門と景国には傍訓があるが、「江太」の称の読みは確定しない。",
+      "status": "held",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6589,
+      "canvas": 289,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号の事典項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "丙申",
+      "reading": "ひのえさる",
+      "source_id": 6589,
+      "canvas": 289,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と記事冒頭。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "final_manuscript_sha256": "9d7b2ba43caa969ce41397f613d504781dc8dc4b1194d4bf92fd9ad1ffc30c13",
+  "development_status": "editorial_complete_art_review_pending",
+  "scan_verification": {
+    "scans": [
+      289
+    ],
+    "scan_sha256": {
+      "289": "226b76d95a89e98fce93440825f8224067395fea2b86785c7cdc105bb3370d3c"
+    },
+    "evidence_file": "669-facsimile-review.md",
+    "evidence_sha256": "5dc4db44eaf93533fcd8b3f93b2ca8ec9c17405067684b198cfa12e6d3a014f0",
+    "findings": "翻刻6589〜6591を画像で全列照合し、段落の文字範囲を検査。"
+  },
+  "image": {
+    "file": "669-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "若君を抱いて身を隠す（想像図）",
+    "alt": "木立を背景に、広い袖の人が布の包みを両腕で抱えている。",
+    "focus_y": 0.54
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "number": 963,
+  "chapter": 3,
+  "title": "平泉から京都へ飛脚を送る",
+  "period": "巻9・文治五年八月二十三日",
+  "date_label": "文治五年（一一八九）八月二十三日",
+  "summary": "飛脚の時沢が京都へ向かった。右武衛への書状には二度の合戦と、泰衡をさらに追う意向が記されていた。",
+  "translated": "2026-12-10",
+  "source_start": 9396,
+  "source_end": 9399,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "八月二十三日",
+      "heading": "京都へ向かう時沢",
+      "weather": "庚戌",
+      "source_start": 9396,
+      "source_end": 9397,
+      "source_slices": [
+        {
+          "id": 9397,
+          "end": 7
+        }
+      ],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "飛脚の<ruby>時沢<rt>ときざわ</rt></ruby>が京都へ遣わされた。<ruby>右武衛<rt>ゆうぶえい</rt></ruby>に送った書状には、次のようにある。",
+          "source_ids": [
+            9396,
+            9397
+          ],
+          "source_spans": [
+            {
+              "source_id": 9396,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 9397,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "八月二十三日",
+      "heading": "右武衛への書状",
+      "weather": "",
+      "source_start": 9397,
+      "source_end": 9399,
+      "source_slices": [
+        {
+          "id": 9397,
+          "start": 7
+        }
+      ],
+      "paragraphs": [
+        {
+          "id": "p-02",
+          "html": "八月八日と同じ月の十日、両日とも合戦をいたしました。昨日（二十一日）、平泉に到着いたしました。",
+          "source_ids": [
+            9397,
+            9398
+          ],
+          "source_spans": [
+            {
+              "source_id": 9397,
+              "start": 7,
+              "end": 24
+            },
+            {
+              "source_id": 9398,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-03",
+          "html": "ところが、<ruby>泰衡<rt>やすひら</rt></ruby>が山深く逃げ入ったとの知らせがございますので、重ねてそのあとを追うつもりでおります。",
+          "source_ids": [
+            9398,
+            9399
+          ],
+          "source_spans": [
+            {
+              "source_id": 9398,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "source_id": 9399,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "八月二十三日の干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「右武衛」は底本で「ユウブヱイ」と傍訓があります。この日条に実名は記されていません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/414\">底本影印</a>",
+    "日条は八月二十三日です。書状の「昨日」の傍らには、寛永刊本で「二十一日」、別本で「二十二日」とあります。前の話は二十二日着と記します。引用では寛永刊本の小字も伝えました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/414\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "京都へ向かう飛脚に寄せて（想像図）",
+    "alt": "草木が茂る土の道を、腰に小さな包みを付けた一人の人が歩いていく。",
+    "focus_y": 0.62,
+    "file": "963-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）八月二十三日",
+  "title_html": "平泉から京都へ飛脚を送る",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e7170d75b67bf1cd9900896e55e0f2f90be058b251116103aa69803a4518d032",
+      "result_sha256": "9659626e988160ec5b6be4bb57911a92fc3299554d767b8df86fa20283e2f3f5",
+      "target_snapshot": "versions/963-01-before.json",
+      "result_snapshot": "versions/963-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、原文の字位置と前後の日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9659626e988160ec5b6be4bb57911a92fc3299554d767b8df86fa20283e2f3f5",
+      "result_sha256": "762be682e7401785ac775ae930dd46f98f2517c26663adb546ec0607d58589c4",
+      "target_snapshot": "versions/963-02-before.json",
+      "result_snapshot": "versions/963-02-after.json",
+      "findings": "人物と行為、記事と引用の順をたどれる文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "762be682e7401785ac775ae930dd46f98f2517c26663adb546ec0607d58589c4",
+      "result_sha256": "5415e96a60c9494bc398437c079a54a7beba03238b475c849535bb93503330e0",
+      "target_snapshot": "versions/963-03-before.json",
+      "result_snapshot": "versions/963-03-after.json",
+      "findings": "日付・干支・人名の読みを刊本の傍訓、暦表や元号辞典で点検。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5415e96a60c9494bc398437c079a54a7beba03238b475c849535bb93503330e0",
+      "result_sha256": "094597cb79ebc55f5e7d33249c7ad30368c3263ece1f9f858c63e314a9c6e42f",
+      "target_snapshot": "versions/963-04-before.json",
+      "result_snapshot": "versions/963-04-after.json",
+      "findings": "和歌の掛詞、器物と書状の日付を読者に案内する注を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "094597cb79ebc55f5e7d33249c7ad30368c3263ece1f9f858c63e314a9c6e42f",
+      "result_sha256": "094597cb79ebc55f5e7d33249c7ad30368c3263ece1f9f858c63e314a9c6e42f",
+      "target_snapshot": "versions/963-05-before.json",
+      "result_snapshot": "versions/963-05-after.json",
+      "findings": "底本字、標準欄と別本の異同、割注や補字の有無を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "094597cb79ebc55f5e7d33249c7ad30368c3263ece1f9f858c63e314a9c6e42f",
+      "result_sha256": "8cc8e766b14786c6c8fc0f31f027fbe3c5d554429626ea78ca6313fe0a911c59",
+      "target_snapshot": "versions/963-06-before.json",
+      "result_snapshot": "versions/963-06-after.json",
+      "findings": "用語や保留読みを伝える注に、根拠の影印を付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8cc8e766b14786c6c8fc0f31f027fbe3c5d554429626ea78ca6313fe0a911c59",
+      "result_sha256": "8cc8e766b14786c6c8fc0f31f027fbe3c5d554429626ea78ca6313fe0a911c59",
+      "target_snapshot": "versions/963-07-before.json",
+      "result_snapshot": "versions/963-07-after.json",
+      "findings": "独立した歌、蔵の点検と品目、日条と書状の文字境界を確定し、小字と別本を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8cc8e766b14786c6c8fc0f31f027fbe3c5d554429626ea78ca6313fe0a911c59",
+      "result_sha256": "cb25eeb9f7b16bf8e48e53f7d58f08022e650723c94c239fe63f257b8a268b30",
+      "target_snapshot": "versions/963-08-before.json",
+      "result_snapshot": "versions/963-08-after.json",
+      "findings": "本文の動きが伝わる短い題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cb25eeb9f7b16bf8e48e53f7d58f08022e650723c94c239fe63f257b8a268b30",
+      "result_sha256": "1e107be3adbd812c0b3c6d39f6182b73b25f970f8e5ac53ec4284d1ca4b2252b",
+      "target_snapshot": "versions/963-09-before.json",
+      "result_snapshot": "versions/963-09-after.json",
+      "findings": "原文の結びを踏まえ、末段の言い回しと目次要約を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1e107be3adbd812c0b3c6d39f6182b73b25f970f8e5ac53ec4284d1ca4b2252b",
+      "result_sha256": "1e107be3adbd812c0b3c6d39f6182b73b25f970f8e5ac53ec4284d1ca4b2252b",
+      "target_snapshot": "versions/963-10-before.json",
+      "result_snapshot": "versions/963-10-after.json",
+      "findings": "最終版の全文、改行、全ルビと注、原文字位置の対応を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9396,
+      "canvas": 414,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 9396,
+      "canvas": 414,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "時沢",
+      "reading": "ときざわ",
+      "source_id": 9396,
+      "canvas": 414,
+      "locations": "p-01",
+      "reading_basis": "底本の小字「時澤」の傍訓「トキザワ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/414",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "1690d87f3e19dfe3bbd0798a8d845fa4fd025694c860a349c4fafd645bb1d953",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "泰衡",
+      "reading": "やすひら",
+      "source_id": 9398,
+      "canvas": 414,
+      "locations": "p-03",
+      "reading_basis": "底本傍訓「ヤスヒラ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/414",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "1690d87f3e19dfe3bbd0798a8d845fa4fd025694c860a349c4fafd645bb1d953",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "右武衛",
+      "reading": "ゆうぶえい",
+      "source_id": 9396,
+      "canvas": 414,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「ユウブヱイ」を現代仮名遣いにした。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/414",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "1690d87f3e19dfe3bbd0798a8d845fa4fd025694c860a349c4fafd645bb1d953",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      414
+    ],
+    "scan_sha256": {
+      "414": "23734d142cea126218db35bd228201725f83b598e36be072af0080aa43f2f4ec"
+    },
+    "evidence_file": "963-facsimile-review.md",
+    "evidence_sha256": "e384f31dc0ca38ff5c6cae80d30acdac4d2e3e119e1df2f4a94b3307c641f6b2",
+    "findings": "国書DBの影印[414]で9396〜9399の全4列86字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "60665045b189cd6956076ce1a2c351f78ddac008256b0510ab672ee21a27f6fe",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-414-overview.jpg": "10c6a085fe41351f7c9cce6c45b82ff14a94928a6f9532a7e19cc7c8ad10a08a",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "1690d87f3e19dfe3bbd0798a8d845fa4fd025694c860a349c4fafd645bb1d953"
+    }
+  },
+  "final_manuscript_sha256": "1e107be3adbd812c0b3c6d39f6182b73b25f970f8e5ac53ec4284d1ca4b2252b",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

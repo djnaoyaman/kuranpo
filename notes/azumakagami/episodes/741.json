@@ -1,0 +1,297 @@
+{
+  "number": 741,
+  "chapter": 3,
+  "title": "放生会の知らせと見回り",
+  "title_html": "<ruby>放生会<rt>ほうじょうえ</rt></ruby>の知らせと見回り",
+  "date_label": "文治三年八月一日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年八月一日",
+  "summary": "文治三年八月一日。十五日までの放生会について関東に触れが出ていた。鎌倉とその近辺を見回るため、重ねて雑色が遣わされた。",
+  "period": "巻7・文治三年八月一日",
+  "translated": "2026-12-09",
+  "source_start": 7158,
+  "source_end": 7161,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "八月一日",
+      "heading": "八月一日",
+      "weather": "",
+      "source_start": 7158,
+      "source_end": 7161,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "一日、<ruby>己巳<rt>つちのとみ</rt></ruby>。この日から十五日まで<ruby>放生会<rt>ほうじょうえ</rt></ruby>に専念するよう、関東の荘園などの人々に、かねて触れが出されていた。",
+          "source_ids": [
+            7158,
+            7159,
+            7160
+          ],
+          "source_spans": [
+            {
+              "source_id": 7158,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 7159,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 7160,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "鎌倉の町中と近辺の海辺や川・水路には、重ねて<ruby>雑色<rt>ぞうしき</rt></ruby>たちを出し、見回らせた。この役目を取り仕切ったのは、<ruby>行政<rt>ゆきまさ</rt></ruby>と<ruby>俊兼<rt>としかね</rt></ruby>だった。",
+          "source_ids": [
+            7160,
+            7161
+          ],
+          "source_spans": [
+            {
+              "source_id": 7160,
+              "start": 15,
+              "end": 21
+            },
+            {
+              "source_id": 7161,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の月題は「八月大」です。旧暦の「大の月」は三十日まである月です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/316\">底本39頁4列</a>・<a href=\"https://www.ndl.go.jp/koyomi/chapter1/s1.html\">国立国会図書館「日本の暦」</a>",
+    "放生会は、捕らえた生き物を放す儀礼です。本文では、十五日までこれに専念するよう前もって触れ、鎌倉と近辺を見回らせたと記しています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/316\">底本39頁5〜7列</a>・<a href=\"https://kotobank.jp/word/%E6%94%BE%E7%94%9F%E4%BC%9A\">放生会の辞書項目</a>"
+  ],
+  "image": {
+    "file": "741-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "海辺を回る使い（想像図）",
+    "alt": "浅い水路と海のあいだの草が生えた砂地を、一人が歩いている。",
+    "focus_y": 0.54
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1ef741ba5a58a95087f9eec18bf7f015a8d4013d2756de77a595ef9f48325f6e",
+      "result_sha256": "98c7a657b02ae16fdb202cc901e56107a6720de7836f0753572440373e4dbc50",
+      "target_snapshot": "versions/741-01-before.json",
+      "result_snapshot": "versions/741-01-after.json",
+      "findings": "316左39頁4〜7列を前後と照合。八月大を同日条の原文冒頭に収め、月題と日付の違いを注記。己巳を冒頭に補った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "98c7a657b02ae16fdb202cc901e56107a6720de7836f0753572440373e4dbc50",
+      "result_sha256": "ec844cfee93fb2f17e6738bc0f7323a349d165a05e3693a1443fc2eb7a07174f",
+      "target_snapshot": "versions/741-02-before.json",
+      "result_snapshot": "versions/741-02-after.json",
+      "findings": "来十五日の期日を関東への触れの内容にとどめ、十五日との期間が素直に読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ec844cfee93fb2f17e6738bc0f7323a349d165a05e3693a1443fc2eb7a07174f",
+      "result_sha256": "ec844cfee93fb2f17e6738bc0f7323a349d165a05e3693a1443fc2eb7a07174f",
+      "target_snapshot": "versions/741-03-before.json",
+      "result_snapshot": "versions/741-03-after.json",
+      "findings": "來十五日・可専放生會・兼日・關東庄園等之族を確認。比較本文の「等之。而」ではなく、底本の「等之族」で読む。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ec844cfee93fb2f17e6738bc0f7323a349d165a05e3693a1443fc2eb7a07174f",
+      "result_sha256": "70b94df518d86b744cf799dc3078af1e63a2a412fcbcab58a593b212c57a8907",
+      "target_snapshot": "versions/741-04-before.json",
+      "result_snapshot": "versions/741-04-after.json",
+      "findings": "兼日を命令の時点に結び、底本の「等之族」から宛先が荘園などの人々であったことを訳した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "70b94df518d86b744cf799dc3078af1e63a2a412fcbcab58a593b212c57a8907",
+      "result_sha256": "70b94df518d86b744cf799dc3078af1e63a2a412fcbcab58a593b212c57a8907",
+      "target_snapshot": "versions/741-05-before.json",
+      "result_snapshot": "versions/741-05-after.json",
+      "findings": "鎌倉中并近々と海濱河溝が列を跨ぐ箇所、己巳の干支表と放生会・行政の傍訓を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "70b94df518d86b744cf799dc3078af1e63a2a412fcbcab58a593b212c57a8907",
+      "result_sha256": "a4f38f942389813c05c527b51bad6b99dbbca25ba09888d782b7ef022756898b",
+      "target_snapshot": "versions/741-06-before.json",
+      "result_snapshot": "versions/741-06-after.json",
+      "findings": "前段の広い通達と今回の巡回先を具体的な語で分けた。重を「重ねて」にして、以前にも同じ巡回があったとは決めつけなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a4f38f942389813c05c527b51bad6b99dbbca25ba09888d782b7ef022756898b",
+      "result_sha256": "56f3a85101b7eb90c5c6da29e957b97484c79a0c61e9a9f0959502addc4aa220",
+      "target_snapshot": "versions/741-07-before.json",
+      "result_snapshot": "versions/741-07-after.json",
+      "findings": "俊兼は既刊705話・今回同日前後の比較訓を照合して読みを統一。旧暦の大の月と放生会の意味を出典付きで注記。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "56f3a85101b7eb90c5c6da29e957b97484c79a0c61e9a9f0959502addc4aa220",
+      "result_sha256": "910b1f732077bea2b7fec3bd16c90911764f3c970e4e5a8d932f8994f804baac",
+      "target_snapshot": "versions/741-08-before.json",
+      "result_snapshot": "versions/741-08-after.json",
+      "findings": "奉行之を動詞として解き、担当した二名を示した。底本にない官職を補わなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "910b1f732077bea2b7fec3bd16c90911764f3c970e4e5a8d932f8994f804baac",
+      "result_sha256": "835553d293865dda6b7f785c07ee971bcdcab86d495ca8089b87147f64e92461",
+      "target_snapshot": "versions/741-09-before.json",
+      "result_snapshot": "versions/741-09-after.json",
+      "findings": "題を本文の主題に合わせ、日付、本文の初出と訳注に典拠を照合したルビを実装した。読み保留の表記を維持。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "835553d293865dda6b7f785c07ee971bcdcab86d495ca8089b87147f64e92461",
+      "result_sha256": "835553d293865dda6b7f785c07ee971bcdcab86d495ca8089b87147f64e92461",
+      "target_snapshot": "versions/741-10-before.json",
+      "result_snapshot": "versions/741-10-after.json",
+      "findings": "第五推敲後に4列全字を再照合。月題、十五日、先行した通達、近隣巡回の範囲、行政・俊兼の奉行、p-02図を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "己巳",
+      "reading": "つちのとみ",
+      "source_id": 7159,
+      "canvas": 316,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表、第6番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "放生会",
+      "reading": "ほうじょうえ",
+      "source_id": 7159,
+      "canvas": 316,
+      "source": "https://adumakagami.web.fc2.com/aduma07-08.htm",
+      "reading_basis": "同日比較訓のほうじょうえ。底本傍訓ハウジヤウ、辞書項目と照合。",
+      "source_snapshot": "references/kato-118708.txt",
+      "source_sha256": "3377250e4834b62be28effd5accabcc862611bbdf9add63e4431805953c2fa2a",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01"
+    },
+    {
+      "term": "雑色",
+      "reading": "ぞうしき",
+      "source_id": 7161,
+      "canvas": 316,
+      "source": "https://adumakagami.web.fc2.com/aduma07-08.htm",
+      "reading_basis": "同日比較訓のぞうしき。底本はザツシキ。",
+      "source_snapshot": "references/kato-118708.txt",
+      "source_sha256": "3377250e4834b62be28effd5accabcc862611bbdf9add63e4431805953c2fa2a",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 7161,
+      "canvas": 316,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/316",
+      "reading_basis": "底本39頁7列、ユキマサ。同日比較訓もゆきまさ。",
+      "source_snapshot": "references/facsimile-line-review.tsv",
+      "source_sha256": "ed46c50f49c46e0b4751090022e235e5243f38cf114697e4438486eddae7345f",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "俊兼",
+      "reading": "としかね",
+      "source_id": 7161,
+      "canvas": 316,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/705.html",
+      "reading_basis": "同日比較訓のとしかねと既刊第705話の表記を採用。底本のトシカヌは台帳に保存。",
+      "source_snapshot": "references/episode-705.json",
+      "source_sha256": "7d989b8a4c5ae0b37b7c6b43a701f8e4344f24e602b6b8f6a48ab2e493e75ea4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7158,
+      "canvas": 316,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "デジタル大辞泉の元号項。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      316
+    ],
+    "scan_sha256": {
+      "316": "c4a866d14d4fe7da4ceed3453db0672bc70dc88f23eb4b140e69904ff792513c"
+    },
+    "evidence_file": "741-facsimile-review.md",
+    "evidence_sha256": "6a53f43d7530b87d7e6dc8df24d13e470809579f52513bbffa3705d1a37e2823",
+    "findings": "316左39頁4〜7列。第4列に月題「八月大」、第5列に「一日」「己巳」。第5〜6列の命令・兼日・関東の「等之族」、第6〜7列の鎌倉と近辺、雑色、行政と俊兼、末尾「奉行之」を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2e20f63fb9f5e1da5ec34c154a25358599bacea0ae40606a435647f922281d9e",
+    "initial_draft_sha256": "0166601154da2277b9ecb6b3f712818cf11af2addceefea11d505e09f132874e",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "3377250e4834b62be28effd5accabcc862611bbdf9add63e4431805953c2fa2a",
+    "comparison_biglobe_sha256": "071ea48d7dfdf1441b706cd03b2e19790504f90b5539d29082c74994e66f4079"
+  },
+  "final_manuscript_sha256": "835553d293865dda6b7f785c07ee971bcdcab86d495ca8089b87147f64e92461",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

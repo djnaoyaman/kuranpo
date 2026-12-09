@@ -1,0 +1,343 @@
+{
+  "number": 891,
+  "chapter": 3,
+  "title": "鶴岡で法会が始まる",
+  "period": "巻9・文治五年三月三日",
+  "date_label": "文治五年（一一八九）三月三日",
+  "summary": "鶴岡の法会が始まり、頼朝が参詣した。別当の円暁らが席に着き、舞楽・流鏑馬十五騎・相撲十番も催された。",
+  "translated": "2026-12-10",
+  "source_start": 8598,
+  "source_end": 8601,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "三月三日",
+      "heading": "鶴岡の法会と催し",
+      "weather": "乙巳",
+      "source_start": 8598,
+      "source_end": 8601,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三月は大の月。三日の晴れた日、<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>法会<rt>ほうえ</rt></ruby>が始まった。巳の刻に二品の頼朝が参詣し、別当の<ruby>法眼<rt>ほうげん</rt></ruby><ruby>円暁<rt>えんぎょう</rt></ruby>と<ruby>供僧<rt>ぐそう</rt></ruby>たちが席に着いた。",
+          "source_ids": [
+            8598,
+            8599,
+            8600
+          ],
+          "source_spans": [
+            {
+              "source_id": 8598,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 8599,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8600,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>舞楽<rt>ぶがく</rt></ruby>や、馬場での<ruby>流鏑馬<rt>やぶさめ</rt></ruby>十五騎、相撲十番なども始まった。",
+          "source_ids": [
+            8600,
+            8601
+          ],
+          "source_spans": [
+            {
+              "source_id": 8600,
+              "start": 15,
+              "end": 21
+            },
+            {
+              "source_id": 8601,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "三月三日の干支は<ruby>乙巳<rt>きのとみ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「三月大」は旧暦の三月が三十日まであることを示します。日付に添えた「霽」は晴れです。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381\">底本影印</a>",
+    "流鏑馬の十五騎と相撲の十番は、どちらも底本では小字で記されています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381\">底本影印</a>"
+  ],
+  "image": {
+    "file": "891-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の法会の日に寄せて（想像図）",
+    "alt": "広い土の地に、馬に乗った人が遠くに見える。",
+    "focus_y": 0.6
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）三月三日",
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>で<ruby>法会<rt>ほうえ</rt></ruby>が始まる",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "efcb62f14cadaf0c360a369643d472151617c2b0243bf299e542176250d39c00",
+      "result_sha256": "63265df2693b2d2766034ddb9c8b506a817eff410e672ed0a2e40253e3e96298",
+      "target_snapshot": "versions/891-01-before.json",
+      "result_snapshot": "versions/891-01-after.json",
+      "findings": "全列の影印と翻刻を見比べ、段落の全字対応と前後の日条を確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "63265df2693b2d2766034ddb9c8b506a817eff410e672ed0a2e40253e3e96298",
+      "result_sha256": "c6f08c70eb7a443ffff59a40d86677acebec89a8fbc6600af87179805c8bdc58",
+      "target_snapshot": "versions/891-02-before.json",
+      "result_snapshot": "versions/891-02-after.json",
+      "findings": "月初の「三月大」、天候、法会の始まりと席に着いた人を底本順に記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c6f08c70eb7a443ffff59a40d86677acebec89a8fbc6600af87179805c8bdc58",
+      "result_sha256": "6170f0a65924a30fc157c4f0dd3488ccc8fd648645c1ead783400b65abd66d33",
+      "target_snapshot": "versions/891-03-before.json",
+      "result_snapshot": "versions/891-03-after.json",
+      "findings": "日付と干支、用語や名の傍訓を台帳と典拠に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6170f0a65924a30fc157c4f0dd3488ccc8fd648645c1ead783400b65abd66d33",
+      "result_sha256": "40bb6f905892c73b4b48ec23f3a251a4c4bbd9927d152c9da7d5d38b5b8815d8",
+      "target_snapshot": "versions/891-04-before.json",
+      "result_snapshot": "versions/891-04-after.json",
+      "findings": "舞楽、馬場での流鏑馬、相撲は別々の催しとして並べ、騎数と番数を付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "40bb6f905892c73b4b48ec23f3a251a4c4bbd9927d152c9da7d5d38b5b8815d8",
+      "result_sha256": "718eff26fcc7c8af995e44f997eb4b95b4e72d07878b48924ac14563f1f1fa15",
+      "target_snapshot": "versions/891-05-before.json",
+      "result_snapshot": "versions/891-05-after.json",
+      "findings": "本文全字の範囲と日条の前後を照合して、読者向けの注を構成した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "718eff26fcc7c8af995e44f997eb4b95b4e72d07878b48924ac14563f1f1fa15",
+      "result_sha256": "2fef1de716ab9a44f57c454625d3122d3b2bf08d25daf4835af5cc3326750783",
+      "target_snapshot": "versions/891-06-before.json",
+      "result_snapshot": "versions/891-06-after.json",
+      "findings": "十五騎と十番が本文の小字であることを読者注で説明した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2fef1de716ab9a44f57c454625d3122d3b2bf08d25daf4835af5cc3326750783",
+      "result_sha256": "2fef1de716ab9a44f57c454625d3122d3b2bf08d25daf4835af5cc3326750783",
+      "target_snapshot": "versions/891-07-before.json",
+      "result_snapshot": "versions/891-07-after.json",
+      "findings": "各話の固有の異文、地頭職と文書の区切り、法会の人数と小字を影印と翻刻に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2fef1de716ab9a44f57c454625d3122d3b2bf08d25daf4835af5cc3326750783",
+      "result_sha256": "14d17b23027f12e4dce29858848835dd144c01969ddcd29456be06e0634fc93e",
+      "target_snapshot": "versions/891-08-before.json",
+      "result_snapshot": "versions/891-08-after.json",
+      "findings": "既刊の形に合わせて人物または場所と出来事を示す題を付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "14d17b23027f12e4dce29858848835dd144c01969ddcd29456be06e0634fc93e",
+      "result_sha256": "eea8ff6d35c05ee8b68e5512ecf60cf43cc47a344d441fa594c5cf6f0f4c9387",
+      "target_snapshot": "versions/891-09-before.json",
+      "result_snapshot": "versions/891-09-after.json",
+      "findings": "三つの催しがこの日から始まったことを、底本末尾の「同被始之」に沿って結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "eea8ff6d35c05ee8b68e5512ecf60cf43cc47a344d441fa594c5cf6f0f4c9387",
+      "result_sha256": "eea8ff6d35c05ee8b68e5512ecf60cf43cc47a344d441fa594c5cf6f0f4c9387",
+      "target_snapshot": "versions/891-10-before.json",
+      "result_snapshot": "versions/891-10-after.json",
+      "findings": "全字の段落対応、原文の主要論点と、表示ルビの台帳との一致を確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8598,
+      "canvas": 381,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "乙巳",
+      "reading": "きのとみ",
+      "source_id": 8599,
+      "canvas": 381,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 8599,
+      "canvas": 381,
+      "locations": "p-01、title_html",
+      "reading_basis": "既刊第356話の同じ鶴岡八幡宮を指す呼び方の採用読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/356.html",
+      "source_snapshot": "references/published-356.json",
+      "source_sha256": "77d7fe16361f11a6953bc6b0a041d843438ac74dc2e8317a8411b9f62d3d5cdd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "法会",
+      "reading": "ほうえ",
+      "source_id": 8599,
+      "canvas": 381,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本の傍訓「ホウヱ」を現代仮名遣いに整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "40afe86a38b08d4c49f9efd35950f43d90e4602232cd705601995ddf2662ffb1",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "法眼",
+      "reading": "ほうげん",
+      "source_id": 8600,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "既刊第356話の法眼の採用読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/356.html",
+      "source_snapshot": "references/published-356.json",
+      "source_sha256": "77d7fe16361f11a6953bc6b0a041d843438ac74dc2e8317a8411b9f62d3d5cdd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "円暁",
+      "reading": "えんぎょう",
+      "source_id": 8600,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "既刊第204話にある同じ僧の採用読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/204.html",
+      "source_snapshot": "references/published-204.json",
+      "source_sha256": "f83fd2fcb468ce3d159a80a5175659c21dece326829454c69aea7e5cdc17e499",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "供僧",
+      "reading": "ぐそう",
+      "source_id": 8600,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "既刊第792話の同じ位務名の採用読みに照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/792.html",
+      "source_snapshot": "references/published-792.json",
+      "source_sha256": "db18ad362188d30d268cf5eeacfbbfbab988350e51205d510eaa38a29a6217f1",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "舞楽",
+      "reading": "ぶがく",
+      "source_id": 8600,
+      "canvas": 381,
+      "locations": "p-02",
+      "reading_basis": "底本の傍訓「ブガク」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "40afe86a38b08d4c49f9efd35950f43d90e4602232cd705601995ddf2662ffb1",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 8600,
+      "canvas": 381,
+      "locations": "p-02",
+      "reading_basis": "底本の傍訓「ヤブサメ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "40afe86a38b08d4c49f9efd35950f43d90e4602232cd705601995ddf2662ffb1",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      381
+    ],
+    "scan_sha256": {
+      "381": "c233f8c3672c9a1ac31fa76d1696da473cd9ddac27e739cc8d9f85df377c2c66"
+    },
+    "evidence_file": "891-facsimile-review.md",
+    "evidence_sha256": "4101d66b6c66f590690ebf0e22f2659cb3c7caab5ab42f076cf08373daaddc1c",
+    "findings": "国書DBの影印[381]で8598〜8601の全4列64字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ed62c3c71c871cbd7d810ba6fd6e2191c41df3f69719c26cf5fa1e47025f5052",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "381-right-review.jpg": "5101c9c68c8fc1f5ce757d68d7b8036604dbff0ab41bcd08c867d32894a2d4fc",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "published-204.json": "f83fd2fcb468ce3d159a80a5175659c21dece326829454c69aea7e5cdc17e499",
+      "published-356.json": "77d7fe16361f11a6953bc6b0a041d843438ac74dc2e8317a8411b9f62d3d5cdd",
+      "published-792.json": "db18ad362188d30d268cf5eeacfbbfbab988350e51205d510eaa38a29a6217f1",
+      "source-lines.json": "40afe86a38b08d4c49f9efd35950f43d90e4602232cd705601995ddf2662ffb1"
+    }
+  },
+  "final_manuscript_sha256": "eea8ff6d35c05ee8b68e5512ecf60cf43cc47a344d441fa594c5cf6f0f4c9387",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

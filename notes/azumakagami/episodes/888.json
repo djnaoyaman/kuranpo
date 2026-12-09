@@ -1,0 +1,288 @@
+{
+  "number": 888,
+  "chapter": 3,
+  "title": "鶴岡の臨時祭、廻廊へ",
+  "period": "巻9・文治五年二月二十七日",
+  "date_label": "文治五年（一一八九）二月二十七日",
+  "summary": "鶴岡の臨時祭が例のとおり行われ、頼朝は廻廊へ出た。佐々木盛綱が御剣を持つ役を務めた。",
+  "translated": "2026-12-10",
+  "source_start": 8578,
+  "source_end": 8579,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "二月二十七日",
+      "heading": "二月二十七日",
+      "weather": "己亥",
+      "source_start": 8578,
+      "source_end": 8579,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の臨時祭が、しきたりどおりに行われた。",
+          "source_ids": [
+            8578
+          ],
+          "source_spans": [
+            {
+              "source_id": 8578,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>二品<rt>にほん</rt></ruby>の頼朝は廻廊へ出た。<ruby>佐々木<rt>ささき</rt></ruby>三郎<ruby>盛綱<rt>もりつな</rt></ruby>が、御剣を持つ役を務めた。",
+          "source_ids": [
+            8578,
+            8579
+          ],
+          "source_spans": [
+            {
+              "source_id": 8578,
+              "start": 14,
+              "end": 21
+            },
+            {
+              "source_id": 8579,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月二十七日の干支は<ruby>己亥<rt>つちのとい</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "鶴岡は鶴岡八幡宮。刊本では「鶴岳」と書かれている。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/380\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の廻廊に寄せて（想像図）",
+    "alt": "木の柱が並ぶ廻廊の奥に、日が差した土の庭が見える。",
+    "focus_y": 0.55,
+    "file": "888-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）二月二十七日",
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の臨時祭、廻廊へ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "47132695d98d386d815346e1c069a69115a4d43359de601437a07df3b7c13a49",
+      "result_sha256": "92526bb5354197ca939d109827cbcb82351e26d2689a72d6e081b1506b8592d3",
+      "target_snapshot": "versions/888-01-before.json",
+      "result_snapshot": "versions/888-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、動作と原文の字位置、前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "92526bb5354197ca939d109827cbcb82351e26d2689a72d6e081b1506b8592d3",
+      "result_sha256": "8d3ce50ced38db270bca397647e53578c56cdc4f3720fc83d00ffd37afbc45ad",
+      "target_snapshot": "versions/888-02-before.json",
+      "result_snapshot": "versions/888-02-after.json",
+      "findings": "最初の段落を読み直し、起こったことから順にたどれる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8d3ce50ced38db270bca397647e53578c56cdc4f3720fc83d00ffd37afbc45ad",
+      "result_sha256": "bc467ab658fe035d02a256954b173f41d98244e86e6ac88e95f527ae3f02e69f",
+      "target_snapshot": "versions/888-03-before.json",
+      "result_snapshot": "versions/888-03-after.json",
+      "findings": "記事の日付と干支、固有名と文書用語の読みを底本、読みに対応する資料と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bc467ab658fe035d02a256954b173f41d98244e86e6ac88e95f527ae3f02e69f",
+      "result_sha256": "9c939874ad875a3d2b50c145513225bcaf8a8c976d98a31e41894e17ab40b986",
+      "target_snapshot": "versions/888-04-before.json",
+      "result_snapshot": "versions/888-04-after.json",
+      "findings": "職名と文書、社名の説明を読みどころの近くに案内した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9c939874ad875a3d2b50c145513225bcaf8a8c976d98a31e41894e17ab40b986",
+      "result_sha256": "9c939874ad875a3d2b50c145513225bcaf8a8c976d98a31e41894e17ab40b986",
+      "target_snapshot": "versions/888-05-before.json",
+      "result_snapshot": "versions/888-05-after.json",
+      "findings": "割注および表記の異同を確認。記事ごとに底本の文と標準欄・別本を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9c939874ad875a3d2b50c145513225bcaf8a8c976d98a31e41894e17ab40b986",
+      "result_sha256": "f18a9d5bbe426c3fc3ce0411d9a4b217052784c4df04f2ea60b57d6c90fea886",
+      "target_snapshot": "versions/888-06-before.json",
+      "result_snapshot": "versions/888-06-after.json",
+      "findings": "注に底本への入口を付け、本文と別本の差が読めるよう記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f18a9d5bbe426c3fc3ce0411d9a4b217052784c4df04f2ea60b57d6c90fea886",
+      "result_sha256": "f18a9d5bbe426c3fc3ce0411d9a4b217052784c4df04f2ea60b57d6c90fea886",
+      "target_snapshot": "versions/888-07-before.json",
+      "result_snapshot": "versions/888-07-after.json",
+      "findings": "行為と目的、固有名、報告と発言の切れ目を訳文と底本で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f18a9d5bbe426c3fc3ce0411d9a4b217052784c4df04f2ea60b57d6c90fea886",
+      "result_sha256": "7552f1d6e8f80d6916e35ff89dc520314f7304d8c20689560aafa57fbf2d5c1e",
+      "target_snapshot": "versions/888-08-before.json",
+      "result_snapshot": "versions/888-08-after.json",
+      "findings": "本文に書かれた場面が先に伝わる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7552f1d6e8f80d6916e35ff89dc520314f7304d8c20689560aafa57fbf2d5c1e",
+      "result_sha256": "4a2bc517ed0076e5e30f01ae64adc3828ee678ca8dbebad96cb3ef6859667767",
+      "target_snapshot": "versions/888-09-before.json",
+      "result_snapshot": "versions/888-09-after.json",
+      "findings": "各話の結びが原文の調子を残すよう文を整え、目次要約を併せて改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4a2bc517ed0076e5e30f01ae64adc3828ee678ca8dbebad96cb3ef6859667767",
+      "result_sha256": "4a2bc517ed0076e5e30f01ae64adc3828ee678ca8dbebad96cb3ef6859667767",
+      "target_snapshot": "versions/888-10-before.json",
+      "result_snapshot": "versions/888-10-after.json",
+      "findings": "最終版の全文と段落の字位置、全ルビ、示した注、本文の前後境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8578,
+      "canvas": 380,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "己亥",
+      "reading": "つちのとい",
+      "source_id": 8578,
+      "canvas": 380,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 8578,
+      "canvas": 380,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本の鶴岳を標準欄は鶴岡とする。巻九冒頭8515の鶴岡八幡宮の傍訓「ツルガヲカ」を現代仮名遣いで採る。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/380",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "dbec017a0654243da113a619359c44ee81808b5dbc4fe2e00b7b70e825bab76c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 8578,
+      "canvas": 380,
+      "locations": "p-02",
+      "reading_basis": "巻九冒頭8515の同じ位階呼称。傍訓はホン。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/380",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "dbec017a0654243da113a619359c44ee81808b5dbc4fe2e00b7b70e825bab76c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "佐々木",
+      "reading": "ささき",
+      "source_id": 8579,
+      "canvas": 380,
+      "locations": "p-02",
+      "reading_basis": "底本の佐々木、武家の通用の読み。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/380",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "dbec017a0654243da113a619359c44ee81808b5dbc4fe2e00b7b70e825bab76c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "盛綱",
+      "reading": "もりつな",
+      "source_id": 8579,
+      "canvas": 380,
+      "locations": "p-02",
+      "reading_basis": "底本傍訓 モリツナ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/380",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "dbec017a0654243da113a619359c44ee81808b5dbc4fe2e00b7b70e825bab76c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      380
+    ],
+    "scan_sha256": {
+      "380": "3f1a76b078a29a65878b2f08053603dec072d6cc7e984bf10fe97a8507a0c973"
+    },
+    "evidence_file": "888-facsimile-review.md",
+    "evidence_sha256": "7092ae9148e25d7aa7b316daef760a1c69cd7421ac1fe74bce595b43203664e0",
+    "findings": "国書DBの影印[380]で8578〜8579の全2列32字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "303971405a7b35c2c1ca7496259dc915d68e359235c8175679f9fb84c9c7aae7",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-380-overview.jpg": "f3329518b9f2695ed10f66f7e44a01c7fb5b53e3f48319995d8ce6aedbe2fbf9",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "dbec017a0654243da113a619359c44ee81808b5dbc4fe2e00b7b70e825bab76c"
+    }
+  },
+  "final_manuscript_sha256": "4a2bc517ed0076e5e30f01ae64adc3828ee678ca8dbebad96cb3ef6859667767",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

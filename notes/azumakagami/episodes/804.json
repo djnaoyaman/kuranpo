@@ -1,0 +1,306 @@
+{
+  "number": 804,
+  "chapter": 3,
+  "title": "三河守の病と加持の祈り",
+  "period": "巻8・文治四年二月二十三日",
+  "date_label": "文治四年（一一八八）二月二十三日",
+  "summary": "文治四年二月二十三日。三河守の範頼が一日おきの病に悩み、専光房覚淵を招いて加持を行ったという。",
+  "translated": "2026-12-09",
+  "source_start": 7752,
+  "source_end": 7753,
+  "source_volume": 8,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "二月二十三日",
+      "heading": "二月二十三日",
+      "weather": "己丑",
+      "source_start": 7752,
+      "source_end": 7753,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>三河守<rt>みかわのかみ</rt></ruby>の<ruby>範頼<rt>のりより</rt></ruby>を悩ませている病は、一日おきに症状が出た。瘧病だという。",
+          "source_ids": [
+            7752
+          ],
+          "source_spans": [
+            {
+              "source_id": 7752,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日から、<ruby>専光房<rt>せんこうぼう</rt></ruby>覚淵を招き、<ruby>加持<rt>かじ</rt></ruby>を行ってもらったという。",
+          "source_ids": [
+            7753
+          ],
+          "source_spans": [
+            {
+              "source_id": 7753,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>己丑<rt>つちのとうし</rt></ruby>は二月二十三日の干支です。<ruby>加持<rt>かじ</rt></ruby>は、ここでは病が癒えるようにと仏の加護を求める儀礼です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>・<a href=\"https://djnaoyaman.github.io/kuranpo/azumakagami/514.html\">加持が出てくる既刊</a>",
+    "病名は底本に「瘧病」とあり、傍訓では「ギヤヘイ」、比較訓では「おこりやみ」です。「専光房覺淵」は底本の名を用いました。房号と僧の名の対応には異説があります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341\">底本88頁12列</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/342\">底本89頁1列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma08-02.htm\">二月二十三日条の比較訓・参考</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "加持の祈りに寄せて（想像図）",
+    "alt": "薄暗い木の部屋に小さな灯りがともっている。",
+    "focus_y": 0.54,
+    "file": "804-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）二月二十三日",
+  "title_html": "<ruby>三河守<rt>みかわのかみ</rt></ruby>の病と加持の祈り",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c7d564290ce6243bc34940fa3ed52807d2821d56f728c7c9da3a7204e7f9e9df",
+      "result_sha256": "d168006b5048bc1cf2f3e13f1ae9d35961fa18298fc4e9fe2372bcfc96d947a5",
+      "target_snapshot": "versions/804-01-before.json",
+      "result_snapshot": "versions/804-01-after.json",
+      "findings": "341左88頁12列と342右89頁1列の全43字を照合。発症の間隔と加持の開始を分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d168006b5048bc1cf2f3e13f1ae9d35961fa18298fc4e9fe2372bcfc96d947a5",
+      "result_sha256": "62d9b508be6eefef90966451a89e311199d05e4616460cbd72f0f14c6db40c97",
+      "target_snapshot": "versions/804-02-before.json",
+      "result_snapshot": "versions/804-02-after.json",
+      "findings": "一日おきなのは病の症状が出ることだと読み取れる文章にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "62d9b508be6eefef90966451a89e311199d05e4616460cbd72f0f14c6db40c97",
+      "result_sha256": "822c83317e9950d618c971123b097b263da66d44b1895790001c35593015feb9",
+      "target_snapshot": "versions/804-03-before.json",
+      "result_snapshot": "versions/804-03-after.json",
+      "findings": "三河守の人名比定、専光房の傍訓、加持の読みを確認。瘧病・覚淵は読みが異なるため保留。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "822c83317e9950d618c971123b097b263da66d44b1895790001c35593015feb9",
+      "result_sha256": "2807ebb3e495a376e54557c9e84c87d2b1dddada439e0e5fd1d95c73d1cf3a0d",
+      "target_snapshot": "versions/804-04-before.json",
+      "result_snapshot": "versions/804-04-after.json",
+      "findings": "僧を招くことと、癒えを祈る趣旨が読み手に伝わるよう整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2807ebb3e495a376e54557c9e84c87d2b1dddada439e0e5fd1d95c73d1cf3a0d",
+      "result_sha256": "5e4f3cd65d5aebbb11f5fee7aa8ff5c9310fc6eaa66198c09ee495e44e9bd840",
+      "target_snapshot": "versions/804-05-before.json",
+      "result_snapshot": "versions/804-05-after.json",
+      "findings": "己丑、傍訓と比較訓の違い、房号と人名の異説を注記。現代の病名や別人名は訳文に入れなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "5e4f3cd65d5aebbb11f5fee7aa8ff5c9310fc6eaa66198c09ee495e44e9bd840",
+      "result_sha256": "2dc4da75ae6481bae41d3261a7c902d1e88b944127ed0b5b172119f020a1f21b",
+      "target_snapshot": "versions/804-06-before.json",
+      "result_snapshot": "versions/804-06-after.json",
+      "findings": "本文は加持をしたことに絞り、その祈りの意味は訳注に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2dc4da75ae6481bae41d3261a7c902d1e88b944127ed0b5b172119f020a1f21b",
+      "result_sha256": "2dc4da75ae6481bae41d3261a7c902d1e88b944127ed0b5b172119f020a1f21b",
+      "target_snapshot": "versions/804-07-before.json",
+      "result_snapshot": "versions/804-07-after.json",
+      "findings": "病の伝聞と加持の伝聞を留め、冊五341〜342の跨コマと次の二十八日条の除外を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2dc4da75ae6481bae41d3261a7c902d1e88b944127ed0b5b172119f020a1f21b",
+      "result_sha256": "9ffd26f794c0a5a06a36aab643724a2ab5b5be892fc6e6079e6accb5debc644a",
+      "target_snapshot": "versions/804-08-before.json",
+      "result_snapshot": "versions/804-08-after.json",
+      "findings": "題に加持を入れて、この日の祈りがどのようなものか示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9ffd26f794c0a5a06a36aab643724a2ab5b5be892fc6e6079e6accb5debc644a",
+      "result_sha256": "d234e9a45d9ec25a885a5c040dad02f4fc7db383f5fde890b5d39d93a0cd4d6f",
+      "target_snapshot": "versions/804-09-before.json",
+      "result_snapshot": "versions/804-09-after.json",
+      "findings": "発作の間隔と伝聞の病名を二文で読みやすく結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d234e9a45d9ec25a885a5c040dad02f4fc7db383f5fde890b5d39d93a0cd4d6f",
+      "result_sha256": "d234e9a45d9ec25a885a5c040dad02f4fc7db383f5fde890b5d39d93a0cd4d6f",
+      "target_snapshot": "versions/804-10-before.json",
+      "result_snapshot": "versions/804-10-after.json",
+      "findings": "全43字、二段落、一節、本文の人名、病名と僧名読み保留、各採用ルビを照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7752,
+      "canvas": 341,
+      "locations": "date_label_html",
+      "reading_basis": "底本の年記と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 7752,
+      "canvas": 341,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭と国立国会図書館の六十干支表。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "三河守",
+      "reading": "みかわのかみ",
+      "source_id": 7752,
+      "canvas": 341,
+      "locations": "title_html、p-01",
+      "reading_basis": "底本傍訓カミと同日比較訓みかわのかみ、既刊第722話の人名注。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/722.html",
+      "source_snapshot": "references/episode-722.json",
+      "source_sha256": "a3c4390d4054c7282a6507c1e45f0c00347831b2921068f46dafc185f8c62a66",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "範頼",
+      "reading": "のりより",
+      "source_id": 7752,
+      "canvas": 341,
+      "locations": "p-01",
+      "reading_basis": "同日比較訓の比定・のりより。既刊第722話の底本小字「範頼」にも照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/722.html",
+      "source_snapshot": "references/episode-722.json",
+      "source_sha256": "a3c4390d4054c7282a6507c1e45f0c00347831b2921068f46dafc185f8c62a66",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "専光房",
+      "reading": "せんこうぼう",
+      "source_id": 7753,
+      "canvas": 342,
+      "locations": "p-02",
+      "reading_basis": "底本傍訓セン・バウと同日の比較訓。房号の読みのみを示す。",
+      "source": "https://adumakagami.web.fc2.com/aduma08-02.htm",
+      "source_snapshot": "references/kato-118802.html",
+      "source_sha256": "69d470dfc24c6022ba0d2c74239fe964736a6a8b5ec439d71d869c0ac7ed678d",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "加持",
+      "reading": "かじ",
+      "source_id": 7753,
+      "canvas": 342,
+      "locations": "p-02、notes[0]",
+      "reading_basis": "底本傍訓チ、同日比較訓かじ。既刊第514話の典拠にある仏教儀礼の語。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/514.html",
+      "source_snapshot": "references/episode-514.json",
+      "source_sha256": "056a0f53c4e54680e2a709aaea6dd00f41c78ba1ea777417ec48d8fd6848ef33",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "瘧病",
+      "source_id": 7752,
+      "canvas": 341,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341",
+      "reason": "底本の傍訓ギヤヘイに対し、同日比較訓はおこりやみ。原字を保ち、現代の病名は比定しない。",
+      "note": "一日おきに症状が起きる病と訳文で示す。"
+    },
+    {
+      "term": "覚淵",
+      "source_id": 7753,
+      "canvas": 342,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/342",
+      "reason": "底本傍訓ガクエンに対し、同日比較訓はかくえん。房号と僧名の対応に異説がある。",
+      "note": "底本「専光房覺淵」を新字体の「専光房覚淵」として残し、人物を別人に置き換えない。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      341,
+      342
+    ],
+    "scan_sha256": {
+      "341": "0df9a37f42ac786246d9665f44ee2ffcad5e66ebe2511c366e78a5fc4781820c",
+      "342": "929e6bb3cd9b78995d649164f77091fc0875d5eecf0ead6316d4cab344ff0c23"
+    },
+    "evidence_file": "804-facsimile-review.md",
+    "evidence_sha256": "fd7257b9e1a709cf0c159bfed705223bc11c7b8f6f3c45eab07b66e0b1229473",
+    "findings": "国書DBの影印[341, 342]で7752〜7753の全2列43字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d6ed6bb65fee8e008e0fd05896be70299f777aa5035f1b0d476eb7fbd3cdfaa6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "big-118802.html": "e81eb7f614837f3893b6d21b6e82dc1d9f8e04098a8a24bb057414a45aba0eac",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "episode-514.json": "056a0f53c4e54680e2a709aaea6dd00f41c78ba1ea777417ec48d8fd6848ef33",
+      "episode-722.json": "a3c4390d4054c7282a6507c1e45f0c00347831b2921068f46dafc185f8c62a66",
+      "kato-118802.html": "69d470dfc24c6022ba0d2c74239fe964736a6a8b5ec439d71d869c0ac7ed678d",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "6dcc6da17724d7ebb4969ea739276b33fa40f3d07b5f41ad85e1ce48c6b10002"
+    }
+  },
+  "final_manuscript_sha256": "d234e9a45d9ec25a885a5c040dad02f4fc7db383f5fde890b5d39d93a0cd4d6f",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

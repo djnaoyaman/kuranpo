@@ -1,0 +1,306 @@
+{
+  "number": 894,
+  "chapter": 3,
+  "title": "大内の修理を命じる院宣",
+  "period": "巻9・文治五年三月十一日",
+  "date_label": "文治五年（一一八九）三月十一日",
+  "summary": "大内の門や廻廊、築垣の修理を命じる二月十七日の院宣が届いた。帥中納言の病で到着が遅れたという。",
+  "translated": "2026-12-10",
+  "source_start": 8612,
+  "source_end": 8614,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "三月十一日",
+      "heading": "三月十一日",
+      "weather": "癸丑",
+      "source_start": 8612,
+      "source_end": 8614,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>大内<rt>おおうち</rt></ruby>の殿舎の門、<ruby>廻廊<rt>かいろう</rt></ruby>、<ruby>築垣<rt>ついがき</rt></ruby>などが壊れていた。これを修理するよう、先月十七日に出された<ruby>院宣<rt>いんぜん</rt></ruby>が今日届いた。",
+          "source_ids": [
+            8612,
+            8613
+          ],
+          "source_spans": [
+            {
+              "source_id": 8612,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8613,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "帥中納言が病にかかっていたため、今になってようやく届いたという。",
+          "source_ids": [
+            8613,
+            8614
+          ],
+          "source_spans": [
+            {
+              "source_id": 8613,
+              "start": 21,
+              "end": 22
+            },
+            {
+              "source_id": 8614,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "三月十一日の干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "大内は都の宮殿。築垣は土を築いて造る塀。院宣は上皇の命を伝える文書で、ここでは先月十七日の文書が三月十一日に届いた。",
+    "底本の日付の干支は「寅」の字を消すしるしを付け、脇に「丑」と記している。本文データと国史大系は癸丑を採る。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "大内の門と築垣に寄せて（想像図）",
+    "alt": "古い木の門のそばに、表面のはがれた土塀が続いている。",
+    "focus_y": 0.57,
+    "file": "894-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）三月十一日",
+  "title_html": "<ruby>大内<rt>おおうち</rt></ruby>の修理を命じる<ruby>院宣<rt>いんぜん</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f37e8107d1f6912d533c12603d92fc7cb1478cd4d75a247f9cf0170722e52de1",
+      "result_sha256": "4e2f892e6a2381731eb2337b29f07612d01198105c29a7b23a068c6097581c0e",
+      "target_snapshot": "versions/894-01-before.json",
+      "result_snapshot": "versions/894-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、動作と原文の字位置、前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4e2f892e6a2381731eb2337b29f07612d01198105c29a7b23a068c6097581c0e",
+      "result_sha256": "209d195971b9aac58b8884fb254bc1ed206cdff8262f54998077a1810a0ce476",
+      "target_snapshot": "versions/894-02-before.json",
+      "result_snapshot": "versions/894-02-after.json",
+      "findings": "最初の段落を読み直し、起こったことから順にたどれる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "209d195971b9aac58b8884fb254bc1ed206cdff8262f54998077a1810a0ce476",
+      "result_sha256": "d093392ad35c06cfe824171ad77a9437316538543b9fb459e06d8cbc4b05536e",
+      "target_snapshot": "versions/894-03-before.json",
+      "result_snapshot": "versions/894-03-after.json",
+      "findings": "記事の日付と干支、固有名と文書用語の読みを底本、読みに対応する資料と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d093392ad35c06cfe824171ad77a9437316538543b9fb459e06d8cbc4b05536e",
+      "result_sha256": "0caebbb382742ee222b7cf1b3f0ba6a7f61b67084320ee4b924f1f0b6438db8f",
+      "target_snapshot": "versions/894-04-before.json",
+      "result_snapshot": "versions/894-04-after.json",
+      "findings": "職名と文書、社名の説明を読みどころの近くに案内した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0caebbb382742ee222b7cf1b3f0ba6a7f61b67084320ee4b924f1f0b6438db8f",
+      "result_sha256": "0caebbb382742ee222b7cf1b3f0ba6a7f61b67084320ee4b924f1f0b6438db8f",
+      "target_snapshot": "versions/894-05-before.json",
+      "result_snapshot": "versions/894-05-after.json",
+      "findings": "割注および表記の異同を確認。記事ごとに底本の文と標準欄・別本を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0caebbb382742ee222b7cf1b3f0ba6a7f61b67084320ee4b924f1f0b6438db8f",
+      "result_sha256": "b4d65b7e00b6b5b98b4cc7da5473b1ba3bfa119b63bae11e7198a8312cc62476",
+      "target_snapshot": "versions/894-06-before.json",
+      "result_snapshot": "versions/894-06-after.json",
+      "findings": "注に底本への入口を付け、本文と別本の差が読めるよう記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b4d65b7e00b6b5b98b4cc7da5473b1ba3bfa119b63bae11e7198a8312cc62476",
+      "result_sha256": "b4d65b7e00b6b5b98b4cc7da5473b1ba3bfa119b63bae11e7198a8312cc62476",
+      "target_snapshot": "versions/894-07-before.json",
+      "result_snapshot": "versions/894-07-after.json",
+      "findings": "行為と目的、固有名、報告と発言の切れ目を訳文と底本で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b4d65b7e00b6b5b98b4cc7da5473b1ba3bfa119b63bae11e7198a8312cc62476",
+      "result_sha256": "9433495d39b3400b3aab3ff9cfcf51aea16c3d38ba706a49f3015cd5659076ea",
+      "target_snapshot": "versions/894-08-before.json",
+      "result_snapshot": "versions/894-08-after.json",
+      "findings": "本文に書かれた場面が先に伝わる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9433495d39b3400b3aab3ff9cfcf51aea16c3d38ba706a49f3015cd5659076ea",
+      "result_sha256": "3459bfaec293247daa30b0cc205cd2e65cf7f8173c4b25777d426b74d708adba",
+      "target_snapshot": "versions/894-09-before.json",
+      "result_snapshot": "versions/894-09-after.json",
+      "findings": "各話の結びが原文の調子を残すよう文を整え、目次要約を併せて改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3459bfaec293247daa30b0cc205cd2e65cf7f8173c4b25777d426b74d708adba",
+      "result_sha256": "3459bfaec293247daa30b0cc205cd2e65cf7f8173c4b25777d426b74d708adba",
+      "target_snapshot": "versions/894-10-before.json",
+      "result_snapshot": "versions/894-10-after.json",
+      "findings": "最終版の全文と段落の字位置、全ルビ、示した注、本文の前後境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8612,
+      "canvas": 381,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 8612,
+      "canvas": 381,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "大内",
+      "reading": "おおうち",
+      "source_id": 8612,
+      "canvas": 381,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本傍訓 ヲホウチを現代仮名遣いで表記。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4f5c9000202a1dda424317b25f37a377637c1e82009c3a80c56eac5c2aad3eea",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "廻廊",
+      "reading": "かいろう",
+      "source_id": 8612,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓 クワイラウを現代仮名遣いで表記。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4f5c9000202a1dda424317b25f37a377637c1e82009c3a80c56eac5c2aad3eea",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "築垣",
+      "reading": "ついがき",
+      "source_id": 8612,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓 ツイガキ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4f5c9000202a1dda424317b25f37a377637c1e82009c3a80c56eac5c2aad3eea",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "院宣",
+      "reading": "いんぜん",
+      "source_id": 8613,
+      "canvas": 381,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本の官文書名と通用の読み。巻八以来の同形と一致。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4f5c9000202a1dda424317b25f37a377637c1e82009c3a80c56eac5c2aad3eea",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "帥中納言",
+      "source_id": 8614,
+      "canvas": 381,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "reason": "底本の呼称を保持。役職を誰が指すか確定する証拠がそろうまで人名を付けない。",
+      "note": "底本の表記を保持し、確定していない読みにはルビを付けない。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      381
+    ],
+    "scan_sha256": {
+      "381": "c233f8c3672c9a1ac31fa76d1696da473cd9ddac27e739cc8d9f85df377c2c66"
+    },
+    "evidence_file": "894-facsimile-review.md",
+    "evidence_sha256": "70934799855344a136424f437272c2f3e441f9a59410e3bb035d0f3c9a125ebe",
+    "findings": "国書DBの影印[381]で8612〜8614の全3列61字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a1e38a6a1a78db398c61c66756da71c7cbee01f64a10642d3113d70c6641e1fb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "8612-review-detail.jpg": "5b7e7e3416d056b9cdaa7a9a9414950235f3cca592bb6997cf0022fabbf6c224",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-381-overview.jpg": "d3abfa9eeb0ea354e55e14b7813fb3b5e9a80a22326f600a340b8cf01878688a",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "4f5c9000202a1dda424317b25f37a377637c1e82009c3a80c56eac5c2aad3eea"
+    }
+  },
+  "final_manuscript_sha256": "3459bfaec293247daa30b0cc205cd2e65cf7f8173c4b25777d426b74d708adba",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

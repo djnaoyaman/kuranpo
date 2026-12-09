@@ -1,0 +1,271 @@
+{
+  "number": 883,
+  "title": "使いが着き、大内の修造が伝わる",
+  "chapter": 3,
+  "date_label": "文治五年（一一八九）二月十二日",
+  "summary": "一条能保から使いが着く。義経に同調する者への疑いが伝わる一方、宮中の修造も取り上げられていた。",
+  "period": "巻9・文治五年二月十二日",
+  "translated": "2026-12-10",
+  "source_start": 8543,
+  "source_end": 8546,
+  "source_volume": 9,
+  "physical_book": 6,
+  "notes": [
+    "<ruby>右武衛<rt>うぶえい</rt></ruby>は一条能保。右兵衛の官職にちなむ呼び方。既刊第703・707話にも同じ呼び方が見える。",
+    "原文の「源<ruby>予州<rt>よしゅう</rt></ruby>」は、伊予守を務めた源義経を指す。",
+    "底本の「太内」は宮中。「大内」とする本がある。「<ruby>治承<rt>じしょう</rt></ruby>註文」の「註文」は、修造に用いる明細をいう。「注文」とする本もある。",
+    "「大」は大の月。旧暦では三十日までの月を指す。使いの「參著」は「參着」とする本もある。"
+  ],
+  "image": {
+    "file": "883-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "使いの到着に寄せて（想像図）",
+    "alt": "旅支度の人が板塀の脇を進み、木の門へ向かう。",
+    "focus_y": 0.61
+  },
+  "sections": [
+    {
+      "date": "二月十二日",
+      "heading": "使いの到着と宮中の修造",
+      "weather": "",
+      "source_start": 8543,
+      "source_end": 8546,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二月は大の月。<ruby>右武衛<rt>うぶえい</rt></ruby>から使いが着いた。源の<ruby>予州<rt>よしゅう</rt></ruby>に味方する者が、まだ何か考えているのではないか。内々にそう申し入れがあったためだ。",
+          "source_ids": [
+            8543,
+            8544,
+            8545
+          ],
+          "source_spans": [
+            {
+              "source_id": 8543,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 8544,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8545,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また、宮中の修造はすでに取り上げられていた。<ruby>治承<rt>じしょう</rt></ruby>の明細に従って、関東へ指示を下すと聞こえてきたという。",
+          "source_ids": [
+            8545,
+            8546
+          ],
+          "source_spans": [
+            {
+              "source_id": 8545,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "source_id": 8546,
+              "start": 0,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "使いが着き、大内の修造が伝わる",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）二月十二日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ea2162e1f1f6e392903a3c9e7e368710f85cefe5e8d441ba8ecdd24888d65290",
+      "result_sha256": "1fd34b0d4bb73685cb0c3e53fbb64bb839723ccbdd561d31629dc4dc0bb06285",
+      "target_snapshot": "versions/883-01-before.json",
+      "result_snapshot": "versions/883-01-after.json",
+      "findings": "前の正月二十五日8542と次の二月二十一日8547との境を確認。月首8543を本文内で保持し、8545「亦太内」からp-02にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1fd34b0d4bb73685cb0c3e53fbb64bb839723ccbdd561d31629dc4dc0bb06285",
+      "result_sha256": "e83803a8d319eea203fa7e1ac07c48243159aad78521c881e2a52ef62a05dcde",
+      "target_snapshot": "versions/883-02-before.json",
+      "result_snapshot": "versions/883-02-after.json",
+      "findings": "使いの到着を先に置き、内々の連絡を、義経方への疑いとして自然な一文に整えた。発言者の名を足さない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e83803a8d319eea203fa7e1ac07c48243159aad78521c881e2a52ef62a05dcde",
+      "result_sha256": "e83803a8d319eea203fa7e1ac07c48243159aad78521c881e2a52ef62a05dcde",
+      "target_snapshot": "versions/883-03-before.json",
+      "result_snapshot": "versions/883-03-after.json",
+      "findings": "十二日甲申。原文「歟」は疑い。「内々依被申之也」で結ぶので実際に企てがあったとは訳さない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e83803a8d319eea203fa7e1ac07c48243159aad78521c881e2a52ef62a05dcde",
+      "result_sha256": "a3e386f53411c46f012327f02414821f69fd148fc7e87f8139d469611678c3de",
+      "target_snapshot": "versions/883-04-before.json",
+      "result_snapshot": "versions/883-04-after.json",
+      "findings": "大内の修造の進み具合と、治承の明細を使うという報せを分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a3e386f53411c46f012327f02414821f69fd148fc7e87f8139d469611678c3de",
+      "result_sha256": "a3e386f53411c46f012327f02414821f69fd148fc7e87f8139d469611678c3de",
+      "target_snapshot": "versions/883-05-before.json",
+      "result_snapshot": "versions/883-05-after.json",
+      "findings": "「太内／大内」「註文／注文」「參著／參着」の三異同を照合。修造の現場や実施済みとはしない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a3e386f53411c46f012327f02414821f69fd148fc7e87f8139d469611678c3de",
+      "result_sha256": "251ba6247341c227f74b7ec322b57bac8db95692c5baba745298b87a02d389df",
+      "target_snapshot": "versions/883-06-before.json",
+      "result_snapshot": "versions/883-06-after.json",
+      "findings": "話の二つの動きが題で分かるよう、使いの到着と修造の報せを並べた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "251ba6247341c227f74b7ec322b57bac8db95692c5baba745298b87a02d389df",
+      "result_sha256": "251ba6247341c227f74b7ec322b57bac8db95692c5baba745298b87a02d389df",
+      "target_snapshot": "versions/883-07-before.json",
+      "result_snapshot": "versions/883-07-after.json",
+      "findings": "使いに名前も固定した行程もない。予州の意味と能保の官称は本文の発言者と混同させず注に置く。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "251ba6247341c227f74b7ec322b57bac8db95692c5baba745298b87a02d389df",
+      "result_sha256": "5684f2a9f3855384e8b512f9ce983a1aa513b686441b2566973af5b1eccc5b17",
+      "target_snapshot": "versions/883-08-before.json",
+      "result_snapshot": "versions/883-08-after.json",
+      "findings": "人物・用語、暦と異体字に注を絞って読者の照合箇所を示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5684f2a9f3855384e8b512f9ce983a1aa513b686441b2566973af5b1eccc5b17",
+      "result_sha256": "739dd4cc060066516586bd0bb9545e2dc167d2c4a99b3ac13e21c8e21a6462a8",
+      "target_snapshot": "versions/883-09-before.json",
+      "result_snapshot": "versions/883-09-after.json",
+      "findings": "右武衛、予州、治承、文治について既刊の根拠に合わせてルビ化。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "739dd4cc060066516586bd0bb9545e2dc167d2c4a99b3ac13e21c8e21a6462a8",
+      "result_sha256": "739dd4cc060066516586bd0bb9545e2dc167d2c4a99b3ac13e21c8e21a6462a8",
+      "target_snapshot": "versions/883-10-before.json",
+      "result_snapshot": "versions/883-10-after.json",
+      "findings": "月首を含む4列と2段落の字対応、画像のp-01、書状や工事を補っていないことを最終確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "右武衛",
+      "reading": "うぶえい",
+      "source_id": 8544,
+      "canvas": 378,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/703.html",
+      "reading_basis": "既刊第703話で一条能保の官称として照合。第707話にも同人の呼称。",
+      "source_snapshot": "references/published-703.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01、notes[1]",
+      "source_sha256": "b6885708e6aff14eebc73b740596be5c4066508788657a5cdfd932836016a0fa"
+    },
+    {
+      "term": "予州",
+      "reading": "よしゅう",
+      "source_id": 8544,
+      "canvas": 378,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/491.html",
+      "reading_basis": "既刊第491話で伊予守源義経の呼び方として照合。",
+      "source_snapshot": "references/published-491.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01、notes[2]",
+      "source_sha256": "fdac726f0f38827bd217efdf31300a1d0376d16b7a06192b52bad7e5214ad15e"
+    },
+    {
+      "term": "治承",
+      "reading": "じしょう",
+      "source_id": 8546,
+      "canvas": 378,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/435.html",
+      "reading_basis": "既刊第435話で同じ年号のルビを照合。",
+      "source_snapshot": "references/published-435.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02、notes[3]",
+      "source_sha256": "60dd3eb788a9f81a37b52b2b011aecf09c2911997fb40eba51fbb34c1cf3081a"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8544,
+      "canvas": 378,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話に付く同じ年号の実装済みルビ。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      378
+    ],
+    "scan_sha256": {
+      "378": "2931a293557a43c7b27efc94511bbfc7f35e5b793c6773b5e5ec8b8cac9b2120"
+    },
+    "evidence_file": "883-facsimile-review.md",
+    "evidence_sha256": "4a400cfef01e5f232f84c9d9f43d6981202da8e6f26c580aef214b07935d904d",
+    "findings": "378コマ左3頁8〜11列。二月大、十二日甲申、右武衛の使者の到着、源豫州側への疑い。太内修造・治承註文・關東・云云まで照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3413b2a31c72312755f7295b94e4dc678fadaa69ddd787dadb0d6493bd831220",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "daf0207036f367318e878811f0922ffd742733b78487954c4ea470f4df306c64"
+  },
+  "final_manuscript_sha256": "739dd4cc060066516586bd0bb9545e2dc167d2c4a99b3ac13e21c8e21a6462a8",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

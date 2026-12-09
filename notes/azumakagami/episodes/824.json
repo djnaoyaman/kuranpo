@@ -1,0 +1,244 @@
+{
+  "number": 824,
+  "title": "御前で気を失った千手前",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）四月二十二日",
+  "summary": "文治四年四月二十二日。御台所に仕える千手前が夜に意識を失い、すぐに回復した。明け方には里の住まいへ下がった。",
+  "period": "巻8・文治四年四月二十二日",
+  "translated": "2026-12-09",
+  "source_start": 8009,
+  "source_end": 8010,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "御台所は北条政子です。女房は御台所に仕える女性を指します。「里亭」は御前を離れたところにある、里の住まいです。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352\">底本110頁5〜6列</a>",
+    "気を失った場面は、底本が「殺入」、校異が「絶入」です。底本の傍訓「セツニフ」と続く「蘓生」から、意識を失い、すぐに戻ったと訳しました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352\">底本110頁6列</a>"
+  ],
+  "image": {
+    "file": "824-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御前の夜（想像図）",
+    "alt": "薄暗い部屋に髪を垂らした人の後ろ姿が見え、低い台の上に小さな灯りがともっている。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "四月二十二日",
+      "heading": "四月二十二日",
+      "weather": "戊子",
+      "source_start": 8009,
+      "source_end": 8010,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "夜になって、<ruby>御台所<rt>みだいどころ</rt></ruby>に仕える女房の<ruby>千手前<rt>せんじゅのまえ</rt></ruby>が、御前で気を失った。すぐに意識を取り戻し、日ごろはこれといった病もなかったという。",
+          "source_ids": [
+            8009,
+            8010
+          ],
+          "source_spans": [
+            {
+              "source_id": 8009,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "source_id": 8010,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "明け方になると、仰せを受けて里の住まいへ下がったという。",
+          "source_ids": [
+            8010
+          ],
+          "source_spans": [
+            {
+              "source_id": 8010,
+              "start": 17,
+              "end": 29
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "御前で気を失った<ruby>千手前<rt>せんじゅのまえ</rt></ruby>",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）四月二十二日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "fc4c06bcb5b201cd6e402869ee12fd07cdc9a96f1a0e678a41c3a3a5ea505b23",
+      "result_sha256": "a55d84b35c7d12ef51b0a13eff7d1d4624495f224002d8eac7be75c636aece67",
+      "target_snapshot": "versions/824-01-before.json",
+      "result_snapshot": "versions/824-01-after.json",
+      "findings": "352コマ左110頁5〜6列55字を実見。夜の急変と明け方の退出を「及曉」の前で区切った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a55d84b35c7d12ef51b0a13eff7d1d4624495f224002d8eac7be75c636aece67",
+      "result_sha256": "316a390e3fe9f7434622d41ea487b740fbc2ff182aaceaa2811ca6eac5797af5",
+      "target_snapshot": "versions/824-02-before.json",
+      "result_snapshot": "versions/824-02-after.json",
+      "findings": "敬称が重なる冒頭を「御台所に仕える女房」とし、千手前が居合わせた場所を示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "316a390e3fe9f7434622d41ea487b740fbc2ff182aaceaa2811ca6eac5797af5",
+      "result_sha256": "228e28fded4a6c9e2a63151edd733b9f31c3ac8462297c35b3f2d8dd09a6727d",
+      "target_snapshot": "versions/824-03-before.json",
+      "result_snapshot": "versions/824-03-after.json",
+      "findings": "千手前の割注と傍訓を確認。次の二十三日条、さらに後の二十五日の千手前記事と混ぜない。御台所・里亭の説明を注に置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "228e28fded4a6c9e2a63151edd733b9f31c3ac8462297c35b3f2d8dd09a6727d",
+      "result_sha256": "42d9a2b7c9ab263352b46830c110fb6b4d1df54ceeb38c13d76a2f0393d15d47",
+      "target_snapshot": "versions/824-04-before.json",
+      "result_snapshot": "versions/824-04-after.json",
+      "findings": "退出の時刻と仰せを受けたことを原順で述べ、里亭を現代語にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "42d9a2b7c9ab263352b46830c110fb6b4d1df54ceeb38c13d76a2f0393d15d47",
+      "result_sha256": "ff0fba22bbf258e2cd66a1534f5cf9148fbb821b575bb7575a9a38cd15a2bcad",
+      "target_snapshot": "versions/824-05-before.json",
+      "result_snapshot": "versions/824-05-after.json",
+      "findings": "殺入／絶入の字、底本セツニフ及び蘓生の傍訓を確認。意識消失を当日亡くなったこととはせず、根拠を読者注に記録。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ff0fba22bbf258e2cd66a1534f5cf9148fbb821b575bb7575a9a38cd15a2bcad",
+      "result_sha256": "e15c1dc10d008eaf5fe4f38238b74de2ea29969fc0be145d02a5c9ed0e2a18dc",
+      "target_snapshot": "versions/824-06-before.json",
+      "result_snapshot": "versions/824-06-after.json",
+      "findings": "倒れた形や医学の診断を補わず、気を失ってすぐ意識が戻った動きだけを述べた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e15c1dc10d008eaf5fe4f38238b74de2ea29969fc0be145d02a5c9ed0e2a18dc",
+      "result_sha256": "e15c1dc10d008eaf5fe4f38238b74de2ea29969fc0be145d02a5c9ed0e2a18dc",
+      "target_snapshot": "versions/824-07-before.json",
+      "result_snapshot": "versions/824-07-after.json",
+      "findings": "夜の急変と普段の状態、明け方の退出を分けた。里亭への移動に特定の病名、治療、命令者を加えていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e15c1dc10d008eaf5fe4f38238b74de2ea29969fc0be145d02a5c9ed0e2a18dc",
+      "result_sha256": "34843e095105a6c7498e538c109d1059941dd42faf5c85f7ee47b748c020d797",
+      "target_snapshot": "versions/824-08-before.json",
+      "result_snapshot": "versions/824-08-after.json",
+      "findings": "この日の御前での急変と本人の名が分かる題にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "34843e095105a6c7498e538c109d1059941dd42faf5c85f7ee47b748c020d797",
+      "result_sha256": "badc265a1ffd4e69ce93d11fceda338840f3d2a628b384fa0d8607467601993f",
+      "target_snapshot": "versions/824-09-before.json",
+      "result_snapshot": "versions/824-09-after.json",
+      "findings": "御台所と千手前の傍訓と元号に読みを添え、読者が敬称や人物を区別できるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "badc265a1ffd4e69ce93d11fceda338840f3d2a628b384fa0d8607467601993f",
+      "result_sha256": "badc265a1ffd4e69ce93d11fceda338840f3d2a628b384fa0d8607467601993f",
+      "target_snapshot": "versions/824-10-before.json",
+      "result_snapshot": "versions/824-10-after.json",
+      "findings": "二列55字、二十二日戊子、御前、殺入・蘓生、日来無指病、曉、里亭と云云を復照合。ルビ三組。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8009,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。底本の暦日を照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 8009,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/720.html",
+      "reading_basis": "既刊第720話の同じ北条政子の呼称と底本110頁5列のミダイドコロ。",
+      "source_snapshot": "references/published-720.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "8cef225ea4373019e923c50ad356f31c74755520fac457b7d958f6bba99ec4a2"
+    },
+    {
+      "term": "千手前",
+      "reading": "せんじゅのまえ",
+      "source_id": 8014,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "同じ底本110頁10列の同人に付くセンジユ・マヘ。標準翻刻「千手ノ前」による。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      352
+    ],
+    "scan_sha256": {
+      "352": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    "evidence_file": "824-facsimile-review.md",
+    "evidence_sha256": "81a0d452838d7b9895fda385f4dd937e362f9828758c789d05fde5a7dd368c2f",
+    "findings": "352コマ左110頁5〜6列実見。二十二日戊子、千手前、殺入、蘓生、病、曉、里亭を全行照合。次の日条および二十五日の記事と分離。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2c9e0b392bf8bea67010a7fceaedf57c605d001a042f05035fa01ef6fee7e205",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "ca7058c465d88a7964eb53e60569ebebb9f95ae864c5a54d50931f25da4de332"
+  },
+  "final_manuscript_sha256": "badc265a1ffd4e69ce93d11fceda338840f3d2a628b384fa0d8607467601993f",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

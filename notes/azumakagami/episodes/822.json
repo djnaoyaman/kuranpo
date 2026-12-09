@@ -1,0 +1,287 @@
+{
+  "number": 822,
+  "title": "六条殿の火事と長講堂の本尊",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）四月二十日",
+  "summary": "文治四年四月二十日。京都から来た親能の飛脚が、六条殿の火災を伝えた。長講堂は火に遭ったが、本尊は取り出された。",
+  "period": "巻8・文治四年四月二十日",
+  "translated": "2026-12-09",
+  "source_start": 8003,
+  "source_end": 8005,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "<ruby>六条殿<rt>ろくじょうでん</rt></ruby>は後白河法皇の御所で、<ruby>長講堂<rt>ちょうこうどう</rt></ruby>はその持仏堂です。<ruby>酉の刻<rt>とりのこく</rt></ruby>は夕方を指します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352\">底本109頁11〜12列・110頁1列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma08-04.htm\">四月二十日条の比較註</a>"
+  ],
+  "image": {
+    "file": "822-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "長講堂から取り出された本尊（想像図）",
+    "alt": "奥の木造の屋根のあたりから煙が上がり、手前の広場で二人の小さな人影が白い布で覆ったものを運んでいる。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "四月二十日",
+      "heading": "四月二十日",
+      "weather": "",
+      "source_start": 8003,
+      "source_end": 8005,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "四月二十日、<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。<ruby>酉の刻<rt>とりのこく</rt></ruby>、京都から<ruby>親能<rt>ちかよし</rt></ruby>の飛脚が着いた。去る十三日に<ruby>六条殿<rt>ろくじょうでん</rt></ruby>が焼けたとの知らせだった。宝蔵と御倉は火を免れたが、<ruby>長講堂<rt>ちょうこうどう</rt></ruby>には火が及んだ。<ruby>本尊<rt>ほんぞん</rt></ruby>は取り出されたという。",
+          "source_ids": [
+            8003,
+            8004,
+            8005
+          ],
+          "source_spans": [
+            {
+              "source_id": 8003,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8004,
+              "start": 0,
+              "end": 27
+            },
+            {
+              "source_id": 8005,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>六条殿<rt>ろくじょうでん</rt></ruby>の火事と<ruby>長講堂<rt>ちょうこうどう</rt></ruby>の本尊",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）四月二十日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9d64e62f159d05cc1afab31e2c2c8f27ce80c3174064ba3cbd35717e5aa7b78e",
+      "result_sha256": "963cc42d2ad33ca28e4ad733ffb2417d75a2d14bdb288773599561d41570e217",
+      "target_snapshot": "versions/822-01-before.json",
+      "result_snapshot": "versions/822-01-after.json",
+      "findings": "352コマ109頁11〜12列から110頁1列を実見。丙戌・酉尅、親能飛脚、十三日、宝蔵と御倉、長講堂、本尊、両方の云云、日条の境界を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "963cc42d2ad33ca28e4ad733ffb2417d75a2d14bdb288773599561d41570e217",
+      "result_sha256": "1f97d4b1490b8124a2bca5d1dd0c25c9a6ec82629316f1f5b40b58e16e6fd783",
+      "target_snapshot": "versions/822-02-before.json",
+      "result_snapshot": "versions/822-02-after.json",
+      "findings": "到着時刻と飛脚の出所を一文にし、報告された火災の日を改めて示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1f97d4b1490b8124a2bca5d1dd0c25c9a6ec82629316f1f5b40b58e16e6fd783",
+      "result_sha256": "8241a047e44d46e387aeaa8a32a570316946498a8ad7fbde77a27258ddd8646e",
+      "target_snapshot": "versions/822-03-before.json",
+      "result_snapshot": "versions/822-03-after.json",
+      "findings": "宝蔵と御倉は別々に記載。本尊の名称・搬出者・手段は本文に無いことを確認し、六条殿と長講堂の関係を注記。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8241a047e44d46e387aeaa8a32a570316946498a8ad7fbde77a27258ddd8646e",
+      "result_sha256": "78031e1961a7c15932e8a5c1708e498fe45260f3b0e7faf9fce382168c5f59ab",
+      "target_snapshot": "versions/822-04-before.json",
+      "result_snapshot": "versions/822-04-after.json",
+      "findings": "火に遭った建物と免れた建物が一読で分かるように、宝蔵・御倉と長講堂を一文で並べた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "78031e1961a7c15932e8a5c1708e498fe45260f3b0e7faf9fce382168c5f59ab",
+      "result_sha256": "78031e1961a7c15932e8a5c1708e498fe45260f3b0e7faf9fce382168c5f59ab",
+      "target_snapshot": "versions/822-05-before.json",
+      "result_snapshot": "versions/822-05-after.json",
+      "findings": "災は長講堂にかかる。建物の全焼、信仰像の状態や救出者を補わない。二つの伝聞位置を残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "78031e1961a7c15932e8a5c1708e498fe45260f3b0e7faf9fce382168c5f59ab",
+      "result_sha256": "d471077a59fa32718c4dae28536aa31d19534639f294abb8a0592dfbdc7cdc59",
+      "target_snapshot": "versions/822-06-before.json",
+      "result_snapshot": "versions/822-06-after.json",
+      "findings": "報告のため京都から着いたことが文脈で伝わるよう次の文との接続を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d471077a59fa32718c4dae28536aa31d19534639f294abb8a0592dfbdc7cdc59",
+      "result_sha256": "d471077a59fa32718c4dae28536aa31d19534639f294abb8a0592dfbdc7cdc59",
+      "target_snapshot": "versions/822-07-before.json",
+      "result_snapshot": "versions/822-07-after.json",
+      "findings": "親能と時刻の傍訓、比較訓の六条殿・長講堂・本尊、干支を再確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d471077a59fa32718c4dae28536aa31d19534639f294abb8a0592dfbdc7cdc59",
+      "result_sha256": "74c4fc1a4c4ef52f47ae1f3e68f6eb6afa7b5970f58a583a313e6c9eef557bbd",
+      "target_snapshot": "versions/822-08-before.json",
+      "result_snapshot": "versions/822-08-after.json",
+      "findings": "寺名と救われた本尊が見える題にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "74c4fc1a4c4ef52f47ae1f3e68f6eb6afa7b5970f58a583a313e6c9eef557bbd",
+      "result_sha256": "d89c578b155611b3c3b2e234d981c837799049fb46128cab6786641c3d782cef",
+      "target_snapshot": "versions/822-09-before.json",
+      "result_snapshot": "versions/822-09-after.json",
+      "findings": "冒頭の短い速報と結末の情報量を均し、地名と時刻を正確な読みで補った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d89c578b155611b3c3b2e234d981c837799049fb46128cab6786641c3d782cef",
+      "result_sha256": "d89c578b155611b3c3b2e234d981c837799049fb46128cab6786641c3d782cef",
+      "target_snapshot": "versions/822-10-before.json",
+      "result_snapshot": "versions/822-10-after.json",
+      "findings": "確定稿の110頁への行送り、酉の刻、着いた日と火事の日、二種の貯蔵建物、長講堂と本尊を照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8003,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号の表記。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "babd5c80e17144b2a6490b751f86bc8b9b86a55f4ec48605071a969c21326c72"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 8003,
+      "canvas": 352,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館六十干支表、第23番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "酉の刻",
+      "reading": "とりのこく",
+      "source_id": 8003,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "底本の酉尅傍訓はトリ・コク。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01、notes[1]",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    {
+      "term": "親能",
+      "reading": "ちかよし",
+      "source_id": 8003,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "底本109頁11列傍訓チカヨシ。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    {
+      "term": "六条殿",
+      "reading": "ろくじょうでん",
+      "source_id": 8004,
+      "canvas": 352,
+      "source": "https://adumakagami.web.fc2.com/aduma08-04.htm",
+      "reading_basis": "文治四年四月二十日条の比較訓ろくじょうでん。",
+      "source_snapshot": "references/kato-118804.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01、notes[1]",
+      "source_sha256": "2920a83859bc10096a602d5628800d637444595bd4754b6958452caf9de0069d"
+    },
+    {
+      "term": "長講堂",
+      "reading": "ちょうこうどう",
+      "source_id": 8004,
+      "canvas": 352,
+      "source": "https://adumakagami.web.fc2.com/aduma08-04.htm",
+      "reading_basis": "文治四年四月二十日条の比較訓ちょうこうどう。",
+      "source_snapshot": "references/kato-118804.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01、notes[1]",
+      "source_sha256": "2920a83859bc10096a602d5628800d637444595bd4754b6958452caf9de0069d"
+    },
+    {
+      "term": "本尊",
+      "reading": "ほんぞん",
+      "source_id": 8005,
+      "canvas": 352,
+      "source": "https://adumakagami.web.fc2.com/aduma08-04.htm",
+      "reading_basis": "文治四年四月二十日条の比較訓ほんぞん。",
+      "source_snapshot": "references/kato-118804.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "2920a83859bc10096a602d5628800d637444595bd4754b6958452caf9de0069d"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      352
+    ],
+    "scan_sha256": {
+      "352": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    "evidence_file": "822-facsimile-review.md",
+    "evidence_sha256": "07a01f995ef2d8d2d57790fc9b5877a9b18c0c1047d81eaf4767ce081eb6cded",
+    "findings": "352コマ右109頁11〜12列、左110頁1列。四月廿日丙戌、酉尅、親能飛脚、京都、去十三日、六條殿焼亡、寳藏・御倉は遁災、長講堂者災、本尊取出、云云。前は三月廿八日付院宣の宛書、次は廿一日丁亥条。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4162b1860219e6c7d0daa5ed17dbf7afb406b50b7da86c8f70128b313cb0d48a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "58dfc50f1ae2db075b2782328c709d80bdf60b2ec4c37855c115c96087a52c04"
+  },
+  "final_manuscript_sha256": "d89c578b155611b3c3b2e234d981c837799049fb46128cab6786641c3d782cef",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

@@ -1,0 +1,277 @@
+{
+  "number": 1068,
+  "chapter": 3,
+  "title": "菖蒲を葺かなかった日",
+  "period": "巻10・建久元年五月五日",
+  "date_label": "建久元年（一一九〇）五月五日",
+  "summary": "建久元年五月五日。軽服の間で悲しみが深く、御所では屋根や軒に菖蒲を葺かなかったという。",
+  "translated": "2026-12-10",
+  "source_start": 10469,
+  "source_end": 10470,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "五月五日",
+      "heading": "五月五日",
+      "weather": "戊午",
+      "source_start": 10469,
+      "source_end": 10470,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "この日、御所では軒に<ruby>菖蒲<rt>しょうぶ</rt></ruby>を<ruby>葺<rt>ふ</rt></ruby>かなかった。",
+          "source_ids": [
+            10469
+          ],
+          "source_spans": [
+            {
+              "source_id": 10469,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>軽服<rt>けいふく</rt></ruby>の期間にあり、悲しみが深かったためだという。",
+          "source_ids": [
+            10469,
+            10470
+          ],
+          "source_spans": [
+            {
+              "source_id": 10469,
+              "start": 16,
+              "end": 21
+            },
+            {
+              "source_id": 10470,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。",
+    "五月五日の節句には、屋根や軒に<ruby>菖蒲<rt>しょうぶ</rt></ruby>を置く習わしがあった。",
+    "<ruby>軽服<rt>けいふく</rt></ruby>は喪に服する区分の一つ。この日条には、誰を悼んだのか書かれていない。"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "飾りのない御所の軒（想像図）",
+    "alt": "木造の御所の軒に菖蒲飾りは見えず、柱のそばに細長い草が伸びる。くらんぽ版『吾妻鏡』第1068話の創作挿絵。",
+    "focus_y": 0.55,
+    "file": "1068-episode.webp"
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）五月五日",
+  "title_html": "<ruby>菖蒲<rt>しょうぶ</rt></ruby>を<ruby>葺<rt>ふ</rt></ruby>かなかった日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fb767991b1c976ceec5c78492b40ac0e494f8f735616b7323e6ca42bdac18382",
+      "result_sha256": "fb767991b1c976ceec5c78492b40ac0e494f8f735616b7323e6ca42bdac18382",
+      "target_snapshot": "versions/1068-01-before.json",
+      "result_snapshot": "versions/1068-01-after.json",
+      "findings": "影印462左41頁2〜3列の全字を確認。日条は菖蒲を葺かないことと軽服・悲しみの理由を記す。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fb767991b1c976ceec5c78492b40ac0e494f8f735616b7323e6ca42bdac18382",
+      "result_sha256": "1d341ddafd9c56b13a14cc65caca6cc8d15c57234fbafde607c69a1bebe3f423",
+      "target_snapshot": "versions/1068-02-before.json",
+      "result_snapshot": "versions/1068-02-after.json",
+      "findings": "冒頭を御所でなかった行事に絞り、別行事を付け足さない語りにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1d341ddafd9c56b13a14cc65caca6cc8d15c57234fbafde607c69a1bebe3f423",
+      "result_sha256": "1d341ddafd9c56b13a14cc65caca6cc8d15c57234fbafde607c69a1bebe3f423",
+      "target_snapshot": "versions/1068-03-before.json",
+      "result_snapshot": "versions/1068-03-after.json",
+      "findings": "シヤウブ・フカ・ケイフクの傍訓を照合。戊午の日付と原文の字を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1d341ddafd9c56b13a14cc65caca6cc8d15c57234fbafde607c69a1bebe3f423",
+      "result_sha256": "2a59e52ee29a3bdac7cd6a36980dae48986902eb568310d36a1f62896fee635f",
+      "target_snapshot": "versions/1068-04-before.json",
+      "result_snapshot": "versions/1068-04-after.json",
+      "findings": "御所の軒を読者が思い浮かべられるようにし、原文「是」から理由に移る位置を段落境にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2a59e52ee29a3bdac7cd6a36980dae48986902eb568310d36a1f62896fee635f",
+      "result_sha256": "2a59e52ee29a3bdac7cd6a36980dae48986902eb568310d36a1f62896fee635f",
+      "target_snapshot": "versions/1068-05-before.json",
+      "result_snapshot": "versions/1068-05-after.json",
+      "findings": "「御軽服之／間」を一続きとして確認。誰を悼むか、服喪の期間を補っていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2a59e52ee29a3bdac7cd6a36980dae48986902eb568310d36a1f62896fee635f",
+      "result_sha256": "65523fe1de81d7046f27892bc4bdbeba4f98a775039fcd53f1febac2fb8d3cd6",
+      "target_snapshot": "versions/1068-06-before.json",
+      "result_snapshot": "versions/1068-06-after.json",
+      "findings": "五月五日の習わしと軽服という語を短い訳注に付し、本文を二段落に保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "65523fe1de81d7046f27892bc4bdbeba4f98a775039fcd53f1febac2fb8d3cd6",
+      "result_sha256": "65523fe1de81d7046f27892bc4bdbeba4f98a775039fcd53f1febac2fb8d3cd6",
+      "target_snapshot": "versions/1068-07-before.json",
+      "result_snapshot": "versions/1068-07-after.json",
+      "findings": "菖蒲を葺かない理由が日条に明記され、前日条の人物や次の五月十日条を根拠なく結びつけていないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "65523fe1de81d7046f27892bc4bdbeba4f98a775039fcd53f1febac2fb8d3cd6",
+      "result_sha256": "596065802b18750c0f88c5916cbc40f9d6b18efc085be327d9885fa90c4507aa",
+      "target_snapshot": "versions/1068-08-before.json",
+      "result_snapshot": "versions/1068-08-after.json",
+      "findings": "日付を重複させず、本文の一動作に絞った題にルビを添えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "596065802b18750c0f88c5916cbc40f9d6b18efc085be327d9885fa90c4507aa",
+      "result_sha256": "55d503b5a0dd35f398e915039e0a9c375fa0cc857a02700bb4715af8cd116956",
+      "target_snapshot": "versions/1068-09-before.json",
+      "result_snapshot": "versions/1068-09-after.json",
+      "findings": "「軽服」を残して期間の表現へつなぎ、「悲歎之餘」を平明にし、伝聞で結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "55d503b5a0dd35f398e915039e0a9c375fa0cc857a02700bb4715af8cd116956",
+      "result_sha256": "55d503b5a0dd35f398e915039e0a9c375fa0cc857a02700bb4715af8cd116956",
+      "target_snapshot": "versions/1068-10-before.json",
+      "result_snapshot": "versions/1068-10-after.json",
+      "findings": "原文33字を一度ずつ訳段落に収め、軒の挿絵位置、注の表記、次話10471の分離を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 10469,
+      "canvas": 462,
+      "locations": "date_label_html、1066のtitle_htmlとp-01",
+      "reading_basis": "見出しは底本の月日と元号辞典を参照。四月十一日の改元以後。",
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 10469,
+      "canvas": 462,
+      "locations": "notes[0]",
+      "reading_basis": "底本の刻字と国会図書館の六十干支表の55番。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "菖蒲",
+      "reading": "しょうぶ",
+      "source_id": 10469,
+      "canvas": 462,
+      "locations": "title_html、p-01、notes[1]",
+      "reading_basis": "影印のシヤウブを現代仮名遣いにする。この日は屋根に使う菖蒲。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/462",
+      "source_snapshot": "references/facsimile-contact-3.jpg",
+      "source_sha256": "bd63a2a3041d1ee2d77254d82e154e7c3edd85543f09aba99dc299402f37e1ea",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "葺",
+      "reading": "ふ",
+      "source_id": 10469,
+      "canvas": 462,
+      "locations": "title_html、p-01",
+      "reading_basis": "影印の傍訓フカを送り仮名の語形に合わせる。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/462",
+      "source_snapshot": "references/facsimile-contact-3.jpg",
+      "source_sha256": "bd63a2a3041d1ee2d77254d82e154e7c3edd85543f09aba99dc299402f37e1ea",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "軽服",
+      "reading": "けいふく",
+      "source_id": 10469,
+      "canvas": 462,
+      "locations": "p-02、notes[2]",
+      "reading_basis": "軽服にケイフクの傍訓。既刊第920話も同じ読み。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/462",
+      "source_snapshot": "references/facsimile-contact-3.jpg",
+      "source_sha256": "bd63a2a3041d1ee2d77254d82e154e7c3edd85543f09aba99dc299402f37e1ea",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      462
+    ],
+    "scan_sha256": {
+      "462": "59b6ea7952a1a2ef7b5f52f941bba3c9773be134dedce8032c92e4f26a0974a4"
+    },
+    "evidence_file": "1068-facsimile-review.md",
+    "evidence_sha256": "643148533980862ca44231173b103b31e585a9a8ffad99ae98053e8b96fdda1a",
+    "findings": "国書DBの影印[462]で10469〜10470の全2列33字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9cad7b4dbdeef422bd38445c7e7d53fbc9a40c58af768852942c5c7465b0ad65",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "facsimile-contact-3.jpg": "bd63a2a3041d1ee2d77254d82e154e7c3edd85543f09aba99dc299402f37e1ea",
+      "kb-菖蒲葺.html": "c23bbae3cf9555ae2dda9617b4d14ff91d909b75788e3fb59d1e429a2a6e5a8a",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "11977b8b87968e49eb2692ba7f149077b49bef227c9faf1ead711e50ce9bd2da"
+    }
+  },
+  "final_manuscript_sha256": "55d503b5a0dd35f398e915039e0a9c375fa0cc857a02700bb4715af8cd116956",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

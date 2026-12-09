@@ -1,0 +1,283 @@
+{
+  "number": 863,
+  "title": "風のない日に馬場の木が倒れる",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）十一月一日",
+  "summary": "文治四年十一月一日。鶴岡の宮の馬場で風もないのに木が倒れた。景能の報告を受けて頼朝が見に行き、神馬と幣物を奉ったという。",
+  "period": "巻8・文治四年十一月一日",
+  "translated": "2026-12-10",
+  "source_start": 8378,
+  "source_end": 8380,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "直前の十月二十六日戊子に続く一日壬辰で、公式翻刻の暦日欄と校異は十一月です。原文欄では刊本の月見出し「十月大」をそのまま掲げます。宮の名も底本の字は「鶴岳」です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/367\">底本140頁11〜12列</a> <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368\">底本141頁2〜4列</a>",
+    "二品は頼朝。「解謝」は災いを解くための祈りを指します。底本は景能が事情を伝え、頼朝が馬場を見た後で神馬と幣物を奉ったと記します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368\">底本141頁3〜4列</a>"
+  ],
+  "image": {
+    "file": "863-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "馬場に倒れた木（想像図）",
+    "alt": "木の幹が土の馬場に横たわり、後ろの並木は静かに立っている。",
+    "focus_y": 0.61
+  },
+  "sections": [
+    {
+      "date": "十一月一日",
+      "heading": "十一月一日",
+      "weather": "壬辰",
+      "source_start": 8378,
+      "source_end": 8380,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "鶴岡の宮の<ruby>馬場<rt>ばば</rt></ruby>で、風もないのに木が倒れた。<ruby>景能<rt>かげよし</rt></ruby>がその次第を申し上げた。",
+          "source_ids": [
+            8378,
+            8379
+          ],
+          "source_spans": [
+            {
+              "source_id": 8378,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 8379,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>二品<rt>にほん</rt></ruby>は宮へ出向き、倒れた木をご覧になった。それから<ruby>神馬<rt>じんめ</rt></ruby>と幣物を奉り、災いを解くための<ruby>解謝<rt>かいじゃ</rt></ruby>の祈りをなさったという。",
+          "source_ids": [
+            8380
+          ],
+          "source_spans": [
+            {
+              "source_id": 8380,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "風のない日に馬場の木が倒れる",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）十一月一日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e35cf54a7242b5cd163f58f599ecb3b42c085eba5ec06f0217141050e62b8b28",
+      "result_sha256": "ae8b06b8f2699b181ecbdc34db984343e01328afb0e0854968c18968389b2856",
+      "target_snapshot": "versions/863-01-before.json",
+      "result_snapshot": "versions/863-01-after.json",
+      "findings": "368コマ右141頁2〜4列を照合し、月見出し、風がない時の倒木、景能の報告、頼朝の拝見と奉納を分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ae8b06b8f2699b181ecbdc34db984343e01328afb0e0854968c18968389b2856",
+      "result_sha256": "41d0aca8611bbbac650f2f47ee554b6ecae76f5988bad32bac1f58bd9fcb056f",
+      "target_snapshot": "versions/863-02-before.json",
+      "result_snapshot": "versions/863-02-after.json",
+      "findings": "風もないのに木が倒れたという順で書き、風が原因だったとの読みを避けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "41d0aca8611bbbac650f2f47ee554b6ecae76f5988bad32bac1f58bd9fcb056f",
+      "result_sha256": "6ff7278adae1db255de84f889ede48bdbca7840dc170ed0cb4dcfc48261de567",
+      "target_snapshot": "versions/863-03-before.json",
+      "result_snapshot": "versions/863-03-after.json",
+      "findings": "刊本の「十月大」と暦日欄・校異の十一月を注記。鶴岳／鶴岡の差も記録した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6ff7278adae1db255de84f889ede48bdbca7840dc170ed0cb4dcfc48261de567",
+      "result_sha256": "d673f7e5351cc4c0bfefb6d5412c5c4b2cbabf252c1dfc344443d752a3889641",
+      "target_snapshot": "versions/863-04-before.json",
+      "result_snapshot": "versions/863-04-after.json",
+      "findings": "出向いて見た動きと、見た後の奉納・解謝を原文順に分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d673f7e5351cc4c0bfefb6d5412c5c4b2cbabf252c1dfc344443d752a3889641",
+      "result_sha256": "a318226bba16a08be094d336a946050838a1d99dbd1c66c2d38418b44b58a91d",
+      "target_snapshot": "versions/863-05-before.json",
+      "result_snapshot": "versions/863-05-after.json",
+      "findings": "底本の依存関係「仍」を確認。倒木の原因や祭礼の形式を追加せず、解謝の意味を注記した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a318226bba16a08be094d336a946050838a1d99dbd1c66c2d38418b44b58a91d",
+      "result_sha256": "6f7cc8afa40beb901a06e901f70ea9c1ceef92a54d2f75fbc70bf18eabeb06f3",
+      "target_snapshot": "versions/863-06-before.json",
+      "result_snapshot": "versions/863-06-after.json",
+      "findings": "木そのものを見たという順を読めるようにし、解謝の意味を本文の自然な流れに置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6f7cc8afa40beb901a06e901f70ea9c1ceef92a54d2f75fbc70bf18eabeb06f3",
+      "result_sha256": "6f7cc8afa40beb901a06e901f70ea9c1ceef92a54d2f75fbc70bf18eabeb06f3",
+      "target_snapshot": "versions/863-07-before.json",
+      "result_snapshot": "versions/863-07-after.json",
+      "findings": "大を十一月の長さと断定せず、刊本の月見出しは原文欄を保持。神馬と幣物の二件を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6f7cc8afa40beb901a06e901f70ea9c1ceef92a54d2f75fbc70bf18eabeb06f3",
+      "result_sha256": "2c14fd5324e4429115b6bbd8616be8aa97f23262e78d641bb9aa90d3fd7585c8",
+      "target_snapshot": "versions/863-08-before.json",
+      "result_snapshot": "versions/863-08-after.json",
+      "findings": "題に風のないことと馬場の木の両方を置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2c14fd5324e4429115b6bbd8616be8aa97f23262e78d641bb9aa90d3fd7585c8",
+      "result_sha256": "ac9dfcad0b1324a8ac4e03abc2f117f1f18c34d0cb54b9ec64fbe106ef3ef4a0",
+      "target_snapshot": "versions/863-09-before.json",
+      "result_snapshot": "versions/863-09-after.json",
+      "findings": "元号、馬場、景能、神馬、解謝の傍訓を添え、二品に既刊の読みを用いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ac9dfcad0b1324a8ac4e03abc2f117f1f18c34d0cb54b9ec64fbe106ef3ef4a0",
+      "result_sha256": "ac9dfcad0b1324a8ac4e03abc2f117f1f18c34d0cb54b9ec64fbe106ef3ef4a0",
+      "target_snapshot": "versions/863-10-before.json",
+      "result_snapshot": "versions/863-10-after.json",
+      "findings": "全三列、十月大の字と十一月一日壬辰の暦日、鶴岳、馬場木、景能、二品、奉納と解謝を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8379,
+      "canvas": 368,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。本記事暦日欄。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "馬場",
+      "reading": "ばば",
+      "source_id": 8379,
+      "canvas": 368,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "reading_basis": "底本141頁3列のババ。",
+      "source_snapshot": "references/canvas-368.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    },
+    {
+      "term": "景能",
+      "reading": "かげよし",
+      "source_id": 8379,
+      "canvas": 368,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "reading_basis": "底本141頁3列のカゲヨシ。",
+      "source_snapshot": "references/canvas-368.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 8380,
+      "canvas": 368,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/707.html",
+      "reading_basis": "既刊第707話の頼朝の称呼。",
+      "source_snapshot": "references/published-707.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "f2d21b16dc0fae490d1ee92d5505e5f9a458605e3677ce59362638c64d5c4aba"
+    },
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "source_id": 8380,
+      "canvas": 368,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "reading_basis": "底本141頁4列のジンメ。",
+      "source_snapshot": "references/canvas-368.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    },
+    {
+      "term": "解謝",
+      "reading": "かいじゃ",
+      "source_id": 8380,
+      "canvas": 368,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "reading_basis": "底本141頁4列のカイジヤ。",
+      "source_snapshot": "references/canvas-368.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      368
+    ],
+    "scan_sha256": {
+      "368": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    },
+    "evidence_file": "863-facsimile-review.md",
+    "evidence_sha256": "670f8b5c395ba6616ed34cf548b4b23823c36b43fc441be318dc27c64ff34198",
+    "findings": "368コマ右141頁2〜4列。刊本月見出し十月大、次列一日壬辰、暦日欄・異本十一月。鶴岳、無風の木の顛倒、奉納、解謝を原順に対応。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1572551f63f10ae427d91da074d8a0476def740e68c5ed72dc8e678eebaae0eb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "bce505d9508019ccc0742a1c7f3a91807462c29a4a6f8c4ad76354b682cef6ec"
+  },
+  "final_manuscript_sha256": "ac9dfcad0b1324a8ac4e03abc2f117f1f18c34d0cb54b9ec64fbe106ef3ef4a0",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

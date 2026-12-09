@@ -1,0 +1,248 @@
+{
+  "number": 852,
+  "title": "大弐局と呼ばれた遠元の娘",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）九月一日",
+  "summary": "文治四年九月一日。信濃守遠元の娘が、仕えるために初めて頼朝にまみえた。呼び名は大弐局と仰せがあり、遠元は酒を献じた。",
+  "period": "巻8・文治四年九月一日",
+  "translated": "2026-12-10",
+  "source_start": 8264,
+  "source_end": 8266,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "「九月小」は旧暦九月が二十九日までの月という見出しです。「信州」は信濃守遠元を指す呼び方。底本は「遠元」、異本には「遠光」とあります。二品は頼朝です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/363\">底本131頁8〜10列</a>"
+  ],
+  "image": {
+    "file": "852-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "遠元が献じた杯（想像図）",
+    "alt": "板の上に浅い赤茶色の土器の杯があり、酒の表面に光が映っている。",
+    "focus_y": 0.6
+  },
+  "sections": [
+    {
+      "date": "九月一日",
+      "heading": "九月一日",
+      "weather": "甲午",
+      "source_start": 8264,
+      "source_end": 8266,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "九月は小の月である。信濃守<ruby>遠元<rt>とおもと</rt></ruby>の娘が仕えることになり、初めて<ruby>二品<rt>にほん</rt></ruby>にお目にかかった。これからは<ruby>大弐局<rt>だいにのつぼね</rt></ruby>と呼ぶように、との仰せだったという。父の遠元は、杯に注いだ酒を献じた。",
+          "source_ids": [
+            8264,
+            8265,
+            8266
+          ],
+          "source_spans": [
+            {
+              "source_id": 8264,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 8265,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8266,
+              "start": 0,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>大弐局<rt>だいにのつぼね</rt></ruby>と呼ばれた<ruby>遠元<rt>とおもと</rt></ruby>の娘",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）九月一日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9bb91c11068dd240ca5c7414fb6b380a4b10f8058bc44c276430e4bcda85ca49",
+      "result_sha256": "d0c6f4e9adc08f3fa060abe35240fb033a332de37381e562c3682d49c8cee9df",
+      "target_snapshot": "versions/852-01-before.json",
+      "result_snapshot": "versions/852-01-after.json",
+      "findings": "363コマ右131頁8〜10列。小の月、甲午、拝謁、局名、杯酒を一段落で対応づけた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d0c6f4e9adc08f3fa060abe35240fb033a332de37381e562c3682d49c8cee9df",
+      "result_sha256": "4ca286f3f3c37b101173e926bbc32e36b15cb90b0c390e9c909d26c79c13f6c2",
+      "target_snapshot": "versions/852-02-before.json",
+      "result_snapshot": "versions/852-02-after.json",
+      "findings": "月の大小を先に示し、娘が仕えるために初めて会ったという順に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4ca286f3f3c37b101173e926bbc32e36b15cb90b0c390e9c909d26c79c13f6c2",
+      "result_sha256": "69ca73e0e4edf6ffad32557158e1be4b0eb0f7ffac8514e9cb61ea576ec7b53d",
+      "target_snapshot": "versions/852-03-before.json",
+      "result_snapshot": "versions/852-03-after.json",
+      "findings": "刊本の遠元と異本遠光、信州と信濃守、月の二十九日を訳注に明記。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "69ca73e0e4edf6ffad32557158e1be4b0eb0f7ffac8514e9cb61ea576ec7b53d",
+      "result_sha256": "67a912db12a69b429b9ae99aab2830c63becd54beb49898a3ba5442d8159493d",
+      "target_snapshot": "versions/852-04-before.json",
+      "result_snapshot": "versions/852-04-after.json",
+      "findings": "局としての呼び名が仰せられたと書き、献じた側を本文では父の遠元とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "67a912db12a69b429b9ae99aab2830c63becd54beb49898a3ba5442d8159493d",
+      "result_sha256": "67a912db12a69b429b9ae99aab2830c63becd54beb49898a3ba5442d8159493d",
+      "target_snapshot": "versions/852-05-before.json",
+      "result_snapshot": "versions/852-05-after.json",
+      "findings": "官仕、始謁申、可為、信州所献盃酒を再照合。誰のために仕えるかを記事以上に補わなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "67a912db12a69b429b9ae99aab2830c63becd54beb49898a3ba5442d8159493d",
+      "result_sha256": "e4f4f8ec3b930f364d59f8cb9e41ea3a55a982f3caed2954b3517de70eb6ca8d",
+      "target_snapshot": "versions/852-06-before.json",
+      "result_snapshot": "versions/852-06-after.json",
+      "findings": "杯を取る所作を特定せず、酒を献じたという記述を短く残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e4f4f8ec3b930f364d59f8cb9e41ea3a55a982f3caed2954b3517de70eb6ca8d",
+      "result_sha256": "e4f4f8ec3b930f364d59f8cb9e41ea3a55a982f3caed2954b3517de70eb6ca8d",
+      "target_snapshot": "versions/852-07-before.json",
+      "result_snapshot": "versions/852-07-after.json",
+      "findings": "娘の個人名を補わず、当日の仰せによる呼び名を保持。次の九月三日条を含めず。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e4f4f8ec3b930f364d59f8cb9e41ea3a55a982f3caed2954b3517de70eb6ca8d",
+      "result_sha256": "61b15fbadb0ac941cc6ff3f119e04caccf3ad11e5bfa106a5cd0201c83247e96",
+      "target_snapshot": "versions/852-08-before.json",
+      "result_snapshot": "versions/852-08-after.json",
+      "findings": "題に大弐局という呼び名と父を置き、読後に記事を探しやすくした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "61b15fbadb0ac941cc6ff3f119e04caccf3ad11e5bfa106a5cd0201c83247e96",
+      "result_sha256": "dee2ec83be6b8bbaed13cc8104fa49886877993e7053f21b3200e8733d8e828d",
+      "target_snapshot": "versions/852-09-before.json",
+      "result_snapshot": "versions/852-09-after.json",
+      "findings": "遠元・二品・大弐局に底本傍訓と既刊の読みを用いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "dee2ec83be6b8bbaed13cc8104fa49886877993e7053f21b3200e8733d8e828d",
+      "result_sha256": "dee2ec83be6b8bbaed13cc8104fa49886877993e7053f21b3200e8733d8e828d",
+      "target_snapshot": "versions/852-10-before.json",
+      "result_snapshot": "versions/852-10-after.json",
+      "findings": "三列の原文、九月小、甲午、始めて謁したこと、呼称、酒、刊本と異本を通読確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8265,
+      "canvas": 363,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。九月一日の巻八の暦日。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "遠元",
+      "reading": "とおもと",
+      "source_id": 8265,
+      "canvas": 363,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/363",
+      "reading_basis": "131頁9列のトホモト。底本遠元、異本遠光。",
+      "source_snapshot": "references/canvas-363.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "346f3dae9306c8884b731708df8aeb185f63a302d68b898f626876586c77f2ae"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 8266,
+      "canvas": 363,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/707.html",
+      "reading_basis": "既刊第707話で頼朝の称呼。二品が131頁9・10列をまたぐ。",
+      "source_snapshot": "references/published-707.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "f2d21b16dc0fae490d1ee92d5505e5f9a458605e3677ce59362638c64d5c4aba"
+    },
+    {
+      "term": "大弐局",
+      "reading": "だいにのつぼね",
+      "source_id": 8266,
+      "canvas": 363,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/363",
+      "reading_basis": "131頁10列の二と局の傍訓ニ、ツボネ。「大弐ノ局」として読む。",
+      "source_snapshot": "references/canvas-363.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "346f3dae9306c8884b731708df8aeb185f63a302d68b898f626876586c77f2ae"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      363
+    ],
+    "scan_sha256": {
+      "363": "346f3dae9306c8884b731708df8aeb185f63a302d68b898f626876586c77f2ae"
+    },
+    "evidence_file": "852-facsimile-review.md",
+    "evidence_sha256": "16d63f0977caf0f677254e8e0b188a971efb57ef103752d10d5d4cab3ac79c5b",
+    "findings": "363コマ右131頁8〜10列実見記録と照合。九月小、甲午、信濃守遠元の娘の出仕と拝謁、局名、信州の杯酒を順に保持。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4c68914211472c02cee33d629b17b8c9e28a95ffc1eeeb5f188b38ad99cf4201",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "ac02b84e23c5f77f7679273974d80ea20e2afbfebeb7f735d87aeedfb6a9e556"
+  },
+  "final_manuscript_sha256": "dee2ec83be6b8bbaed13cc8104fa49886877993e7053f21b3200e8733d8e828d",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

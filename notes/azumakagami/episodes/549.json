@@ -1,0 +1,283 @@
+{
+  "number": 549,
+  "chapter": 3,
+  "title": "伊豆から届いた甘海苔",
+  "date_label": "文治二年（一一八六）二月十九日",
+  "period": "巻6・文治二年二月十九日",
+  "translated": "2026-12-09",
+  "source_start": 5363,
+  "source_end": 5364,
+  "sections": [
+    {
+      "date": "二月十九日",
+      "heading": "二月十九日",
+      "weather": "丁卯",
+      "source_start": 5363,
+      "source_end": 5364,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            5363,
+            5364
+          ],
+          "source_spans": [
+            {
+              "source_id": 5363,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 5364,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "html": "<ruby>供御<rt>ぐご</rt></ruby>の<ruby>甘海苔<rt>あまのり</rt></ruby>が、<ruby>伊豆国<rt>いずのくに</rt></ruby>から<ruby>鎌倉<rt>かまくら</rt></ruby>に届いた。伊豆の産物だ。"
+        },
+        {
+          "id": "p-02",
+          "source_ids": [
+            5364
+          ],
+          "source_spans": [
+            {
+              "source_id": 5364,
+              "start": 6,
+              "end": 22
+            }
+          ],
+          "html": "そこで先例にならい、<ruby>専使<rt>せんし</rt></ruby>を立てて京へ献上したという。"
+        }
+      ]
+    }
+  ],
+  "summary": "伊豆から甘海苔が鎌倉に届いた。先例にならい、専使を立てて京へ献上したという。",
+  "notes": [
+    "<ruby>丁卯<rt>ひのとう</rt></ruby>は二月十九日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "<ruby>供御<rt>ぐご</rt></ruby>は、天皇など身分の高い人に供する飲食物です。 <a href=\"https://kotobank.jp/word/%E4%BE%9B%E5%BE%A1\">供御</a>",
+    "底本は<ruby>甘海苔<rt>あまのり</rt></ruby>と記します。翻刻の校異には「甘苔」があります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/238\">底本の第5列</a>"
+  ],
+  "image": {
+    "file": "549-episode.webp",
+    "caption": "伊豆の岩礁（想像図）",
+    "alt": "潮だまりのある黒っぽい岩が海へ続き、小さな波が岩の端に寄せている。",
+    "focus_y": 0.55,
+    "after_paragraph": "p-01"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）二月十九日",
+  "title_html": "伊豆から届いた<ruby>甘海苔<rt>あまのり</rt></ruby>",
+  "development_status": "editorial_complete_art_candidate",
+  "final_manuscript_sha256": "b84194aceb85432d40bcf7644cdcd449036d834cc823da8776d5f4d023af285b",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "5eb195b24e6153306d89e4d32b5665484336ae3fad4211e8f9ba5f0887892ad6",
+      "result_sha256": "85dd89960b00cf44a5898641a93aaee986fecb07c0d1370a5c5920541c3e83d5",
+      "target_snapshot": "versions/549-01-before.json",
+      "result_snapshot": "versions/549-01-after.json",
+      "findings": "十九日・丁卯、供御の甘海苔、伊豆国と改行をまたぐ鎌倉、彼国の土産を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "85dd89960b00cf44a5898641a93aaee986fecb07c0d1370a5c5920541c3e83d5",
+      "result_sha256": "47644b31696b51058846c43b323c33f6e4823b6fd03a2700e187493970a081f6",
+      "target_snapshot": "versions/549-02-before.json",
+      "result_snapshot": "versions/549-02-after.json",
+      "findings": "二つの土地の移動が一読でわかる語順にし、土産には土地の産物という意味を採った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "47644b31696b51058846c43b323c33f6e4823b6fd03a2700e187493970a081f6",
+      "result_sha256": "936e6dab6b4d7ee35e8e295b922195211a08392e35a69a86cae5c65ac4e67360",
+      "target_snapshot": "versions/549-03-before.json",
+      "result_snapshot": "versions/549-03-after.json",
+      "findings": "仍任例、専使を差すこと、京進、末尾の云云を復元した。送り手や使者の名は補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "936e6dab6b4d7ee35e8e295b922195211a08392e35a69a86cae5c65ac4e67360",
+      "result_sha256": "03bf3f289125b88179cfa54fd1736018a9bdc2e386989ff2ea266861c4529386",
+      "target_snapshot": "versions/549-04-before.json",
+      "result_snapshot": "versions/549-04-after.json",
+      "findings": "既に行われた例にならう意味を平明にし、使いを立てることと献上を一文で続けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "03bf3f289125b88179cfa54fd1736018a9bdc2e386989ff2ea266861c4529386",
+      "result_sha256": "42cd5a5ebcec63d46f96a4f2c98597319de50e76878192626628497c370d55e5",
+      "target_snapshot": "versions/549-05-before.json",
+      "result_snapshot": "versions/549-05-after.json",
+      "findings": "供御のグゴ、甘海苔のアマノリ、国名、到着地、専使の読みを影印や辞典に照合し、日干支は暦表で確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "42cd5a5ebcec63d46f96a4f2c98597319de50e76878192626628497c370d55e5",
+      "result_sha256": "946d7908af128041fe308cb936ba43d4600e1f1591cab1f3759e5f815ca4ee47",
+      "target_snapshot": "versions/549-06-before.json",
+      "result_snapshot": "versions/549-06-after.json",
+      "findings": "到着したものに題を合わせ、その後の京への献上は後段で読める順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "946d7908af128041fe308cb936ba43d4600e1f1591cab1f3759e5f815ca4ee47",
+      "result_sha256": "ee9dbc7b3b6c409a31d360796d6d42acd9f489579a357b293f5f485f68f417f1",
+      "target_snapshot": "versions/549-07-before.json",
+      "result_snapshot": "versions/549-07-after.json",
+      "findings": "供御の語義を確認し、「甘海苔」と校異「甘苔」を分けて訳注に記した。第6列の「京」も底本どおりとした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ee9dbc7b3b6c409a31d360796d6d42acd9f489579a357b293f5f485f68f417f1",
+      "result_sha256": "50d9dc8e34b7b0d84d0657061fdf7ff187a2a5d6828c68b65b0f6a3c154a4ec6",
+      "target_snapshot": "versions/549-08-before.json",
+      "result_snapshot": "versions/549-08-after.json",
+      "findings": "短い記事の二段落を音読し、土地に続く一文の語尾を平明にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "50d9dc8e34b7b0d84d0657061fdf7ff187a2a5d6828c68b65b0f6a3c154a4ec6",
+      "result_sha256": "4013ab4a996c9f82e359df124af04e4e1ae04ffb34361d860fd8dc90b1630084",
+      "target_snapshot": "versions/549-09-before.json",
+      "result_snapshot": "versions/549-09-after.json",
+      "findings": "紹介文で伊豆から鎌倉、さらに京の順を保ち、語注の語順を口に出して読める形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4013ab4a996c9f82e359df124af04e4e1ae04ffb34361d860fd8dc90b1630084",
+      "result_sha256": "b84194aceb85432d40bcf7644cdcd449036d834cc823da8776d5f4d023af285b",
+      "target_snapshot": "versions/549-10-before.json",
+      "result_snapshot": "versions/549-10-after.json",
+      "findings": "二行の全文字、前後の境界、鎌倉と京の順序、供御、専使と伝聞の語尾を再照合した。干支の注の重語を整えた。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 5363,
+      "canvas": 238,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "reading_basis": "小学館デジタル大辞泉の元号の見出し。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁卯",
+      "reading": "ひのとう",
+      "source_id": 5363,
+      "canvas": 238,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "国立国会図書館の六十干支表4番。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "供御",
+      "reading": "ぐご",
+      "source_id": 5363,
+      "canvas": 238,
+      "source": "https://kotobank.jp/word/%E4%BE%9B%E5%BE%A1",
+      "source_snapshot": "references/kugo.html",
+      "source_sha256": "29d9b2638ef068a0595eda3930285225f72f7d3c0e25724c54bb3f0dc19712f1",
+      "reading_basis": "底本のグゴと精選版日本国語大辞典の古い読み。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "甘海苔",
+      "reading": "あまのり",
+      "source_id": 5363,
+      "canvas": 238,
+      "source": "https://kotobank.jp/word/%E7%94%98%E6%B5%B7%E8%8B%94",
+      "source_snapshot": "references/amanori.html",
+      "source_sha256": "01fa9250f45510446fc08cc968f6905195b6f09c5251308d851f48da604eed77",
+      "reading_basis": "傍訓アマノリと辞典の海藻名。底本の海を保持。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "伊豆国",
+      "reading": "いずのくに",
+      "source_id": 5363,
+      "canvas": 238,
+      "source": "https://kotobank.jp/word/%E4%BC%8A%E8%B1%86%E5%9B%BD",
+      "source_snapshot": "references/izu.html",
+      "source_sha256": "940d13d59c02688d04c2670d812dfa51a740c09992d61c3be7242cd8af152963",
+      "reading_basis": "日本歴史地名大系の旧国名の読み。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "鎌倉",
+      "reading": "かまくら",
+      "source_id": 5363,
+      "canvas": 238,
+      "source": "https://kotobank.jp/word/%E9%8E%8C%E5%80%89",
+      "source_snapshot": "references/kamakura.html",
+      "source_sha256": "111c9f211e0128fe1c3016e2028af4a66679924b66a04c9cfabf87da55bdc60b",
+      "reading_basis": "底本のカマクラと辞典の地名。二つの列にまたがる。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "専使",
+      "reading": "せんし",
+      "source_id": 5364,
+      "canvas": 238,
+      "source": "https://kotobank.jp/word/%E5%B0%82%E4%BD%BF",
+      "source_snapshot": "references/sensi.html",
+      "source_sha256": "9184c79992837913c0044c2e0eb68fcb09415f181d8d097e754fab8cd000fd79",
+      "reading_basis": "底本のセンシと精選版日本国語大辞典の臨時の使者の項目。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      238
+    ],
+    "scan_sha256": {
+      "238": "cba6ae24df0bfd312f7c8158d757a206264fe0001cc48eee2524492883b2bf07"
+    },
+    "evidence_file": "549-facsimile-review.md",
+    "evidence_sha256": "17e0214543f26ce120ed3ae412dd38d83e281b5ed9601373f3bc66abd7ea51e9",
+    "findings": "第238コマ右十八頁第5〜6列で二月十九日条を実見し、前後日条と甘海苔・京の校異を照合した。"
+  }
+}

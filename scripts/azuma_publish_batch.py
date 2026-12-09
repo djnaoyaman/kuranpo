@@ -102,13 +102,26 @@ VOLUME_FIVE_START = 4487
 VOLUME_SIX_TRANSITION_SCANS = (226, 229, 229, 229)
 VOLUME_FIVE_END = 5154
 VOLUME_SIX_START = 5157
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END}
-VOLUME_STARTS = {5: (VOLUME_FIVE_START, "文治元年"), 6: (VOLUME_SIX_START, "文治二年")}
+# 書誌200005040。巻六末題6699は293コマ左、巻七扉6700–6701と
+# 巻七の日条先頭6702は297コマ左。巻境の間の葉は日条に数えない。
+VOLUME_SEVEN_TRANSITION_SCANS = (293, 297, 297, 297)
+VOLUME_SIX_END = 6699
+VOLUME_SEVEN_START = 6702
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END}
+VOLUME_STARTS = {
+    5: (VOLUME_FIVE_START, "文治元年"),
+    6: (VOLUME_SIX_START, "文治二年"),
+    7: (VOLUME_SEVEN_START, "文治三年"),
+}
 
 
 def transition_scans(volume):
     label = f"巻{japanese_number(volume)}"
-    scans = {5: VOLUME_TRANSITION_SCANS, 6: VOLUME_SIX_TRANSITION_SCANS}[volume]
+    scans = {
+        5: VOLUME_TRANSITION_SCANS,
+        6: VOLUME_SIX_TRANSITION_SCANS,
+        7: VOLUME_SEVEN_TRANSITION_SCANS,
+    }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
 

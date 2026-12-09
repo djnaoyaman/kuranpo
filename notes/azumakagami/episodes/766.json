@@ -1,0 +1,361 @@
+{
+  "number": 766,
+  "title": "熊野参詣の米と布",
+  "chapter": 3,
+  "date_label": "文治三年（一一八七）十月六日",
+  "summary": "文治三年十月六日。法皇の熊野参詣に向け、国絹や白布を御家人に、供える米千石を武蔵と上総に割り当てたという。",
+  "period": "巻7・文治三年十月六日",
+  "translated": "2026-12-09",
+  "source_start": 7458,
+  "source_end": 7461,
+  "source_volume": 7,
+  "physical_book": 5,
+  "notes": [
+    "<ruby>国絹<rt>くにぎぬ</rt></ruby>は地方で織られた絹の布です。この日条は、<ruby>白布<rt>はくふ</rt></ruby>などとともに御家人に負担を割り当てたと記します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/329\">底本64頁5〜6列</a>",
+    "底本の「八木」はここでは米を指します。冒頭の供米と同じ千石について、武蔵と上総が負担すると記しています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/329\">底本64頁4〜7列</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "御家人に割り当てた白布（想像図）",
+    "alt": "淡い光が当たる木の台の上に、端を巻いた長い白布が広がっている。",
+    "focus_y": 0.54,
+    "file": "766-episode.webp"
+  },
+  "sections": [
+    {
+      "date": "十月六日",
+      "heading": "十月六日",
+      "weather": "癸酉",
+      "source_start": 7458,
+      "source_end": 7461,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>法皇<rt>ほうおう</rt></ruby>が<ruby>年籠もり<rt>としごもり</rt></ruby>に<ruby>熊野<rt>くまの</rt></ruby>山に参ることになり、供えの米千石と、<ruby>軽物<rt>けいぶつ</rt></ruby>を少し手配するようにとの仰せがあった。",
+          "source_ids": [
+            7458,
+            7459
+          ],
+          "source_spans": [
+            {
+              "source_id": 7458,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 7459,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そこで、<ruby>国絹<rt>くにぎぬ</rt></ruby>や<ruby>白布<rt>はくふ</rt></ruby>などは<ruby>御家人<rt>ごけにん</rt></ruby>たちに割り当て、用意するように求めた。",
+          "source_ids": [
+            7459,
+            7460
+          ],
+          "source_spans": [
+            {
+              "source_id": 7459,
+              "start": 20,
+              "end": 23
+            },
+            {
+              "source_id": 7460,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "米千石は<ruby>武蔵<rt>むさし</rt></ruby>と<ruby>上総<rt>かずさ</rt></ruby>の二国に負担させることになったという。",
+          "source_ids": [
+            7460,
+            7461
+          ],
+          "source_spans": [
+            {
+              "source_id": 7460,
+              "start": 15,
+              "end": 23
+            },
+            {
+              "source_id": 7461,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>熊野<rt>くまの</rt></ruby>参詣の米と布",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年（一一八七）十月六日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2e9255611785a2446cfe61689e356e3728c8d1ffdea41eed944018f5225cde97",
+      "result_sha256": "961a0d653cf316a2d259ef07a3e9f1d0483f311636dfeefba43ff5f39b846615",
+      "target_snapshot": "versions/766-01-before.json",
+      "result_snapshot": "versions/766-01-after.json",
+      "findings": "329コマ右64頁4〜7列を実見。参詣、布の負担、米の二国への負担の三段落に四列79字を割り付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "961a0d653cf316a2d259ef07a3e9f1d0483f311636dfeefba43ff5f39b846615",
+      "result_sha256": "4eed90dcb238d1adec4fd75de8857bbb0df5731812b6cde34663a84d7c1a7da0",
+      "target_snapshot": "versions/766-02-before.json",
+      "result_snapshot": "versions/766-02-after.json",
+      "findings": "参詣の話から供米と軽物の指示への順にし、軽物だけが少々であることを明確にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4eed90dcb238d1adec4fd75de8857bbb0df5731812b6cde34663a84d7c1a7da0",
+      "result_sha256": "a9bf9740d4bd69969a5c39102b1d08ce23e93842ddd4c5e2b467eeacff73859d",
+      "target_snapshot": "versions/766-03-before.json",
+      "result_snapshot": "versions/766-03-after.json",
+      "findings": "国絹の傍訓クニギヌと白布の表記を実見し、意訳で物を一括せずそれぞれの名を残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a9bf9740d4bd69969a5c39102b1d08ce23e93842ddd4c5e2b467eeacff73859d",
+      "result_sha256": "6f9223bea3d2c342b8f27f8c9974936131d7a11fde9778c50ce3b3bf1a0773e5",
+      "target_snapshot": "versions/766-04-before.json",
+      "result_snapshot": "versions/766-04-after.json",
+      "findings": "「被充催」を負担の割り当てと用意の催促に分けて、既に納入されたかのように書かない形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6f9223bea3d2c342b8f27f8c9974936131d7a11fde9778c50ce3b3bf1a0773e5",
+      "result_sha256": "6d2e975e612006f57f041f026fdd3a79b89710c9e8a5df9a0551f4ae19b92e77",
+      "target_snapshot": "versions/766-05-before.json",
+      "result_snapshot": "versions/766-05-after.json",
+      "findings": "国名の武／藏の改列と八木千石を確認。冒頭と末尾に出る千石の関係を注に記した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6d2e975e612006f57f041f026fdd3a79b89710c9e8a5df9a0551f4ae19b92e77",
+      "result_sha256": "c20767067a5554f276eb3a79f5452e223f46745019092a7bf13f806e671f779a",
+      "target_snapshot": "versions/766-06-before.json",
+      "result_snapshot": "versions/766-06-after.json",
+      "findings": "後段の米の負担を武蔵と上総の二国に結び、本文にない各国の負担量を足さず、伝聞で閉じた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c20767067a5554f276eb3a79f5452e223f46745019092a7bf13f806e671f779a",
+      "result_sha256": "c20767067a5554f276eb3a79f5452e223f46745019092a7bf13f806e671f779a",
+      "target_snapshot": "versions/766-07-before.json",
+      "result_snapshot": "versions/766-07-after.json",
+      "findings": "十月六日癸酉、供米、布、御家人、武蔵と上総、云云、次の七日条を確認。参詣当日の実施と混同しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c20767067a5554f276eb3a79f5452e223f46745019092a7bf13f806e671f779a",
+      "result_sha256": "0cd2e69ba03a48bf986826fe42442d2feef99a802cdead0011fb8c925e3c6ecc",
+      "target_snapshot": "versions/766-08-before.json",
+      "result_snapshot": "versions/766-08-after.json",
+      "findings": "題を参詣と負担の内訳に近づけ、米と布の双方を示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0cd2e69ba03a48bf986826fe42442d2feef99a802cdead0011fb8c925e3c6ecc",
+      "result_sha256": "ed257f35361d38353f2e26075db9af71635d03d5d0fb576398a490cb6465a15f",
+      "target_snapshot": "versions/766-09-before.json",
+      "result_snapshot": "versions/766-09-after.json",
+      "findings": "法皇、参詣先、織物、二国の名など、底本と既刊で支えられる読みを添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ed257f35361d38353f2e26075db9af71635d03d5d0fb576398a490cb6465a15f",
+      "result_sha256": "ed257f35361d38353f2e26075db9af71635d03d5d0fb576398a490cb6465a15f",
+      "target_snapshot": "versions/766-10-before.json",
+      "result_snapshot": "versions/766-10-after.json",
+      "findings": "最終稿を四列79字と再照合。計画の指示、布の割当、米千石の負担、十組のルビを確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7458,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "法皇",
+      "reading": "ほうおう",
+      "source_id": 7458,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/344.html",
+      "reading_basis": "既刊第344話の同じ呼び名。",
+      "source_snapshot": "references/published-344.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0fcdd265b70666d8e0dc8f56ea91814b1bf9b3ab85051d66e8567a83a284ade8"
+    },
+    {
+      "term": "年籠もり",
+      "reading": "としごもり",
+      "source_id": 7458,
+      "canvas": 329,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/329",
+      "reading_basis": "底本64頁4列の年籠にゴモの傍訓を確認。",
+      "source_snapshot": "references/canvas-329.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "a4fcdfe35526216a8cf54f3904969250d769544309bc73a2615fdcb94bdf6a46"
+    },
+    {
+      "term": "熊野",
+      "reading": "くまの",
+      "source_id": 7458,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/566.html",
+      "reading_basis": "既刊第566話と底本64頁4列のクマノ。",
+      "source_snapshot": "references/published-566.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "1ebff121531d8f605681519ec74077186d24fa76db4e97d5e4bf50fed3fddd1d"
+    },
+    {
+      "term": "軽物",
+      "reading": "けいぶつ",
+      "source_id": 7459,
+      "canvas": 329,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/329",
+      "reading_basis": "底本64頁5列の傍訓ケイブツ。",
+      "source_snapshot": "references/canvas-329.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "a4fcdfe35526216a8cf54f3904969250d769544309bc73a2615fdcb94bdf6a46"
+    },
+    {
+      "term": "国絹",
+      "reading": "くにぎぬ",
+      "source_id": 7460,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/572.html",
+      "reading_basis": "既刊第572話と底本64頁6列のクニギヌ。",
+      "source_snapshot": "references/published-572.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02、notes[1]",
+      "source_sha256": "1fa69592c0d49eaec2b53aa25182ee6333e88d6491426d1c68c66e199f5129fa"
+    },
+    {
+      "term": "白布",
+      "reading": "はくふ",
+      "source_id": 7460,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/572.html",
+      "reading_basis": "既刊第572話の同語。",
+      "source_snapshot": "references/published-572.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02、notes[1]",
+      "source_sha256": "1fa69592c0d49eaec2b53aa25182ee6333e88d6491426d1c68c66e199f5129fa"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 7460,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/315.html",
+      "reading_basis": "既刊第315話の同語。",
+      "source_snapshot": "references/published-315.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "8328892abf71ddf8091daf1c2f7e34b3807bd1ef4a9292b6af122cb31e010b0b"
+    },
+    {
+      "term": "武蔵",
+      "reading": "むさし",
+      "source_id": 7460,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/567.html",
+      "reading_basis": "既刊第567話に同じ国名。底本では武と藏が改列する。",
+      "source_snapshot": "references/published-567.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03",
+      "source_sha256": "aa6777c071f59558a4ea1b30288a76e485d7d9c5cf76348c9053c4e57f8fbb63"
+    },
+    {
+      "term": "上総",
+      "reading": "かずさ",
+      "source_id": 7461,
+      "canvas": 329,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/567.html",
+      "reading_basis": "既刊第567話の同じ国名。底本では上総。",
+      "source_snapshot": "references/published-567.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03",
+      "source_sha256": "aa6777c071f59558a4ea1b30288a76e485d7d9c5cf76348c9053c4e57f8fbb63"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      329
+    ],
+    "scan_sha256": {
+      "329": "8f1463e613e7c5c842ad6593e0441d7e0fbd6421f7e67e7b89a427805fd8cd40"
+    },
+    "evidence_file": "766-facsimile-review.md",
+    "evidence_sha256": "fede3dd453590ab60a4e9e7a35b8f1e974bc8a3c0617e1b67d2dbdd9b4c7c3f4",
+    "findings": "329コマ右64頁4〜7列を実見。十月六日癸酉、法皇の年籠と熊野参詣、供米千石・軽物、国絹と白布の割当、武蔵・上総の負担、云云を全行照合。次は十月七日。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9ed03c79656af81e6419a1c5a9099fae717cd19706d2164ff2f00a3a8a799fe3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "ff46bcea58b05038e66420b8f546ce4d80f243243a9ff44290611f97afe4b915"
+  },
+  "final_manuscript_sha256": "ed257f35361d38353f2e26075db9af71635d03d5d0fb576398a490cb6465a15f",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

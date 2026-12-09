@@ -1,0 +1,279 @@
+{
+  "number": 786,
+  "chapter": 3,
+  "title": "御台所の見舞い",
+  "title_html": "<ruby>御台所<rt>みだいどころ</rt></ruby>の見舞い",
+  "date_label": "文治三年十二月十六日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年十二月十六日",
+  "summary": "文治三年十二月十六日。義兼の妻が急病に倒れ、姉妹である御台所が見舞いに訪れた。晩には病勢が少しやわらいだという。",
+  "period": "巻7・文治三年十二月十六日",
+  "translated": "2026-12-09",
+  "source_start": 7655,
+  "source_end": 7657,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "十二月十六日",
+      "heading": "十二月十六日",
+      "weather": "",
+      "source_start": 7655,
+      "source_end": 7657,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十六日、<ruby>癸未<rt>みずのとひつじ</rt></ruby>。<ruby>上総介義兼<rt>かずさのすけよしかね</rt></ruby>の妻が急に病に倒れ、容体はひどく悪かった。",
+          "source_ids": [
+            7655
+          ],
+          "source_spans": [
+            {
+              "source_id": 7655,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>御台所<rt>みだいどころ</rt></ruby>は、義兼の妻がいた宿所へ見舞いに向かった。見舞ったのは、二人が姉妹だったからである。",
+          "source_ids": [
+            7655,
+            7656,
+            7657
+          ],
+          "source_spans": [
+            {
+              "source_id": 7655,
+              "start": 21,
+              "end": 22
+            },
+            {
+              "source_id": 7656,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 7657,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "これに伴って多くの人が集まった。晩になると、病勢は少しやわらいだという。",
+          "source_ids": [
+            7657
+          ],
+          "source_spans": [
+            {
+              "source_id": 7657,
+              "start": 2,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「北方」は妻を意味する呼び名です。比較訓では義兼を足利義兼、御台所を政子としています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337\">底本80頁9〜10列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma07-12.htm\">同日の比較訓</a>",
+    "原文の「邪氣」は、ここでは病勢として訳しました。「少減」は、晩に少し軽くなったことを表します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337\">底本80頁11列</a>・<a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/118712.html\">同日の比較本文</a>"
+  ],
+  "image": {
+    "file": "786-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "見舞いに向かう御台所（想像図）",
+    "alt": "簾の下がる木造の戸口に、重ね着をした女性の後ろ姿が見える。",
+    "focus_y": 0.54
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "15edd002385898c553125a61981f1e858486967ad67384ba30e802d8f48454c8",
+      "result_sha256": "4a4490dda1d5c60a05eba741958073ae8aaba166a883b73c5413cd74595ab4ab",
+      "target_snapshot": "versions/786-01-before.json",
+      "result_snapshot": "versions/786-01-after.json",
+      "findings": "337右80頁9〜11列と十日条末・十八日条頭を照合。癸未と、爲／令訪、姉妹之故／也、依之の構文を確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4a4490dda1d5c60a05eba741958073ae8aaba166a883b73c5413cd74595ab4ab",
+      "result_sha256": "f53f700b6344aaec1b993a114f9379ae5baa240c0cda446f58ffce3bd2dc864d",
+      "target_snapshot": "versions/786-02-before.json",
+      "result_snapshot": "versions/786-02-after.json",
+      "findings": "頓病と頗危急を普段の言葉でつなぎ、病名を補うことはしなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f53f700b6344aaec1b993a114f9379ae5baa240c0cda446f58ffce3bd2dc864d",
+      "result_sha256": "f53f700b6344aaec1b993a114f9379ae5baa240c0cda446f58ffce3bd2dc864d",
+      "target_snapshot": "versions/786-03-before.json",
+      "result_snapshot": "versions/786-03-after.json",
+      "findings": "義兼の北方、御台所、姉妹、その宿所、頓病と危急の関係を照合。女性の名・宿所の所在地を本文に補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f53f700b6344aaec1b993a114f9379ae5baa240c0cda446f58ffce3bd2dc864d",
+      "result_sha256": "f50578c5f64443139c8b974fc06fe2875818c5e363ce232573cdec561807d970",
+      "target_snapshot": "versions/786-04-before.json",
+      "result_snapshot": "versions/786-04-after.json",
+      "findings": "彼宿所の指す場所と訪れた人物を明確にし、具体的な屋敷を推定して加えなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f50578c5f64443139c8b974fc06fe2875818c5e363ce232573cdec561807d970",
+      "result_sha256": "f50578c5f64443139c8b974fc06fe2875818c5e363ce232573cdec561807d970",
+      "target_snapshot": "versions/786-05-before.json",
+      "result_snapshot": "versions/786-05-after.json",
+      "findings": "癸未の干支表、上総介義兼・御台所の比較訓と底本傍訓を確認。上総国への訪問ではないことを語順で明確にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f50578c5f64443139c8b974fc06fe2875818c5e363ce232573cdec561807d970",
+      "result_sha256": "c455e1942918bf5a48f11683e187b03d766a5972e52d19eef40b31025eb8312e",
+      "target_snapshot": "versions/786-06-before.json",
+      "result_snapshot": "versions/786-06-after.json",
+      "findings": "この記事が明示する御姉妹という訪問理由を残し、姉と妹の順は定めなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c455e1942918bf5a48f11683e187b03d766a5972e52d19eef40b31025eb8312e",
+      "result_sha256": "88d92bd07f6fca5ca92b7bce349571c5cfab700e42a48d16dfe11cef93e28050",
+      "target_snapshot": "versions/786-07-before.json",
+      "result_snapshot": "versions/786-07-after.json",
+      "findings": "邪氣の少減と夕刻を確認。回復完了や人数、病名の推測を加えず、病勢の変化を伝聞で結んだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "88d92bd07f6fca5ca92b7bce349571c5cfab700e42a48d16dfe11cef93e28050",
+      "result_sha256": "18113a8e6ec4d44bb32eec255db51248a27b628aa388a2ca1474d2c0e056a64a",
+      "target_snapshot": "versions/786-08-before.json",
+      "result_snapshot": "versions/786-08-after.json",
+      "findings": "群集と病勢の軽減の順を保ち、見舞いや群集が治したという因果を足さなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "18113a8e6ec4d44bb32eec255db51248a27b628aa388a2ca1474d2c0e056a64a",
+      "result_sha256": "0c3a83c11e31002c01cba8513de61a8218a78c16670ce6fab0efae2e1175eb28",
+      "target_snapshot": "versions/786-09-before.json",
+      "result_snapshot": "versions/786-09-after.json",
+      "findings": "題を本文の主題に合わせ、日付、本文の初出と訳注に典拠を照合したルビを実装した。読み保留の表記を維持。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0c3a83c11e31002c01cba8513de61a8218a78c16670ce6fab0efae2e1175eb28",
+      "result_sha256": "0c3a83c11e31002c01cba8513de61a8218a78c16670ce6fab0efae2e1175eb28",
+      "target_snapshot": "versions/786-10-before.json",
+      "result_snapshot": "versions/786-10-after.json",
+      "findings": "第五推敲後に全3列・3段落を照合。急病、姉妹の見舞い、群集、病勢の小幅な変化、p-02の絵と末尾の伝聞を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "癸未",
+      "reading": "みずのとひつじ",
+      "source_id": 7655,
+      "canvas": 337,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表、第20番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "上総介義兼",
+      "reading": "かずさのすけよしかね",
+      "source_id": 7655,
+      "canvas": 337,
+      "source": "https://adumakagami.web.fc2.com/aduma07-12.htm",
+      "reading_basis": "同日比較訓かずさのすけよしかね。底本80頁9列のヨシカヌを別読として記録。",
+      "source_snapshot": "references/kato-118712.txt",
+      "source_sha256": "b6aff554ae493bc0568632a458f8b895c8d187f56306d4914a13c512bf5a273d",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 7656,
+      "canvas": 337,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337",
+      "reading_basis": "底本80頁10列のミダイドコロ。",
+      "source_snapshot": "references/facsimile-line-review.tsv",
+      "source_sha256": "078bfa19873e658f247048b03d7798426747adf8e6aa7cf815ae6dd32f458786",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-02"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7655,
+      "canvas": 337,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "デジタル大辞泉の元号項。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      337
+    ],
+    "scan_sha256": {
+      "337": "6de7ab3c14c704a6fd4af4698e9371a430e147f42388d34ab2f8ccb14850ef6e"
+    },
+    "evidence_file": "786-facsimile-review.md",
+    "evidence_sha256": "d968778217a3ccbb85db4cc63aecd4e66d1ab51d12869d032d227e6c3ee59817",
+    "findings": "337右80頁9〜11列。十六日癸未、上総介義兼の北方の頓病、爲／令訪の列またぎ、御台所に続く宿所・姉妹、「依之」から群集、晩に少減した邪気までを実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "29cc845438d40f4a8d5692384aac8751dbbc1a13150d514a62a939b3815a9768",
+    "initial_draft_sha256": "95bac499dd2684d25c808b6fb3bfc1a940d8b58fe09e46b892617a4342a74c9b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "b6aff554ae493bc0568632a458f8b895c8d187f56306d4914a13c512bf5a273d",
+    "comparison_biglobe_sha256": "f6437f6af623c0cae3a4836046b830c8043e2979e7cb642a5eff4aa56b72b5c6"
+  },
+  "final_manuscript_sha256": "0c3a83c11e31002c01cba8513de61a8218a78c16670ce6fab0efae2e1175eb28",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,329 @@
+{
+  "number": 784,
+  "title": "砂金を京都へ送る飛脚",
+  "chapter": 3,
+  "date_label": "文治三年（一一八七）十二月二日",
+  "summary": "文治三年十二月二日。法皇の熊野参詣に砂金を贈るため、京都への飛脚を出し、行程を七日間と定めた。",
+  "period": "巻7・文治三年十二月二日",
+  "translated": "2026-12-09",
+  "source_start": 7648,
+  "source_end": 7651,
+  "source_volume": 7,
+  "physical_book": 5,
+  "notes": [
+    "底本では、直前の十二月七日条のあとにこの十二月二日条が続きます。日付は記事に従い、掲載順は底本の配列を保ちました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337\">底本80頁1〜5列</a>",
+    "御分とある三国の名前は記されていません。<ruby>注文<rt>ちゅうもん</rt></ruby>はここでは場所などを記した書付、<ruby>下知<rt>げち</rt></ruby>は指示を出すことです。底本「押領所」に対して『国史大系』は「所所ヲ押領スル」と記します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/337\">底本80頁4〜5列</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "熊野参詣に贈る砂金（想像図）",
+    "alt": "木の板に置かれた浅い皿に細かな金色の粒があり、脇に淡い紙が見える。",
+    "focus_y": 0.54,
+    "file": "784-episode.webp"
+  },
+  "sections": [
+    {
+      "date": "十二月二日",
+      "heading": "十二月二日",
+      "weather": "己巳",
+      "source_start": 7648,
+      "source_end": 7651,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "京都へ<ruby>飛脚<rt>ひきゃく</rt></ruby>を送り、行程を七日間と定めた。",
+          "source_ids": [
+            7648
+          ],
+          "source_spans": [
+            {
+              "source_id": 7648,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "来る十一日に<ruby>法皇<rt>ほうおう</rt></ruby>が<ruby>熊野<rt>くまの</rt></ruby>へお参りになる。参詣にお贈りする<ruby>砂金<rt>さきん</rt></ruby>を届けるためであった。",
+          "source_ids": [
+            7649,
+            7650
+          ],
+          "source_spans": [
+            {
+              "source_id": 7649,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 7650,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そのうえ、御分である三国のうち、武士たちが<ruby>押領<rt>おうりょう</rt></ruby>した土地があるとの仰せがあった。場所を記した<ruby>注文<rt>ちゅうもん</rt></ruby>をいただければ、<ruby>下知<rt>げち</rt></ruby>を加えると申し上げたという。",
+          "source_ids": [
+            7650,
+            7651
+          ],
+          "source_spans": [
+            {
+              "source_id": 7650,
+              "start": 1,
+              "end": 21
+            },
+            {
+              "source_id": 7651,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>砂金<rt>さきん</rt></ruby>を京都へ送る<ruby>飛脚<rt>ひきゃく</rt></ruby>",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年（一一八七）十二月二日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "dd53b59470af9c0d8b605d2297c05b7eab461acb439bb8a53d6295d3f72cbcb8",
+      "result_sha256": "0b3d7233c2ed6f3f0e769b51ba72276db3b9e82678e17b033188843a7541ed06",
+      "target_snapshot": "versions/784-01-before.json",
+      "result_snapshot": "versions/784-01-after.json",
+      "findings": "337コマ右80頁2〜5列を実見。使いと行程、砂金を進める理由、押領の指示を四列87字の三段落に割り付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0b3d7233c2ed6f3f0e769b51ba72276db3b9e82678e17b033188843a7541ed06",
+      "result_sha256": "b85717ece44b7b101efe1b18238679e7b6b4de6b7fdf9b63665b1a749e89f430",
+      "target_snapshot": "versions/784-02-before.json",
+      "result_snapshot": "versions/784-02-after.json",
+      "findings": "飛脚の行先を先に述べ、七日は行程について定めた値であると分かる形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b85717ece44b7b101efe1b18238679e7b6b4de6b7fdf9b63665b1a749e89f430",
+      "result_sha256": "c9e52d576f4074029d2891e18073e5e7194bb21f76476e29c952f0dca5399db1",
+      "target_snapshot": "versions/784-03-before.json",
+      "result_snapshot": "versions/784-03-after.json",
+      "findings": "右80頁1列が七日条末、次が二日己巳。原順を保って掲載する根拠を注に記した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c9e52d576f4074029d2891e18073e5e7194bb21f76476e29c952f0dca5399db1",
+      "result_sha256": "ccd6aa90646eb21f15cf30004f3d5ce5f93684a8086c5ccbcc99ca2346d7f38c",
+      "target_snapshot": "versions/784-04-before.json",
+      "result_snapshot": "versions/784-04-after.json",
+      "findings": "参詣が十一日に行われるという知らせと、砂金を送る目的の関係を平明にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ccd6aa90646eb21f15cf30004f3d5ce5f93684a8086c5ccbcc99ca2346d7f38c",
+      "result_sha256": "a086ae50807e7971345cf9ada3c330a1173d4336cf3a997774dc032cb6279eed",
+      "target_snapshot": "versions/784-05-before.json",
+      "result_snapshot": "versions/784-05-after.json",
+      "findings": "御分三箇国、押領所、注文を受けたうえでの下知を照合。三国の具体名や書付が届いたと補っていないことを注で確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a086ae50807e7971345cf9ada3c330a1173d4336cf3a997774dc032cb6279eed",
+      "result_sha256": "2c1e0a7cbc7f854ccc9d1aca79f655b30d34d62fbf83fce24c19662310a721d4",
+      "target_snapshot": "versions/784-06-before.json",
+      "result_snapshot": "versions/784-06-after.json",
+      "findings": "武士の押領についての知らせ、その箇所の書付を求めること、記録を受けて指示を出すという上申の順に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2c1e0a7cbc7f854ccc9d1aca79f655b30d34d62fbf83fce24c19662310a721d4",
+      "result_sha256": "2c1e0a7cbc7f854ccc9d1aca79f655b30d34d62fbf83fce24c19662310a721d4",
+      "target_snapshot": "versions/784-07-before.json",
+      "result_snapshot": "versions/784-07-after.json",
+      "findings": "二日己巳の表記、直前の七日、本文中の来る十一日、直後の十日を別に確認。砂金の分量・到着の日は付け加えなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2c1e0a7cbc7f854ccc9d1aca79f655b30d34d62fbf83fce24c19662310a721d4",
+      "result_sha256": "c2a405cdec4cd3cbca8f35558ff9d2911195b2fbefdadab88738be65d73ea4fa",
+      "target_snapshot": "versions/784-08-before.json",
+      "result_snapshot": "versions/784-08-after.json",
+      "findings": "題と挿絵を京都へ砂金を送る最初の動きにそろえた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c2a405cdec4cd3cbca8f35558ff9d2911195b2fbefdadab88738be65d73ea4fa",
+      "result_sha256": "a28fa26fabaf60ea40f1b8a9ebdcb11bfe1eda9956834e5c65ac111ca0ce16d4",
+      "target_snapshot": "versions/784-09-before.json",
+      "result_snapshot": "versions/784-09-after.json",
+      "findings": "飛脚、参詣先、供物と所領取り扱いに関わる語の確定した読みを添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a28fa26fabaf60ea40f1b8a9ebdcb11bfe1eda9956834e5c65ac111ca0ce16d4",
+      "result_sha256": "a28fa26fabaf60ea40f1b8a9ebdcb11bfe1eda9956834e5c65ac111ca0ce16d4",
+      "target_snapshot": "versions/784-10-before.json",
+      "result_snapshot": "versions/784-10-after.json",
+      "findings": "四列87字、二日己巳、行程七日、十一日の熊野参詣、砂金、御分三箇国、注文と下知、云云を復照合。ルビ八組。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7648,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 7648,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/395.html",
+      "reading_basis": "既刊第395話の同語と底本80頁2列のヒキヤク。",
+      "source_snapshot": "references/published-395.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "7929c8275a7b56a3bd984661c51e9066b598dbd1e98d2714d4bd10c1ec09ef54"
+    },
+    {
+      "term": "法皇",
+      "reading": "ほうおう",
+      "source_id": 7649,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/344.html",
+      "reading_basis": "既刊第344話の同じ呼称。",
+      "source_snapshot": "references/published-344.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "0fcdd265b70666d8e0dc8f56ea91814b1bf9b3ab85051d66e8567a83a284ade8"
+    },
+    {
+      "term": "熊野",
+      "reading": "くまの",
+      "source_id": 7649,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/566.html",
+      "reading_basis": "既刊第566話と底本80頁3列のクマノ。",
+      "source_snapshot": "references/published-566.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "768ac0b0f58156145e64574f6ce2ad63b5e599ed992d410b970b594b6ae1d551"
+    },
+    {
+      "term": "砂金",
+      "reading": "さきん",
+      "source_id": 7649,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/566.html",
+      "reading_basis": "既刊第566話の同じ奉納品の読み。底本80頁3列のシヤキン。",
+      "source_snapshot": "references/published-566.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-02",
+      "source_sha256": "768ac0b0f58156145e64574f6ce2ad63b5e599ed992d410b970b594b6ae1d551"
+    },
+    {
+      "term": "押領",
+      "reading": "おうりょう",
+      "source_id": 7650,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/330.html",
+      "reading_basis": "既刊第330話と底本80頁4列のアフリヤウ。",
+      "source_snapshot": "references/published-330.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03",
+      "source_sha256": "fa6b66bce2275060dda8e185b5e2d84cfbf8ee79251335523f57f0e498123169"
+    },
+    {
+      "term": "注文",
+      "reading": "ちゅうもん",
+      "source_id": 7651,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/566.html",
+      "reading_basis": "既刊第566話の同語。",
+      "source_snapshot": "references/published-566.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03、notes[2]",
+      "source_sha256": "768ac0b0f58156145e64574f6ce2ad63b5e599ed992d410b970b594b6ae1d551"
+    },
+    {
+      "term": "下知",
+      "reading": "げち",
+      "source_id": 7651,
+      "canvas": 337,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/688.html",
+      "reading_basis": "既刊第688話の指示の語。",
+      "source_snapshot": "references/published-688.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03、notes[2]",
+      "source_sha256": "d648ac2f1c9e8f54c6c710c880bfec0d9c81d39636e1ddf65d680a1644e5f700"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      337
+    ],
+    "scan_sha256": {
+      "337": "6de7ab3c14c704a6fd4af4698e9371a430e147f42388d34ab2f8ccb14850ef6e"
+    },
+    "evidence_file": "784-facsimile-review.md",
+    "evidence_sha256": "14924c59897a38a0e83c5b6da230fdfa5f1297006f3c2d8d55c42cf4c0af4689",
+    "findings": "337コマ右80頁2〜5列を実見。十二月二日己巳を前行の七日条末から続く底本の順で保持した。行程七日、来る十一日の熊野参詣、砂金、御分三箇国、押領所、注文と下知、云云まで全行照合。次は十日。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "29cc845438d40f4a8d5692384aac8751dbbc1a13150d514a62a939b3815a9768",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "88719f939f20bc26f6e6defa3dc65fdf90ffa6b00e198a53f78fd814acf7dcbf"
+  },
+  "final_manuscript_sha256": "a28fa26fabaf60ea40f1b8a9ebdcb11bfe1eda9956834e5c65ac111ca0ce16d4",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

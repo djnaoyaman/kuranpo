@@ -1,0 +1,236 @@
+{
+  "number": 1004,
+  "chapter": 3,
+  "title": "都への返事を取り計らう",
+  "period": "巻9・文治五年十一月五日",
+  "date_label": "文治五年（一一八九）十一月五日",
+  "summary": "文治五年十一月五日。都からの仰せに答えるため、返事を取り計らいます。",
+  "translated": "2026-12-10",
+  "source_start": 9865,
+  "source_end": 9866,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十一月五日",
+      "heading": "",
+      "weather": "辛酉",
+      "source_start": 9865,
+      "source_end": 9866,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>京都<rt>きょうと</rt></ruby>から伝えられた仰せに返事を申し上げるため、この日は特にその取り計らいがありました。",
+          "source_ids": [
+            9865,
+            9866
+          ],
+          "source_spans": [
+            {
+              "source_id": 9865,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 9866,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十一月五日の干支は<ruby>辛酉<rt>かのととり</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本は返事の準備があったことを記し、文面は翌日の記事に現れます。十一月三日条にある院の仰せへの応答です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/433\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "都への返事を用意する人の手に寄せて（想像図）",
+    "alt": "紙の前で片手が筆を構え、その脇に硯が置かれている。",
+    "focus_y": 0.63,
+    "file": "1004-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十一月五日",
+  "title_html": "都への返事を取り計らう",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fcc078dad9a80fa4e29e9ed2917d2af24a4e43e7aa87e59ef24b6f70cb8094dd",
+      "result_sha256": "5d3c19efc85f210ce60ed5708b31fb5900b820dba8f32a4c5b45a4b3cf3f8192",
+      "target_snapshot": "versions/1004-01-before.json",
+      "result_snapshot": "versions/1004-01-after.json",
+      "findings": "433コマ左113頁の末2列。京都から仰せ、返事を申し上げる目的、沙汰の順を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5d3c19efc85f210ce60ed5708b31fb5900b820dba8f32a4c5b45a4b3cf3f8192",
+      "result_sha256": "f753ca77898828794b909d463e42b59ee20622637844886d0f07e96bda7e5774",
+      "target_snapshot": "versions/1004-02-before.json",
+      "result_snapshot": "versions/1004-02-after.json",
+      "findings": "短い一文の冒頭に都の仰せを置き、「沙汰」を取り計らいに直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f753ca77898828794b909d463e42b59ee20622637844886d0f07e96bda7e5774",
+      "result_sha256": "01e47d475c44ac54b2326b3b4fd0d30aa076f03bc1b20ede71cfc831081cae93",
+      "target_snapshot": "versions/1004-03-before.json",
+      "result_snapshot": "versions/1004-03-after.json",
+      "findings": "十一月五日の「辛酉」を刻字と六十干支表で確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "01e47d475c44ac54b2326b3b4fd0d30aa076f03bc1b20ede71cfc831081cae93",
+      "result_sha256": "fe338efd459c0951f09fcde69853775ddd1d9afcdf32efde25c4a6c53531d9bc",
+      "target_snapshot": "versions/1004-04-before.json",
+      "result_snapshot": "versions/1004-04-after.json",
+      "findings": "別注に移して、翌日の文面を先回りして訳さないよう整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fe338efd459c0951f09fcde69853775ddd1d9afcdf32efde25c4a6c53531d9bc",
+      "result_sha256": "fe338efd459c0951f09fcde69853775ddd1d9afcdf32efde25c4a6c53531d9bc",
+      "target_snapshot": "versions/1004-05-before.json",
+      "result_snapshot": "versions/1004-05-after.json",
+      "findings": "「殊有其沙汰」を当日の取り計らいとし、翌日の返事の中身を付け加えない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fe338efd459c0951f09fcde69853775ddd1d9afcdf32efde25c4a6c53531d9bc",
+      "result_sha256": "f25b8e34e2f3172db00f27b119a48736d74a0d373210b30ae5e583731b62b048",
+      "target_snapshot": "versions/1004-06-before.json",
+      "result_snapshot": "versions/1004-06-after.json",
+      "findings": "版面への参照を訳注に添え、短い日条の本文を一息で読める形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f25b8e34e2f3172db00f27b119a48736d74a0d373210b30ae5e583731b62b048",
+      "result_sha256": "f25b8e34e2f3172db00f27b119a48736d74a0d373210b30ae5e583731b62b048",
+      "target_snapshot": "versions/1004-07-before.json",
+      "result_snapshot": "versions/1004-07-after.json",
+      "findings": "文の目的が「御返事」であることと、翌日条の「御報」と別になっていることを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f25b8e34e2f3172db00f27b119a48736d74a0d373210b30ae5e583731b62b048",
+      "result_sha256": "76085de5d4207fc8fa6b673ec312e1544eff7e15407e9da3f61b4602cc2a05a4",
+      "target_snapshot": "versions/1004-08-before.json",
+      "result_snapshot": "versions/1004-08-after.json",
+      "findings": "派遣や返書の内容まで述べたように見えない題へ改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "76085de5d4207fc8fa6b673ec312e1544eff7e15407e9da3f61b4602cc2a05a4",
+      "result_sha256": "69f58e66706468ef6ca3e5d1e13cb932a83bf90374372fd28f5e958c2e1d8f38",
+      "target_snapshot": "versions/1004-09-before.json",
+      "result_snapshot": "versions/1004-09-after.json",
+      "findings": "本文を音読し、「この日は特に」を取り計らいに掛け、次の日条へ自然につなげた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "69f58e66706468ef6ca3e5d1e13cb932a83bf90374372fd28f5e958c2e1d8f38",
+      "result_sha256": "69f58e66706468ef6ca3e5d1e13cb932a83bf90374372fd28f5e958c2e1d8f38",
+      "target_snapshot": "versions/1004-10-before.json",
+      "result_snapshot": "versions/1004-10-after.json",
+      "findings": "原文2列の字位置と「特に」の訳を再照合し、誰が集まったかを本文に加えていない。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9865,
+      "canvas": 433,
+      "locations": "date_label_html",
+      "reading_basis": "刊本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "辛酉",
+      "reading": "かのととり",
+      "source_id": 9865,
+      "canvas": 433,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "京都",
+      "reading": "きょうと",
+      "source_id": 9865,
+      "canvas": 433,
+      "locations": "p-01",
+      "reading_basis": "巻九第987話の地名の採用表記と読み。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/987.html",
+      "source_snapshot": "references/987-reading-ledger.json",
+      "source_sha256": "f602c7502220f3d6b8dfcd22cb7393213bf46a948cdf2caba8ec4762159b516a",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      433
+    ],
+    "scan_sha256": {
+      "433": "bfe27efb68f899ecbdfa34d7d133c322b5e3287d73c3c3b52497765c04d511c5"
+    },
+    "evidence_file": "1004-facsimile-review.md",
+    "evidence_sha256": "b1e158eaf66ec9fe612b536d581ee77123475d45eda0cf22c02750d35d6c92bc",
+    "findings": "国書DBの影印[433]で9865〜9866の全2列26字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1a1d0ff6f851d5782db68e45c4803a65ba5deb7d4bfaf02c6aff6baa08a37142",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "987-reading-ledger.json": "f602c7502220f3d6b8dfcd22cb7393213bf46a948cdf2caba8ec4762159b516a",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-433-line-crops.json": "f0fbf5e4ffe2b317b2c35b92db46b14d91c2cf81d9c100d4fe01bd4c843eb059",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "9b76565f344c97c6bd7cc2c654f43fdce425d4f757d8607d55a28c56002575e6"
+    }
+  },
+  "final_manuscript_sha256": "69f58e66706468ef6ca3e5d1e13cb932a83bf90374372fd28f5e958c2e1d8f38",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

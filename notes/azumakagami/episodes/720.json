@@ -1,0 +1,316 @@
+{
+  "number": 720,
+  "chapter": 3,
+  "title": "御台所、鶴岡へ",
+  "date_label": "文治三年（一一八七）五月五日",
+  "summary": "文治三年五月五日。鶴岡で神事があり、御台所がお参りしたという。",
+  "period": "巻7・文治三年五月五日",
+  "translated": "2026-12-09",
+  "source_start": 7031,
+  "source_end": 7032,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "五月五日",
+      "heading": "五月五日",
+      "weather": "丙午",
+      "source_start": 7031,
+      "source_end": 7032,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五月は二十九日まで。",
+          "source_ids": [
+            7031
+          ],
+          "source_spans": [
+            {
+              "source_id": 7031,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>で<ruby>神事<rt>しんじ</rt></ruby>があった。<ruby>御台所<rt>みだいどころ</rt></ruby>がお参りしたという。",
+          "source_ids": [
+            7032
+          ],
+          "source_spans": [
+            {
+              "source_id": 7032,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「五月小」の「小」は、月の日数が二十九日であることを示します。<ruby>丙午<rt>ひのえうま</rt></ruby>は五月五日の<ruby>干支<rt>えと</rt></ruby>です。 <a href=\"https://kotobank.jp/word/%E5%B0%8F%E3%81%AE%E6%9C%88-532913\">小の月の辞典項目</a>・<a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館の六十干支表</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/311\">底本28頁8〜9列</a>",
+    "<ruby>鶴岡<rt>つるがおか</rt></ruby>は<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>です。『吾妻鏡』でいう<ruby>御台所<rt>みだいどころ</rt></ruby>は、この時期には<ruby>源頼朝<rt>みなもとのよりとも</rt></ruby>の妻、<ruby>北条政子<rt>ほうじょうまさこ</rt></ruby>を指します。 <a href=\"https://kotobank.jp/word/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE\">鶴岡八幡宮の事典項目</a>・<a href=\"https://kotobank.jp/word/%E5%BE%A1%E5%8F%B0%E6%89%80\">御台所の事典項目</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "鶴岡に参る日（想像図）",
+    "alt": "板敷きの陰に重ねた衣の端がのぞき、その向こうの土の庭に若葉が見える。",
+    "focus_y": 0.54,
+    "file": "720-episode.webp"
+  },
+  "title_html": "<ruby>御台所<rt>みだいどころ</rt></ruby>、<ruby>鶴岡<rt>つるがおか</rt></ruby>へ",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年（一一八七）五月五日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e4cab385777d31c928fe50f93ac7fb176bf879071e0235906f83c87af033b689",
+      "result_sha256": "7c40b20c13967e270393915d905dedf48778b598380f5c9aa228e83bd5aa145f",
+      "target_snapshot": "versions/720-01-before.json",
+      "result_snapshot": "versions/720-01-after.json",
+      "findings": "311コマ右28頁7〜10列を実見。目録末尾と五月八日の記事から五月小・五日条を分け、各列を一段落に対応させた。五日条は神事也と御参云云を二文で訳した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7c40b20c13967e270393915d905dedf48778b598380f5c9aa228e83bd5aa145f",
+      "result_sha256": "1db7f93dd8e801489ea4c27f2376985aa96950391788ee1d9b415813791e2ecb",
+      "target_snapshot": "versions/720-02-before.json",
+      "result_snapshot": "versions/720-02-after.json",
+      "findings": "月首の五月小を別段落のまま二十九日までと書き、日条の出来事へ進む順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1db7f93dd8e801489ea4c27f2376985aa96950391788ee1d9b415813791e2ecb",
+      "result_sha256": "ed15421f99ab9b521d01ae6f2a153752250723d4bc29566a7418db0614e82405",
+      "target_snapshot": "versions/720-03-before.json",
+      "result_snapshot": "versions/720-03-after.json",
+      "findings": "鶴岡の傍訓と神社の事典、ミダイの傍訓と御台所の事典を照合。呼称を訳に残し、社名と北条政子であることを注に記した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ed15421f99ab9b521d01ae6f2a153752250723d4bc29566a7418db0614e82405",
+      "result_sha256": "5a1b6d4e55e3ee28b25648a831d5178b299a0be5ea6bc773f7c5b46614e7a6d8",
+      "target_snapshot": "versions/720-04-before.json",
+      "result_snapshot": "versions/720-04-after.json",
+      "findings": "二文目の「参った」を「お参りした」にし、御台所の行動が参詣であると一読で分かる形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "5a1b6d4e55e3ee28b25648a831d5178b299a0be5ea6bc773f7c5b46614e7a6d8",
+      "result_sha256": "35149bb8b63c1e9974f6db9ca42d001683656472b77b09ac4aa0df31554cd1dc",
+      "target_snapshot": "versions/720-05-before.json",
+      "result_snapshot": "versions/720-05-after.json",
+      "findings": "文治三年五月五日丙午、五月小の字と日数を再照合。丙午は干支として扱い、御台所が参詣の主体であると確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "35149bb8b63c1e9974f6db9ca42d001683656472b77b09ac4aa0df31554cd1dc",
+      "result_sha256": "676ceb690134ebf9106c9c55e8f528025ea26b3d289ec698153c5aaf8c0372ed",
+      "target_snapshot": "versions/720-06-before.json",
+      "result_snapshot": "versions/720-06-after.json",
+      "findings": "題を日付の繰り返しから神事の場である鶴岡に移し、紹介文に御台所のお参りまで入れた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "676ceb690134ebf9106c9c55e8f528025ea26b3d289ec698153c5aaf8c0372ed",
+      "result_sha256": "986f3f53f1ffc08a153f205c74589d22b19ac3eabd23d717168ef88de98a13c8",
+      "target_snapshot": "versions/720-07-before.json",
+      "result_snapshot": "versions/720-07-after.json",
+      "findings": "「神事也」と「御參〈云云〉」に付く傍訓を標準欄と照合。「という」を御台所の参詣に残し、底本が神事の種類を示していないことを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "986f3f53f1ffc08a153f205c74589d22b19ac3eabd23d717168ef88de98a13c8",
+      "result_sha256": "9125ce90c825614856a1b9473377faec6fcd84549765bb9ebe15ab406c6ec37e",
+      "target_snapshot": "versions/720-08-before.json",
+      "result_snapshot": "versions/720-08-after.json",
+      "findings": "御台所の動きが伝わる短い題にし、「という」で終わる訳と底本が並んで読めるため、同じ内容を繰り返した注を外した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9125ce90c825614856a1b9473377faec6fcd84549765bb9ebe15ab406c6ec37e",
+      "result_sha256": "af5e362067080ce4684fcf22d4daa6ed3b9d9021692a49724ad5a353f5fa008c",
+      "target_snapshot": "versions/720-09-before.json",
+      "result_snapshot": "versions/720-09-after.json",
+      "findings": "連続する四月二十九日条の目録、五月小・五日条、五月八日の追善記事を通読。本文を短い伝聞で閉じる形を保ち、題と固有の語にルビを付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "af5e362067080ce4684fcf22d4daa6ed3b9d9021692a49724ad5a353f5fa008c",
+      "result_sha256": "af5e362067080ce4684fcf22d4daa6ed3b9d9021692a49724ad5a353f5fa008c",
+      "target_snapshot": "versions/720-10-before.json",
+      "result_snapshot": "versions/720-10-after.json",
+      "findings": "第五推敲稿を311コマ右28頁8〜9列の2列26字と照合。五月小、五日丙午、神事、御台所の御参と云云、前後の境界を再確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "元号辞典の見出しと公式翻刻の年次。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表第43番の訓。音読みはへいご。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "干支",
+      "reading": "えと",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "六十干支表に先立つ同資料の説明。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://kotobank.jp/word/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+      "reading_basis": "底本のガを含む傍訓と、事典の鶴岡八幡宮の見出し。既刊第712話でも同一の地名を照合。",
+      "source_snapshot": "references/tsurugaoka.html",
+      "source_sha256": "8e8603662180ebf62fb0ee23a9734686d42ad8b8259f86e46854b62192b3f2e0",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-02、notes[2]"
+    },
+    {
+      "term": "鶴岡八幡宮",
+      "reading": "つるがおかはちまんぐう",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://kotobank.jp/word/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+      "reading_basis": "神社の事典項目の見出し。底本の「鶴岡」に対応する正式な名称。",
+      "source_snapshot": "references/tsurugaoka.html",
+      "source_sha256": "8e8603662180ebf62fb0ee23a9734686d42ad8b8259f86e46854b62192b3f2e0",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]"
+    },
+    {
+      "term": "神事",
+      "reading": "しんじ",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://kotobank.jp/word/%E7%A5%9E%E4%BA%8B",
+      "reading_basis": "国語辞典の見出し。",
+      "source_snapshot": "references/shinji.html",
+      "source_sha256": "68b11cf3e196dd5f58beb9c4dc8dd9ab7155393e0ae88fa8c4ab5566224a1101",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://kotobank.jp/word/%E5%BE%A1%E5%8F%B0%E6%89%80",
+      "reading_basis": "底本の傍訓ミダイと国語辞典の見出しを照合。事典に『吾妻鏡』の呼称の用例。",
+      "source_snapshot": "references/midaidokoro.html",
+      "source_sha256": "8db3210d2870713d43e07caccd4cc5c17ea932ccac60c3aa3ddc839207726a52",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-02、notes[2]"
+    },
+    {
+      "term": "源頼朝",
+      "reading": "みなもとのよりとも",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://kotobank.jp/word/%E6%BA%90%E9%A0%BC%E6%9C%9D",
+      "reading_basis": "人名事典の見出し。底本の称「御台所」の人物を説明する訳注の語。",
+      "source_snapshot": "references/yoritomo.html",
+      "source_sha256": "c7295873f76d910e6b7ee48109c24c52225b17eab0b4f1084bd0a4d2b032f3b5",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]"
+    },
+    {
+      "term": "北条政子",
+      "reading": "ほうじょうまさこ",
+      "source_id": 7032,
+      "canvas": 311,
+      "source": "https://kotobank.jp/word/%E5%8C%97%E6%9D%A1%E6%94%BF%E5%AD%90",
+      "reading_basis": "人名事典の見出し。底本の「御台所」に対応する人物。",
+      "source_snapshot": "references/masako.html",
+      "source_sha256": "484947f01b2171296470ed1a8b4133a7e64ec0feb18c503a241e1a37f7eda3b3",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      311
+    ],
+    "scan_sha256": {
+      "311": "f3e4dd73da7686a13a3be45742bfa5b8d2bd9475362b9db31a277c5f6d9042fb"
+    },
+    "evidence_file": "720-facsimile-review.md",
+    "evidence_sha256": "f1984263078ba9e5ba13eae636b1afee77edecc6bd87a1216536dcfcbc842f3b",
+    "findings": "311コマ右28頁8〜9列、2列26字。字下げの五月小、五月五日丙午と鶴岡の神事、御台所の参詣を伝える云云を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "bbc2d35040fcfadc659b0a07bed647a8dbe48658a974b2601d93dbe2d9842664",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "114804ac67f6654027a7d3faec8e9e4aacd99ae0871940beb9603725d5127c18"
+  },
+  "final_manuscript_sha256": "af5e362067080ce4684fcf22d4daa6ed3b9d9021692a49724ad5a353f5fa008c",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

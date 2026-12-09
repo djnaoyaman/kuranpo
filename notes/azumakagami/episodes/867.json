@@ -1,0 +1,301 @@
+{
+  "number": 867,
+  "chapter": 3,
+  "title": "豊田荘の墓が荒らされる",
+  "period": "巻8・文治四年十一月二十七日",
+  "date_label": "文治四年（一一八八）十一月二十七日",
+  "summary": "相模の豊田荘にあった景宗の墓が掘り開かれ、納めてあった宝物が盗まれた。人々は、先ごろ景能の屋敷で狐が死んでいた時のことを思い起こしたという。",
+  "translated": "2026-12-10",
+  "source_start": 8417,
+  "source_end": 8420,
+  "source_volume": 8,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "十一月二十七日",
+      "heading": "豊田荘の塚が荒らされる",
+      "weather": "丙辰",
+      "source_start": 8417,
+      "source_end": 8420,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>景能<rt>かげよし</rt></ruby>の父、景宗の墓は<ruby>相模<rt>さがみ</rt></ruby>の<ruby>豊田<rt>とよた</rt></ruby>荘にあった。盗賊の一団が押し寄せて塚を掘り開き、納めてあった貴重な品々を盗み取って去った。",
+          "source_ids": [
+            8417,
+            8418
+          ],
+          "source_spans": [
+            {
+              "source_id": 8417,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8418,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "追いかけたものの、盗賊の行方はわからなかった。この出来事をさかのぼって考えると、先ごろ死んだ狐が見つかった時が始まりだったという。人々は不思議に思ったという。",
+          "source_ids": [
+            8418,
+            8419,
+            8420
+          ],
+          "source_spans": [
+            {
+              "source_id": 8418,
+              "start": 22,
+              "end": 23
+            },
+            {
+              "source_id": 8419,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 8420,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十一月二十七日の干支は<ruby>丙辰<rt>ひのえたつ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本の国名表記は「相摸」です。本文では相模と表記します。景宗は、ここでは景能の父と記されています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/369\">底本影印</a>",
+    "狐については、十八日条に景能の屋敷の庭で死んでいたとあります。二十七日条は、それを塚が荒らされた出来事の始まりと見たという伝聞を記しています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/369\">底本影印</a>"
+  ],
+  "image": {
+    "file": "867-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "豊田荘の塚に寄せて（想像図）",
+    "alt": "草の生えた低い土の塚のそばに、土が掘り返された跡がある。",
+    "focus_y": 0.58
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）十一月二十七日",
+  "title_html": "<ruby>豊田<rt>とよた</rt></ruby>荘の墓が荒らされる",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2cf068653c928485e69c782fdf59a8d1ef79a1f5335645346543cbdc8921f8c4",
+      "result_sha256": "6805418b493e9873eb6194eeaa9f4ff1f4ea3d160f4d8beb755c4005cc9c8797",
+      "target_snapshot": "versions/867-01-before.json",
+      "result_snapshot": "versions/867-01-after.json",
+      "findings": "底本の全列を実見し、字下げと割注、日条前後の境と段落の全字対応を確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6805418b493e9873eb6194eeaa9f4ff1f4ea3d160f4d8beb755c4005cc9c8797",
+      "result_sha256": "0f619d49b8bde1b7601b53e913c64274b5b3594bf67a40143fe8aa0a70cae305",
+      "target_snapshot": "versions/867-02-before.json",
+      "result_snapshot": "versions/867-02-after.json",
+      "findings": "墓の位置、墓の主と父子関係、盗賊が開いた場所と持ち去った物を順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0f619d49b8bde1b7601b53e913c64274b5b3594bf67a40143fe8aa0a70cae305",
+      "result_sha256": "286f55c4c10377d947ad14ba02ab2452add7ee5cf54f3577b5c25454f3fb6d06",
+      "target_snapshot": "versions/867-03-before.json",
+      "result_snapshot": "versions/867-03-after.json",
+      "findings": "日付・干支と人名、地名、官職の読みを底本と比較文献の保存画像・本文に照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "286f55c4c10377d947ad14ba02ab2452add7ee5cf54f3577b5c25454f3fb6d06",
+      "result_sha256": "07a19d662bef2ac1352ac19faeee031c2750e85c163232155fdb56c098afce52",
+      "target_snapshot": "versions/867-04-before.json",
+      "result_snapshot": "versions/867-04-after.json",
+      "findings": "追捕と事件をめぐる人々の受け止めを段落末で分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "07a19d662bef2ac1352ac19faeee031c2750e85c163232155fdb56c098afce52",
+      "result_sha256": "3e13425553714bff40bec74b8e0fde51c013e7a293c5dafc150cfa0a35e79fcc",
+      "target_snapshot": "versions/867-05-before.json",
+      "result_snapshot": "versions/867-05-after.json",
+      "findings": "記事の日時、列の切れ目、前後の日条、および主要な語句自体を原文と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3e13425553714bff40bec74b8e0fde51c013e7a293c5dafc150cfa0a35e79fcc",
+      "result_sha256": "42da48b5354a6f5830d72d01680388ae3733087d432388a8e3ec82eb6a869df3",
+      "target_snapshot": "versions/867-06-before.json",
+      "result_snapshot": "versions/867-06-after.json",
+      "findings": "国名「相摸」と、十八日条の狐を結びつけた記録が伝聞であることを注に保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "42da48b5354a6f5830d72d01680388ae3733087d432388a8e3ec82eb6a869df3",
+      "result_sha256": "42da48b5354a6f5830d72d01680388ae3733087d432388a8e3ec82eb6a869df3",
+      "target_snapshot": "versions/867-07-before.json",
+      "result_snapshot": "versions/867-07-after.json",
+      "findings": "当該話固有の資料差異、書状の宛先または葬送の記録の語句を機械検査と実見の両方で再照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "42da48b5354a6f5830d72d01680388ae3733087d432388a8e3ec82eb6a869df3",
+      "result_sha256": "ee459cffcc22ab10a5594203f4f7007094f97e980c8ab0b6871e0c808f6fd110",
+      "target_snapshot": "versions/867-08-before.json",
+      "result_snapshot": "versions/867-08-after.json",
+      "findings": "読者が出来事を見つけやすい題に整え、記事日と資料の順序を保った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ee459cffcc22ab10a5594203f4f7007094f97e980c8ab0b6871e0c808f6fd110",
+      "result_sha256": "ad7470c516bdf39c0f65fb4e3ed3d1a7f928f9b3f8fb7b03ac79cd38acb3c358",
+      "target_snapshot": "versions/867-09-before.json",
+      "result_snapshot": "versions/867-09-after.json",
+      "findings": "先ごろ狐が死んでいた時が事件の始まりだと見たという原文の叙述を、因果を断定せず訳した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ad7470c516bdf39c0f65fb4e3ed3d1a7f928f9b3f8fb7b03ac79cd38acb3c358",
+      "result_sha256": "ad7470c516bdf39c0f65fb4e3ed3d1a7f928f9b3f8fb7b03ac79cd38acb3c358",
+      "target_snapshot": "versions/867-10-before.json",
+      "result_snapshot": "versions/867-10-after.json",
+      "findings": "底本全字の段落対応、最終訳文の論点、表示ルビと典拠台帳の一致を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8417,
+      "canvas": 369,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙辰",
+      "reading": "ひのえたつ",
+      "source_id": 8417,
+      "canvas": 369,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "景能",
+      "reading": "かげよし",
+      "source_id": 8417,
+      "canvas": 369,
+      "locations": "p-01",
+      "reading_basis": "底本の傍訓カゲヨシ。十一月十八日条の同じ人物名とも照合。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/369",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "7d769b746332f715e3d78fcc2e7d4700091e7133076e76979a2136bc5a3537d0",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "相模",
+      "reading": "さがみ",
+      "source_id": 8417,
+      "canvas": 369,
+      "locations": "p-01",
+      "reading_basis": "底本は「相摸國」、地名としての通常の読みと既刊第490話の同語を照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/490.html",
+      "source_snapshot": "references/published-490.json",
+      "source_sha256": "5049a1dceb942843acd80481b40a635cdc3887ee6adab1fda63e528b2b6e97bf",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "豊田",
+      "reading": "とよた",
+      "source_id": 8417,
+      "canvas": 369,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本の「豊田」にトヨタ。次列の庄に続く。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/369",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "7d769b746332f715e3d78fcc2e7d4700091e7133076e76979a2136bc5a3537d0",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "景宗",
+      "source_id": 8417,
+      "canvas": 369,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/369",
+      "source_snapshot": "references/369-left-review.jpg",
+      "source_sha256": "5d48e7e79fb42614482903787b14919c369302393d86007a9dac9e573399a6b6",
+      "reason": "底本で宗の傍訓ムネを確認したが、この列で名全体の確実な訓は示されていない。",
+      "note": "根拠のある表記を本文に置き、この箇所に推測のルビを付けない。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      369
+    ],
+    "scan_sha256": {
+      "369": "a2848aeb3435ed83d980e7edbc57bdc81d52d7668e930dd417c8e0d27f4ff137"
+    },
+    "evidence_file": "867-facsimile-review.md",
+    "evidence_sha256": "c62cc15835eea59df710a07090721eb81f2552de588df85dc0980c3bb6c73b20",
+    "findings": "国書DBの影印[369]で8417〜8420の全4列84字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1185912cee76505223be0a8dc309e1d9f77467c3ffb00fc0ff282c3cdfe5a925",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "369-left-review.jpg": "5d48e7e79fb42614482903787b14919c369302393d86007a9dac9e573399a6b6",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "published-490.json": "5049a1dceb942843acd80481b40a635cdc3887ee6adab1fda63e528b2b6e97bf",
+      "source-lines.json": "7d769b746332f715e3d78fcc2e7d4700091e7133076e76979a2136bc5a3537d0"
+    }
+  },
+  "final_manuscript_sha256": "ad7470c516bdf39c0f65fb4e3ed3d1a7f928f9b3f8fb7b03ac79cd38acb3c358",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

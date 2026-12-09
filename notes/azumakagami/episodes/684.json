@@ -1,0 +1,303 @@
+{
+  "number": 684,
+  "chapter": 3,
+  "title": "御所の心経会",
+  "title_html": "<ruby>御所<rt>ごしょ</rt></ruby>の<ruby>心経会<rt>しんぎょうえ</rt></ruby>",
+  "date_label": "文治三年（一一八七）正月八日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年（一一八七）正月八日",
+  "summary": "文治三年正月八日。御所で心経会が開かれた。導師を務めたのは法橋の行慈だったという。",
+  "period": "巻7・文治三年正月八日",
+  "translated": "2026-12-09",
+  "source_start": 6705,
+  "source_end": 6705,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "正月八日",
+      "heading": "正月八日",
+      "weather": "庚戌",
+      "source_start": 6705,
+      "source_end": 6705,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>御所<rt>ごしょ</rt></ruby>で<ruby>心経会<rt>しんぎょうえ</rt></ruby>が開かれた。<ruby>導師<rt>どうし</rt></ruby>を務めたのは、<ruby>法橋<rt>ほっきょう</rt></ruby>の<ruby>行慈<rt>ぎょうじ</rt></ruby>だったという。",
+          "source_ids": [
+            6705
+          ],
+          "source_spans": [
+            {
+              "source_id": 6705,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>庚戌<rt>かのえいぬ</rt></ruby>は正月八日の干支です。底本の「<ruby>営中<rt>えいちゅう</rt></ruby>」はここでは<ruby>御所<rt>ごしょ</rt></ruby>と訳しました。<ruby>心経会<rt>しんぎょうえ</rt></ruby>は<ruby>般若心経<rt>はんにゃしんぎょう</rt></ruby>を読む仏事です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>・<a href=\"https://kotobank.jp/word/%E5%BF%83%E7%B5%8C%E4%BC%9A\">心経会の辞書項目</a>",
+    "<ruby>導師<rt>どうし</rt></ruby>は仏事を進める僧です。<ruby>法橋<rt>ほっきょう</rt></ruby>は<ruby>行慈<rt>ぎょうじ</rt></ruby>の僧位を示します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/297\">底本1頁6列</a>・<a href=\"https://kotobank.jp/word/%E6%B3%95%E6%A9%8B\">法橋の辞書項目</a>"
+  ],
+  "image": {
+    "file": "684-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "心経会（想像図）",
+    "alt": "板敷の部屋の奥に僧が背を向けて座り、そばで小さな火がともっている。",
+    "focus_y": 0.46
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "48770c872426b847711a2ccc1bf25c7f66aeb6feeb989a273bcc22d874c2c2d2",
+      "result_sha256": "ee2bcfced403537e0f35fb0a9e189b9acf8a39eed9bf8de306765efbc502b6ce",
+      "target_snapshot": "versions/684-01-before.json",
+      "result_snapshot": "versions/684-01-after.json",
+      "findings": "297左1頁6列の23字を実見。表題、年記、月首、元日条を前話、十二日条を次話として除外。云云の字面を残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ee2bcfced403537e0f35fb0a9e189b9acf8a39eed9bf8de306765efbc502b6ce",
+      "result_sha256": "bcc7b5d3e301cbff9ced362c44d585068c9c9fcb7dc773193387754db86dfaab",
+      "target_snapshot": "versions/684-02-before.json",
+      "result_snapshot": "versions/684-02-after.json",
+      "findings": "場所・法会・導師の順を保ち、結びを伝聞とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "bcc7b5d3e301cbff9ced362c44d585068c9c9fcb7dc773193387754db86dfaab",
+      "result_sha256": "af746ef8b645adcb9578c67f5234340433fb2e89364b8e153222069badd3b622",
+      "target_snapshot": "versions/684-03-before.json",
+      "result_snapshot": "versions/684-03-after.json",
+      "findings": "営中、心経会、行慈、法橋の読みを底本の傍訓と同日比較訓・辞典で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "af746ef8b645adcb9578c67f5234340433fb2e89364b8e153222069badd3b622",
+      "result_sha256": "d387965ae55851bbfdd1ac4456f927c0b8958e76b7a9a39e70495fd6d15ede1b",
+      "target_snapshot": "versions/684-04-before.json",
+      "result_snapshot": "versions/684-04-after.json",
+      "findings": "誰が会を開いたかは補わず、法橋が名とは別の位であることを表現した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d387965ae55851bbfdd1ac4456f927c0b8958e76b7a9a39e70495fd6d15ede1b",
+      "result_sha256": "87308f48f43bd03d51921368615644a988e2689b2238bd3939c902443773a935",
+      "target_snapshot": "versions/684-05-before.json",
+      "result_snapshot": "versions/684-05-after.json",
+      "findings": "文治三年正月八日庚戌、冊五巻七を確認。巻頭・正月の月首は前話に置き、この記事を八日条だけとした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "87308f48f43bd03d51921368615644a988e2689b2238bd3939c902443773a935",
+      "result_sha256": "c315f3895d0d0c21bd3277a52bd9399eb0c2e00b0b84dc8430d4eb0ffdf8c909",
+      "target_snapshot": "versions/684-06-before.json",
+      "result_snapshot": "versions/684-06-after.json",
+      "findings": "法会を記す文と務めた人を記す文に分け、役の説明を簡潔にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c315f3895d0d0c21bd3277a52bd9399eb0c2e00b0b84dc8430d4eb0ffdf8c909",
+      "result_sha256": "1b9f4117d18db40c1e5da5cd2a6215a9435275ff3c24295106b674e089b23080",
+      "target_snapshot": "versions/684-07-before.json",
+      "result_snapshot": "versions/684-07-after.json",
+      "findings": "営中は同日比較訳の御所。心経会と法橋を辞典で確認。云云を伝聞の結びとし、参列者や導師の動作は補わなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1b9f4117d18db40c1e5da5cd2a6215a9435275ff3c24295106b674e089b23080",
+      "result_sha256": "fb246c42fd62b9db8fc4f208ebece39d5c04d516ea4fed591c6cb5d1eae98e6c",
+      "target_snapshot": "versions/684-08-before.json",
+      "result_snapshot": "versions/684-08-after.json",
+      "findings": "場所と法会を話題にし、参加者の情報を題で先取りしない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "fb246c42fd62b9db8fc4f208ebece39d5c04d516ea4fed591c6cb5d1eae98e6c",
+      "result_sha256": "8a49fc9f02f7db04bd6c807746729b659a5c89b2156df36f00a2764b878b2660",
+      "target_snapshot": "versions/684-09-before.json",
+      "result_snapshot": "versions/684-09-after.json",
+      "findings": "短い日条を通読し、開かれた場所、行われた儀礼、導師と僧位が自然に追えるよう全文と初出ルビを整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8a49fc9f02f7db04bd6c807746729b659a5c89b2156df36f00a2764b878b2660",
+      "result_sha256": "8a49fc9f02f7db04bd6c807746729b659a5c89b2156df36f00a2764b878b2660",
+      "target_snapshot": "versions/684-10-before.json",
+      "result_snapshot": "versions/684-10-after.json",
+      "findings": "第五推敲稿を6列と前後境界へ再照合。日付、場所、法会、僧名と位、伝聞、挿絵p-01、巻扉・年記との分離を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "元号辞典と同日条の暦注。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "底本の干支と国立国会図書館の六十干支表。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "営中",
+      "reading": "えいちゅう",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/%E5%96%B6%E4%B8%AD",
+      "reading_basis": "同日比較訓えいちゅう、辞典の主君の居所の義。",
+      "source_snapshot": "references/ychu.html",
+      "source_sha256": "8585f67dd736b6926b78774c8f666e5b809313d977644dc94844abbb586cb510",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "御所",
+      "reading": "ごしょ",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/%E5%BE%A1%E6%89%80",
+      "reading_basis": "同日比較訳は営中を御所とする。辞典の見出し。",
+      "source_snapshot": "references/gosho.html",
+      "source_sha256": "f699dfea436821eae16f481f451b2c3f57cb979353089a81a607ca8439e62400",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]、p-01、title"
+    },
+    {
+      "term": "心経会",
+      "reading": "しんぎょうえ",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/%E5%BF%83%E7%B5%8C%E4%BC%9A",
+      "reading_basis": "底本ギヤウヱ、同日比較訓しんぎょうえ、辞典の見出し。辞書が引く吾妻鏡の用例は前年。",
+      "source_snapshot": "references/shingyoe.html",
+      "source_sha256": "af053f96a5698d309f0c7aad15be57f6c507dc9db2ddad8cf0c95a9d1bd31391",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]、p-01、title"
+    },
+    {
+      "term": "般若心経",
+      "reading": "はんにゃしんぎょう",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/%E8%88%AC%E8%8B%A5%E5%BF%83%E7%B5%8C",
+      "reading_basis": "心経会で読誦する経の名。辞典の見出し。",
+      "source_snapshot": "references/shingyo.html",
+      "source_sha256": "d8ad3bbf874e568fd01717f15f994e6887d4e92034174becc8c1e21d5203c61c",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/%E5%B0%8E%E5%B8%AB",
+      "reading_basis": "同日比較訓どうし、辞典に法会を進める僧の義。",
+      "source_snapshot": "references/doushi.html",
+      "source_sha256": "c1dd7d7038737c31e96171acfc0dc8459f0d6f982f42668e8fac33a072144e0a",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]、p-01"
+    },
+    {
+      "term": "行慈",
+      "reading": "ぎょうじ",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/%E8%A1%8C%E6%85%88",
+      "reading_basis": "当日底本ギヤウジと比較訓ぎょうじ。辞典の人名の見出し。",
+      "source_snapshot": "references/gyoji.html",
+      "source_sha256": "b67d7510bafcdcc36e427b99f203e392fd157150a58ea8a39085b513e2037063",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]、p-01"
+    },
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 6705,
+      "canvas": 297,
+      "source": "https://kotobank.jp/word/%E6%B3%95%E6%A9%8B",
+      "reading_basis": "底本ホツキヤウ、当日比較訓ほっきょう、辞典の僧位の義。",
+      "source_snapshot": "references/hokkyo.html",
+      "source_sha256": "1e338034a6be90bb6070dea0a4f62f0678a0d4edfa651380f5fc5bbd9ea06c33",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]、p-01"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      297
+    ],
+    "scan_sha256": {
+      "297": "fc8852ca78aacd70b602fd91a9c1a36f63bec80496dd6c7240e9e9461a8dd446"
+    },
+    "evidence_file": "684-facsimile-review.md",
+    "evidence_sha256": "7246e5ac1fe90ad018603271f791f2018a07048d8387c27f7c914ad705ade4f1",
+    "findings": "297コマ左1頁6列1列23字。巻七表題・文治三年年記・月首・元日条と、八日の庚戌・営中の心経会・行慈法橋、十二日条の境界を照合。八日の本文だけを採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "89c92b386e84dd680c8af3273a5bd9c558177c9c2eae1e0536f4eec69d583a6a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "ef4b6b66d86e2d9730d2694cc529099b4cc1dd6ad1ef816125584d7e5ed340ec",
+    "comparison_biglobe_sha256": "cf82647dc1ce7107cfe7ff0ba84fe47dd8394fa682ac06102a58b4ceacff1669"
+  },
+  "final_manuscript_sha256": "8a49fc9f02f7db04bd6c807746729b659a5c89b2156df36f00a2764b878b2660",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,270 @@
+{
+  "number": 595,
+  "chapter": 3,
+  "title": "御所で薬師経を読む",
+  "title_html": "御所で<ruby>薬師経<rt>やくしきょう</rt></ruby>を読む",
+  "date_label": "文治二年（一一八六）五月八日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）五月八日",
+  "summary": "文治二年五月八日。御所で薬師経百巻の転読が行われ、鶴岡の供僧たちが務めたと伝わる。",
+  "period": "巻6・文治二年五月八日",
+  "translated": "2026-12-09",
+  "source_start": 5902,
+  "source_end": 5903,
+  "source_volume": 6,
+  "physical_book": 4,
+  "sections": [
+    {
+      "date": "五月八日",
+      "heading": "五月八日",
+      "weather": "乙酉",
+      "source_start": 5902,
+      "source_end": 5903,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "御所で、<ruby>薬師経<rt>やくしきょう</rt></ruby>百巻の<ruby>転読<rt>てんどく</rt></ruby>が行われた。それを務めたのは<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>供僧<rt>ぐそう</rt></ruby>たちだったという。",
+          "source_ids": [
+            5902,
+            5903
+          ],
+          "source_spans": [
+            {
+              "source_id": 5902,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 5903,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>乙酉<rt>きのととり</rt></ruby>は五月八日の干支。「営中」は、この文脈では御所を指すと読みました。底本には御所の建物の名はありません。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/260\">底本63頁4列</a>",
+    "<ruby>薬師経<rt>やくしきょう</rt></ruby>は薬師仏について説く経典。<ruby>転読<rt>てんどく</rt></ruby>は経を唱えることで、経題や要所を略読することも指します。この日どう読んだかは記されていません。<ruby>供僧<rt>ぐそう</rt></ruby>は社寺の仏事を務める僧です。 <a href=\"https://kotobank.jp/word/%E8%96%AC%E5%B8%AB%E7%B5%8C\">薬師経</a>・<a href=\"https://kotobank.jp/word/%E8%BB%A2%E8%AA%AD\">転読</a>・<a href=\"https://kotobank.jp/word/%E4%BE%9B%E5%83%A7\">供僧</a>"
+  ],
+  "image": {
+    "file": "595-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "読経を待つ経巻（想像図）",
+    "alt": "木の盆の上に、ひもで結んだ巻物がいくつか置かれている。",
+    "focus_y": 0.59
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2ada91bd91cde6d80871df00f599eac207896fe01dd70735f263ca9a878c9e7a",
+      "result_sha256": "50e6a9e7bda90510229b209be848e854e70bbbcaa53c65188805b83d0a6311a2",
+      "target_snapshot": "versions/595-01-before.json",
+      "result_snapshot": "versions/595-01-after.json",
+      "findings": "260左63頁4〜5列と前後列を影印で照合。薬師経百巻、供僧と等の列継ぎ、文末の云云を復元した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "50e6a9e7bda90510229b209be848e854e70bbbcaa53c65188805b83d0a6311a2",
+      "result_sha256": "ba023b1799715477eeaf77fe9ec7a1b0304bd2b0718b60da8ff840fdfa11d42f",
+      "target_snapshot": "versions/595-02-before.json",
+      "result_snapshot": "versions/595-02-after.json",
+      "findings": "読経と奉仕の順に二文に置き、読誦の主体を源頼朝個人に限定しない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ba023b1799715477eeaf77fe9ec7a1b0304bd2b0718b60da8ff840fdfa11d42f",
+      "result_sha256": "9ef986f24f043ddc78d107e3bd6214b3c2d3180d9db5d60aeb224f19947553d5",
+      "target_snapshot": "versions/595-03-before.json",
+      "result_snapshot": "versions/595-03-after.json",
+      "findings": "薬師経・鶴岳・供僧を底本傍訓、比較訓、辞典で照合。「鶴岡」は標準欄と既刊の表記。元号を整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9ef986f24f043ddc78d107e3bd6214b3c2d3180d9db5d60aeb224f19947553d5",
+      "result_sha256": "e178ef6f9eb4402aa0c205699cb12d5c8db12d96047883b6f5c630a364c60655",
+      "target_snapshot": "versions/595-04-before.json",
+      "result_snapshot": "versions/595-04-after.json",
+      "findings": "御所と儀礼を先に置き、鶴岡は僧の所属であるとわかるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e178ef6f9eb4402aa0c205699cb12d5c8db12d96047883b6f5c630a364c60655",
+      "result_sha256": "8fd28bc49368f1f62f063be3a003521a82ec2bb693b8124fb174a6a1ea1ba204",
+      "target_snapshot": "versions/595-05-before.json",
+      "result_snapshot": "versions/595-05-after.json",
+      "findings": "五月八日乙酉の旧暦日・干支、百巻の数、次の九日条との境を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8fd28bc49368f1f62f063be3a003521a82ec2bb693b8124fb174a6a1ea1ba204",
+      "result_sha256": "a02942533ed43432aad9c6944223d4172d22089a841797f625262d8d663ed98e",
+      "target_snapshot": "versions/595-06-before.json",
+      "result_snapshot": "versions/595-06-after.json",
+      "findings": "奉仕の行為を先の読経に結び付け、二文目の息を短くした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a02942533ed43432aad9c6944223d4172d22089a841797f625262d8d663ed98e",
+      "result_sha256": "ce47586f5d7b77a074aac57bd19f478727ecfa3db0d7a57dbd9479538057a840",
+      "target_snapshot": "versions/595-07-before.json",
+      "result_snapshot": "versions/595-07-after.json",
+      "findings": "営中の語義を照合。転読は略読と読誦の双方があり、具体的な読誦方式を断定せず説明を注に置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ce47586f5d7b77a074aac57bd19f478727ecfa3db0d7a57dbd9479538057a840",
+      "result_sha256": "bd9e31d68db2624a0bc07250d8f9ea10694b14d9815af47fe9607e6c8e83e412",
+      "target_snapshot": "versions/595-08-before.json",
+      "result_snapshot": "versions/595-08-after.json",
+      "findings": "読者が場所と出来事を把握できる題に改めた。画像に建物の固有名を入れない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "bd9e31d68db2624a0bc07250d8f9ea10694b14d9815af47fe9607e6c8e83e412",
+      "result_sha256": "a870dc58bdc99ab0c114556f9086056e3bbc9b12a517ef5e38634122ea39c459",
+      "target_snapshot": "versions/595-09-before.json",
+      "result_snapshot": "versions/595-09-after.json",
+      "findings": "二文を通読し、供僧が奉仕したという記録の結びを明瞭にした。本文と題の典拠付き読みを揃えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a870dc58bdc99ab0c114556f9086056e3bbc9b12a517ef5e38634122ea39c459",
+      "result_sha256": "a870dc58bdc99ab0c114556f9086056e3bbc9b12a517ef5e38634122ea39c459",
+      "target_snapshot": "versions/595-10-before.json",
+      "result_snapshot": "versions/595-10-after.json",
+      "findings": "第五推敲稿を同じ2列に対照。日付・百巻・供僧・伝聞、挿絵位置・訳注を最終確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 5902,
+      "canvas": 260,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "元号辞典と同日条の暦注。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    },
+    {
+      "term": "乙酉",
+      "reading": "きのととり",
+      "source_id": 5902,
+      "canvas": 260,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "底本の干支と国立国会図書館の六十干支表。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "薬師経",
+      "reading": "やくしきょう",
+      "source_id": 5902,
+      "canvas": 260,
+      "source": "https://kotobank.jp/word/%E8%96%AC%E5%B8%AB%E7%B5%8C",
+      "reading_basis": "デジタル大辞泉の見出し、加藤の同日比較訓「やくしきょう」。",
+      "source_snapshot": "references/yakushi.html",
+      "source_sha256": "129ad3c4b07c6822d859db83cbc0fd993e06233a8de8de7cf4f4294282a548bc",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]、p-01、title"
+    },
+    {
+      "term": "転読",
+      "reading": "てんどく",
+      "source_id": 5902,
+      "canvas": 260,
+      "source": "https://kotobank.jp/word/%E8%BB%A2%E8%AA%AD",
+      "reading_basis": "底本テンドク、辞典見出し。",
+      "source_snapshot": "references/tendoku.html",
+      "source_sha256": "c19d5faa7448e2fc318d2e08aca65fec51572214bd9f44def4e18b5cc583b1bd",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]、p-01"
+    },
+    {
+      "term": "供僧",
+      "reading": "ぐそう",
+      "source_id": 5902,
+      "canvas": 260,
+      "source": "https://kotobank.jp/word/%E4%BE%9B%E5%83%A7",
+      "reading_basis": "底本クゾウは濁点無標記。加藤同日訓ぐそう、デジタル大辞泉の見出しグソウ。",
+      "source_snapshot": "references/ku-so.html",
+      "source_sha256": "386d46347d50d0573ef04994027a93bb6a9c28f1d507dda3333aa061a4bb050f",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]、p-01"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 5902,
+      "canvas": 260,
+      "source": "https://kotobank.jp/word/%E9%B6%B4%E5%B2%A1%E5%85%AB%E5%B9%A1%E5%AE%AE",
+      "reading_basis": "底本鶴岳、標準欄鶴岡、鶴岡八幡宮の辞書見出し。",
+      "source_snapshot": "references/tsurugaoka.html",
+      "source_sha256": "d9b17a7670e66a6ca4565d5ac35441fbdc5db9ae111348d283f42a67475264d2",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      260
+    ],
+    "scan_sha256": {
+      "260": "f4944d2f39aae31f4bd53d382d9c53d046900abd8d197401c1c1f9df91719ccb"
+    },
+    "evidence_file": "595-facsimile-review.md",
+    "evidence_sha256": "df158cf5f2ddca620c3cad15af8951980a9c4f5691bee6627eff2077d13322d7",
+    "findings": "影印260左63頁4〜5列の2列30字を実見。前の五月三日末と次の五月九日頭も確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9a2a375171235c715a55fa2dea5384225feb3ec6fe96328603cbff31f64ac3d3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "2502282fc84cdfb7512e05e0683d693a007e72c25dbe964a75446f60cdc7fc7c",
+    "comparison_biglobe_sha256": "3d6a210f9a84c68c53dd2c8efdb1125cfe7d6bd6c669206b607eb0a4512a3e37"
+  },
+  "final_manuscript_sha256": "a870dc58bdc99ab0c114556f9086056e3bbc9b12a517ef5e38634122ea39c459",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

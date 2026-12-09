@@ -1,0 +1,357 @@
+{
+  "number": 590,
+  "chapter": 3,
+  "title": "貢ぎ物は鎌倉を経て",
+  "date_label": "文治二年（一一八六）四月二十四日",
+  "period": "巻6・文治二年四月二十四日",
+  "source_start": 5848,
+  "source_end": 5853,
+  "translated": "2026-12-09",
+  "summary": "陸奥の秀衡の請文が鎌倉へ届いた。馬や金をまず鎌倉へ送り、そこから京都へ届けるという。",
+  "notes": [
+    "底本は「国土貢印」とし、国書データベースの校異に「印」と「予」の違いがあります。ここでは「印」を底本どおり「しるし」と訳しました。「御館」はこの書状での秀衡への呼びかけです。",
+    "<ruby>辛未<rt>かのとひつじ</rt></ruby>はこの日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>"
+  ],
+  "sections": [
+    {
+      "date": "四月二十四日",
+      "heading": "四月二十四日",
+      "weather": "辛未",
+      "source_start": 5848,
+      "source_end": 5853,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>陸奥<rt>むつ</rt></ruby>の守<ruby>秀衡<rt>ひでひら</rt></ruby>入道の<ruby>請文<rt>うけぶみ</rt></ruby>が届いた。馬や金などの貢ぎ物は、まず鎌倉へ納め、そこから京都へ届けてもらうと記してあったという。",
+          "quoted_document": false,
+          "source_ids": [
+            5848,
+            5849
+          ],
+          "source_spans": [
+            {
+              "source_id": 5848,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 5849,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この請文は、頼朝が先日出した書状への返答である。その書状の趣旨はこうだった。",
+          "quoted_document": false,
+          "source_ids": [
+            5850
+          ],
+          "source_spans": [
+            {
+              "source_id": 5850,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>御館<rt>みたち</rt></ruby>は奥六郡の主で、私は東海道の<ruby>惣官<rt>そうかん</rt></ruby>です。魚と水のように、離れがたい間柄でありたいものです。ただ、道のりが遠く、便りを交わそうにも手だてがありません。",
+          "quoted_document": true,
+          "source_ids": [
+            5850,
+            5851
+          ],
+          "source_spans": [
+            {
+              "source_id": 5850,
+              "start": 8,
+              "end": 24
+            },
+            {
+              "source_id": 5851,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "また、貢ぎ物の馬や金は国土が納めるしるしです。取り仕切るのは、私の役目ではありませんか。今年からすぐ、私が取り次いでお届けします。これは<ruby>勅定<rt>ちょくじょう</rt></ruby>の趣旨を守ることでもあります。",
+          "quoted_document": true,
+          "source_ids": [
+            5851,
+            5852,
+            5853
+          ],
+          "source_spans": [
+            {
+              "source_id": 5851,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 5852,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 5853,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-05",
+          "html": "そう書いて、奥の御館へ伝えたという。",
+          "quoted_document": false,
+          "source_ids": [
+            5853
+          ],
+          "source_spans": [
+            {
+              "source_id": 5853,
+              "start": 13,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）四月二十四日",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "05f7d4a6261d2c43468140dc321e1eae05bc4a44904dcef5928ab8f67c47da7a",
+      "result_sha256": "a713af6eb356d338539db809596c4a9f6a9fa68386714965a6e1998fbc551a01",
+      "target_snapshot": "versions/590-01-before.json",
+      "result_snapshot": "versions/590-01-after.json",
+      "findings": "返書の到来と先行書状を別段落にし、時の前後を明らかにする。"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a713af6eb356d338539db809596c4a9f6a9fa68386714965a6e1998fbc551a01",
+      "result_sha256": "261068e5e6c6bf3701d2515b0da36be3ba3586c6255766c924ca249508ce168b",
+      "target_snapshot": "versions/590-02-before.json",
+      "result_snapshot": "versions/590-02-after.json",
+      "findings": "是去比被下御書を照合し、請文と以前の御書の関係を示す。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "261068e5e6c6bf3701d2515b0da36be3ba3586c6255766c924ca249508ce168b",
+      "result_sha256": "e2823c0349251d015c868e2366904df8746d73fb30f3e64a1ba8f8c7007da32a",
+      "target_snapshot": "versions/590-03-before.json",
+      "result_snapshot": "versions/590-03-after.json",
+      "findings": "魚水思の比喩を残し、二者の関係を現代語の手紙の声に整える。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e2823c0349251d015c868e2366904df8746d73fb30f3e64a1ba8f8c7007da32a",
+      "result_sha256": "34050e89e112b09e277544f825db1e873fc3599dc9f6d634bf12d07814238482",
+      "target_snapshot": "versions/590-04-before.json",
+      "result_snapshot": "versions/590-04-after.json",
+      "findings": "直後の予・東海道惣官、および次段落との人物の対応を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "34050e89e112b09e277544f825db1e873fc3599dc9f6d634bf12d07814238482",
+      "result_sha256": "ee68f043fd457815d5b55f696720fe47c231506aba86e884f666db65ad22a161",
+      "target_snapshot": "versions/590-05-before.json",
+      "result_snapshot": "versions/590-05-after.json",
+      "findings": "隔行程と無所を一息で読みつなぐ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ee68f043fd457815d5b55f696720fe47c231506aba86e884f666db65ad22a161",
+      "result_sha256": "53d94e1b507203bc16cbc3fe94e644f8c26fa5bff2eef041a23cd9743632d719",
+      "target_snapshot": "versions/590-06-before.json",
+      "result_snapshot": "versions/590-06-after.json",
+      "findings": "先可沙汰進鎌倉・可令傳進京都の順と、実際に馬や金が届いた記事ではないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "53d94e1b507203bc16cbc3fe94e644f8c26fa5bff2eef041a23cd9743632d719",
+      "result_sha256": "1f24eb0deb5b00f187a70246e4652ee2febdfc5210103aa2d75b88f38abba0d8",
+      "target_snapshot": "versions/590-07-before.json",
+      "result_snapshot": "versions/590-07-after.json",
+      "findings": "争不管領哉を反問に保ち、引用の語調を整える。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1f24eb0deb5b00f187a70246e4652ee2febdfc5210103aa2d75b88f38abba0d8",
+      "result_sha256": "80a37c3f1c3ec7cdddcd3b0350280572c2c0cd2f6e8251d30fb7d91d80ef1b9c",
+      "target_snapshot": "versions/590-08-before.json",
+      "result_snapshot": "versions/590-08-after.json",
+      "findings": "爲國土貢印の印と予を画像で区別。比喩、官職、奥六郡、勅定の趣旨、云云を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "80a37c3f1c3ec7cdddcd3b0350280572c2c0cd2f6e8251d30fb7d91d80ef1b9c",
+      "result_sha256": "7cad20e6fe22e81d8454ca20add0092d33bc5a2fedd9119a4e3e87bdc172229a",
+      "target_snapshot": "versions/590-09-before.json",
+      "result_snapshot": "versions/590-09-after.json",
+      "findings": "書状の声から記事の語りに戻し、最後に伝聞を置く。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7cad20e6fe22e81d8454ca20add0092d33bc5a2fedd9119a4e3e87bdc172229a",
+      "result_sha256": "70c11b293b241fd8778a633c02d19c553afe96e12576828b032f04057179a951",
+      "target_snapshot": "versions/590-10-before.json",
+      "result_snapshot": "versions/590-10-after.json",
+      "findings": "第五推敲後に258右58頁・左59頁を全列再照合。二通の話者、貢物の経路、御館・予の対応、底本の印、結びを確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "陸奥",
+      "reading": "むつ",
+      "source_id": 5848,
+      "canvas": 258,
+      "source": "https://kotobank.jp/word/%E9%99%B8%E5%A5%A5%E5%9B%BD-140636",
+      "source_snapshot": "references/dict-陸奥国.html",
+      "source_sha256": "dfe2d8a3e86f37f9fa739d1262b8e4da852a086f08c3337e16e898358bad29d6",
+      "reading_basis": "地名辞典の陸奥国の見出し。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "秀衡",
+      "reading": "ひでひら",
+      "source_id": 5848,
+      "canvas": 258,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/258",
+      "source_snapshot": "references/258.jpg",
+      "source_sha256": "d567e7ece40df3f2d16710a6a7e33e7bc1487628e12204f0b2bb6ade5360e2cc",
+      "reading_basis": "底本傍訓ヒデヒラ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "請文",
+      "reading": "うけぶみ",
+      "source_id": 5848,
+      "canvas": 258,
+      "source": "https://kotobank.jp/word/%E8%AB%8B%E6%96%87",
+      "source_snapshot": "references/請文.html",
+      "source_sha256": "7e75f8839b0594f93e111072157374b8d75b11f582cced9baadac78e51b3dbbe",
+      "reading_basis": "国書DB訓読「請ケ文」と国語辞典の見出し。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "御館",
+      "reading": "みたち",
+      "source_id": 5850,
+      "canvas": 258,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/258",
+      "source_snapshot": "references/258.jpg",
+      "source_sha256": "d567e7ece40df3f2d16710a6a7e33e7bc1487628e12204f0b2bb6ade5360e2cc",
+      "reading_basis": "底本傍訓ミタチ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "惣官",
+      "reading": "そうかん",
+      "source_id": 5850,
+      "canvas": 258,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/258",
+      "source_snapshot": "references/258.jpg",
+      "source_sha256": "d567e7ece40df3f2d16710a6a7e33e7bc1487628e12204f0b2bb6ade5360e2cc",
+      "reading_basis": "底本傍訓ソウ、次列の官。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "勅定",
+      "reading": "ちょくじょう",
+      "source_id": 5853,
+      "canvas": 258,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/258",
+      "source_snapshot": "references/258.jpg",
+      "source_sha256": "d567e7ece40df3f2d16710a6a7e33e7bc1487628e12204f0b2bb6ade5360e2cc",
+      "reading_basis": "底本傍訓チヨクヂヨウ。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 5848,
+      "canvas": 258,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号の事典項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "辛未",
+      "reading": "かのとひつじ",
+      "source_id": 5848,
+      "canvas": 258,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と記事冒頭。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "final_manuscript_sha256": "70c11b293b241fd8778a633c02d19c553afe96e12576828b032f04057179a951",
+  "development_status": "editorial_complete_art_review_pending",
+  "scan_verification": {
+    "scans": [
+      258
+    ],
+    "scan_sha256": {
+      "258": "d567e7ece40df3f2d16710a6a7e33e7bc1487628e12204f0b2bb6ade5360e2cc"
+    },
+    "evidence_file": "590-facsimile-review.md",
+    "evidence_sha256": "0c1d9544421498c1bd599e744de2f2277bd8c1a327140e63f4925aa9767cb5ba",
+    "findings": "翻刻5848〜5853を画像で全列照合し、段落の文字範囲を検査。"
+  },
+  "image": {
+    "file": "590-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鎌倉に届いた請文（想像図）",
+    "alt": "淡い光が差す敷物の上に、折り畳んだ紙が一枚置かれている。",
+    "focus_y": 0.59
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "number": 1005,
+  "chapter": 3,
+  "title": "恩賞を辞退する返事",
+  "period": "巻9・文治五年十一月六日",
+  "date_label": "文治五年（一一八九）十一月六日",
+  "summary": "文治五年十一月六日。頼朝は帥中納言への返事を飛脚に託し、恩賞を辞退します。",
+  "translated": "2026-12-10",
+  "source_start": 9867,
+  "source_end": 9869,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十一月六日",
+      "heading": "飛脚に託した返事",
+      "weather": "壬戌",
+      "source_start": 9867,
+      "source_end": 9869,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝の<ruby>飛脚<rt>ひきゃく</rt></ruby>が都へ戻るので、<ruby>帥中納言<rt>そちのちゅうなごん</rt></ruby>への返事を託しました。頼朝は恩賞を辞退しましたが、<ruby>御家人<rt>ごけにん</rt></ruby>のうち手柄を立てた者は、後で名を書き記して知らせると、返事にはあったそうです。",
+          "source_ids": [
+            9867,
+            9868,
+            9869
+          ],
+          "source_spans": [
+            {
+              "source_id": 9867,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 9868,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 9869,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十一月六日の干支は<ruby>壬戌<rt>みずのえいぬ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "帥中納言は吉田経房の呼び名です。底本と比較本文で返り点の位置は異なりますが、ここは帥中納言に宛てた返事として訳しました。頼朝自身の辞退と、後日伝える御家人の功を区別しています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/434\">底本影印</a> <a href=\"https://djnaoyaman.github.io/kuranpo/azumakagami/915.html\">第915話</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "都へ帰る飛脚に寄せて（想像図）",
+    "alt": "すすきの生える野道を、烏帽子をかぶった使いが遠くへ歩いていく。",
+    "focus_y": 0.58,
+    "file": "1005-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十一月六日",
+  "title_html": "恩賞を辞退する返事",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c01a8c8cb3c243ff144d53d9f8c029464a65c2b8a020da9da8fd34af561dd624",
+      "result_sha256": "174efb4fe443030d317445f27c29d0d7253f8834afb6f7fccdd2546c4a7cb6f9",
+      "target_snapshot": "versions/1005-01-before.json",
+      "result_snapshot": "versions/1005-01-after.json",
+      "findings": "434コマ右114頁頭3列を実見し、帥中納言御／報の改列と次の「七日」を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "174efb4fe443030d317445f27c29d0d7253f8834afb6f7fccdd2546c4a7cb6f9",
+      "result_sha256": "584fa2fafd061fb71a60f7324ef1eae513b431c2c3c2cf985512391f02336db3",
+      "target_snapshot": "versions/1005-02-before.json",
+      "result_snapshot": "versions/1005-02-after.json",
+      "findings": "飛脚の帰洛と返書の託送を続け、文章から当事者が追えるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "584fa2fafd061fb71a60f7324ef1eae513b431c2c3c2cf985512391f02336db3",
+      "result_sha256": "790b0985b6a5925a63afbf50d8e5f95a1cef2f8a8ce40eee6d34ef0d7fca1b32",
+      "target_snapshot": "versions/1005-03-before.json",
+      "result_snapshot": "versions/1005-03-after.json",
+      "findings": "壬戌の刻字を確認し、帥中納言・飛脚・御家人は既刊第997話の用例と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "790b0985b6a5925a63afbf50d8e5f95a1cef2f8a8ce40eee6d34ef0d7fca1b32",
+      "result_sha256": "51839a8115ef4d1786ec418f18c2e8ec891c83e16bca0b193f3ac80abc0d54eb",
+      "target_snapshot": "versions/1005-04-before.json",
+      "result_snapshot": "versions/1005-04-after.json",
+      "findings": "官職を用語注で補い、辞退と勲功の申告を一つの返事の中で区別した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "51839a8115ef4d1786ec418f18c2e8ec891c83e16bca0b193f3ac80abc0d54eb",
+      "result_sha256": "51839a8115ef4d1786ec418f18c2e8ec891c83e16bca0b193f3ac80abc0d54eb",
+      "target_snapshot": "versions/1005-05-before.json",
+      "result_snapshot": "versions/1005-05-after.json",
+      "findings": "帥中納言御報の返り点が比較本文と異なる所見を、版面どおりの原文と分けて記載。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "51839a8115ef4d1786ec418f18c2e8ec891c83e16bca0b193f3ac80abc0d54eb",
+      "result_sha256": "d7d523167cf79a6cb74ff81b14134f6d9e903e19f27f7e380b5ecf375e443925",
+      "target_snapshot": "versions/1005-06-before.json",
+      "result_snapshot": "versions/1005-06-after.json",
+      "findings": "返り点と経房の実名の手掛かりを注に残し、本文には史料にない実名を入れない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d7d523167cf79a6cb74ff81b14134f6d9e903e19f27f7e380b5ecf375e443925",
+      "result_sha256": "d7d523167cf79a6cb74ff81b14134f6d9e903e19f27f7e380b5ecf375e443925",
+      "target_snapshot": "versions/1005-07-before.json",
+      "result_snapshot": "versions/1005-07-after.json",
+      "findings": "恩賞を辞退する立場と、御家人の勲功を書き送ることの主体・時期を分ける。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d7d523167cf79a6cb74ff81b14134f6d9e903e19f27f7e380b5ecf375e443925",
+      "result_sha256": "2d5fc365620c5aa09872ce19f89537ee4357ffab5b012c41928629d04338677a",
+      "target_snapshot": "versions/1005-08-before.json",
+      "result_snapshot": "versions/1005-08-after.json",
+      "findings": "返事の主眼が分かる「恩賞を辞退する返事」に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2d5fc365620c5aa09872ce19f89537ee4357ffab5b012c41928629d04338677a",
+      "result_sha256": "403b177cd32e7dc5aee41409213354dfcab2e497bd8fe50488b77007689a4d26",
+      "target_snapshot": "versions/1005-09-before.json",
+      "result_snapshot": "versions/1005-09-after.json",
+      "findings": "結びを「返事にはあったそうです」として伝聞を保ち、後日申告との順を整えた。 都に戻る飛脚に手紙を託した場面を前に出し、次の記事の内容を足さない見出しにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "403b177cd32e7dc5aee41409213354dfcab2e497bd8fe50488b77007689a4d26",
+      "result_sha256": "403b177cd32e7dc5aee41409213354dfcab2e497bd8fe50488b77007689a4d26",
+      "target_snapshot": "versions/1005-10-before.json",
+      "result_snapshot": "versions/1005-10-after.json",
+      "findings": "三列と訳を照合し、都へ戻る飛脚、宛先、辞退、御家人を後で書き知らせる四点を確認。 追加した見出しを再校正し、原稿との対応と実HTMLの本文見出し・原文見出しの表示を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9867,
+      "canvas": 434,
+      "locations": "date_label_html",
+      "reading_basis": "刊本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "壬戌",
+      "reading": "みずのえいぬ",
+      "source_id": 9867,
+      "canvas": 434,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 9867,
+      "canvas": 434,
+      "locations": "p-01",
+      "reading_basis": "第997話の使者の表記・読み。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/997.html",
+      "source_snapshot": "references/997-reading-ledger.json",
+      "source_sha256": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "帥中納言",
+      "reading": "そちのちゅうなごん",
+      "source_id": 9867,
+      "canvas": 434,
+      "locations": "p-01",
+      "reading_basis": "同じ文治五年巻九の第997話の採用形。第915話の経房の用例も照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/997.html",
+      "source_snapshot": "references/997-reading-ledger.json",
+      "source_sha256": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 9868,
+      "canvas": 434,
+      "locations": "p-01",
+      "reading_basis": "第997話の読み台帳。同じく頼朝に仕える人々。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/997.html",
+      "source_snapshot": "references/997-reading-ledger.json",
+      "source_sha256": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      434
+    ],
+    "scan_sha256": {
+      "434": "e22d102b81613da8bc4351cd3eff160a23cd423d2c0469b0f4bb7ec894c77216"
+    },
+    "evidence_file": "1005-facsimile-review.md",
+    "evidence_sha256": "928781b375fa40f7ffc55968d0dbc3c6f3dd96c23717bfc214d5f883cd539056",
+    "findings": "国書DBの影印[434]で9867〜9869の全3列57字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1a1d0ff6f851d5782db68e45c4803a65ba5deb7d4bfaf02c6aff6baa08a37142",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "915-related-text.json": "37de6ff7d2563ecb8930a2f82fcf2a211d980f44c01a2350ffe3615842437ceb",
+      "997-reading-ledger.json": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-434-line-crops.json": "f0fbf5e4ffe2b317b2c35b92db46b14d91c2cf81d9c100d4fe01bd4c843eb059",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "02ac2e33d2d5a53df4fbb2df6194219b6cc0ce794fae958e6eaf560e73f30f4a"
+    }
+  },
+  "final_manuscript_sha256": "403b177cd32e7dc5aee41409213354dfcab2e497bd8fe50488b77007689a4d26",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

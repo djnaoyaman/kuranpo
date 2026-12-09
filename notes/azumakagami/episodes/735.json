@@ -1,0 +1,355 @@
+{
+  "number": 735,
+  "chapter": 3,
+  "title": "都へ送る長絹",
+  "title_html": "都へ送る<ruby>長絹<rt>ちょうけん</rt></ruby>",
+  "date_label": "文治三年七月四日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年七月四日",
+  "summary": "文治三年七月四日。右武衛の娘が乳母として宮中へ上がることになり、長絹百疋を届ける使いが都へ向かった。",
+  "period": "巻7・文治三年七月四日",
+  "translated": "2026-12-09",
+  "source_start": 7110,
+  "source_end": 7112,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "七月四日",
+      "heading": "七月四日",
+      "weather": "",
+      "source_start": 7110,
+      "source_end": 7112,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "四日、<ruby>癸卯<rt>みずのとう</rt></ruby>。<ruby>雑色<rt>ぞうしき</rt></ruby>の<ruby>里長<rt>さとなが</rt></ruby>が使いとして都へ上った。",
+          "source_ids": [
+            7110
+          ],
+          "source_spans": [
+            {
+              "source_id": 7110,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>右武衛<rt>うぶえい</rt></ruby>の娘が<ruby>乳母<rt>めのと</rt></ruby>として宮中に上がることになり、<ruby>長絹<rt>ちょうけん</rt></ruby><ruby>百疋<rt>ひゃっぴき</rt></ruby>を届けるための派遣だった。",
+          "source_ids": [
+            7110,
+            7111,
+            7112
+          ],
+          "source_spans": [
+            {
+              "source_id": 7110,
+              "start": 16,
+              "end": 26
+            },
+            {
+              "source_id": 7111,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 7112,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>御家人<rt>ごけにん</rt></ruby>らは、それぞれ用意して差し出したという。",
+          "source_ids": [
+            7112
+          ],
+          "source_spans": [
+            {
+              "source_id": 7112,
+              "start": 2,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "右武衛は右兵衛督の唐名です。底本は小字に「保能」と記し、比較本文では「能保」とあります。比較訓では一条能保を指します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/314\">底本35頁3列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma07-07.htm\">七月四日条と比較訓</a>・<a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/118707.html\">別の比較本文</a>",
+    "長絹は仕上げをした絹布です。疋は布を数える単位で、本文の百疋は底本のままにしました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/314\">底本35頁4列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma07-07.htm\">長絹の比較訓・解説</a>"
+  ],
+  "image": {
+    "file": "735-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "都へ送る長絹（想像図）",
+    "alt": "低い木の台に、ひもで留めた淡い色の布が並んでいる。",
+    "focus_y": 0.54
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c6cac8f4df963c4b84d1c7bba3a55c34a926bf3c2b8092b5a57f0d51cdb8ce22",
+      "result_sha256": "af5873d9a7bfd4dec9f4e906768ef566cd66d189bd0e3a0a5e8d55e785329682",
+      "target_snapshot": "versions/735-01-before.json",
+      "result_snapshot": "versions/735-01-after.json",
+      "findings": "314左35頁3〜5列を前後と照合。癸卯を冒頭に補い、是と御家人等を段落の分かれ目にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "af5873d9a7bfd4dec9f4e906768ef566cd66d189bd0e3a0a5e8d55e785329682",
+      "result_sha256": "780db9ff18e41648f4061c64297fc778d405c2bad0a96713da26d8e17552c218",
+      "target_snapshot": "versions/735-02-before.json",
+      "result_snapshot": "versions/735-02-after.json",
+      "findings": "上洛を「都へ上った」とし、雑色の里長が使いを務めた順を残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "780db9ff18e41648f4061c64297fc778d405c2bad0a96713da26d8e17552c218",
+      "result_sha256": "780db9ff18e41648f4061c64297fc778d405c2bad0a96713da26d8e17552c218",
+      "target_snapshot": "versions/735-03-before.json",
+      "result_snapshot": "versions/735-03-after.json",
+      "findings": "右武衛直後の小字は底本「保能」、六月から続く比較史料は「能保」。主文に右武衛を保持し、本文と小字の異同を訳注へ移す。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "780db9ff18e41648f4061c64297fc778d405c2bad0a96713da26d8e17552c218",
+      "result_sha256": "0cb8819290f7c618b3b9250e3ba36721323332b20e47369ff1f7c147704f0774",
+      "target_snapshot": "versions/735-04-before.json",
+      "result_snapshot": "versions/735-04-after.json",
+      "findings": "参内を平易に訳した。依可有の段階を残し、すでに宮中に入ったとはしなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0cb8819290f7c618b3b9250e3ba36721323332b20e47369ff1f7c147704f0774",
+      "result_sha256": "0cb8819290f7c618b3b9250e3ba36721323332b20e47369ff1f7c147704f0774",
+      "target_snapshot": "versions/735-05-before.json",
+      "result_snapshot": "versions/735-05-after.json",
+      "findings": "里長と長絹の比較訓、癸卯の干支表、乳母の傍訓を照合。百疋の単位と数を保持。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0cb8819290f7c618b3b9250e3ba36721323332b20e47369ff1f7c147704f0774",
+      "result_sha256": "7b5489e6aeda4f1486d50d7a3affea986eff472300e6272a8fda447941df926f",
+      "target_snapshot": "versions/735-06-before.json",
+      "result_snapshot": "versions/735-06-after.json",
+      "findings": "之故也を里長の上洛の理由に結び、原文の数と単位を残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7b5489e6aeda4f1486d50d7a3affea986eff472300e6272a8fda447941df926f",
+      "result_sha256": "393777e59a91321ded774b0f3b2b0d4e6f55d20bfce042c52a1c228358c69e52",
+      "target_snapshot": "versions/735-07-before.json",
+      "result_snapshot": "versions/735-07-after.json",
+      "findings": "原文には乳母の相手、個々の負担、価格が見えない。人物表記の異同と疋の意味を訳注に補足した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "393777e59a91321ded774b0f3b2b0d4e6f55d20bfce042c52a1c228358c69e52",
+      "result_sha256": "d0e6cff1f1e189b1e9708787e1e943798a96b4e728fa731c9abc3a2580b31129",
+      "target_snapshot": "versions/735-08-before.json",
+      "result_snapshot": "versions/735-08-after.json",
+      "findings": "面々沙汰進之を各御家人が関わった行為として平易に訳し、人数と負担配分を補わなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d0e6cff1f1e189b1e9708787e1e943798a96b4e728fa731c9abc3a2580b31129",
+      "result_sha256": "30688d4b3b65c27a0788a448b9604c083ca987108c1cfc1a4f43fe4d97635e9a",
+      "target_snapshot": "versions/735-09-before.json",
+      "result_snapshot": "versions/735-09-after.json",
+      "findings": "題を本文の主題に合わせ、日付、本文の初出と訳注に典拠を照合したルビを実装した。読み保留の表記を維持。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "30688d4b3b65c27a0788a448b9604c083ca987108c1cfc1a4f43fe4d97635e9a",
+      "result_sha256": "30688d4b3b65c27a0788a448b9604c083ca987108c1cfc1a4f43fe4d97635e9a",
+      "target_snapshot": "versions/735-10-before.json",
+      "result_snapshot": "versions/735-10-after.json",
+      "findings": "第五推敲後に三列全字と3段落を再照合。使い、参内の予定、百疋、御家人の調達、末尾伝聞、p-02直後の図を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 7110,
+      "canvas": 314,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表、第40番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "雑色",
+      "reading": "ぞうしき",
+      "source_id": 7110,
+      "canvas": 314,
+      "source": "https://adumakagami.web.fc2.com/aduma07-07.htm",
+      "reading_basis": "比較訓にぞうしき。",
+      "source_snapshot": "references/kato-118707.txt",
+      "source_sha256": "3e50b428dfd92e0ab51d594b60bec9f68a1598c85b27e65ce64136b13e1c6cc8",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "里長",
+      "reading": "さとなが",
+      "source_id": 7110,
+      "canvas": 314,
+      "source": "https://adumakagami.web.fc2.com/aduma07-07.htm",
+      "reading_basis": "同日記事の比較訓にさとなが。底本にはサト。",
+      "source_snapshot": "references/kato-118707.txt",
+      "source_sha256": "3e50b428dfd92e0ab51d594b60bec9f68a1598c85b27e65ce64136b13e1c6cc8",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "右武衛",
+      "reading": "うぶえい",
+      "source_id": 7110,
+      "canvas": 314,
+      "source": "https://adumakagami.web.fc2.com/aduma07-07.htm",
+      "reading_basis": "同日記事の比較訓にうぶえい。底本の傍訓ブエイと照合。",
+      "source_snapshot": "references/kato-118707.txt",
+      "source_sha256": "3e50b428dfd92e0ab51d594b60bec9f68a1598c85b27e65ce64136b13e1c6cc8",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "乳母",
+      "reading": "めのと",
+      "source_id": 7111,
+      "canvas": 314,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/314",
+      "reading_basis": "底本35頁4列のメノトを採用。比較訓おんめのと。",
+      "source_snapshot": "references/facsimile-line-review.tsv",
+      "source_sha256": "8d13ac374ef07191c52ae577d7a2ff9c899b49b10d069b61ed6724f6a9e3255c",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "長絹",
+      "reading": "ちょうけん",
+      "source_id": 7111,
+      "canvas": 314,
+      "source": "https://adumakagami.web.fc2.com/aduma07-07.htm",
+      "reading_basis": "同日記事にちょうけん。底本35頁4列の絹にケン。",
+      "source_snapshot": "references/kato-118707.txt",
+      "source_sha256": "3e50b428dfd92e0ab51d594b60bec9f68a1598c85b27e65ce64136b13e1c6cc8",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-02"
+    },
+    {
+      "term": "百疋",
+      "reading": "ひゃっぴき",
+      "source_id": 7111,
+      "canvas": 314,
+      "source": "https://adumakagami.web.fc2.com/aduma07-07.htm",
+      "reading_basis": "同日記事にひゃっぴき、底本35頁4列の疋にヒキ。",
+      "source_snapshot": "references/kato-118707.txt",
+      "source_sha256": "3e50b428dfd92e0ab51d594b60bec9f68a1598c85b27e65ce64136b13e1c6cc8",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 7112,
+      "canvas": 314,
+      "source": "https://adumakagami.web.fc2.com/aduma07-07.htm",
+      "reading_basis": "同日記事の比較訓ごけにんら。",
+      "source_snapshot": "references/kato-118707.txt",
+      "source_sha256": "3e50b428dfd92e0ab51d594b60bec9f68a1598c85b27e65ce64136b13e1c6cc8",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7110,
+      "canvas": 314,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "デジタル大辞泉の元号項。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "保能",
+      "source_id": 7110,
+      "canvas": 314,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/314",
+      "reading_basis": "底本は保能・傍訓ヤスヨシ。比較本文は能保・よしやす。小字の異同を訳注に明示し、異同のある底本表記に読みを固定しない。",
+      "source_snapshot": "references/facsimile-line-review.tsv",
+      "source_sha256": "8d13ac374ef07191c52ae577d7a2ff9c899b49b10d069b61ed6724f6a9e3255c",
+      "status": "held"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      314
+    ],
+    "scan_sha256": {
+      "314": "b76f8fa8a22cd45b785f18fc0e5084f650a86bf9d5d262f66ecd9e37717b9655"
+    },
+    "evidence_file": "735-facsimile-review.md",
+    "evidence_sha256": "91c7c4bbe7ac9223e7f56a2c82fa281935242ac65014b6667803b07b9768315f",
+    "findings": "314左35頁3〜5列。四日癸卯から第5列「進之〈云云〉」。第3列末尾の右武衛の下に小字「保能」、第4列に「姫公爲御乳母」「被遣長絹百疋」、次の列に御家人の行為を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "e8ddd56c2ec350750d738d762733168b73c82cf4123e0f8ec5ac219344e5f830",
+    "initial_draft_sha256": "df633edb4d49787565b8367ee1f7eb64387922eb617241ea979f950b8b4bfcab",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "3e50b428dfd92e0ab51d594b60bec9f68a1598c85b27e65ce64136b13e1c6cc8",
+    "comparison_biglobe_sha256": "e9422756d1f14eea6acb8ab3238772c89dbfbb68f14edb1643184d41bf8a0987"
+  },
+  "final_manuscript_sha256": "30688d4b3b65c27a0788a448b9604c083ca987108c1cfc1a4f43fe4d97635e9a",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

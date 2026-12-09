@@ -1,0 +1,294 @@
+{
+  "number": 513,
+  "chapter": 3,
+  "title": "静、北条殿の屋敷へ",
+  "period": "巻5・文治元年十二月八日",
+  "date_label": "文治元年（一一八五）十二月八日",
+  "translated": "2026-12-09",
+  "source_start": 5070,
+  "source_end": 5071,
+  "summary": "吉野の執行が静を北条殿の屋敷に送った。義経を捜すため、吉野山へ兵を遣わす話が出る。",
+  "sections": [
+    {
+      "date": "十二月八日",
+      "heading": "十二月八日",
+      "weather": "丁巳",
+      "source_start": 5070,
+      "source_end": 5071,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>吉野<rt>よしの</rt></ruby>の<ruby>執行<rt>しぎょう</rt></ruby>が、<ruby>静<rt>しずか</rt></ruby>を<ruby>北条殿<rt>ほうじょうどの</rt></ruby>の屋敷に送った。",
+          "source_ids": [
+            5070
+          ],
+          "source_spans": [
+            {
+              "source_id": 5070,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "これを受け、<ruby>義経<rt>よしつね</rt></ruby>を捜しに<ruby>吉野山<rt>よしのやま</rt></ruby>へ兵を遣わす方針だという。",
+          "source_ids": [
+            5070,
+            5071
+          ],
+          "source_spans": [
+            {
+              "source_id": 5070,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 5071,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>執行<rt>しぎょう</rt></ruby>は社寺の事務を取り仕切る役です。この条は、<ruby>吉野<rt>よしの</rt></ruby>の<ruby>執行<rt>しぎょう</rt></ruby>の名を記していません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/222\">底本の傍訓</a>",
+    "原文の「予州」は、前に伊予守を務めた<ruby>義経<rt>よしつね</rt></ruby>を指します。 <a href=\"https://kotobank.jp/word/源義経-139234\">義経の事典項目</a>",
+    "<ruby>丁巳<rt>ひのとみ</rt></ruby>は十二月八日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>"
+  ],
+  "image": {
+    "file": "513-episode.webp",
+    "caption": "屋敷に続く道（想像図）",
+    "alt": "軒の下の板壁に沿って土の道が続き、奥の曲がり角に光が差している。",
+    "focus_y": 0.62,
+    "after_paragraph": "p-01"
+  },
+  "title_html": "<ruby>静<rt>しずか</rt></ruby>、<ruby>北条殿<rt>ほうじょうどの</rt></ruby>の屋敷へ",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>元年（一一八五）十二月八日",
+  "final_manuscript_sha256": "d6454e5546f4da23c03e1deb09b9596a8f40a6cfb2c4215461aeb48b5a734dda",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "23e74eb6b864c779223736ff2ae4455fe5f858d68c11ccd7bd1cf560c65dfebf",
+      "result_sha256": "9e711eac5f6cf587fdfd2d1c5ee374d309d357ae1df0a80074635c094ef9eabb",
+      "target_snapshot": "versions/513-01-before.json",
+      "result_snapshot": "versions/513-01-after.json",
+      "findings": "影印の「吉野執行」「八日　丁巳」を確認。特定の寺の職員とした訳を役職の原語に戻し、暦日を日条見出しに収録した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9e711eac5f6cf587fdfd2d1c5ee374d309d357ae1df0a80074635c094ef9eabb",
+      "result_sha256": "26a3058d022717709887be549639798279486813bc8015f8f4a0ed13fa9a47f1",
+      "target_snapshot": "versions/513-02-before.json",
+      "result_snapshot": "versions/513-02-after.json",
+      "findings": "5070末「就之」を次段落につなぐ。場所と目的が直後の文で読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "26a3058d022717709887be549639798279486813bc8015f8f4a0ed13fa9a47f1",
+      "result_sha256": "cc8468b0388f16508ce1f142111723a34eafedd99c684609a3870c595c5b09af",
+      "target_snapshot": "versions/513-03-before.json",
+      "result_snapshot": "versions/513-03-after.json",
+      "findings": "「可被發遣」を予定・方針として明示。「云云」の伝聞を保持し、出発済みとはしない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "cc8468b0388f16508ce1f142111723a34eafedd99c684609a3870c595c5b09af",
+      "result_sha256": "8de13e4eb748e78cee896498c5c2327d16a0c406cd3b50ee644f534ab4fdfceb",
+      "target_snapshot": "versions/513-04-before.json",
+      "result_snapshot": "versions/513-04-after.json",
+      "findings": "第1〜10話の見出しに合わせ、人の動きと行き先を一行に配置。第一文で執行を主語、静を送り届けられた人と読み分けられるよう読点を設けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8de13e4eb748e78cee896498c5c2327d16a0c406cd3b50ee644f534ab4fdfceb",
+      "result_sha256": "7fca39b09a667268aa1c6ed5d763ee86cddec4b115e49e06b200df498b129fae",
+      "target_snapshot": "versions/513-05-before.json",
+      "result_snapshot": "versions/513-05-after.json",
+      "findings": "第11列の「豫州」は伊予守だった義経。本文で人物名を示し、原語を注に記録。文治・義経・吉野山の読みも照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7fca39b09a667268aa1c6ed5d763ee86cddec4b115e49e06b200df498b129fae",
+      "result_sha256": "9e5c80b5df2b66ddcf1d5b548637c4035706684f1398d3bec0d8ab2a71fdd64f",
+      "target_snapshot": "versions/513-06-before.json",
+      "result_snapshot": "versions/513-06-after.json",
+      "findings": "静の行き先を伝える本文を短く保てるよう、執行の説明を注に置いた。名前の推定は行わず、影印で読める傍訓を示す。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9e5c80b5df2b66ddcf1d5b548637c4035706684f1398d3bec0d8ab2a71fdd64f",
+      "result_sha256": "4c0fb44600ad43f95fa3b591a71c90ce201815e6e11e2faced63574394d92db2",
+      "target_snapshot": "versions/513-07-before.json",
+      "result_snapshot": "versions/513-07-after.json",
+      "findings": "222左143頁の十・十一列と前後列を比較。別日付からの文の混入と欠落がない。丁巳と旧暦日の関係を注記した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4c0fb44600ad43f95fa3b591a71c90ce201815e6e11e2faced63574394d92db2",
+      "result_sha256": "0a6688934fabb4d586deab128bf2d2793cfe1c6687d5fb465443631dd58b230b",
+      "target_snapshot": "versions/513-08-before.json",
+      "result_snapshot": "versions/513-08-after.json",
+      "findings": "第二段落の目的と行き先を続け、読点を減らした。目次要約にも予定段階であることを残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0a6688934fabb4d586deab128bf2d2793cfe1c6687d5fb465443631dd58b230b",
+      "result_sha256": "e2a23fdf8f6fcddd73a8a450caa9d8597f6ef8f586b3ad6a6f639674036a727b",
+      "target_snapshot": "versions/513-09-before.json",
+      "result_snapshot": "versions/513-09-after.json",
+      "findings": "本文から注まで通読し、底本の範囲説明と重なっていた暦注の一文を省いた。見出し・本文中の人名は同じ読みで統一した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e2a23fdf8f6fcddd73a8a450caa9d8597f6ef8f586b3ad6a6f639674036a727b",
+      "result_sha256": "d6454e5546f4da23c03e1deb09b9596a8f40a6cfb2c4215461aeb48b5a734dda",
+      "target_snapshot": "versions/513-10-before.json",
+      "result_snapshot": "versions/513-10-after.json",
+      "findings": "独立校閲の指摘に従い、5070末「就之」の2字を訳の「これを受け」に対応するp-02へ移した。全43字に欠落・重複がない。予州の同定の理由を注に明記し、兵がすでに発ったと取れる表現がないことを確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 5070,
+      "canvas": 222,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号項と暦日。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "吉野",
+      "reading": "よしの",
+      "source_id": 5070,
+      "canvas": 222,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/222",
+      "source_snapshot": "references/222-overview.jpg",
+      "source_sha256": "0e12ca36c022b1c08a7d57d87e40383b5dd4b80734cf6ccbc5037c9390eb18a5",
+      "reading_basis": "吉の傍訓ヨシと日条の地名。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "執行",
+      "reading": "しぎょう",
+      "source_id": 5070,
+      "canvas": 222,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/222",
+      "source_snapshot": "references/222-overview.jpg",
+      "source_sha256": "0e12ca36c022b1c08a7d57d87e40383b5dd4b80734cf6ccbc5037c9390eb18a5",
+      "reading_basis": "執行の傍訓シギヤウ。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "静",
+      "reading": "しずか",
+      "source_id": 5070,
+      "canvas": 222,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/222",
+      "source_snapshot": "references/222-overview.jpg",
+      "source_sha256": "0e12ca36c022b1c08a7d57d87e40383b5dd4b80734cf6ccbc5037c9390eb18a5",
+      "reading_basis": "靜の傍訓シヅカ。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "北条殿",
+      "reading": "ほうじょうどの",
+      "source_id": 5070,
+      "canvas": 222,
+      "source": "https://kotobank.jp/word/北条時政-132162",
+      "source_snapshot": "references/北条時政.html",
+      "source_sha256": "de2f5676831540324f6551b18687b2f9ba9b9eb4fc235e14a645065390532745",
+      "reading_basis": "第505話と同じ時政を指す敬称。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "義経",
+      "reading": "よしつね",
+      "source_id": 5071,
+      "canvas": 222,
+      "source": "https://kotobank.jp/word/源義経-139234",
+      "source_snapshot": "references/yoshitsune.html",
+      "source_sha256": "ec073355f9660f3f8cfb19b2136ec75b958d97f1968e28ae8f315f2809bd8472",
+      "reading_basis": "予州は伊予守だった義経。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "吉野山",
+      "reading": "よしのやま",
+      "source_id": 5071,
+      "canvas": 222,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/222",
+      "source_snapshot": "references/222-overview.jpg",
+      "source_sha256": "0e12ca36c022b1c08a7d57d87e40383b5dd4b80734cf6ccbc5037c9390eb18a5",
+      "reading_basis": "5070の地名吉野に続いて本文に吉野山。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁巳",
+      "reading": "ひのとみ",
+      "source_id": 5070,
+      "canvas": 222,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と八日条の干支。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    }
+  ],
+  "development_status": "editorial_complete_art_pending",
+  "scan_verification": {
+    "scans": [
+      222
+    ],
+    "scan_sha256": {
+      "222": "f816704fb7ef7c72022072ff5f6dcbc1ebdfab1eaccfabe7b0adba016498038f"
+    },
+    "evidence_file": "513-facsimile-review.md",
+    "evidence_sha256": "f4074b4dd0108816cb5879c92ad6bc691c067432ac12bd4a11aaf3a42655e866",
+    "findings": "222左143頁10・11列。5070〜5071の43字と前後条の境界を照合。"
+  }
+}

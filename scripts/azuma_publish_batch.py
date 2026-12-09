@@ -19,6 +19,8 @@ import re
 
 from PIL import Image
 
+from azuma_hosted_assets import load_release_assets, parse_hosted_images
+
 ROOT = Path(__file__).resolve().parents[1]
 NOTES = ROOT / "notes/azumakagami"
 BOOK = ROOT / "azumakagami"
@@ -315,7 +317,7 @@ def validate(episodes, rows, first, last):
     return len(covered)
 
 
-def render_article(e, rows, all_titles):
+def render_article(e, rows, all_titles, hosted_images=None):
     n, title = e["number"], episode_title(e)
     volume, era, _year = volume_info(e)
     heading = e.get("title_html", escape(e["title"]))
@@ -324,8 +326,13 @@ def render_article(e, rows, all_titles):
            '<header class="headline"><span class="badge">[新規連載]</span>',
            f'<div class="meta">吾妻鏡　巻{japanese_number(volume)} ／ 第{japanese_number(n)}話</div><h1>{heading}</h1><p class="meta">{date_label}</p></header>']
     image = e["image"]
-    with Image.open(BOOK / image["file"]) as im:
-        width, height = im.size
+    if hosted_images is None:
+        image_url = image["file"]
+        with Image.open(BOOK / image["file"]) as im:
+            width, height = im.size
+    else:
+        illustration = hosted_images.illustration
+        image_url, width, height = illustration.url, illustration.width, illustration.height
     if n == 78:
         out.append('<section id="entry-1332" data-entry-date="巻二・治承五年巻頭" aria-labelledby="heading-entry-1332"><h2 id="heading-entry-1332">巻二のはじまり</h2>')
         out.append('<div id="p-00" class="passage" data-passage><p class="words">新刊『吾妻鏡』巻第二。治承五年辛丑。七月十四日から養和元年と改元される。</p></div>')
@@ -353,7 +360,7 @@ def render_article(e, rows, all_titles):
                 words = f'<blockquote>{words}</blockquote>'
             out.append(f'<div id="{p["id"]}" class="passage" data-passage>{words}</div>')
             if p["id"] == image["after_paragraph"]:
-                out.append(f'<figure class="episode-print"><img src="{escape(image["file"])}" width="{width}" height="{height}" loading="lazy" decoding="async" alt="{escape(image["alt"])}"><figcaption>{escape(image["caption"])}　<span>創作挿絵</span></figcaption></figure>')
+                out.append(f'<figure class="episode-print"><img src="{escape(image_url)}" width="{width}" height="{height}" loading="lazy" decoding="async" alt="{escape(image["alt"])}"><figcaption>{escape(image["caption"])}　<span>創作挿絵</span></figcaption></figure>')
         out.append('</section>')
     out.append('<details class="note"><summary>ことばと人物</summary><div class="note-body">' + ''.join('<p>' + text + '</p>' for text in e["notes"]) + '</div></details>')
     if n == 78:
@@ -442,6 +449,7 @@ def main():
     cli.add_argument('--date', required=True)
     cli.add_argument('--source', default='batch-005-034.json')
     cli.add_argument('--preview', action='store_true', help='隔離試験専用の入稿稿を明示的に生成する')
+    cli.add_argument('--hosted-assets', type=Path, help='今回の話だけに適用する配信用画像台帳')
     cli.add_argument('--next-preview')
     cli.add_argument('--next-at')
     args = cli.parse_args()
@@ -460,6 +468,7 @@ def main():
     else:
         need(not any(e.get('dry_run_only') for e in episodes), '隔離試験専用の入稿稿は公開用には使えません')
     characters = validate(episodes, rows, args.first, args.last)
+    hosted_records = load_release_assets(args.hosted_assets, episodes, BOOK) if args.hosted_assets else {}
     template = (BOOK / f'{args.first-1:03d}.html').read_text()
     prior_volume = re.search(r'<article\b[^>]*\bdata-date="巻([0-9]+)・', template)
     previous_volume = prior_volume[1] if prior_volume else None
@@ -481,7 +490,9 @@ def main():
     titles.update({e['number']: episode_title(e) for e in episodes})
     for e in episodes:
         name = f'{e["number"]:03d}.html'
-        article = render_article(e, rows, titles)
+        record = hosted_records.get(e["number"])
+        hosted_images = parse_hosted_images(record, e["number"]) if record is not None else None
+        article = render_article(e, rows, titles, hosted_images)
         page, count = re.subn(r'<article\b.*?</article>', lambda _: article, template, flags=re.S)
         need(count == 1, 'ひな型の本文範囲が不正')
         need(name not in catalog and name not in anchors and not (BOOK / name).exists(),
@@ -494,6 +505,8 @@ def main():
             catalog[name]['chapter'] = e['chapter']
         if 'focus_y' in e['image']:
             catalog[name]['focus_y'] = e['image']['focus_y']
+        if record is not None:
+            catalog[name]['hosted_images'] = record
         anchors[name] = [p['id'] for s in e['sections'] for p in s['paragraphs']]
         if e["number"] in (78, 221) or volume_front_spec(e) is not None:
             anchors[name].insert(0, "p-00")

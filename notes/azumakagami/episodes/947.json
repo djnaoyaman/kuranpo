@@ -1,0 +1,327 @@
+{
+  "number": 947,
+  "chapter": 3,
+  "title": "白旗に月の扇を付ける",
+  "period": "巻9・文治五年七月二十六日",
+  "date_label": "文治五年（一一八九）七月二十六日",
+  "summary": "宇都宮を立つところに佐竹四郎が追いついた。頼朝は無紋の白旗を見て、月を表した扇を付けるよう命じた。",
+  "translated": "2026-12-10",
+  "source_start": 9182,
+  "source_end": 9185,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "七月二十六日",
+      "heading": "七月二十六日",
+      "weather": "甲申",
+      "source_start": 9182,
+      "source_end": 9185,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝が<ruby>宇都宮<rt>うつのみや</rt></ruby>を立つところに、<ruby>佐竹<rt>さたけ</rt></ruby>四郎が<ruby>常陸<rt>ひたち</rt></ruby>国から追いつき、一行に加わった。",
+          "source_ids": [
+            9182,
+            9183
+          ],
+          "source_spans": [
+            {
+              "source_id": 9182,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 9183,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "佐竹が持たせていた旗は、模様のない白旗だった。<ruby>二品<rt>にほん</rt></ruby>（頼朝）はそれをとがめた。頼朝自身の旗と同じになってはいけないからである。",
+          "source_ids": [
+            9183,
+            9184
+          ],
+          "source_spans": [
+            {
+              "source_id": 9183,
+              "start": 7,
+              "end": 22
+            },
+            {
+              "source_id": 9184,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そこで、月が出る意匠の<ruby>扇<rt>おうぎ</rt></ruby>を佐竹に与え、旗の上に付けるよう仰せつけた。佐竹は仰せのとおり付けたという。",
+          "source_ids": [
+            9184,
+            9185
+          ],
+          "source_spans": [
+            {
+              "source_id": 9184,
+              "start": 15,
+              "end": 23
+            },
+            {
+              "source_id": 9185,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "七月二十六日の干支は<ruby>甲申<rt>きのえさる</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本は扇に「出月」と割注する。月の出を表した意匠と読み、月の形や色は本文で決めていない。白旗はそれ自体が無文だったので、旗の上の扇と区別した。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-03",
+    "caption": "白旗に付けられた月の扇に寄せて（想像図）",
+    "alt": "白い布の旗の上端に、月の模様を描いた扇が付いている。",
+    "focus_y": 0.12,
+    "file": "947-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）七月二十六日",
+  "title_html": "白旗に月の<ruby>扇<rt>おうぎ</rt></ruby>を付ける",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9bfc53f636e386264c5985d8b2d7a5f57ec2e15a7f591aeecf02458543ccc38a",
+      "result_sha256": "5d9c886d1d2157ad79c8b1e574c9198585f217ba9bafc2648116181b8ddd3a50",
+      "target_snapshot": "versions/947-01-before.json",
+      "result_snapshot": "versions/947-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、動作と原文の字位置、前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5d9c886d1d2157ad79c8b1e574c9198585f217ba9bafc2648116181b8ddd3a50",
+      "result_sha256": "25d2fb2c315b9d3e41bc25fef8024b01693b0708f5ca5fb37281e4e8b6c62762",
+      "target_snapshot": "versions/947-02-before.json",
+      "result_snapshot": "versions/947-02-after.json",
+      "findings": "最初の段落を読み直し、起こったことから順にたどれる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "25d2fb2c315b9d3e41bc25fef8024b01693b0708f5ca5fb37281e4e8b6c62762",
+      "result_sha256": "426ebfbc5ca8f518eb96e41eee2e514a9864c91152dfa0ab6f754c6abaab7187",
+      "target_snapshot": "versions/947-03-before.json",
+      "result_snapshot": "versions/947-03-after.json",
+      "findings": "記事の日付と干支、固有名と文書用語の読みを底本、読みに対応する資料と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "426ebfbc5ca8f518eb96e41eee2e514a9864c91152dfa0ab6f754c6abaab7187",
+      "result_sha256": "d5cc57ab15821b23f2925cff591888282fa6d97da1d44f2f75017879a55e7ce6",
+      "target_snapshot": "versions/947-04-before.json",
+      "result_snapshot": "versions/947-04-after.json",
+      "findings": "職名と文書、社名の説明を読みどころの近くに案内した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d5cc57ab15821b23f2925cff591888282fa6d97da1d44f2f75017879a55e7ce6",
+      "result_sha256": "d5cc57ab15821b23f2925cff591888282fa6d97da1d44f2f75017879a55e7ce6",
+      "target_snapshot": "versions/947-05-before.json",
+      "result_snapshot": "versions/947-05-after.json",
+      "findings": "割注および表記の異同を確認。記事ごとに底本の文と標準欄・別本を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d5cc57ab15821b23f2925cff591888282fa6d97da1d44f2f75017879a55e7ce6",
+      "result_sha256": "0233e917b99b0cbd4412690afeaf366f0a826ffaefc1b86708acd8e5644cd9ac",
+      "target_snapshot": "versions/947-06-before.json",
+      "result_snapshot": "versions/947-06-after.json",
+      "findings": "注に底本への入口を付け、本文と別本の差が読めるよう記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0233e917b99b0cbd4412690afeaf366f0a826ffaefc1b86708acd8e5644cd9ac",
+      "result_sha256": "0233e917b99b0cbd4412690afeaf366f0a826ffaefc1b86708acd8e5644cd9ac",
+      "target_snapshot": "versions/947-07-before.json",
+      "result_snapshot": "versions/947-07-after.json",
+      "findings": "行為と目的、固有名、列記と略歴の切れ目を訳文と底本で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0233e917b99b0cbd4412690afeaf366f0a826ffaefc1b86708acd8e5644cd9ac",
+      "result_sha256": "a3116d551b489c6264ea7b96a802eb6c3b4936474c4d3d0c5fb9bc59089c120b",
+      "target_snapshot": "versions/947-08-before.json",
+      "result_snapshot": "versions/947-08-after.json",
+      "findings": "本文に書かれた場面が先に伝わる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a3116d551b489c6264ea7b96a802eb6c3b4936474c4d3d0c5fb9bc59089c120b",
+      "result_sha256": "4ab89ff6972a8b0e49615ca6dd842b34e5b9d1da12aa5cd616218f66c1ff1c2f",
+      "target_snapshot": "versions/947-09-before.json",
+      "result_snapshot": "versions/947-09-after.json",
+      "findings": "各話の結びが原文の調子を残すよう文を整え、目次要約を併せて改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4ab89ff6972a8b0e49615ca6dd842b34e5b9d1da12aa5cd616218f66c1ff1c2f",
+      "result_sha256": "4ab89ff6972a8b0e49615ca6dd842b34e5b9d1da12aa5cd616218f66c1ff1c2f",
+      "target_snapshot": "versions/947-10-before.json",
+      "result_snapshot": "versions/947-10-after.json",
+      "findings": "最終版の全文と段落の字位置、全ルビ、示した注、本文の前後境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9182,
+      "canvas": 405,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲申",
+      "reading": "きのえさる",
+      "source_id": 9182,
+      "canvas": 405,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "宇都宮",
+      "reading": "うつのみや",
+      "source_id": 9182,
+      "canvas": 405,
+      "locations": "p-01",
+      "reading_basis": "直前の宇津宮・宇都宮と当時の地名の通用読。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ef91dd99b41ac411900b0db031ac4304f86b616fec018ff1e05ea370dd3e25a9",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "佐竹",
+      "reading": "さたけ",
+      "source_id": 9182,
+      "canvas": 405,
+      "locations": "p-01",
+      "reading_basis": "刊本傍訓サタケ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ef91dd99b41ac411900b0db031ac4304f86b616fec018ff1e05ea370dd3e25a9",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "常陸",
+      "reading": "ひたち",
+      "source_id": 9183,
+      "canvas": 405,
+      "locations": "p-01",
+      "reading_basis": "国名の通用読。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ef91dd99b41ac411900b0db031ac4304f86b616fec018ff1e05ea370dd3e25a9",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 9184,
+      "canvas": 405,
+      "locations": "p-02",
+      "reading_basis": "頼朝の呼称の通用読。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ef91dd99b41ac411900b0db031ac4304f86b616fec018ff1e05ea370dd3e25a9",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "扇",
+      "reading": "おうぎ",
+      "source_id": 9184,
+      "canvas": 405,
+      "locations": "p-03、title_html",
+      "reading_basis": "刊本傍訓アフギ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ef91dd99b41ac411900b0db031ac4304f86b616fec018ff1e05ea370dd3e25a9",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      405
+    ],
+    "scan_sha256": {
+      "405": "48128702a4840799667280c39908bbb01751e30e00a7501c81f608884133cbfd"
+    },
+    "evidence_file": "947-facsimile-review.md",
+    "evidence_sha256": "9eed54fea8204eb91c330ec60b760cdf14baf508a990241b18d8a97f7ee17720",
+    "findings": "国書DBの影印[405]で9182〜9185の全4列91字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c074a7cd7a3e476a2df5edf50dbb0d212d32d6ad91e3210241bc84149bc2a9d1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-405-overview.jpg": "7a6562bb6f267f143e5eff4121baee6c5e8a9a63a35301d19e82f34a7460c789",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "ef91dd99b41ac411900b0db031ac4304f86b616fec018ff1e05ea370dd3e25a9"
+    }
+  },
+  "final_manuscript_sha256": "4ab89ff6972a8b0e49615ca6dd842b34e5b9d1da12aa5cd616218f66c1ff1c2f",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

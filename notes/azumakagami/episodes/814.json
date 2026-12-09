@@ -1,0 +1,327 @@
+{
+  "number": 814,
+  "chapter": 3,
+  "title": "遠江の用水をめぐる争い",
+  "period": "巻8・文治四年三月十九日",
+  "date_label": "文治四年（一一八八）三月十九日",
+  "summary": "文治四年三月十九日。遠江から使いが来た。水をめぐり熊野山領の住民との争いが起きていた。熊野山側からも事情の申し出があると見込んだ。",
+  "translated": "2026-12-09",
+  "source_start": 7851,
+  "source_end": 7854,
+  "source_volume": 8,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "三月十九日",
+      "heading": "三月十九日",
+      "weather": "乙卯",
+      "source_start": 7851,
+      "source_end": 7854,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>遠江守<rt>とおとうみのかみ</rt></ruby>の<ruby>義定<rt>よしさだ</rt></ruby>から使いが来た。遠江にある義定の所領で、<ruby>下人<rt>げにん</rt></ruby>たちが用水を引いていたという。",
+          "source_ids": [
+            7851,
+            7852
+          ],
+          "source_spans": [
+            {
+              "source_id": 7851,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 7852,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ところが、近くの<ruby>熊野山<rt>くまのさん</rt></ruby>の領地に住む者たちが妨げた。争いとなって互いに刃物で傷つけ合い、双方の者を捕らえて差し出したという。",
+          "source_ids": [
+            7852,
+            7853
+          ],
+          "source_spans": [
+            {
+              "source_id": 7852,
+              "start": 12,
+              "end": 22
+            },
+            {
+              "source_id": 7853,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>熊野山<rt>くまのさん</rt></ruby>の側からも、きっと事情を申し出てくるだろう。それまでは留め置くようにと言い、帰したという。",
+          "source_ids": [
+            7853,
+            7854
+          ],
+          "source_spans": [
+            {
+              "source_id": 7853,
+              "start": 23,
+              "end": 25
+            },
+            {
+              "source_id": 7854,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>乙卯<rt>きのとう</rt></ruby>は三月十九日の干支です。<ruby>下人<rt>げにん</rt></ruby>は主人のもとで働く人々です。「相攴」は底本の表記で、公式標準欄は異本「支」と合わせて「支える」、ここでは妨げる意味で読んでいます。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/346\">底本97頁3〜6列</a>",
+    "原文には帰された者の名がありません。義定の使いを帰したとする読みと、捕らえられた人々を帰したとする読みがあります。 <a href=\"https://adumakagami.web.fc2.com/aduma08-03.htm\">三月十九日条の比較訓・参考</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "用水を引く場所に寄せて（想像図）",
+    "alt": "草の生えた畦に沿って土の用水路が曲がり、浅い水が光っている。",
+    "focus_y": 0.54,
+    "file": "814-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）三月十九日",
+  "title_html": "<ruby>遠江<rt>とおとうみ</rt></ruby>の用水をめぐる争い",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e8b637db947b9ec8e26cc46b2ee4a4d56e2c7e95082535146e3ff22da778c232",
+      "result_sha256": "9430ee75ecb6dcdb68b31c9fee1e0b852f8ba977eff84e13480921e7fe6a8092",
+      "target_snapshot": "versions/814-01-before.json",
+      "result_snapshot": "versions/814-01-after.json",
+      "findings": "346右97頁3〜6列の全91字で、用水、妨害、双方の負傷・拘束、熊野山の申し出見込みを照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9430ee75ecb6dcdb68b31c9fee1e0b852f8ba977eff84e13480921e7fe6a8092",
+      "result_sha256": "51fd5a0ea30391f199ba075d8dcb831d6c31ef5da0429c39207462dbce8cb942",
+      "target_snapshot": "versions/814-02-before.json",
+      "result_snapshot": "versions/814-02-after.json",
+      "findings": "使者の到着と、その報告としての用水の話をつないだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "51fd5a0ea30391f199ba075d8dcb831d6c31ef5da0429c39207462dbce8cb942",
+      "result_sha256": "6fc69e8c3efc9f8a3e9ad058440ff8dd542ab467156885929e76c153847f3de3",
+      "target_snapshot": "versions/814-03-before.json",
+      "result_snapshot": "versions/814-03-after.json",
+      "findings": "遠江守・義定・熊野山・下人の底本・比較訓を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6fc69e8c3efc9f8a3e9ad058440ff8dd542ab467156885929e76c153847f3de3",
+      "result_sha256": "d2984879636e95526b8968a1aa26390ff09e9ec11212e5a924e045d6bceb42a4",
+      "target_snapshot": "versions/814-04-before.json",
+      "result_snapshot": "versions/814-04-after.json",
+      "findings": "用水を妨げた側、乱闘と双方の負傷、捕らえた結果が順に読めるように整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d2984879636e95526b8968a1aa26390ff09e9ec11212e5a924e045d6bceb42a4",
+      "result_sha256": "056c8a1b445bd722027fd41a0ca1b001d710099edf4975dedcbe9aa6da323373",
+      "target_snapshot": "versions/814-05-before.json",
+      "result_snapshot": "versions/814-05-after.json",
+      "findings": "相攴と異本支、今下人と令下人、返遣の指示対象の異説を確認。帰された人を本文で断定しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "056c8a1b445bd722027fd41a0ca1b001d710099edf4975dedcbe9aa6da323373",
+      "result_sha256": "3ae7754872db41a7f2d48ead9e0b4008202330c7af98f21babb9c488e91b7111",
+      "target_snapshot": "versions/814-06-before.json",
+      "result_snapshot": "versions/814-06-after.json",
+      "findings": "熊野山側にも事情を語る機会があること、それを待つ旨を明確にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3ae7754872db41a7f2d48ead9e0b4008202330c7af98f21babb9c488e91b7111",
+      "result_sha256": "3ae7754872db41a7f2d48ead9e0b4008202330c7af98f21babb9c488e91b7111",
+      "target_snapshot": "versions/814-07-before.json",
+      "result_snapshot": "versions/814-07-after.json",
+      "findings": "所／領、相／攴、熊／野山の跨行と前後日条、三段落の原文連続を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3ae7754872db41a7f2d48ead9e0b4008202330c7af98f21babb9c488e91b7111",
+      "result_sha256": "b7ccc9694e7ca5addd4607b12fb3c28f360cfdaa5661c52471beb198b23313ce",
+      "target_snapshot": "versions/814-08-before.json",
+      "result_snapshot": "versions/814-08-after.json",
+      "findings": "冒頭で使いと所領の関係を示し、題に出来事の発端を据えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b7ccc9694e7ca5addd4607b12fb3c28f360cfdaa5661c52471beb198b23313ce",
+      "result_sha256": "c2cf091dbf382543aea4f027a4225940b0571793b90a17f9681507392e6cdce2",
+      "target_snapshot": "versions/814-09-before.json",
+      "result_snapshot": "versions/814-09-after.json",
+      "findings": "妨げから争いに進む流れを縮め、双方に関わる結果を一文にまとめた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c2cf091dbf382543aea4f027a4225940b0571793b90a17f9681507392e6cdce2",
+      "result_sha256": "c2cf091dbf382543aea4f027a4225940b0571793b90a17f9681507392e6cdce2",
+      "target_snapshot": "versions/814-10-before.json",
+      "result_snapshot": "versions/814-10-after.json",
+      "findings": "91字・一節三段落・三月十九日乙卯、返遣の訳注、ルビと図の用水位置を最終照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7851,
+      "canvas": 346,
+      "locations": "date_label_html",
+      "reading_basis": "底本の日付と元号辞典見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 7851,
+      "canvas": 346,
+      "locations": "notes[0]",
+      "reading_basis": "底本日条頭と国立国会図書館の六十干支表。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "遠江守",
+      "reading": "とおとうみのかみ",
+      "source_id": 7851,
+      "canvas": 346,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓カミと同日比較訓、とおとうみのかみ。",
+      "source": "https://adumakagami.web.fc2.com/aduma08-03.htm",
+      "source_snapshot": "references/kato-118803.html",
+      "source_sha256": "e77d71c50d8e9b763c00d12fd80cfb68affc836f7e4c2bc0ecdcf27e38589663",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "義定",
+      "reading": "よしさだ",
+      "source_id": 7851,
+      "canvas": 346,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓ヨシサダと同日比較訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/346",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "75ee0a7123984f4ad915fee63dbfc4d1f67fffe496f8855238dd3c43639c7fca",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "遠江",
+      "reading": "とおとうみ",
+      "source_id": 7851,
+      "canvas": 346,
+      "locations": "title_html",
+      "reading_basis": "同日比較訓の遠江守と地名の読み。",
+      "source": "https://adumakagami.web.fc2.com/aduma08-03.htm",
+      "source_snapshot": "references/kato-118803.html",
+      "source_sha256": "e77d71c50d8e9b763c00d12fd80cfb68affc836f7e4c2bc0ecdcf27e38589663",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "下人",
+      "reading": "げにん",
+      "source_id": 7852,
+      "canvas": 346,
+      "locations": "p-01、notes[0]",
+      "reading_basis": "同日比較訓げにん。",
+      "source": "https://adumakagami.web.fc2.com/aduma08-03.htm",
+      "source_snapshot": "references/kato-118803.html",
+      "source_sha256": "e77d71c50d8e9b763c00d12fd80cfb68affc836f7e4c2bc0ecdcf27e38589663",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "熊野山",
+      "reading": "くまのさん",
+      "source_id": 7852,
+      "canvas": 346,
+      "locations": "p-02、p-03",
+      "reading_basis": "底本のクマノ、同日比較訓くまのさん。",
+      "source": "https://adumakagami.web.fc2.com/aduma08-03.htm",
+      "source_snapshot": "references/kato-118803.html",
+      "source_sha256": "e77d71c50d8e9b763c00d12fd80cfb68affc836f7e4c2bc0ecdcf27e38589663",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      346
+    ],
+    "scan_sha256": {
+      "346": "e104d74a3e43d1900fda31a87a0bebe7bf3a5339d7d4f95b1f211434d8c1101b"
+    },
+    "evidence_file": "814-facsimile-review.md",
+    "evidence_sha256": "111335b74b6ea89065ca2d6901e5ad37a28765822c1e3002cc2c029d8cae2cb5",
+    "findings": "国書DBの影印[346]で7851〜7854の全4列91字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "dd5b8534d8030d30b4117aa8705426968e1e6fc4710d8bc0e1ec92e4dd8905d5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "kato-118803.html": "e77d71c50d8e9b763c00d12fd80cfb68affc836f7e4c2bc0ecdcf27e38589663",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "75ee0a7123984f4ad915fee63dbfc4d1f67fffe496f8855238dd3c43639c7fca"
+    }
+  },
+  "final_manuscript_sha256": "c2cf091dbf382543aea4f027a4225940b0571793b90a17f9681507392e6cdce2",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

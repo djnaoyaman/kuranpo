@@ -1,0 +1,295 @@
+{
+  "number": 793,
+  "title": "鶴岡から戻って",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）正月十六日",
+  "summary": "文治四年正月十六日。頼朝は鶴岡宮に参り、帰ってから二所詣での精進を始めた。",
+  "period": "巻8・文治四年正月十六日",
+  "translated": "2026-12-09",
+  "source_start": 7687,
+  "source_end": 7688,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "<ruby>二所<rt>にしょ</rt></ruby>詣での二所は、伊豆山と箱根の権現を指します。「精進を始めた」とあるだけで、この日に何をしたかは記されていません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/339\">底本83頁7〜8列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma08-01.htm\">正月十六日条の語釈</a>"
+  ],
+  "image": {
+    "file": "793-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡宮からの帰り（想像図）",
+    "alt": "冬の山裾の道を、茶色い衣を着た人が一人、背を向けて歩いている。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "正月十六日",
+      "heading": "正月十六日",
+      "weather": "",
+      "source_start": 7687,
+      "source_end": 7688,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十六日、<ruby>壬子<rt>みずのえね</rt></ruby>。<ruby>二品<rt>にほん</rt></ruby>の<ruby>頼朝<rt>よりとも</rt></ruby>は<ruby>鶴岡宮<rt>つるがおかぐう</rt></ruby>に参って戻った。",
+          "source_ids": [
+            7687
+          ],
+          "source_spans": [
+            {
+              "source_id": 7687,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その後、<ruby>二所<rt>にしょ</rt></ruby>詣でに備えて<ruby>精進<rt>しょうじん</rt></ruby>を始めた。",
+          "source_ids": [
+            7687,
+            7688
+          ],
+          "source_spans": [
+            {
+              "source_id": 7687,
+              "start": 20,
+              "end": 22
+            },
+            {
+              "source_id": 7688,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "鶴岡から戻って",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）正月十六日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ef1beb48260fa3d0d1211570265cc152eacc8cb49be7a1754b54e8085c7f84db",
+      "result_sha256": "0d598fc851030b32c0e3b39a9b60ac14204efa22c5fad00fdbe7e4e6abdca4fb",
+      "target_snapshot": "versions/793-01-before.json",
+      "result_snapshot": "versions/793-01-after.json",
+      "findings": "339コマ右83頁7〜8列、前の正月八日条末と次の十八日条頭を確認。鶴岡宮の参詣から還御後の精進まで割り付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0d598fc851030b32c0e3b39a9b60ac14204efa22c5fad00fdbe7e4e6abdca4fb",
+      "result_sha256": "5e9688bda3b5dbe5bcc3f1e9f616c2709817580a3e57e69aa6e7fe15dc1be646",
+      "target_snapshot": "versions/793-02-before.json",
+      "result_snapshot": "versions/793-02-after.json",
+      "findings": "二品が誰かを初出で伝え、参拝と帰還を同じ段落で追えるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "5e9688bda3b5dbe5bcc3f1e9f616c2709817580a3e57e69aa6e7fe15dc1be646",
+      "result_sha256": "e54eaabca70ddbad424abdccfacf83dc5110408ea5870686971132e5f7481fbd",
+      "target_snapshot": "versions/793-03-before.json",
+      "result_snapshot": "versions/793-03-after.json",
+      "findings": "照合した語釈だけを使い、二所の内訳を本文と区別して注に入れた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e54eaabca70ddbad424abdccfacf83dc5110408ea5870686971132e5f7481fbd",
+      "result_sha256": "ccca54946cc5722ad770717b22aa8a91d8192a55956f63db2c709d68d8266347",
+      "target_snapshot": "versions/793-04-before.json",
+      "result_snapshot": "versions/793-04-after.json",
+      "findings": "儀礼のあとに帰った、という時間の流れを短い言葉で示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ccca54946cc5722ad770717b22aa8a91d8192a55956f63db2c709d68d8266347",
+      "result_sha256": "ccca54946cc5722ad770717b22aa8a91d8192a55956f63db2c709d68d8266347",
+      "target_snapshot": "versions/793-05-before.json",
+      "result_snapshot": "versions/793-05-after.json",
+      "findings": "月日と壬子、還御から精進を始める順序を確認した。精進の内容は底本にない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ccca54946cc5722ad770717b22aa8a91d8192a55956f63db2c709d68d8266347",
+      "result_sha256": "e4ce6a86fed2f4ce5d52abc30e541eb20dceba1e14c23e23340fad947007b29e",
+      "target_snapshot": "versions/793-06-before.json",
+      "result_snapshot": "versions/793-06-after.json",
+      "findings": "二所という行き先と精進を結び、後続話で語られる参詣へ接続した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e4ce6a86fed2f4ce5d52abc30e541eb20dceba1e14c23e23340fad947007b29e",
+      "result_sha256": "e4ce6a86fed2f4ce5d52abc30e541eb20dceba1e14c23e23340fad947007b29e",
+      "target_snapshot": "versions/793-07-before.json",
+      "result_snapshot": "versions/793-07-after.json",
+      "findings": "鶴岡宮は成立時の表記を維持。潮浴、食事の制限、随員や訪問時刻を想像で加えていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e4ce6a86fed2f4ce5d52abc30e541eb20dceba1e14c23e23340fad947007b29e",
+      "result_sha256": "4ab32aad597e1edcf2ea5d7d48d6c3a6e3b0ac68b62e8e113d5fb9c8133687eb",
+      "target_snapshot": "versions/793-08-before.json",
+      "result_snapshot": "versions/793-08-after.json",
+      "findings": "宮参りと旅の用意をつなぐ「戻って」の場面を題に選んだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4ab32aad597e1edcf2ea5d7d48d6c3a6e3b0ac68b62e8e113d5fb9c8133687eb",
+      "result_sha256": "11c7b09bddeeed2ac7d50ad20e6f03b0eea8e4cd35ec9d274974e3e589784fde",
+      "target_snapshot": "versions/793-09-before.json",
+      "result_snapshot": "versions/793-09-after.json",
+      "findings": "声に出して短い二つの段落に収まり、地名・位階・儀礼の初出に読める表記を加えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "11c7b09bddeeed2ac7d50ad20e6f03b0eea8e4cd35ec9d274974e3e589784fde",
+      "result_sha256": "11c7b09bddeeed2ac7d50ad20e6f03b0eea8e4cd35ec9d274974e3e589784fde",
+      "target_snapshot": "versions/793-10-before.json",
+      "result_snapshot": "versions/793-10-after.json",
+      "findings": "影印二列の全字、境界、壬子、参詣、還御、精進、読み7組と訳注を最後に確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7687,
+      "canvas": 339,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号の表記。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "babd5c80e17144b2a6490b751f86bc8b9b86a55f4ec48605071a969c21326c72"
+    },
+    {
+      "term": "壬子",
+      "reading": "みずのえね",
+      "source_id": 7687,
+      "canvas": 339,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館六十干支表の第49番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 7687,
+      "canvas": 339,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/418.html",
+      "reading_basis": "既刊第418話の、頼朝の位階による呼び名。",
+      "source_snapshot": "references/published-418.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "e5376b58d153642c3b52a35036604dee355c12907dcc56498e5b2d7dbe08dce5"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 7687,
+      "canvas": 339,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/095.html",
+      "reading_basis": "既刊第95話の同一人物。",
+      "source_snapshot": "references/published-95.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "98509b63bbfd7b7f326f3f55b1f11b61bf5c7b1b6d2abcc75703515ded7cf13f"
+    },
+    {
+      "term": "鶴岡宮",
+      "reading": "つるがおかぐう",
+      "source_id": 7687,
+      "canvas": 339,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/197.html",
+      "reading_basis": "既刊第197話の、鶴岡の同じ宮の表記。影印は鶴岡宮。",
+      "source_snapshot": "references/published-197.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "efe6eaf70bca5fa191101eea37243ff4e1941ebf1aeea4ee0627ee2f5833d0b7"
+    },
+    {
+      "term": "二所",
+      "reading": "にしょ",
+      "source_id": 7688,
+      "canvas": 339,
+      "source": "https://adumakagami.web.fc2.com/aduma08-01.htm",
+      "reading_basis": "同日条の比較訓に「にしょ」。",
+      "source_snapshot": "references/kato-118801.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02、notes[1]",
+      "source_sha256": "fd144b4965142356e94074deccba2a1257de10e198d4f18fc55e2708f3a88ec4"
+    },
+    {
+      "term": "精進",
+      "reading": "しょうじん",
+      "source_id": 7688,
+      "canvas": 339,
+      "source": "https://adumakagami.web.fc2.com/aduma08-01.htm",
+      "reading_basis": "底本83頁8列の傍訓シヤウジンと同日条の比較訓。",
+      "source_snapshot": "references/kato-118801.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "fd144b4965142356e94074deccba2a1257de10e198d4f18fc55e2708f3a88ec4"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      339
+    ],
+    "scan_sha256": {
+      "339": "e79d32d7a95a2c226996b534eaee763ad58a55b70442da5d95507a7fd8f0c870"
+    },
+    "evidence_file": "793-facsimile-review.md",
+    "evidence_sha256": "cc6d6082391db222c13db24a024fb586ebc4d98af33a4a6f8e0f0c049799fc1e",
+    "findings": "寛永刊339コマ右83頁7〜8列を実見。日付十六日壬子、二品・鶴岡宮・還御之後・被始二所御精進を確認。参詣と精進を同じ行事にせず、十六日条二列の前後は八日条末・十八日条頭。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "78664069c73864f44253ea74ba66c624a2c2d83c2cf461b1fbe4014d91dd896b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "ae34b2a5dd8243d93dec751d28fb545b755ae057148110d76b0e5afd3ede6ce3"
+  },
+  "final_manuscript_sha256": "11c7b09bddeeed2ac7d50ad20e6f03b0eea8e4cd35ec9d274974e3e589784fde",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

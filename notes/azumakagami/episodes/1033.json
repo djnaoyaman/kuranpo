@@ -1,0 +1,304 @@
+{
+  "number": 1033,
+  "chapter": 3,
+  "title": "年老いた武士に、ふたたび奥州行きを命じる",
+  "period": "巻10・文治六年正月二十二日",
+  "date_label": "文治六年（一一九〇）正月二十二日",
+  "summary": "老いと病を抱えていた小諸太郎光兼が、ふたたび奥州へ遣わされる。昨年の戦で一緒だった者たちにも、光兼に従うよう仰せがあった。",
+  "translated": "2026-12-10",
+  "source_start": 10075,
+  "source_end": 10078,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "正月二十二日",
+      "heading": "光兼をふたたび奥州へ",
+      "weather": "",
+      "source_start": 10075,
+      "source_end": 10078,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>小諸<rt>おもろ</rt></ruby>の太郎<ruby>光兼<rt>みつかぬ</rt></ruby>は、すでに年老い、病を抱えていると<ruby>頼朝<rt>よりとも</rt></ruby>も聞いていた。それでも、ひときわ勇ましい武士だったので、ふたたび<ruby>奥州<rt>おうしゅう</rt></ruby>へ遣わした。",
+          "source_ids": [
+            10075,
+            10076,
+            10077
+          ],
+          "source_spans": [
+            {
+              "source_id": 10075,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 10076,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 10077,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "光兼は去年の戦で手柄を立てた人である。そのとき一緒に戦った者たちにも、今回また光兼に従って向かうよう仰せがあったという。",
+          "source_ids": [
+            10077,
+            10078
+          ],
+          "source_spans": [
+            {
+              "source_id": 10077,
+              "start": 2,
+              "end": 22
+            },
+            {
+              "source_id": 10078,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "正月二十二日の底本の干支は<ruby>丁丑<rt>ひのとうし</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "小諸には「ヲモロ」、光兼には「ミツカヌ」と底本に傍訓がある。ふりがなはその読みを現代仮名遣いで示した。",
+    "「同從光兼可行向」の「可」は影印に返り点がない。公式翻刻の注に従い、「光兼に従って向かうように」と訳した。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "光兼をふたたび奥州へ遣わした記事に寄せて（想像図）",
+    "alt": "木造の縁側で、白髪まじりの武士と若い使いが向かい合っている。",
+    "focus_y": 0.52,
+    "file": "1033-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）正月二十二日",
+  "title_html": "年老いた武士に、ふたたび<ruby>奥州<rt>おうしゅう</rt></ruby>行きを命じる",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4183883b487eb7daf5fffd94500fa5414bf0d63edd805021dacbb20e7ecb236e",
+      "result_sha256": "3d67739722f6cf5dac2d699063efc2f48df5c4143a72a41300d31f5febf6e258",
+      "target_snapshot": "versions/1033-01-before.json",
+      "result_snapshot": "versions/1033-01-after.json",
+      "findings": "底本の指定全列、割注、前後の日条を確認し、原文と一次訳を字位置で結んだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3d67739722f6cf5dac2d699063efc2f48df5c4143a72a41300d31f5febf6e258",
+      "result_sha256": "3e82e3bd921de79e0fdad850fdaafc490ddbefd9aecdfbb5d98ff5d9fb941f17",
+      "target_snapshot": "versions/1033-02-before.json",
+      "result_snapshot": "versions/1033-02-after.json",
+      "findings": "人物と動作の関係を整理し、日条の初読で誰の話かがわかる書き出しにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3e82e3bd921de79e0fdad850fdaafc490ddbefd9aecdfbb5d98ff5d9fb941f17",
+      "result_sha256": "11a5753d3c42570f8426b135dae1a47a8e78440e237fff28a073b7044503a545",
+      "target_snapshot": "versions/1033-03-before.json",
+      "result_snapshot": "versions/1033-03-after.json",
+      "findings": "同一人物や職名と読みを、底本の刻字・傍訓、前後の記事に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "11a5753d3c42570f8426b135dae1a47a8e78440e237fff28a073b7044503a545",
+      "result_sha256": "0e0d37880d93aaa4bbd5ebbf2cc718c2a5ac85841d18cceeda931868d75fed14",
+      "target_snapshot": "versions/1033-04-before.json",
+      "result_snapshot": "versions/1033-04-after.json",
+      "findings": "原文の語を説明する文を訳注へ移し、出来事が続けて読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0e0d37880d93aaa4bbd5ebbf2cc718c2a5ac85841d18cceeda931868d75fed14",
+      "result_sha256": "0e0d37880d93aaa4bbd5ebbf2cc718c2a5ac85841d18cceeda931868d75fed14",
+      "target_snapshot": "versions/1033-05-before.json",
+      "result_snapshot": "versions/1033-05-after.json",
+      "findings": "年月日、前後列のつながり、発言と行動の主体を再点検した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0e0d37880d93aaa4bbd5ebbf2cc718c2a5ac85841d18cceeda931868d75fed14",
+      "result_sha256": "50a8bef6e9149698c1c908afb4bca7078b6489684ba4b06ebd0fc8a93b4de1de",
+      "target_snapshot": "versions/1033-06-before.json",
+      "result_snapshot": "versions/1033-06-after.json",
+      "findings": "後半の息継ぎを整え、異同を補う注に影印への入口を加えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "50a8bef6e9149698c1c908afb4bca7078b6489684ba4b06ebd0fc8a93b4de1de",
+      "result_sha256": "50a8bef6e9149698c1c908afb4bca7078b6489684ba4b06ebd0fc8a93b4de1de",
+      "target_snapshot": "versions/1033-07-before.json",
+      "result_snapshot": "versions/1033-07-after.json",
+      "findings": "記録の語義、異読、伝聞、事実関係の確かさを底本と突き合わせた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "50a8bef6e9149698c1c908afb4bca7078b6489684ba4b06ebd0fc8a93b4de1de",
+      "result_sha256": "0e5a6b6b07a1ed375441464479424dd346f3da9485080ccbebd55551645362d2",
+      "target_snapshot": "versions/1033-08-before.json",
+      "result_snapshot": "versions/1033-08-after.json",
+      "findings": "語りの中心を残し、短い題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0e5a6b6b07a1ed375441464479424dd346f3da9485080ccbebd55551645362d2",
+      "result_sha256": "d1d5217b7ac35364f115d7d90ae16e9d1a69580f26dd7a2bf01e8cda27717b9f",
+      "target_snapshot": "versions/1033-09-before.json",
+      "result_snapshot": "versions/1033-09-after.json",
+      "findings": "各話の結びを整え、本文の調子を目次要約にも反映した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d1d5217b7ac35364f115d7d90ae16e9d1a69580f26dd7a2bf01e8cda27717b9f",
+      "result_sha256": "d1d5217b7ac35364f115d7d90ae16e9d1a69580f26dd7a2bf01e8cda27717b9f",
+      "target_snapshot": "versions/1033-10-before.json",
+      "result_snapshot": "versions/1033-10-after.json",
+      "findings": "最終稿の原文全字位置、ルビ、訳注、連続位置と版の連鎖を検証した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10075,
+      "canvas": 446,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁丑",
+      "reading": "ひのとうし",
+      "source_id": 10075,
+      "canvas": 446,
+      "locations": "notes[0]",
+      "reading_basis": "刻字の干支を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "小諸",
+      "reading": "おもろ",
+      "source_id": 10075,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "影印446右8頁4列のヲモロ。地名の一般表記・読みでなく、この人名の底本傍訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "04e2def027257c9c728723d8d027c77772f6d4ff53e805a5fffca3542f79e1ef",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "光兼",
+      "reading": "みつかぬ",
+      "source_id": 10075,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "影印446右8頁4・7列の二か所にミツカヌ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "04e2def027257c9c728723d8d027c77772f6d4ff53e805a5fffca3542f79e1ef",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 10076,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "巻十の前後の命令主体を確認し、既刊の読みに拠る。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/1009-reading-ledger.json",
+      "source_sha256": "28cb8acf2da4c2d24dfd8bcf2c68dd29d5377cb49aee1ff2ebf35c0f27bd9060",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 10077,
+      "canvas": 446,
+      "locations": "p-01、title_html",
+      "reading_basis": "影印446右8頁6列と既刊第886話の読みに従う。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/886.html",
+      "source_snapshot": "references/886-reading-ledger.json",
+      "source_sha256": "9fef0677076c1a853b555d4b12a2b7de6872a6bc77cb97ac7c1573a68043db7e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      446
+    ],
+    "scan_sha256": {
+      "446": "e894225b5f8a1c7af89dd3fbd297eee52e8c5afc8296fc914a73f74341a90a5b"
+    },
+    "evidence_file": "1033-facsimile-review.md",
+    "evidence_sha256": "c40c416d7e7e99c4183cf1af6932be02ca0a4deab2464b92d5192f5e169fc269",
+    "findings": "国書DBの影印[446]で10075〜10078の全4列80字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "94fd88d12c7081a24eb274309352a1411428ceaa5ce336be77b77120578e4daa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1009-reading-ledger.json": "28cb8acf2da4c2d24dfd8bcf2c68dd29d5377cb49aee1ff2ebf35c0f27bd9060",
+      "446-selected-right.jpg": "7cb39a32f9cc425703c334393511f7354690d9df50ec25e0d6bb5faaa979c0f6",
+      "886-reading-ledger.json": "9fef0677076c1a853b555d4b12a2b7de6872a6bc77cb97ac7c1573a68043db7e",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-446-overview.jpg": "6605d1d31607ce6a45869cfa5d8a78320aad742ae332e37549bf208c6cd7499e",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "04e2def027257c9c728723d8d027c77772f6d4ff53e805a5fffca3542f79e1ef"
+    }
+  },
+  "final_manuscript_sha256": "d1d5217b7ac35364f115d7d90ae16e9d1a69580f26dd7a2bf01e8cda27717b9f",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

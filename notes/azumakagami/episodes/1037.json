@@ -1,0 +1,283 @@
+{
+  "number": 1037,
+  "chapter": 3,
+  "title": "鶴岡の回廊で大般若経",
+  "period": "巻10・文治六年二月一日",
+  "date_label": "文治六年（一一九〇）二月一日",
+  "summary": "文治六年二月一日。鶴岡の回廊で大般若経が読まれ、供僧たちが勤めました。",
+  "translated": "2026-12-10",
+  "source_start": 10093,
+  "source_end": 10095,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "二月一日",
+      "heading": "回廊での読誦",
+      "weather": "乙酉",
+      "source_start": 10093,
+      "source_end": 10095,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>回廊<rt>かいろう</rt></ruby>で、<ruby>大般若経<rt>だいはんにゃきょう</rt></ruby>が声に出して読まれました。<ruby>供僧<rt>ぐそう</rt></ruby>たちがその役を勤めました。",
+          "source_ids": [
+            10093,
+            10094,
+            10095
+          ],
+          "source_spans": [
+            {
+              "source_id": 10093,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 10094,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 10095,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月一日の干支は<ruby>乙酉<rt>きのととり</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「二月大」は二月が三十日まである大の月という見出しで、続く一日条とともに原文に掲げました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446\">底本影印</a>",
+    "「供僧」はこの場で勤めを担う僧たちです。読誦は経典を声に出して読むこと。本文は読まれた経を大般若経と記します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の回廊で経を読んだ記事に寄せて（想像図）",
+    "alt": "木の回廊で僧たちが座り、その前に開いた巻物が置かれている。",
+    "focus_y": 0.6,
+    "file": "1037-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）二月一日",
+  "title_html": "鶴岡の回廊で大般若経",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e140aa150b496f5cc5f377cc94ffd0fa7f85e400ecaade0a15b87a5e1bb81351",
+      "result_sha256": "a297fb93d2b84472462708118a16c2c81a61543868b1c26c81359ad1ca0801f2",
+      "target_snapshot": "versions/1037-01-before.json",
+      "result_snapshot": "versions/1037-01-after.json",
+      "findings": "446コマ左9頁の独立見出し二月大と乙酉一日、経と供僧の三列を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a297fb93d2b84472462708118a16c2c81a61543868b1c26c81359ad1ca0801f2",
+      "result_sha256": "6b52ca800bd95cc1f0ff74d388f2e44e0aa817697331ce60533b3459bd9a1627",
+      "target_snapshot": "versions/1037-02-before.json",
+      "result_snapshot": "versions/1037-02-after.json",
+      "findings": "鶴岡の回廊を先に出し、唱えられた経が分かる文へ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6b52ca800bd95cc1f0ff74d388f2e44e0aa817697331ce60533b3459bd9a1627",
+      "result_sha256": "f58f95586238c49fe6ee1bfe6f630f237e7f188b51d11986f11347b2f76e88a8",
+      "target_snapshot": "versions/1037-03-before.json",
+      "result_snapshot": "versions/1037-03-after.json",
+      "findings": "一日の乙酉と、廻廊・大般若經の傍訓、鶴岡と供僧の用例を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f58f95586238c49fe6ee1bfe6f630f237e7f188b51d11986f11347b2f76e88a8",
+      "result_sha256": "3ea916537136522046d754e218124afada77fd39e26bd755ee79e5f01d54303a",
+      "target_snapshot": "versions/1037-04-before.json",
+      "result_snapshot": "versions/1037-04-after.json",
+      "findings": "月の見出し「二月大」の意味を本文から外し、注へ置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3ea916537136522046d754e218124afada77fd39e26bd755ee79e5f01d54303a",
+      "result_sha256": "3ea916537136522046d754e218124afada77fd39e26bd755ee79e5f01d54303a",
+      "target_snapshot": "versions/1037-05-before.json",
+      "result_snapshot": "versions/1037-05-after.json",
+      "findings": "「二月大」を原文欄先頭に保ち、独立した話や追加の出来事にはしない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3ea916537136522046d754e218124afada77fd39e26bd755ee79e5f01d54303a",
+      "result_sha256": "64542069ce28f9ec492cb01a67fd3e585c5d2b992743e02096e83db22b2ac7b6",
+      "target_snapshot": "versions/1037-06-before.json",
+      "result_snapshot": "versions/1037-06-after.json",
+      "findings": "経を声に出して読むことと供僧の勤めを注で短く区別し、影印への入口を付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "64542069ce28f9ec492cb01a67fd3e585c5d2b992743e02096e83db22b2ac7b6",
+      "result_sha256": "64542069ce28f9ec492cb01a67fd3e585c5d2b992743e02096e83db22b2ac7b6",
+      "target_snapshot": "versions/1037-07-before.json",
+      "result_snapshot": "versions/1037-07-after.json",
+      "findings": "廻廊で経を読んだことと、僧たちが奉仕したことを、改列を追って再照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "64542069ce28f9ec492cb01a67fd3e585c5d2b992743e02096e83db22b2ac7b6",
+      "result_sha256": "cb59b5dcb6b7385f8dad7f9108ae18df50745e4cf0440217bbdd21a66f8cf35b",
+      "target_snapshot": "versions/1037-08-before.json",
+      "result_snapshot": "versions/1037-08-after.json",
+      "findings": "読経の場所と経典が分かる題にし、本文・原文の見出しにも回廊での読誦を置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cb59b5dcb6b7385f8dad7f9108ae18df50745e4cf0440217bbdd21a66f8cf35b",
+      "result_sha256": "51d339f6e98ac2b88b7074103b940da055999dad989eea094b43ad048b145846",
+      "target_snapshot": "versions/1037-09-before.json",
+      "result_snapshot": "versions/1037-09-after.json",
+      "findings": "経の読誦と僧たちの勤めを二文に分け、一息で読みやすい短文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "51d339f6e98ac2b88b7074103b940da055999dad989eea094b43ad048b145846",
+      "result_sha256": "51d339f6e98ac2b88b7074103b940da055999dad989eea094b43ad048b145846",
+      "target_snapshot": "versions/1037-10-before.json",
+      "result_snapshot": "versions/1037-10-after.json",
+      "findings": "月見出し、原文3列、二月一日の本文を再照合し、読誦の具体的な方式を付け加えていない。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10093,
+      "canvas": 446,
+      "locations": "date_label_html",
+      "reading_basis": "刊本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "乙酉",
+      "reading": "きのととり",
+      "source_id": 10094,
+      "canvas": 446,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 10094,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "底本の「鶴岳」と傍訓「ガヲカ」。第904話と同じ。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/904.html",
+      "source_snapshot": "references/904-reading-ledger.json",
+      "source_sha256": "07fa72a8e5a7a08581c4528fec4a86a6e871fb4c924efa7e05f86c2a1a4ab213",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "回廊",
+      "reading": "かいろう",
+      "source_id": 10094,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "底本の「廻廊」と傍訓「クワイラウ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "78d9e3c91ed9f785b17255eb4af173d2ebccdeed8248ac270c44ea3f3390d7ec",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "大般若経",
+      "reading": "だいはんにゃきょう",
+      "source_id": 10094,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "底本の「大般若經」と傍訓「ハンニヤキヤウ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "78d9e3c91ed9f785b17255eb4af173d2ebccdeed8248ac270c44ea3f3390d7ec",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "供僧",
+      "reading": "ぐそう",
+      "source_id": 10094,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "傍訓「クゾウ」と第998話の採用形。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/998.html",
+      "source_snapshot": "references/998-reading-ledger.json",
+      "source_sha256": "ffe4bb18cf3f93d03f896e565d0a856431503d534c76ff3a4aaa01cd29cefe28",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      446
+    ],
+    "scan_sha256": {
+      "446": "e894225b5f8a1c7af89dd3fbd297eee52e8c5afc8296fc914a73f74341a90a5b"
+    },
+    "evidence_file": "1037-facsimile-review.md",
+    "evidence_sha256": "17da9f4e79a935c91983389aeebf354807145f22e2ddc534fda339428cb46cdb",
+    "findings": "国書DBの影印[446]で10093〜10095の全3列29字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3daa7d560dd403a537664af82949cab03a8f17a51444ec6ad529f01208fb2267",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "904-reading-ledger.json": "07fa72a8e5a7a08581c4528fec4a86a6e871fb4c924efa7e05f86c2a1a4ab213",
+      "998-reading-ledger.json": "ffe4bb18cf3f93d03f896e565d0a856431503d534c76ff3a4aaa01cd29cefe28",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-446-line-crops.json": "0fcab832408994c2f03736f27e9d106ce4ad1ffcebe83a363c492c119fda082f",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "78d9e3c91ed9f785b17255eb4af173d2ebccdeed8248ac270c44ea3f3390d7ec"
+    }
+  },
+  "final_manuscript_sha256": "51d339f6e98ac2b88b7074103b940da055999dad989eea094b43ad048b145846",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

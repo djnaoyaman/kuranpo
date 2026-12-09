@@ -1,0 +1,332 @@
+{
+  "number": 626,
+  "chapter": 3,
+  "title": "所領への妨害を止める命令",
+  "date_label": "文治二年（一一八六）七月八日",
+  "period": "巻6・文治二年七月八日",
+  "source_start": 6261,
+  "source_end": 6263,
+  "translated": "2026-12-09",
+  "summary": "能盛入道と定康の所領での妨害を早くやめさせるようにとの仰せが、左馬頭の書状で伝えられた。",
+  "notes": [
+    "乱妨は土地への不当な介入や妨害を指します。この条にその具体的な行為と土地の名は記されていません。底本の表記は「濫妨」です。",
+    "「能盛」のうち「能」は、底本に「ヨシ」と傍訓があります。「盛」の読みは保留しました。",
+    "北面は上皇の御所に詰め、上皇に近く仕えた武士たちです。院庁官は、院庁で上皇にかかわる政務を扱う官人です。",
+    "<ruby>癸未<rt>みずのとひつじ</rt></ruby>はこの日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>"
+  ],
+  "sections": [
+    {
+      "date": "七月八日",
+      "heading": "七月八日",
+      "weather": "癸未",
+      "source_start": 6261,
+      "source_end": 6263,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "院の<ruby>北面<rt>ほくめん</rt></ruby>、<ruby>左衛門尉<rt>さえもんのじょう</rt></ruby>の<ruby>能<rt>よし</rt></ruby>盛<ruby>入道<rt>にゅうどう</rt></ruby>と、<ruby>院庁<rt>いんのちょう</rt></ruby>官の<ruby>定康<rt>さだやす</rt></ruby>。二人の所領で、武士が<ruby>乱妨<rt>らんぼう</rt></ruby>を働いたという。早くやめさせよと仰せが下った。",
+          "quoted_document": false,
+          "source_ids": [
+            6261,
+            6262
+          ],
+          "source_spans": [
+            {
+              "source_id": 6261,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 6262,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その仰せを伝える<ruby>左馬頭<rt>さまのかみ</rt></ruby>の書状が届いた。",
+          "quoted_document": false,
+          "source_ids": [
+            6263
+          ],
+          "source_spans": [
+            {
+              "source_id": 6263,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）七月八日",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f1db9eea1cdcb1d48d7bfed7f4b9a0d51535645b260c5ef2674e70db2f7d2052",
+      "result_sha256": "b5d0cd5a8d8015eb251644b11bea4f83e4a66bc4fcf940d93f70cf0068bf3453",
+      "target_snapshot": "versions/626-01-before.json",
+      "result_snapshot": "versions/626-01-after.json",
+      "findings": "最初の二つの官名と名前を一息で読み分けられる並びにし、その後に何が起きたかを置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b5d0cd5a8d8015eb251644b11bea4f83e4a66bc4fcf940d93f70cf0068bf3453",
+      "result_sha256": "474717db89881bd35f5fa9fd73f24526e968fc4f700f3bd1d49309aa2eda3499",
+      "target_snapshot": "versions/626-02-before.json",
+      "result_snapshot": "versions/626-02-after.json",
+      "findings": "第4列末の「之」から第5列冒頭の「旨」がつながる。書状の差出側を示す左馬頭と、伝えられた仰せの発令者を区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "474717db89881bd35f5fa9fd73f24526e968fc4f700f3bd1d49309aa2eda3499",
+      "result_sha256": "ebef3ff09b402c772753e25d1a15340f6ae6a17512c6c4114c4bab4d7a79aa69",
+      "target_snapshot": "versions/626-03-before.json",
+      "result_snapshot": "versions/626-03-after.json",
+      "findings": "同じ文末の連続を解き、命令の対象が武士の行いにかかるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ebef3ff09b402c772753e25d1a15340f6ae6a17512c6c4114c4bab4d7a79aa69",
+      "result_sha256": "8becf327abdae1424f74b078f57c38c13c82843437442e5f9543f3fbe883d256",
+      "target_snapshot": "versions/626-04-before.json",
+      "result_snapshot": "versions/626-04-after.json",
+      "findings": "第275コマ左93頁4列の「定康所知、武士濫妨事、早可停止之由、被仰下之」を確認。支配下の所領を指す訳とし、妨害の手口を加えず原文表記を注に示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8becf327abdae1424f74b078f57c38c13c82843437442e5f9543f3fbe883d256",
+      "result_sha256": "2175b26ecb5891c3db746e5f2ffd5a9e5ed353d1c6ba107e7d76b4e38fcf1dca",
+      "target_snapshot": "versions/626-05-before.json",
+      "result_snapshot": "versions/626-05-after.json",
+      "findings": "同じ人物にかかる北面・左衛門尉の順を保ち、肩書の間を読点で開けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2175b26ecb5891c3db746e5f2ffd5a9e5ed353d1c6ba107e7d76b4e38fcf1dca",
+      "result_sha256": "9161b34ea9917dbb67800627d96696e67e86cd1b8538750d3087cf3b68a4a9fb",
+      "target_snapshot": "versions/626-06-before.json",
+      "result_snapshot": "versions/626-06-after.json",
+      "findings": "第3列「能盛入道」の表記とヨシの掛かる位置を原寸で確認。ほかの同名の人物と同一とは判断できないので底本で確かめられる一字のみにルビを割り振った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9161b34ea9917dbb67800627d96696e67e86cd1b8538750d3087cf3b68a4a9fb",
+      "result_sha256": "cb4a57f4a7df34a3ecda3ecd13b5def0c5050dd733dcf7d889ce964d125c0609",
+      "target_snapshot": "versions/626-07-before.json",
+      "result_snapshot": "versions/626-07-after.json",
+      "findings": "長い固有名の後の仰せを短い呼吸に整えた。書状そのものを直接引用した形にはしない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "cb4a57f4a7df34a3ecda3ecd13b5def0c5050dd733dcf7d889ce964d125c0609",
+      "result_sha256": "666b4d969c56c71a60f11d18ef52422459f3c66aaeccd02fca738a188b0d8e98",
+      "target_snapshot": "versions/626-08-before.json",
+      "result_snapshot": "versions/626-08-after.json",
+      "findings": "第3列「院北面」「左衛門尉」と第3〜4列「院廳官」を区別し、読者が肩書から人物の立場をつかめるよう補った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "666b4d969c56c71a60f11d18ef52422459f3c66aaeccd02fca738a188b0d8e98",
+      "result_sha256": "93e9843f0655f566e51f1292507d05177b3c2aad5ffc2ba4a1ad55fe6955871d",
+      "target_snapshot": "versions/626-09-before.json",
+      "result_snapshot": "versions/626-09-after.json",
+      "findings": "単独段落で読んでも「その旨」が何を受けるか迷わないように言い換え、命令が届いたところで閉じた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "93e9843f0655f566e51f1292507d05177b3c2aad5ffc2ba4a1ad55fe6955871d",
+      "result_sha256": "5f311eeb9b30f6dc7756713ae4fa5cabf803665ee390d04204b72ce3ac571bb3",
+      "target_snapshot": "versions/626-10-before.json",
+      "result_snapshot": "versions/626-10-after.json",
+      "findings": "底本第275コマ左93頁3〜5列を再照合。癸未、入道、能盛、定康、濫妨、仰せと書状の順を確認し、傍訓・既刊・辞書・六十干支表から採用したふりがなを実装した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "北面",
+      "reading": "ほくめん",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://kotobank.jp/word/%E5%8C%97%E9%9D%A2-474327",
+      "source_snapshot": "references/dict-北面.html",
+      "source_sha256": "64a1e15297209165d163f3fb17084d686b1b01515d62265270f0c9d78b4296e2",
+      "reading_basis": "院御所の警固などに奉仕した武士を指す日本国語大辞典の用例。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "左衛門尉",
+      "reading": "さえもんのじょう",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/342.html",
+      "source_snapshot": "references/342.html",
+      "source_sha256": "50f20b5f9bff324db00e2b169f7e22a48fb0882c09a9e664a5831eafc04e916c",
+      "reading_basis": "底本の左衛門尉、公式標準欄の「左衛門ノ尉」と既刊第342話で採る官名の訓みに従う。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "能",
+      "reading": "よし",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/275",
+      "source_snapshot": "references/275.jpg",
+      "source_sha256": "0df1e233e752212117f6a6f1ff25de973d208d453855eab42a881c58092060fd",
+      "reading_basis": "能盛の「能」の右にヨシと傍訓がある。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "入道",
+      "reading": "にゅうどう",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://kotobank.jp/word/%E5%85%A5%E9%81%93-110446",
+      "source_snapshot": "references/nyudo.html",
+      "source_sha256": "46d5354b06864d74e70e2d106887280af1567837c1b7bea2f51ed1346a61b172",
+      "reading_basis": "辞書の「入道」の音に従う。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "院庁",
+      "reading": "いんのちょう",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://kotobank.jp/word/%E9%99%A2%E5%BA%81%E4%B8%8B%E6%96%87-33195",
+      "source_snapshot": "references/incho.html",
+      "source_sha256": "d61a638b29f798e9946438f9400cc0fe48da5f31c69cfdaa8f83446a0cea2655",
+      "reading_basis": "底本の院廳の庁と公式標準欄「院ノ庁官」。辞書「院庁下文」の読みが一致。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "定康",
+      "reading": "さだやす",
+      "source_id": 6262,
+      "canvas": 275,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/275",
+      "source_snapshot": "references/275.jpg",
+      "source_sha256": "0df1e233e752212117f6a6f1ff25de973d208d453855eab42a881c58092060fd",
+      "reading_basis": "底本の右傍にサダヤス。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "乱妨",
+      "reading": "らんぼう",
+      "source_id": 6262,
+      "canvas": 275,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/275",
+      "source_snapshot": "references/275.jpg",
+      "source_sha256": "0df1e233e752212117f6a6f1ff25de973d208d453855eab42a881c58092060fd",
+      "reading_basis": "底本「濫妨」の右傍はランバウ。本文では一般に使われる乱妨とした。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "左馬頭",
+      "reading": "さまのかみ",
+      "source_id": 6263,
+      "canvas": 275,
+      "source": "https://kotobank.jp/word/%E5%B7%A6%E9%A6%AC%E9%A0%AD-511946",
+      "source_snapshot": "references/dict-左馬頭.html",
+      "source_sha256": "e8945dd3a9a38417c8f4b840554cc02809fb03a8b609f4117711a79a6087db73",
+      "reading_basis": "公式標準欄「左馬ノ頭」と日本国語大辞典の見出し「さまのかみ」による。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "能盛の「盛」",
+      "reading": "",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/275",
+      "source_snapshot": "references/275.jpg",
+      "source_sha256": "0df1e233e752212117f6a6f1ff25de973d208d453855eab42a881c58092060fd",
+      "reading_basis": "第275コマ左93頁3列。底本の傍訓は「能」のヨシのみ。第419・492話の同字の名は伊勢三郎で、ここに院北面・左衛門尉とある人物との同定を確定できないため、盛の読みを保留して訳注に示す。",
+      "status": "held",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号の事典項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "癸未",
+      "reading": "みずのとひつじ",
+      "source_id": 6261,
+      "canvas": 275,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と記事冒頭。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "final_manuscript_sha256": "5f311eeb9b30f6dc7756713ae4fa5cabf803665ee390d04204b72ce3ac571bb3",
+  "development_status": "editorial_complete_art_review_pending",
+  "scan_verification": {
+    "scans": [
+      275
+    ],
+    "scan_sha256": {
+      "275": "0df1e233e752212117f6a6f1ff25de973d208d453855eab42a881c58092060fd"
+    },
+    "evidence_file": "626-facsimile-review.md",
+    "evidence_sha256": "ce98004b15615afed990c85f9172d53d30e75b8abec3e3ec2260503472685424",
+    "findings": "翻刻6261〜6263を画像で全列照合し、段落の文字範囲を検査。"
+  },
+  "image": {
+    "file": "626-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "書状が届くころ（想像図）",
+    "alt": "木の敷居越しに、折った紙を差し出す手と受け取ろうとする手が見える。",
+    "focus_y": 0.56
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "number": 530,
+  "chapter": 3,
+  "title": "貴志の人々と夜の務め",
+  "date_label": "文治二年（一一八六）正月十日",
+  "period": "巻6・文治二年正月十日",
+  "translated": "2026-12-09",
+  "source_start": 5231,
+  "source_end": 5233,
+  "sections": [
+    {
+      "date": "正月十日",
+      "heading": "正月十日",
+      "weather": "己丑",
+      "source_start": 5231,
+      "source_end": 5233,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            5231
+          ],
+          "source_spans": [
+            {
+              "source_id": 5231,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "html": "<ruby>摂津国<rt>せっつのくに</rt></ruby>の<ruby>貴志<rt>きし</rt></ruby>の人々が<ruby>御家人<rt>ごけにん</rt></ruby>に加えられた。"
+        },
+        {
+          "id": "p-02",
+          "source_ids": [
+            5232,
+            5233
+          ],
+          "source_spans": [
+            {
+              "source_id": 5232,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 5233,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "html": "ただし、<ruby>関東<rt>かんとう</rt></ruby>の<ruby>番役<rt>ばんやく</rt></ruby>などは免じられ、<ruby>左馬頭<rt>さまのかみ</rt></ruby>の<ruby>能保<rt>よしやす</rt></ruby>のもとで<ruby>宿直<rt>とのい</rt></ruby>を務めるよう定められたという。"
+        }
+      ]
+    }
+  ],
+  "summary": "摂津国の貴志の人々が御家人に加えられた。関東の番役などに代わり、能保のもとで宿直を務めることになった。",
+  "notes": [
+    "<ruby>己丑<rt>つちのとうし</rt></ruby>は正月十日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "<ruby>関東<rt>かんとう</rt></ruby>は当時、鎌倉幕府を指しても使われました。<ruby>番役<rt>ばんやく</rt></ruby>は交代で貴人の屋敷や身辺を守る役です。 <a href=\"https://kotobank.jp/word/%E9%96%A2%E6%9D%B1\">関東</a> <a href=\"https://kotobank.jp/word/%E7%95%AA%E5%BD%B9\">番役</a>",
+    "<ruby>左馬頭<rt>さまのかみ</rt></ruby>は左馬寮の長官で、ここでは一条<ruby>能保<rt>よしやす</rt></ruby>です。<ruby>宿直<rt>とのい</rt></ruby>は夜に詰めて務めることです。 <a href=\"https://kotobank.jp/word/%E4%B8%80%E6%9D%A1%E8%83%BD%E4%BF%9D\">一条能保</a> <a href=\"https://kotobank.jp/word/%E5%AE%BF%E7%9B%B4\">宿直</a>"
+  ],
+  "image": {
+    "file": "530-episode.webp",
+    "caption": "夜を照らす灯（想像図）",
+    "alt": "暗い板敷きの小さな木の台に灯皿があり、炎の光が床に落ちている。",
+    "focus_y": 0.58,
+    "after_paragraph": "p-02"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）正月十日",
+  "title_html": "<ruby>貴志<rt>きし</rt></ruby>の人々と夜の務め",
+  "development_status": "editorial_complete_art_candidate",
+  "final_manuscript_sha256": "422aa2c9eaf8a50399a9a31a4d677ab7c61d3884973b5ba12139b42608870d22",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "60625192b414facd9f859b92476bc09238c62f6f94db6f1c03be6e38e5505ce5",
+      "result_sha256": "08dd1ef00e2bb505dd226c58c724a392ffb1eeface708a71fd7cfbb469c1e97b",
+      "target_snapshot": "versions/530-01-before.json",
+      "result_snapshot": "versions/530-01-after.json",
+      "findings": "5231「十日・己丑」と「所被加」を確認し、干支の表示と「加えられた」の受け身を補った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "08dd1ef00e2bb505dd226c58c724a392ffb1eeface708a71fd7cfbb469c1e97b",
+      "result_sha256": "9859e79d8ce36db8a0eecf0a752c7db4e276426a9884b147a426593f6a379815",
+      "target_snapshot": "versions/530-02-before.json",
+      "result_snapshot": "versions/530-02-after.json",
+      "findings": "国名と貴志を「の」でつないで地名の範囲を読み取りやすくした。「輩」は「人々」として音数を抑えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9859e79d8ce36db8a0eecf0a752c7db4e276426a9884b147a426593f6a379815",
+      "result_sha256": "58723c55060b00287e8802aa641dba892fa82ba396ccb4fa7ad268c2acc063a9",
+      "target_snapshot": "versions/530-03-before.json",
+      "result_snapshot": "versions/530-03-after.json",
+      "findings": "5232「但」「等」「左馬頭〈能保〉」と5233「云云」を復元した。二行目の終わりは次列の割注まで受ける。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "58723c55060b00287e8802aa641dba892fa82ba396ccb4fa7ad268c2acc063a9",
+      "result_sha256": "577cd835dd92c1fe3cd7da1378063da8d1185a96f16712d224836e6bfcc7f7bb",
+      "target_snapshot": "versions/530-04-before.json",
+      "result_snapshot": "versions/530-04-after.json",
+      "findings": "貴志の人々に課される務めの変化が伝わるよう「免じられ」とし、続く宿直の文と一息で読める語順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "577cd835dd92c1fe3cd7da1378063da8d1185a96f16712d224836e6bfcc7f7bb",
+      "result_sha256": "88a200b96c95a7a58882644da56a492f00d927895e8e67bcaaa822fcab39a7ce",
+      "target_snapshot": "versions/530-05-before.json",
+      "result_snapshot": "versions/530-05-after.json",
+      "findings": "貴志と人名、官職、役名を傍訓と事典に照合した。宿直はトノヰを現代仮名遣いの「とのい」とし、日の干支は国立国会図書館の表で確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "88a200b96c95a7a58882644da56a492f00d927895e8e67bcaaa822fcab39a7ce",
+      "result_sha256": "cf712da6922928b3f3f63f830fe93af26c5e5c7997b10ea08674799a3e75c2f8",
+      "target_snapshot": "versions/530-06-before.json",
+      "result_snapshot": "versions/530-06-after.json",
+      "findings": "題で貴志の人々を示し、どんな務めかは後段で分かる順にした。題から先に読むときも貴志の発音を確認できる。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "cf712da6922928b3f3f63f830fe93af26c5e5c7997b10ea08674799a3e75c2f8",
+      "result_sha256": "2e95c4f8caa0b447a17d18c12743d261cc07bb79ecf91c3a9142c891444c4222",
+      "target_snapshot": "versions/530-07-before.json",
+      "result_snapshot": "versions/530-07-after.json",
+      "findings": "関東を鎌倉幕府に用いた時代の語義と番役の意味を確認した。能保が左馬頭を務めたことを事典で照合した。勤務場所や人々の内訳は特定しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2e95c4f8caa0b447a17d18c12743d261cc07bb79ecf91c3a9142c891444c4222",
+      "result_sha256": "f2da6af92f3bf9a5fddfadaab63b915a166c62d95b6369917a726746542f1d99",
+      "target_snapshot": "versions/530-08-before.json",
+      "result_snapshot": "versions/530-08-after.json",
+      "findings": "二段落を通して音読した。一文目の短い主語と動詞を続け、二段落目は「ただし」の後で息を継いだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f2da6af92f3bf9a5fddfadaab63b915a166c62d95b6369917a726746542f1d99",
+      "result_sha256": "1fb0f49b5d025eaa6ad060463ef80421b096e255936dad34e1eab8569bb4b236",
+      "target_snapshot": "versions/530-09-before.json",
+      "result_snapshot": "versions/530-09-after.json",
+      "findings": "題、本文、紹介文の順に読み、紹介文を編入と宿直の二文に整えた。番役の注は役の説明を一文で収めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1fb0f49b5d025eaa6ad060463ef80421b096e255936dad34e1eab8569bb4b236",
+      "result_sha256": "422aa2c9eaf8a50399a9a31a4d677ab7c61d3884973b5ba12139b42608870d22",
+      "target_snapshot": "versions/530-10-before.json",
+      "result_snapshot": "versions/530-10-after.json",
+      "findings": "底本三行を訳段落の字位置と再照合し、話数の境界、但書、割注を確認した。比較資料の「一向」は底本に見えず、訳文へ加えなかった。日干支の注の重語を整えた。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 5230,
+      "canvas": 232,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "reading_basis": "小学館デジタル大辞泉の年号項目と前行に連続する年記。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 5231,
+      "canvas": 232,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "国立国会図書館六十干支表26番、正月十日の日干支。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "摂津国",
+      "reading": "せっつのくに",
+      "source_id": 5231,
+      "canvas": 232,
+      "source": "https://kotobank.jp/word/%E6%91%82%E6%B4%A5%E5%9B%BD",
+      "source_snapshot": "references/settsu.html",
+      "source_sha256": "6477410c7bf5d846076a99a6deb9254bb855e85b2f2abce17d27407cac9bb1e5",
+      "reading_basis": "事典の旧国名と底本の攝津國。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "貴志",
+      "reading": "きし",
+      "source_id": 5231,
+      "canvas": 232,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/232",
+      "source_snapshot": "references/nijl-232.jpg",
+      "source_sha256": "ef387bf7f057e3c6942ae467d28a2848afef1e06146964b3df74604adc05dbed",
+      "reading_basis": "底本のキシの傍訓。地名・人々の同定は保留。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 5231,
+      "canvas": 232,
+      "source": "https://kotobank.jp/word/%E5%BE%A1%E5%AE%B6%E4%BA%BA",
+      "source_snapshot": "references/gokenin.html",
+      "source_sha256": "afb436226375cb445ac65f226e623daaa168d3cc98d3ee40a9213c77bb651064",
+      "reading_basis": "辞典の表記と読み。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "関東",
+      "reading": "かんとう",
+      "source_id": 5232,
+      "canvas": 232,
+      "source": "https://kotobank.jp/word/%E9%96%A2%E6%9D%B1",
+      "source_snapshot": "references/kanto.html",
+      "source_sha256": "1807526ba2b0f109c8b493870cb5ff797814868e806c315aeab0e2feace510dd",
+      "reading_basis": "辞典の読みと鎌倉幕府を指す吾妻鏡の用例。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "番役",
+      "reading": "ばんやく",
+      "source_id": 5232,
+      "canvas": 232,
+      "source": "https://kotobank.jp/word/%E7%95%AA%E5%BD%B9",
+      "source_snapshot": "references/banyaku.html",
+      "source_sha256": "9dbc7ae79fb4b344b8fe71a3fb00d538c7a1ae4ce686b276038a7c6f90aa7122",
+      "reading_basis": "底本のバンヤクの傍訓と辞典の役の定義。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "左馬頭",
+      "reading": "さまのかみ",
+      "source_id": 5232,
+      "canvas": 232,
+      "source": "https://kotobank.jp/word/%E5%B7%A6%E9%A6%AC%E9%A0%AD",
+      "source_snapshot": "references/samanokami.html",
+      "source_sha256": "e8945dd3a9a38417c8f4b840554cc02809fb03a8b609f4117711a79a6087db73",
+      "reading_basis": "底本の左馬ノ頭・カミの傍訓と辞典の見出し。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "能保",
+      "reading": "よしやす",
+      "source_id": 5232,
+      "canvas": 232,
+      "source": "https://kotobank.jp/word/%E4%B8%80%E6%9D%A1%E8%83%BD%E4%BF%9D",
+      "source_snapshot": "references/ichijo.html",
+      "source_sha256": "61aeda22daa7e3373f0f90e3f639a51b5b0d48cb1f13f4f2a6c1a2d557684cfa",
+      "reading_basis": "割注のヨシヤスの傍訓と辞典の人名・左馬頭歴。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "宿直",
+      "reading": "とのい",
+      "source_id": 5232,
+      "canvas": 232,
+      "source": "https://kotobank.jp/word/%E5%AE%BF%E7%9B%B4",
+      "source_snapshot": "references/tonoi.html",
+      "source_sha256": "01d176a0d9594539d62081afe5f7753d5540f2f32915f2852dc7aedc692c1ec4",
+      "reading_basis": "底本の傍訓トノヰを現代仮名遣いにし、辞典の見出しで照合。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      232
+    ],
+    "scan_sha256": {
+      "232": "ef387bf7f057e3c6942ae467d28a2848afef1e06146964b3df74604adc05dbed"
+    },
+    "evidence_file": "530-facsimile-review.md",
+    "evidence_sha256": "f467709d95582b3bc2d1ff7c0d6d1188fb474a2b0fb90d5e88e9016263552a7a",
+    "findings": "232左七頁第5〜7列を実見し、正月十日条の全文字と前後の日条との境界を照合した。"
+  }
+}

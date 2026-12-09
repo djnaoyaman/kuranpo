@@ -1,0 +1,302 @@
+{
+  "number": 1019,
+  "chapter": 3,
+  "title": "来年は都へ参ります",
+  "period": "巻9・文治五年十二月二十五日",
+  "date_label": "文治五年（一一八九）十二月二十五日",
+  "summary": "頼朝は、伊豆と相模の知行と上洛を命じられた。奥州を討ち平らげたいま、来年はお会いしに都へ上ると答えた。",
+  "translated": "2026-12-10",
+  "source_start": 9968,
+  "source_end": 9971,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十二月二十五日",
+      "heading": "来年、都へ参ります",
+      "weather": "庚戌",
+      "source_start": 9968,
+      "source_end": 9971,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>伊豆<rt>いず</rt></ruby>と<ruby>相模<rt>さがみ</rt></ruby>の二国は、すみやかに、末長く<ruby>知行<rt>ちぎょう</rt></ruby>するように。このように仰せ下されたので、頼朝は承知したと申し返しました。また都へ上るようにとも、同じ折に仰せがありました。",
+          "source_ids": [
+            9968,
+            9969,
+            9970
+          ],
+          "source_spans": [
+            {
+              "source_id": 9968,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 9969,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 9970,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "頼朝はこう答えました。<br>「<ruby>奥州<rt>おうしゅう</rt></ruby>を討ち平らげ終えました。いまはもう、参上してお目にかかることのほか、この世に心残りはありません。来年になりましたら、都へ参ります。」",
+          "source_ids": [
+            9970,
+            9971
+          ],
+          "source_spans": [
+            {
+              "source_id": 9970,
+              "start": 9,
+              "end": 21
+            },
+            {
+              "source_id": 9971,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十二月二十五日の干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "<ruby>知行<rt>ちぎょう</rt></ruby>は土地を領有して治めることです。底本の「相摸」は、訳文では「相模」としました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/438\">底本影印</a>",
+    "返事の導入のところに、別本では「云々」があります。底本にはありません。会う相手の個人名は、この日条には書かれていません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/438\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "来年の上洛を答えた記事に寄せて（想像図）",
+    "alt": "板の上に開いた紙と筆、硯が置かれ、その向こうに庭の木が見える。",
+    "focus_y": 0.58,
+    "file": "1019-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十二月二十五日",
+  "title_html": "来年は都へ参ります",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "74f2d3569237079345f55375d53679af4166130b25dcac7a777f44e786917af4",
+      "result_sha256": "c32b4bc8bfbe46a080be04ffb01f430b7ceab3048956c08310172dfa9e43ef64",
+      "target_snapshot": "versions/1019-01-before.json",
+      "result_snapshot": "versions/1019-01-after.json",
+      "findings": "寛永刊本438コマの該当する列を実見。日頭・列末・次話頭を確認し、一列ごとの対応を記録。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c32b4bc8bfbe46a080be04ffb01f430b7ceab3048956c08310172dfa9e43ef64",
+      "result_sha256": "127d209f3e9030cc99cf5da36e161b9ffffa362357b0975dd2e425a59b906acc",
+      "target_snapshot": "versions/1019-02-before.json",
+      "result_snapshot": "versions/1019-02-after.json",
+      "findings": "主語と一日の始まりを先に置き、冒頭で出来事の方向を示す文章に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "127d209f3e9030cc99cf5da36e161b9ffffa362357b0975dd2e425a59b906acc",
+      "result_sha256": "e84578072e178106123b471bd8beded7bafc8b06443e4c1d8da0b15c26fc654b",
+      "target_snapshot": "versions/1019-03-before.json",
+      "result_snapshot": "versions/1019-03-after.json",
+      "findings": "日付を底本、干支の読みを六十干支表、役名・固有名の読みを版面の傍訓・採用済み根拠に照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e84578072e178106123b471bd8beded7bafc8b06443e4c1d8da0b15c26fc654b",
+      "result_sha256": "e83f2171f474e5cf17fbc53f1e3a33ab55ed8fb50b218a8a1fe6e57d0b6d7107",
+      "target_snapshot": "versions/1019-04-before.json",
+      "result_snapshot": "versions/1019-04-after.json",
+      "findings": "本文の運びを止めないよう、役名と読みにくい語、異なる版の読みを訳注として配置。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e83f2171f474e5cf17fbc53f1e3a33ab55ed8fb50b218a8a1fe6e57d0b6d7107",
+      "result_sha256": "e83f2171f474e5cf17fbc53f1e3a33ab55ed8fb50b218a8a1fe6e57d0b6d7107",
+      "target_snapshot": "versions/1019-05-before.json",
+      "result_snapshot": "versions/1019-05-after.json",
+      "findings": "相摸の刻字と傍訓サガミ、文中に「云々」を持つ比較本の注記を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e83f2171f474e5cf17fbc53f1e3a33ab55ed8fb50b218a8a1fe6e57d0b6d7107",
+      "result_sha256": "c7a8ebb221e3495eec26bc361652cb83670c0a380ef9bb51bf49e935b9f5edc4",
+      "target_snapshot": "versions/1019-06-before.json",
+      "result_snapshot": "versions/1019-06-after.json",
+      "findings": "二つの命令の後に頼朝の決意が聞こえるよう、御返事をひとまとまりで読む。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c7a8ebb221e3495eec26bc361652cb83670c0a380ef9bb51bf49e935b9f5edc4",
+      "result_sha256": "c7a8ebb221e3495eec26bc361652cb83670c0a380ef9bb51bf49e935b9f5edc4",
+      "target_snapshot": "versions/1019-07-before.json",
+      "result_snapshot": "versions/1019-07-after.json",
+      "findings": "又可上｜洛の列またぎを検査。都上りの仰せと頼朝の返事を分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c7a8ebb221e3495eec26bc361652cb83670c0a380ef9bb51bf49e935b9f5edc4",
+      "result_sha256": "c143a42c07292b43d9363ef0a0c28582ebbcbb48dc86156844dfb8ebc527fe8f",
+      "target_snapshot": "versions/1019-08-before.json",
+      "result_snapshot": "versions/1019-08-after.json",
+      "findings": "記事内の一つの動きに沿って題を付け直し、現代の言葉でも元の日条までたどれるようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c143a42c07292b43d9363ef0a0c28582ebbcbb48dc86156844dfb8ebc527fe8f",
+      "result_sha256": "2088c6e902fa17bf636be8f64209b3113176f1e07d62315343aa618f32f76d7b",
+      "target_snapshot": "versions/1019-09-before.json",
+      "result_snapshot": "versions/1019-09-after.json",
+      "findings": "各場面を音読するつもりで文を切り、分からない目的や主体は断定せずに目次要約を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2088c6e902fa17bf636be8f64209b3113176f1e07d62315343aa618f32f76d7b",
+      "result_sha256": "2088c6e902fa17bf636be8f64209b3113176f1e07d62315343aa618f32f76d7b",
+      "target_snapshot": "versions/1019-10-before.json",
+      "result_snapshot": "versions/1019-10-after.json",
+      "findings": "最終版で列の字位置を全件再検証。原文を要約で置き換えていないこと、全ルビと訳注に証拠があることを検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9968,
+      "canvas": 438,
+      "locations": "date_label_html",
+      "reading_basis": "底本年月と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 9968,
+      "canvas": 438,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "伊豆",
+      "reading": "いず",
+      "source_id": 9968,
+      "canvas": 438,
+      "locations": "p-01",
+      "reading_basis": "旧国名の通用訓、影印で伊豆國。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/438",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4b10cec914b95386db44135d9efad70cdfd827636d123451e1dbaf4afd04747c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "相模",
+      "reading": "さがみ",
+      "source_id": 9968,
+      "canvas": 438,
+      "locations": "p-01",
+      "reading_basis": "底本は相摸、傍訓サガミ。訳文は国名の現代表記。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/438",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4b10cec914b95386db44135d9efad70cdfd827636d123451e1dbaf4afd04747c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "知行",
+      "reading": "ちぎょう",
+      "source_id": 9969,
+      "canvas": 438,
+      "locations": "p-01、notes[1]",
+      "reading_basis": "底本知行。所領を領有し収益や支配権を行使する歴史語の慣用訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/438",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4b10cec914b95386db44135d9efad70cdfd827636d123451e1dbaf4afd04747c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 9970,
+      "canvas": 438,
+      "locations": "p-02",
+      "reading_basis": "底本奥州、陸奥国の通称の慣用訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/438",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4b10cec914b95386db44135d9efad70cdfd827636d123451e1dbaf4afd04747c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      438
+    ],
+    "scan_sha256": {
+      "438": "753f200aebfb60ee74738a9ce9185e827414fbb956c991415323cdc9fe7dd198"
+    },
+    "evidence_file": "1019-facsimile-review.md",
+    "evidence_sha256": "23805c1009417139dbcabe11e16666c3e94bb860b56b5f13525a36cc94b17f21",
+    "findings": "国書DBの影印[438]で9968〜9971の全4列86字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4c6e6d801c45b247c9ec070241bb1d748865cda5bae11f8e93dd7e20a48b0ffc",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "438-left.jpg": "9db54e96f50b029b4bae80eb864399ca60112c23ad718121af8a49b31298104d",
+      "438-right.jpg": "2382b751b469f525e1f24c880d39bedc7051abdf6e343fb863802c968cb4ff18",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "4b10cec914b95386db44135d9efad70cdfd827636d123451e1dbaf4afd04747c"
+    }
+  },
+  "final_manuscript_sha256": "2088c6e902fa17bf636be8f64209b3113176f1e07d62315343aa618f32f76d7b",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

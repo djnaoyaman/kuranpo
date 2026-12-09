@@ -1,0 +1,339 @@
+{
+  "number": 1009,
+  "chapter": 3,
+  "title": "帰り道の贈り物、日暮れの仰せ",
+  "period": "巻9・文治五年十一月十八日",
+  "date_label": "文治五年（一一八九）十一月十八日",
+  "summary": "鎌倉への帰りに重国が馬などを贈る。日暮れに御所へ戻った頼朝は、前日の働きに感じ入り、篠山丹三を召すよう千葉四郎胤信に伝えた。",
+  "translated": "2026-12-10",
+  "source_start": 9910,
+  "source_end": 9913,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十一月十八日",
+      "heading": "鎌倉へ戻って",
+      "weather": "甲戌",
+      "source_start": 9910,
+      "source_end": 9913,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>頼朝<rt>よりとも</rt></ruby>は<ruby>鎌倉<rt>かまくら</rt></ruby>へ戻った。帰りに<ruby>重国<rt>しげくに</rt></ruby>が、馬一頭、鷲の羽、桑で作った<ruby>脇息<rt>きょうそく</rt></ruby>一脚などを献上した。",
+          "source_ids": [
+            9910,
+            9911
+          ],
+          "source_spans": [
+            {
+              "source_id": 9910,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 9911,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "灯をともすころ、頼朝は御所に入った。そのあとで<ruby>千葉四郎胤信<rt>ちばしろうたねのぶ</rt></ruby>に、篠山丹三を呼び出し、励んで勤めるよう申し渡せと言い含めた。前日の働きに深く感じ入ったからだ。",
+          "source_ids": [
+            9911,
+            9912,
+            9913
+          ],
+          "source_spans": [
+            {
+              "source_id": 9911,
+              "start": 13,
+              "end": 24
+            },
+            {
+              "source_id": 9912,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 9913,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十一月十八日の干支は<ruby>甲戌<rt>きのえいぬ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "重国は前日の記事に出る<ruby>渋谷<rt>しぶや</rt></ruby>の重国。脇息は、座ったときに肘をもたせる道具。",
+    "前日の記事では、篠山丹三が狐を射た。底本の名は「篠山丹三」。読みを確定できないため、表記を保った。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "重国の贈り物。馬一頭、鷲の羽、桑の脇息など（想像図）",
+    "alt": "山あいの道で馬を引き、傍らで羽と小さな肘掛けを差し出す人々。",
+    "focus_y": 0.63,
+    "file": "1009-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十一月十八日",
+  "title_html": "帰り道の贈り物、日暮れの仰せ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "28ae5a683bae5b8873fdeae5ce931ea3f493177e165efd89128e744bffc69df1",
+      "result_sha256": "7fe13222c701937286655ac6b12941e891c0e87b9bf3a032050a1914f88a62f7",
+      "target_snapshot": "versions/1009-01-before.json",
+      "result_snapshot": "versions/1009-01-after.json",
+      "findings": "底本の指定全列と各語の移し先、前後の列および割注を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7fe13222c701937286655ac6b12941e891c0e87b9bf3a032050a1914f88a62f7",
+      "result_sha256": "80f2c2b2189d4ada7dbd04730ef66d15ecab8196c937c2c95d237b89f736d1a5",
+      "target_snapshot": "versions/1009-02-before.json",
+      "result_snapshot": "versions/1009-02-after.json",
+      "findings": "日条の出だしで誰がどこで何をしたかが伝わるよう、出来事を先に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "80f2c2b2189d4ada7dbd04730ef66d15ecab8196c937c2c95d237b89f736d1a5",
+      "result_sha256": "9b479db66dda3f5cd2f5fa9f888e4ee9b6af9e8420aa2603c1b8487887787eba",
+      "target_snapshot": "versions/1009-03-before.json",
+      "result_snapshot": "versions/1009-03-after.json",
+      "findings": "底本の呼び方と同一人物、官職・寺社の語を読みの台帳に突き合わせた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9b479db66dda3f5cd2f5fa9f888e4ee9b6af9e8420aa2603c1b8487887787eba",
+      "result_sha256": "258f8cd7bc3ddc4bfba11cd1c5df63bcb8f08a6ec9f0a43cd3df8f3258ed26f7",
+      "target_snapshot": "versions/1009-04-before.json",
+      "result_snapshot": "versions/1009-04-after.json",
+      "findings": "話を止める用語説明は訳注に引き取り、読み手が場面を追える順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "258f8cd7bc3ddc4bfba11cd1c5df63bcb8f08a6ec9f0a43cd3df8f3258ed26f7",
+      "result_sha256": "258f8cd7bc3ddc4bfba11cd1c5df63bcb8f08a6ec9f0a43cd3df8f3258ed26f7",
+      "target_snapshot": "versions/1009-05-before.json",
+      "result_snapshot": "versions/1009-05-after.json",
+      "findings": "日付と干支、記事の範囲、物の数、動作の主体を日条の字位置で照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "258f8cd7bc3ddc4bfba11cd1c5df63bcb8f08a6ec9f0a43cd3df8f3258ed26f7",
+      "result_sha256": "11e075225a7fa986716e283396bfea734e51f18bf97fb42c3301a19290a9bfcc",
+      "target_snapshot": "versions/1009-06-before.json",
+      "result_snapshot": "versions/1009-06-after.json",
+      "findings": "時刻・たとえ・因果の伝わり方を読み直し、段落の続きと訳注の入口を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "11e075225a7fa986716e283396bfea734e51f18bf97fb42c3301a19290a9bfcc",
+      "result_sha256": "11e075225a7fa986716e283396bfea734e51f18bf97fb42c3301a19290a9bfcc",
+      "target_snapshot": "versions/1009-07-before.json",
+      "result_snapshot": "versions/1009-07-after.json",
+      "findings": "底本・比較本の字の違いと、伝聞・文末の扱いを前後の文から再点検した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "11e075225a7fa986716e283396bfea734e51f18bf97fb42c3301a19290a9bfcc",
+      "result_sha256": "19f073c563dde773c7e7d6c118bff1b3ed88b73d1842e44436d9acaa25d210bc",
+      "target_snapshot": "versions/1009-08-before.json",
+      "result_snapshot": "versions/1009-08-after.json",
+      "findings": "日条の読みどころが読者にわかる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "19f073c563dde773c7e7d6c118bff1b3ed88b73d1842e44436d9acaa25d210bc",
+      "result_sha256": "3116047639ffda0708611b90a8a881c649bc9be86bddf031f46df8f5c8dc3445",
+      "target_snapshot": "versions/1009-09-before.json",
+      "result_snapshot": "versions/1009-09-after.json",
+      "findings": "語り口と話の結びを通読し、記事の確実さを変えず要約も最終本文に合わせた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3116047639ffda0708611b90a8a881c649bc9be86bddf031f46df8f5c8dc3445",
+      "result_sha256": "3116047639ffda0708611b90a8a881c649bc9be86bddf031f46df8f5c8dc3445",
+      "target_snapshot": "versions/1009-10-before.json",
+      "result_snapshot": "versions/1009-10-after.json",
+      "findings": "最終稿を原文の全字位置と照合し、日付、本文、用語、ふりがな、結びを検査した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9910,
+      "canvas": 435,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲戌",
+      "reading": "きのえいぬ",
+      "source_id": 9910,
+      "canvas": 435,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 9910,
+      "canvas": 435,
+      "locations": "p-01",
+      "reading_basis": "前日条の連続と、既刊で典拠が確認された源頼朝の表記・通用訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/1008-source-boundary.json",
+      "source_sha256": "9d5a2a10ceb29baf4f92163369d50ad8715c01b04e61eacbccd2c8802b1b391c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鎌倉",
+      "reading": "かまくら",
+      "source_id": 9910,
+      "canvas": 435,
+      "locations": "p-01",
+      "reading_basis": "影印435の鎌倉に付く傍訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "fcd8af12fe2efec502e6733f2eb54ab9b2ab90f0cba5e5bc66c04fb0cc9c00a8",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "重国",
+      "reading": "しげくに",
+      "source_id": 9910,
+      "canvas": 435,
+      "locations": "p-01",
+      "reading_basis": "影印435の重國に付くシゲクニ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "fcd8af12fe2efec502e6733f2eb54ab9b2ab90f0cba5e5bc66c04fb0cc9c00a8",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "脇息",
+      "reading": "きょうそく",
+      "source_id": 9911,
+      "canvas": 435,
+      "locations": "p-01",
+      "reading_basis": "影印435の脇息の傍訓ケウソクを現代仮名遣いにした。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "fcd8af12fe2efec502e6733f2eb54ab9b2ab90f0cba5e5bc66c04fb0cc9c00a8",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "千葉四郎胤信",
+      "reading": "ちばしろうたねのぶ",
+      "source_id": 9912,
+      "canvas": 435,
+      "locations": "p-02",
+      "reading_basis": "影印435の「千葉四郎胤信」と胤信の傍訓タネノブ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "fcd8af12fe2efec502e6733f2eb54ab9b2ab90f0cba5e5bc66c04fb0cc9c00a8",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "渋谷",
+      "reading": "しぶや",
+      "source_id": 9910,
+      "canvas": 435,
+      "locations": "notes[1]",
+      "reading_basis": "前日条9909の澁谷庄司。影印435の傍訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/1008-source-boundary.json",
+      "source_sha256": "9d5a2a10ceb29baf4f92163369d50ad8715c01b04e61eacbccd2c8802b1b391c",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "篠山丹三",
+      "source_id": 9912,
+      "canvas": 435,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "reason": "底本は篠山丹三と刻す。人名全体の読みを確定できない。",
+      "note": "底本の表記を保持し、確定していない読みにはルビを付けない。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      435
+    ],
+    "scan_sha256": {
+      "435": "9b741441dbfc12696b069b70501c47822fbd961dfdb67011c09dc4742b37cd92"
+    },
+    "evidence_file": "1009-facsimile-review.md",
+    "evidence_sha256": "90256e4972cc105996f4f88d54a8a366c07989cb8170590ecb8d97f102212928",
+    "findings": "国書DBの影印[435]で9910〜9913の全4列80字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a92b47af40de1a4f8e18891434e4a32b70461cb7d4034d13a65d219ea9e65796",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1008-source-boundary.json": "9d5a2a10ceb29baf4f92163369d50ad8715c01b04e61eacbccd2c8802b1b391c",
+      "435-selected-lines.jpg": "124e54d79fd7d447df5900ec5409fbcddbcb79cd425bdd4cf52336203c6bcce8",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-435-overview.jpg": "f175e3106cd1429c2377567d8746eb161b80fc7ca05a56d077b21d9ec0f03f38",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "fcd8af12fe2efec502e6733f2eb54ab9b2ab90f0cba5e5bc66c04fb0cc9c00a8"
+    }
+  },
+  "final_manuscript_sha256": "3116047639ffda0708611b90a8a881c649bc9be86bddf031f46df8f5c8dc3445",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

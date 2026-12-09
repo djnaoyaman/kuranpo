@@ -1,0 +1,288 @@
+{
+  "number": 836,
+  "chapter": 3,
+  "title": "春近の未納の年貢をめぐる奉書",
+  "period": "巻8・文治四年六月十四日",
+  "date_label": "文治四年（一一八八）六月十四日",
+  "summary": "文治四年六月十四日。春近の御領の年貢をめぐる奉書が届いた。未納の一覧と早い勘定が求められた。",
+  "translated": "2026-12-09",
+  "source_start": 8122,
+  "source_end": 8123,
+  "source_volume": 8,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "六月十四日",
+      "heading": "六月十四日",
+      "weather": "戊寅",
+      "source_start": 8122,
+      "source_end": 8123,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>帥中納言<rt>そちのちゅうなごん</rt></ruby>の<ruby>奉書<rt>ほうしょ</rt></ruby>が届いた。<ruby>春近<rt>はるちか</rt></ruby>の御領でまだ納められていない年貢を、一覧にして下すように、とある。",
+          "source_ids": [
+            8122,
+            8123
+          ],
+          "source_spans": [
+            {
+              "source_id": 8122,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 8123,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "早く<ruby>勘定<rt>かんじょう</rt></ruby>を終えるように、と伝えてきたという。",
+          "source_ids": [
+            8123
+          ],
+          "source_spans": [
+            {
+              "source_id": 8123,
+              "start": 9,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>戊寅<rt>つちのえとら</rt></ruby>は六月十四日の干支です。<ruby>奉書<rt>ほうしょ</rt></ruby>は、上の人からの命を受けて書き送った文書です。原文の「注文」は品目や額を書き出した一覧をいいます。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/357\">底本119頁10〜11列</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "春近の年貢をめぐる文書に寄せて（想像図）",
+    "alt": "浅い木の盆に、細いひもで束ねた紙が置かれている。",
+    "focus_y": 0.56,
+    "file": "836-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）六月十四日",
+  "title_html": "<ruby>春近<rt>はるちか</rt></ruby>の未納の年貢をめぐる<ruby>奉書<rt>ほうしょ</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8ddfc4048a17f72836cabb11344bf0a03bb80c7b7acee434a50dfe95d67dc006",
+      "result_sha256": "3e712c69ad079c27fb82914da3bb791c0338c776ff2a33bd58e5029c11519622",
+      "target_snapshot": "versions/836-01-before.json",
+      "result_snapshot": "versions/836-01-after.json",
+      "findings": "357右119頁10〜11列40字に奉書、春近、年貢未納一覧、早い勘定の四点を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3e712c69ad079c27fb82914da3bb791c0338c776ff2a33bd58e5029c11519622",
+      "result_sha256": "8ba665fc06db1717412fc141ab1b00bc3770eceac1ec73c57b57ec6cf0fd7441",
+      "target_snapshot": "versions/836-02-before.json",
+      "result_snapshot": "versions/836-02-after.json",
+      "findings": "誰から届いた文書かを読者に示し、未進を未納の意味で開いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8ba665fc06db1717412fc141ab1b00bc3770eceac1ec73c57b57ec6cf0fd7441",
+      "result_sha256": "e102fd282ddc42bfa929f537bfb0103d49a7dd099c2ecffc0f2efca1ef74ab43",
+      "target_snapshot": "versions/836-03-before.json",
+      "result_snapshot": "versions/836-03-after.json",
+      "findings": "春近と勘定の底本傍訓、奉書と帥中納言の既刊・比較訓を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e102fd282ddc42bfa929f537bfb0103d49a7dd099c2ecffc0f2efca1ef74ab43",
+      "result_sha256": "99c213d672e626c76988dcfe2052abeef6058ff2e6d6463fbf4019ac88ad6494",
+      "target_snapshot": "versions/836-04-before.json",
+      "result_snapshot": "versions/836-04-after.json",
+      "findings": "注文の内容が年貢の未納分の一覧だと伝わる文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "99c213d672e626c76988dcfe2052abeef6058ff2e6d6463fbf4019ac88ad6494",
+      "result_sha256": "62c6958480e49814eccbb90ddd615f5279d9716f44992352559346bd513daf18",
+      "target_snapshot": "versions/836-05-before.json",
+      "result_snapshot": "versions/836-05-after.json",
+      "findings": "戊寅と、「奉書」「注文」の注を照合。指図と実施を混同しなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "62c6958480e49814eccbb90ddd615f5279d9716f44992352559346bd513daf18",
+      "result_sha256": "09fad5ce7e65c3e43841726ca82e4e4ac9b692701a71fb3a3e4f8f46cb64bf74",
+      "target_snapshot": "versions/836-06-before.json",
+      "result_snapshot": "versions/836-06-after.json",
+      "findings": "書き出す指示と早く勘定する指示が区別できるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "09fad5ce7e65c3e43841726ca82e4e4ac9b692701a71fb3a3e4f8f46cb64bf74",
+      "result_sha256": "09fad5ce7e65c3e43841726ca82e4e4ac9b692701a71fb3a3e4f8f46cb64bf74",
+      "target_snapshot": "versions/836-07-before.json",
+      "result_snapshot": "versions/836-07-after.json",
+      "findings": "春近／御領の跨行と後続日の除外、未進から勘定へ移る列中の位置を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "09fad5ce7e65c3e43841726ca82e4e4ac9b692701a71fb3a3e4f8f46cb64bf74",
+      "result_sha256": "ae1fcf38e99047c784ce130ae942a8c98f3f604494bfa3996f12c58fbc48ef8d",
+      "target_snapshot": "versions/836-08-before.json",
+      "result_snapshot": "versions/836-08-after.json",
+      "findings": "題に春近、未納、奉書を入れた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ae1fcf38e99047c784ce130ae942a8c98f3f604494bfa3996f12c58fbc48ef8d",
+      "result_sha256": "75b4944f6f1e33df16ab13bf5894981e4ca4d7d2a131f8f14413ca918cf1abc6",
+      "target_snapshot": "versions/836-09-before.json",
+      "result_snapshot": "versions/836-09-after.json",
+      "findings": "文書から読み取れる指図を短文にし、二段落の呼吸を揃えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "75b4944f6f1e33df16ab13bf5894981e4ca4d7d2a131f8f14413ca918cf1abc6",
+      "result_sha256": "75b4944f6f1e33df16ab13bf5894981e4ca4d7d2a131f8f14413ca918cf1abc6",
+      "target_snapshot": "versions/836-10-before.json",
+      "result_snapshot": "versions/836-10-after.json",
+      "findings": "40字一節二段落、春近と未進注文、勘定、干支、読みを最終照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8122,
+      "canvas": 357,
+      "locations": "date_label_html",
+      "reading_basis": "当日の日付と元号辞典見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊寅",
+      "reading": "つちのえとら",
+      "source_id": 8122,
+      "canvas": 357,
+      "locations": "notes[0]",
+      "reading_basis": "底本日条頭と国立国会図書館の六十干支表。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "帥中納言",
+      "reading": "そちのちゅうなごん",
+      "source_id": 8122,
+      "canvas": 357,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓ソツ、同日比較訓そちのちうなごん。既刊第768話で採用した読みに従う。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/768.html",
+      "source_snapshot": "references/episode-768.json",
+      "source_sha256": "cd19c69d3e9abe40f63819ad4ace4e9f8f0e6cfb936e46a57ab7670e8ae5340c",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "奉書",
+      "reading": "ほうしょ",
+      "source_id": 8122,
+      "canvas": 357,
+      "locations": "title_html、p-01、notes[0]",
+      "reading_basis": "底本傍訓ホウと、同日比較訓ほうしょ。",
+      "source": "https://adumakagami.web.fc2.com/aduma08-06.htm",
+      "source_snapshot": "references/kato-118806.html",
+      "source_sha256": "a5ae143a05ee6ce3ed947a03590978655fac47c15d93d61ff2de669ab6c7bb11",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "春近",
+      "reading": "はるちか",
+      "source_id": 8122,
+      "canvas": 357,
+      "locations": "title_html、p-01",
+      "reading_basis": "底本傍訓ハルチカ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/357",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "19ce67cf109727ca547cd2e066b055dec7cfa5e8bd7ecfde50d87d30a83fd433",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "勘定",
+      "reading": "かんじょう",
+      "source_id": 8123,
+      "canvas": 357,
+      "locations": "p-02",
+      "reading_basis": "底本傍訓カンヂヤウと、同日比較訓かんじょう。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/357",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "19ce67cf109727ca547cd2e066b055dec7cfa5e8bd7ecfde50d87d30a83fd433",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      357
+    ],
+    "scan_sha256": {
+      "357": "b90b094b3cef4db39ed804460936bc4be3eaa16915730fdfabbeb4224f3a98bc"
+    },
+    "evidence_file": "836-facsimile-review.md",
+    "evidence_sha256": "bbcd1e0f74c58448fb5776db86572fed3dc779ff9468065f7ed5b19a27882695",
+    "findings": "国書DBの影印[357]で8122〜8123の全2列40字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1683e6a8357d3a108a81704e0250512516f24121dfa96e73098e6d2eeba3aeb8",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "episode-768.json": "cd19c69d3e9abe40f63819ad4ace4e9f8f0e6cfb936e46a57ab7670e8ae5340c",
+      "kato-118806.html": "a5ae143a05ee6ce3ed947a03590978655fac47c15d93d61ff2de669ab6c7bb11",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "19ce67cf109727ca547cd2e066b055dec7cfa5e8bd7ecfde50d87d30a83fd433"
+    }
+  },
+  "final_manuscript_sha256": "75b4944f6f1e33df16ab13bf5894981e4ca4d7d2a131f8f14413ca918cf1abc6",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

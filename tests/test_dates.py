@@ -1,6 +1,7 @@
-import importlib.util,json,unittest,xml.etree.ElementTree as ET
+import importlib.util,json,sys,unittest,xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(ROOT/"scripts"))
 spec=importlib.util.spec_from_file_location("dates",ROOT/"scripts/update_page_dates.py")
 dates=importlib.util.module_from_spec(spec);spec.loader.exec_module(dates)
 class DatesTests(unittest.TestCase):

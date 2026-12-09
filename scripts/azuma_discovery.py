@@ -1,5 +1,6 @@
 """Build or verify public discovery metadata for Kuranpo's illustrated Azuma Kagami."""
 from azuma_frame import dated_footer, load_frame
+from azuma_hosted_assets import encode_share_card, get_hosted_images, share_card_name
 
 import argparse
 from collections import Counter
@@ -154,14 +155,10 @@ def card_geometry(data):
 
 def share_card(name, source, focus_y, write):
     require(0 <= focus_y <= 1, name + " 共有画像の構図")
-    digest = hashlib.sha256(f"1200x630-jpeg86-v1:{focus_y}:".encode()+source.read_bytes()).hexdigest()[:12]
-    file = BOOK / "cards" / f"{Path(name).stem}-{digest}.jpg"
+    file = BOOK / "cards" / share_card_name(Path(name).stem, source.read_bytes(), focus_y)
     if write and not file.exists():
-        from PIL import Image, ImageOps
         file.parent.mkdir(exist_ok=True)
-        with Image.open(source) as image:
-            cropped = ImageOps.fit(image.convert("RGB"), (1200, 630), Image.Resampling.LANCZOS, centering=(0.5, focus_y))
-            cropped.save(file, format="JPEG", quality=86, optimize=True)
+        encode_share_card(source, file, focus_y)
     require(file.is_file() and card_geometry(file.read_bytes()) == (1200, 630), f"共有画像を確認: {file.name}")
     return BASE + file.relative_to(BOOK).as_posix()
 
@@ -209,8 +206,20 @@ def read_page(name, data, write, protected):
         img = root.find(".//main//figure/img")
     require(img is not None and img.get("alt","").strip(), name + " 挿絵・代替テキスト")
     src = img.attrib["src"]
-    require(re.fullmatch(r"[\w.-]+\.webp",src) and (BOOK/src).is_file(), name + " 挿絵へのパス")
-    entry.update(image=BASE+src, alt=img.attrib["alt"], card=share_card(name, BOOK/src, data.get("focus_y", 0.5), write))
+    require(entry["episode"] or "hosted_images" not in data, name + " 目次の挿絵の既存URLを維持してください")
+    hosted = get_hosted_images(data, entry.get("number"))
+    if hosted is None:
+        require(re.fullmatch(r"[\w.-]+\.webp",src) and (BOOK/src).is_file(), name + " 挿絵へのパス")
+        image, card = BASE + src, share_card(name, BOOK/src, data.get("focus_y", 0.5), write)
+    else:
+        illustration = hosted.illustration
+        require(
+            (src, img.get("width"), img.get("height")) ==
+            (illustration.url, str(illustration.width), str(illustration.height)),
+            name + " 挿絵が配信記録と不一致",
+        )
+        image, card = illustration.url, hosted.share_card.url
+    entry.update(image=image, alt=img.attrib["alt"], card=card)
     return entry
 
 

@@ -1,9 +1,40 @@
 #!/usr/bin/env python3
 """Explicit release dates, not build dates. Run --date YYYY-MM-DD --all or --paths ... ."""
 from pathlib import Path
+from functools import lru_cache
 import argparse,datetime,hashlib,json,re
+from azuma_hosted_assets import get_hosted_images
+
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST=ROOT/'page-updates.json'
+
+
+@lru_cache(maxsize=1)
+def discovery_catalog(path, revision):
+ return json.loads(path.read_text())
+
+
+def hash_hosted_images(path, source, checksum):
+ illustration = re.search(r'<figure class="episode-print">\s*<img\b[^>]*\ssrc="([^"]+)"', source)
+ share = re.search(r'<meta property="og:image" content="([^"]+)">', source)
+ remote_illustration = illustration and re.match(r'^(?:https?:)?//', illustration[1])
+ remote_share = share and not share[1].startswith('https://djnaoyaman.github.io/kuranpo/azumakagami/cards/')
+ if not (remote_illustration or remote_share):
+  return
+ name = Path(path).name
+ if not re.fullmatch(r'\d{3,}\.html', name):
+  raise ValueError(path + ' に話別の画像配信記録は指定できません')
+ catalog_path = ROOT / 'notes/azumakagami/discovery.json'
+ catalog = discovery_catalog(catalog_path, catalog_path.stat().st_mtime_ns)
+ record = catalog[name]
+ hosted = get_hosted_images(record, int(Path(name).stem))
+ if not (hosted and illustration and share and (illustration[1], share[1]) ==
+         (hosted.illustration.url, hosted.share_card.url)):
+  raise ValueError(path + ' の画像URLが配信記録と不一致')
+ checksum.update(b'\x00hosted-images-v1\x00')
+ checksum.update(json.dumps(record['hosted_images'], sort_keys=True, separators=(',', ':')).encode())
+
+
 def pages():
  folders = [ROOT, ROOT/'knowledge', ROOT/'azumakagami']
  return sorted(p.relative_to(ROOT).as_posix() for folder in folders for p in folder.glob('*.html'))
@@ -23,6 +54,7 @@ def fingerprint(path):
    assets.append(card[1])
   for asset in assets:
    h.update(asset.encode());h.update((ROOT/asset).read_bytes())
+  hash_hosted_images(path,source,h)
   return h.hexdigest()
  if 'href="assets/reading-layout.css"' in source:
   h.update(b'assets/reading-layout.css');h.update((ROOT/'assets/reading-layout.css').read_bytes())

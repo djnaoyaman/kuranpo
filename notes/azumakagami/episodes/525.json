@@ -1,0 +1,323 @@
+{
+  "number": 525,
+  "chapter": 3,
+  "title": "暮れ方の雪",
+  "date_label": "文治二年（一一八六）正月二日",
+  "period": "巻6・文治二年正月二日",
+  "translated": "2026-12-09",
+  "source_start": 5157,
+  "source_end": 5159,
+  "sections": [
+    {
+      "date": "正月二日",
+      "heading": "正月二日",
+      "weather": "辛巳",
+      "source_start": 5157,
+      "source_end": 5159,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            5157,
+            5158
+          ],
+          "source_spans": [
+            {
+              "source_id": 5157,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 5158,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "html": "正月は小の月。暮れ方、雪が降った。"
+        },
+        {
+          "id": "p-02",
+          "source_ids": [
+            5158,
+            5159
+          ],
+          "source_spans": [
+            {
+              "source_id": 5158,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "source_id": 5159,
+              "start": 0,
+              "end": 21
+            }
+          ],
+          "html": "<ruby>二品<rt>にほん</rt></ruby>の<ruby>頼朝<rt>よりとも</rt></ruby>と<ruby>御台所<rt>みだいどころ</rt></ruby>は、<ruby>甘縄<rt>あまなわ</rt></ruby>神明宮に参った。帰り道には、<ruby>藤九郎盛長<rt>とうくろうもりなが</rt></ruby>の家に入ったという。"
+        }
+      ]
+    }
+  ],
+  "summary": "正月二日、暮れ方に雪が降った。頼朝と御台所は甘縄神明宮に参り、帰り道に盛長の家に入ったという。",
+  "notes": [
+    "「小の月」は一か月が二十九日ある月です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter1/s1.html\">旧暦の月</a>",
+    "<ruby>辛巳<rt>かのとみ</rt></ruby>は正月二日の干支です。巻頭にある<ruby>丙午<rt>ひのえうま</rt></ruby>は<ruby>文治<rt>ぶんじ</rt></ruby>二年の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "<ruby>二品<rt>にほん</rt></ruby>は二位にある人を指し、ここでは<ruby>頼朝<rt>よりとも</rt></ruby>です。<ruby>御台所<rt>みだいどころ</rt></ruby>は北条政子、<ruby>藤九郎盛長<rt>とうくろうもりなが</rt></ruby>は<ruby>安達盛長<rt>あだちもりなが</rt></ruby>です。 <a href=\"https://kotobank.jp/word/%E5%AE%89%E9%81%94%E7%9B%9B%E9%95%B7\">安達盛長の事典項目</a>",
+    "底本の<ruby>甘縄<rt>あまなわ</rt></ruby>には「タマナワ」の傍訓があります。この版の現代語訳は、現在の社名の読み「あまなわ」で示しました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/229\">底本の第4列</a> <a href=\"https://ja.wikipedia.org/wiki/%E7%94%98%E7%B8%84%E7%A5%9E%E6%98%8E%E7%A5%9E%E7%A4%BE\">甘縄神明神社の読み</a>"
+  ],
+  "image": {
+    "file": "525-episode.webp",
+    "caption": "暮れ方の雪（想像図）",
+    "alt": "青みがかった夕暮れに雪が舞い、木の枝の下を細い道が奥へ続いている。",
+    "focus_y": 0.66,
+    "after_paragraph": "p-01"
+  },
+  "volume_front": {
+    "source_ids": [
+      5155,
+      5156
+    ],
+    "caption": "雪明かりの川（想像図）",
+    "alt": "薄雪の残る川岸に枯れた葦が立ち、青灰色の川が遠くの柳の並ぶ岸に沿って曲がっている。",
+    "review_evidence": "vol-06-independent-review.md",
+    "approved_sha256": "523071515788d3c0efc7381298ebb26a5862080c40e177db872c2eaba0be523e",
+    "translation": "新刊『吾妻鏡』巻第六<br><ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）、<ruby>丙午<rt>ひのえうま</rt></ruby>"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）正月二日",
+  "development_status": "editorial_complete_art_candidate",
+  "final_manuscript_sha256": "558d58547bf15f7623de2d1aedbfafdc5d9ed49afc0b3d14ef80e88e5041cd0f",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4df95b25708b1d29e935339ccb69b4d9df223d5ae6dd1c9fec1270912cb9af2c",
+      "result_sha256": "0a1662c3b9a31b3a82882db03aaeb699e0bc4cede51536e6ac6b95283359fa6f",
+      "target_snapshot": "versions/525-01-before.json",
+      "result_snapshot": "versions/525-01-after.json",
+      "findings": "影印の新刊と巻数、丙午の年記、正月小と辛巳の日付をそれぞれの表示位置に復元した。扉は本文扱いとしない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0a1662c3b9a31b3a82882db03aaeb699e0bc4cede51536e6ac6b95283359fa6f",
+      "result_sha256": "09d72d4ab514db3d9e42f834769dff02fa0e96efdd2174c5529154e4439e14c2",
+      "target_snapshot": "versions/525-02-before.json",
+      "result_snapshot": "versions/525-02-after.json",
+      "findings": "日付見出しの二日を直後に重ねず、日が暮れる時間を「暮れ方」とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "09d72d4ab514db3d9e42f834769dff02fa0e96efdd2174c5529154e4439e14c2",
+      "result_sha256": "3cb0881eca13f27b763b1c1a50672973da3d1e0a1a28ae8b54c934dcc8b20454",
+      "target_snapshot": "versions/525-03-before.json",
+      "result_snapshot": "versions/525-03-after.json",
+      "findings": "二品・御台所・甘縄神明宮・藤九郎盛長を原文どおり収め、参詣、還向、家に入る順を保った。記録末の云云も維持した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3cb0881eca13f27b763b1c1a50672973da3d1e0a1a28ae8b54c934dcc8b20454",
+      "result_sha256": "04666d4c48c088d336129caaac0880561209aa99ddedebafd100b1c1d325acbe",
+      "target_snapshot": "versions/525-04-before.json",
+      "result_snapshot": "versions/525-04-after.json",
+      "findings": "文中の敬語の重なりを整え、地名と二人の動作を一読で追える二文にした。「帰り道」で原文の還向便路を受けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "04666d4c48c088d336129caaac0880561209aa99ddedebafd100b1c1d325acbe",
+      "result_sha256": "1d5a92e75e9f7478f3e9bb61054e0116a01ed12a94889645721a442b0b205503",
+      "target_snapshot": "versions/525-05-before.json",
+      "result_snapshot": "versions/525-05-after.json",
+      "findings": "旧暦の大小、辛巳の日干支と丙午の年干支を典拠に照合し、巻首と注のふりがなを揃えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1d5a92e75e9f7478f3e9bb61054e0116a01ed12a94889645721a442b0b205503",
+      "result_sha256": "5b027944daa36a7d2db37532201da203280ca2875e9a0caa505e20c47e3e061f",
+      "target_snapshot": "versions/525-06-before.json",
+      "result_snapshot": "versions/525-06-after.json",
+      "findings": "巻の初めに現れる天候を題にした。本文前に後半の訪問先を言い切る見出しを避けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "5b027944daa36a7d2db37532201da203280ca2875e9a0caa505e20c47e3e061f",
+      "result_sha256": "3a728035e29f348a90228ae023142693d29f8e0552b53d9feaa645efd18e1109",
+      "target_snapshot": "versions/525-07-before.json",
+      "result_snapshot": "versions/525-07-after.json",
+      "findings": "位、人物、社名の読みを確認した。底本傍訓タマナワを注で示し、現代の社名で採った読みを区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3a728035e29f348a90228ae023142693d29f8e0552b53d9feaa645efd18e1109",
+      "result_sha256": "a2fac56090f13c4cfa7c3852f3d0f8291815e64c119496ae867162d48e776023",
+      "target_snapshot": "versions/525-08-before.json",
+      "result_snapshot": "versions/525-08-after.json",
+      "findings": "後半の時の移りを短く示した。屋敷の形、足取り、参詣時の天候は言い添えなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a2fac56090f13c4cfa7c3852f3d0f8291815e64c119496ae867162d48e776023",
+      "result_sha256": "37f5b483417d51e4f12ef3ccd67fe0b8a3b54304eb76e51be7eedf25804a7ca1",
+      "target_snapshot": "versions/525-09-before.json",
+      "result_snapshot": "versions/525-09-after.json",
+      "findings": "題と紹介文を音読し、短い話の時間と訪問順が見える文量に整えた。小の月の注はカレンダーの説明が続かない一文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "37f5b483417d51e4f12ef3ccd67fe0b8a3b54304eb76e51be7eedf25804a7ca1",
+      "result_sha256": "558d58547bf15f7623de2d1aedbfafdc5d9ed49afc0b3d14ef80e88e5041cd0f",
+      "target_snapshot": "versions/525-10-before.json",
+      "result_snapshot": "versions/525-10-after.json",
+      "findings": "原文三行を前後段落の字位置で再照合し、巻頭二行との重複を除いた。月の説明を校正し、伝聞、日時、現代社名の読み、扉証跡を確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 5156,
+      "canvas": 229,
+      "source": "https://ja.wikipedia.org/wiki/%E6%96%87%E6%B2%BB",
+      "source_snapshot": "references/bunji-era.html",
+      "source_sha256": "7da0f719c959c10571903284a981b17630dfb7c4b375795ae7375d9e91c8b84e",
+      "reading_basis": "元号名の読みと第229コマの年記。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 5156,
+      "canvas": 229,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表の43番。文治二年の年記。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "辛巳",
+      "reading": "かのとみ",
+      "source_id": 5158,
+      "canvas": 229,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表の18番。二日条の干支。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 5158,
+      "canvas": 229,
+      "source": "https://kotobank.jp/word/%E4%BA%8C%E5%93%81-592645",
+      "source_snapshot": "references/nihon.html",
+      "source_sha256": "7c5b492e35f25f8b3c23ad3e3d150512a489a2a7dae6dd9a5a1a1821c26f3df2",
+      "reading_basis": "二位を示す称。影印の品の傍訓ホン。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 5158,
+      "canvas": 229,
+      "source": "https://kotobank.jp/word/%E6%BA%90%E9%A0%BC%E6%9C%9D-139240",
+      "source_snapshot": "references/yoritomo.html",
+      "source_sha256": "4d1304d10ec28b446b6312ad9f85f95a265a5d0a860592d21afbb98cfde5d354",
+      "reading_basis": "源頼朝の事典上の読みと二品の人物同定。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 5158,
+      "canvas": 229,
+      "source": "https://kotobank.jp/word/%E5%BE%A1%E5%8F%B0%E6%89%80",
+      "source_snapshot": "references/midaidokoro.html",
+      "source_sha256": "d66e22443101d16551387b63d56723579c258f2cb91d14336e700b9070def4ef",
+      "reading_basis": "辞典の御台所と影印のミダイトコロの傍訓。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "甘縄",
+      "reading": "あまなわ",
+      "source_id": 5158,
+      "canvas": 229,
+      "source": "https://ja.wikipedia.org/wiki/%E7%94%98%E7%B8%84%E7%A5%9E%E6%98%8E%E7%A5%9E%E7%A4%BE",
+      "source_snapshot": "references/amanawa-secondary.html",
+      "source_sha256": "720854bdc288a3e6d5b64459ba9368ef4f86b56b8db347781db385b1c446a6d8",
+      "reading_basis": "現在の社名の読みはあまなわ。底本の傍訓タマナワと訳注で区別する。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "藤九郎盛長",
+      "reading": "とうくろうもりなが",
+      "source_id": 5159,
+      "canvas": 229,
+      "source": "https://kotobank.jp/word/%E5%AE%89%E9%81%94%E7%9B%9B%E9%95%B7",
+      "source_snapshot": "references/morinaga.html",
+      "source_sha256": "ae141052af9b4eeb5da8cc712b6031d3c468051f19516c86c2167d20bea6beb2",
+      "reading_basis": "安達盛長の称藤九郎を事典と照合し、影印のトウ・モリ・ナを確認。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    },
+    {
+      "term": "安達盛長",
+      "reading": "あだちもりなが",
+      "source_id": 5159,
+      "canvas": 229,
+      "source": "https://kotobank.jp/word/%E5%AE%89%E9%81%94%E7%9B%9B%E9%95%B7",
+      "source_snapshot": "references/morinaga.html",
+      "source_sha256": "ae141052af9b4eeb5da8cc712b6031d3c468051f19516c86c2167d20bea6beb2",
+      "reading_basis": "安達盛長の事典上の読み。",
+      "checked_at": "2026-12-09",
+      "status": "confirmed"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      229
+    ],
+    "scan_sha256": {
+      "229": "ca169c8e535ff8911ceeed692a650ed887707d4d796f5867f77c61f9a19dc96e"
+    },
+    "evidence_file": "525-facsimile-review.md",
+    "evidence_sha256": "e90d119cbc90e059633e8a6d1c58c207c40bd527496dbd5e5f3017ef4dc2d8a0",
+    "findings": "229左一頁第1〜5列を実見し、巻首と正月二日条の全行、三日条への境界を照合した。"
+  }
+}

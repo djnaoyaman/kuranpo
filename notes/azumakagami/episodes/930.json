@@ -1,0 +1,289 @@
+{
+  "number": 930,
+  "chapter": 3,
+  "title": "奥州の騒乱と忠衡の死",
+  "period": "巻9・文治五年六月二十六日",
+  "date_label": "文治五年（一一八九）六月二十六日",
+  "summary": "奥州に兵乱が起こり、泰衡が弟の忠衡を処刑した。底本は忠衡が二十三歳だったと記す。",
+  "translated": "2026-12-10",
+  "source_start": 8976,
+  "source_end": 8977,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "六月二十六日",
+      "heading": "六月二十六日",
+      "weather": "甲寅",
+      "source_start": 8976,
+      "source_end": 8977,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>奥州<rt>おうしゅう</rt></ruby>で兵乱が起きました。<ruby>泰衡<rt>やすひら</rt></ruby>は弟の<ruby>泉三郎<rt>いずみのさぶろう</rt></ruby><ruby>忠衡<rt>ただひら</rt></ruby>を処刑しました。忠衡は二十三歳でした。<ruby>予州<rt>よしゅう</rt></ruby>に同調していたため、朝廷から下された仰せに従ったのだといいます。",
+          "source_ids": [
+            8976,
+            8977
+          ],
+          "source_spans": [
+            {
+              "source_id": 8976,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8977,
+              "start": 0,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "六月二十六日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "予州は伊予守だった源義経を指します。ここでは底本の「豫州」を「予州」と表記しました。校異では「与州」とあります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396\">底本影印</a>",
+    "底本は忠衡の年を小字で「廿三」と記しています。討たれた理由については、朝廷の命によったとの伝聞として記されています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "奥州の騒乱を伝える記事に寄せて（想像図）",
+    "alt": "木立に囲まれた土の道の先に、戸を閉じた木の門が立っている。",
+    "focus_y": 0.52,
+    "file": "930-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）六月二十六日",
+  "title_html": "<ruby>奥州<rt>おうしゅう</rt></ruby>の騒乱と<ruby>忠衡<rt>ただひら</rt></ruby>の死",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "15b965f9f92c48a05eb673e4f657d54976653284493117987130c15aea2dca90",
+      "result_sha256": "506076589fabeda848f17075212483f0516341ad4a578f0c7e59701f21105c8e",
+      "target_snapshot": "versions/930-01-before.json",
+      "result_snapshot": "versions/930-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、動作と原文の字位置、前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "506076589fabeda848f17075212483f0516341ad4a578f0c7e59701f21105c8e",
+      "result_sha256": "57cad9dbcd2b6144c7212d45e6c8058471edbb680d6fd044e8f9c9700c235f57",
+      "target_snapshot": "versions/930-02-before.json",
+      "result_snapshot": "versions/930-02-after.json",
+      "findings": "最初の段落を読み直し、起こったことから順にたどれる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "57cad9dbcd2b6144c7212d45e6c8058471edbb680d6fd044e8f9c9700c235f57",
+      "result_sha256": "5a62fc356a3516f8e7ad25e983bfc757c941a6248293d91aeffe196d202db9e4",
+      "target_snapshot": "versions/930-03-before.json",
+      "result_snapshot": "versions/930-03-after.json",
+      "findings": "記事の日付と干支、固有名と文書用語の読みを底本、読みに対応する資料と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5a62fc356a3516f8e7ad25e983bfc757c941a6248293d91aeffe196d202db9e4",
+      "result_sha256": "4fe711d6ee88fb77ec4ebe2bb40dd72560ee38d964306218d301051bf60b8681",
+      "target_snapshot": "versions/930-04-before.json",
+      "result_snapshot": "versions/930-04-after.json",
+      "findings": "職名と文書、社名の説明を読みどころの近くに案内した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4fe711d6ee88fb77ec4ebe2bb40dd72560ee38d964306218d301051bf60b8681",
+      "result_sha256": "4fe711d6ee88fb77ec4ebe2bb40dd72560ee38d964306218d301051bf60b8681",
+      "target_snapshot": "versions/930-05-before.json",
+      "result_snapshot": "versions/930-05-after.json",
+      "findings": "割注および表記の異同を確認。記事ごとに底本の文と標準欄・別本を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4fe711d6ee88fb77ec4ebe2bb40dd72560ee38d964306218d301051bf60b8681",
+      "result_sha256": "7f1ebaed5c701b2a3b95cf8c60bffbc593a05d1c26baf109f027aab80544ee62",
+      "target_snapshot": "versions/930-06-before.json",
+      "result_snapshot": "versions/930-06-after.json",
+      "findings": "注に底本への入口を付け、本文と別本の差が読めるよう記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7f1ebaed5c701b2a3b95cf8c60bffbc593a05d1c26baf109f027aab80544ee62",
+      "result_sha256": "7f1ebaed5c701b2a3b95cf8c60bffbc593a05d1c26baf109f027aab80544ee62",
+      "target_snapshot": "versions/930-07-before.json",
+      "result_snapshot": "versions/930-07-after.json",
+      "findings": "行為と目的、固有名、報告と発言の切れ目を訳文と底本で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7f1ebaed5c701b2a3b95cf8c60bffbc593a05d1c26baf109f027aab80544ee62",
+      "result_sha256": "f893430a60d5ecf110340e5df1b6323dd22574fb0d8336f0f3f487fa1f201339",
+      "target_snapshot": "versions/930-08-before.json",
+      "result_snapshot": "versions/930-08-after.json",
+      "findings": "本文に書かれた場面が先に伝わる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f893430a60d5ecf110340e5df1b6323dd22574fb0d8336f0f3f487fa1f201339",
+      "result_sha256": "82f69f9399b8b69f39f1b7abcc4cf691a0d682d3bdf5cce173d6f6eaa67b9d1a",
+      "target_snapshot": "versions/930-09-before.json",
+      "result_snapshot": "versions/930-09-after.json",
+      "findings": "各話の結びが原文の調子を残すよう文を整え、目次要約を併せて改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "82f69f9399b8b69f39f1b7abcc4cf691a0d682d3bdf5cce173d6f6eaa67b9d1a",
+      "result_sha256": "82f69f9399b8b69f39f1b7abcc4cf691a0d682d3bdf5cce173d6f6eaa67b9d1a",
+      "target_snapshot": "versions/930-10-before.json",
+      "result_snapshot": "versions/930-10-after.json",
+      "findings": "最終版の全文と段落の字位置、全ルビ、示した注、本文の前後境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8976,
+      "canvas": 396,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 8976,
+      "canvas": 396,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 8976,
+      "canvas": 396,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本「奥州」。地名の通用訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ecfcdba6e7781c59ac9e4a0399cbda3636b4c717f0d15cef172e6182269d2af3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "泰衡",
+      "reading": "やすひら",
+      "source_id": 8976,
+      "canvas": 396,
+      "locations": "p-01",
+      "reading_basis": "同列「泰衡」に「ヤスヒラ」の傍訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ecfcdba6e7781c59ac9e4a0399cbda3636b4c717f0d15cef172e6182269d2af3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "泉三郎",
+      "reading": "いずみのさぶろう",
+      "source_id": 8976,
+      "canvas": 396,
+      "locations": "p-01",
+      "reading_basis": "同列「泉三郎」と傍訓「イズミ」。泉三郎は忠衡の通称。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ecfcdba6e7781c59ac9e4a0399cbda3636b4c717f0d15cef172e6182269d2af3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "忠衡",
+      "reading": "ただひら",
+      "source_id": 8976,
+      "canvas": 396,
+      "locations": "p-01、title_html",
+      "reading_basis": "姓名と泉三郎の呼び名、享年を事典の藤原忠衡項と底本で照合。",
+      "source": "https://kotobank.jp/word/藤原忠衡",
+      "source_snapshot": "references/tadahira-dictionary.html",
+      "source_sha256": "866ce4e0fdf905253a78f4122fe22ca5c1308a6a91da2ae0b6443a2d3186477b",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "予州",
+      "reading": "よしゅう",
+      "source_id": 8977,
+      "canvas": 396,
+      "locations": "p-01",
+      "reading_basis": "同列の底本「豫州」に「ヨ」の傍訓。現代表記「予州」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/396",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ecfcdba6e7781c59ac9e4a0399cbda3636b4c717f0d15cef172e6182269d2af3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      396
+    ],
+    "scan_sha256": {
+      "396": "25e3e8db2974d4c2491713a433dd5bfcba72bd25353aceaa929f894dda536fd1"
+    },
+    "evidence_file": "930-facsimile-review.md",
+    "evidence_sha256": "d01c513185e1b6170b973616413a79dced23d1c7bbd208d7518f63bffe7a276e",
+    "findings": "国書DBの影印[396]で8976〜8977の全2列48字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4e19db5af2677dc7246d0eefcad35f4702822e3718b0cd8bbf0933ecb8f414eb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-396-overview.jpg": "5806ca5789a5345207d5d36f1060e969c55b983b7479cfc99e3745b0f8c37390",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "ecfcdba6e7781c59ac9e4a0399cbda3636b4c717f0d15cef172e6182269d2af3",
+      "tadahira-dictionary.html": "866ce4e0fdf905253a78f4122fe22ca5c1308a6a91da2ae0b6443a2d3186477b"
+    }
+  },
+  "final_manuscript_sha256": "82f69f9399b8b69f39f1b7abcc4cf691a0d682d3bdf5cce173d6f6eaa67b9d1a",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

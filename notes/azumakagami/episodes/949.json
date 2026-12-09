@@ -1,0 +1,322 @@
+{
+  "number": 949,
+  "chapter": 3,
+  "title": "白河の関で、秋の歌を詠む",
+  "period": "巻9・文治五年七月二十九日",
+  "date_label": "文治五年（一一八九）七月二十九日",
+  "summary": "白河の関を越えた頼朝は、景季に能因の歌を思い出すかと尋ねた。景季は馬を止め、秋風と露の歌を詠んだ。",
+  "translated": "2026-12-10",
+  "source_start": 9192,
+  "source_end": 9195,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "七月二十九日",
+      "heading": "関の明神に幣を奉る",
+      "weather": "丁亥",
+      "source_start": 9192,
+      "source_end": 9194,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は<ruby>白河の関<rt>しらかわのせき</rt></ruby>を越え、関の明神に<ruby>奉幣<rt>ほうへい</rt></ruby>した。その折、<ruby>景季<rt>かげすえ</rt></ruby>を呼び寄せて、「今は初秋だ。<ruby>能因<rt>のういん</rt></ruby>法師の昔の歌を思い出さないか」と仰せになった。景季は馬を止め、一首を詠んだ。",
+          "source_ids": [
+            9192,
+            9193,
+            9194
+          ],
+          "source_spans": [
+            {
+              "source_id": 9192,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 9193,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 9194,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "七月二十九日",
+      "heading": "景季の一首",
+      "weather": "",
+      "source_start": 9195,
+      "source_end": 9195,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-02",
+          "html": "秋風に草木の露を払わせて、君が関を越えると、<ruby>関守<rt>せきもり</rt></ruby>もいない。",
+          "source_ids": [
+            9195
+          ],
+          "source_spans": [
+            {
+              "source_id": 9195,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "七月二十九日の干支は<ruby>丁亥<rt>ひのとい</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "奉幣は、神前に幣を奉ることです。頼朝が能因法師の昔の歌を持ち出すと、景季がその場で一首を詠みました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405\">底本影印</a>",
+    "和歌は、本文の次の頁に片仮名交じりで一列に刻まれています。「君」は、いま関を越えた頼朝にかけた言葉です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/406\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "白河の関の秋風に寄せて（想像図）",
+    "alt": "露の光る草の向こうに、山へ続く土の道と木の門が見える。",
+    "focus_y": 0.56,
+    "file": "949-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）七月二十九日",
+  "title_html": "白河の関で、秋の歌を詠む",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b517ae0f04acdfa8cd45fb06d6bab27d1c88174b129465462e39b2afcbe83546",
+      "result_sha256": "90515fc05ab3ed2d8be473b2e8b4bf8b7b9548bcd7e9f6dadfa6ee872b530cd3",
+      "target_snapshot": "versions/949-01-before.json",
+      "result_snapshot": "versions/949-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、原文の字位置と前後の日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "90515fc05ab3ed2d8be473b2e8b4bf8b7b9548bcd7e9f6dadfa6ee872b530cd3",
+      "result_sha256": "1a0e07caca5c501ca03136e36f9cf97fa09d72884e1200ddf0100f6e46178091",
+      "target_snapshot": "versions/949-02-before.json",
+      "result_snapshot": "versions/949-02-after.json",
+      "findings": "人物と行為、記事と引用の順をたどれる文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1a0e07caca5c501ca03136e36f9cf97fa09d72884e1200ddf0100f6e46178091",
+      "result_sha256": "509184f9194e678986858145231cc54149ffd7bb0cfcf24ee94b9792090aa48f",
+      "target_snapshot": "versions/949-03-before.json",
+      "result_snapshot": "versions/949-03-after.json",
+      "findings": "日付・干支・人名の読みを刊本の傍訓、暦表や元号辞典で点検。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "509184f9194e678986858145231cc54149ffd7bb0cfcf24ee94b9792090aa48f",
+      "result_sha256": "16eef6d81eed86e94c96f2e630eb13957d839485bf89e447009bbdde5cf457f7",
+      "target_snapshot": "versions/949-04-before.json",
+      "result_snapshot": "versions/949-04-after.json",
+      "findings": "儀礼、月首、底本の異同を読者に案内する注を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "16eef6d81eed86e94c96f2e630eb13957d839485bf89e447009bbdde5cf457f7",
+      "result_sha256": "16eef6d81eed86e94c96f2e630eb13957d839485bf89e447009bbdde5cf457f7",
+      "target_snapshot": "versions/949-05-before.json",
+      "result_snapshot": "versions/949-05-after.json",
+      "findings": "底本字、標準欄と別本の異同、割注や補字の有無を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "16eef6d81eed86e94c96f2e630eb13957d839485bf89e447009bbdde5cf457f7",
+      "result_sha256": "b48928ecd685dc26f7631eb23520bb21099942c39fe6e6e98684ae9fdab92bde",
+      "target_snapshot": "versions/949-06-before.json",
+      "result_snapshot": "versions/949-06-after.json",
+      "findings": "用語や保留読みを伝える注に、根拠の影印を付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b48928ecd685dc26f7631eb23520bb21099942c39fe6e6e98684ae9fdab92bde",
+      "result_sha256": "b48928ecd685dc26f7631eb23520bb21099942c39fe6e6e98684ae9fdab92bde",
+      "target_snapshot": "versions/949-07-before.json",
+      "result_snapshot": "versions/949-07-after.json",
+      "findings": "独立した歌と月首、同じ日に続く陣の記録と鎌倉の記事を原文の文字位置で区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b48928ecd685dc26f7631eb23520bb21099942c39fe6e6e98684ae9fdab92bde",
+      "result_sha256": "36842fe54ce09f8e9162c8f21dae914a9e674ba659244d9731ded5d290daa6b9",
+      "target_snapshot": "versions/949-08-before.json",
+      "result_snapshot": "versions/949-08-after.json",
+      "findings": "本文の動きが伝わる短い題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "36842fe54ce09f8e9162c8f21dae914a9e674ba659244d9731ded5d290daa6b9",
+      "result_sha256": "8775d70224f11e0e5d94df6155eb9cc9298dd4b09a3d656fbed5bc049696ebbd",
+      "target_snapshot": "versions/949-09-before.json",
+      "result_snapshot": "versions/949-09-after.json",
+      "findings": "原文の結びを踏まえ、末段の言い回しと目次要約を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8775d70224f11e0e5d94df6155eb9cc9298dd4b09a3d656fbed5bc049696ebbd",
+      "result_sha256": "8775d70224f11e0e5d94df6155eb9cc9298dd4b09a3d656fbed5bc049696ebbd",
+      "target_snapshot": "versions/949-10-before.json",
+      "result_snapshot": "versions/949-10-after.json",
+      "findings": "最終版の全文、改行、全ルビと注、原文字位置の対応を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9192,
+      "canvas": 405,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁亥",
+      "reading": "ひのとい",
+      "source_id": 9192,
+      "canvas": 405,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "白河の関",
+      "reading": "しらかわのせき",
+      "source_id": 9192,
+      "canvas": 405,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「シラカハノセキ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "159b26e96fbfc917a709181f7c94ba1ae3c32514b932244e480fd2c4970e57e3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "source_id": 9192,
+      "canvas": 405,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「ハウヘイ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "159b26e96fbfc917a709181f7c94ba1ae3c32514b932244e480fd2c4970e57e3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "景季",
+      "reading": "かげすえ",
+      "source_id": 9193,
+      "canvas": 405,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「カゲスヱ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "159b26e96fbfc917a709181f7c94ba1ae3c32514b932244e480fd2c4970e57e3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "能因",
+      "reading": "のういん",
+      "source_id": 9193,
+      "canvas": 405,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓「ノウイン」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/405",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "159b26e96fbfc917a709181f7c94ba1ae3c32514b932244e480fd2c4970e57e3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "関守",
+      "reading": "せきもり",
+      "source_id": 9195,
+      "canvas": 406,
+      "locations": "p-02",
+      "reading_basis": "底本傍訓「セキモリ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/406",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "159b26e96fbfc917a709181f7c94ba1ae3c32514b932244e480fd2c4970e57e3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      405,
+      406
+    ],
+    "scan_sha256": {
+      "405": "48128702a4840799667280c39908bbb01751e30e00a7501c81f608884133cbfd",
+      "406": "a5200bfa37df6c2d7621df935603acd1d2583d637b7bf82aacd732efa00b8557"
+    },
+    "evidence_file": "949-facsimile-review.md",
+    "evidence_sha256": "cfa889f224df3c2991a18f5b8c9ca85f937da5e9a1b138e031289cd09a63cdf8",
+    "findings": "国書DBの影印[405, 406]で9192〜9195の全4列76字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2128099e407cbfd46e01be0a955519cfb9132d5aa784ab5f76a37bdf86d7c38d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-405-overview.jpg": "4697c3dbc60c6336c88f62dd8fc8a9ad2710aa9b0c5e3ba171ae70fdc41283e3",
+      "canvas-406-overview.jpg": "32c32da8eecbfef2be98875375dc9add531361eb1f186fa759030da04bf845ec",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "159b26e96fbfc917a709181f7c94ba1ae3c32514b932244e480fd2c4970e57e3"
+    }
+  },
+  "final_manuscript_sha256": "8775d70224f11e0e5d94df6155eb9cc9298dd4b09a3d656fbed5bc049696ebbd",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

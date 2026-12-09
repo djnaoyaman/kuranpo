@@ -1,0 +1,244 @@
+{
+  "number": 777,
+  "chapter": 3,
+  "title": "三疋の貢馬が都へ",
+  "title_html": "三疋の<ruby>貢馬<rt>くめ</rt></ruby>が都へ",
+  "date_label": "文治三年十一月十一日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年十一月十一日",
+  "summary": "文治三年十一月十一日。献上する馬三疋が出発した。使いの佐々木次郎経高が、馬を連れて都へ上ったという。",
+  "period": "巻7・文治三年十一月十一日",
+  "translated": "2026-12-09",
+  "source_start": 7567,
+  "source_end": 7568,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "十一月十一日",
+      "heading": "十一月十一日",
+      "weather": "",
+      "source_start": 7567,
+      "source_end": 7568,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十一日、<ruby>戊申<rt>つちのえさる</rt></ruby>。献上する馬が三疋、出発した。使いの<ruby>佐々木次郎経高<rt>ささきのじろうつねたか</rt></ruby>が、この馬たちを連れて都へ上ったという。",
+          "source_ids": [
+            7567,
+            7568
+          ],
+          "source_spans": [
+            {
+              "source_id": 7567,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 7568,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>貢馬<rt>くめ</rt></ruby>は献上する馬です。底本では馬の目録を先の十一月五日条に置き、比較本文ではこの十一日条の後ろに置く例があります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/333\">底本72頁の目録・73頁の出発の記事</a>・<a href=\"https://adumakagami.web.fc2.com/aduma07-11.htm\">十一月十一日条の比較本文</a>"
+  ],
+  "image": {
+    "file": "777-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "都へ向かう貢馬（想像図）",
+    "alt": "山裾の細い道に、三疋の馬と一人の旅姿が遠くに見える。",
+    "focus_y": 0.54
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9fffe9a0e653ac2f1f6030bdef98d27e6c1567776cc82d7928b07ee67092d29b",
+      "result_sha256": "09b5f65fb1be16a280a0830037cb56ed0d762c1c41870e6aa8682139200fae9b",
+      "target_snapshot": "versions/777-01-before.json",
+      "result_snapshot": "versions/777-01-after.json",
+      "findings": "333左73頁5〜6列を前後と照合。戊申を冒頭に補い、馬三疋の進発から経高の上洛までを一段落に保った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "09b5f65fb1be16a280a0830037cb56ed0d762c1c41870e6aa8682139200fae9b",
+      "result_sha256": "a3d8955f96e225f9eedcefa33625f04692c681b3ac9aab7e139d49871c5850fa",
+      "target_snapshot": "versions/777-02-before.json",
+      "result_snapshot": "versions/777-02-after.json",
+      "findings": "進発を平易な出発に改め、三疋は馬の数として本文に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a3d8955f96e225f9eedcefa33625f04692c681b3ac9aab7e139d49871c5850fa",
+      "result_sha256": "a3d8955f96e225f9eedcefa33625f04692c681b3ac9aab7e139d49871c5850fa",
+      "target_snapshot": "versions/777-03-before.json",
+      "result_snapshot": "versions/777-03-after.json",
+      "findings": "底本「貢馬三疋」と「佐々木次郎經高」を照合。経高が名代として連れて上った三疋であることを確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a3d8955f96e225f9eedcefa33625f04692c681b3ac9aab7e139d49871c5850fa",
+      "result_sha256": "9f0fde4a1e0a3147f9b1074cf2cdb1178c201af0681fe1857b4d361d9726c9d9",
+      "target_snapshot": "versions/777-04-before.json",
+      "result_snapshot": "versions/777-04-after.json",
+      "findings": "御使と経高を一人の役割としてつなぎ、馬を率いた人物を明確にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9f0fde4a1e0a3147f9b1074cf2cdb1178c201af0681fe1857b4d361d9726c9d9",
+      "result_sha256": "9f0fde4a1e0a3147f9b1074cf2cdb1178c201af0681fe1857b4d361d9726c9d9",
+      "target_snapshot": "versions/777-05-before.json",
+      "result_snapshot": "versions/777-05-after.json",
+      "findings": "戊申と経高の読み、相具之の指す馬、上洛の方向を確認。経高の官職は比較訳に見えるが訳文へ加えなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9f0fde4a1e0a3147f9b1074cf2cdb1178c201af0681fe1857b4d361d9726c9d9",
+      "result_sha256": "36020a2167062976a6ca7abb6c1ee108d719b98bff4b0ddd52a953e2870ffe70",
+      "target_snapshot": "versions/777-06-before.json",
+      "result_snapshot": "versions/777-06-after.json",
+      "findings": "相具之を馬三疋を伴った動きに結び、行先と伝聞の結びを平易にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "36020a2167062976a6ca7abb6c1ee108d719b98bff4b0ddd52a953e2870ffe70",
+      "result_sha256": "0bee37bed9762a34547aaca5aeeeaf397442ed806d6eb0d50e05503adc69f0ab",
+      "target_snapshot": "versions/777-07-before.json",
+      "result_snapshot": "versions/777-07-after.json",
+      "findings": "底本で十一月五日条に続く馬三疋の目録は、比較本文では十一日条の後ろに置かれる。底本に従い、この条は二列で止める。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0bee37bed9762a34547aaca5aeeeaf397442ed806d6eb0d50e05503adc69f0ab",
+      "result_sha256": "e9eb682bbbe62ede97c99e3533173f4ba9cbe14fb2307430c3f18d49ccb469b0",
+      "target_snapshot": "versions/777-08-before.json",
+      "result_snapshot": "versions/777-08-after.json",
+      "findings": "題にも使う貢馬の意味を本文の中で平易に示し、献上そのものが完了したとは訳さなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e9eb682bbbe62ede97c99e3533173f4ba9cbe14fb2307430c3f18d49ccb469b0",
+      "result_sha256": "461eeb3e7b1015b128f1563a55bddc67b072279e68f7ee67acd9a1afacbdee64",
+      "target_snapshot": "versions/777-09-before.json",
+      "result_snapshot": "versions/777-09-after.json",
+      "findings": "題を本文の主題に合わせ、日付、本文の初出と訳注に典拠を照合したルビを実装した。読み保留の表記を維持。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "461eeb3e7b1015b128f1563a55bddc67b072279e68f7ee67acd9a1afacbdee64",
+      "result_sha256": "461eeb3e7b1015b128f1563a55bddc67b072279e68f7ee67acd9a1afacbdee64",
+      "target_snapshot": "versions/777-10-before.json",
+      "result_snapshot": "versions/777-10-after.json",
+      "findings": "第五推敲後に二列全字、日付、貢馬の数、経高の上洛と伝聞、p-01直後の図、十一月十五日条境界を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "戊申",
+      "reading": "つちのえさる",
+      "source_id": 7567,
+      "canvas": 333,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表、第45番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "貢馬",
+      "reading": "くめ",
+      "source_id": 7567,
+      "canvas": 333,
+      "source": "https://adumakagami.web.fc2.com/aduma07-11.htm",
+      "reading_basis": "同日比較訓にくめ。底本73頁5列のクの傍訓と照合。",
+      "source_snapshot": "references/kato-118711.txt",
+      "source_sha256": "6208f563b319d5b2c0516a212e6f6bcbd1733fd6ddada8abb4d068bd65a333be",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、notes[1]"
+    },
+    {
+      "term": "佐々木次郎経高",
+      "reading": "ささきのじろうつねたか",
+      "source_id": 7567,
+      "canvas": 333,
+      "source": "https://adumakagami.web.fc2.com/aduma07-11.htm",
+      "reading_basis": "同日の比較訓と底本73頁5列のツネタカ。",
+      "source_snapshot": "references/kato-118711.txt",
+      "source_sha256": "6208f563b319d5b2c0516a212e6f6bcbd1733fd6ddada8abb4d068bd65a333be",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7567,
+      "canvas": 333,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "デジタル大辞泉の元号項。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      333
+    ],
+    "scan_sha256": {
+      "333": "b67126c02cdb44010fb21d2f9847a4b5ed37f3caa97b7126bbece9505e9c6bca"
+    },
+    "evidence_file": "777-facsimile-review.md",
+    "evidence_sha256": "1ad78cd34ff1437b8c66b57950713bffdb9937780e8ab8a4a6a1e04d281a8659",
+    "findings": "333左73頁5〜6列。十一日戊申、貢馬三疋の進発、佐々木次郎經高が使いとして馬を伴う上洛、末尾の云云を照合。十一月五日条の馬の目録と、次の十五日条を分けた。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "897fa6ea0775e407d3842633cb87ff0853e44f3b0d6163fce0c05dc80f7c673f",
+    "initial_draft_sha256": "d2b756db274b6c45a251830c1df1a18311571c023d0ad468b83ec11536f07849",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "6208f563b319d5b2c0516a212e6f6bcbd1733fd6ddada8abb4d068bd65a333be",
+    "comparison_biglobe_sha256": "0d0a04de46df79b42990160e83c8897a98708cc22577ed1a6d2e395bb8f524dd"
+  },
+  "final_manuscript_sha256": "461eeb3e7b1015b128f1563a55bddc67b072279e68f7ee67acd9a1afacbdee64",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

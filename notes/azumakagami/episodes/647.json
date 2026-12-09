@@ -1,0 +1,235 @@
+{
+  "number": 647,
+  "chapter": 3,
+  "title": "勝長寿院の門を直す",
+  "period": "巻6・文治二年八月九日",
+  "date_label": "文治二年（一一八六）八月九日",
+  "source_start": 6413,
+  "source_end": 6414,
+  "sections": [
+    {
+      "date": "八月九日",
+      "heading": "八月九日",
+      "weather": "癸未",
+      "source_start": 6413,
+      "source_end": 6414,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>勝長寿院<rt>しょうちょうじゅいん</rt></ruby>の総門が風で傷んだため、この日、修理した。",
+          "quoted_document": false,
+          "source_ids": [
+            6413,
+            6414
+          ],
+          "source_spans": [
+            {
+              "source_id": 6413,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 6414,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "頼朝は現場に立ち会い、修理を監督した。",
+          "quoted_document": false,
+          "source_ids": [
+            6414
+          ],
+          "source_spans": [
+            {
+              "source_id": 6414,
+              "start": 2,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": "勝長寿院の総門が風で傷んだ。頼朝はこの日の修理に立ち会った。",
+  "translated": "2026-12-09",
+  "notes": [
+    "<ruby>癸未<rt>みずのとひつじ</rt></ruby>はこの日の干支です。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「二品」は従二位の源頼朝を指します。底本の「惣門」は寺の正面にあたる門です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/281\">底本281コマ</a>",
+    "勝長寿院では同じ年の七月に仏事が営まれています。 <a href=\"628.html\">第628話</a>"
+  ],
+  "image": {
+    "file": "647-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "風で傷んだ総門（想像図）",
+    "alt": "低い台に渡した木の梁と、風で傷んだ静かな木造の門。",
+    "focus_y": 0.49
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>二年（一一八六）八月九日",
+  "final_manuscript_sha256": "57031d8c5376cf8a190a52b81c0dee7dd6d329d1b82d70fbd2f35b03aae2234b",
+  "reading_ledger": [
+    {
+      "term": "勝長寿院",
+      "reading": "しょうちょうじゅいん",
+      "source_id": 6413,
+      "canvas": 281,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/628.html",
+      "source_snapshot": "references/628.html",
+      "source_sha256": "2b90517c01f2b862e99fb069058bc1c00431d1d4a8d18345114a32e26bcc8493",
+      "reading_basis": "第628話の公開稿で同じ寺名に「しょうちょうじゅいん」のルビ。底本表記は勝長壽院。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6413,
+      "canvas": 281,
+      "source": "https://kotobank.jp/word/文治-623223",
+      "source_snapshot": "references/bunji.html",
+      "source_sha256": "bd07ede40f9c8820d2be367e997a57b1f21cab76b406cba5f8a76c0e4faed0da",
+      "reading_basis": "元号の事典項目。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "term": "癸未",
+      "reading": "みずのとひつじ",
+      "source_id": 6413,
+      "canvas": 281,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "六十干支表と底本日条。",
+      "status": "confirmed",
+      "checked_at": "2026-12-09"
+    }
+  ],
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "73b80ec80cbfbc6b241ac25421d8c1f484ca6d7cd07b00cf1e568927e72530fb",
+      "result_sha256": "ae0e8282ee777c921c0fdb4706d78f7a6c3cdd72134f4fc71fe5961bb3f70b1e",
+      "target_snapshot": "versions/647-01-before.json",
+      "result_snapshot": "versions/647-01-after.json",
+      "findings": "九日・癸未、壽の字体、「惣門」「今日」、破損の原因と修理を全て確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ae0e8282ee777c921c0fdb4706d78f7a6c3cdd72134f4fc71fe5961bb3f70b1e",
+      "result_sha256": "72b4b7ed8baca14a3cb082686aa9120e0272b0714aae73f1fb3abfbd12ad9fd3",
+      "target_snapshot": "versions/647-02-before.json",
+      "result_snapshot": "versions/647-02-after.json",
+      "findings": "破損の程度は原文にないため、全壊を想起させない短い語にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "72b4b7ed8baca14a3cb082686aa9120e0272b0714aae73f1fb3abfbd12ad9fd3",
+      "result_sha256": "8e6f746c0a8d574d2d089527a8033e8e077841f4c2505821f58f1d61b3badecf",
+      "target_snapshot": "versions/647-03-before.json",
+      "result_snapshot": "versions/647-03-after.json",
+      "findings": "「仍二品監臨給」。立ち会って監督したことがわかる動詞に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8e6f746c0a8d574d2d089527a8033e8e077841f4c2505821f58f1d61b3badecf",
+      "result_sha256": "66c0f06272799f51c55edf617adb350ff87f93c100b5e3df32943177ab2ca778",
+      "target_snapshot": "versions/647-04-before.json",
+      "result_snapshot": "versions/647-04-after.json",
+      "findings": "「今日」の意味を残し、書き下しに引かれない自然な文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "66c0f06272799f51c55edf617adb350ff87f93c100b5e3df32943177ab2ca778",
+      "result_sha256": "96a1c397702edacae382f73ab6fd9461f0235900c74619e74cbf9f463f39b42b",
+      "target_snapshot": "versions/647-05-before.json",
+      "result_snapshot": "versions/647-05-after.json",
+      "findings": "第628話で寺名の読みを照合。癸未は六十干支表、二品と惣門は読者注記に置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "96a1c397702edacae382f73ab6fd9461f0235900c74619e74cbf9f463f39b42b",
+      "result_sha256": "80f675534a6f6e6aa508e0b95b43f420a780bb4fc273c4536ae227cec226ff3e",
+      "target_snapshot": "versions/647-06-before.json",
+      "result_snapshot": "versions/647-06-after.json",
+      "findings": "第1〜10話の短い題に合わせ、施設名と出来事を題と要約で示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "80f675534a6f6e6aa508e0b95b43f420a780bb4fc273c4536ae227cec226ff3e",
+      "result_sha256": "3ff3c712c96e3db12405c9e28d46451f4d87483a9c725573f4a9296dda175534",
+      "target_snapshot": "versions/647-07-before.json",
+      "result_snapshot": "versions/647-07-after.json",
+      "findings": "同じ寺名の先行記事は読者がたどれる位置に置き、今回の工事範囲とは結び付けない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3ff3c712c96e3db12405c9e28d46451f4d87483a9c725573f4a9296dda175534",
+      "result_sha256": "f0da1ca0d35ff59ceeb3b0b29390b5ba3461d0ad747b3cbd5e8dd6965a3999b2",
+      "target_snapshot": "versions/647-08-before.json",
+      "result_snapshot": "versions/647-08-after.json",
+      "findings": "文を短くして記事の主体を明確にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f0da1ca0d35ff59ceeb3b0b29390b5ba3461d0ad747b3cbd5e8dd6965a3999b2",
+      "result_sha256": "4988322b674b3a79d9d1b93a136f9cdd98805c794c7e05522053557f32d68d59",
+      "target_snapshot": "versions/647-09-before.json",
+      "result_snapshot": "versions/647-09-after.json",
+      "findings": "二段落で修理を繰り返すため、第一段落の動詞を簡潔にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4988322b674b3a79d9d1b93a136f9cdd98805c794c7e05522053557f32d68d59",
+      "result_sha256": "57031d8c5376cf8a190a52b81c0dee7dd6d329d1b82d70fbd2f35b03aae2234b",
+      "target_snapshot": "versions/647-10-before.json",
+      "result_snapshot": "versions/647-10-after.json",
+      "findings": "「監臨」に合わせる。修理の完了、監督の具体的な指示、風の規模は加えない。"
+    }
+  ],
+  "development_status": "editorial_complete_art_pending",
+  "scan_verification": {
+    "scans": [
+      281
+    ],
+    "scan_sha256": {
+      "281": "4871aac21669b844b6c6151a7045a67cfcb56189898f72ee254b06563fb3421b"
+    },
+    "evidence_file": "647-facsimile-review.md",
+    "evidence_sha256": "1bd8ea1dc6b5ca53b4466afa241b350d787877c611ea94564b64b56e63990446",
+    "findings": "翻刻6413–6414の全列を原寸で照合。"
+  }
+}

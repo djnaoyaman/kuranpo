@@ -1,0 +1,294 @@
+{
+  "number": 807,
+  "title": "範頼の出仕と贈り物",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）三月二日",
+  "summary": "文治四年三月二日。病が治った範頼が出仕した。祈りに効き目があったと聞いた頼朝は、専光房に馬を贈った。",
+  "period": "巻8・文治四年三月二日",
+  "translated": "2026-12-09",
+  "source_start": 7761,
+  "source_end": 7764,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "「三月大」は三月が三十日あるという暦の記し方です。<ruby>参州<rt>さんしゅう</rt></ruby>は三河守の<ruby>源範頼<rt>みなもとののりより</rt></ruby>を指します。瘧病は熱が繰り返し出る病の呼び方です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/342\">底本89頁9〜10列</a>・<a href=\"395.html\">第395話の参州</a>"
+  ],
+  "image": {
+    "file": "807-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "専光房に贈られた馬（想像図）",
+    "alt": "草地に茶色い馬が一頭立ち、遠くに小さな茅葺きの建物がある。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "三月二日",
+      "heading": "三月二日",
+      "weather": "",
+      "source_start": 7761,
+      "source_end": 7764,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三月二日、<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。<ruby>源範頼<rt>みなもとののりより</rt></ruby>は熱が出る病が治り、この日から出仕した。",
+          "source_ids": [
+            7761,
+            7762
+          ],
+          "source_spans": [
+            {
+              "source_id": 7761,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 7762,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>専光房<rt>せんこうぼう</rt></ruby>の祈りに効き目があったと、<ruby>頼朝<rt>よりとも</rt></ruby>に報告があった。頼朝は感じ入り、さらに専光房の坊に馬を贈ったという。",
+          "source_ids": [
+            7762,
+            7763,
+            7764
+          ],
+          "source_spans": [
+            {
+              "source_id": 7762,
+              "start": 21,
+              "end": 22
+            },
+            {
+              "source_id": 7763,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 7764,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "範頼の出仕と贈り物",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）三月二日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "efbf8a9a47946868a7105c83c11d8229d772b6dd2563792151ac18e948b7ec1e",
+      "result_sha256": "6680f910d215c4e88304fa176cbc6c720aaca7a80fb06b24341eb442edb851b7",
+      "target_snapshot": "versions/807-01-before.json",
+      "result_snapshot": "versions/807-01-after.json",
+      "findings": "342コマ右89頁9〜12列を実見。三月大、二日戊戌、参州療養、効験の申上、寺僧への贈馬の語順を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6680f910d215c4e88304fa176cbc6c720aaca7a80fb06b24341eb442edb851b7",
+      "result_sha256": "01c75e299955dc39c368d0f58b03e5b24465322e3560f119ff5fdabb654f2c5a",
+      "target_snapshot": "versions/807-02-before.json",
+      "result_snapshot": "versions/807-02-after.json",
+      "findings": "三月大の暦表示と病から復帰した日の記事を改めて分け、日条の読み出しを滑らかにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "01c75e299955dc39c368d0f58b03e5b24465322e3560f119ff5fdabb654f2c5a",
+      "result_sha256": "d2bcc132b6fca6abeb3a1139a7562e002b117b6f6a67ddda2f09715d014f1fd0",
+      "target_snapshot": "versions/807-03-before.json",
+      "result_snapshot": "versions/807-03-after.json",
+      "findings": "暦と参州を注に移す前に刊本の独立一列、既刊に見える三河守範頼、傍訓のギヤヘイを照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d2bcc132b6fca6abeb3a1139a7562e002b117b6f6a67ddda2f09715d014f1fd0",
+      "result_sha256": "4cba47c0992c923a2959b6b16839173a5823a427640b5a05fb7728f9bd57e8f3",
+      "target_snapshot": "versions/807-04-before.json",
+      "result_snapshot": "versions/807-04-after.json",
+      "findings": "祈りが効いたとの報告に頼朝が感じ入ったという順に置き、報告者の個人名は補わなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4cba47c0992c923a2959b6b16839173a5823a427640b5a05fb7728f9bd57e8f3",
+      "result_sha256": "4cba47c0992c923a2959b6b16839173a5823a427640b5a05fb7728f9bd57e8f3",
+      "target_snapshot": "versions/807-05-before.json",
+      "result_snapshot": "versions/807-05-after.json",
+      "findings": "底本の専光房は房号のみ。第804話小字中の覚淵の名、比較訓の良暹はこの日条には補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4cba47c0992c923a2959b6b16839173a5823a427640b5a05fb7728f9bd57e8f3",
+      "result_sha256": "0ad7da646dbe57d4e26b219413481622ac07904c2587c9d0d9f1dad5964b1d7d",
+      "target_snapshot": "versions/807-06-before.json",
+      "result_snapshot": "versions/807-06-after.json",
+      "findings": "「始出仕」を病が治って出仕を再開したこととして文を短くし、三月大の説明は注に持たせた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0ad7da646dbe57d4e26b219413481622ac07904c2587c9d0d9f1dad5964b1d7d",
+      "result_sha256": "0ad7da646dbe57d4e26b219413481622ac07904c2587c9d0d9f1dad5964b1d7d",
+      "target_snapshot": "versions/807-07-before.json",
+      "result_snapshot": "versions/807-07-after.json",
+      "findings": "二品と御感、剰と遣御馬、於彼坊、云云を照合し、馬の数・毛色・贈答時刻の補いがないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0ad7da646dbe57d4e26b219413481622ac07904c2587c9d0d9f1dad5964b1d7d",
+      "result_sha256": "4eeeb5420ad8239e9e08fc4c4ca530c1593927c1dd7e2c14502fed47964036a1",
+      "target_snapshot": "versions/807-08-before.json",
+      "result_snapshot": "versions/807-08-after.json",
+      "findings": "題に出仕と贈り物を並べ、回復だけで結ばず、後半の知らせと処置へつなげた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4eeeb5420ad8239e9e08fc4c4ca530c1593927c1dd7e2c14502fed47964036a1",
+      "result_sha256": "3092cacf8bdc927d49689090e207bdf2f4845a7c421a3231bbe35cfc003ada30",
+      "target_snapshot": "versions/807-09-before.json",
+      "result_snapshot": "versions/807-09-after.json",
+      "findings": "「さらに」の語を戻して褒賞の続く流れを表し、固有名の読みを確認した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3092cacf8bdc927d49689090e207bdf2f4845a7c421a3231bbe35cfc003ada30",
+      "result_sha256": "3092cacf8bdc927d49689090e207bdf2f4845a7c421a3231bbe35cfc003ada30",
+      "target_snapshot": "versions/807-10-before.json",
+      "result_snapshot": "versions/807-10-after.json",
+      "findings": "確定版の出仕再開・祈りの報告・贈り先を四列と照合。絵の「御馬」「彼坊」がp-02内にある。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7762,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号の表記。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "babd5c80e17144b2a6490b751f86bc8b9b86a55f4ec48605071a969c21326c72"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 7762,
+      "canvas": 342,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館六十干支表、第35番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "参州",
+      "reading": "さんしゅう",
+      "source_id": 7762,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/395.html",
+      "reading_basis": "既刊第395話、同じ三河守の呼称。",
+      "source_snapshot": "references/published-395.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]",
+      "source_sha256": "0dfb14b897615505e6a0bb83d90b9bf79ef0368bf6481004b028055917b7ac1f"
+    },
+    {
+      "term": "源範頼",
+      "reading": "みなもとののりより",
+      "source_id": 7762,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/395.html",
+      "reading_basis": "既刊第395話。参州を三河守源範頼と確認。",
+      "source_snapshot": "references/published-395.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01、notes[1]",
+      "source_sha256": "0dfb14b897615505e6a0bb83d90b9bf79ef0368bf6481004b028055917b7ac1f"
+    },
+    {
+      "term": "専光房",
+      "reading": "せんこうぼう",
+      "source_id": 7762,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/461.html",
+      "reading_basis": "既刊第461話の房号。底本は7762〜7763にまたがり、傍訓セン・バウ。",
+      "source_snapshot": "references/published-461.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "cb98766763d88713957b57f74ebd0b62bf2f540a1c597ce3c3c481e4e020107f"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 7763,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/764.html",
+      "reading_basis": "既刊第764話の人物。底本の二品。",
+      "source_snapshot": "references/published-764.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "3358656d7a27c73c401d84a3ce2b62e898031105fb945291428468e0f8f6d94e"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      342
+    ],
+    "scan_sha256": {
+      "342": "929e6bb3cd9b78995d649164f77091fc0875d5eecf0ead6316d4cab344ff0c23"
+    },
+    "evidence_file": "807-facsimile-review.md",
+    "evidence_sha256": "63b52be31ea52c9d6cd4688b778ef715a66ec285d51d1793d88da41dd5a6377a",
+    "findings": "342コマ右89頁9〜12列。独立列三月大、二日戊戌、參州、瘧病平愈、始出仕、専光房、効驗、二品有御感、剰被遣御馬於彼坊、云云。前列は二月二十九日条の末、対向頁初列は三月五日。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fa6db77080e3dc2a454a800d27abcba60e2d33bf9f100e978ebbac3edd222e76",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "b09fc1ea0a01572d78459ddb28014e43add532bb006830f059fd83ef3c5642ba"
+  },
+  "final_manuscript_sha256": "3092cacf8bdc927d49689090e207bdf2f4845a7c421a3231bbe35cfc003ada30",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

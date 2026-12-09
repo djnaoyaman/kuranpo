@@ -1,0 +1,347 @@
+{
+  "number": 805,
+  "title": "鶴岡の臨時祭",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）二月二十八日",
+  "summary": "文治四年二月二十八日。頼朝が鶴岡宮の臨時祭に出た。幸氏と盛澄が流鏑馬を射て、馬長三騎が馬場を渡った。",
+  "period": "巻8・文治四年二月二十八日",
+  "translated": "2026-12-09",
+  "source_start": 7754,
+  "source_end": 7757,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "<ruby>馬長<rt>あげうま</rt></ruby>は祭礼に出る騎馬の役です。底本では、<ruby>流鏑馬<rt>やぶさめ</rt></ruby>の二騎に続いて馬場を渡る三騎をこう呼んでいます。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/342\">底本89頁2〜5列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma08-02.htm\">馬長の比較注</a>"
+  ],
+  "image": {
+    "file": "805-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の臨時祭の流鏑馬（想像図）",
+    "alt": "柵の間の土の馬場に馬上の小さな人影があり、離れたところに板の的が立つ。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "二月二十八日",
+      "heading": "二月二十八日",
+      "weather": "",
+      "source_start": 7754,
+      "source_end": 7757,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二月二十八日、<ruby>甲午<rt>きのえうま</rt></ruby>。<ruby>鶴岡宮<rt>つるがおかぐう</rt></ruby>で臨時祭が始まった。<ruby>頼朝<rt>よりとも</rt></ruby>も出向き、<ruby>小山七郎朝光<rt>おやましちろうともみつ</rt></ruby>がその剣を持って従った。頼朝は回廊に着いた。",
+          "source_ids": [
+            7754,
+            7755
+          ],
+          "source_spans": [
+            {
+              "source_id": 7754,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 7755,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その後、<ruby>流鏑馬<rt>やぶさめ</rt></ruby>が行われた。<ruby>幸氏<rt>ゆきうじ</rt></ruby>と<ruby>盛澄<rt>もりずみ</rt></ruby>の二騎が的を射た。続いて<ruby>馬長<rt>あげうま</rt></ruby>三騎が馬場を通った。",
+          "source_ids": [
+            7755,
+            7756
+          ],
+          "source_spans": [
+            {
+              "source_id": 7755,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 7756,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "遠くからも近くからも、御家人たちがこの祭りを務めるために集まったという。",
+          "source_ids": [
+            7756,
+            7757
+          ],
+          "source_spans": [
+            {
+              "source_id": 7756,
+              "start": 18,
+              "end": 27
+            },
+            {
+              "source_id": 7757,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "鶴岡の臨時祭",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）二月二十八日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "64a028266460af8affe0197251b708ab8f6fd4e244c10572fda6d684b0b95de3",
+      "result_sha256": "bbe603b4ab5b48e893861d868a45c2745923bc81ebe648a601821210b4cf2b01",
+      "target_snapshot": "versions/805-01-before.json",
+      "result_snapshot": "versions/805-01-after.json",
+      "findings": "342コマ右89頁2〜5列を影印と照合し、臨時祭から群集の小字云云までと前後の日付を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "bbe603b4ab5b48e893861d868a45c2745923bc81ebe648a601821210b4cf2b01",
+      "result_sha256": "a1e0a56f68cff48b99568d1e317ef7ebdca78e881913c204742580e3863c70e8",
+      "target_snapshot": "versions/805-02-before.json",
+      "result_snapshot": "versions/805-02-after.json",
+      "findings": "祭の開始、出向いた頼朝、剣を持つ朝光の順で読めるようにし、次の段落へ回廊到着をつなぐ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a1e0a56f68cff48b99568d1e317ef7ebdca78e881913c204742580e3863c70e8",
+      "result_sha256": "08dd8c9f4f1345437c0534a9cff796d52c6f6d8237134922506fe83a32114a9a",
+      "target_snapshot": "versions/805-03-before.json",
+      "result_snapshot": "versions/805-03-after.json",
+      "findings": "小字の幸氏・盛澄を騎手二人の名とし、馬長三騎を別に数えた。馬長の注の役割を底本と比較訓で確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "08dd8c9f4f1345437c0534a9cff796d52c6f6d8237134922506fe83a32114a9a",
+      "result_sha256": "89b0a85f14439eadc4db77d96c3ee53511fbe8935b677c23007cd48a6aaf7758",
+      "target_snapshot": "versions/805-04-before.json",
+      "result_snapshot": "versions/805-04-after.json",
+      "findings": "朝光の剣は随行の役と読めるようにし、行事の転換を流鏑馬の段落に移した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "89b0a85f14439eadc4db77d96c3ee53511fbe8935b677c23007cd48a6aaf7758",
+      "result_sha256": "89b0a85f14439eadc4db77d96c3ee53511fbe8935b677c23007cd48a6aaf7758",
+      "target_snapshot": "versions/805-05-before.json",
+      "result_snapshot": "versions/805-05-after.json",
+      "findings": "遠近御家人の目的が祭の務めにあったことと、別本群参に対して刊本群集を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "89b0a85f14439eadc4db77d96c3ee53511fbe8935b677c23007cd48a6aaf7758",
+      "result_sha256": "4c3f6da46378f5df9d24abbcfa45f104bca083f83fe6fa78ed24a34015dcdb4d",
+      "target_snapshot": "versions/805-06-before.json",
+      "result_snapshot": "versions/805-06-after.json",
+      "findings": "御家人が祭りを務めるため遠方と近在から集まったことを、動詞一つの伝聞で結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4c3f6da46378f5df9d24abbcfa45f104bca083f83fe6fa78ed24a34015dcdb4d",
+      "result_sha256": "4c3f6da46378f5df9d24abbcfa45f104bca083f83fe6fa78ed24a34015dcdb4d",
+      "target_snapshot": "versions/805-07-before.json",
+      "result_snapshot": "versions/805-07-after.json",
+      "findings": "日時と干支、人名の傍訓、既刊の朝光の姓と鶴岡宮の訓を照合。回廊での具体的座次は補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4c3f6da46378f5df9d24abbcfa45f104bca083f83fe6fa78ed24a34015dcdb4d",
+      "result_sha256": "f555e34c9bf19b95a495b4b06ac0a9c4944302833759df9be836ef000a640495",
+      "target_snapshot": "versions/805-08-before.json",
+      "result_snapshot": "versions/805-08-after.json",
+      "findings": "記事の範囲に合わせ、題を鶴岡の臨時祭に絞った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f555e34c9bf19b95a495b4b06ac0a9c4944302833759df9be836ef000a640495",
+      "result_sha256": "1657046df936b38aceb5c03e95144555248098f6091204a2c79a3ab4888a8a40",
+      "target_snapshot": "versions/805-09-before.json",
+      "result_snapshot": "versions/805-09-after.json",
+      "findings": "長い固有名と祭礼語の初出に読みを置き、二騎から三騎への転換とまとめの段落を読み直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1657046df936b38aceb5c03e95144555248098f6091204a2c79a3ab4888a8a40",
+      "result_sha256": "1657046df936b38aceb5c03e95144555248098f6091204a2c79a3ab4888a8a40",
+      "target_snapshot": "versions/805-10-before.json",
+      "result_snapshot": "versions/805-10-after.json",
+      "findings": "確定版の身体振り・数量・役名・伝聞と四列の段落座標を再検。絵の流鏑馬はp-02範囲に含まれる。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7754,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号の表記。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "babd5c80e17144b2a6490b751f86bc8b9b86a55f4ec48605071a969c21326c72"
+    },
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 7754,
+      "canvas": 342,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館六十干支表、第31番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "鶴岡宮",
+      "reading": "つるがおかぐう",
+      "source_id": 7754,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/199.html",
+      "reading_basis": "既刊第199話の社名。底本表記の傍訓はミヤ。同じ社名の既刊表記。",
+      "source_snapshot": "references/published-199.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "a915be44b354578554c1160e59c4eddc469c8416a328879dba1b6a5ae64879e9"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 7754,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/764.html",
+      "reading_basis": "既刊第764話の同人物。底本の二品。",
+      "source_snapshot": "references/published-764.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "3358656d7a27c73c401d84a3ce2b62e898031105fb945291428468e0f8f6d94e"
+    },
+    {
+      "term": "小山七郎朝光",
+      "reading": "おやましちろうともみつ",
+      "source_id": 7755,
+      "canvas": 342,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/409.html",
+      "reading_basis": "既刊第409話の同人名。朝光は底本傍訓トモミツ。",
+      "source_snapshot": "references/published-409.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "5d9f1a432472188b703da177333ee15d8e26655c4395af7ad7797919e6a58067"
+    },
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 7755,
+      "canvas": 342,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/342",
+      "reading_basis": "底本89頁3列、傍訓ヤブサメ。",
+      "source_snapshot": "references/canvas-342.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02、notes[1]",
+      "source_sha256": "929e6bb3cd9b78995d649164f77091fc0875d5eecf0ead6316d4cab344ff0c23"
+    },
+    {
+      "term": "幸氏",
+      "reading": "ゆきうじ",
+      "source_id": 7756,
+      "canvas": 342,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/342",
+      "reading_basis": "底本89頁4列、小字傍訓ユキウジ。",
+      "source_snapshot": "references/canvas-342.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "929e6bb3cd9b78995d649164f77091fc0875d5eecf0ead6316d4cab344ff0c23"
+    },
+    {
+      "term": "盛澄",
+      "reading": "もりずみ",
+      "source_id": 7756,
+      "canvas": 342,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/342",
+      "reading_basis": "底本89頁4列、小字傍訓モリズミ。",
+      "source_snapshot": "references/canvas-342.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "929e6bb3cd9b78995d649164f77091fc0875d5eecf0ead6316d4cab344ff0c23"
+    },
+    {
+      "term": "馬長",
+      "reading": "あげうま",
+      "source_id": 7756,
+      "canvas": 342,
+      "source": "https://adumakagami.web.fc2.com/aduma08-02.htm",
+      "reading_basis": "同日比較訓あげうま、底本傍訓アゲムマ。",
+      "source_snapshot": "references/kato-118802.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02、notes[1]",
+      "source_sha256": "9e95be00418cc5486a0117ca18b26285fd2e908a08781f53e519e244d216d245"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      342
+    ],
+    "scan_sha256": {
+      "342": "929e6bb3cd9b78995d649164f77091fc0875d5eecf0ead6316d4cab344ff0c23"
+    },
+    "evidence_file": "805-facsimile-review.md",
+    "evidence_sha256": "4a75d6f02d476471d628cc3354df2a4ed05920b1602e106c5fd077591bd664cc",
+    "findings": "342コマ右89頁2〜5列。鶴岡宮、臨時祭、二品、朝光、御劒、廻廊、流鏑馬二騎と小字幸氏・盛澄、馬長三騎、遠近御家人、群集・云云の順。前の日条には加持。次行は廿九日・乙未。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fa6db77080e3dc2a454a800d27abcba60e2d33bf9f100e978ebbac3edd222e76",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "26316ea097413a07fb12c2c50eab92471cf55b57c375cf2958ebece84004ce46"
+  },
+  "final_manuscript_sha256": "1657046df936b38aceb5c03e95144555248098f6091204a2c79a3ab4888a8a40",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

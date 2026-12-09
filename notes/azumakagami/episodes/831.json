@@ -1,0 +1,243 @@
+{
+  "number": 831,
+  "title": "大姫の御方での田植え",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）六月一日",
+  "summary": "文治四年六月一日。大姫の御方の山際の庭で、女性たちが歌いながら田植えをした。笛や鼓の曲も奏されたという。",
+  "period": "巻8・文治四年六月一日",
+  "translated": "2026-12-09",
+  "source_start": 8040,
+  "source_end": 8043,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "「六月大」は六月が三十日あるという暦の記し方です。六月一日の干支は底本が「己丑」、異本が「乙丑」です。原文の「前裁」は、ここでは山際の庭を指します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353\">底本112頁12列</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/354\">底本113頁1〜3列</a>・<a href=\"https://adumakagami.web.fc2.com/aduma08-06.htm\">六月一日条の比較訓</a>"
+  ],
+  "image": {
+    "file": "831-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大姫の御方での田植え（想像図）",
+    "alt": "水を張った田で二人が腰をかがめ、苗を植えている。",
+    "focus_y": 0.61
+  },
+  "sections": [
+    {
+      "date": "六月一日",
+      "heading": "六月一日",
+      "weather": "",
+      "source_start": 8040,
+      "source_end": 8043,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "六月一日、<ruby>己丑<rt>つちのとうし</rt></ruby>。<ruby>大姫<rt>おおひめ</rt></ruby>の御方の山際の庭で田植えをした。美しい女性たちが苗を植え、みな歌をうたった。男たちの中で芸に秀でた者も呼ばれて、笛や鼓で曲を奏でたという。",
+          "source_ids": [
+            8040,
+            8041,
+            8042,
+            8043
+          ],
+          "source_spans": [
+            {
+              "source_id": 8040,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 8041,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8042,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 8043,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>大姫<rt>おおひめ</rt></ruby>の御方での田植え",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）六月一日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6557dd975ff0cbaec628aeba2debd7feb82026675e8ae02718242780a5849994",
+      "result_sha256": "f057fa50fac82d9a5848b7b201ad329ee0717e0318f6e6552019adbc9a7059b6",
+      "target_snapshot": "versions/831-01-before.json",
+      "result_snapshot": "versions/831-01-after.json",
+      "findings": "353左112頁12列から354右113頁3列を実見。六月大、己丑、前裁、歌、芸のある壮士、笛鼓、云云を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f057fa50fac82d9a5848b7b201ad329ee0717e0318f6e6552019adbc9a7059b6",
+      "result_sha256": "9533ed8630b128692e7138bed2188a7ab94df0486b38f1be2d7fd42ea9093571",
+      "target_snapshot": "versions/831-02-before.json",
+      "result_snapshot": "versions/831-02-after.json",
+      "findings": "月名と一日の記事を一文にし、庭の位置とその日の田植えを早めに示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "9533ed8630b128692e7138bed2188a7ab94df0486b38f1be2d7fd42ea9093571",
+      "result_sha256": "3fc93aea13d0f74ddeb7bbeaee4070eb49ce87eb1a90ca65100467115a5fa2c3",
+      "target_snapshot": "versions/831-03-before.json",
+      "result_snapshot": "versions/831-03-after.json",
+      "findings": "独立列「六月大」、異本との干支違い、前裁と前栽を注へ。異本の干支を本文へ足さない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3fc93aea13d0f74ddeb7bbeaee4070eb49ce87eb1a90ca65100467115a5fa2c3",
+      "result_sha256": "b55553151502aba3a9be8fd74c011226bd6435ba636eb82f91c2980c1f9edc6d",
+      "target_snapshot": "versions/831-04-before.json",
+      "result_snapshot": "versions/831-04-after.json",
+      "findings": "女性の歌と、別に来た壮士の演奏を一節で明確に分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b55553151502aba3a9be8fd74c011226bd6435ba636eb82f91c2980c1f9edc6d",
+      "result_sha256": "b55553151502aba3a9be8fd74c011226bd6435ba636eb82f91c2980c1f9edc6d",
+      "target_snapshot": "versions/831-05-before.json",
+      "result_snapshot": "versions/831-05-after.json",
+      "findings": "「壮士」の具体的な年齢下限や職分は示されない。「美女」の主語は女性たち。大姫本人の田植えや特定演目を補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b55553151502aba3a9be8fd74c011226bd6435ba636eb82f91c2980c1f9edc6d",
+      "result_sha256": "6cc8c00cb75b49890f9ecadfe27774a565714522239f2d139b89bec5314b980f",
+      "target_snapshot": "versions/831-06-before.json",
+      "result_snapshot": "versions/831-06-after.json",
+      "findings": "壮士に年齢を決める補いを外し、二組の役割を短い文に保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6cc8c00cb75b49890f9ecadfe27774a565714522239f2d139b89bec5314b980f",
+      "result_sha256": "6cc8c00cb75b49890f9ecadfe27774a565714522239f2d139b89bec5314b980f",
+      "target_snapshot": "versions/831-07-before.json",
+      "result_snapshot": "versions/831-07-after.json",
+      "findings": "大姫の表記と底本の小字、前裁の庭、己丑の干支訓を個別に確認。田楽とは断定しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6cc8c00cb75b49890f9ecadfe27774a565714522239f2d139b89bec5314b980f",
+      "result_sha256": "5f70369b1a31e4320773642ab14a4ab61a963b13074953a76b8bf8529286c706",
+      "target_snapshot": "versions/831-08-before.json",
+      "result_snapshot": "versions/831-08-after.json",
+      "findings": "場所と祭りの中心の田植えが題にも出るよう調整。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "5f70369b1a31e4320773642ab14a4ab61a963b13074953a76b8bf8529286c706",
+      "result_sha256": "d39737eb5c2be47d2f06dd27d7fdf706c4393e330d9bdaa47615d4c3293a630f",
+      "target_snapshot": "versions/831-09-before.json",
+      "result_snapshot": "versions/831-09-after.json",
+      "findings": "苗を植える動きと歌、曲を繋ぎ、人物最初の読みを入れた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d39737eb5c2be47d2f06dd27d7fdf706c4393e330d9bdaa47615d4c3293a630f",
+      "result_sha256": "d39737eb5c2be47d2f06dd27d7fdf706c4393e330d9bdaa47615d4c3293a630f",
+      "target_snapshot": "versions/831-10-before.json",
+      "result_snapshot": "versions/831-10-after.json",
+      "findings": "六月大から前後頁をまたぐ全四列、底本己丑、植える人と奏でる人の別、次の六月四日条を確定稿でも確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8041,
+      "canvas": 354,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号の表記。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "babd5c80e17144b2a6490b751f86bc8b9b86a55f4ec48605071a969c21326c72"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 8041,
+      "canvas": 354,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館六十干支表、第26番。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "大姫",
+      "reading": "おおひめ",
+      "source_id": 8041,
+      "canvas": 354,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/604.html",
+      "reading_basis": "既刊第604話の同人。底本113頁1列の「大姫公」傍訓オホヒメキミ。",
+      "source_snapshot": "references/published-604.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "b7bfd3284ce2a8eab0eb524a42bf010a3a485b29c5b9fa9fcc3d532d28edee5d"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      353,
+      354
+    ],
+    "scan_sha256": {
+      "353": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92",
+      "354": "b90cd5bad9d50c6440a45a5560d9b5d76a285bca150333b2440d7f00f4a84827"
+    },
+    "evidence_file": "831-facsimile-review.md",
+    "evidence_sha256": "c0fd4bd2374b86fd7f1851ce5e76e1bc0297cac6f0688c2d20b114ca1eac1654",
+    "findings": "353左112頁12列の六月大、354右113頁1〜3列。己丑、大姫公御方の山際前裁、美女等田を殖え唱歌、壮士中の有能芸、笛鼓の曲、云云。前は五月廿日条、次は六月四日条。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "93dba5a3b43888b7545524ff47cdb56014da885f3fc930f2571f5ff3f7a4b6ed",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "9b074dbda6f94ba077e70f895cbb153e011ecdc1ea4bfc9b8516f09dd70996a3"
+  },
+  "final_manuscript_sha256": "d39737eb5c2be47d2f06dd27d7fdf706c4393e330d9bdaa47615d4c3293a630f",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

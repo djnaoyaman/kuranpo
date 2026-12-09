@@ -1,0 +1,336 @@
+{
+  "number": 687,
+  "chapter": 3,
+  "title": "病の忠常を見舞う頼朝",
+  "title_html": "病の<ruby>忠常<rt>ただつね</rt></ruby>を見舞う<ruby>頼朝<rt>よりとも</rt></ruby>",
+  "date_label": "文治三年（一一八七）正月十八日",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>三年（一一八七）正月十八日",
+  "summary": "文治三年正月十八日。病に苦しむ新田四郎忠常のもとを、頼朝が見舞ったという。",
+  "period": "巻7・文治三年正月十八日",
+  "translated": "2026-12-09",
+  "source_start": 6712,
+  "source_end": 6713,
+  "source_volume": 7,
+  "physical_book": 5,
+  "sections": [
+    {
+      "date": "正月十八日",
+      "heading": "正月十八日",
+      "weather": "庚申",
+      "source_start": 6712,
+      "source_end": 6713,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>新田<rt>にった</rt></ruby><ruby>四郎<rt>しろう</rt></ruby><ruby>忠常<rt>ただつね</rt></ruby>は病にひどく苦しみ、今にも命が尽きそうだった。",
+          "source_ids": [
+            6712,
+            6713
+          ],
+          "source_spans": [
+            {
+              "source_id": 6712,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 6713,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そこで<ruby>頼朝<rt>よりとも</rt></ruby>は<ruby>忠常<rt>ただつね</rt></ruby>の家に出向き、見舞ったという。",
+          "source_ids": [
+            6713
+          ],
+          "source_spans": [
+            {
+              "source_id": 6713,
+              "start": 4,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "<ruby>庚申<rt>かのえさる</rt></ruby>は正月十八日の干支。底本では<ruby>新田<rt>にった</rt></ruby><ruby>四郎<rt>しろう</rt></ruby><ruby>忠常<rt>ただつね</rt></ruby>と書き、姓にニツタ、名にタヾツネの傍訓があります。人物事典の別表記は<ruby>仁田忠常<rt>にったただつね</rt></ruby>で、通称を<ruby>仁田四郎<rt>にたんのしろう</rt></ruby>ともします。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>・<a href=\"https://kotobank.jp/word/%E4%BB%81%E7%94%B0%E5%BF%A0%E5%B8%B8\">仁田忠常の事典項目</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/298\">底本2頁1列</a>",
+    "「<ruby>死門<rt>しもん</rt></ruby>に及ぶ」は死が近いという意味です。<ruby>二品<rt>にほん</rt></ruby>は二位の異称で、ここでは<ruby>頼朝<rt>よりとも</rt></ruby>を指します。 <a href=\"https://kotobank.jp/word/%E6%AD%BB%E9%96%80\">死門の辞書項目</a>・<a href=\"https://adumakagami.web.fc2.com/aduma07-01.htm\">正月十八日条の比較訓</a>"
+  ],
+  "image": {
+    "file": "687-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "見舞いに訪れた戸口（想像図）",
+    "alt": "奥に人の足元が見える戸口から、手前に敷いた布と敷物の上へ光が差している。",
+    "focus_y": 0.66
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "906de759b76a97e95f649f916544b9555af48c3a798150f00b9bf753f67c94e8",
+      "result_sha256": "a56c5d0c6f35c4482e5a284b0c14a1a2dd97ae7ef75150ef587dc1e897b384f9",
+      "target_snapshot": "versions/687-01-before.json",
+      "result_snapshot": "versions/687-01-after.json",
+      "findings": "298右2頁1〜2列43字を実見。297左1頁末、298右の十九日条頭を確認。已欲／及死門、仍以下の転換と末尾小字云云を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a56c5d0c6f35c4482e5a284b0c14a1a2dd97ae7ef75150ef587dc1e897b384f9",
+      "result_sha256": "804fc1ea2ffa9d1e0766cc58e720cbe15cc30ffc29c131225a53705dc81e36cb",
+      "target_snapshot": "versions/687-02-before.json",
+      "result_snapshot": "versions/687-02-after.json",
+      "findings": "病の重さから見舞いにつながるよう、原文二列を一続きの段落に。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "804fc1ea2ffa9d1e0766cc58e720cbe15cc30ffc29c131225a53705dc81e36cb",
+      "result_sha256": "5b0f2a47a42a67b5a1655675d5b09179cbebbe01a211e90cab3e7ce19842965c",
+      "target_snapshot": "versions/687-03-before.json",
+      "result_snapshot": "versions/687-03-after.json",
+      "findings": "新田四郎忠常の字面、傍訓と事典の「仁田忠常」、通称「にたんのしろう」を突合し、底本の表記と訓に従った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "5b0f2a47a42a67b5a1655675d5b09179cbebbe01a211e90cab3e7ce19842965c",
+      "result_sha256": "c08eb27825d62101f87613b75952623be30fb9e38d93283351573367ad82b361",
+      "target_snapshot": "versions/687-04-before.json",
+      "result_snapshot": "versions/687-04-after.json",
+      "findings": "死門を読む文に移し、病名・治療・後日の経緯を補わなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c08eb27825d62101f87613b75952623be30fb9e38d93283351573367ad82b361",
+      "result_sha256": "15650b11fce34e133e0d12c0c80cf1a742ed4493548a88bba32eb52d63cdbdd1",
+      "target_snapshot": "versions/687-05-before.json",
+      "result_snapshot": "versions/687-05-after.json",
+      "findings": "文治三年正月十八日庚申、冊五巻七、二品が忠常の家へ出向くことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "15650b11fce34e133e0d12c0c80cf1a742ed4493548a88bba32eb52d63cdbdd1",
+      "result_sha256": "f7449a15de22e1a37d48436a3561ed58c03285bc815f3f17fa04cf5936dbb8eb",
+      "target_snapshot": "versions/687-06-before.json",
+      "result_snapshot": "versions/687-06-after.json",
+      "findings": "彼宅の指す家と訪問者を明示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f7449a15de22e1a37d48436a3561ed58c03285bc815f3f17fa04cf5936dbb8eb",
+      "result_sha256": "6e7f242ee6609d381a6f1fca85094acc35dbb62bf32d2a13d67c92b1c16b5ccb",
+      "target_snapshot": "versions/687-07-before.json",
+      "result_snapshot": "versions/687-07-after.json",
+      "findings": "死門の語義と同日比較訓、二品頼朝の同定を確認。云云を見舞いの伝聞の文尾に残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "6e7f242ee6609d381a6f1fca85094acc35dbb62bf32d2a13d67c92b1c16b5ccb",
+      "result_sha256": "85389be266a508ba47f49a8d3e6cb4b39c3859f482b7f61fb9f93254548e9d48",
+      "target_snapshot": "versions/687-08-before.json",
+      "result_snapshot": "versions/687-08-after.json",
+      "findings": "本文から題を採り、病状を見舞いの理由として読めるようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "85389be266a508ba47f49a8d3e6cb4b39c3859f482b7f61fb9f93254548e9d48",
+      "result_sha256": "943a25512c2544f3173b3049336ccd16e0e27fc52868dfc12cb675a03a31d621",
+      "target_snapshot": "versions/687-09-before.json",
+      "result_snapshot": "versions/687-09-after.json",
+      "findings": "病状の描写を語用に合わせ、因果と伝聞を保って通読。初出の人名、日付・語注のルビを整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "943a25512c2544f3173b3049336ccd16e0e27fc52868dfc12cb675a03a31d621",
+      "result_sha256": "943a25512c2544f3173b3049336ccd16e0e27fc52868dfc12cb675a03a31d621",
+      "target_snapshot": "versions/687-10-before.json",
+      "result_snapshot": "versions/687-10-after.json",
+      "findings": "第五推敲稿を298右2頁1〜2列と前後境界に再照合。日付、忠常の重態、頼朝の見舞い、挿絵p-02、巻扉の分離を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 6712,
+      "canvas": 298,
+      "source": "https://www.weblio.jp/content/%E6%96%87%E6%B2%BB",
+      "reading_basis": "元号辞典と同日条の暦注。",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date"
+    },
+    {
+      "term": "庚申",
+      "reading": "かのえさる",
+      "source_id": 6712,
+      "canvas": 298,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "底本の干支と国立国会図書館の六十干支表。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "新田",
+      "reading": "にった",
+      "source_id": 6712,
+      "canvas": 298,
+      "source": "https://kotobank.jp/word/%E6%96%B0%E7%94%B0%E5%BF%A0%E5%B8%B8",
+      "reading_basis": "底本ニツタ・本文の新田、世界大百科事典「新田忠常」の項目。別表記・別の通称は訳注へ。",
+      "source_snapshot": "references/shintada.html",
+      "source_sha256": "c149e65cbf9ca082e6259601a8e480cec5b42aa60fc81a22f5d4d8b4f6aafd27",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]、p-01"
+    },
+    {
+      "term": "四郎",
+      "reading": "しろう",
+      "source_id": 6712,
+      "canvas": 298,
+      "source": "https://adumakagami.web.fc2.com/aduma07-01.htm",
+      "reading_basis": "同日比較訓の「しろう」。",
+      "source_snapshot": "references/kato-118701.html",
+      "source_sha256": "ef4b6b66d86e2d9730d2694cc529099b4cc1dd6ad1ef816125584d7e5ed340ec",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]、p-01"
+    },
+    {
+      "term": "忠常",
+      "reading": "ただつね",
+      "source_id": 6712,
+      "canvas": 298,
+      "source": "https://kotobank.jp/word/%E4%BB%81%E7%94%B0%E5%BF%A0%E5%B8%B8",
+      "reading_basis": "底本タヾツネと人名辞典の仁田忠常の見出し。",
+      "source_snapshot": "references/nitta.html",
+      "source_sha256": "c34f13677ca270ca9592bab867e9fc741390f31efcd474b3d6fcb358c7c49f50",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]、p-01、p-02、title"
+    },
+    {
+      "term": "仁田忠常",
+      "reading": "にったただつね",
+      "source_id": 6712,
+      "canvas": 298,
+      "source": "https://kotobank.jp/word/%E4%BB%81%E7%94%B0%E5%BF%A0%E5%B8%B8",
+      "reading_basis": "辞典の見出し、世界大百科事典が吾妻鏡「新田四郎忠常」と同一人として掲げる。",
+      "source_snapshot": "references/nitta.html",
+      "source_sha256": "c34f13677ca270ca9592bab867e9fc741390f31efcd474b3d6fcb358c7c49f50",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "仁田四郎",
+      "reading": "にたんのしろう",
+      "source_id": 6712,
+      "canvas": 298,
+      "source": "https://kotobank.jp/word/%E4%BB%81%E7%94%B0%E5%BF%A0%E5%B8%B8",
+      "reading_basis": "辞典の通称「仁田四郎」と同日比較訓の通称。本文の新田の訓は底本に従う。",
+      "source_snapshot": "references/nitta.html",
+      "source_sha256": "c34f13677ca270ca9592bab867e9fc741390f31efcd474b3d6fcb358c7c49f50",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]"
+    },
+    {
+      "term": "死門",
+      "reading": "しもん",
+      "source_id": 6713,
+      "canvas": 298,
+      "source": "https://kotobank.jp/word/%E6%AD%BB%E9%96%80",
+      "reading_basis": "当日比較訓しもん。辞典が挙げる「死門に及ぶ」の語義。",
+      "source_snapshot": "references/shimon.html",
+      "source_sha256": "890cb029cea31eb10f27d00034598c871f9f72bc0c2f68de49703a46287f22e5",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 6713,
+      "canvas": 298,
+      "source": "https://kotobank.jp/word/%E4%BA%8C%E5%93%81",
+      "reading_basis": "同日比較訓にほん、辞典の位階義。",
+      "source_snapshot": "references/nihon.html",
+      "source_sha256": "3d1b1c2e534056d0f2ca1b9f2f8687f944e10bb0290621c98f9c31f7e560c615",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 6713,
+      "canvas": 298,
+      "source": "https://kotobank.jp/word/%E6%BA%90%E9%A0%BC%E6%9C%9D",
+      "reading_basis": "同日比較訳で二品を頼朝とし、人名辞典の見出しを採用。",
+      "source_snapshot": "references/yoritomo.html",
+      "source_sha256": "c7295873f76d910e6b7ee48109c24c52225b17eab0b4f1084bd0a4d2b032f3b5",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[2]、p-02、title"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      298
+    ],
+    "scan_sha256": {
+      "298": "53a1e51a747f428dc1e53c8396043579e18d23aa6ca85a04db8dde950121ef1f"
+    },
+    "evidence_file": "687-facsimile-review.md",
+    "evidence_sha256": "f36be8ac82f074aeb5e91e504d152cbe8e2cd5f018648410b54b729359eb096f",
+    "findings": "298コマ右2頁1〜2列の2列43字を照合。前の297左1頁末と十九日条の頭、文治三年正月十八日庚申、已欲及死門と仍以下、云云を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b69a1f2b1767fc49ffa666fea257c362e97aa755e46e60d757efc77372675c40",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "comparison_kato_sha256": "ef4b6b66d86e2d9730d2694cc529099b4cc1dd6ad1ef816125584d7e5ed340ec",
+    "comparison_biglobe_sha256": "cf82647dc1ce7107cfe7ff0ba84fe47dd8394fa682ac06102a58b4ceacff1669"
+  },
+  "final_manuscript_sha256": "943a25512c2544f3173b3049336ccd16e0e27fc52868dfc12cb675a03a31d621",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,262 @@
+{
+  "number": 823,
+  "title": "六条殿の火事を案じて",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）四月二十一日",
+  "summary": "文治四年四月二十一日。六条殿の火事を受け、鎌田新藤次が使いとして京へ向かった。右武衛にも書状が送られた。",
+  "period": "巻8・文治四年四月二十一日",
+  "translated": "2026-12-09",
+  "source_start": 8006,
+  "source_end": 8008,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "六条殿の火事は前の二十日条に出てきます。右武衛は一条能保です。底本の傍訓は「ユウブエイ」。本文の読みは既刊第703話に合わせています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352\">底本110頁1〜4列</a>"
+  ],
+  "image": {
+    "file": "823-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "京へ向かう使い（想像図）",
+    "alt": "木々の間を通る土の道を、笠をかぶった人が一人、背を向けて歩いている。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "四月二十一日",
+      "heading": "四月二十一日",
+      "weather": "丁亥",
+      "source_start": 8006,
+      "source_end": 8008,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鎌田<rt>かまだ</rt></ruby><ruby>新藤次<rt>しんとうじ</rt></ruby>が使者として京へ向かった。六条殿の火事をことのほか案じて、使いを出されたのである。",
+          "source_ids": [
+            8006,
+            8007
+          ],
+          "source_spans": [
+            {
+              "source_id": 8006,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 8007,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "書状を差し上げるうえで、趣旨をくみ、しかるべきよう朝廷に申し上げてほしい。その旨を書いた文が<ruby>右武衛<rt>うぶえい</rt></ruby>に送られたという。",
+          "source_ids": [
+            8007,
+            8008
+          ],
+          "source_spans": [
+            {
+              "source_id": 8007,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "source_id": 8008,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "六条殿の火事を案じて",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）四月二十一日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "1e7bf02fc6f37fbfc5ee1572276e737d2365631d676b1bdd49bb679cf7c03d8b",
+      "result_sha256": "c0b2c2b3ecf3e26acb4f7a3d268630802e36de6f079c13515d47bfbefa8f0c65",
+      "target_snapshot": "versions/823-01-before.json",
+      "result_snapshot": "versions/823-01-after.json",
+      "findings": "352コマ左110頁2〜4列61字を実見。使いの出発と右武衛への文を二段落へ割り付け。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "c0b2c2b3ecf3e26acb4f7a3d268630802e36de6f079c13515d47bfbefa8f0c65",
+      "result_sha256": "08d304c7002dc2d2c1ebfaf62b62ad6f9832cbe83d4d7656e6c3c8cf22d3b9ae",
+      "target_snapshot": "versions/823-02-before.json",
+      "result_snapshot": "versions/823-02-after.json",
+      "findings": "上洛を「京へ向かった」とし、使いが出た事情を次の文に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "08d304c7002dc2d2c1ebfaf62b62ad6f9832cbe83d4d7656e6c3c8cf22d3b9ae",
+      "result_sha256": "caa50f182f3957cc43b34103728509b199d6890f2b9e250b6d81970cd3d8cc9a",
+      "target_snapshot": "versions/823-03-before.json",
+      "result_snapshot": "versions/823-03-after.json",
+      "findings": "前の二十日条本文と本話二十一日丁亥、次二十二日戊子の境を確認。右武衛の読みと人物を既刊で照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "caa50f182f3957cc43b34103728509b199d6890f2b9e250b6d81970cd3d8cc9a",
+      "result_sha256": "3b81f0ef6da77d82b4d9e023a15bfe3adc2607abf5e0a01faade313cc800b455",
+      "target_snapshot": "versions/823-04-before.json",
+      "result_snapshot": "versions/823-04-after.json",
+      "findings": "進上の書と右武衛に送った文を区別し、伺奏は意図をくんで朝廷に申し上げるよう頼む文意とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3b81f0ef6da77d82b4d9e023a15bfe3adc2607abf5e0a01faade313cc800b455",
+      "result_sha256": "3b81f0ef6da77d82b4d9e023a15bfe3adc2607abf5e0a01faade313cc800b455",
+      "target_snapshot": "versions/823-05-before.json",
+      "result_snapshot": "versions/823-05-after.json",
+      "findings": "「被進御書上」の上は前後の文をつなぐ。二つの文がどちらも朝廷に届いたという記述にはしていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "3b81f0ef6da77d82b4d9e023a15bfe3adc2607abf5e0a01faade313cc800b455",
+      "result_sha256": "161c4c9e70cfa71e57ca8ee08151913cc4162f5a3464ca3a81c798ac43cd3122",
+      "target_snapshot": "versions/823-06-before.json",
+      "result_snapshot": "versions/823-06-after.json",
+      "findings": "旅立ったのが鎌田新藤次で、驚きが使いを出す理由であることを言葉の順で明確にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "161c4c9e70cfa71e57ca8ee08151913cc4162f5a3464ca3a81c798ac43cd3122",
+      "result_sha256": "161c4c9e70cfa71e57ca8ee08151913cc4162f5a3464ca3a81c798ac43cd3122",
+      "target_snapshot": "versions/823-07-before.json",
+      "result_snapshot": "versions/823-07-after.json",
+      "findings": "六条殿を訪ねた／焼けた場所を確認したとは書かれていない。火事の日付は当話の日付と混ぜず、注から前話を示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "161c4c9e70cfa71e57ca8ee08151913cc4162f5a3464ca3a81c798ac43cd3122",
+      "result_sha256": "f82cad4ef1218e1c9ab90a54597459305e49f1e1ffee422a48b73437f7ac48ca",
+      "target_snapshot": "versions/823-08-before.json",
+      "result_snapshot": "versions/823-08-after.json",
+      "findings": "火事への気遣いが使いと手紙を結び付けるため、その内容を題にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f82cad4ef1218e1c9ab90a54597459305e49f1e1ffee422a48b73437f7ac48ca",
+      "result_sha256": "a01b7ab4c08862b02fd3bef7056b64add2a48e0ba19af5c7d4c9707a44fcb9a9",
+      "target_snapshot": "versions/823-09-before.json",
+      "result_snapshot": "versions/823-09-after.json",
+      "findings": "底本傍訓から人名、既刊から官称と元号の読みを付け、底本傍訓と異なる扱いは注に残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a01b7ab4c08862b02fd3bef7056b64add2a48e0ba19af5c7d4c9707a44fcb9a9",
+      "result_sha256": "a01b7ab4c08862b02fd3bef7056b64add2a48e0ba19af5c7d4c9707a44fcb9a9",
+      "target_snapshot": "versions/823-10-before.json",
+      "result_snapshot": "versions/823-10-after.json",
+      "findings": "三列61字、二十一日丁亥、鎌田新藤次、六条殿の火事、御書、伺奏、右武衛と云云、ルビ四組を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8006,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。底本の暦日を照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "鎌田",
+      "reading": "かまだ",
+      "source_id": 8006,
+      "canvas": 352,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/352",
+      "reading_basis": "底本110頁2列のカマダ。",
+      "source_snapshot": "references/canvas-352.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    {
+      "term": "新藤次",
+      "reading": "しんとうじ",
+      "source_id": 8006,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/463.html",
+      "reading_basis": "既刊第463話の同じ通称と底本110頁2列のシントウジ。",
+      "source_snapshot": "references/published-463.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "09037f11eb294936742bd54eef49d69662e23c324256bdf58e935790b7936319"
+    },
+    {
+      "term": "右武衛",
+      "reading": "うぶえい",
+      "source_id": 8008,
+      "canvas": 352,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/703.html",
+      "reading_basis": "同じ官称と人物が明記される既刊第703話の読み。底本傍訓ユウブエイも注に記録。",
+      "source_snapshot": "references/published-703.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "b6885708e6aff14eebc73b740596be5c4066508788657a5cdfd932836016a0fa"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      352
+    ],
+    "scan_sha256": {
+      "352": "4a33dcd71e8c207fad16bd87c8ddb2f84b2b3769b0653a2d5699ea9bfa72d009"
+    },
+    "evidence_file": "823-facsimile-review.md",
+    "evidence_sha256": "cb8b7f1438c1ce86809090f778906da43992cb19facce395905631c4515f9d6e",
+    "findings": "352コマ左110頁2〜4列実見。二十一日丁亥・鎌田新藤次使者上洛・六条殿火事・御書・伺奏・右武衛の順。前は二十日の火事記事末、後は二十二日。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2c9e0b392bf8bea67010a7fceaedf57c605d001a042f05035fa01ef6fee7e205",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "738b5bcfda5c6231ecc72ef088f595ea9e4d01f8001a37a677dd07e976ef987a"
+  },
+  "final_manuscript_sha256": "a01b7ab4c08862b02fd3bef7056b64add2a48e0ba19af5c7d4c9707a44fcb9a9",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

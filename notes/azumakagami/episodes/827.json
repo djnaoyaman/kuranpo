@@ -1,0 +1,236 @@
+{
+  "number": 827,
+  "title": "北西から聞こえた響き",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）五月一日",
+  "summary": "文治四年五月一日。夕刻、北西の方から、ふだん聞きなれない音がした。記録は「魂打」だろうかと記している。",
+  "period": "巻8・文治四年五月一日",
+  "translated": "2026-12-09",
+  "source_start": 8018,
+  "source_end": 8020,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "「五月小」は旧暦の五月が二十九日までの小の月であることを表します。酉の刻は日暮れごろ、乾は北西です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353\">底本111頁2〜3列</a>",
+    "「魂打」には「タマウチ」と傍訓があります。記録は「だろうか」という形でこの語を挙げています。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353\">底本111頁3〜4列</a>"
+  ],
+  "image": {
+    "file": "827-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "響きがした夕空（想像図）",
+    "alt": "暗くなった屋根と木の向こうに、淡い赤みを帯びた夕空が広がる。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "五月一日",
+      "heading": "五月一日",
+      "weather": "丙申",
+      "source_start": 8018,
+      "source_end": 8020,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五月は小の月である。<ruby>酉<rt>とり</rt></ruby>の刻、北西の方から響きがした。これは<ruby>魂打<rt>たまうち</rt></ruby>だろうか。雷の音とは異なり、ふだん耳にしない響きだったという。",
+          "source_ids": [
+            8018,
+            8019,
+            8020
+          ],
+          "source_spans": [
+            {
+              "source_id": 8018,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 8019,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8020,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "北西から聞こえた響き",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）五月一日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "072866a92ef12e57dab696882e302aeeb60e4538f786cff6b0e657ade17db423",
+      "result_sha256": "7486fc3f26ce884aee26e9d361ac93fede25dad3b55ccf4217530bb28041837d",
+      "target_snapshot": "versions/827-01-before.json",
+      "result_snapshot": "versions/827-01-after.json",
+      "findings": "353コマ右111頁2〜4列33字を実見。五月小の月見出しを同日の冒頭に保持し、次の四日条を除外した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "7486fc3f26ce884aee26e9d361ac93fede25dad3b55ccf4217530bb28041837d",
+      "result_sha256": "37aafd50d1060620f2785d679869f3ce707cb2f9ea6d699e3591745b5391d460",
+      "target_snapshot": "versions/827-02-before.json",
+      "result_snapshot": "versions/827-02-after.json",
+      "findings": "五月小が月の日数を示すこと、音の時刻と方角を冒頭で分かるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "37aafd50d1060620f2785d679869f3ce707cb2f9ea6d699e3591745b5391d460",
+      "result_sha256": "ca4aa7279d52b2100c1b93acab7219d7f7d0790500b9df113389773566aa3b29",
+      "target_snapshot": "versions/827-03-before.json",
+      "result_snapshot": "versions/827-03-after.json",
+      "findings": "月見出し「五月小」、丙申、酉剋・乾を確認し、月と日、「乾」の方角に区別を付けて注を作った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ca4aa7279d52b2100c1b93acab7219d7f7d0790500b9df113389773566aa3b29",
+      "result_sha256": "661f2fd0463a81e88a00576a4cde01a7afc165ac213d90a9fddd4026e4a72232",
+      "target_snapshot": "versions/827-04-before.json",
+      "result_snapshot": "versions/827-04-after.json",
+      "findings": "時刻を見出しと本文で重複させず、音が北西から来たことを示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "661f2fd0463a81e88a00576a4cde01a7afc165ac213d90a9fddd4026e4a72232",
+      "result_sha256": "82cf11d796787809d19378dfd8cde550c7b6f8b2a347e900436a35e0f61bdf7e",
+      "target_snapshot": "versions/827-05-before.json",
+      "result_snapshot": "versions/827-05-after.json",
+      "findings": "底本に「魂打」「歟」が続くことと傍訓を実見。出来事の原因は確定しないまま、読者が記録上の推測と分かる注を添えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "82cf11d796787809d19378dfd8cde550c7b6f8b2a347e900436a35e0f61bdf7e",
+      "result_sha256": "a4930ce27cb4d7db14436b4fc91b4b9fe95bad904f67386d54699dd3bcd49d74",
+      "target_snapshot": "versions/827-06-before.json",
+      "result_snapshot": "versions/827-06-after.json",
+      "findings": "雷の声ではないという原文を別の文にして、名付けの問いを短く残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a4930ce27cb4d7db14436b4fc91b4b9fe95bad904f67386d54699dd3bcd49d74",
+      "result_sha256": "a4930ce27cb4d7db14436b4fc91b4b9fe95bad904f67386d54699dd3bcd49d74",
+      "target_snapshot": "versions/827-07-before.json",
+      "result_snapshot": "versions/827-07-after.json",
+      "findings": "月の冒頭を示す別列、朔の日付、響きの文、恒聞不及の伝聞句がそろうことを確認。響きの具体的な発生源は補っていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "a4930ce27cb4d7db14436b4fc91b4b9fe95bad904f67386d54699dd3bcd49d74",
+      "result_sha256": "2a7b03381ae0b3d6bb55033d6ab8db32495f657d2eaf33e49bf0ae6dae8dfd45",
+      "target_snapshot": "versions/827-08-before.json",
+      "result_snapshot": "versions/827-08-after.json",
+      "findings": "題を、底本が示す方角と耳にした出来事に絞った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "2a7b03381ae0b3d6bb55033d6ab8db32495f657d2eaf33e49bf0ae6dae8dfd45",
+      "result_sha256": "75c6b159c05655049932693c611d0c0bb63b47a20c836f59cd6e6611250def6a",
+      "target_snapshot": "versions/827-09-before.json",
+      "result_snapshot": "versions/827-09-after.json",
+      "findings": "酉、魂打、元号の確定した読みを付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "75c6b159c05655049932693c611d0c0bb63b47a20c836f59cd6e6611250def6a",
+      "result_sha256": "75c6b159c05655049932693c611d0c0bb63b47a20c836f59cd6e6611250def6a",
+      "target_snapshot": "versions/827-10-before.json",
+      "result_snapshot": "versions/827-10-after.json",
+      "findings": "右111頁2〜4列33字、五月小・丙申・酉・乾・魂打・雷声・恒聞不及・云云およびルビ三組を再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8019,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。底本の暦日を照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "酉",
+      "reading": "とり",
+      "source_id": 8019,
+      "canvas": 353,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353",
+      "reading_basis": "底本111頁3列のトリ。",
+      "source_snapshot": "references/canvas-353.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92"
+    },
+    {
+      "term": "魂打",
+      "reading": "たまうち",
+      "source_id": 8019,
+      "canvas": 353,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353",
+      "reading_basis": "底本111頁3列のタマウチ。",
+      "source_snapshot": "references/canvas-353.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      353
+    ],
+    "scan_sha256": {
+      "353": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92"
+    },
+    "evidence_file": "827-facsimile-review.md",
+    "evidence_sha256": "7cdc7b9f91d53b8f53889c336a8481e085772843ab87215443b6222ee5345b54",
+    "findings": "353コマ右111頁2〜4列実見。前は四月二十五日条末、五月小の見出しから五月一日丙申・魂打・云云まで、次は四日己亥。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7b5283c302f9ee48a427180fa1bc409b4ed82ea7543e33fcc97424effc954042",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "65e82b97c25c7eb1dde39dde36551946e161e2b79444230b1cb9448bab7a7540"
+  },
+  "final_manuscript_sha256": "75c6b159c05655049932693c611d0c0bb63b47a20c836f59cd6e6611250def6a",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

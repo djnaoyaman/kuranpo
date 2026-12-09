@@ -1,0 +1,275 @@
+{
+  "number": 828,
+  "title": "奥州へ向かう使いの手配",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）五月四日",
+  "summary": "文治四年五月四日。武蔵と下野の御家人らが、奥州へ向かう官使の手配を書状で報告した。",
+  "period": "巻8・文治四年五月四日",
+  "translated": "2026-12-09",
+  "source_start": 8021,
+  "source_end": 8023,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "官使は朝廷の公の使いです。武蔵と下野の御家人が届けたのは取り扱いの報告で、どのような支度をしたかは詳しく記されていません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353\">底本111頁5〜7列</a>",
+    "底本の字を標準の翻刻は「捧」と読み、「状を捧げ」としています。原文欄の「■」は公式翻刻が「敬」の下に「手」を置く形を示したものです。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/353\">底本111頁6列</a>"
+  ],
+  "image": {
+    "file": "828-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "奥州へ向かう使いの支度（想像図）",
+    "alt": "木の軒下で、袖の見える人が布包みに細い縄を結んでいる。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "五月四日",
+      "heading": "五月四日",
+      "weather": "己亥",
+      "source_start": 8021,
+      "source_end": 8023,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>武蔵<rt>むさし</rt></ruby>と<ruby>下野<rt>しもつけ</rt></ruby>の<ruby>御家人<rt>ごけにん</rt></ruby>たちが、<ruby>奥州<rt>おうしゅう</rt></ruby>へ向かう朝廷の使いに関するさまざまな手配を入念に行った、と書状で報告した。その書状はこの日、<ruby>俊兼<rt>としかね</rt></ruby>に託してお目にかけられたという。",
+          "source_ids": [
+            8021,
+            8022,
+            8023
+          ],
+          "source_spans": [
+            {
+              "source_id": 8021,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8022,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 8023,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>奥州<rt>おうしゅう</rt></ruby>へ向かう使いの手配",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）五月四日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b76af184e4bbf326e7fa0118c2700fb2c3a76d903965fabbcb2add131603adf2",
+      "result_sha256": "e5871c6368c934fd5cbbf5174cc1428b14d4df7463293a9ab4c8137858013c21",
+      "target_snapshot": "versions/828-01-before.json",
+      "result_snapshot": "versions/828-01-after.json",
+      "findings": "353コマ右111頁5〜7列48字を実見。四日己亥から二国の報告と献覧、単列の云云までを一段落に対応づけた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e5871c6368c934fd5cbbf5174cc1428b14d4df7463293a9ab4c8137858013c21",
+      "result_sha256": "585f84041c0b47fce781125cc77ebf59ffa793b4792aada340c23b2d9c7f754f",
+      "target_snapshot": "versions/828-02-before.json",
+      "result_snapshot": "versions/828-02-after.json",
+      "findings": "官使が奥州へ向かうことと、手配を担当した御家人を分け、報告の趣旨を先に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "585f84041c0b47fce781125cc77ebf59ffa793b4792aada340c23b2d9c7f754f",
+      "result_sha256": "705cf99c15b1f397d5678de69541c915827b22dbb5b4594dade6b41c2f668db8",
+      "target_snapshot": "versions/828-03-before.json",
+      "result_snapshot": "versions/828-03-after.json",
+      "findings": "直前五月一日条末、五月四日、次十七日を分離。官使、雑事、丁寧の順を確認し、手配の明細を付け加えなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "705cf99c15b1f397d5678de69541c915827b22dbb5b4594dade6b41c2f668db8",
+      "result_sha256": "e35c26c863de5d25c62f254c39906302ed13589e4ebe521ea145098cfc97355e",
+      "target_snapshot": "versions/828-04-before.json",
+      "result_snapshot": "versions/828-04-after.json",
+      "findings": "報告を出した二国の御家人と、その書状を託された俊兼の関係を読みやすい文順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "e35c26c863de5d25c62f254c39906302ed13589e4ebe521ea145098cfc97355e",
+      "result_sha256": "0eb5711d1df52052f065cfbcdbabb332173b96cfc34c349d2f21d8f4a206666f",
+      "target_snapshot": "versions/828-05-before.json",
+      "result_snapshot": "versions/828-05-after.json",
+      "findings": "難字に付くササ・状と標準翻刻の捧げを照合。底本字形の扱いは原文と注で伝え、推測の読みを振らなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "0eb5711d1df52052f065cfbcdbabb332173b96cfc34c349d2f21d8f4a206666f",
+      "result_sha256": "d852d5840d65bb68e98a912c78490999de048a16c6a7592ba882414a07cd8dcb",
+      "target_snapshot": "versions/828-06-before.json",
+      "result_snapshot": "versions/828-06-after.json",
+      "findings": "「献覧」の動きを、上の立場へ書状を届けて見てもらう現代語にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d852d5840d65bb68e98a912c78490999de048a16c6a7592ba882414a07cd8dcb",
+      "result_sha256": "d852d5840d65bb68e98a912c78490999de048a16c6a7592ba882414a07cd8dcb",
+      "target_snapshot": "versions/828-07-before.json",
+      "result_snapshot": "versions/828-07-after.json",
+      "findings": "「今日」は書状を献覧したことに関わり、すべての手配を同日にしたと取らない。御家人、俊兼、官使を別の役として照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "d852d5840d65bb68e98a912c78490999de048a16c6a7592ba882414a07cd8dcb",
+      "result_sha256": "ca6e0ea9f10dd49b9ba46b8af5cf2d50d0d302ef9d1afb8951bf6fc339cd6509",
+      "target_snapshot": "versions/828-08-before.json",
+      "result_snapshot": "versions/828-08-after.json",
+      "findings": "題で使いの行き先と手配の話題が一目で分かるようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "ca6e0ea9f10dd49b9ba46b8af5cf2d50d0d302ef9d1afb8951bf6fc339cd6509",
+      "result_sha256": "67335bfc2c95ceb8540d5942827d99210cc45851699ec27f3d1aa8ef2b95eb93",
+      "target_snapshot": "versions/828-09-before.json",
+      "result_snapshot": "versions/828-09-after.json",
+      "findings": "元号・三地名・御家人・俊兼に既刊と同じ読みを添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "67335bfc2c95ceb8540d5942827d99210cc45851699ec27f3d1aa8ef2b95eb93",
+      "result_sha256": "67335bfc2c95ceb8540d5942827d99210cc45851699ec27f3d1aa8ef2b95eb93",
+      "target_snapshot": "versions/828-10-before.json",
+      "result_snapshot": "versions/828-10-after.json",
+      "findings": "三列48字、奥州下向、丁寧、二国・御家人、書状、俊兼、献覧、云云の全字とルビ六組を再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8021,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。底本の暦日を照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 8021,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/694.html",
+      "reading_basis": "既刊第694話の同じ地名の読み。",
+      "source_snapshot": "references/published-694.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "12511b418a119613e1cf920d221374b228aedfe74310a2aa9177b0eaf0ed009e"
+    },
+    {
+      "term": "武蔵",
+      "reading": "むさし",
+      "source_id": 8022,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/644.html",
+      "reading_basis": "既刊第644話の国名。",
+      "source_snapshot": "references/published-644.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "a9f2aa507f9252a98047d9fbdeb07f525892e6754f54ebaacda9238192f13815"
+    },
+    {
+      "term": "下野",
+      "reading": "しもつけ",
+      "source_id": 8022,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/664.html",
+      "reading_basis": "既刊第664話の国名。",
+      "source_snapshot": "references/published-664.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "962b8a88d8cb04636f8aef65ba03321d1d1fbcdae3de4c410e86d319cf1df289"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 8022,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/719.html",
+      "reading_basis": "既刊第719話の同じ呼称。",
+      "source_snapshot": "references/published-719.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "65419690db3c78c489a96654ff6a9dae61db89e6d8b7e9ace45db8c6f2f7de98"
+    },
+    {
+      "term": "俊兼",
+      "reading": "としかね",
+      "source_id": 8022,
+      "canvas": 353,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/705.html",
+      "reading_basis": "既刊第705話の役目を担う俊兼。底本111頁6列のトシカヌ。",
+      "source_snapshot": "references/published-705.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "5527cf1ccf412deea86d135baf263577c25682374c7759bf594c263325d841ca"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      353
+    ],
+    "scan_sha256": {
+      "353": "b3ada412f64f74cbd71587d451bcc3d56a1fe433ddd16b915e5aa21294a23e92"
+    },
+    "evidence_file": "828-facsimile-review.md",
+    "evidence_sha256": "7c4cef6b8b57da20fdfc3e809f300f0647d11d1f3b98daa1ee79b086c937de22",
+    "findings": "353コマ右111頁5〜7列実見。五月四日己亥、奥州下向、雑事と丁寧、武蔵・下野の両国の御家人、書状と俊兼、献覧、云云まで。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7b5283c302f9ee48a427180fa1bc409b4ed82ea7543e33fcc97424effc954042",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "efd87bd3c541b1977bff675e15c2a900a02d138cd5cf720827910cd4fed9d5b4"
+  },
+  "final_manuscript_sha256": "67335bfc2c95ceb8540d5942827d99210cc45851699ec27f3d1aa8ef2b95eb93",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

@@ -1,0 +1,264 @@
+{
+  "number": 862,
+  "title": "六条殿の棟上げ",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）十月二十六日",
+  "summary": "文治四年十月二十六日。去る十八日に六条殿の棟が上がったという。東国側から勤めを割り当てられた人々は、務めが終わり次第帰る。その旨を担当の職事に伝えるよう、親能へ仰せがあった。",
+  "period": "巻8・文治四年十月二十六日",
+  "translated": "2026-12-10",
+  "source_start": 8375,
+  "source_end": 8377,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "記事は十月二十六日付で、棟上げは去る十八日のことです。棟上げは屋根の一番上に棟木を渡すこと。「奉行職事」はこの用件を担当する朝廷の職事を指します。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/367\">底本140頁11〜12列</a> <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368\">底本141頁1列</a>"
+  ],
+  "image": {
+    "file": "862-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "六条殿の棟上げ（想像図）",
+    "alt": "組み上がった木の骨組みの上に棟木が渡されている。",
+    "focus_y": 0.53
+  },
+  "sections": [
+    {
+      "date": "十月二十六日",
+      "heading": "十月二十六日",
+      "weather": "戊子",
+      "source_start": 8375,
+      "source_end": 8377,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "去る十八日、六条殿の<ruby>棟上げ<rt>むねあげ</rt></ruby>が行われたという。",
+          "source_ids": [
+            8375
+          ],
+          "source_spans": [
+            {
+              "source_id": 8375,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "関東の分の<ruby>勤仕<rt>きんじ</rt></ruby>を割り当てられた人々は、務めが終わり次第、すぐに東国へ帰ることになっている。その旨を担当の職事へ前もって伝えておくよう、今日、<ruby>親能<rt>ちかよし</rt></ruby>のもとへ仰せが遣わされたという。",
+          "source_ids": [
+            8375,
+            8376,
+            8377
+          ],
+          "source_spans": [
+            {
+              "source_id": 8375,
+              "start": 20,
+              "end": 23
+            },
+            {
+              "source_id": 8376,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 8377,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "六条殿の<ruby>棟上げ<rt>むねあげ</rt></ruby>",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）十月二十六日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f1029f84afe5b96c09b2bc03d25353a65c47d553976f7593d44c7ef8f6973a56",
+      "result_sha256": "1b121e1d1550d06d2744155a6aab932229c033ccc14641f978a11e3b8c999ef6",
+      "target_snapshot": "versions/862-01-before.json",
+      "result_snapshot": "versions/862-01-after.json",
+      "findings": "367コマ左140頁11〜12列と368コマ右141頁1列を照合。8375の「關東分」から帰着を伝える第二段落とした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1b121e1d1550d06d2744155a6aab932229c033ccc14641f978a11e3b8c999ef6",
+      "result_sha256": "284a12d79bdc2b0252a5bf10ba208f9653e337b5250edf85884f54162ade4498",
+      "target_snapshot": "versions/862-02-before.json",
+      "result_snapshot": "versions/862-02-after.json",
+      "findings": "記録日と棟上げの日付の距離を保ち、「という」と伝聞の形に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "284a12d79bdc2b0252a5bf10ba208f9653e337b5250edf85884f54162ade4498",
+      "result_sha256": "a16ec66f1d4947882a00b0e1cc7341b6a31282eb0d71bf2e553758ae7a292c09",
+      "target_snapshot": "versions/862-03-before.json",
+      "result_snapshot": "versions/862-03-after.json",
+      "findings": "去十八日と今日を分け、奉行職事の意味、棟木を渡す行程を訳注へ置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a16ec66f1d4947882a00b0e1cc7341b6a31282eb0d71bf2e553758ae7a292c09",
+      "result_sha256": "fee992f320873ddd5539d8cc933ae14f130e311d084cf925b49a1c4380da7366",
+      "target_snapshot": "versions/862-04-before.json",
+      "result_snapshot": "versions/862-04-after.json",
+      "findings": "関東分の勤仕を割り振られたことと、務めの終わりを条件にした帰還とを分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fee992f320873ddd5539d8cc933ae14f130e311d084cf925b49a1c4380da7366",
+      "result_sha256": "fee992f320873ddd5539d8cc933ae14f130e311d084cf925b49a1c4380da7366",
+      "target_snapshot": "versions/862-05-before.json",
+      "result_snapshot": "versions/862-05-after.json",
+      "findings": "所課・事終者・則可下向・兼日・親能許を原順に確認。親能が職事本人にあたるという意味を加えていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fee992f320873ddd5539d8cc933ae14f130e311d084cf925b49a1c4380da7366",
+      "result_sha256": "6db61190b4e029e92590cd8e53051e58fd103dbda6df17573c64dc0832e630b6",
+      "target_snapshot": "versions/862-06-before.json",
+      "result_snapshot": "versions/862-06-after.json",
+      "findings": "命を受ける親能と、親能から申し置く相手とを一文で取り違えないようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6db61190b4e029e92590cd8e53051e58fd103dbda6df17573c64dc0832e630b6",
+      "result_sha256": "6db61190b4e029e92590cd8e53051e58fd103dbda6df17573c64dc0832e630b6",
+      "target_snapshot": "versions/862-07-before.json",
+      "result_snapshot": "versions/862-07-after.json",
+      "findings": "行うことになっている勤めと、すでに終わった棟上げを確認し、帰還したという完了表現を除いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6db61190b4e029e92590cd8e53051e58fd103dbda6df17573c64dc0832e630b6",
+      "result_sha256": "c49f687b910165fc1e5401ec64b26a051c68ae6234641b710ada6567aae5011d",
+      "target_snapshot": "versions/862-08-before.json",
+      "result_snapshot": "versions/862-08-after.json",
+      "findings": "題を具体的にし、六条殿と棟上げを示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c49f687b910165fc1e5401ec64b26a051c68ae6234641b710ada6567aae5011d",
+      "result_sha256": "e43bb9426f9c1a894d8e95154ef1a7126d2b82b62fa73ced51681e7cc16ac625",
+      "target_snapshot": "versions/862-09-before.json",
+      "result_snapshot": "versions/862-09-after.json",
+      "findings": "元号、棟上げ、勤仕、親能に典拠付きのルビを置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e43bb9426f9c1a894d8e95154ef1a7126d2b82b62fa73ced51681e7cc16ac625",
+      "result_sha256": "e43bb9426f9c1a894d8e95154ef1a7126d2b82b62fa73ced51681e7cc16ac625",
+      "target_snapshot": "versions/862-10-before.json",
+      "result_snapshot": "versions/862-10-after.json",
+      "findings": "全3列、26日戊子、18日棟上げ、関東分、終了条件、親能、奉行職事、伝聞表現を通読照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8375,
+      "canvas": 367,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話と同じ元号。刊本に続く暦日欄。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "棟上げ",
+      "reading": "むねあげ",
+      "source_id": 8375,
+      "canvas": 367,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/367",
+      "reading_basis": "底本140頁11列、上棟の傍訓ムネアゲ。",
+      "source_snapshot": "references/canvas-367.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "c0c1337192ec35bf9d5c4aad664db1ecb0fc1d3800731c5f8431ba333cb34588"
+    },
+    {
+      "term": "勤仕",
+      "reading": "きんじ",
+      "source_id": 8376,
+      "canvas": 367,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/367",
+      "reading_basis": "底本140頁12列のキンジ。",
+      "source_snapshot": "references/canvas-367.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "c0c1337192ec35bf9d5c4aad664db1ecb0fc1d3800731c5f8431ba333cb34588"
+    },
+    {
+      "term": "親能",
+      "reading": "ちかよし",
+      "source_id": 8377,
+      "canvas": 368,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/368",
+      "reading_basis": "底本141頁1列のチカヨシ。",
+      "source_snapshot": "references/canvas-368.jpg",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02",
+      "source_sha256": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      367,
+      368
+    ],
+    "scan_sha256": {
+      "367": "c0c1337192ec35bf9d5c4aad664db1ecb0fc1d3800731c5f8431ba333cb34588",
+      "368": "3d5e66f56650393c2535b57de10774c965412980f427d8802cd4b97700dcf595"
+    },
+    "evidence_file": "862-facsimile-review.md",
+    "evidence_sha256": "7394d879ae08cbe5e598faa37b323ea3981269229ff332924b5c6a25c5a8806b",
+    "findings": "367コマ左140頁11〜12列と368コマ右141頁1列。去る十八日の上棟と今日の親能宛ての仰せを、關東分を境として区別。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1572551f63f10ae427d91da074d8a0476def740e68c5ed72dc8e678eebaae0eb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "e69b560ed4905a00b9cac47a168626bccf0e2be0d19a5e96f5890ffa2b28943b"
+  },
+  "final_manuscript_sha256": "e43bb9426f9c1a894d8e95154ef1a7126d2b82b62fa73ced51681e7cc16ac625",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

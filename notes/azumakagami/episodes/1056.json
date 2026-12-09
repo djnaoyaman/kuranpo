@@ -1,0 +1,267 @@
+{
+  "number": 1056,
+  "chapter": 3,
+  "title": "三島の社の祭り",
+  "period": "巻10・文治六年四月二日",
+  "date_label": "文治六年（一一九〇）四月二日",
+  "summary": "鶴岡八幡宮の末社、三島の社で例年どおりに祭りが営まれた。広元が幣を奉る使いを務めた。",
+  "translated": "2026-12-10",
+  "source_start": 10294,
+  "source_end": 10296,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "四月二日",
+      "heading": "三島の社の祭り",
+      "weather": "乙酉",
+      "source_start": 10294,
+      "source_end": 10296,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "四月は大の月。<ruby>鶴岡<rt>つるがおか</rt></ruby>八幡宮の末社、<ruby>三島<rt>みしま</rt></ruby>の社では、例年どおり祭りが営まれた。<ruby>広元<rt>ひろもと</rt></ruby>が、幣を奉る使いを務めた。",
+          "source_ids": [
+            10294,
+            10295,
+            10296
+          ],
+          "source_spans": [
+            {
+              "source_id": 10294,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 10295,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 10296,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "四月二日の干支は<ruby>乙酉<rt>きのととり</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「四月大」は大の月、つまり三十日まである月を示す月見出しで、二日条の前に刻まれる。幣は神前に奉るもの。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/455\">底本影印</a>"
+  ],
+  "image": {
+    "file": "1056-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "三島の社で広元が奉幣の使いを務めた記事に寄せて（想像図）",
+    "alt": "小さな木造の社の前で、長い衣の人が白い布を載せた台をささげている。",
+    "focus_y": 0.5
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）四月二日",
+  "title_html": "三島の社の祭り",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "02cbb99a058f50394b93070aa52137b701857ccb0a2fa9dbd24cfaed44a621f5",
+      "result_sha256": "810deda137511fb0b3262d7245b632340a419b6c54342a76e988f3c54723c8f7",
+      "target_snapshot": "versions/1056-01-before.json",
+      "result_snapshot": "versions/1056-01-after.json",
+      "findings": "「四月大」と二日の二列を確認。列をまたぐ「奉幣御使」を一続きに対応づけた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "810deda137511fb0b3262d7245b632340a419b6c54342a76e988f3c54723c8f7",
+      "result_sha256": "9228182618fe8f1602edf6059ba4171990d6485355d9f23114a2aace53e4327f",
+      "target_snapshot": "versions/1056-02-before.json",
+      "result_snapshot": "versions/1056-02-after.json",
+      "findings": "四月の月見出しの後に、三島の社での例年の祭りを置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9228182618fe8f1602edf6059ba4171990d6485355d9f23114a2aace53e4327f",
+      "result_sha256": "62aa42654925c778610ada3fc0006b711efd9e1234812d27aefeaac0aa611f1a",
+      "target_snapshot": "versions/1056-03-before.json",
+      "result_snapshot": "versions/1056-03-after.json",
+      "findings": "独立列「四月大」は日条ではなく月見出し。乙酉は翻刻10295の二日に続くと確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "62aa42654925c778610ada3fc0006b711efd9e1234812d27aefeaac0aa611f1a",
+      "result_sha256": "e71a03aa53bf109fc90d85c61ae97480dcc142f96b5980e6dd03b1c6793619e3",
+      "target_snapshot": "versions/1056-04-before.json",
+      "result_snapshot": "versions/1056-04-after.json",
+      "findings": "鶴岡と三島の社の関係を明確にし、広元の役割を後半に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e71a03aa53bf109fc90d85c61ae97480dcc142f96b5980e6dd03b1c6793619e3",
+      "result_sha256": "e71a03aa53bf109fc90d85c61ae97480dcc142f96b5980e6dd03b1c6793619e3",
+      "target_snapshot": "versions/1056-05-before.json",
+      "result_snapshot": "versions/1056-05-after.json",
+      "findings": "「如例」を例年の祭りに、「廣元爲奉幣御使」を広元の役に掛けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e71a03aa53bf109fc90d85c61ae97480dcc142f96b5980e6dd03b1c6793619e3",
+      "result_sha256": "e83a8b38ae6f06a5023be2056889787823c157ca05ff9d12dfa9b36bd862f9f1",
+      "target_snapshot": "versions/1056-06-before.json",
+      "result_snapshot": "versions/1056-06-after.json",
+      "findings": "「四月大」と幣に短い注をつけ、祭りの本文では説明を重ねないようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e83a8b38ae6f06a5023be2056889787823c157ca05ff9d12dfa9b36bd862f9f1",
+      "result_sha256": "e83a8b38ae6f06a5023be2056889787823c157ca05ff9d12dfa9b36bd862f9f1",
+      "target_snapshot": "versions/1056-07-before.json",
+      "result_snapshot": "versions/1056-07-after.json",
+      "findings": "日条を10294から表示し、月見出しに別の話数を付けず、二日乙酉と区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e83a8b38ae6f06a5023be2056889787823c157ca05ff9d12dfa9b36bd862f9f1",
+      "result_sha256": "df6d0584f0f069f42f9ad7946618e18cd25ef0f20b2674367800073c42c0b75f",
+      "target_snapshot": "versions/1056-08-before.json",
+      "result_snapshot": "versions/1056-08-after.json",
+      "findings": "祭りを中心に、本文で補う鶴岡と広元を無理に題へ詰め込まないようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "df6d0584f0f069f42f9ad7946618e18cd25ef0f20b2674367800073c42c0b75f",
+      "result_sha256": "75bfa7b70c8d68555b5885f288af119b91b81ffe3b8ae4918bbae7d630eea956",
+      "target_snapshot": "versions/1056-09-before.json",
+      "result_snapshot": "versions/1056-09-after.json",
+      "findings": "短い文に整え、神前への奉幣という役目で結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "75bfa7b70c8d68555b5885f288af119b91b81ffe3b8ae4918bbae7d630eea956",
+      "result_sha256": "75bfa7b70c8d68555b5885f288af119b91b81ffe3b8ae4918bbae7d630eea956",
+      "target_snapshot": "versions/1056-10-before.json",
+      "result_snapshot": "versions/1056-10-after.json",
+      "findings": "最終稿の全字位置、採用ルビ、挿絵候補の段落、推敲後の版を照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10295,
+      "canvas": 455,
+      "locations": "date_label_html",
+      "reading_basis": "底本の暦日と元号辞典の項目。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "乙酉",
+      "reading": "きのととり",
+      "source_id": 10295,
+      "canvas": 455,
+      "locations": "notes[0]",
+      "reading_basis": "底本の刻字を国立国会図書館の六十干支表に照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 10295,
+      "canvas": 455,
+      "locations": "p-01",
+      "reading_basis": "影印455右26頁8列の「鶴岳」へのツルガヲカを現代表記で示した。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/455",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "eab5cf78a06f96d90ec813082d186ea03dbbba5e8b99bb9f68e51522e27e1e8b",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "三島",
+      "reading": "みしま",
+      "source_id": 10295,
+      "canvas": 455,
+      "locations": "p-01",
+      "reading_basis": "影印455右26頁8列の「三嶋社」のミシマ。幅広い神社名と区別して「三島の社」と訳した。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/455",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "eab5cf78a06f96d90ec813082d186ea03dbbba5e8b99bb9f68e51522e27e1e8b",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 10295,
+      "canvas": 455,
+      "locations": "p-01",
+      "reading_basis": "同じ列の廣元の傍訓ヒロモト。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/455",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "eab5cf78a06f96d90ec813082d186ea03dbbba5e8b99bb9f68e51522e27e1e8b",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      455
+    ],
+    "scan_sha256": {
+      "455": "dc992a6d9df044fada4456a81ba8aa442dbdf7cda9525b4cf33d6f68b3411022"
+    },
+    "evidence_file": "1056-facsimile-review.md",
+    "evidence_sha256": "c186e15a274b704ef7e1c7df702d3f72f63aeac76bfcb5401022722b178005b7",
+    "findings": "国書DBの影印[455]で10294〜10296の全3列29字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c05d34bbdc3e985ec5fc827687f9be65206d63a3c0ffcfb2567ece5922e9bf77",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-contact-2.jpg": "c935b938f52f77857b40e0496b37db6ab49c684d387950002ac618ef12bce664",
+      "source-lines.json": "eab5cf78a06f96d90ec813082d186ea03dbbba5e8b99bb9f68e51522e27e1e8b"
+    }
+  },
+  "final_manuscript_sha256": "75bfa7b70c8d68555b5885f288af119b91b81ffe3b8ae4918bbae7d630eea956",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,249 @@
+{
+  "number": 800,
+  "title": "京へ帰る公朝への餞別",
+  "chapter": 3,
+  "date_label": "文治四年（一一八八）二月八日",
+  "summary": "文治四年二月八日。廷尉の公朝が京へ帰り、人々はこぞって餞別の品を贈った。",
+  "period": "巻8・文治四年二月八日",
+  "translated": "2026-12-09",
+  "source_start": 7736,
+  "source_end": 7736,
+  "source_volume": 8,
+  "physical_book": 5,
+  "notes": [
+    "廷尉は検非違使の尉の唐名です。底本は「<ruby>餞物<rt>せんもつ</rt></ruby>」と記し、品の種類や贈った人々の名は記していません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341\">底本87頁8列</a>"
+  ],
+  "image": {
+    "file": "800-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "帰洛を見送る餞別（想像図）",
+    "alt": "明るい軒下で、布で包んだ小さな荷を両側から伸びた手が受け渡している。",
+    "focus_y": 0.54
+  },
+  "sections": [
+    {
+      "date": "二月八日",
+      "heading": "二月八日",
+      "weather": "甲戌",
+      "source_start": 7736,
+      "source_end": 7736,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>廷尉<rt>ていい</rt></ruby>の<ruby>公朝<rt>きんとも</rt></ruby>が京へ帰った。人々はみな、<ruby>餞別<rt>せんべつ</rt></ruby>の品を贈ったという。",
+          "source_ids": [
+            7736
+          ],
+          "source_spans": [
+            {
+              "source_id": 7736,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "京へ帰る<ruby>公朝<rt>きんとも</rt></ruby>への<ruby>餞別<rt>せんべつ</rt></ruby>",
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>四年（一一八八）二月八日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "f8666581f2538e221d0ecbcb8e2fe7633e51cc585b30077e33a3096770989e60",
+      "result_sha256": "35883bb0c0a372a21241d3a02a579c7c229eecece4b4466d15022eb3daa180dd",
+      "target_snapshot": "versions/800-01-before.json",
+      "result_snapshot": "versions/800-01-after.json",
+      "findings": "影印右87頁8列を全23字確認。甲戌の後の廷尉公朝から小字の云云までを一段落に割り付け。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "35883bb0c0a372a21241d3a02a579c7c229eecece4b4466d15022eb3daa180dd",
+      "result_sha256": "82971e85524449b8e09f752c6833ca4b0924ba363cd1ef366dfb24931bc88aa7",
+      "target_snapshot": "versions/800-02-before.json",
+      "result_snapshot": "versions/800-02-after.json",
+      "findings": "帰洛を「京へ帰った」と言い換え、文を二つに分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "82971e85524449b8e09f752c6833ca4b0924ba363cd1ef366dfb24931bc88aa7",
+      "result_sha256": "82971e85524449b8e09f752c6833ca4b0924ba363cd1ef366dfb24931bc88aa7",
+      "target_snapshot": "versions/800-03-before.json",
+      "result_snapshot": "versions/800-03-after.json",
+      "findings": "四日条末と十四日条初を外し、八日条が一列で独立することを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "82971e85524449b8e09f752c6833ca4b0924ba363cd1ef366dfb24931bc88aa7",
+      "result_sha256": "4e2f74fc892e1f5cb3ad2fc26bc7bd991509a3afec56d6a24a37e2f7896a3bab",
+      "target_snapshot": "versions/800-04-before.json",
+      "result_snapshot": "versions/800-04-after.json",
+      "findings": "贈らなかった人はいない、という二重否定を、人々がこぞって贈ったとした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "4e2f74fc892e1f5cb3ad2fc26bc7bd991509a3afec56d6a24a37e2f7896a3bab",
+      "result_sha256": "8918d3b6f021a396848fb2590e80e19427904045424131717742fbded943689a",
+      "target_snapshot": "versions/800-05-before.json",
+      "result_snapshot": "versions/800-05-after.json",
+      "findings": "官称、餞物に添える短い説明を作り、品物の中身や贈り主を特定していないことを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8918d3b6f021a396848fb2590e80e19427904045424131717742fbded943689a",
+      "result_sha256": "24dc9caf49ab404559f6166ffd531035f84358dcb410a3bebfbbbe779eb059ba",
+      "target_snapshot": "versions/800-06-before.json",
+      "result_snapshot": "versions/800-06-after.json",
+      "findings": "本文の「餞物」を現代語にし、原文の語形は注で伝えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "24dc9caf49ab404559f6166ffd531035f84358dcb410a3bebfbbbe779eb059ba",
+      "result_sha256": "24dc9caf49ab404559f6166ffd531035f84358dcb410a3bebfbbbe779eb059ba",
+      "target_snapshot": "versions/800-07-before.json",
+      "result_snapshot": "versions/800-07-after.json",
+      "findings": "帰洛したのは公朝、贈ったのは人々。訳文の二文と原文の主語、伝聞を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "24dc9caf49ab404559f6166ffd531035f84358dcb410a3bebfbbbe779eb059ba",
+      "result_sha256": "8a5fbff47e8bce4a05a9c8b7ff001e5659a74c63c6924dd5dc0825fa1dd88308",
+      "target_snapshot": "versions/800-08-before.json",
+      "result_snapshot": "versions/800-08-after.json",
+      "findings": "題に人々の行為も入れて、この短い記事の焦点を示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "8a5fbff47e8bce4a05a9c8b7ff001e5659a74c63c6924dd5dc0825fa1dd88308",
+      "result_sha256": "b4b5d0fc04947df2319bdc04b23a60cdcf9c02465c45c1768241fc6569484592",
+      "target_snapshot": "versions/800-09-before.json",
+      "result_snapshot": "versions/800-09-after.json",
+      "findings": "同人の既刊と傍訓で公朝・廷尉、注の餞物と現代語の餞別に読みを付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-09",
+      "scope": "episode_text",
+      "target": "b4b5d0fc04947df2319bdc04b23a60cdcf9c02465c45c1768241fc6569484592",
+      "result_sha256": "b4b5d0fc04947df2319bdc04b23a60cdcf9c02465c45c1768241fc6569484592",
+      "target_snapshot": "versions/800-10-before.json",
+      "result_snapshot": "versions/800-10-after.json",
+      "findings": "八日甲戌、公朝の帰洛、人々がみな餞別を贈ること、補足注、ルビ五組を復照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 7736,
+      "canvas": 341,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/450.html",
+      "reading_basis": "既刊第450話の元号。同年二月八日の公式翻刻を照合。",
+      "source_snapshot": "references/published-450.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "date_label",
+      "source_sha256": "a47acfc2eeb88be0351b28f5bae164885110367cfeba307491a1197897378b4a"
+    },
+    {
+      "term": "廷尉",
+      "reading": "ていい",
+      "source_id": 7736,
+      "canvas": 341,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/690.html",
+      "reading_basis": "既刊第690話の同じ称呼。底本87頁8列のテイイ。",
+      "source_snapshot": "references/published-690.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "p-01",
+      "source_sha256": "f3f6bbefe6360b9ad6598863a098c13be1898f0c1cfca324dc2f7d93790ff421"
+    },
+    {
+      "term": "公朝",
+      "reading": "きんとも",
+      "source_id": 7736,
+      "canvas": 341,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/690.html",
+      "reading_basis": "既刊第690話で同人の読み。底本87頁8列のキントモ。",
+      "source_snapshot": "references/published-690.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "f3f6bbefe6360b9ad6598863a098c13be1898f0c1cfca324dc2f7d93790ff421"
+    },
+    {
+      "term": "餞物",
+      "reading": "せんもつ",
+      "source_id": 7736,
+      "canvas": 341,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/341",
+      "reading_basis": "底本87頁8列のセンモツ。",
+      "source_snapshot": "references/canvas-341.jpg",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "notes[1]",
+      "source_sha256": "0df9a37f42ac786246d9665f44ee2ffcad5e66ebe2511c366e78a5fc4781820c"
+    },
+    {
+      "term": "餞別",
+      "reading": "せんべつ",
+      "source_id": 7736,
+      "canvas": 341,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/406.html",
+      "reading_basis": "既刊第406話の同じ語の読み。底本の「餞物」に対応する現代語。",
+      "source_snapshot": "references/published-406.txt",
+      "checked_at": "2026-12-09",
+      "status": "confirmed",
+      "locations": "title、p-01",
+      "source_sha256": "2d5b6a6ffd76d3ab10529b17465b75b5b0c398119b2827c448e9442aaf46db90"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      341
+    ],
+    "scan_sha256": {
+      "341": "0df9a37f42ac786246d9665f44ee2ffcad5e66ebe2511c366e78a5fc4781820c"
+    },
+    "evidence_file": "800-facsimile-review.md",
+    "evidence_sha256": "974a9a3bb1312505d5376f975cc52becefdb528266505c3405578ad59c52464c",
+    "findings": "341コマ右87頁8列の八日甲戌「廷尉公朝歸洛」から餞物と云云まで全行実見。前の四日条末と次の十四日条初を除外。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "cd7c19d86f91f2598d211e3c8e671405d75c7028b407fea006ecd677df777c02",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "facsimile_line_review_sha256": "33200c4e648a8850bd7d23fd39f57f7d70c2c6e77c3ea0b3cd6740207af93675"
+  },
+  "final_manuscript_sha256": "b4b5d0fc04947df2319bdc04b23a60cdcf9c02465c45c1768241fc6569484592",
+  "development_status": "actual_art_and_editorial_verified_pending_independent_review"
+}

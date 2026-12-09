@@ -1,0 +1,318 @@
+{
+  "number": 879,
+  "chapter": 3,
+  "title": "夕暮れに届いた、正二位の知らせ",
+  "period": "巻9・文治五年正月十三日",
+  "date_label": "文治五年（一一八九）正月十三日",
+  "summary": "夕暮れ、荒四郎と呼ばれる使いが、五日の叙位を伝える文書を届けた。頼朝は正二位に叙されたという。",
+  "translated": "2026-12-10",
+  "source_start": 8531,
+  "source_end": 8533,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "正月十三日",
+      "heading": "正月十三日",
+      "weather": "甲辰",
+      "source_start": 8531,
+      "source_end": 8533,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "夕暮れになって、右武衛の使いが着いた。<ruby>小舎人<rt>こどねり</rt></ruby>で、<ruby>荒四郎<rt>あらしろう</rt></ruby>と呼ばれる者だという。届けられたのは、去る五日の<ruby>叙位<rt>じょい</rt></ruby>を伝える<ruby>除書<rt>じしょ</rt></ruby>だった。",
+          "source_ids": [
+            8531,
+            8532
+          ],
+          "source_spans": [
+            {
+              "source_id": 8531,
+              "start": 0,
+              "end": 27
+            },
+            {
+              "source_id": 8532,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>二品<rt>にほん</rt></ruby>の頼朝は、正二位に叙されたという。",
+          "source_ids": [
+            8532,
+            8533
+          ],
+          "source_spans": [
+            {
+              "source_id": 8532,
+              "start": 13,
+              "end": 22
+            },
+            {
+              "source_id": 8533,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "正月十三日の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "除書は任官や叙位を伝える文書。十三日に使いが到着し、届けられた除書は去る五日の叙位を伝えるものだった。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378\">底本影印</a>",
+    "刊本の「到著」は、国史大系では「到着」とする。叙位の除書を届けたとする箇所では、両者の返り点の位置にも違いがある。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "夕暮れの使いに寄せて（想像図）",
+    "alt": "夕暮れの木の門が開き、土の道の先に山が見える。",
+    "focus_y": 0.53,
+    "file": "879-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）正月十三日",
+  "title_html": "夕暮れに届いた、正二位の知らせ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "10448698d9c01002636a0b834aaffd261bb9eed6c2d81e8614e5b97d96dddbcf",
+      "result_sha256": "b20aaacd47abc6d8ec18518f43c713cc5738eeccb4ba3a80a1af56d8811bc94e",
+      "target_snapshot": "versions/879-01-before.json",
+      "result_snapshot": "versions/879-01-after.json",
+      "findings": "保存済みの寛永刊本の影印に全列を照合し、巻九の日条の終始と対応段落を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b20aaacd47abc6d8ec18518f43c713cc5738eeccb4ba3a80a1af56d8811bc94e",
+      "result_sha256": "35ce9cb5e107a12163448d10ed10406291362684a70d9611191557104eb777bc",
+      "target_snapshot": "versions/879-02-before.json",
+      "result_snapshot": "versions/879-02-after.json",
+      "findings": "動作の主と受け手を整え、地の文は第一文から場面が分かるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "35ce9cb5e107a12163448d10ed10406291362684a70d9611191557104eb777bc",
+      "result_sha256": "084f6aae9b1b1db6a9426fbdf09906d3eb2bc1cca15fb6ae7c66a7a8b4b6f27f",
+      "target_snapshot": "versions/879-03-before.json",
+      "result_snapshot": "versions/879-03-after.json",
+      "findings": "干支・元号と人物・官職の読みを影印等に照合し、特定を見送った読みを区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "084f6aae9b1b1db6a9426fbdf09906d3eb2bc1cca15fb6ae7c66a7a8b4b6f27f",
+      "result_sha256": "816116cc62d9e8ea4d0d84e80f23d3e225f62ed08d0926f61a9a9897674ed58d",
+      "target_snapshot": "versions/879-04-before.json",
+      "result_snapshot": "versions/879-04-after.json",
+      "findings": "読者が原文と行き来できるよう、表記や文書用語に説明を補った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "816116cc62d9e8ea4d0d84e80f23d3e225f62ed08d0926f61a9a9897674ed58d",
+      "result_sha256": "816116cc62d9e8ea4d0d84e80f23d3e225f62ed08d0926f61a9a9897674ed58d",
+      "target_snapshot": "versions/879-05-before.json",
+      "result_snapshot": "versions/879-05-after.json",
+      "findings": "底本の字形と本文データや校異の表記の差を確認し、訳文に使う字と資料注を固定。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "816116cc62d9e8ea4d0d84e80f23d3e225f62ed08d0926f61a9a9897674ed58d",
+      "result_sha256": "325b82679a03016c15d1d80a8ebc733d96a82441a71ec8a9cf94fff51b75a368",
+      "target_snapshot": "versions/879-06-before.json",
+      "result_snapshot": "versions/879-06-after.json",
+      "findings": "異読と原注の位置を末尾の注に整理し、語りの中断を避けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "325b82679a03016c15d1d80a8ebc733d96a82441a71ec8a9cf94fff51b75a368",
+      "result_sha256": "325b82679a03016c15d1d80a8ebc733d96a82441a71ec8a9cf94fff51b75a368",
+      "target_snapshot": "versions/879-07-before.json",
+      "result_snapshot": "versions/879-07-after.json",
+      "findings": "出来事の順、割注、人数、日付のかかり先を読み直し、翻刻の位置と各段落を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "325b82679a03016c15d1d80a8ebc733d96a82441a71ec8a9cf94fff51b75a368",
+      "result_sha256": "1022f64125bb24b42da8aecdea4e9e9a77a8d733db5327a4be6ffe6224f0c6c9",
+      "target_snapshot": "versions/879-08-before.json",
+      "result_snapshot": "versions/879-08-after.json",
+      "findings": "本文から読める出来事に見出しを絞った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1022f64125bb24b42da8aecdea4e9e9a77a8d733db5327a4be6ffe6224f0c6c9",
+      "result_sha256": "6eb806691b29ac0ed847bbfc286e155197dd866a5fe2a0e0e8cd56d2cfd3e3d4",
+      "target_snapshot": "versions/879-09-before.json",
+      "result_snapshot": "versions/879-09-after.json",
+      "findings": "結びの訳を整え、話順と場面が伝わる目次用要約にそろえた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6eb806691b29ac0ed847bbfc286e155197dd866a5fe2a0e0e8cd56d2cfd3e3d4",
+      "result_sha256": "6eb806691b29ac0ed847bbfc286e155197dd866a5fe2a0e0e8cd56d2cfd3e3d4",
+      "target_snapshot": "versions/879-10-before.json",
+      "result_snapshot": "versions/879-10-after.json",
+      "findings": "確定本文の全字対応、動作・固有名、仮名と底本の読み分け、一話の境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8531,
+      "canvas": 378,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 8531,
+      "canvas": 378,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "小舎人",
+      "reading": "こどねり",
+      "source_id": 8531,
+      "canvas": 378,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓 コドネリ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ce406024b91190d9381f0fa76d2e236cae96c448fcd89a4e8b7de55e50182e02",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "荒四郎",
+      "reading": "あらしろう",
+      "source_id": 8531,
+      "canvas": 378,
+      "locations": "p-01",
+      "reading_basis": "底本の「荒」の傍訓アラと江戸刊本の表記「四郎」に従う。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ce406024b91190d9381f0fa76d2e236cae96c448fcd89a4e8b7de55e50182e02",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "叙位",
+      "reading": "じょい",
+      "source_id": 8532,
+      "canvas": 378,
+      "locations": "p-01",
+      "reading_basis": "底本の位階任命の表記、一般的官職語の読み。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ce406024b91190d9381f0fa76d2e236cae96c448fcd89a4e8b7de55e50182e02",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "除書",
+      "reading": "じしょ",
+      "source_id": 8532,
+      "canvas": 378,
+      "locations": "p-01",
+      "reading_basis": "底本の「除」の傍訓ヂと書に従い、現代仮名遣いで表記。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ce406024b91190d9381f0fa76d2e236cae96c448fcd89a4e8b7de55e50182e02",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 8532,
+      "canvas": 378,
+      "locations": "p-02",
+      "reading_basis": "巻九冒頭8515と同じ位階呼称。底本の品の傍訓 ホン。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "ce406024b91190d9381f0fa76d2e236cae96c448fcd89a4e8b7de55e50182e02",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "右武衛",
+      "source_id": 8531,
+      "canvas": 378,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/378",
+      "reason": "底本に名がなく、この呼称の指す人物とその読みの確証を得ないので無ルビで表記を保つ。",
+      "note": "底本の表記を保持し、確定していない読みにはルビを付けない。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      378
+    ],
+    "scan_sha256": {
+      "378": "2931a293557a43c7b27efc94511bbfc7f35e5b793c6773b5e5ec8b8cac9b2120"
+    },
+    "evidence_file": "879-facsimile-review.md",
+    "evidence_sha256": "c24847e985569b7c760c02e80301ee04e652504d4bfc1470f5ac590ab5bd3151",
+    "findings": "国書DBの影印[378]で8531〜8533の全3列53字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4c1ea49bb1730a26c492deb50fe88a5a8989b60a71cd3cab37987ea5ede443c5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-378-overview.jpg": "5790d4014859846d02a83916384700bda46a85dac4aba0297e764768affba3f3",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "ce406024b91190d9381f0fa76d2e236cae96c448fcd89a4e8b7de55e50182e02"
+    }
+  },
+  "final_manuscript_sha256": "6eb806691b29ac0ed847bbfc286e155197dd866a5fe2a0e0e8cd56d2cfd3e3d4",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

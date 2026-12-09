@@ -1,0 +1,341 @@
+{
+  "number": 893,
+  "chapter": 3,
+  "title": "常春の領地が戻ったあと",
+  "period": "巻9・文治五年三月十日",
+  "date_label": "文治五年（一一八九）三月十日",
+  "summary": "片岡常春に下総の領地が返されたが、沙汰人たちが訴え、差し止めるよう命が下った。",
+  "translated": "2026-12-10",
+  "source_start": 8608,
+  "source_end": 8611,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "三月十日",
+      "heading": "三月十日",
+      "weather": "壬子",
+      "source_start": 8608,
+      "source_end": 8611,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>片岡<rt>かたおか</rt></ruby>次郎<ruby>常春<rt>つねはる</rt></ruby>にたくらみがあるとのうわさが立って、領地などが取り上げられていた。<ruby>下総<rt>しもうさ</rt></ruby>国の三崎荘、<ruby>舟木<rt>ふなき</rt></ruby>、横根である。それが元どおり常春に返された。",
+          "source_ids": [
+            8608,
+            8609
+          ],
+          "source_spans": [
+            {
+              "source_id": 8608,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 8609,
+              "start": 0,
+              "end": 30
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ところが、土地を取りしきる<ruby>沙汰人<rt>さたにん</rt></ruby>たちが、日ごろのつながりで扱いがおろそかになっていると訴え出た。そこで、差し止めるよう命が下ったという。",
+          "source_ids": [
+            8609,
+            8610,
+            8611
+          ],
+          "source_spans": [
+            {
+              "source_id": 8609,
+              "start": 30,
+              "end": 34
+            },
+            {
+              "source_id": 8610,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 8611,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "三月十日の干支は<ruby>壬子<rt>みずのえね</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本は沙汰人の訴えを「以日者之融、令忽緒」と記す。どのような扱いを差し止めるよう命じたか、この記事には詳しく記されていない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "下総の領地に寄せて（想像図）",
+    "alt": "水路の向こうに畑が広がり、遠くに木と草葺きの小屋が見える。",
+    "focus_y": 0.5,
+    "file": "893-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）三月十日",
+  "title_html": "<ruby>常春<rt>つねはる</rt></ruby>の領地が戻ったあと",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4518995cd873aa5d6b4aeaafee807c4e84492536a49eedafe2063d4b20a893fc",
+      "result_sha256": "a52268a4fe7a8750d77a2cd279ab2634029946da707e0f459163d58200ec214b",
+      "target_snapshot": "versions/893-01-before.json",
+      "result_snapshot": "versions/893-01-after.json",
+      "findings": "寛永刊本の影印を全列実見し、動作と原文の字位置、前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a52268a4fe7a8750d77a2cd279ab2634029946da707e0f459163d58200ec214b",
+      "result_sha256": "dd0212be545f6f28940261dcb0c62c6617ce0f6169e01983cf0a66770652b252",
+      "target_snapshot": "versions/893-02-before.json",
+      "result_snapshot": "versions/893-02-after.json",
+      "findings": "最初の段落を読み直し、起こったことから順にたどれる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "dd0212be545f6f28940261dcb0c62c6617ce0f6169e01983cf0a66770652b252",
+      "result_sha256": "62b7e473645707c1aeaeb9be4a9e363f984e5140cdaceefe880da3e9bd3c3b22",
+      "target_snapshot": "versions/893-03-before.json",
+      "result_snapshot": "versions/893-03-after.json",
+      "findings": "記事の日付と干支、固有名と文書用語の読みを底本、読みに対応する資料と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "62b7e473645707c1aeaeb9be4a9e363f984e5140cdaceefe880da3e9bd3c3b22",
+      "result_sha256": "75c9573c921bfd4ee5d22d134cb3592548aaa1de4a40424010e6ece8e5967ec2",
+      "target_snapshot": "versions/893-04-before.json",
+      "result_snapshot": "versions/893-04-after.json",
+      "findings": "職名と文書、社名の説明を読みどころの近くに案内した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "75c9573c921bfd4ee5d22d134cb3592548aaa1de4a40424010e6ece8e5967ec2",
+      "result_sha256": "75c9573c921bfd4ee5d22d134cb3592548aaa1de4a40424010e6ece8e5967ec2",
+      "target_snapshot": "versions/893-05-before.json",
+      "result_snapshot": "versions/893-05-after.json",
+      "findings": "割注および表記の異同を確認。記事ごとに底本の文と標準欄・別本を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "75c9573c921bfd4ee5d22d134cb3592548aaa1de4a40424010e6ece8e5967ec2",
+      "result_sha256": "102e2869ba02c237c0f79128b5de4e3e93d3f8994c4338098bbfa372e3c5d4fb",
+      "target_snapshot": "versions/893-06-before.json",
+      "result_snapshot": "versions/893-06-after.json",
+      "findings": "注に底本への入口を付け、本文と別本の差が読めるよう記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "102e2869ba02c237c0f79128b5de4e3e93d3f8994c4338098bbfa372e3c5d4fb",
+      "result_sha256": "102e2869ba02c237c0f79128b5de4e3e93d3f8994c4338098bbfa372e3c5d4fb",
+      "target_snapshot": "versions/893-07-before.json",
+      "result_snapshot": "versions/893-07-after.json",
+      "findings": "行為と目的、固有名、報告と発言の切れ目を訳文と底本で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "102e2869ba02c237c0f79128b5de4e3e93d3f8994c4338098bbfa372e3c5d4fb",
+      "result_sha256": "b44560bbab06a20cf67cae4a622ea28d2cd8907993b31066ee8ec38541a8fb27",
+      "target_snapshot": "versions/893-08-before.json",
+      "result_snapshot": "versions/893-08-after.json",
+      "findings": "本文に書かれた場面が先に伝わる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b44560bbab06a20cf67cae4a622ea28d2cd8907993b31066ee8ec38541a8fb27",
+      "result_sha256": "68b7817c0b7074502d466117bc15f0c5ce734fff27e5c0afb4fb723b3979f737",
+      "target_snapshot": "versions/893-09-before.json",
+      "result_snapshot": "versions/893-09-after.json",
+      "findings": "各話の結びが原文の調子を残すよう文を整え、目次要約を併せて改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "68b7817c0b7074502d466117bc15f0c5ce734fff27e5c0afb4fb723b3979f737",
+      "result_sha256": "68b7817c0b7074502d466117bc15f0c5ce734fff27e5c0afb4fb723b3979f737",
+      "target_snapshot": "versions/893-10-before.json",
+      "result_snapshot": "versions/893-10-after.json",
+      "findings": "最終版の全文と段落の字位置、全ルビ、示した注、本文の前後境界を検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 8608,
+      "canvas": 381,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "壬子",
+      "reading": "みずのえね",
+      "source_id": 8608,
+      "canvas": 381,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "片岡",
+      "reading": "かたおか",
+      "source_id": 8608,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓 カタヲカを現代仮名遣いで表記。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4c240b05da8ee229126a7d29dfc0f166ec58a51259b5c45dfd56a03d04d3736d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "常春",
+      "reading": "つねはる",
+      "source_id": 8608,
+      "canvas": 381,
+      "locations": "p-01、title_html",
+      "reading_basis": "底本傍訓 ツネハル。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4c240b05da8ee229126a7d29dfc0f166ec58a51259b5c45dfd56a03d04d3736d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "下総",
+      "reading": "しもうさ",
+      "source_id": 8609,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "底本の国名と地理上の通用の読み。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4c240b05da8ee229126a7d29dfc0f166ec58a51259b5c45dfd56a03d04d3736d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "舟木",
+      "reading": "ふなき",
+      "source_id": 8609,
+      "canvas": 381,
+      "locations": "p-01",
+      "reading_basis": "底本傍訓 フナキ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4c240b05da8ee229126a7d29dfc0f166ec58a51259b5c45dfd56a03d04d3736d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "沙汰人",
+      "reading": "さたにん",
+      "source_id": 8609,
+      "canvas": 381,
+      "locations": "p-02",
+      "reading_basis": "底本の「沙汰人」の通用の職名読。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4c240b05da8ee229126a7d29dfc0f166ec58a51259b5c45dfd56a03d04d3736d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "三崎荘",
+      "source_id": 8609,
+      "canvas": 381,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "reason": "底本の地名を保持。この荘名としての読みを保留した。",
+      "note": "底本の表記を保持し、確定していない読みにはルビを付けない。"
+    },
+    {
+      "term": "横根",
+      "source_id": 8609,
+      "canvas": 381,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "reason": "底本の地名を保持。同時代の読みを確かめられるまで保留した。",
+      "note": "底本の表記を保持し、確定していない読みにはルビを付けない。"
+    },
+    {
+      "term": "日者之融、令忽緒",
+      "source_id": 8610,
+      "canvas": 381,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/381",
+      "reason": "日ごろの関係によるぞんざいな扱いとの訴えとして訳す。具体的な行為と対象は底本から確定しない。",
+      "note": "底本の表記を保持し、確定していない読みにはルビを付けない。"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      381
+    ],
+    "scan_sha256": {
+      "381": "c233f8c3672c9a1ac31fa76d1696da473cd9ddac27e739cc8d9f85df377c2c66"
+    },
+    "evidence_file": "893-facsimile-review.md",
+    "evidence_sha256": "3f10b7f6ec73d4d869b367431088a525371a23572ad9164f34d75638d979cd57",
+    "findings": "国書DBの影印[381]で8608〜8611の全4列85字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a1e38a6a1a78db398c61c66756da71c7cbee01f64a10642d3113d70c6641e1fb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-381-overview.jpg": "d3abfa9eeb0ea354e55e14b7813fb3b5e9a80a22326f600a340b8cf01878688a",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "4c240b05da8ee229126a7d29dfc0f166ec58a51259b5c45dfd56a03d04d3736d"
+    }
+  },
+  "final_manuscript_sha256": "68b7817c0b7074502d466117bc15f0c5ce734fff27e5c0afb4fb723b3979f737",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

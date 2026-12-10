@@ -1,0 +1,291 @@
+{
+  "number": 1229,
+  "title": "鶴岡の臨時祭と頼朝の奉幣",
+  "summary": "鶴岡の臨時祭が先例に沿って行われ、頼朝の奉幣があった。",
+  "source_start": 12090,
+  "source_end": 12090,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "period": "巻11・建久二年九月九日",
+  "date_label": "建久二年（一一九一）九月九日",
+  "sections": [
+    {
+      "date": "九月九日",
+      "weather": "乙卯",
+      "heading": "鶴岡の臨時祭",
+      "source_start": 12090,
+      "source_end": 12090,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "九日。<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>臨時祭<rt>りんじのまつり</rt></ruby>が例に従って行われた。<ruby>幕下<rt>ばっか</rt></ruby>、すなわち<ruby>頼朝<rt>よりとも</rt></ruby>の<ruby>奉幣<rt>ほうへい</rt></ruby>があった。",
+          "source_ids": [
+            12090
+          ],
+          "source_spans": [
+            {
+              "source_id": 12090,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>乙卯<rt>きのとう</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本の「鶴岳」は「ツルガヲカ」と傍訓がある。臨時祭について「如例」とあるので、先例に沿って行ったことが分かる。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533\">底本影印533コマ</a>",
+    "<ruby>奉幣<rt>ほうへい</rt></ruby>は神に供え物を奉ること。ここには頼朝の奉幣があったと記され、本人が参拝したかどうかや、供え物の種類は記されていない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533\">底本影印533コマ</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>臨時祭<rt>りんじのまつり</rt></ruby>と<ruby>頼朝<rt>よりとも</rt></ruby>の<ruby>奉幣<rt>ほうへい</rt></ruby>",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）九月九日",
+  "image": {
+    "file": "1229-episode.webp",
+    "after_paragraph": "p-01",
+    "caption_html": "鶴岡の臨時祭、社殿の前での一礼（想像図）。",
+    "caption": "鶴岡の臨時祭、社殿の前での一礼（想像図）。",
+    "alt": "紅葉の木のそばで、烏帽子の人が木造の社殿に向かって頭を下げる。くらんぽ版『吾妻鏡』第1229話の想像図。",
+    "focus_y": 0.55
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9c973d41b37f736f2baf24f7eb5b63335abec013b129bafc48ed67764b264838",
+      "result_sha256": "9c973d41b37f736f2baf24f7eb5b63335abec013b129bafc48ed67764b264838",
+      "target_snapshot": "versions/1229-01-before.json",
+      "result_snapshot": "versions/1229-01-after.json",
+      "findings": "533コマ右48頁第3列、12090の一列21字を照合。前の御衰日記事と後の九月十八日甲子を分離。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9c973d41b37f736f2baf24f7eb5b63335abec013b129bafc48ed67764b264838",
+      "result_sha256": "67e3332d452e7fa7eb339d857c13c78e87d22e53c10a83114ecdd096e0085533",
+      "target_snapshot": "versions/1229-02-before.json",
+      "result_snapshot": "versions/1229-02-after.json",
+      "findings": "臨時祭が行われたことと頼朝の奉幣を、別々の文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "67e3332d452e7fa7eb339d857c13c78e87d22e53c10a83114ecdd096e0085533",
+      "result_sha256": "67e3332d452e7fa7eb339d857c13c78e87d22e53c10a83114ecdd096e0085533",
+      "target_snapshot": "versions/1229-03-before.json",
+      "result_snapshot": "versions/1229-03-after.json",
+      "findings": "鶴岳の傍訓はツルガヲカ、幕下の傍訓はバツ。鶴岡、臨時祭、幕下、御奉幣の対応を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "67e3332d452e7fa7eb339d857c13c78e87d22e53c10a83114ecdd096e0085533",
+      "result_sha256": "b92c356c0a97f6f0846e41f6ea29edfadb80074f01384cf6a9c6c0fd1616cc7c",
+      "target_snapshot": "versions/1229-04-before.json",
+      "result_snapshot": "versions/1229-04-after.json",
+      "findings": "「有御奉幣」は頼朝の奉幣があったこととして訳し、頼朝本人の参宮や使者を補わない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b92c356c0a97f6f0846e41f6ea29edfadb80074f01384cf6a9c6c0fd1616cc7c",
+      "result_sha256": "b92c356c0a97f6f0846e41f6ea29edfadb80074f01384cf6a9c6c0fd1616cc7c",
+      "target_snapshot": "versions/1229-05-before.json",
+      "result_snapshot": "versions/1229-05-after.json",
+      "findings": "九日乙卯、建久二年九月の記事を確認。「如例」は先例どおりとし、延期や臨時の開催理由を補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b92c356c0a97f6f0846e41f6ea29edfadb80074f01384cf6a9c6c0fd1616cc7c",
+      "result_sha256": "4a002d1972c704643b783332fbe81668c73bc9ac5e5792f7c474881aacc6a155",
+      "target_snapshot": "versions/1229-06-before.json",
+      "result_snapshot": "versions/1229-06-after.json",
+      "findings": "祭礼名の臨時祭に続く「如例」の意味が伝わるよう語順を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4a002d1972c704643b783332fbe81668c73bc9ac5e5792f7c474881aacc6a155",
+      "result_sha256": "4a002d1972c704643b783332fbe81668c73bc9ac5e5792f7c474881aacc6a155",
+      "target_snapshot": "versions/1229-07-before.json",
+      "result_snapshot": "versions/1229-07-after.json",
+      "findings": "「有御奉幣」は行為の存在を記し、直前と次の日条にある御参の有無は別の記事。供物の具体的構成も補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4a002d1972c704643b783332fbe81668c73bc9ac5e5792f7c474881aacc6a155",
+      "result_sha256": "5ffa0bb40f18b9cfa1a78429d458999914044d76da6f254a3c48c979947b4a6f",
+      "target_snapshot": "versions/1229-08-before.json",
+      "result_snapshot": "versions/1229-08-after.json",
+      "findings": "「幕下」を残し、その呼称が頼朝を指すと短く補った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5ffa0bb40f18b9cfa1a78429d458999914044d76da6f254a3c48c979947b4a6f",
+      "result_sha256": "2b1b5d1c3899e1c32ccb091f5b7527df382acff5cc8422dcc8c4b1a4edc6ce1f",
+      "target_snapshot": "versions/1229-09-before.json",
+      "result_snapshot": "versions/1229-09-after.json",
+      "findings": "通読後、祭礼の継続を示す語を簡潔にし、題・日付・訳注を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2b1b5d1c3899e1c32ccb091f5b7527df382acff5cc8422dcc8c4b1a4edc6ce1f",
+      "result_sha256": "2b1b5d1c3899e1c32ccb091f5b7527df382acff5cc8422dcc8c4b1a4edc6ce1f",
+      "target_snapshot": "versions/1229-10-before.json",
+      "result_snapshot": "versions/1229-10-after.json",
+      "findings": "第五推敲後、全21字、底本の鶴岳、全ルビ、乙卯、前後日条を再照合。正式生成器の原文表示が原文一列に一致。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 12090,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "reading_basis": "該当列の傍訓「ツルガヲカ」と本文を照合。現代仮名遣いで示す。",
+      "source_snapshot": "references/1229-facsimile-review.md",
+      "source_sha256": "96ba07c42bba33896bd49ee58de4753e55fae489a6bfc7ee9d209a9d81186d3e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "臨時祭",
+      "reading": "りんじのまつり",
+      "source_id": 12090,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "reading_basis": "該当列の傍訓「リンジ・マツリ」と本文を照合。現代仮名遣いで示す。",
+      "source_snapshot": "references/1229-facsimile-review.md",
+      "source_sha256": "96ba07c42bba33896bd49ee58de4753e55fae489a6bfc7ee9d209a9d81186d3e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "source_id": 12090,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "reading_basis": "該当列の傍訓「ゴホウヘイ」と本文を照合。現代仮名遣いで示す。",
+      "source_snapshot": "references/1229-facsimile-review.md",
+      "source_sha256": "96ba07c42bba33896bd49ee58de4753e55fae489a6bfc7ee9d209a9d81186d3e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "幕下",
+      "reading": "ばっか",
+      "source_id": 12090,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/513",
+      "reading_basis": "既刊の典拠付き台帳と確認。底本傍訓「バツカ」と標準欄を照合し、歴史的仮名遣いを現代の読みへ整えた。",
+      "source_snapshot": "references/1181-reading-ledger.json",
+      "source_sha256": "faaff3adea926478475bace9a47a1859f813c837a4ffcd6c91883c88953f9194",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12090,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "reading_basis": "既刊の典拠付き台帳と確認。前日条の連続と、既刊で典拠が確認された源頼朝の表記・通用訓。",
+      "source_snapshot": "references/1009-reading-ledger.json",
+      "source_sha256": "28cb8acf2da4c2d24dfd8bcf2c68dd29d5377cb49aee1ff2ebf35c0f27bd9060",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 12090,
+      "canvas": 533,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表と底本の干支を照合。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12090,
+      "canvas": 533,
+      "source": "https://www.weblio.jp/content/建久",
+      "reading_basis": "元号を刊本と元号辞書で照合。",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "2b1b5d1c3899e1c32ccb091f5b7527df382acff5cc8422dcc8c4b1a4edc6ce1f",
+  "scan_verification": {
+    "scans": [
+      533
+    ],
+    "scan_sha256": {
+      "533": "2aacedd665ead9568fefbd61c342ee5e50b6448a50b4af26a6a57484396d54b4"
+    },
+    "physical_files": {
+      "533": "/workspace/azumakagami-source-coverage/verified-source-1222-1246-20261209/evidence/533.jpg"
+    },
+    "findings": "1列21字。九月九日乙卯、鶴岳臨時祭如例、幕下の奉幣、次の日条境界を確認。",
+    "evidence_file": "1229-facsimile-review.md",
+    "evidence_sha256": "96ba07c42bba33896bd49ee58de4753e55fae489a6bfc7ee9d209a9d81186d3e"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8d6d690382ec013c4501084d22cedcaf1385fb14f46e61a016781fe030d9eb2f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1229-facsimile-review.md": "96ba07c42bba33896bd49ee58de4753e55fae489a6bfc7ee9d209a9d81186d3e",
+      "boundary-12089-12090-right.jpg": "9769e54a0b228d1311eba2a81c518485d418ac6224c939e11918784e002df959",
+      "533.jpg": "2aacedd665ead9568fefbd61c342ee5e50b6448a50b4af26a6a57484396d54b4",
+      "source-intake-1229-boundary-only.json": "8d6d690382ec013c4501084d22cedcaf1385fb14f46e61a016781fe030d9eb2f",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "1181-reading-ledger.json": "faaff3adea926478475bace9a47a1859f813c837a4ffcd6c91883c88953f9194",
+      "1009-reading-ledger.json": "28cb8acf2da4c2d24dfd8bcf2c68dd29d5377cb49aee1ff2ebf35c0f27bd9060",
+      "boundary-12090-12091-right.jpg": "a11dc3dc4a4aa797c9d27b4c98cef2394e68dba8bbb5c80cc829cbdde749f79e"
+    }
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04"
+}

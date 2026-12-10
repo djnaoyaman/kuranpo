@@ -1,0 +1,231 @@
+{
+  "number": 1160,
+  "chapter": 3,
+  "title": "帰路の橋下",
+  "period": "巻10・建久元年十二月二十日",
+  "date_label": "建久元年（一一九〇）十二月二十日",
+  "summary": "頼朝の帰路を記す十二月二十日条には、橋下の地名が一つ記されている。",
+  "translated": "2026-12-10",
+  "source_start": 11512,
+  "source_end": 11512,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十二月二十日",
+      "heading": "十二月二十日",
+      "weather": "庚子",
+      "source_start": 11512,
+      "source_end": 11512,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝の帰路には、この日、<ruby>橋下<rt>はしもと</rt></ruby>の名が記されている。",
+          "source_ids": [
+            11512
+          ],
+          "source_spans": [
+            {
+              "source_id": 11512,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>庚子<rt>かのえね</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本は「橋下」と書き、「ハシモト」の傍訓を付ける。比較訓読は、浜名湖の新居付近にあたるとする。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506\">底本影印</a> <a href=\"https://adumakagami.web.fc2.com/aduma10-12.htm\">比較訓読</a>"
+  ],
+  "image": {
+    "file": "1160-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "帰路に記された橋下の風景（想像図）。",
+    "alt": "冬の水辺に枯れた葦が並び、その奥の道沿いに木と茅の家々が見える。くらんぽ版『吾妻鏡』第1160話の創作挿絵。",
+    "focus_y": 0.53
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十二月二十日",
+  "title_html": "帰路の<ruby>橋下<rt>はしもと</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d072985aedddd50057293cca0a321162e969025353855d3e4202c46f52c3cb8d",
+      "result_sha256": "d072985aedddd50057293cca0a321162e969025353855d3e4202c46f52c3cb8d",
+      "target_snapshot": "versions/1160-01-before.json",
+      "result_snapshot": "versions/1160-01-after.json",
+      "findings": "底本列ごとの字句と段落の全字対応、前後の日条境界を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d072985aedddd50057293cca0a321162e969025353855d3e4202c46f52c3cb8d",
+      "result_sha256": "c8064c1e7a87bf0646d59b14b80a88e6a1f409e172406b854d018749f178ee24",
+      "target_snapshot": "versions/1160-02-before.json",
+      "result_snapshot": "versions/1160-02-after.json",
+      "findings": "日条の第一段落を整え、開頭にこの日の出来事とその主体を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c8064c1e7a87bf0646d59b14b80a88e6a1f409e172406b854d018749f178ee24",
+      "result_sha256": "c8064c1e7a87bf0646d59b14b80a88e6a1f409e172406b854d018749f178ee24",
+      "target_snapshot": "versions/1160-03-before.json",
+      "result_snapshot": "versions/1160-03-after.json",
+      "findings": "暦日・干支・傍訓の読みを影印・六十干支表と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c8064c1e7a87bf0646d59b14b80a88e6a1f409e172406b854d018749f178ee24",
+      "result_sha256": "2ce9c78520576bd41d07bf5a6c8453b478036ce380828fe011713cf56eb36b13",
+      "target_snapshot": "versions/1160-04-before.json",
+      "result_snapshot": "versions/1160-04-after.json",
+      "findings": "地名の記録だけであることが伝わるよう一文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2ce9c78520576bd41d07bf5a6c8453b478036ce380828fe011713cf56eb36b13",
+      "result_sha256": "2ce9c78520576bd41d07bf5a6c8453b478036ce380828fe011713cf56eb36b13",
+      "target_snapshot": "versions/1160-05-before.json",
+      "result_snapshot": "versions/1160-05-after.json",
+      "findings": "「廿日」「庚子」「橋下」を128頁の初列で照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2ce9c78520576bd41d07bf5a6c8453b478036ce380828fe011713cf56eb36b13",
+      "result_sha256": "4e4e91085481861a7eb44a7558a5c0fdc4278086292718be782045df4debf413",
+      "target_snapshot": "versions/1160-06-before.json",
+      "result_snapshot": "versions/1160-06-after.json",
+      "findings": "本文を妨げない位置に底本の差・用語の短い訳注を設けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4e4e91085481861a7eb44a7558a5c0fdc4278086292718be782045df4debf413",
+      "result_sha256": "4e4e91085481861a7eb44a7558a5c0fdc4278086292718be782045df4debf413",
+      "target_snapshot": "versions/1160-07-before.json",
+      "result_snapshot": "versions/1160-07-after.json",
+      "findings": "本文の「橋下」と傍訓「ハシモト」を区別し、現代の所在地は比較訓読に帰した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4e4e91085481861a7eb44a7558a5c0fdc4278086292718be782045df4debf413",
+      "result_sha256": "5f8f5c2be984ac3a2057be7181f676d2ce4da3c45225e99c6356a318e551bdde",
+      "target_snapshot": "versions/1160-08-before.json",
+      "result_snapshot": "versions/1160-08-after.json",
+      "findings": "本文を読み通し、中心となる出来事が伝わる題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5f8f5c2be984ac3a2057be7181f676d2ce4da3c45225e99c6356a318e551bdde",
+      "result_sha256": "b0ec20879c5d3bf3bff99a0188a4e444802cdce8313211bb4fca69fb4d75a2eb",
+      "target_snapshot": "versions/1160-09-before.json",
+      "result_snapshot": "versions/1160-09-after.json",
+      "findings": "続きの旅程に引きつけ、停留や渡河を本文に補わず、地名の記録を平易な一文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b0ec20879c5d3bf3bff99a0188a4e444802cdce8313211bb4fca69fb4d75a2eb",
+      "result_sha256": "b0ec20879c5d3bf3bff99a0188a4e444802cdce8313211bb4fca69fb4d75a2eb",
+      "target_snapshot": "versions/1160-10-before.json",
+      "result_snapshot": "versions/1160-10-after.json",
+      "findings": "完成本文の史料対応、日付・署名・ルビ・段落のつながりを照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11512,
+      "canvas": 506,
+      "locations": "date_label_html",
+      "reading_basis": "元号辞典と底本の日条を照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "庚子",
+      "reading": "かのえね",
+      "source_id": 11512,
+      "canvas": 506,
+      "locations": "訳注",
+      "reading_basis": "国立国会図書館の六十干支表と底本の日条を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "橋下",
+      "reading": "はしもと",
+      "source_id": 11512,
+      "canvas": 506,
+      "locations": "題・本文・訳注",
+      "reading_basis": "底本影印の傍訓「ハシモト」とその翻刻を照合した。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "4d2566c452f533b474649aabe6791242f8e86c672aaeb6a69c5c73aa12439734",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      506
+    ],
+    "scan_sha256": {
+      "506": "05468f6650b76e8099babeca460d4e7e19d009eed99230704258b4669409d11a"
+    },
+    "evidence_file": "1160-facsimile-review.md",
+    "evidence_sha256": "baec40bedd9e2775544ece874cd7f53d6b044b8a0df85f61e12d5a7fc87d1205",
+    "findings": "国書DBの影印[506]で11512〜11512の全1列9字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ef1267ecdd5415ec752e2cf7cf7940ab0a18765e260bc4a369ce0963fe3819a8",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "big12.txt": "8c6a47c1ff31760b5cc85195913e26b7703112e7776cb1e78633917f02b34fe3",
+      "facsimile-contact-1.jpg": "4645ea8f8d1d61392e554b576930cd7c47af03df0b5fde3d040a64d4c6fe8f5b",
+      "fc12.txt": "088222be869f2b137880b86249faf83e231c09e6a0925b0aa1f1fa9581759766",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "4d2566c452f533b474649aabe6791242f8e86c672aaeb6a69c5c73aa12439734"
+    }
+  },
+  "final_manuscript_sha256": "b0ec20879c5d3bf3bff99a0188a4e444802cdce8313211bb4fca69fb4d75a2eb",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

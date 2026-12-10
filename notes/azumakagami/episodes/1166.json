@@ -1,0 +1,276 @@
+{
+  "number": 1166,
+  "chapter": 3,
+  "title": "黄瀬河宿の乗り換えの馬",
+  "period": "巻10・建久元年十二月二十六日",
+  "date_label": "建久元年（一一九〇）十二月二十六日",
+  "summary": "建久元年十二月二十六日、亥の刻に黄瀬河宿に着いた。乗り換えの馬などが数多く用意され、北条殿は道中の食糧を差し上げた。",
+  "translated": "2026-12-10",
+  "source_start": 11518,
+  "source_end": 11519,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十二月二十六日",
+      "heading": "十二月二十六日",
+      "weather": "丙午",
+      "source_start": 11518,
+      "source_end": 11519,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十六日、亥の刻に<ruby>黄瀬河<rt>きせがわ</rt></ruby>宿に着いた。この宿には、乗り換えの馬などが数多く用意されていた。",
+          "source_ids": [
+            11518,
+            11519
+          ],
+          "source_spans": [
+            {
+              "source_id": 11518,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 11519,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>北条殿<rt>ほうじょうどの</rt></ruby>は、道中の食糧を差し上げたという。",
+          "source_ids": [
+            11519
+          ],
+          "source_spans": [
+            {
+              "source_id": 11519,
+              "start": 5,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。",
+    "亥の刻は、今の時刻で午後十時ごろ。",
+    "「御駄餉」は、ここでは道中の食糧。底本の傍訓で読みの全体を確認できないため、ルビは付さない。"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "夜の黄瀬河宿に用意された乗り換えの馬（想像図）。",
+    "alt": "夜の黄瀬河宿を想像した挿絵。暗い川辺の宿の明かりのそばで、乗り換えの馬が待つ。くらんぽ版『吾妻鏡』第1166話。",
+    "focus_y": 0.51,
+    "file": "1166-episode.webp"
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十二月二十六日",
+  "title_html": "<ruby>黄瀬河<rt>きせがわ</rt></ruby>宿の乗り換えの馬",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "58dbe809bcf218158b03549cdc318d2ac4d61e738c019deb3190b6a68894333b",
+      "result_sha256": "58dbe809bcf218158b03549cdc318d2ac4d61e738c019deb3190b6a68894333b",
+      "target_snapshot": "versions/1166-01-before.json",
+      "result_snapshot": "versions/1166-01-after.json",
+      "findings": "影印506右128頁7〜8列の全38字を照合し、日付と到着・準備・献上および〈云云〉を割り付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "58dbe809bcf218158b03549cdc318d2ac4d61e738c019deb3190b6a68894333b",
+      "result_sha256": "dd2db61c627ffde28a1c7378cfeaeb3ebf8dfce596469e2a2f7275397d137278",
+      "target_snapshot": "versions/1166-02-before.json",
+      "result_snapshot": "versions/1166-02-after.json",
+      "findings": "到着を「着いた」とし、乗り換えの馬も続けて読めるよう語順を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "dd2db61c627ffde28a1c7378cfeaeb3ebf8dfce596469e2a2f7275397d137278",
+      "result_sha256": "dd2db61c627ffde28a1c7378cfeaeb3ebf8dfce596469e2a2f7275397d137278",
+      "target_snapshot": "versions/1166-03-before.json",
+      "result_snapshot": "versions/1166-03-after.json",
+      "findings": "丙午は国会図書館の干支表、黄瀬河と北条殿は底本の傍訓と標準欄を確認。御駄餉の読みを保留した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "dd2db61c627ffde28a1c7378cfeaeb3ebf8dfce596469e2a2f7275397d137278",
+      "result_sha256": "49484347ea939d0378611d458fcacac51722cd19b4a2d0ea87f289048c09e8a9",
+      "target_snapshot": "versions/1166-04-before.json",
+      "result_snapshot": "versions/1166-04-after.json",
+      "findings": "到着・準備と供応を二段落のまま保ち、献上を「道中の食糧を差し上げた」と言い換えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "49484347ea939d0378611d458fcacac51722cd19b4a2d0ea87f289048c09e8a9",
+      "result_sha256": "49484347ea939d0378611d458fcacac51722cd19b4a2d0ea87f289048c09e8a9",
+      "target_snapshot": "versions/1166-05-before.json",
+      "result_snapshot": "versions/1166-05-after.json",
+      "findings": "「令著」は到着として読めるようにした。御駄餉の献上者は北條殿。乗り換えの馬を北條殿が準備したとは決めない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "49484347ea939d0378611d458fcacac51722cd19b4a2d0ea87f289048c09e8a9",
+      "result_sha256": "c2a2faf9c747b7f26b8bf93938d50c981b4185e191abf801b173afdedc15876d",
+      "target_snapshot": "versions/1166-06-before.json",
+      "result_snapshot": "versions/1166-06-after.json",
+      "findings": "時刻は「午後十時ごろ」と補い、御駄餉の底本表記と読み保留を訳注にまとめた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c2a2faf9c747b7f26b8bf93938d50c981b4185e191abf801b173afdedc15876d",
+      "result_sha256": "c2a2faf9c747b7f26b8bf93938d50c981b4185e191abf801b173afdedc15876d",
+      "target_snapshot": "versions/1166-07-before.json",
+      "result_snapshot": "versions/1166-07-after.json",
+      "findings": "二十五日と二十七日の地名を混ぜず、「此所」は黄瀬河宿を指すものと読んだ。〈云云〉の伝聞を文末に残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c2a2faf9c747b7f26b8bf93938d50c981b4185e191abf801b173afdedc15876d",
+      "result_sha256": "4590fef1274a14b2a9327586a355823d18b476e72c477a6915cb96bcf10ca893",
+      "target_snapshot": "versions/1166-08-before.json",
+      "result_snapshot": "versions/1166-08-after.json",
+      "findings": "題に宿と乗り換えの馬を置き、献上者や供された食べ物の中身を推定しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4590fef1274a14b2a9327586a355823d18b476e72c477a6915cb96bcf10ca893",
+      "result_sha256": "bbfbc556d0aa0bbf9e7ac757fc968e7048008786fcf72e4520105be1af7f650e",
+      "target_snapshot": "versions/1166-09-before.json",
+      "result_snapshot": "versions/1166-09-after.json",
+      "findings": "「馬など」「この宿」「数多く」を戻し、〈云云〉は「という」で結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bbfbc556d0aa0bbf9e7ac757fc968e7048008786fcf72e4520105be1af7f650e",
+      "result_sha256": "bbfbc556d0aa0bbf9e7ac757fc968e7048008786fcf72e4520105be1af7f650e",
+      "target_snapshot": "versions/1166-10-before.json",
+      "result_snapshot": "versions/1166-10-after.json",
+      "findings": "全列の範囲、三つの出来事と時刻、底本表記、ルビの典拠および保留を確定した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11518,
+      "canvas": 506,
+      "locations": "date_label_html",
+      "reading_basis": "元号は底本の暦日と用語辞典の読みを照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 11518,
+      "canvas": 506,
+      "locations": "notes[0]",
+      "reading_basis": "刊本の日条の干支と国会図書館「六十干支表」を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "黄瀬河",
+      "reading": "きせがわ",
+      "source_id": 11518,
+      "canvas": 506,
+      "locations": "題・本文・訳注の該当する箇所",
+      "reading_basis": "底本傍訓「キセガハ」と標準欄を照合し、歴史的仮名遣いを現代の読みへ整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506",
+      "source_snapshot": "references/columns-11518.jpg",
+      "source_sha256": "812886f8f0fb59346e4f2cd55e08e1123bc1e6a9b2436510dda08e99c333c5f8",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "北条殿",
+      "reading": "ほうじょうどの",
+      "source_id": 11519,
+      "canvas": 506,
+      "locations": "題・本文・訳注の該当する箇所",
+      "reading_basis": "底本「北條殿」の傍訓「テウ」「ドノ」と翻刻標準欄「北条殿」を照合。北条の姓の慣用読みに従う。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506",
+      "source_snapshot": "references/columns-11519.jpg",
+      "source_sha256": "06fb524f7bcce4c725122994ae266c41a8e18a33dd6f5902c9025025ac4689cd",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "御駄餉",
+      "source_id": 11519,
+      "canvas": 506,
+      "status": "deferred",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506",
+      "reason": "傍訓は御（ヲン）と駄（ダ）まで確認。餉を含めた読みの全体について採用できる典拠がない。原表記を訳注に掲げる。",
+      "note": "底本の表記を保持し、訳注で理由を示した。",
+      "source_snapshot": "references/columns-11519.jpg",
+      "source_sha256": "06fb524f7bcce4c725122994ae266c41a8e18a33dd6f5902c9025025ac4689cd"
+    }
+  ],
+  "scan_verification": {
+    "scans": [
+      506
+    ],
+    "scan_sha256": {
+      "506": "05468f6650b76e8099babeca460d4e7e19d009eed99230704258b4669409d11a"
+    },
+    "evidence_file": "1166-facsimile-review.md",
+    "evidence_sha256": "a44156c4560ecdecb875aaacb0b76f10f75e14a8631b51f2487118465913d177",
+    "findings": "国書DBの影印[506]で11518〜11519の全2列38字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a7ef2c2f6d31d902eb6b043b1de6f3a0045f71579f3c11dc3444331dc61f96e5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "columns-11518.jpg": "812886f8f0fb59346e4f2cd55e08e1123bc1e6a9b2436510dda08e99c333c5f8",
+      "columns-11519.jpg": "06fb524f7bcce4c725122994ae266c41a8e18a33dd6f5902c9025025ac4689cd",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "a4225169fdb787361a925c54d30b8e073a8916b8ec68e460be8c923bd32c416a"
+    }
+  },
+  "final_manuscript_sha256": "bbfbc556d0aa0bbf9e7ac757fc968e7048008786fcf72e4520105be1af7f650e",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

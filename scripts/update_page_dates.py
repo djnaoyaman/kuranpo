@@ -36,7 +36,7 @@ def hash_hosted_images(path, source, checksum):
 
 
 def pages():
- folders = [ROOT, ROOT/'knowledge', ROOT/'azumakagami']
+ folders = [ROOT, ROOT/'knowledge', ROOT/'azumakagami', ROOT/'azumakagami-studies']
  return sorted(p.relative_to(ROOT).as_posix() for folder in folders for p in folder.glob('*.html'))
 def normalize(s):
  s=re.sub(r'(最終更新</dt><dd>)[^<]+',r'\1@UPDATE_DATE@',s)
@@ -44,6 +44,10 @@ def normalize(s):
  return re.sub(r'("dateModified"\s*:\s*")[^"]+',r'\1@UPDATE_DATE@',s)
 def fingerprint(path):
  source=(ROOT/path).read_text();h=hashlib.sha256(normalize(source).encode())
+ if path.startswith('azumakagami-studies/'):
+  for asset in ['azumakagami-studies/style.css', 'azumakagami-studies/app.js', 'assets/kuranpo-logo.svg']:
+   h.update(asset.encode());h.update((ROOT/asset).read_bytes())
+  return h.hexdigest()
  if path.startswith('azumakagami/'):
   assets = ['azumakagami/reading.css', 'azumakagami/reading.js', 'azumakagami/frame.css', 'azumakagami/frame.js',
             'assets/brand.css', 'assets/kuranpo-logo.svg', 'assets/monochrome.css', 'assets/monochrome.js']
@@ -92,3 +96,4 @@ def main():
   stamp(path,args.date);data['pages'][path]={'modified':args.date,'source_sha256':fingerprint(path)}
  MANIFEST.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n');check(args.paths)
 if __name__=='__main__':main()
+

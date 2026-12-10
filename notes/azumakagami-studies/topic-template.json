@@ -1,0 +1,25 @@
+{
+  "id": "AKS-000",
+  "slug": "template",
+  "title": "検討する問い",
+  "category": "政治",
+  "period": "原史料の日付",
+  "summary": "読者向けの短い紹介",
+  "question": "史料を読んで答える範囲",
+  "conclusion": "根拠から言える範囲",
+  "scope_note": "直接見た史料と研究経由の確認の範囲",
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "sections": [
+    {"id":"reading", "heading":"記述を読み比べる", "paragraphs":[{"text":"本文", "source_ids":["S-000"]}]}
+  ],
+  "quotes": [],
+  "claims": [
+    {"claim_id":"AKS-000-C01", "question":"問い", "finding":"確認結果", "source_ids":["S-000"], "relation":"比較材料未確認", "independence":"不明", "judgement":"留保", "limitation":"調査の限界"}
+  ],
+  "unresolved": ["残る問い"],
+  "related_episodes": [],
+  "sources": [
+    {"source_id":"S-000", "work":"書名", "title":"出典の表示名", "edition":null, "locator":"巻頁・条日付など", "source_date":null, "url":"https://example.invalid/", "access_level":"metadata_only", "verification_note":"確認内容", "short_quote":null, "independence_note":"情報の経路"}
+  ]
+}

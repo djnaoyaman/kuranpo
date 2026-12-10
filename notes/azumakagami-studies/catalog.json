@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-09",
+  "resources": [
+    {"id":"HI-SHIRYO", "title":"大日本史料総合データベース", "url":"https://wwwap.hi.u-tokyo.ac.jp/ships/w61/search", "role":"綱文・書名・本文・史料稿本の所在確認", "note":"887〜1867年は収録範囲。全期間の全文検索・画像閲覧の一律保証ではない。"},
+    {"id":"HI-DIP", "title":"史料集版面検索", "url":"https://dip-s.lab.hi.u-tokyo.ac.jp/", "role":"刊本のOCR検索と版面への参照", "note":"OCRの読み順と誤認に注意。公開APIを今回実際に使用。"},
+    {"id":"HI-API", "title":"史料集版面検索 API仕様", "url":"https://dip-s.lab.hi.u-tokyo.ac.jp/api/openapi.json", "role":"限定的な検索と書誌・該当頁の取得", "note":"取得できたことと本文の判読完了を分けて記録する。"},
+    {"id":"HI-PUBLICATION", "title":"大日本史料・史料綜覧 刊行案内", "url":"https://www.hi.u-tokyo.ac.jp/publication/dainihonshiryo_shiryosoran/", "role":"編の担当範囲と刊行状況", "note":"総覧の第5編37冊表示より新しい第38冊の書誌を別途確認。"},
+    {"id":"UTP-0538", "title":"大日本史料 第五編之三十八", "url":"https://www.utp.or.jp/book/b10170184.html", "role":"2026年刊の最新確認書誌", "note":"建長4年（1252）正月〜5月。刊行とオンライン画像公開は別。"},
+    {"id":"NIJL-AZUMA", "title":"東鑑 寛永三年刊 国書データベース", "url":"https://kokusho.nijl.ac.jp/biblio/200005040/", "role":"既存全訳の底本画像", "note":"実際のコマを記事の出典に記録する。"},
+    {"id":"NIJL-TEXT", "title":"本文データ『吾妻鏡』", "url":"https://kokubunken.repo.nii.ac.jp/records/4719", "role":"公式翻刻と冊・頁・行の照合", "note":"翻刻データの行IDと画像を区別する。前後行の重複を二重計上しない。"},
+    {"id":"HI-TERMS", "title":"史料画像データの利用条件", "url":"https://www.hi.u-tokyo.ac.jp/faq/reuse/", "role":"史料種別ごとの利用条件の確認", "note":"史料稿本画像の研究利用と掲載利用を区別。公開記事はリンクと独自考察を基本とする。"}
+  ]
+}

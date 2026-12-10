@@ -1,0 +1,281 @@
+{
+  "number": 1225,
+  "source_start": 12068,
+  "source_end": 12069,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "title": "神馬二頭の奉納と流鏑馬",
+  "summary": "鶴岡では前日と同じように奉幣があり、神馬二頭が奉納された。流鏑馬と競馬もしきたりどおりに行われた。",
+  "period": "巻11・建久二年八月十六日",
+  "date_label": "建久二年（一一九一）八月十六日",
+  "sections": [
+    {
+      "date": "八月十六日",
+      "weather": "壬辰",
+      "heading": "八月十六日",
+      "source_start": 12068,
+      "source_end": 12069,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "前日と同じように<ruby>奉幣<rt>ほうへい</rt></ruby>があり、<ruby>神馬<rt>じんめ</rt></ruby>二頭が奉納された。",
+          "source_ids": [
+            12068
+          ],
+          "source_spans": [
+            {
+              "source_id": 12068,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>流鏑馬<rt>やぶさめ</rt></ruby>と<ruby>競馬<rt>けいば</rt></ruby>は、しきたりどおりに行われた。",
+          "source_ids": [
+            12068,
+            12069
+          ],
+          "source_spans": [
+            {
+              "source_id": 12068,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 12069,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>壬辰<rt>みずのえたつ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "「前日」は鶴岡で放生会があった八月十五日を指す。奉幣は神に幣帛を供えること。神馬は神に奉る馬で、底本には「二疋」とある。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/532\">底本影印532コマ</a>",
+    "「競馬」は馬を競わせる行事。刊本の傍訓は「ケイバ」。流鏑馬と並んで、それぞれ例どおりに行われたと記す。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/532\">底本影印532コマ</a> <a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/119108.html\">八月の比較読み下し</a>"
+  ],
+  "title_html": "<ruby>神馬<rt>じんめ</rt></ruby>二頭の奉納と<ruby>流鏑馬<rt>やぶさめ</rt></ruby>",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）八月十六日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "532コマ右46頁5〜6列と前後境界、一次訳の全28字を確認。",
+      "target": "a25367809459509474e0ff8bdca4c4b10cffe21da6b542f28d31a57841880b2e",
+      "result_sha256": "a25367809459509474e0ff8bdca4c4b10cffe21da6b542f28d31a57841880b2e",
+      "target_snapshot": "versions/1225-01-before.json",
+      "result_snapshot": "versions/1225-01-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "奉幣と神馬の奉納、流鏑馬・競馬を二段落にし、記事の日付は見出しに置いた。",
+      "target": "a25367809459509474e0ff8bdca4c4b10cffe21da6b542f28d31a57841880b2e",
+      "result_sha256": "43654f1d95d56ee46996c5630b3c47e8d67eb1cf65ed00a2ffa475243c7970fd",
+      "target_snapshot": "versions/1225-02-before.json",
+      "result_snapshot": "versions/1225-02-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "『昨』と前日の記事、神馬二疋の数と表記を照合。",
+      "target": "43654f1d95d56ee46996c5630b3c47e8d67eb1cf65ed00a2ffa475243c7970fd",
+      "result_sha256": "43654f1d95d56ee46996c5630b3c47e8d67eb1cf65ed00a2ffa475243c7970fd",
+      "target_snapshot": "versions/1225-03-before.json",
+      "result_snapshot": "versions/1225-03-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "奉幣と神馬に傍訓を反映し、奉納者の名を本文に補わない表現に整えた。",
+      "target": "43654f1d95d56ee46996c5630b3c47e8d67eb1cf65ed00a2ffa475243c7970fd",
+      "result_sha256": "f57e3f175adaebd7d086227f335141ded2e9ef488c9c4f465815b4efe87a802a",
+      "target_snapshot": "versions/1225-04-before.json",
+      "result_snapshot": "versions/1225-04-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "『流鏑』から次列の『馬』への続き、競馬との並びを照合。",
+      "target": "f57e3f175adaebd7d086227f335141ded2e9ef488c9c4f465815b4efe87a802a",
+      "result_sha256": "f57e3f175adaebd7d086227f335141ded2e9ef488c9c4f465815b4efe87a802a",
+      "target_snapshot": "versions/1225-05-before.json",
+      "result_snapshot": "versions/1225-05-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "二つの行事に傍訓を付けて並びを明示し、奉納と流鏑馬を題にした。",
+      "target": "f57e3f175adaebd7d086227f335141ded2e9ef488c9c4f465815b4efe87a802a",
+      "result_sha256": "2bc7987d166ef176d41440eaf056062664a9878b6c2b4059792aad5559dac24c",
+      "target_snapshot": "versions/1225-06-before.json",
+      "result_snapshot": "versions/1225-06-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "競馬のケイバと流鏑馬のヤブサメを傍訓で確認。原文にない周期や時刻を加えていない。",
+      "target": "2bc7987d166ef176d41440eaf056062664a9878b6c2b4059792aad5559dac24c",
+      "result_sha256": "2bc7987d166ef176d41440eaf056062664a9878b6c2b4059792aad5559dac24c",
+      "target_snapshot": "versions/1225-07-before.json",
+      "result_snapshot": "versions/1225-07-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "壬辰の典拠、前日の放生会、現代の読者向けの奉幣・競馬の説明を注記した。",
+      "target": "2bc7987d166ef176d41440eaf056062664a9878b6c2b4059792aad5559dac24c",
+      "result_sha256": "2e0ca87a0791a0d5575cc23cd779ebea9397ae910afc4666672c31eb7ccb441b",
+      "target_snapshot": "versions/1225-08-before.json",
+      "result_snapshot": "versions/1225-08-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "紹介文と二段落を読み直し、前日と同じ奉幣と例に従う二行事を明瞭にした。",
+      "target": "2e0ca87a0791a0d5575cc23cd779ebea9397ae910afc4666672c31eb7ccb441b",
+      "result_sha256": "4ed14d0afb7e91164a2f0a53f33108597d472731ea41c6b721bbd1469a4f0e81",
+      "target_snapshot": "versions/1225-09-before.json",
+      "result_snapshot": "versions/1225-09-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "最終の全字・ルビを照合し、正式生成器で原文2列、八月十六日壬辰、前後話リンクを検査。",
+      "target": "4ed14d0afb7e91164a2f0a53f33108597d472731ea41c6b721bbd1469a4f0e81",
+      "result_sha256": "4ed14d0afb7e91164a2f0a53f33108597d472731ea41c6b721bbd1469a4f0e81",
+      "target_snapshot": "versions/1225-10-before.json",
+      "result_snapshot": "versions/1225-10-after.json"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "status": "confirmed",
+      "source_id": 12068,
+      "canvas": 532,
+      "reading_basis": "刊本の傍訓「ホウヘイ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/532",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "status": "confirmed",
+      "source_id": 12068,
+      "canvas": 532,
+      "reading_basis": "刊本の傍訓「ジンメ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/532",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "status": "confirmed",
+      "source_id": 12068,
+      "canvas": 532,
+      "reading_basis": "刊本の傍訓「ヤブサメ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/532",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "競馬",
+      "reading": "けいば",
+      "status": "confirmed",
+      "source_id": 12069,
+      "canvas": 532,
+      "reading_basis": "刊本の傍訓「ケイバ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/532",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "壬辰",
+      "reading": "みずのえたつ",
+      "status": "confirmed",
+      "source_id": 12068,
+      "canvas": 532,
+      "reading_basis": "国立国会図書館六十干支表または元号辞典に照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "status": "confirmed",
+      "source_id": 12068,
+      "canvas": 532,
+      "reading_basis": "国立国会図書館六十干支表または元号辞典に照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "4ed14d0afb7e91164a2f0a53f33108597d472731ea41c6b721bbd1469a4f0e81",
+  "scan_verification": {
+    "scans": [
+      532
+    ],
+    "scan_sha256": {
+      "532": "55c6c2e704935f1feb3cf83827a796639f538d8c4b8c3d7a92bfe86b3aad6e71"
+    },
+    "evidence_file": "1225-facsimile-review.md",
+    "evidence_sha256": "c9969c28e9579b63761effa5ce3daab2d2a23714042d074d5f768d08eadbf099",
+    "findings": "532コマ右46頁5〜6列2列28字を実見し、前12067と次12070を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c0c42c4bd694ed5d9cfa3be0e11c6af6301afe0b7d96827c927adbfa9227c7de",
+    "source_prefix_sha256": "a7ca0080366eb9b8525ccdc9d1353af23c9d453d22d2571f796b40f5eb04d374",
+    "preliminary_checkpoint_sha256": "76256ed03e67b53717f5504032bca2569225ce5fe960578b458a996af3c70ac8",
+    "facsimile_review_sha256": "c9969c28e9579b63761effa5ce3daab2d2a23714042d074d5f768d08eadbf099"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "status": "illustration_not_started",
+    "paragraph": "p-01",
+    "source_id": 12068,
+    "source_excerpt": "被進神馬二疋",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/532",
+    "scene": "神馬二頭の奉納を題材にする想像図。馬の姿、毛色、綱、場所は未確定。後段の流鏑馬・競馬を同じ場面に描かない。"
+  },
+  "image": {
+    "file": "1225-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "神馬二頭の奉納（想像図）。",
+    "alt": "木造の建物の前に茶色と黒っぽい馬が並び、白い衣の人が引き綱を持つ。くらんぽ版『吾妻鏡』第1225話、神馬奉納の想像図。",
+    "focus_y": 0.55
+  }
+}

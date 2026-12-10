@@ -1,0 +1,211 @@
+{
+  "number": 1168,
+  "source_start": 11521,
+  "source_end": 11521,
+  "title": "酒勾",
+  "period": "巻10・建久元年十二月二十八日",
+  "date_label": "建久元年（一一九〇）十二月二十八日",
+  "summary": "頼朝が鎌倉へ戻る道中。十二月二十八日の記事には、酒勾の地名だけが残る。",
+  "sections": [
+    {
+      "date": "十二月二十八日",
+      "weather": "戊申",
+      "heading": "十二月二十八日",
+      "source_start": 11521,
+      "source_end": 11521,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>酒勾<rt>さかわ</rt></ruby>。",
+          "source_ids": [
+            11521
+          ],
+          "source_spans": [
+            {
+              "source_id": 11521,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>戊申<rt>つちのえさる</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "酒勾は底本の傍訓で「サカワ」。前日の記録は<ruby>竹下<rt>たけのした</rt></ruby>。翌日は酒勾の宿をたったことが記される。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506\">底本影印506コマ</a>"
+  ],
+  "reading_holds": [],
+  "translated": "2026-12-10",
+  "chapter": 3,
+  "scan_verification": {
+    "scans": [
+      506
+    ],
+    "findings": "506コマ右128頁10列。廿八日・戊申・酒勾と小字サカワを確認。前後は竹下・廿九日条。",
+    "scan_sha256": {
+      "506": "05468f6650b76e8099babeca460d4e7e19d009eed99230704258b4669409d11a"
+    }
+  },
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "target": "十二月二十八日条の範囲と出来事の順序",
+      "findings": "日付を見出し、記事を地名一語とする。前後の日条の情報は本文の外へ置く構成を採用。",
+      "source_before": {
+        "file": "editorial/preliminary-1168-1170/1168.json",
+        "sha256": "ffccceb189c1610d2cb8a1cdfcd8576f803bfca3e168c7fb0959870274081c3d"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-rev-1.json",
+        "sha256": "f3ea7a115d46a1979218ce0a1314ca24345a5a4f3c7b19959a384232fe1eb165"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "target": "506コマ右128頁10列の全記載",
+      "findings": "廿八日と戊申を日付欄・干支へ移し、酒勾の一語を本文へ。割注と続きの記述がないこと、前後は11520・11522と確認。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-rev-1.json",
+        "sha256": "f3ea7a115d46a1979218ce0a1314ca24345a5a4f3c7b19959a384232fe1eb165"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-proof-1.json",
+        "sha256": "f3ea7a115d46a1979218ce0a1314ca24345a5a4f3c7b19959a384232fe1eb165"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "target": "初めて読む人のための検索用紹介文",
+      "findings": "紹介文では頼朝と旅の方向を先に示し、日条本文は酒勾の短い記録のままとした。紹介文と訳文の役割を明確にした。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-proof-1.json",
+        "sha256": "f3ea7a115d46a1979218ce0a1314ca24345a5a4f3c7b19959a384232fe1eb165"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-rev-2.json",
+        "sha256": "93bf9c7ec5e0374785440a0f1b9ae781ea048d9b955fa0740dd91e0a0dbacf54"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "target": "酒勾と前日条の竹下の字形・傍訓",
+      "findings": "酒勾に「さかわ」、訳注内の竹下に「たけのした」。506コマの本文と、翻刻11521・11520の傍訓欄へ戻って照合。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-rev-2.json",
+        "sha256": "93bf9c7ec5e0374785440a0f1b9ae781ea048d9b955fa0740dd91e0a0dbacf54"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-proof-2.json",
+        "sha256": "1384e5dd6d5f6a802b2d27bb01629bcbef621f5571816624d2e58a411363416b"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "target": "地名中心の日条と訳注の音読",
+      "findings": "地名を読み終えたところで本文を閉じる。訳注の前日の地名のあとに句点を置き、翌日への移りを聞き分けられるようにした。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-proof-2.json",
+        "sha256": "1384e5dd6d5f6a802b2d27bb01629bcbef621f5571816624d2e58a411363416b"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-rev-3.json",
+        "sha256": "716ba3a09aae30f109c1a71c36ea30558a270da0e7120e7d31ea37fb9054800c"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "target": "建久元年・十二月二十八日・干支",
+      "findings": "日付・翻刻の暦日注・本文の戊申を対応させた。場所一語のため、主語を補う範囲は紹介文だけと確認。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-rev-3.json",
+        "sha256": "716ba3a09aae30f109c1a71c36ea30558a270da0e7120e7d31ea37fb9054800c"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-proof-3.json",
+        "sha256": "716ba3a09aae30f109c1a71c36ea30558a270da0e7120e7d31ea37fb9054800c"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "target": "訳注の結び",
+      "findings": "翌条に書かれた動作を具体的に示し、「記録が始まる」という抽象的な言い回しを整理した。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-proof-3.json",
+        "sha256": "716ba3a09aae30f109c1a71c36ea30558a270da0e7120e7d31ea37fb9054800c"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-rev-4.json",
+        "sha256": "e6c1f053458852021294eefc12e63e07012b1ce917aa9351faa0f207033628c2"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "target": "廿八日条の省略と翌条との関係",
+      "findings": "廿八日条に宿泊や到着という動詞はない。翌日については「令出酒勾宿給」と訳注のたったことが対応する。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-rev-4.json",
+        "sha256": "e6c1f053458852021294eefc12e63e07012b1ce917aa9351faa0f207033628c2"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-proof-4.json",
+        "sha256": "e6c1f053458852021294eefc12e63e07012b1ce917aa9351faa0f207033628c2"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "target": "前話の竹下と次話の鎌倉到着を含む通読",
+      "findings": "竹下から酒勾、翌朝に宿をたって鎌倉へ、という三話のつながりを確認。地名一語で閉じたまま次話を読める。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-proof-4.json",
+        "sha256": "e6c1f053458852021294eefc12e63e07012b1ce917aa9351faa0f207033628c2"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-rev-5.json",
+        "sha256": "e6c1f053458852021294eefc12e63e07012b1ce917aa9351faa0f207033628c2"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "target": "最終稿と506コマ右の酒勾・小字",
+      "findings": "第五推敲後に影印の廿八日・戊申・酒勾と傍訓、訳注の冒頭、ルビの閉じ、原文対応範囲を再照合した。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1168-rev-5.json",
+        "sha256": "e6c1f053458852021294eefc12e63e07012b1ce917aa9351faa0f207033628c2"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1168-proof-5.json",
+        "sha256": "d73755dfcebb2aff6f5fb634a49f7a0dadd215d7acc89ab70985bee61e2003b5"
+      }
+    }
+  ],
+  "final_manuscript_sha256": "cf077dd0d02d8d1f7bba9a55dfa85c91ebf841fa76fbe70fc01ed87909791bb8",
+  "image": {
+    "file": "1168-episode.webp",
+    "caption": "酒勾と記された日の野道（想像図）。",
+    "alt": "枯れ草の残る平地の土道が茅葺きの家々へ延びる。くらんぽ版『吾妻鏡』第1168話の酒勾の挿絵。",
+    "focus_y": 0.5,
+    "after_paragraph": "p-01"
+  }
+}

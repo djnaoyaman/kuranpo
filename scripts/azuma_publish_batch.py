@@ -45,7 +45,7 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久元年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久[元二]年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
@@ -59,6 +59,8 @@ def volume_info(e):
         year = "1185"
     elif era == "建久元年":
         year = "1190"
+    elif era == "建久二年":
+        year = "1191"
     elif era.startswith("文治"):
         year = str(1185 + "元二三四五六".index(era[2]))
     else:
@@ -126,7 +128,12 @@ VOLUME_NINE_START = 8514
 VOLUME_TEN_TRANSITION_SCANS = (439, 442, 442, 442)
 VOLUME_NINE_END = 9987
 VOLUME_TEN_START = 9990
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END}
+# 書誌200005040。巻十尾題11523は506コマ右。巻十一扉11524–11525と
+# 日条の月見出し11526は509コマ左。507–508コマには日条なし。
+VOLUME_ELEVEN_TRANSITION_SCANS = (506, 509, 509, 509)
+VOLUME_TEN_END = 11523
+VOLUME_ELEVEN_START = 11526
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END}
 VOLUME_STARTS = {
     5: (VOLUME_FIVE_START, "文治元年"),
     6: (VOLUME_SIX_START, "文治二年"),
@@ -134,6 +141,7 @@ VOLUME_STARTS = {
     8: (VOLUME_EIGHT_START, "文治四年"),
     9: (VOLUME_NINE_START, "文治五年"),
     10: (VOLUME_TEN_START, "文治六年"),
+    11: (VOLUME_ELEVEN_START, "建久二年"),
 }
 
 
@@ -146,6 +154,7 @@ def transition_scans(volume):
         8: VOLUME_EIGHT_TRANSITION_SCANS,
         9: VOLUME_NINE_TRANSITION_SCANS,
         10: VOLUME_TEN_TRANSITION_SCANS,
+        11: VOLUME_ELEVEN_TRANSITION_SCANS,
     }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
@@ -196,6 +205,14 @@ def paratext_original(line):
         source = printed
     if line.get("id") == VOLUME_TEN_START - 2:
         need(source == "新刊吾妻鏡卷第十", "巻十巻題の底本字形が未照合")
+    volume_titles = {VOLUME_TEN_END: "新刊吾妻鏡巻第十", VOLUME_ELEVEN_START - 2: "新刊吾妻鏡巻第十一"}
+    title = volume_titles.get(line.get("id"))
+    if title is not None:
+        printed = line.get("printed_reading")
+        need(source == title and printed == title.replace("巻", "卷"), "巻十尾題・巻十一巻題の底本字形が未照合")
+        source = printed
+    if line.get("id") == VOLUME_ELEVEN_START - 1:
+        need(source == "△建久二年△辛亥", "巻十一の年記が未照合")
     return source.replace("△", "　")
 
 

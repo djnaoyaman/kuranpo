@@ -1,0 +1,217 @@
+{
+  "number": 1169,
+  "source_start": 11522,
+  "source_end": 11522,
+  "title": "鎌倉へ帰る",
+  "period": "巻10・建久元年十二月二十九日",
+  "date_label": "建久元年（一一九〇）十二月二十九日",
+  "summary": "夜明け前に頼朝が酒勾の宿をたつ。同じ日の酉の刻、鎌倉に着いたと記される。",
+  "sections": [
+    {
+      "date": "十二月二十九日",
+      "weather": "己酉",
+      "heading": "十二月二十九日",
+      "source_start": 11522,
+      "source_end": 11522,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は夜明け前の五更に、<ruby>酒勾<rt>さかわ</rt></ruby>の宿をたった。<ruby>酉<rt>とり</rt></ruby>の刻に鎌倉へ着いたという。",
+          "source_ids": [
+            11522
+          ],
+          "source_spans": [
+            {
+              "source_id": 11522,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "五更は夜を五つに分けたうちの最後。酉の刻は夕刻。酒勾の読みは傍訓「サカワ」。頼朝は帰路の文脈から補った。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506\">底本影印506コマ</a>",
+    "公式翻刻の年号欄は建久二年。暦日注と巻十末の影印に従い、建久元年十二月二十九日とした。建久二年の年記は次の巻十一の巻頭にある。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506\">底本影印506コマ</a> <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/509\">底本影印509コマ</a>"
+  ],
+  "reading_holds": [],
+  "translated": "2026-12-10",
+  "chapter": 3,
+  "volume_end": {
+    "source_id": 11523,
+    "translation": "新刊『吾妻鏡』巻第十。",
+    "review_evidence": "NIJL書誌200005040・506コマ右128頁12列、校正台帳の第1169話"
+  },
+  "scan_verification": {
+    "scans": [
+      506
+    ],
+    "findings": "506コマ右128頁11列の日条末、右12列の独立尾題を確認。建久二年の年記は509コマ左1頁2列。",
+    "scan_sha256": {
+      "506": "05468f6650b76e8099babeca460d4e7e19d009eed99230704258b4669409d11a"
+    }
+  },
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "target": "出立から鎌倉到着までの並び",
+      "findings": "前半を五更の出立、後半を酉の刻の到着とし、半日を隔てた二つの時刻の順序を保つ。",
+      "source_before": {
+        "file": "editorial/preliminary-1168-1170/1169.json",
+        "sha256": "53a016104c58a61b110daaed8a8a87ee38f9be71e7e4baef2b05a6885a801477"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-rev-1.json",
+        "sha256": "1bafe3c4792320d7b12bcc1acd12bf2f6f7dc67c979636dc143eba34e8fa4824"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "target": "506コマ右11列本文と12列尾題",
+      "findings": "廿九日・五更・酒勾宿・酉剋・鎌倉・云云を照合。12列目の巻十尾題は別枠へ移し、日条の原文対応を11列のまま保持。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-rev-1.json",
+        "sha256": "1bafe3c4792320d7b12bcc1acd12bf2f6f7dc67c979636dc143eba34e8fa4824"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-proof-1.json",
+        "sha256": "4459abc54a93999a07a4d8624128574affea780b74335219d73cf0025184d1e5"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "target": "主語と出立動作の置き方",
+      "findings": "初めに頼朝を示し、読者が酒勾を通る人物を追えるようにした。着地は原文どおり鎌倉。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-proof-1.json",
+        "sha256": "4459abc54a93999a07a4d8624128574affea780b74335219d73cf0025184d1e5"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-rev-2.json",
+        "sha256": "0d33743a14280075ef7a33afba795dca59ad73ae693a0d70435b426898945a0b"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "target": "酒勾の字形、鎌倉、頼朝の補い",
+      "findings": "本文の酒勾・鎌倉と前日の酒勾を照合。頼朝の名はこの列に直接出ないため、訳注で文脈から補ったと明示。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-rev-2.json",
+        "sha256": "0d33743a14280075ef7a33afba795dca59ad73ae693a0d70435b426898945a0b"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-proof-2.json",
+        "sha256": "9fd5a42973a431b18de631aa888aeb9285bc2c0ad6629da5080fc6605e78650b"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "target": "二つの時刻をおのおのの動詞へつなぐ音読",
+      "findings": "初文の五更と出立、次文の酉の刻と到着を交互に追える。終止で伝聞を示し、地名の説明は訳注へ残す。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-proof-2.json",
+        "sha256": "9fd5a42973a431b18de631aa888aeb9285bc2c0ad6629da5080fc6605e78650b"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-rev-3.json",
+        "sha256": "9fd5a42973a431b18de631aa888aeb9285bc2c0ad6629da5080fc6605e78650b"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "target": "廿九日己酉・巻十末の年号・二つの時刻",
+      "findings": "廿九日己酉と暦日注の建久元年を採用。公式翻刻の年号欄にある建久二年は次巻の年記位置と照らして注記し、本文に年越しを補わない。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-rev-3.json",
+        "sha256": "9fd5a42973a431b18de631aa888aeb9285bc2c0ad6629da5080fc6605e78650b"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-proof-3.json",
+        "sha256": "9fd5a42973a431b18de631aa888aeb9285bc2c0ad6629da5080fc6605e78650b"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "target": "章末の出立と到着、紹介文の余韻",
+      "findings": "本文の終わりは鎌倉に着いたと伝える一文。紹介文でも二つの時刻の間に、旅の描写や経路を付け加えなかった。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-proof-3.json",
+        "sha256": "9fd5a42973a431b18de631aa888aeb9285bc2c0ad6629da5080fc6605e78650b"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-rev-4.json",
+        "sha256": "852f452d34ec2353fbb7bee218bb05efa19d161075995cec367ccc4ee2119d80"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "target": "五更と酉剋の語義、了義の云云",
+      "findings": "夜の最後の区分と夕刻を区別し、酉剋を「酉の刻」、云云を「という」と訳した。旅の所要時刻を現代の定時で断定しない。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-rev-4.json",
+        "sha256": "852f452d34ec2353fbb7bee218bb05efa19d161075995cec367ccc4ee2119d80"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-proof-4.json",
+        "sha256": "852f452d34ec2353fbb7bee218bb05efa19d161075995cec367ccc4ee2119d80"
+      }
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "target": "酒勾の短い前話から正月一日条までを通読",
+      "findings": "前話の地名と翌朝の出立がつながる。同日末尾の伝聞で締め、続く尾題・扉・年記を次の本文から見分けられる構成を保持。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-proof-4.json",
+        "sha256": "852f452d34ec2353fbb7bee218bb05efa19d161075995cec367ccc4ee2119d80"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-rev-5.json",
+        "sha256": "852f452d34ec2353fbb7bee218bb05efa19d161075995cec367ccc4ee2119d80"
+      }
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "target": "最終稿・影印の日条末と巻十尾題",
+      "findings": "第五推敲後に五更、酒勾宿、酉剋、著御鎌倉、伝聞の云云を11列で照合。末尾の字形「卷」は12列で別に確認。",
+      "source_before": {
+        "file": "verification/text-review-20261210-0220/1169-rev-5.json",
+        "sha256": "852f452d34ec2353fbb7bee218bb05efa19d161075995cec367ccc4ee2119d80"
+      },
+      "source_after": {
+        "file": "verification/text-review-20261210-0220/1169-proof-5.json",
+        "sha256": "941ddd294843d6f11f9e8ad7f4c1776058a0e687d4e169d61d976c11029153f1"
+      }
+    }
+  ],
+  "final_manuscript_sha256": "d3cce27595e1c53ec89a59e28fd113b38a65dda0d9ada217a2692ae4c5db5244",
+  "image": {
+    "file": "1169-episode.webp",
+    "caption": "鎌倉へ下る夕刻の道（想像図）。",
+    "alt": "夕映えの海と丘を遠くに望み、曲がる土道が里へ下る。くらんぽ版『吾妻鏡』第1169話の鎌倉帰着の挿絵。",
+    "focus_y": 0.54,
+    "after_paragraph": "p-01"
+  }
+}

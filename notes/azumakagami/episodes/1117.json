@@ -1,0 +1,331 @@
+{
+  "number": 1117,
+  "chapter": 3,
+  "title": "橋本の宿駅で交わした連歌",
+  "period": "巻10・建久元年十月十八日",
+  "date_label": "建久元年（一一九〇）十月十八日",
+  "summary": "橋本の宿駅では遊女たちが大勢集まり、贈り物があった。その前に交わされた連歌を『吾妻鏡』は伝える。",
+  "translated": "2026-12-10",
+  "source_start": 10899,
+  "source_end": 10903,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十月十八日",
+      "heading": "十月十八日",
+      "weather": "己亥",
+      "source_start": 10899,
+      "source_end": 10900,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>橋本<rt>はしもと</rt></ruby>の宿駅に、<ruby>遊女<rt>ゆうじょ</rt></ruby>たちが大勢集まった。多くの贈り物があったという。これに先立って、<ruby>連歌<rt>れんが</rt></ruby>が交わされた。",
+          "source_ids": [
+            10899,
+            10900
+          ],
+          "source_spans": [
+            {
+              "source_id": 10899,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 10900,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "十月十八日",
+      "heading": "橋本の連歌",
+      "weather": "",
+      "source_start": 10901,
+      "source_end": 10903,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-02",
+          "html": "はしもとの君にはなにかわたすべき",
+          "source_ids": [
+            10901
+          ],
+          "source_spans": [
+            {
+              "source_id": 10901,
+              "start": 0,
+              "end": 17
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-03",
+          "html": "平の<ruby>景時<rt>かげとき</rt></ruby>",
+          "source_ids": [
+            10902
+          ],
+          "source_spans": [
+            {
+              "source_id": 10902,
+              "start": 0,
+              "end": 20
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-04",
+          "html": "たゞそまがはのくれてすきばや",
+          "source_ids": [
+            10903
+          ],
+          "source_spans": [
+            {
+              "source_id": 10903,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>己亥<rt>つちのとい</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「橋本の君には何を渡そうか」と詠む。「そまがはのくれてすきばや」は、川を過ぎて行きたいという趣意を読み取れるが、「くれて」の掛かり方は確定しないため、句は底本の仮名のまま掲げた。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/480\">底本影印</a>",
+    "底本では「平景時」が二つの句の間で字下げされている。前後の句の作者を割り振らず、版面に従って記した。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/480\">底本影印</a> <a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/119010.html\">比較訓読</a>"
+  ],
+  "image": {
+    "file": "1117-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "橋本の宿駅で遊女たちが集まった（想像図）。",
+    "alt": "夕暮れの川辺で、女性たちと旅装の人物が小舟の近くで向き合う。くらんぽ版『吾妻鏡』第1117話の創作挿絵。",
+    "focus_y": 0.54
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十月十八日",
+  "title_html": "橋本の宿駅で交わした<ruby>連歌<rt>れんが</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b9b8ece607e99fd83e04b828e80ddc656e3f5963b9db06e721b7864214a9d335",
+      "result_sha256": "44fe80b64535d0cb1322aac32862a2247db60ec861c4da9e06fc7ba47e5ad8cc",
+      "target_snapshot": "versions/1117-01-before.json",
+      "result_snapshot": "versions/1117-01-after.json",
+      "findings": "底本列ごとの字句と段落の全字対応、前後の日条境界を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "44fe80b64535d0cb1322aac32862a2247db60ec861c4da9e06fc7ba47e5ad8cc",
+      "result_sha256": "4ac1f8f406994590c138857c831d91978421f7a7c10eef3388af1a87af2238cd",
+      "target_snapshot": "versions/1117-02-before.json",
+      "result_snapshot": "versions/1117-02-after.json",
+      "findings": "日条の第一段落を整え、開頭にこの日の出来事とその主体を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4ac1f8f406994590c138857c831d91978421f7a7c10eef3388af1a87af2238cd",
+      "result_sha256": "4ac1f8f406994590c138857c831d91978421f7a7c10eef3388af1a87af2238cd",
+      "target_snapshot": "versions/1117-03-before.json",
+      "result_snapshot": "versions/1117-03-after.json",
+      "findings": "暦日・干支・傍訓の読みを影印・六十干支表と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4ac1f8f406994590c138857c831d91978421f7a7c10eef3388af1a87af2238cd",
+      "result_sha256": "c547d8ce4cc78ff7565f5a73b5090909c72a8b0a1049100f0d49adb73ac56086",
+      "target_snapshot": "versions/1117-04-before.json",
+      "result_snapshot": "versions/1117-04-after.json",
+      "findings": "底本のひらがなによる二句を復元し、景時名の位置を動かさず、別々に読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c547d8ce4cc78ff7565f5a73b5090909c72a8b0a1049100f0d49adb73ac56086",
+      "result_sha256": "c547d8ce4cc78ff7565f5a73b5090909c72a8b0a1049100f0d49adb73ac56086",
+      "target_snapshot": "versions/1117-05-before.json",
+      "result_snapshot": "versions/1117-05-after.json",
+      "findings": "橋本の遊女の群参・贈り物と、先行する連歌の順を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c547d8ce4cc78ff7565f5a73b5090909c72a8b0a1049100f0d49adb73ac56086",
+      "result_sha256": "4724e6b0456ba251e940b049663e624a448da8ba45a76be99a7416a1d7225fb8",
+      "target_snapshot": "versions/1117-06-before.json",
+      "result_snapshot": "versions/1117-06-after.json",
+      "findings": "本文を妨げない位置に底本の差・用語の短い訳注を設けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4724e6b0456ba251e940b049663e624a448da8ba45a76be99a7416a1d7225fb8",
+      "result_sha256": "4724e6b0456ba251e940b049663e624a448da8ba45a76be99a7416a1d7225fb8",
+      "target_snapshot": "versions/1117-07-before.json",
+      "result_snapshot": "versions/1117-07-after.json",
+      "findings": "書き添えの平景時を別行で確認。各句の作者の割当てと第二句の掛かり方を保留する訳注を読み直した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4724e6b0456ba251e940b049663e624a448da8ba45a76be99a7416a1d7225fb8",
+      "result_sha256": "e2008a3684bf4fb4507cb2fc7abbfaa0d21e1677d6a5e456d10a3a8bcd9e7fc2",
+      "target_snapshot": "versions/1117-08-before.json",
+      "result_snapshot": "versions/1117-08-after.json",
+      "findings": "本文を読み通し、中心となる出来事が伝わる題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e2008a3684bf4fb4507cb2fc7abbfaa0d21e1677d6a5e456d10a3a8bcd9e7fc2",
+      "result_sha256": "e880093f8b44a513b3da4e59788245789bb3a832452a5e33699bdc10282c9711",
+      "target_snapshot": "versions/1117-09-before.json",
+      "result_snapshot": "versions/1117-09-after.json",
+      "findings": "説明は訳注へ移し、二句を版面の順序で保持して贈答の情景を短く叙述した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e880093f8b44a513b3da4e59788245789bb3a832452a5e33699bdc10282c9711",
+      "result_sha256": "e880093f8b44a513b3da4e59788245789bb3a832452a5e33699bdc10282c9711",
+      "target_snapshot": "versions/1117-10-before.json",
+      "result_snapshot": "versions/1117-10-after.json",
+      "findings": "完成本文の史料対応、日付・署名・ルビ・段落のつながりを照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 10899,
+      "canvas": 480,
+      "locations": "date_label_html",
+      "reading_basis": "元号辞典と底本の日条を照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "己亥",
+      "reading": "つちのとい",
+      "source_id": 10899,
+      "canvas": 480,
+      "locations": "訳注",
+      "reading_basis": "国立国会図書館の六十干支表と底本の日条を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "橋本",
+      "reading": "はしもと",
+      "source_id": 10899,
+      "canvas": 480,
+      "locations": "題・本文・訳注",
+      "reading_basis": "底本の傍訓を確認し、仮名遣いと必要な助詞を現代の表記に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/480",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e6984e0fbc8e2dddb9e0c74728028b4c10273d6fba716eada655189614db4e0e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "遊女",
+      "reading": "ゆうじょ",
+      "source_id": 10899,
+      "canvas": 480,
+      "locations": "題・本文・訳注",
+      "reading_basis": "底本の傍訓を確認し、仮名遣いと必要な助詞を現代の表記に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/480",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e6984e0fbc8e2dddb9e0c74728028b4c10273d6fba716eada655189614db4e0e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "連歌",
+      "reading": "れんが",
+      "source_id": 10900,
+      "canvas": 480,
+      "locations": "題・本文・訳注",
+      "reading_basis": "底本の傍訓を確認し、仮名遣いと必要な助詞を現代の表記に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/480",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e6984e0fbc8e2dddb9e0c74728028b4c10273d6fba716eada655189614db4e0e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source_id": 10902,
+      "canvas": 480,
+      "locations": "題・本文・訳注",
+      "reading_basis": "底本の傍訓を確認し、仮名遣いと必要な助詞を現代の表記に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/480",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "e6984e0fbc8e2dddb9e0c74728028b4c10273d6fba716eada655189614db4e0e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      480
+    ],
+    "scan_sha256": {
+      "480": "efa0239ea03c0c11d53a0c044180331703e0dcf73e74f7d8bec8151c9e68994e"
+    },
+    "evidence_file": "1117-facsimile-review.md",
+    "evidence_sha256": "017fca28405210d2e9f132825e100372174234e973487e2531a7d773157e81c0",
+    "findings": "国書DBの影印[480]で10899〜10903の全5列85字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fa4e8570c0655615ab2ee899621c10f8c4b0280478e6fd5230878468e8935f7a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "big10.html": "1d6cfdccd05c18706377290c6fb535284106957c61bf1e8d65a7d51ca46fd03d",
+      "facsimile-contact-1.jpg": "afe1cfd9371ecf2b2a7c20692eb26b576bad7fae5ed51cc3e14245df497bd33c",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "e6984e0fbc8e2dddb9e0c74728028b4c10273d6fba716eada655189614db4e0e"
+    }
+  },
+  "final_manuscript_sha256": "e880093f8b44a513b3da4e59788245789bb3a832452a5e33699bdc10282c9711",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

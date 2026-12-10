@@ -1,0 +1,290 @@
+{
+  "number": 1242,
+  "title": "大姫の容体が戻る",
+  "summary": "大姫の具合がもとに戻った。記事は、このところ祈りがささげられていたことと、邪気による不調とされたことを伝える。",
+  "source_start": 12145,
+  "source_end": 12146,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "period": "巻11・建久二年十一月八日",
+  "date_label": "建久二年（一一九一）十一月八日",
+  "sections": [
+    {
+      "date": "十一月八日",
+      "heading": "十一月八日",
+      "weather": "癸丑",
+      "source_start": 12145,
+      "source_end": 12146,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>大姫<rt>おおひめ</rt></ruby>の具合はもとに戻った。このところ、熱心に祈りがささげられていた。『吾妻鏡』は、この不調を<ruby>邪気<rt>じゃき</rt></ruby>によるものと伝えている。",
+          "source_spans": [
+            {
+              "source_id": 12145,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 12146,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "source_ids": [
+            12145,
+            12146
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "底本の<ruby>御不例<rt>ごふれい</rt></ruby>はお加減が悪いこと、<ruby>復本<rt>ふくほん</rt></ruby>はもとの調子に戻ること。<ruby>懇祈<rt>こんき</rt></ruby>は熱心に祈ること。「御邪氣」は、この日条で不調を説明する言葉。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/535\">底本影印535コマ</a>"
+  ],
+  "title_html": "<ruby>大姫<rt>おおひめ</rt></ruby>の容体が戻る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）十一月八日",
+  "image": {
+    "file": "1242-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大姫の回復の記事に寄せた想像図。",
+    "alt": "木の廊の向こうに葉の残る木と枯草が見え、やわらかな光が室内の板床に差し込む。くらんぽ版『吾妻鏡』第1242話、大姫の回復の記事に寄せた想像図。",
+    "focus_y": 0.55,
+    "caption_html": "大姫の回復の記事に寄せた想像図。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e54cd48c7210ffc73aeaf675b0127e2222b80836021c27c712f022fb299dea45",
+      "result_sha256": "e54cd48c7210ffc73aeaf675b0127e2222b80836021c27c712f022fb299dea45",
+      "target_snapshot": "versions/1242-01-before.json",
+      "result_snapshot": "versions/1242-01-after.json",
+      "findings": "535コマ右52頁10〜11列の2列32字を実見し、日付・懇祈の列またぎ・末尾小字云云をp-01に対応させた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e54cd48c7210ffc73aeaf675b0127e2222b80836021c27c712f022fb299dea45",
+      "result_sha256": "80db221557c67ac11e8a1c1e76225e258196056485158ac8dde5c39da1174c4e",
+      "target_snapshot": "versions/1242-02-before.json",
+      "result_snapshot": "versions/1242-02-after.json",
+      "findings": "和暦と干支は日付欄に置き、復本、日来の懇祈、邪気と伝えられたことの順を本文に残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "80db221557c67ac11e8a1c1e76225e258196056485158ac8dde5c39da1174c4e",
+      "result_sha256": "80db221557c67ac11e8a1c1e76225e258196056485158ac8dde5c39da1174c4e",
+      "target_snapshot": "versions/1242-03-before.json",
+      "result_snapshot": "versions/1242-03-after.json",
+      "findings": "大姫君のオホヒメギミを確認。大姫の体調について医学的な名称を付加せず、主語を大姫とした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "80db221557c67ac11e8a1c1e76225e258196056485158ac8dde5c39da1174c4e",
+      "result_sha256": "e994bd9bd549235b43290b5c358bed52a4f0510f47d984f7057d0a72b4e8c64c",
+      "target_snapshot": "versions/1242-04-before.json",
+      "result_snapshot": "versions/1242-04-after.json",
+      "findings": "大姫の具合がもとに戻ったとし、日来は日数を示さない『このところ』、懇祈は『熱心に祈りがささげられていた』とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e994bd9bd549235b43290b5c358bed52a4f0510f47d984f7057d0a72b4e8c64c",
+      "result_sha256": "e994bd9bd549235b43290b5c358bed52a4f0510f47d984f7057d0a72b4e8c64c",
+      "target_snapshot": "versions/1242-05-before.json",
+      "result_snapshot": "versions/1242-05-after.json",
+      "findings": "建久二年十一月八日癸丑を確認。日来の祈りの担当者・方法は書かれていないため、訳に補っていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e994bd9bd549235b43290b5c358bed52a4f0510f47d984f7057d0a72b4e8c64c",
+      "result_sha256": "10d5e2e388157e7095d6c834e060b8cbfb3145111b5e3ce6e58a54aadf046968",
+      "target_snapshot": "versions/1242-06-before.json",
+      "result_snapshot": "versions/1242-06-after.json",
+      "findings": "三つの短文に整え、末尾の云云に対応して邪気によるとの説明を記事に帰属させた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "10d5e2e388157e7095d6c834e060b8cbfb3145111b5e3ce6e58a54aadf046968",
+      "result_sha256": "10d5e2e388157e7095d6c834e060b8cbfb3145111b5e3ce6e58a54aadf046968",
+      "target_snapshot": "versions/1242-07-before.json",
+      "result_snapshot": "versions/1242-07-after.json",
+      "findings": "行の折返しと云云を再確認。語釈の復本と回復の記述を照合し、邪気の説明が記事に帰属することを点検した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "10d5e2e388157e7095d6c834e060b8cbfb3145111b5e3ce6e58a54aadf046968",
+      "result_sha256": "b3ad98027bf9b43c8627f2de8b5814fa49f47ed1230f5403b26378892949182b",
+      "target_snapshot": "versions/1242-08-before.json",
+      "result_snapshot": "versions/1242-08-after.json",
+      "findings": "大姫・邪気の初出を確認し、御不例・復本・懇祈を訳注に置いてそれぞれの初出に読みを付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b3ad98027bf9b43c8627f2de8b5814fa49f47ed1230f5403b26378892949182b",
+      "result_sha256": "5e68cfb299322673209f03684fb79a272326c332d92ee237b033c1ee4ba62025",
+      "target_snapshot": "versions/1242-09-before.json",
+      "result_snapshot": "versions/1242-09-after.json",
+      "findings": "題と日付をルビ付きに整え、本文と訳注の読み返しを行い、挿絵の根拠をp-01に定めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5e68cfb299322673209f03684fb79a272326c332d92ee237b033c1ee4ba62025",
+      "result_sha256": "5e68cfb299322673209f03684fb79a272326c332d92ee237b033c1ee4ba62025",
+      "target_snapshot": "versions/1242-10-before.json",
+      "result_snapshot": "versions/1242-10-after.json",
+      "findings": "訳語、日時、傍訓、訳注、原文二列と前後の境界を確認。本文に祈りと回復を結ぶ因果表現がないことを確かめた。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大姫",
+      "reading": "おおひめ",
+      "source_id": 12145,
+      "canvas": 535,
+      "reading_basis": "当該列の大姫君にオホヒメギミ。巻十一の先行する第1237話と同じく訳文の大姫におおひめ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/535",
+      "source_snapshot": "references/535-right-52-9-12.jpg",
+      "source_sha256": "374d9c68282ff2106001065d280085f6f93748dbb204a9084c06f54b27ee2581",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御不例",
+      "reading": "ごふれい",
+      "source_id": 12145,
+      "canvas": 535,
+      "reading_basis": "当該列の御の傍訓ゴと不例のフレイ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/535",
+      "source_snapshot": "references/535-right-52-9-12.jpg",
+      "source_sha256": "374d9c68282ff2106001065d280085f6f93748dbb204a9084c06f54b27ee2581",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "復本",
+      "reading": "ふくほん",
+      "source_id": 12145,
+      "canvas": 535,
+      "reading_basis": "当該列のフクホン。もとの状態に復するとの本文。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/535",
+      "source_snapshot": "references/535-right-52-9-12.jpg",
+      "source_sha256": "374d9c68282ff2106001065d280085f6f93748dbb204a9084c06f54b27ee2581",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "懇祈",
+      "reading": "こんき",
+      "source_id": 12146,
+      "canvas": 535,
+      "reading_basis": "当該列のコンキ。前列末の所被致から続く。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/535",
+      "source_snapshot": "references/535-right-52-9-12.jpg",
+      "source_sha256": "374d9c68282ff2106001065d280085f6f93748dbb204a9084c06f54b27ee2581",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "邪気",
+      "reading": "じゃき",
+      "source_id": 12146,
+      "canvas": 535,
+      "reading_basis": "御邪氣の傍訓ヲンジヤキから、現代語の邪気にじゃき。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/535",
+      "source_snapshot": "references/535-right-52-9-12.jpg",
+      "source_sha256": "374d9c68282ff2106001065d280085f6f93748dbb204a9084c06f54b27ee2581",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12145,
+      "canvas": 535,
+      "reading_basis": "刊本の年記と元号辞書。",
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 12145,
+      "canvas": 535,
+      "reading_basis": "当該日の癸丑と国立国会図書館の六十干支表50番。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5e68cfb299322673209f03684fb79a272326c332d92ee237b033c1ee4ba62025",
+  "scan_verification": {
+    "scans": [
+      535
+    ],
+    "scan_sha256": {
+      "535": "b07ce7e940830670d0acd783cdc0a2b7fed030721c063b4b88b29741873aac97"
+    },
+    "findings": "535コマ右52頁10〜11列、前12144・次12147の境界を実見。",
+    "evidence_file": "1242-facsimile-review.md",
+    "evidence_sha256": "24e56fda3a1eb523e9f2e856024015d6646b1a82853ff6e627139b629ecac60a"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "62fbd9e138ae9c67798918a2315ca1028e767a69bee094026fa8b987cd051e89",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "status": "illustration_not_started",
+    "paragraph": "p-01",
+    "source_id": 12145,
+    "source_excerpt": "大姫君御不例、復本御",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/535",
+    "scene": "大姫の具合がもとに戻ったとの知らせに寄せて、秋の室内に入る穏やかな明かりを題材にした想像図。",
+    "historical_scope": "部屋の場所や大姫の姿、祈りの方法や担い手は記事に記されていない。病名、病の原因、祈りの効果を特定できない。",
+    "avoid": [
+      "邪気を実体化する妖怪や煙",
+      "病名を示す道具や診療の場面",
+      "祈る動作と回復の因果を示す構図",
+      "大姫の顔や建物の同定"
+    ]
+  }
+}

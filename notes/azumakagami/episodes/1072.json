@@ -1,0 +1,256 @@
+{
+  "number": 1072,
+  "chapter": 3,
+  "title": "嵐の一日、大倉山に細い流れができる",
+  "period": "巻10・建久元年五月十五日",
+  "date_label": "建久元年（一一九〇）五月十五日",
+  "summary": "大雨と風、雷が一日じゅう続いた。大倉山では木が倒れて岩が崩れ、その跡に細い流れができたという。",
+  "translated": "2026-12-10",
+  "source_start": 10499,
+  "source_end": 10501,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "五月十五日",
+      "heading": "五月十五日",
+      "weather": "戊辰",
+      "source_start": 10499,
+      "source_end": 10501,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "激しい雨が降り、大風と雷鳴が一日じゅう続いた。<ruby>大倉山<rt>おおくらやま</rt></ruby>が揺れ、多くの木が倒れ、岩が崩れ落ちた。",
+          "source_ids": [
+            10499,
+            10500
+          ],
+          "source_spans": [
+            {
+              "source_id": 10499,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 10500,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "崩れた跡に、にわかに細い流れができた。竜が降りたのだろうか、という。",
+          "source_ids": [
+            10500,
+            10501
+          ],
+          "source_spans": [
+            {
+              "source_id": 10500,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "source_id": 10501,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>戊辰<rt>つちのえたつ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "山が揺れたと書かれているが、この日条には揺れが起きた事情の説明がない。竜が降りたという結びは、記事に添えられた伝聞。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/463\">底本影印</a>"
+  ],
+  "image": {
+    "file": "1072-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "大倉山で木が倒れ、その跡に細い流れができた（想像図）。",
+    "alt": "雨の降る山の斜面で、倒れた木と崩れた岩の間を細い水の流れが下る。くらんぽ版『吾妻鏡』第1072話の創作挿絵。",
+    "focus_y": 0.78
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）五月十五日",
+  "title_html": "嵐の一日、<ruby>大倉山<rt>おおくらやま</rt></ruby>に細い流れができる",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2fa733df0152e4ca589e0c83abeeecc38b130f91974ff43f0123d80a3f93b444",
+      "result_sha256": "2fa733df0152e4ca589e0c83abeeecc38b130f91974ff43f0123d80a3f93b444",
+      "target_snapshot": "versions/1072-01-before.json",
+      "result_snapshot": "versions/1072-01-after.json",
+      "findings": "463コマ左43頁8〜10列の全51字を実見。大倉・山、龍・降の列またぎを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2fa733df0152e4ca589e0c83abeeecc38b130f91974ff43f0123d80a3f93b444",
+      "result_sha256": "7a78627484933635fd853c9a3e1fcc3d4f362803dd6508f916b489425555bbc7",
+      "target_snapshot": "versions/1072-02-before.json",
+      "result_snapshot": "versions/1072-02-after.json",
+      "findings": "雨・風・雷が一日続き、山の揺れから倒木と落石が続くという順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7a78627484933635fd853c9a3e1fcc3d4f362803dd6508f916b489425555bbc7",
+      "result_sha256": "7a78627484933635fd853c9a3e1fcc3d4f362803dd6508f916b489425555bbc7",
+      "target_snapshot": "versions/1072-03-before.json",
+      "result_snapshot": "versions/1072-03-after.json",
+      "findings": "この日条の戊辰と大倉山の傍訓を照合。日付と地名の誤連結がないことを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7a78627484933635fd853c9a3e1fcc3d4f362803dd6508f916b489425555bbc7",
+      "result_sha256": "3c5fcb43aba13ed08fdaf308809774596294b84679c1fe43269aa9171ef15914",
+      "target_snapshot": "versions/1072-04-before.json",
+      "result_snapshot": "versions/1072-04-after.json",
+      "findings": "崩れと水の発生、竜の伝聞を新しい段落へ移した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3c5fcb43aba13ed08fdaf308809774596294b84679c1fe43269aa9171ef15914",
+      "result_sha256": "3c5fcb43aba13ed08fdaf308809774596294b84679c1fe43269aa9171ef15914",
+      "target_snapshot": "versions/1072-05-before.json",
+      "result_snapshot": "versions/1072-05-after.json",
+      "findings": "激しい天候、震動、倒木と落石、流れ、伝聞の五つが全て残ることを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3c5fcb43aba13ed08fdaf308809774596294b84679c1fe43269aa9171ef15914",
+      "result_sha256": "41dd075be955ef25e3433d347b6f0ce83d79feb6ed2467711bd1fae681527c29",
+      "target_snapshot": "versions/1072-06-before.json",
+      "result_snapshot": "versions/1072-06-after.json",
+      "findings": "揺れの原因や災害の規模を推定せず、竜は伝聞という短い注を付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "41dd075be955ef25e3433d347b6f0ce83d79feb6ed2467711bd1fae681527c29",
+      "result_sha256": "41dd075be955ef25e3433d347b6f0ce83d79feb6ed2467711bd1fae681527c29",
+      "target_snapshot": "versions/1072-07-before.json",
+      "result_snapshot": "versions/1072-07-after.json",
+      "findings": "第1071話の末尾と第1073話の日条を原文範囲から除いた。竜の事実化も避けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "41dd075be955ef25e3433d347b6f0ce83d79feb6ed2467711bd1fae681527c29",
+      "result_sha256": "06b6ae4ca68c4672214b4af2019f4c12cec9466b19a592c2eb007dd6958e5370",
+      "target_snapshot": "versions/1072-08-before.json",
+      "result_snapshot": "versions/1072-08-after.json",
+      "findings": "索引で大倉山の出来事とわかる題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "06b6ae4ca68c4672214b4af2019f4c12cec9466b19a592c2eb007dd6958e5370",
+      "result_sha256": "adb6be96249201e9af53fe5a20594f201a97bcde7209fccb55a1abb4e43a9fb0",
+      "target_snapshot": "versions/1072-09-before.json",
+      "result_snapshot": "versions/1072-09-after.json",
+      "findings": "木と岩、水の順を維持し、にわかに生じた流れと伝聞を読み分けて結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "adb6be96249201e9af53fe5a20594f201a97bcde7209fccb55a1abb4e43a9fb0",
+      "result_sha256": "adb6be96249201e9af53fe5a20594f201a97bcde7209fccb55a1abb4e43a9fb0",
+      "target_snapshot": "versions/1072-10-before.json",
+      "result_snapshot": "versions/1072-10-after.json",
+      "findings": "最終の字位置、傍訓、段落と作品の焦点、画題と底本句の対応を再照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 10499,
+      "canvas": 463,
+      "locations": "date_label_html",
+      "reading_basis": "元号辞典と傍記の暦日を参照。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊辰",
+      "reading": "つちのえたつ",
+      "source_id": 10499,
+      "canvas": 463,
+      "locations": "訳注",
+      "reading_basis": "底本の暦日と国立国会図書館の六十干支表を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "大倉山",
+      "reading": "おおくらやま",
+      "source_id": 10499,
+      "canvas": 463,
+      "locations": "題、p-01",
+      "reading_basis": "大倉の次列に山。底本の傍訓オホクラヤマを現代仮名にする。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/463",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "7b4f2003b84c5af9e2ab4eb463af3ef5375c6fe8c180fc2d9facd5d4400c89e1",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      463
+    ],
+    "scan_sha256": {
+      "463": "5a5618bc8a846f379135856133d1878d7c785321f1e968b4c8e8d069103045fc"
+    },
+    "evidence_file": "1072-facsimile-review.md",
+    "evidence_sha256": "edff771a01646bb7aeed1eaa424429551f05dac3ff97f6935a614534aa097c44",
+    "findings": "国書DBの影印[463]で10499〜10501の全3列51字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c09473e1ce1cbf8f55d59870f7fc06295d40fb89433aa76b1d7d9f53190874bf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "evidence-1072-1074.json": "89cef84d5303dbb2bad922b76a40184fa31b13c67384955e53a4017a2bd8e290",
+      "facsimile-contact-1.jpg": "23ec1de05b32bf1986f76f98bbbc4ee41d21553f765cdcd5586f3c0ff2fdcfd2",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "7b4f2003b84c5af9e2ab4eb463af3ef5375c6fe8c180fc2d9facd5d4400c89e1"
+    }
+  },
+  "final_manuscript_sha256": "adb6be96249201e9af53fe5a20594f201a97bcde7209fccb55a1abb4e43a9fb0",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

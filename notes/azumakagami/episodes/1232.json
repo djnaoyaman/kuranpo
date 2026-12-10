@@ -1,0 +1,237 @@
+{
+  "number": 1232,
+  "title": "雨の日の地震",
+  "summary": "雨が降った九月二十六日。晡時以後に地震があり、揺れは長く続いた。",
+  "source_start": 12110,
+  "source_end": 12110,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "period": "巻11・建久二年九月二十六日",
+  "date_label": "建久二年（一一九一）九月二十六日",
+  "sections": [
+    {
+      "date": "九月二十六日",
+      "weather": "壬申",
+      "heading": "雨の日の地震",
+      "source_start": 12110,
+      "source_end": 12110,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十六日。雨が降った。<ruby>晡時<rt>ほじ</rt></ruby>以後、地震があり、揺れは長く続いた。",
+          "source_ids": [
+            12110
+          ],
+          "source_spans": [
+            {
+              "source_id": 12110,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "<ruby>晡時<rt>ほじ</rt></ruby>は古い時刻名。国文学研究資料館の翻刻は「■時」とするが、底本の影印では日偏に甫の「晡」が見え、傍訓は「ホジ」とある。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533\">底本影印533コマ</a>"
+  ],
+  "title_html": "雨の日の地震",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）九月二十六日",
+  "image": {
+    "file": "1232-episode.webp",
+    "after_paragraph": "p-01",
+    "caption_html": "雨と地震が記された日の想像図。",
+    "caption": "雨と地震が記された日の想像図。",
+    "alt": "軒下に立つ烏帽子の人の向こうで、濡れた庭の水たまりに波紋が広がる。くらんぽ版『吾妻鏡』第1232話「雨の日の地震」の想像図。",
+    "focus_y": 0.55
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d9b8d2ba1234183fc81e2de85fc94b04dd5380dd563036aa9a060b082a4b594b",
+      "result_sha256": "d9b8d2ba1234183fc81e2de85fc94b04dd5380dd563036aa9a060b082a4b594b",
+      "target_snapshot": "versions/1232-01-before.json",
+      "result_snapshot": "versions/1232-01-after.json",
+      "findings": "533左49頁11列、12110の1列20字を照合。前の二十一日条の逐電と次の二十九日条の上洛を分離。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d9b8d2ba1234183fc81e2de85fc94b04dd5380dd563036aa9a060b082a4b594b",
+      "result_sha256": "a1735cdf59f6fe894e5370549058e43ffcde245df20c9b1d1a572feb8347e2f5",
+      "target_snapshot": "versions/1232-02-before.json",
+      "result_snapshot": "versions/1232-02-after.json",
+      "findings": "雨の記録を一文で独立させ、雨と地震の因果は補わなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a1735cdf59f6fe894e5370549058e43ffcde245df20c9b1d1a572feb8347e2f5",
+      "result_sha256": "a1735cdf59f6fe894e5370549058e43ffcde245df20c9b1d1a572feb8347e2f5",
+      "target_snapshot": "versions/1232-03-before.json",
+      "result_snapshot": "versions/1232-03-after.json",
+      "findings": "影印「晡時」は日偏に甫。傍訓「ホジ」と照合した。公式本文欄は「■時」で換えず、影印読出しを訳と訳注に記録する。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a1735cdf59f6fe894e5370549058e43ffcde245df20c9b1d1a572feb8347e2f5",
+      "result_sha256": "00893fa481d16095db9b08450c34c7e9838f71f6562ea0bea0c2b739caddfc4d",
+      "target_snapshot": "versions/1232-04-before.json",
+      "result_snapshot": "versions/1232-04-after.json",
+      "findings": "影印の日偏に甫と傍訓ホジに基づき、訳文の晡時にルビを付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "00893fa481d16095db9b08450c34c7e9838f71f6562ea0bea0c2b739caddfc4d",
+      "result_sha256": "00893fa481d16095db9b08450c34c7e9838f71f6562ea0bea0c2b739caddfc4d",
+      "target_snapshot": "versions/1232-05-before.json",
+      "result_snapshot": "versions/1232-05-after.json",
+      "findings": "九月二十六日壬申と雨降、晡時以後、地震の順を確認し、現代時刻は本文に補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "00893fa481d16095db9b08450c34c7e9838f71f6562ea0bea0c2b739caddfc4d",
+      "result_sha256": "7226aa0bfbe48f58001b752b749558fcc41370616855232d4bf0d6c762669d4e",
+      "target_snapshot": "versions/1232-06-before.json",
+      "result_snapshot": "versions/1232-06-after.json",
+      "findings": "地震が起こったことを簡潔な述語に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7226aa0bfbe48f58001b752b749558fcc41370616855232d4bf0d6c762669d4e",
+      "result_sha256": "7226aa0bfbe48f58001b752b749558fcc41370616855232d4bf0d6c762669d4e",
+      "target_snapshot": "versions/1232-07-before.json",
+      "result_snapshot": "versions/1232-07-after.json",
+      "findings": "「地震良久矣」は揺れの継続。雨は先に別に記され、因果や揺れの規模・被害の記述はない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7226aa0bfbe48f58001b752b749558fcc41370616855232d4bf0d6c762669d4e",
+      "result_sha256": "2eed58285324e009f933be3d93493d37ed6789221c0a329110b946c7e3e4530e",
+      "target_snapshot": "versions/1232-08-before.json",
+      "result_snapshot": "versions/1232-08-after.json",
+      "findings": "「良久矣」の継続を揺れの継続と明記し、強さや被害は補わなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2eed58285324e009f933be3d93493d37ed6789221c0a329110b946c7e3e4530e",
+      "result_sha256": "d930eb0213410f469bebc6536623ac0d506ecd5490cd8ee9fdb2ee4a8e081857",
+      "target_snapshot": "versions/1232-09-before.json",
+      "result_snapshot": "versions/1232-09-after.json",
+      "findings": "記述順を保って通読し、短い二文と原文の語を残す形に整え、題・日付・訳注を確定した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d930eb0213410f469bebc6536623ac0d506ecd5490cd8ee9fdb2ee4a8e081857",
+      "result_sha256": "d930eb0213410f469bebc6536623ac0d506ecd5490cd8ee9fdb2ee4a8e081857",
+      "target_snapshot": "versions/1232-10-before.json",
+      "result_snapshot": "versions/1232-10-after.json",
+      "findings": "第五推敲後、壬申、晡時、良久矣、前後日条、典拠付きルビ、原文欄の■と訳注の晡を同じ版で再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "晡時",
+      "reading": "ほじ",
+      "source_id": 12110,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "reading_basis": "影印の晡と、時までの傍訓「ホジ」を照合。現代仮名遣いで示す。",
+      "source_snapshot": "references/detail-identified-glyph-12110-12110-left.jpg",
+      "source_sha256": "d172ac07640a19dc41256efab7a2e71803c25db23ebae896effc5bfef96fc3b7",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 12110,
+      "canvas": 533,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表と底本の干支を照合。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12110,
+      "canvas": 533,
+      "source": "https://www.weblio.jp/content/建久",
+      "reading_basis": "元号を刊本と元号辞書で照合。",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "d930eb0213410f469bebc6536623ac0d506ecd5490cd8ee9fdb2ee4a8e081857",
+  "scan_verification": {
+    "scans": [
+      533
+    ],
+    "scan_sha256": {
+      "533": "2aacedd665ead9568fefbd61c342ee5e50b6448a50b4af26a6a57484396d54b4"
+    },
+    "physical_files": {
+      "533": "/workspace/azumakagami-source-coverage/verified-source-1222-1246-20261209/evidence/533.jpg"
+    },
+    "findings": "1列20字。九月二十六日壬申、晡時と傍訓ホジ、地震良久、次の日条境界を確認。",
+    "evidence_file": "1232-facsimile-review.md",
+    "evidence_sha256": "f06bf572cb5a9074fabc1787a5242da37365b1d6de0c3087c6d6937cf8f42b83"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "31d2356bbc2d0fe991aed6b6fc9d8ef71f5fff70382546e92fcc609f801a1a5f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "detail-identified-glyph-12110-12110-left.jpg": "d172ac07640a19dc41256efab7a2e71803c25db23ebae896effc5bfef96fc3b7",
+      "boundary-12110-12111-left.jpg": "1ba6d01e33d9574a78a4210264d65d8667326bb090d0da12e37ae120adea2379",
+      "533.jpg": "2aacedd665ead9568fefbd61c342ee5e50b6448a50b4af26a6a57484396d54b4",
+      "boundary-12109-12110-left.jpg": "be8d2ad122c4bebec7074620ce145fa6a8855040fc6f5e360a41341492494d8f",
+      "source-intake-1232-boundary-only.json": "31d2356bbc2d0fe991aed6b6fc9d8ef71f5fff70382546e92fcc609f801a1a5f",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "1232-facsimile-review.md": "f06bf572cb5a9074fabc1787a5242da37365b1d6de0c3087c6d6937cf8f42b83"
+    }
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04"
+}

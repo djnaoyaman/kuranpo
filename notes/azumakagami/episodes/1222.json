@@ -1,0 +1,365 @@
+{
+  "number": 1222,
+  "source_start": 12026,
+  "source_end": 12030,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "title": "新しい御所からの初めてのお出まし",
+  "summary": "新しい御所への移転後、頼朝は初めてのお出ましで、ほど近い八田右衛門尉の新居を歩いて訪ねた。",
+  "period": "巻11・建久二年八月六日",
+  "date_label": "建久二年（一一九一）八月六日",
+  "sections": [
+    {
+      "date": "八月六日",
+      "weather": "壬午",
+      "heading": "八月六日",
+      "source_start": 12026,
+      "source_end": 12030,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "新しい御所へ移ってから、初めてのお出ましの儀があった。申の刻、頼朝は八田右衛門尉の家をお訪ねになった。この家も新築で、ほど近くにあったため、歩いて向かわれた。",
+          "source_ids": [
+            12026,
+            12027
+          ],
+          "source_spans": [
+            {
+              "source_id": 12026,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 12027,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>糟屋<rt>かすや</rt></ruby>の藤太兵衛尉が<ruby>御剣<rt>ぎょけん</rt></ruby>の役を務めた。武蔵守、上総介をはじめ、お供には多くの人々が連なった。",
+          "source_ids": [
+            12027,
+            12028,
+            12029
+          ],
+          "source_spans": [
+            {
+              "source_id": 12027,
+              "start": 23,
+              "end": 26
+            },
+            {
+              "source_id": 12028,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 12029,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>知家<rt>ともいえ</rt></ruby>が引出物を献じ、<ruby>宇都宮<rt>うつのみや</rt></ruby>四郎が御剣を持参した。",
+          "source_ids": [
+            12029
+          ],
+          "source_spans": [
+            {
+              "source_id": 12029,
+              "start": 1,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "「子息」と記された兵衛尉の<ruby>朝重<rt>ともしげ</rt></ruby>は、御馬を引いた。",
+          "source_ids": [
+            12029,
+            12030
+          ],
+          "source_spans": [
+            {
+              "source_id": 12029,
+              "start": 19,
+              "end": 22
+            },
+            {
+              "source_id": 12030,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "刊本は「御移徒」。八月の比較読み下しでは「御移徙」とあり、新しい御所に移ることを指す。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530\">底本影印530コマ</a> <a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/119108.html\">八月の比較読み下し</a>",
+    "御剣の役を務めた糟屋の藤太兵衛尉と、御剣を持参した宇都宮四郎は、原文の別の行為。朝重の前には「子息」とある。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530\">底本影印530コマ</a>"
+  ],
+  "title_html": "新しい御所からの初めてのお出まし",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）八月六日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "前後境界、530コマの全5列、総102字の段落対応と、改頁をまたぐ糟屋藤太を照合。",
+      "target": "107fc2c6f0f74eac2ec378f069d0470c58a17bf0834e689e0bae6c7fbe38d414",
+      "result_sha256": "107fc2c6f0f74eac2ec378f069d0470c58a17bf0834e689e0bae6c7fbe38d414",
+      "target_snapshot": "versions/1222-01-before.json",
+      "result_snapshot": "versions/1222-01-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "新居移転後の初めてのお出まし、申の刻、八田宅と徒歩の理由を読みやすくした。",
+      "target": "107fc2c6f0f74eac2ec378f069d0470c58a17bf0834e689e0bae6c7fbe38d414",
+      "result_sha256": "9a2d2c67bd362dfe18c314ac1e9f2fbaac7ca93c8a79d4dea5a37d0fe7b79507",
+      "target_snapshot": "versions/1222-02-before.json",
+      "result_snapshot": "versions/1222-02-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "刊本御移徒と比較御移徙、八田宅も新築、そこまでの徒歩を再確認。",
+      "target": "9a2d2c67bd362dfe18c314ac1e9f2fbaac7ca93c8a79d4dea5a37d0fe7b79507",
+      "result_sha256": "9a2d2c67bd362dfe18c314ac1e9f2fbaac7ca93c8a79d4dea5a37d0fe7b79507",
+      "target_snapshot": "versions/1222-03-before.json",
+      "result_snapshot": "versions/1222-03-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "糟屋の御剣役と武蔵守・上総介以下の供奉者を分けて記した。",
+      "target": "9a2d2c67bd362dfe18c314ac1e9f2fbaac7ca93c8a79d4dea5a37d0fe7b79507",
+      "result_sha256": "add9301e801b7e887672ba0650d0325707698b73f36723eb713fc2903b718d43",
+      "target_snapshot": "versions/1222-04-before.json",
+      "result_snapshot": "versions/1222-04-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "糟屋藤太兵衛尉の役と宇都宮四郎の持参を取り違えないよう翻刻に照合。",
+      "target": "add9301e801b7e887672ba0650d0325707698b73f36723eb713fc2903b718d43",
+      "result_sha256": "add9301e801b7e887672ba0650d0325707698b73f36723eb713fc2903b718d43",
+      "target_snapshot": "versions/1222-05-before.json",
+      "result_snapshot": "versions/1222-05-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "引出物・御剣の持参・御馬の役を順に述べ、朝重の前の『子息』を原文由来の表示として扱った。",
+      "target": "add9301e801b7e887672ba0650d0325707698b73f36723eb713fc2903b718d43",
+      "result_sha256": "0ee0a556e87d1a90dc27a80c960562b632d379491ef51db50285863d2b025f8b",
+      "target_snapshot": "versions/1222-06-before.json",
+      "result_snapshot": "versions/1222-06-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "知家、宇都宮四郎、朝重の順と名乗りを確認し、『子息』の掛かり先を補わない形とした。",
+      "target": "0ee0a556e87d1a90dc27a80c960562b632d379491ef51db50285863d2b025f8b",
+      "result_sha256": "0ee0a556e87d1a90dc27a80c960562b632d379491ef51db50285863d2b025f8b",
+      "target_snapshot": "versions/1222-07-before.json",
+      "result_snapshot": "versions/1222-07-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "干支の典拠と御移徒の異同、御剣の記述に関する読者注を加えた。",
+      "target": "0ee0a556e87d1a90dc27a80c960562b632d379491ef51db50285863d2b025f8b",
+      "result_sha256": "4e9b773000af56ba3e19ee942262d34c35335ebfaca59d5ac2d1790d9f961d76",
+      "target_snapshot": "versions/1222-08-before.json",
+      "result_snapshot": "versions/1222-08-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "紹介文、徒歩の説明、朝重の段落を短い記事の流れに合わせて整えた。",
+      "target": "4e9b773000af56ba3e19ee942262d34c35335ebfaca59d5ac2d1790d9f961d76",
+      "result_sha256": "b046b9f0661957effc1e73a890a8726b5d44302b52f95fcb848b099706e92fa0",
+      "target_snapshot": "versions/1222-09-before.json",
+      "result_snapshot": "versions/1222-09-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "最終本文の102字、ルビ7組と通称2件の保留を照合し、正式生成器で原文欄・日付・前後話リンクを検証。",
+      "target": "b046b9f0661957effc1e73a890a8726b5d44302b52f95fcb848b099706e92fa0",
+      "result_sha256": "b046b9f0661957effc1e73a890a8726b5d44302b52f95fcb848b099706e92fa0",
+      "target_snapshot": "versions/1222-10-before.json",
+      "result_snapshot": "versions/1222-10-after.json"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "糟屋",
+      "reading": "かすや",
+      "status": "confirmed",
+      "source_id": 12027,
+      "canvas": 530,
+      "reading_basis": "刊本傍訓「カスヤ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "御剣",
+      "reading": "ぎょけん",
+      "status": "confirmed",
+      "source_id": 12028,
+      "canvas": 530,
+      "reading_basis": "刊本傍訓「ギヨケン」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "知家",
+      "reading": "ともいえ",
+      "status": "confirmed",
+      "source_id": 12029,
+      "canvas": 530,
+      "reading_basis": "刊本傍訓「トモイヱ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "宇都宮",
+      "reading": "うつのみや",
+      "status": "confirmed",
+      "source_id": 12029,
+      "canvas": 530,
+      "reading_basis": "刊本傍訓「ウツノミヤ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "朝重",
+      "reading": "ともしげ",
+      "status": "confirmed",
+      "source_id": 12030,
+      "canvas": 530,
+      "reading_basis": "刊本傍訓「トモシゲ」を現代仮名に整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530",
+      "source_snapshot": "references/source-line-review-1222-1246.json",
+      "source_sha256": "ecdc2dfb98b4701793b0cf3ea1184db56205e01f05628a944b2ad448910fb734"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "status": "confirmed",
+      "source_id": 12026,
+      "canvas": 530,
+      "reading_basis": "元号辞典または国立国会図書館六十干支表に照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "status": "confirmed",
+      "source_id": 12026,
+      "canvas": 530,
+      "reading_basis": "元号辞典または国立国会図書館六十干支表に照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "藤太兵衛尉",
+      "source_id": 12027,
+      "status": "deferred",
+      "reason": "刊本は藤の傍訓を付けるが、通称・官途名全体の読みをこの資料から確定しない。"
+    },
+    {
+      "term": "宇都宮四郎",
+      "source_id": 12029,
+      "status": "deferred",
+      "reason": "宇都宮は傍訓を確認した。四郎まで含めた通称の読みと人物の比定は保留する。"
+    }
+  ],
+  "final_manuscript_sha256": "b046b9f0661957effc1e73a890a8726b5d44302b52f95fcb848b099706e92fa0",
+  "scan_verification": {
+    "scans": [
+      530
+    ],
+    "scan_sha256": {
+      "530": "dda719fc280909255dc968a6cd3f31696eb61300dea4b3b0d1a98b9a377cd61b"
+    },
+    "evidence_file": "1222-facsimile-review.md",
+    "evidence_sha256": "2a1649be2decf30faa020a69a82a6e205521c85f4980bb76a58f5e9e0919351d",
+    "findings": "530コマ右42頁11〜12列と左43頁1〜3列の5列102字を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b917f84a25d7b5df66476e4788b5b1f15d99402cac5e1f1e37e9f4809f857ea8",
+    "source_prefix_sha256": "a7ca0080366eb9b8525ccdc9d1353af23c9d453d22d2571f796b40f5eb04d374",
+    "preliminary_checkpoint_sha256": "c797065e3b3e5c4b753565ebddc96f4780b42160159e147c285bfe99a9310d49",
+    "facsimile_review_sha256": "2a1649be2decf30faa020a69a82a6e205521c85f4980bb76a58f5e9e0919351d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "status": "author_illustration_awaiting_independent_q04",
+    "paragraph": "p-01",
+    "source_id": 12027,
+    "source_excerpt": "近々間、御歩儀也",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/530",
+    "scene": "新しい御所から八田右衛門尉の近くの家へ、徒歩で向かう場面の想像図。木の邸のそばの土の道と歩く後ろ姿を主にする。",
+    "historical_scope": "近距離と徒歩、新築の家は記事にある。道筋、邸の外観、人の装束や顔立ちは想像。引出物・剣・御馬を同一場面に置かない。",
+    "source_spans": [
+      {
+        "source_id": 12027,
+        "start": 15,
+        "end": 23
+      }
+    ],
+    "source_ids": [
+      12027
+    ],
+    "caption": "近くの八田邸へ歩いて向かうお出まし（想像図）。",
+    "alt": "木造の家に沿う土の道を、烏帽子姿の二人が歩く後ろ姿。くらんぽ版『吾妻鏡』第1222話、頼朝が八田右衛門尉の新居へ徒歩で向かった記事の想像図。"
+  },
+  "image": {
+    "file": "1222-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "近くの八田邸へ歩いて向かうお出まし（想像図）。",
+    "alt": "木造の家に沿う土の道を、烏帽子姿の二人が歩く後ろ姿。くらんぽ版『吾妻鏡』第1222話、頼朝が八田右衛門尉の新居へ徒歩で向かった記事の想像図。",
+    "focus_y": 0.55,
+    "caption_html": "近くの八田邸へ歩いて向かうお出まし（想像図）。"
+  }
+}

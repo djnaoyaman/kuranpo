@@ -1,0 +1,228 @@
+{
+  "number": 1156,
+  "chapter": 3,
+  "title": "雪の舞う青波賀",
+  "period": "巻10・建久元年十二月十六日",
+  "date_label": "建久元年（一一九〇）十二月十六日",
+  "summary": "建久元年十二月十六日。雪が少し舞った。青波賀。",
+  "translated": "2026-12-10",
+  "source_start": 11508,
+  "source_end": 11508,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十二月十六日",
+      "heading": "十二月十六日",
+      "weather": "丙申",
+      "source_start": 11508,
+      "source_end": 11508,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十六日。雪が少し舞った。<ruby>青波賀<rt>あおはか</rt></ruby>。",
+          "source_ids": [
+            11508
+          ],
+          "source_spans": [
+            {
+              "source_id": 11508,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>丙申<rt>ひのえさる</rt></ruby>。"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "雪が少し舞った日の青波賀（想像図）。",
+    "alt": "冬枯れの木立の間の道に、まばらな雪が舞う。くらんぽ版『吾妻鏡』第1156話の創作挿絵。",
+    "focus_y": 0.54,
+    "file": "1156-episode.webp"
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十二月十六日",
+  "title_html": "雪の舞う<ruby>青波賀<rt>あおはか</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "979a466449f68192942d0cb511b78f6cdb0e7a1500bd51db771916bd9a60db15",
+      "result_sha256": "979a466449f68192942d0cb511b78f6cdb0e7a1500bd51db771916bd9a60db15",
+      "target_snapshot": "versions/1156-01-before.json",
+      "result_snapshot": "versions/1156-01-after.json",
+      "findings": "影印505左127頁9列の全14字と前後日条を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "979a466449f68192942d0cb511b78f6cdb0e7a1500bd51db771916bd9a60db15",
+      "result_sha256": "df68b5efd77e20ef2b308a94578120a0a3e0ed98c9b47d337c4675978776339a",
+      "target_snapshot": "versions/1156-02-before.json",
+      "result_snapshot": "versions/1156-02-after.json",
+      "findings": "聊の程度を「少し」と訳した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "df68b5efd77e20ef2b308a94578120a0a3e0ed98c9b47d337c4675978776339a",
+      "result_sha256": "df68b5efd77e20ef2b308a94578120a0a3e0ed98c9b47d337c4675978776339a",
+      "target_snapshot": "versions/1156-03-before.json",
+      "result_snapshot": "versions/1156-03-after.json",
+      "findings": "丙申の読みと青波賀の傍訓を照合。第1121話でも確認済みの読みを採った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "df68b5efd77e20ef2b308a94578120a0a3e0ed98c9b47d337c4675978776339a",
+      "result_sha256": "df6e33918f53fe8bb9d41c3cb1dcd4e6d0191cc01aea77903ac9c9a75093b735",
+      "target_snapshot": "versions/1156-04-before.json",
+      "result_snapshot": "versions/1156-04-after.json",
+      "findings": "「雪が少し舞った」で日記の過去の記録に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "df6e33918f53fe8bb9d41c3cb1dcd4e6d0191cc01aea77903ac9c9a75093b735",
+      "result_sha256": "df6e33918f53fe8bb9d41c3cb1dcd4e6d0191cc01aea77903ac9c9a75093b735",
+      "target_snapshot": "versions/1156-05-before.json",
+      "result_snapshot": "versions/1156-05-after.json",
+      "findings": "雪の量・地名を保ち、日条に書かれていない具体的行動は補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "df6e33918f53fe8bb9d41c3cb1dcd4e6d0191cc01aea77903ac9c9a75093b735",
+      "result_sha256": "0455b342f72008f2042822b0eb389dae47b011e120b339d054a6ebb159c3fe30",
+      "target_snapshot": "versions/1156-06-before.json",
+      "result_snapshot": "versions/1156-06-after.json",
+      "findings": "読みの注を簡潔にし、同義の気象説明を重ねない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0455b342f72008f2042822b0eb389dae47b011e120b339d054a6ebb159c3fe30",
+      "result_sha256": "0455b342f72008f2042822b0eb389dae47b011e120b339d054a6ebb159c3fe30",
+      "target_snapshot": "versions/1156-07-before.json",
+      "result_snapshot": "versions/1156-07-after.json",
+      "findings": "影印の青波賀までを確認し、十五日の宿や十七日の黒田を混ぜない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0455b342f72008f2042822b0eb389dae47b011e120b339d054a6ebb159c3fe30",
+      "result_sha256": "d6b5244e916dcf7172e0c3456894b03bf83cf548fde006eb608fa64688cb6227",
+      "target_snapshot": "versions/1156-08-before.json",
+      "result_snapshot": "versions/1156-08-after.json",
+      "findings": "雪と地名を短い題にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d6b5244e916dcf7172e0c3456894b03bf83cf548fde006eb608fa64688cb6227",
+      "result_sha256": "86d16fc92dfa5b70227edcd22d91e8cdc4a860c9c6ad7b887d4235ed46883191",
+      "target_snapshot": "versions/1156-09-before.json",
+      "result_snapshot": "versions/1156-09-after.json",
+      "findings": "三つの短い節を通読し、地名を独立させた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "86d16fc92dfa5b70227edcd22d91e8cdc4a860c9c6ad7b887d4235ed46883191",
+      "result_sha256": "86d16fc92dfa5b70227edcd22d91e8cdc4a860c9c6ad7b887d4235ed46883191",
+      "target_snapshot": "versions/1156-10-before.json",
+      "result_snapshot": "versions/1156-10-after.json",
+      "findings": "原文14字、日付、地名のルビ、雪を最終確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11508,
+      "canvas": 505,
+      "locations": "date_label_html",
+      "reading_basis": "元号は底本の暦日と用語辞典の読みを照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙申",
+      "reading": "ひのえさる",
+      "source_id": 11508,
+      "canvas": 505,
+      "locations": "notes[0]",
+      "reading_basis": "刊本の日条の干支と国会図書館「六十干支表」を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "青波賀",
+      "reading": "あおはか",
+      "source_id": 11508,
+      "canvas": 505,
+      "locations": "題・本文・訳注の該当する箇所",
+      "reading_basis": "底本傍訓「アフハカ」と標準欄を照合し、歴史的仮名遣いを現代の読みへ整えた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/505",
+      "source_snapshot": "references/columns-11508-11510.jpg",
+      "source_sha256": "84a555513da36a8f6d7022fa7606151890217ec48fc07e2d85a8dd5f75f72fa3",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      505
+    ],
+    "scan_sha256": {
+      "505": "f65bbd4e350810c1430f68bd08f3b261569a38709d824a695aaf9915fafc4e75"
+    },
+    "evidence_file": "1156-facsimile-review.md",
+    "evidence_sha256": "bb01673e6ffcddf265c7d04ab835f9735f768aa603efb2c3340630af5cdc0713",
+    "findings": "国書DBの影印[505]で11508〜11508の全1列14字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "000e4abddb625da6e1ef9326da9a9fa5aba909837de5ddc402008dcb0d2cafb9",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "columns-11508-11510.jpg": "84a555513da36a8f6d7022fa7606151890217ec48fc07e2d85a8dd5f75f72fa3",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "3bf172c4581554cbdc173e9c3977a59b940d58e3e927e3f835b57d9e4aa7c5f5"
+    }
+  },
+  "final_manuscript_sha256": "86d16fc92dfa5b70227edcd22d91e8cdc4a860c9c6ad7b887d4235ed46883191",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

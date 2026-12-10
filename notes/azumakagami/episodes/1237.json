@@ -1,0 +1,269 @@
+{
+  "number": 1237,
+  "title": "大姫の容体",
+  "source_start": 12130,
+  "source_end": 12131,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "period": "巻11・建久二年十月十七日",
+  "date_label": "建久二年（一一九一）十月十七日",
+  "summary": "朝、大姫の不調を聞いて人々が訪れた。",
+  "sections": [
+    {
+      "date": "十月十七日",
+      "weather": "壬辰",
+      "heading": "",
+      "source_start": 12130,
+      "source_end": 12131,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十月十七日、<ruby>卯の刻<rt>うのこく</rt></ruby>。<ruby>大姫<rt>おおひめ</rt></ruby>はお加減が悪く、たいそう苦しんでいるとのことで、人々が集まって参上したという。",
+          "source_ids": [
+            12130,
+            12131
+          ],
+          "source_spans": [
+            {
+              "source_id": 12130,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 12131,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>壬辰<rt>みずのえたつ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "刊本は「由人群參」。国文学研究資料館の校異には「由：諸」とあり、比較本の「諸人」に対し、ここでは刊本の「由」を「とのことで」と訳した。病名はこの日条からはわからない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/534\">底本影印534コマ</a>"
+  ],
+  "title_html": "<ruby>大姫<rt>おおひめ</rt></ruby>の容体",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）十月十七日",
+  "image": {
+    "file": "1237-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大姫の不調を聞き、人々が参上する場面の想像図。",
+    "caption_html": "大姫の不調を聞き、人々が参上する場面の想像図。",
+    "alt": "明け方の土の道を、烏帽子をかぶった三人が木の門へ向かう。くらんぽ版『吾妻鏡』第1237話、大姫の不調を聞いて人々が参上した場面の想像図。",
+    "focus_y": 0.55
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "518e1099a98c7820dfff1f1354b57e5e5d0594e6b1f25a1a90837bc10e709392",
+      "result_sha256": "518e1099a98c7820dfff1f1354b57e5e5d0594e6b1f25a1a90837bc10e709392",
+      "target_snapshot": "versions/1237-01-before.json",
+      "result_snapshot": "versions/1237-01-after.json",
+      "findings": "534左51頁7・8列の連続を確認。「御辛苦之由」を列またぎで続け、小字云云を伝聞に反映した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "518e1099a98c7820dfff1f1354b57e5e5d0594e6b1f25a1a90837bc10e709392",
+      "result_sha256": "8bba40e93e104f173503b6c4b1df5a422325387f973e1625da59ecf9648ae2b5",
+      "target_snapshot": "versions/1237-02-before.json",
+      "result_snapshot": "versions/1237-02-after.json",
+      "findings": "日付と卯の刻を一つの時の表示として先に据え、病状を同じ一日の話として始めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8bba40e93e104f173503b6c4b1df5a422325387f973e1625da59ecf9648ae2b5",
+      "result_sha256": "8bba40e93e104f173503b6c4b1df5a422325387f973e1625da59ecf9648ae2b5",
+      "target_snapshot": "versions/1237-03-before.json",
+      "result_snapshot": "versions/1237-03-after.json",
+      "findings": "大姫君の傍訓を確認して本文の呼称「大姫」にルビを添えた。「人」を人数や身分の決まった呼称に置き換えていない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8bba40e93e104f173503b6c4b1df5a422325387f973e1625da59ecf9648ae2b5",
+      "result_sha256": "f8614ca282eda62b96f6748fe7d2d0ffed07ac7a90df8f5339ba1993f0d53144",
+      "target_snapshot": "versions/1237-04-before.json",
+      "result_snapshot": "versions/1237-04-after.json",
+      "findings": "「お加減が悪く」と平明に改め、体調を崩した大姫の主体を保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f8614ca282eda62b96f6748fe7d2d0ffed07ac7a90df8f5339ba1993f0d53144",
+      "result_sha256": "f8614ca282eda62b96f6748fe7d2d0ffed07ac7a90df8f5339ba1993f0d53144",
+      "target_snapshot": "versions/1237-05-before.json",
+      "result_snapshot": "versions/1237-05-after.json",
+      "findings": "十月十七日壬辰、卯尅。原時刻の読みを提示し、換算時刻は加えていない。大姫と参上した人々の主語を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f8614ca282eda62b96f6748fe7d2d0ffed07ac7a90df8f5339ba1993f0d53144",
+      "result_sha256": "27dc5e39908ccb0d9e8f8ae51573419b2de4145b3fc237c72359082e4037b384",
+      "target_snapshot": "versions/1237-06-before.json",
+      "result_snapshot": "versions/1237-06-after.json",
+      "findings": "大姫の苦しみと、人々が集まる動作の間に息継ぎを置き、動作主体を読みやすくした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "27dc5e39908ccb0d9e8f8ae51573419b2de4145b3fc237c72359082e4037b384",
+      "result_sha256": "27dc5e39908ccb0d9e8f8ae51573419b2de4145b3fc237c72359082e4037b384",
+      "target_snapshot": "versions/1237-07-before.json",
+      "result_snapshot": "versions/1237-07-after.json",
+      "findings": "刊本の「由人」と比較欄の「諸人」を分離。「御違例」「御辛苦」から特定病名や病因を採らない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "27dc5e39908ccb0d9e8f8ae51573419b2de4145b3fc237c72359082e4037b384",
+      "result_sha256": "bb120e0db8fe37051d5c49180f808df37aadd45f3f4be3fc322d653ac317b015",
+      "target_snapshot": "versions/1237-08-before.json",
+      "result_snapshot": "versions/1237-08-after.json",
+      "findings": "本文の「由」に対応する「とのことで」を回復し、聞いた経路を具体に補わない。異文と病名保留を訳注に付した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bb120e0db8fe37051d5c49180f808df37aadd45f3f4be3fc322d653ac317b015",
+      "result_sha256": "42060147e4a76552b019b98978a10ed81781fc2e73648554d825c110061d419b",
+      "target_snapshot": "versions/1237-09-before.json",
+      "result_snapshot": "versions/1237-09-after.json",
+      "findings": "末尾の伝聞を復し、題と日付・ルビを最終形に整えた。次の二十日条とは独立を維持。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "42060147e4a76552b019b98978a10ed81781fc2e73648554d825c110061d419b",
+      "result_sha256": "42060147e4a76552b019b98978a10ed81781fc2e73648554d825c110061d419b",
+      "target_snapshot": "versions/1237-10-before.json",
+      "result_snapshot": "versions/1237-10-after.json",
+      "findings": "全31字、異文・訳注・各ルビ・題・日付・段落・末尾云云を原文と再照合。次の日付の転入なし。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大姫",
+      "reading": "おおひめ",
+      "source_id": 12130,
+      "canvas": 534,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/534",
+      "reading_basis": "同列の傍訓「オホヒメギミ」と本文を照合し、現代仮名遣いに整えた。",
+      "source_snapshot": "references/534.jpg",
+      "source_sha256": "850ada96e604549e70f8405b5243cc3f67b2f244a08ac8b89e9181d51148db0a",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "訳文・題・日付または訳注"
+    },
+    {
+      "term": "卯の刻",
+      "reading": "うのこく",
+      "source_id": 12130,
+      "canvas": 534,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/534",
+      "reading_basis": "当該列の「卯尅」と既刊用語台帳を照合。底本卯尅、時刻表現の通用訓。",
+      "source_snapshot": "references/953-reading-ledger.json",
+      "source_sha256": "2793fd3880af6356576158f01414e30033de92df962f750add17eafd184482a8",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "訳文・題・日付または訳注"
+    },
+    {
+      "term": "壬辰",
+      "reading": "みずのえたつ",
+      "source_id": 12130,
+      "canvas": 534,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表と当日の刊本の字を照合した。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "訳文・題・日付または訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12130,
+      "canvas": 534,
+      "source": "https://www.weblio.jp/content/建久",
+      "reading_basis": "刊本の元号と元号辞書を照合した。",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "訳文・題・日付または訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大姫の病名",
+      "source_id": 12130,
+      "canvas": 534,
+      "reading_basis": "刊本の御違例・御辛苦は病状の一般的な記述で、病名・病因を特定できない。読者向けの比較注にも記録した。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/534",
+      "source_snapshot": "references/1237-facsimile-review.md",
+      "source_sha256": "029ccd05ea86494368e549f15d13a1139a7086b35de52412023451f52e76621c",
+      "checked_at": "2026-12-10",
+      "status": "held"
+    }
+  ],
+  "final_manuscript_sha256": "42060147e4a76552b019b98978a10ed81781fc2e73648554d825c110061d419b",
+  "scan_verification": {
+    "scans": [
+      534
+    ],
+    "scan_sha256": {
+      "534": "850ada96e604549e70f8405b5243cc3f67b2f244a08ac8b89e9181d51148db0a"
+    },
+    "physical_files": {
+      "534": "/workspace/azumakagami-source-coverage/verified-source-1222-1246-20261209/evidence/534.jpg"
+    },
+    "findings": "534左51頁7・8列の連続を確認。「御辛苦之由」を列またぎで続け、小字云云を伝聞に反映した。",
+    "evidence_file": "1237-facsimile-review.md",
+    "evidence_sha256": "029ccd05ea86494368e549f15d13a1139a7086b35de52412023451f52e76621c"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "48f31f14d3d315b970790279355d330537250bad09ea29115820c52d0ce3e971",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1237-facsimile-review.md": "029ccd05ea86494368e549f15d13a1139a7086b35de52412023451f52e76621c",
+      "534.jpg": "850ada96e604549e70f8405b5243cc3f67b2f244a08ac8b89e9181d51148db0a",
+      "953-reading-ledger.json": "2793fd3880af6356576158f01414e30033de92df962f750add17eafd184482a8",
+      "boundary-12129-12130-left.jpg": "206a07c89f302ec824417ff9036a78c49cfdfaa7c6cbee17b09a0f7be13a5970",
+      "boundary-12131-12132-left.jpg": "5a19fba633d84f9958649d1190e544a6998eb45282423596effad32c889b6ee3",
+      "detail-variant-12131-12131-left.jpg": "a1131d8de1491901856222187e7aae7a4f35f1ed53422393713c44e11f91910c",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-intake-1237-boundary-only.json": "48f31f14d3d315b970790279355d330537250bad09ea29115820c52d0ce3e971"
+    }
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04"
+}

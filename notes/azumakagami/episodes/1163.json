@@ -1,0 +1,231 @@
+{
+  "number": 1163,
+  "chapter": 3,
+  "title": "帰路の嶋田",
+  "period": "巻10・建久元年十二月二十三日",
+  "date_label": "建久元年（一一九〇）十二月二十三日",
+  "summary": "十二月二十三日の記録には、頼朝の帰路の地名として嶋田が記される。",
+  "translated": "2026-12-10",
+  "source_start": 11515,
+  "source_end": 11515,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十二月二十三日",
+      "heading": "十二月二十三日",
+      "weather": "癸卯",
+      "source_start": 11515,
+      "source_end": 11515,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "この日の頼朝の帰路には、<ruby>嶋田<rt>しまだ</rt></ruby>の地名が記されている。",
+          "source_ids": [
+            11515
+          ],
+          "source_spans": [
+            {
+              "source_id": 11515,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本の「嶋田」には「シマダ」の傍訓があり、校訂欄は「島田」とする。比較訓読は現在の静岡県島田市にあたるとする。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506\">底本影印</a> <a href=\"https://adumakagami.web.fc2.com/aduma10-12.htm\">比較訓読</a>"
+  ],
+  "image": {
+    "file": "1163-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "帰路に記された嶋田とその周辺の風景（想像図）。",
+    "alt": "枯れた葦と丸い川石の広い河原。その向こうに細い水筋と重なる冬の山並みが見える。くらんぽ版『吾妻鏡』第1163話の創作挿絵。",
+    "focus_y": 0.53
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十二月二十三日",
+  "title_html": "帰路の<ruby>嶋田<rt>しまだ</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "55115a4d18c99233a7ce30dc8b5f5bbe66aa0b5acb9a8dace08b6eb62ebd9f32",
+      "result_sha256": "55115a4d18c99233a7ce30dc8b5f5bbe66aa0b5acb9a8dace08b6eb62ebd9f32",
+      "target_snapshot": "versions/1163-01-before.json",
+      "result_snapshot": "versions/1163-01-after.json",
+      "findings": "底本列ごとの字句と段落の全字対応、前後の日条境界を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "55115a4d18c99233a7ce30dc8b5f5bbe66aa0b5acb9a8dace08b6eb62ebd9f32",
+      "result_sha256": "3d668e14ab3d9f7a9a0519a53251681a3646edb24c60621efc142e4190b3f868",
+      "target_snapshot": "versions/1163-02-before.json",
+      "result_snapshot": "versions/1163-02-after.json",
+      "findings": "日条の第一段落を整え、開頭を当日の日条と結び、地名を見せた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3d668e14ab3d9f7a9a0519a53251681a3646edb24c60621efc142e4190b3f868",
+      "result_sha256": "3d668e14ab3d9f7a9a0519a53251681a3646edb24c60621efc142e4190b3f868",
+      "target_snapshot": "versions/1163-03-before.json",
+      "result_snapshot": "versions/1163-03-after.json",
+      "findings": "暦日・干支・傍訓の読みを影印・六十干支表と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3d668e14ab3d9f7a9a0519a53251681a3646edb24c60621efc142e4190b3f868",
+      "result_sha256": "c3162d122444d27d51dac08e89f399a76b22af238f45fc87fca08e33213ed3dd",
+      "target_snapshot": "versions/1163-04-before.json",
+      "result_snapshot": "versions/1163-04-after.json",
+      "findings": "地名だけを記す日条と明確にするため、帰路とのつながりを置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c3162d122444d27d51dac08e89f399a76b22af238f45fc87fca08e33213ed3dd",
+      "result_sha256": "c3162d122444d27d51dac08e89f399a76b22af238f45fc87fca08e33213ed3dd",
+      "target_snapshot": "versions/1163-05-before.json",
+      "result_snapshot": "versions/1163-05-after.json",
+      "findings": "第11515列に「廿三日」「癸卯」「嶋田」を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c3162d122444d27d51dac08e89f399a76b22af238f45fc87fca08e33213ed3dd",
+      "result_sha256": "1a221ce18cce2dc75d87bdbea2cb19b6b11063ca471e09afd3a93d2d79c32347",
+      "target_snapshot": "versions/1163-06-before.json",
+      "result_snapshot": "versions/1163-06-after.json",
+      "findings": "本文を妨げない位置に底本の差・用語の短い訳注を設けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1a221ce18cce2dc75d87bdbea2cb19b6b11063ca471e09afd3a93d2d79c32347",
+      "result_sha256": "1a221ce18cce2dc75d87bdbea2cb19b6b11063ca471e09afd3a93d2d79c32347",
+      "target_snapshot": "versions/1163-07-before.json",
+      "result_snapshot": "versions/1163-07-after.json",
+      "findings": "底本の「嶋田」と校訂欄の「島田」、傍訓「シマダ」を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1a221ce18cce2dc75d87bdbea2cb19b6b11063ca471e09afd3a93d2d79c32347",
+      "result_sha256": "8faf272533c429fa2f79004240aff6fc329756d10475b7093cc41d8fab8ab20f",
+      "target_snapshot": "versions/1163-08-before.json",
+      "result_snapshot": "versions/1163-08-after.json",
+      "findings": "本文を読み通し、帰路の地名が伝わる題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8faf272533c429fa2f79004240aff6fc329756d10475b7093cc41d8fab8ab20f",
+      "result_sha256": "0ee4ebafa283b9201aed5966bc5a4b8d2a8edd0c017636e885d005be0dc4d660",
+      "target_snapshot": "versions/1163-09-before.json",
+      "result_snapshot": "versions/1163-09-after.json",
+      "findings": "「この日」と旅程を結び、底本の地名を保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0ee4ebafa283b9201aed5966bc5a4b8d2a8edd0c017636e885d005be0dc4d660",
+      "result_sha256": "0ee4ebafa283b9201aed5966bc5a4b8d2a8edd0c017636e885d005be0dc4d660",
+      "target_snapshot": "versions/1163-10-before.json",
+      "result_snapshot": "versions/1163-10-after.json",
+      "findings": "完成本文の史料対応、日付・地名・ルビ・段落のつながりを照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11515,
+      "canvas": 506,
+      "locations": "date_label_html",
+      "reading_basis": "元号辞典と底本の日条を照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 11515,
+      "canvas": 506,
+      "locations": "訳注",
+      "reading_basis": "国立国会図書館の六十干支表と底本の日条を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "嶋田",
+      "reading": "しまだ",
+      "source_id": 11515,
+      "canvas": 506,
+      "locations": "題・本文",
+      "reading_basis": "底本影印の傍訓「シマダ」とその翻刻を照合した。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "2a44c0e63b446b7f903a9874549d4b06b36210859fb2b8127c7e418b308982f0",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      506
+    ],
+    "scan_sha256": {
+      "506": "05468f6650b76e8099babeca460d4e7e19d009eed99230704258b4669409d11a"
+    },
+    "evidence_file": "1163-facsimile-review.md",
+    "evidence_sha256": "d5a2b575263a31181b55de09b9d81bf8b6969958d19d687ea2ab3193e2ccca6a",
+    "findings": "国書DBの影印[506]で11515〜11515の全1列9字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9dd1b62d475398f7ab1e299bc79a34f0f62be8885dde99181985a3035e381ca2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "big12.txt": "8c6a47c1ff31760b5cc85195913e26b7703112e7776cb1e78633917f02b34fe3",
+      "facsimile-contact-1.jpg": "a52bf5a5f8ad0387a237d2e84a051ef25612772514e52c582886b3da353f7263",
+      "fc12.txt": "088222be869f2b137880b86249faf83e231c09e6a0925b0aa1f1fa9581759766",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "2a44c0e63b446b7f903a9874549d4b06b36210859fb2b8127c7e418b308982f0"
+    }
+  },
+  "final_manuscript_sha256": "0ee4ebafa283b9201aed5966bc5a4b8d2a8edd0c017636e885d005be0dc4d660",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,277 @@
+{
+  "number": 1016,
+  "chapter": 3,
+  "title": "鶴岡で願を果たす",
+  "period": "巻9・文治五年十二月十八日",
+  "date_label": "文治五年（一一八九）十二月十八日",
+  "summary": "文治五年十二月十八日。頼朝が奥州に向かったときの願を果たすため、御台所が鶴岡に参りました。",
+  "translated": "2026-12-10",
+  "source_start": 9955,
+  "source_end": 9958,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十二月十八日",
+      "heading": "願を果たしに鶴岡へ",
+      "weather": "癸卯",
+      "source_start": 9955,
+      "source_end": 9958,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>御台所<rt>みだいどころ</rt></ruby>が<ruby>鶴岡<rt>つるがおか</rt></ruby>へ参りました。頼朝が<ruby>奥州<rt>おうしゅう</rt></ruby>へ向かったときの願を果たすためです。このところ参詣を差し控える事情などがあり、今日まで延びていたのです。北条五郎殿が供をしました。宮寺では神楽があったといいます。",
+          "source_ids": [
+            9955,
+            9956,
+            9957,
+            9958
+          ],
+          "source_spans": [
+            {
+              "source_id": 9955,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 9956,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 9957,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 9958,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十二月十八日の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「御台所」は頼朝の妻、北条政子です。「宮寺」はこの場の鶴岡を、鶴岡八幡宮寺として呼んでいます。参詣を差し控えた事情の詳細は記されていません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/437\">底本影印</a>",
+    "「御下向」の前にもう一字「御」があります。二列にまたがる「御御下向」は底本どおり原文に表示し、訳は「向かった」としました。底本の「延」には「延引」とする異本があります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/437\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "願を果たしに鶴岡に参った記事に寄せて（想像図）",
+    "alt": "冬の木立の間、長い衣の一行が木造の建物へ近づいている。",
+    "focus_y": 0.72,
+    "file": "1016-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十二月十八日",
+  "title_html": "鶴岡で願を果たす",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d4a34c5419b9f13948bfbae1d269f0c2cd8212716dbc6cb0f99e939a48111772",
+      "result_sha256": "f9b18a416c3c8a427095f76b8bb834f1cd54e715661a6f7ac9d3d9980ca686d9",
+      "target_snapshot": "versions/1016-01-before.json",
+      "result_snapshot": "versions/1016-01-after.json",
+      "findings": "437コマ左121頁5〜8列の全て。二列の境の「御」二字と次日条を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f9b18a416c3c8a427095f76b8bb834f1cd54e715661a6f7ac9d3d9980ca686d9",
+      "result_sha256": "cd0b5fb594335eb6628f04dd678c7cffc9ce3fdb5eeb33979ca887478ef1012e",
+      "target_snapshot": "versions/1016-02-before.json",
+      "result_snapshot": "versions/1016-02-after.json",
+      "findings": "御台所の動作から始め、立願の由来が続くように語順を替えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cd0b5fb594335eb6628f04dd678c7cffc9ce3fdb5eeb33979ca887478ef1012e",
+      "result_sha256": "58e1b0f08a83d6a0e540f1de4477ac1ee2db8719e76034ba9da30b53ed75f692",
+      "target_snapshot": "versions/1016-03-before.json",
+      "result_snapshot": "versions/1016-03-after.json",
+      "findings": "癸卯、御台所の傍訓、鶴岳の呼び名、奥州の既刊の読みを照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "58e1b0f08a83d6a0e540f1de4477ac1ee2db8719e76034ba9da30b53ed75f692",
+      "result_sha256": "208d93c064235bc1d8441682b75b1a1fb9f1abf25b6590d9ca864f90bd18fb00",
+      "target_snapshot": "versions/1016-04-before.json",
+      "result_snapshot": "versions/1016-04-after.json",
+      "findings": "御台所・宮寺を初読でも判断できるように本文とは別に説明。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "208d93c064235bc1d8441682b75b1a1fb9f1abf25b6590d9ca864f90bd18fb00",
+      "result_sha256": "208d93c064235bc1d8441682b75b1a1fb9f1abf25b6590d9ca864f90bd18fb00",
+      "target_snapshot": "versions/1016-05-before.json",
+      "result_snapshot": "versions/1016-05-after.json",
+      "findings": "版面「御御下向」、比較欄「御下向」、底本「延」と異本「延引」を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "208d93c064235bc1d8441682b75b1a1fb9f1abf25b6590d9ca864f90bd18fb00",
+      "result_sha256": "b9423386ae3299a7273801d7d26976910d763172f6a289c1f0e2c85714f7f894",
+      "target_snapshot": "versions/1016-06-before.json",
+      "result_snapshot": "versions/1016-06-after.json",
+      "findings": "「御御下向」と「延」の扱いを底本へのリンクとともに明示。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b9423386ae3299a7273801d7d26976910d763172f6a289c1f0e2c85714f7f894",
+      "result_sha256": "b9423386ae3299a7273801d7d26976910d763172f6a289c1f0e2c85714f7f894",
+      "target_snapshot": "versions/1016-07-before.json",
+      "result_snapshot": "versions/1016-07-after.json",
+      "findings": "立願と参詣、延びた事情、北条五郎殿の供奉、神楽の順を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b9423386ae3299a7273801d7d26976910d763172f6a289c1f0e2c85714f7f894",
+      "result_sha256": "00c7530c5fc9f66d0601aa6596f1df6caeba1dd76db1419336f3cf71403eb78e",
+      "target_snapshot": "versions/1016-08-before.json",
+      "result_snapshot": "versions/1016-08-after.json",
+      "findings": "訪れた場所と願を果たす目的が伝わる題へ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "00c7530c5fc9f66d0601aa6596f1df6caeba1dd76db1419336f3cf71403eb78e",
+      "result_sha256": "0be347aec8295f43fff67590ea75256dc7d6ae8892a5ea7367288d293addc090",
+      "target_snapshot": "versions/1016-09-before.json",
+      "result_snapshot": "versions/1016-09-after.json",
+      "findings": "当日まで延びていたことと供奉を句点で分け、神楽を伝聞で閉じた。 参詣と立願の関係を一読でたどれるよう、出発の目的と場所を見出しにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0be347aec8295f43fff67590ea75256dc7d6ae8892a5ea7367288d293addc090",
+      "result_sha256": "0be347aec8295f43fff67590ea75256dc7d6ae8892a5ea7367288d293addc090",
+      "target_snapshot": "versions/1016-10-before.json",
+      "result_snapshot": "versions/1016-10-after.json",
+      "findings": "参詣延期の理由を特定せず、神楽の伝聞と北条五郎殿を脱落させていない。 追加した見出しを再校正し、原稿との対応と実HTMLの本文見出し・原文見出しの表示を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9955,
+      "canvas": 437,
+      "locations": "date_label_html",
+      "reading_basis": "刊本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 9955,
+      "canvas": 437,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 9955,
+      "canvas": 437,
+      "locations": "p-01",
+      "reading_basis": "底本の傍訓「ミダイドコロ」。第906話の同じ呼び名。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/906.html",
+      "source_snapshot": "references/906-reading-ledger.json",
+      "source_sha256": "4e30973ca9b9bf31c68fa87578ce97ca4fb6f6b60e25df45c2a4ccb366b2387e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 9955,
+      "canvas": 437,
+      "locations": "p-01",
+      "reading_basis": "刊字「鶴岳」と第904話の社名の採用形。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/904.html",
+      "source_snapshot": "references/904-reading-ledger.json",
+      "source_sha256": "07fa72a8e5a7a08581c4528fec4a86a6e871fb4c924efa7e05f86c2a1a4ab213",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 9955,
+      "canvas": 437,
+      "locations": "p-01",
+      "reading_basis": "前出第997話の同地名とその読み。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/997.html",
+      "source_snapshot": "references/997-reading-ledger.json",
+      "source_sha256": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      437
+    ],
+    "scan_sha256": {
+      "437": "10902fcb7bf3c5cd941ca8dc43b106513a517fcdd77faec79ed7f057c0617fe2"
+    },
+    "evidence_file": "1016-facsimile-review.md",
+    "evidence_sha256": "2358bf60fb5c13308cf0e1c0f6d9cc03d7198e58ae927ca524352fed5dc4fdcf",
+    "findings": "国書DBの影印[437]で9955〜9958の全4列72字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9eb942f0d004da6ca1ba9ab1727f5354e0145e6a4320c5fc77e58ecb78d5fc6b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "904-reading-ledger.json": "07fa72a8e5a7a08581c4528fec4a86a6e871fb4c924efa7e05f86c2a1a4ab213",
+      "906-reading-ledger.json": "4e30973ca9b9bf31c68fa87578ce97ca4fb6f6b60e25df45c2a4ccb366b2387e",
+      "997-reading-ledger.json": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-437-line-crops.json": "173274771e39b026fada9a394260a11d9d63ba5a667878ab17b8770062e47720",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "520846f95e0813160363650e35630c5e52985712a15a2c98784a67450a845008"
+    }
+  },
+  "final_manuscript_sha256": "0be347aec8295f43fff67590ea75256dc7d6ae8892a5ea7367288d293addc090",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

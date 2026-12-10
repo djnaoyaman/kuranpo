@@ -1,0 +1,305 @@
+{
+  "number": 1034,
+  "chapter": 3,
+  "title": "ゆるされていた者たちに追放の命",
+  "period": "巻10・文治六年正月二十四日",
+  "date_label": "文治六年（一一九〇）正月二十四日",
+  "summary": "昨年の戦のあと赦され、家を持つことを認められていた金剛別当の郎等らを追放せよと、奥州の御家人たちに伝えることになった。",
+  "translated": "2026-12-10",
+  "source_start": 10079,
+  "source_end": 10081,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "正月二十四日",
+      "heading": "奥州に住む御家人への命令",
+      "weather": "",
+      "source_start": 10079,
+      "source_end": 10081,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "去年の戦のあと、赦しを受け、自分の家をそのまま持つことを認められていた者たちがいた。<ruby>金剛別当<rt>こんごうべっとう</rt></ruby>の<ruby>郎等<rt>ろうとう</rt></ruby>をはじめ、その一同をことごとく追放せよ。",
+          "source_ids": [
+            10079,
+            10080
+          ],
+          "source_spans": [
+            {
+              "source_id": 10079,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 10080,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "こうした命を、<ruby>奥州<rt>おうしゅう</rt></ruby>に住む<ruby>御家人<rt>ごけにん</rt></ruby>たちへ伝えることになった。",
+          "source_ids": [
+            10081
+          ],
+          "source_spans": [
+            {
+              "source_id": 10081,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "正月二十四日の底本の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "郎等は武士に仕える者。<ruby>安堵<rt>あんど</rt></ruby>とは、その家の所持を従来どおり認めること。この日条は追放を命じる旨を伝えると記す。",
+    "底本では「可被／仰遣」と列が分かれる。「可」に「所」の異本があるが、底本に従い、命を伝えることになったと訳した。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "奥州の御家人たちに向けた命令に寄せて（想像図）",
+    "alt": "冬の家の門口で、使いが一枚の折った紙を差し出している。",
+    "focus_y": 0.55,
+    "file": "1034-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）正月二十四日",
+  "title_html": "ゆるされていた者たちに追放の命",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d3b4c3cc25d424393f55418f30ec99ac6e3cbf70bd60abee4ad5c451e39940be",
+      "result_sha256": "144ac68b5eb53054802fa15067a7fc897bb0453458f7754add77384b8a41cc37",
+      "target_snapshot": "versions/1034-01-before.json",
+      "result_snapshot": "versions/1034-01-after.json",
+      "findings": "底本の指定全列、割注、前後の日条を確認し、原文と一次訳を字位置で結んだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "144ac68b5eb53054802fa15067a7fc897bb0453458f7754add77384b8a41cc37",
+      "result_sha256": "c60fd45ee252cf470e0d009cad413023670a61611338204a5495f704c5727d7d",
+      "target_snapshot": "versions/1034-02-before.json",
+      "result_snapshot": "versions/1034-02-after.json",
+      "findings": "人物と動作の関係を整理し、日条の初読で誰の話かがわかる書き出しにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c60fd45ee252cf470e0d009cad413023670a61611338204a5495f704c5727d7d",
+      "result_sha256": "ec52d12fd241334c6d0d337052116bffb593baa012da92ca026ccb491d601d89",
+      "target_snapshot": "versions/1034-03-before.json",
+      "result_snapshot": "versions/1034-03-after.json",
+      "findings": "同一人物や職名と読みを、底本の刻字・傍訓、前後の記事に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ec52d12fd241334c6d0d337052116bffb593baa012da92ca026ccb491d601d89",
+      "result_sha256": "1315d2df0b2a005dfffc9e8a021be89bb0ac3c1c060fa45cde0d08b19c7c5942",
+      "target_snapshot": "versions/1034-04-before.json",
+      "result_snapshot": "versions/1034-04-after.json",
+      "findings": "原文の語を説明する文を訳注へ移し、出来事が続けて読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1315d2df0b2a005dfffc9e8a021be89bb0ac3c1c060fa45cde0d08b19c7c5942",
+      "result_sha256": "1315d2df0b2a005dfffc9e8a021be89bb0ac3c1c060fa45cde0d08b19c7c5942",
+      "target_snapshot": "versions/1034-05-before.json",
+      "result_snapshot": "versions/1034-05-after.json",
+      "findings": "年月日、前後列のつながり、発言と行動の主体を再点検した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1315d2df0b2a005dfffc9e8a021be89bb0ac3c1c060fa45cde0d08b19c7c5942",
+      "result_sha256": "0643b5c6513b929f4fee4fe19edb568f98944ef39496ce36c69033ac42468de5",
+      "target_snapshot": "versions/1034-06-before.json",
+      "result_snapshot": "versions/1034-06-after.json",
+      "findings": "後半の息継ぎを整え、異同を補う注に影印への入口を加えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0643b5c6513b929f4fee4fe19edb568f98944ef39496ce36c69033ac42468de5",
+      "result_sha256": "0643b5c6513b929f4fee4fe19edb568f98944ef39496ce36c69033ac42468de5",
+      "target_snapshot": "versions/1034-07-before.json",
+      "result_snapshot": "versions/1034-07-after.json",
+      "findings": "記録の語義、異読、伝聞、事実関係の確かさを底本と突き合わせた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0643b5c6513b929f4fee4fe19edb568f98944ef39496ce36c69033ac42468de5",
+      "result_sha256": "d50ae7aeda9fbdab83ecc98d10825703569a21dc3f6bcf64bb65c0516f014b4b",
+      "target_snapshot": "versions/1034-08-before.json",
+      "result_snapshot": "versions/1034-08-after.json",
+      "findings": "語りの中心を残し、短い題に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d50ae7aeda9fbdab83ecc98d10825703569a21dc3f6bcf64bb65c0516f014b4b",
+      "result_sha256": "3eb9cb0bc9aa1eadfd25cd9903488d3c4684e7f028b37b22bc1153fa7c0af49b",
+      "target_snapshot": "versions/1034-09-before.json",
+      "result_snapshot": "versions/1034-09-after.json",
+      "findings": "各話の結びを整え、本文の調子を目次要約にも反映した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3eb9cb0bc9aa1eadfd25cd9903488d3c4684e7f028b37b22bc1153fa7c0af49b",
+      "result_sha256": "3eb9cb0bc9aa1eadfd25cd9903488d3c4684e7f028b37b22bc1153fa7c0af49b",
+      "target_snapshot": "versions/1034-10-before.json",
+      "result_snapshot": "versions/1034-10-after.json",
+      "findings": "最終稿の原文全字位置、ルビ、訳注、連続位置と版の連鎖を検証した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10079,
+      "canvas": 446,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 10079,
+      "canvas": 446,
+      "locations": "notes[0]",
+      "reading_basis": "刻字の干支を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "金剛別当",
+      "reading": "こんごうべっとう",
+      "source_id": 10080,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "影印446の「金剛別當」と金剛に付くコンガウ。別当は既刊第998話の用語照合。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "09edc8ff464c4beb974c04d29d9e4427fed2c82469a29c64c975e60b363c2b10",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "郎等",
+      "reading": "ろうとう",
+      "source_id": 10080,
+      "canvas": 446,
+      "locations": "p-01",
+      "reading_basis": "影印446の郎等の傍訓ラウトウを現代仮名遣いで示した。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "09edc8ff464c4beb974c04d29d9e4427fed2c82469a29c64c975e60b363c2b10",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 10081,
+      "canvas": 446,
+      "locations": "p-02",
+      "reading_basis": "影印446の御家人。御のゴ、家のケと既刊の確定読みに拠る。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/437",
+      "source_snapshot": "references/1017-reading-ledger.json",
+      "source_sha256": "654fc3cb22151a6e7e82bb2b4e1ec83a66b0efc9eedd6bcb83b1d11d10917648",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 10081,
+      "canvas": 446,
+      "locations": "p-02",
+      "reading_basis": "底本446右8頁10列の奥州と既刊第886話の読み。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/886.html",
+      "source_snapshot": "references/886-reading-ledger.json",
+      "source_sha256": "9fef0677076c1a853b555d4b12a2b7de6872a6bc77cb97ac7c1573a68043db7e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "安堵",
+      "reading": "あんど",
+      "source_id": 10079,
+      "canvas": 446,
+      "locations": "notes[1]",
+      "reading_basis": "影印446右8頁8列の安堵。傍訓アンを確認し、安堵の通用音を用いた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/446",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "09edc8ff464c4beb974c04d29d9e4427fed2c82469a29c64c975e60b363c2b10",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      446
+    ],
+    "scan_sha256": {
+      "446": "e894225b5f8a1c7af89dd3fbd297eee52e8c5afc8296fc914a73f74341a90a5b"
+    },
+    "evidence_file": "1034-facsimile-review.md",
+    "evidence_sha256": "c4a0813757c7475f425bcef294030c475acdffd637ecf3f6cc30a418ac888d2d",
+    "findings": "国書DBの影印[446]で10079〜10081の全3列57字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "94fd88d12c7081a24eb274309352a1411428ceaa5ce336be77b77120578e4daa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1017-reading-ledger.json": "654fc3cb22151a6e7e82bb2b4e1ec83a66b0efc9eedd6bcb83b1d11d10917648",
+      "446-selected-right.jpg": "7cb39a32f9cc425703c334393511f7354690d9df50ec25e0d6bb5faaa979c0f6",
+      "886-reading-ledger.json": "9fef0677076c1a853b555d4b12a2b7de6872a6bc77cb97ac7c1573a68043db7e",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-446-overview.jpg": "6605d1d31607ce6a45869cfa5d8a78320aad742ae332e37549bf208c6cd7499e",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "09edc8ff464c4beb974c04d29d9e4427fed2c82469a29c64c975e60b363c2b10"
+    }
+  },
+  "final_manuscript_sha256": "3eb9cb0bc9aa1eadfd25cd9903488d3c4684e7f028b37b22bc1153fa7c0af49b",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

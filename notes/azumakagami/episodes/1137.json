@@ -1,0 +1,288 @@
+{
+  "number": 1137,
+  "chapter": 3,
+  "title": "頼朝、法皇のもとで一日を過ごし、絹などを贈る",
+  "period": "巻10・建久元年十一月二十三日",
+  "date_label": "建久元年（一一九〇）十一月二十三日",
+  "summary": "建久元年十一月二十三日、小雪の中、頼朝は仙洞を訪れて一日中御前に控えた。長絹百疋、綿千両、紺の絹三十端も贈った。",
+  "translated": "2026-12-10",
+  "source_start": 11359,
+  "source_end": 11361,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十一月二十三日",
+      "heading": "十一月二十三日",
+      "weather": "癸酉",
+      "source_start": 11359,
+      "source_end": 11361,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "小雪が降った。大納言の頼朝は<ruby>仙洞<rt>せんとう</rt></ruby>に参り、一日中、法皇の御前に控えていた。",
+          "source_ids": [
+            11359,
+            11360
+          ],
+          "source_spans": [
+            {
+              "source_id": 11359,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 11360,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また、<ruby>長絹<rt>ちょうけん</rt></ruby>百疋、綿千両、紺の絹三十端を、内の<ruby>台盤所<rt>だいばんどころ</rt></ruby>へ贈ったという。",
+          "source_ids": [
+            11360,
+            11361
+          ],
+          "source_spans": [
+            {
+              "source_id": 11360,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 11361,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>癸酉<rt>みずのととり</rt></ruby>。",
+    "底本の「内慶盤所」は、傍訓と校異の「臺」により「内の台盤所」と訳した。台盤所は、女房が控えた所を指す。",
+    "長絹の疋、綿の両、紺絹の端は底本の単位を保った。両はここでは綿の重さを表す。"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "長絹や綿、紺色の絹が贈られた（想像図）。",
+    "alt": "木の床に紺色と淡い色の布が折り重ねてあり、木の箱には白い繊維が入っている。くらんぽ版『吾妻鏡』第1137話の創作挿絵。",
+    "focus_y": 0.55,
+    "file": "1137-episode.webp"
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十一月二十三日",
+  "title_html": "頼朝、法皇のもとで一日を過ごし、絹などを贈る",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "217deea4a17b19fff6296ed6967097290d5fbc8ddb486d29e1631dbb84ac09c0",
+      "result_sha256": "217deea4a17b19fff6296ed6967097290d5fbc8ddb486d29e1631dbb84ac09c0",
+      "target_snapshot": "versions/1137-01-before.json",
+      "result_snapshot": "versions/1137-01-after.json",
+      "findings": "三列54字を影印で照合。末の慶盤所、公式翻刻の校異臺、次の日条の境界を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "217deea4a17b19fff6296ed6967097290d5fbc8ddb486d29e1631dbb84ac09c0",
+      "result_sha256": "931e35a65a3c71eb7aa236be9829bee8e9875211bcf392fee508ca811564a47f",
+      "target_snapshot": "versions/1137-02-before.json",
+      "result_snapshot": "versions/1137-02-after.json",
+      "findings": "小雪、仙洞への参上、終日御前にいたことを順に示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "931e35a65a3c71eb7aa236be9829bee8e9875211bcf392fee508ca811564a47f",
+      "result_sha256": "931e35a65a3c71eb7aa236be9829bee8e9875211bcf392fee508ca811564a47f",
+      "target_snapshot": "versions/1137-03-before.json",
+      "result_snapshot": "versions/1137-03-after.json",
+      "findings": "仙洞・長絹・台盤所の傍訓と辞典・比較訓を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "931e35a65a3c71eb7aa236be9829bee8e9875211bcf392fee508ca811564a47f",
+      "result_sha256": "7ee63cad0531f0edad605d7ee33f4934629c4955d2ecf1e6da35fd99ba4a1d73",
+      "target_snapshot": "versions/1137-04-before.json",
+      "result_snapshot": "versions/1137-04-after.json",
+      "findings": "参上と献上を二段落にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7ee63cad0531f0edad605d7ee33f4934629c4955d2ecf1e6da35fd99ba4a1d73",
+      "result_sha256": "7ee63cad0531f0edad605d7ee33f4934629c4955d2ecf1e6da35fd99ba4a1d73",
+      "target_snapshot": "versions/1137-05-before.json",
+      "result_snapshot": "versions/1137-05-after.json",
+      "findings": "長絹百疋・綿千両・紺絹三十端の順・数量・単位を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7ee63cad0531f0edad605d7ee33f4934629c4955d2ecf1e6da35fd99ba4a1d73",
+      "result_sha256": "7aa8af4be1581b74d8e3906df88d2e81621cc5c89dced559baea2c4792b360b4",
+      "target_snapshot": "versions/1137-06-before.json",
+      "result_snapshot": "versions/1137-06-after.json",
+      "findings": "慶盤所と台盤所の表記の関係、三つの単位を注にまとめた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7aa8af4be1581b74d8e3906df88d2e81621cc5c89dced559baea2c4792b360b4",
+      "result_sha256": "7aa8af4be1581b74d8e3906df88d2e81621cc5c89dced559baea2c4792b360b4",
+      "target_snapshot": "versions/1137-07-before.json",
+      "result_snapshot": "versions/1137-07-after.json",
+      "findings": "朝廷へ送った具体の量や単位を現代の値に換算していないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7aa8af4be1581b74d8e3906df88d2e81621cc5c89dced559baea2c4792b360b4",
+      "result_sha256": "536982f6366ea2a1a9b5536408229a2d2a00ff3acb4c612bda9656f45792aea4",
+      "target_snapshot": "versions/1137-08-before.json",
+      "result_snapshot": "versions/1137-08-after.json",
+      "findings": "御前と絹の献上を題にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "536982f6366ea2a1a9b5536408229a2d2a00ff3acb4c612bda9656f45792aea4",
+      "result_sha256": "5b702994f072a13966e8e1f40c2088fd26a9d2c2e93ff325aef7615b88923b5e",
+      "target_snapshot": "versions/1137-09-before.json",
+      "result_snapshot": "versions/1137-09-after.json",
+      "findings": "本文を簡潔にし、品目の列挙の終わりを贈答先と伝聞で結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5b702994f072a13966e8e1f40c2088fd26a9d2c2e93ff325aef7615b88923b5e",
+      "result_sha256": "5b702994f072a13966e8e1f40c2088fd26a9d2c2e93ff325aef7615b88923b5e",
+      "target_snapshot": "versions/1137-10-before.json",
+      "result_snapshot": "versions/1137-10-after.json",
+      "findings": "三列54字と前後境界、品・単位・原文異同、挿絵の位置を最終照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11359,
+      "canvas": 499,
+      "locations": "date_label_html",
+      "reading_basis": "日条の元号と元号辞典。",
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "癸酉",
+      "reading": "みずのととり",
+      "source_id": 11359,
+      "canvas": 499,
+      "locations": "notes[0]",
+      "reading_basis": "影印の刻字と国会図書館の六十干支表10番。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "仙洞",
+      "reading": "せんとう",
+      "source_id": 11359,
+      "canvas": 499,
+      "locations": "初出の見出し・訳段落・訳注",
+      "reading_basis": "底本セントウ、上皇の御所。",
+      "source": "https://kotobank.jp/word/%E4%BB%99%E6%B4%9E",
+      "source_snapshot": "references/仙洞.html",
+      "source_sha256": "6859f53f3ad4abd111d7c3ca064311d230a6963149cdcc067900c510d58b4611",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "長絹",
+      "reading": "ちょうけん",
+      "source_id": 11360,
+      "canvas": 499,
+      "locations": "初出の見出し・訳段落・訳注",
+      "reading_basis": "影印チヤウケンと同日比較訓。ここでは贈答の絹布。",
+      "source": "https://adumakagami.web.fc2.com/aduma10-11.htm",
+      "source_snapshot": "references/vergleich-1190-11.html",
+      "source_sha256": "bc062b010e81ebac1fcffcda9b4ab927be57551a086f0d071f67391d50005eb1",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "台盤所",
+      "reading": "だいばんどころ",
+      "source_id": 11361,
+      "canvas": 499,
+      "locations": "初出の見出し・訳段落・訳注",
+      "reading_basis": "底本本文は慶盤所。傍訓タイ・バン・ドコロと校異の臺、辞書・比較訓で認定。",
+      "source": "https://kotobank.jp/word/%E5%8F%B0%E7%9B%A4%E6%89%80",
+      "source_snapshot": "references/台盤所.html",
+      "source_sha256": "44eefd4a1f011fc64e09f2eed4ddb028caf4092f6e99d965e5c72607603d897d",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      499
+    ],
+    "scan_sha256": {
+      "499": "887d85047149fe3863de869caf1faa2bc96db760a24666cebe844803c49a655f"
+    },
+    "evidence_file": "1137-facsimile-review.md",
+    "evidence_sha256": "bcaf80d98f7b47c3a363133c779f035bebf60b387254eae9fefd28d566cf8b59",
+    "findings": "国書DBの影印[499]で11359〜11361の全3列54字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c3f05984f61c3d10c0ce45d4fb0eee71fb06fabc0029f65ad47cbd9637483223",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "facsimile-contact-3.jpg": "6ff0606759861b2f82818959d98f1fef153625f080204214e2b4664e2b7a805b",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "d29bc3bdbf00e841c59aa5fde5b856afc0ab86dfb8e5f802410309787707eaff",
+      "vergleich-1190-11.html": "bc062b010e81ebac1fcffcda9b4ab927be57551a086f0d071f67391d50005eb1",
+      "仙洞.html": "6859f53f3ad4abd111d7c3ca064311d230a6963149cdcc067900c510d58b4611",
+      "台盤所.html": "44eefd4a1f011fc64e09f2eed4ddb028caf4092f6e99d965e5c72607603d897d",
+      "真綿.html": "1d295585c4ee7c4ec80fa3e9a1fc4580431a6ed7deff4c810664d6982f1d441a",
+      "綿.html": "f4e44898981545dc71031070436ca282d17b714355e314cdade6db80d829e259",
+      "長絹.html": "3a8833f9fe3d52c4eded2f9823147b083067d88ef6d6589ebbbc226a87afb253"
+    }
+  },
+  "final_manuscript_sha256": "5b702994f072a13966e8e1f40c2088fd26a9d2c2e93ff325aef7615b88923b5e",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

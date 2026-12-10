@@ -1,0 +1,271 @@
+{
+  "number": 1218,
+  "source_start": 11982,
+  "source_end": 11983,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "title": "内御厩の上棟",
+  "summary": "十間の内御厩で柱を立て、棟を上げた。土肥二郎、岡崎四郎らが工事を取り仕切った。",
+  "period": "巻11・建久二年七月十八日",
+  "date_label": "建久二年（一一九一）七月十八日",
+  "sections": [
+    {
+      "date": "七月十八日",
+      "weather": "甲子",
+      "heading": "七月十八日",
+      "source_start": 11982,
+      "source_end": 11983,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "html": "内御<ruby>厩<rt>うまや</rt></ruby>は十間。柱を立て、棟を上げた。",
+          "id": "p-01",
+          "source_spans": [
+            {
+              "source_id": 11982,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "source_ids": [
+            11982
+          ]
+        },
+        {
+          "html": "土肥二郎、<ruby>岡崎<rt>おかざき</rt></ruby>四郎らが工事を取り仕切った。",
+          "id": "p-02",
+          "source_spans": [
+            {
+              "source_id": 11982,
+              "start": 18,
+              "end": 23
+            },
+            {
+              "source_id": 11983,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "source_ids": [
+            11982,
+            11983
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>甲子<rt>きのえね</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "原文の「十間」は御厩に付けられた小字。六月十七日条の「大御厩」とは記事・本文の表記を分けている。刊本は「土肥二郎」、七月の比較読み下しは「土肥の次郎」。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528\">底本影印528コマ</a> <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/527\">六月十七日条の底本影印527コマ</a> <a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/119107.html\">七月の比較読み下し</a>"
+  ],
+  "title_html": "内御<ruby>厩<rt>うまや</rt></ruby>の上棟",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）七月十八日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "影印の前後列、原文全字、段落範囲と月見出しの対応を照合。",
+      "target": "5abafb9d994347c86271a04c11ed8909257aa3c064d809052d069ade420edf0d",
+      "result_sha256": "5abafb9d994347c86271a04c11ed8909257aa3c064d809052d069ade420edf0d",
+      "target_snapshot": "versions/1218-01-before.json",
+      "result_snapshot": "versions/1218-01-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "日条の中心を題に置き、先行話との混同を避ける表現に変更。",
+      "target": "5abafb9d994347c86271a04c11ed8909257aa3c064d809052d069ade420edf0d",
+      "result_sha256": "374f64344f97a214ad3afc76229a0f65ed3081299f4beddb4f487ebda4db7375",
+      "target_snapshot": "versions/1218-02-before.json",
+      "result_snapshot": "versions/1218-02-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "題の本文対応、干支、話の両端を台帳に照合。",
+      "target": "374f64344f97a214ad3afc76229a0f65ed3081299f4beddb4f487ebda4db7375",
+      "result_sha256": "374f64344f97a214ad3afc76229a0f65ed3081299f4beddb4f487ebda4db7375",
+      "target_snapshot": "versions/1218-03-before.json",
+      "result_snapshot": "versions/1218-03-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "第一段と第二段の主語、動作、伝聞または時間のつながりを整えた。",
+      "target": "374f64344f97a214ad3afc76229a0f65ed3081299f4beddb4f487ebda4db7375",
+      "result_sha256": "087a4a5b91b7a2ef2d26313765b0afa2445d557880fa662604de7944465946d0",
+      "target_snapshot": "versions/1218-04-before.json",
+      "result_snapshot": "versions/1218-04-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "各日条の記録主体と日付または数量を確認。典拠にない人物の固有名、時刻、場所を補っていない。",
+      "target": "087a4a5b91b7a2ef2d26313765b0afa2445d557880fa662604de7944465946d0",
+      "result_sha256": "087a4a5b91b7a2ef2d26313765b0afa2445d557880fa662604de7944465946d0",
+      "target_snapshot": "versions/1218-05-before.json",
+      "result_snapshot": "versions/1218-05-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "干支の読みと書誌差、前の記事とのつながりを読者注記に加えた。",
+      "target": "087a4a5b91b7a2ef2d26313765b0afa2445d557880fa662604de7944465946d0",
+      "result_sha256": "e8b40f9896dc048682d0deb70291f926797c61d3e3d12ac12ee5984fbc550692",
+      "target_snapshot": "versions/1218-06-before.json",
+      "result_snapshot": "versions/1218-06-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "比較読み下しとの差、先行話の参照、固有名の読みを付けない範囲を照合。",
+      "target": "e8b40f9896dc048682d0deb70291f926797c61d3e3d12ac12ee5984fbc550692",
+      "result_sha256": "e8b40f9896dc048682d0deb70291f926797c61d3e3d12ac12ee5984fbc550692",
+      "target_snapshot": "versions/1218-07-before.json",
+      "result_snapshot": "versions/1218-07-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "元号の読みを日付欄に、本文で確かめた内容を紹介文に反映。",
+      "target": "e8b40f9896dc048682d0deb70291f926797c61d3e3d12ac12ee5984fbc550692",
+      "result_sha256": "d11eb4c1f43bf3e5bc6c712baf95285f6406d0117c3b8081741058984c800890",
+      "target_snapshot": "versions/1218-08-before.json",
+      "result_snapshot": "versions/1218-08-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "短い日条として読み直し、報告・日付・工事の語順や改まり方を整えた。",
+      "target": "d11eb4c1f43bf3e5bc6c712baf95285f6406d0117c3b8081741058984c800890",
+      "result_sha256": "9aeb9e9ec01f01ca2cdcdc2c0334060170a8e2db6ed55188809588ae9dc271f0",
+      "target_snapshot": "versions/1218-09-before.json",
+      "result_snapshot": "versions/1218-09-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "最終稿の全字・引用または月見出し・ルビを確認。正式生成器で原文欄と前後話リンクを再現。",
+      "target": "9aeb9e9ec01f01ca2cdcdc2c0334060170a8e2db6ed55188809588ae9dc271f0",
+      "result_sha256": "9aeb9e9ec01f01ca2cdcdc2c0334060170a8e2db6ed55188809588ae9dc271f0",
+      "target_snapshot": "versions/1218-10-before.json",
+      "result_snapshot": "versions/1218-10-after.json"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "status": "confirmed",
+      "source_id": 11982,
+      "canvas": 528,
+      "reading_basis": "国立国会図書館六十干支表または元号辞典で確認。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447"
+    },
+    {
+      "term": "厩",
+      "reading": "うまや",
+      "status": "confirmed",
+      "source_id": 11982,
+      "canvas": 528,
+      "reading_basis": "刊本の傍訓「ムマヤ」と公式翻刻を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+      "source_snapshot": "references/source-line-review-1209-1221.json",
+      "source_sha256": "27fd1364a706c610f5bd077d49fb24ef226bc0665c65e3d3cfd02a836aa7c1f9"
+    },
+    {
+      "term": "岡崎",
+      "reading": "おかざき",
+      "status": "confirmed",
+      "source_id": 11983,
+      "canvas": 528,
+      "reading_basis": "刊本の傍訓「ヲカザキ」と公式翻刻を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+      "source_snapshot": "references/source-line-review-1209-1221.json",
+      "source_sha256": "27fd1364a706c610f5bd077d49fb24ef226bc0665c65e3d3cfd02a836aa7c1f9"
+    },
+    {
+      "term": "甲子",
+      "reading": "きのえね",
+      "status": "confirmed",
+      "source_id": 11982,
+      "canvas": 528,
+      "reading_basis": "国立国会図書館六十干支表または元号辞典で確認。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "土肥二郎",
+      "source_id": 11982,
+      "status": "deferred",
+      "reason": "刊本傍訓「トヒ」は姓の古表記。通称全体の現在の読みの裏付けがない。"
+    },
+    {
+      "term": "四郎",
+      "source_id": 11983,
+      "status": "deferred",
+      "reason": "この名に刊本傍訓を確認できない。"
+    }
+  ],
+  "final_manuscript_sha256": "9aeb9e9ec01f01ca2cdcdc2c0334060170a8e2db6ed55188809588ae9dc271f0",
+  "scan_verification": {
+    "scans": [
+      528
+    ],
+    "scan_sha256": {
+      "528": "b527715ca4c95c549365ee3e1ccc2799d2ac2ad4489038d46d8d432c8fcba67f"
+    },
+    "evidence_file": "1218-facsimile-review.md",
+    "evidence_sha256": "c6b770bc03c237968a982d878ee40b428e78569cd44d740a9f37f3efc773bf56",
+    "findings": "528コマ右38頁・左39頁の該当する2列32字と前後境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6ebaea18bc14c2d3ee78ee2b41c39affe8e6b356f14894e10fb7719e8d3cabb0",
+    "source_prefix_sha256": "74cfda932c2f65fdfd8f63a33c2c5dbbdc1ccca6741a9220bc4119655915493c",
+    "facsimile_review_sha256": "c6b770bc03c237968a982d878ee40b428e78569cd44d740a9f37f3efc773bf56",
+    "preliminary_checkpoint_sha256": "ac21cc8925adc7f904ce8de5e6c13f1e88310dc4d5ecfa38cfa5429a9e5288ed"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 11982,
+    "source_excerpt": "内御厩〈十間〉立柱上棟",
+    "scene": "柱と棟が上がった木造の内御厩を題材にする。屋根や内装の完成は描かず、工事の道具・人の役割は確定しない。",
+    "status": "illustration_not_started",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528"
+  },
+  "image": {
+    "file": "1218-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "柱と棟木が上がった内御厩（想像図）。",
+    "alt": "屋根を葺く前の内御厩。立ち並ぶ木の柱に長い棟木が渡る。くらんぽ版『吾妻鏡』第1218話の想像図。",
+    "focus_y": 0.55
+  }
+}

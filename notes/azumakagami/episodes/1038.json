@@ -1,0 +1,276 @@
+{
+  "number": 1038,
+  "chapter": 3,
+  "title": "都へ送る馬二十頭",
+  "period": "巻10・文治六年二月二日",
+  "date_label": "文治六年（一一九〇）二月二日",
+  "summary": "文治六年二月二日。都へ貢馬二十頭が送られ、解文などは右兵衛督能保に渡すよう伝えられます。",
+  "translated": "2026-12-10",
+  "source_start": 10096,
+  "source_end": 10097,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "二月二日",
+      "heading": "貢馬と解文",
+      "weather": "丙戌",
+      "source_start": 10096,
+      "source_end": 10097,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>貢馬<rt>くめ</rt></ruby>二十頭が都へ向けて送り出されました。<ruby>解文<rt>かいもん</rt></ruby>などの文書は、<ruby>右兵衛督<rt>うひょうえのかみ</rt></ruby>の<ruby>能保<rt>よしやす</rt></ruby>に渡すようにとのことです。",
+          "source_ids": [
+            10096,
+            10097
+          ],
+          "source_spans": [
+            {
+              "source_id": 10096,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 10097,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月二日の干支は<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「貢馬」は都へ貢ぎ納める馬。「解文」は上申に用いる文書です。馬の送り先と、文書を託す相手を分けて記しました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/447\">底本影印</a>",
+    "「能保」は底本で右兵衛督に添えられた小字です。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/447\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "貢馬を都へ送った記事に寄せて（想像図）",
+    "alt": "野の道で、人々に引かれた馬が列をなして進んでいる。",
+    "focus_y": 0.55,
+    "file": "1038-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）二月二日",
+  "title_html": "都へ送る馬二十頭",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "609a8ce01e5540cb3316b2efc7b9b3e64a4f7d5aa36599b32890e4a03be9dce9",
+      "result_sha256": "6c8e775e437d308d4861c82da9989d2966c4b01c342534e40c4ee0f0c6c7ce22",
+      "target_snapshot": "versions/1038-01-before.json",
+      "result_snapshot": "versions/1038-01-after.json",
+      "findings": "447コマ右10頁の頭2列と四日条の境目を確認。丙戌、二十疋、解文、末尾と傍訓を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6c8e775e437d308d4861c82da9989d2966c4b01c342534e40c4ee0f0c6c7ce22",
+      "result_sha256": "7d62f96e842c28d51d117478dc9f5bac567af654659e15432669509eeee4353d",
+      "target_snapshot": "versions/1038-02-before.json",
+      "result_snapshot": "versions/1038-02-after.json",
+      "findings": "進上された馬の数を最初の文で示し、文書の扱いを次の文へ分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7d62f96e842c28d51d117478dc9f5bac567af654659e15432669509eeee4353d",
+      "result_sha256": "b0a363afdaf815b0c1758939db4e2faae502d0fd5ff33d7abd4e1a596bfa8597",
+      "target_snapshot": "versions/1038-03-before.json",
+      "result_snapshot": "versions/1038-03-after.json",
+      "findings": "丙戌、貢馬のクメ、解文のカイモン、能保のヨシヤス、右兵衛督の既刊の読みを照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b0a363afdaf815b0c1758939db4e2faae502d0fd5ff33d7abd4e1a596bfa8597",
+      "result_sha256": "9e8b042571f464223db1b113cddfca4a1b6b00b5fd7096caca3498104aaa5d36",
+      "target_snapshot": "versions/1038-04-before.json",
+      "result_snapshot": "versions/1038-04-after.json",
+      "findings": "貢馬と解文という役割のある言葉を、短い説明つきで使った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9e8b042571f464223db1b113cddfca4a1b6b00b5fd7096caca3498104aaa5d36",
+      "result_sha256": "9e8b042571f464223db1b113cddfca4a1b6b00b5fd7096caca3498104aaa5d36",
+      "target_snapshot": "versions/1038-05-before.json",
+      "result_snapshot": "versions/1038-05-after.json",
+      "findings": "能保が小字にあること、進上される馬と文書の受取人の区別を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9e8b042571f464223db1b113cddfca4a1b6b00b5fd7096caca3498104aaa5d36",
+      "result_sha256": "3fb0c7e7b5cbce916321ab22ca98f6bd55ae441c5d6603ab4662d5b0837e63bd",
+      "target_snapshot": "versions/1038-06-before.json",
+      "result_snapshot": "versions/1038-06-after.json",
+      "findings": "能保の名が小字にあることを読みどころを止めない訳注に移した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3fb0c7e7b5cbce916321ab22ca98f6bd55ae441c5d6603ab4662d5b0837e63bd",
+      "result_sha256": "3fb0c7e7b5cbce916321ab22ca98f6bd55ae441c5d6603ab4662d5b0837e63bd",
+      "target_snapshot": "versions/1038-07-before.json",
+      "result_snapshot": "versions/1038-07-after.json",
+      "findings": "二十疋を二十頭とし、都への進上と右兵衛督への文書の託送を分けて読んだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3fb0c7e7b5cbce916321ab22ca98f6bd55ae441c5d6603ab4662d5b0837e63bd",
+      "result_sha256": "c45d27d696100968e2015468dab91c90fc0eb089e7de2f83760dafa0a706fda4",
+      "target_snapshot": "versions/1038-08-before.json",
+      "result_snapshot": "versions/1038-08-after.json",
+      "findings": "馬を何頭どこへ送り出したかが先に分かる題へ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c45d27d696100968e2015468dab91c90fc0eb089e7de2f83760dafa0a706fda4",
+      "result_sha256": "131ecdf8bba718c7b61751be5d299d252fac8b69e20eeecd5d84c07511d3fb4a",
+      "target_snapshot": "versions/1038-09-before.json",
+      "result_snapshot": "versions/1038-09-after.json",
+      "findings": "「都へ送り出した」と「文書を能保に渡すよう」の二文を音読し、命令の主体や輸送の手段を加えない文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "131ecdf8bba718c7b61751be5d299d252fac8b69e20eeecd5d84c07511d3fb4a",
+      "result_sha256": "131ecdf8bba718c7b61751be5d299d252fac8b69e20eeecd5d84c07511d3fb4a",
+      "target_snapshot": "versions/1038-10-before.json",
+      "result_snapshot": "versions/1038-10-after.json",
+      "findings": "本文2列を再読し、馬の数、都、解文、右兵衛督能保、伝えられたという文の調子を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10096,
+      "canvas": 447,
+      "locations": "date_label_html",
+      "reading_basis": "刊本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 10096,
+      "canvas": 447,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "貢馬",
+      "reading": "くめ",
+      "source_id": 10096,
+      "canvas": 447,
+      "locations": "p-01",
+      "reading_basis": "底本の傍訓「クメ」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/447",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "46fa85d529a8727aa7964dbd1bc5324f745cf5b6d0f51fef1392d1a90da38f54",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "解文",
+      "reading": "かいもん",
+      "source_id": 10096,
+      "canvas": 447,
+      "locations": "p-01",
+      "reading_basis": "底本の傍訓「カイモン」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/447",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "46fa85d529a8727aa7964dbd1bc5324f745cf5b6d0f51fef1392d1a90da38f54",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "右兵衛督",
+      "reading": "うひょうえのかみ",
+      "source_id": 10097,
+      "canvas": 447,
+      "locations": "p-01",
+      "reading_basis": "底本の官名と傍訓「カミ」。第737話の同じ官職の読み。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/737.html",
+      "source_snapshot": "references/737-reading-ledger.json",
+      "source_sha256": "c75038fbd2651c5ac314d39b68954eaa5ee201d7dfab18b4818d21c2fad5f1f2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "能保",
+      "reading": "よしやす",
+      "source_id": 10097,
+      "canvas": 447,
+      "locations": "p-01",
+      "reading_basis": "底本の小字「能保」と傍訓「ヨシヤス」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/447",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "46fa85d529a8727aa7964dbd1bc5324f745cf5b6d0f51fef1392d1a90da38f54",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      447
+    ],
+    "scan_sha256": {
+      "447": "4bc92115f6048cb601f06a436ef212ba324988f3a123b625960d30cab84f8d4d"
+    },
+    "evidence_file": "1038-facsimile-review.md",
+    "evidence_sha256": "0260e55f17fd62b13332de4d64454e3408c43b062a00ccb0e27b939f12a89bba",
+    "findings": "国書DBの影印[447]で10096〜10097の全2列35字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3daa7d560dd403a537664af82949cab03a8f17a51444ec6ad529f01208fb2267",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "737-reading-ledger.json": "c75038fbd2651c5ac314d39b68954eaa5ee201d7dfab18b4818d21c2fad5f1f2",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-447-line-crops.json": "0fcab832408994c2f03736f27e9d106ce4ad1ffcebe83a363c492c119fda082f",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "46fa85d529a8727aa7964dbd1bc5324f745cf5b6d0f51fef1392d1a90da38f54"
+    }
+  },
+  "final_manuscript_sha256": "131ecdf8bba718c7b61751be5d299d252fac8b69e20eeecd5d84c07511d3fb4a",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

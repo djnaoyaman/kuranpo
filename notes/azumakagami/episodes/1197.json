@@ -1,0 +1,241 @@
+{
+  "number": 1197,
+  "source_start": 11758,
+  "source_end": 11759,
+  "source_volume": 11,
+  "physical_book": 8,
+  "translated": "2026-12-10",
+  "title": "佐々木三郎と五郎、近江へ向かう",
+  "period": "巻11・建久二年四月六日",
+  "date_label": "建久二年（一一九一）四月六日",
+  "summary": "佐々木三郎と同じく佐々木の五郎らが、定綱を訪ねるために近江国へ向かう。",
+  "sections": [
+    {
+      "date": "四月六日",
+      "weather": "癸未",
+      "heading": "四月六日",
+      "source_start": 11758,
+      "source_end": 11759,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "佐々木三郎と、同じく佐々木の五郎らは近江国へ向かった。<ruby>定綱<rt>さだつな</rt></ruby>を訪ねるためだった。",
+          "source_ids": [
+            11758,
+            11759
+          ],
+          "source_spans": [
+            {
+              "source_id": 11758,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 11759,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>癸未<rt>みずのとひつじ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "刊本の519コマは「六日」と読める。公式翻刻の本文領域では「六月」となっている。同じデータの日付欄、四月の見出し、前後の干支と照合し、四月六日とした。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/519\">底本影印519コマ</a> <a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "reading_ledger": [
+    {
+      "term": "定綱",
+      "reading": "さだつな",
+      "source_id": 11759,
+      "canvas": 519,
+      "locations": "本文・題・訳注",
+      "reading_basis": "底本傍訓「サダツナ」を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/519",
+      "source_snapshot": "references/source-line-review-1193-1208.json",
+      "source_sha256": "08a970dcf6d026d5f7c7a8a07beb8acd23eaefce0de6e4ccd4249fecd17ec5e2",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "癸未",
+      "reading": "みずのとひつじ",
+      "source_id": 11758,
+      "canvas": 519,
+      "locations": "本文・題・訳注",
+      "reading_basis": "国立国会図書館「六十干支表」を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11758,
+      "canvas": 519,
+      "locations": "年月日",
+      "reading_basis": "元号辞典および刊本の日条を照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）四月六日",
+  "title_html": "佐々木三郎と五郎、近江へ向かう",
+  "image": {
+    "file": "1197-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "定綱を訪ね、近江へ向かう佐々木の一行（想像図）。",
+    "alt": "遠くに水面が見える木立の道を一行が進む。近江国への道行きを描いた、くらんぽ版『吾妻鏡』第1197話の挿絵。",
+    "focus_y": 0.55
+  },
+  "chapter": 3,
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "dd4fac72d0382fd99857165495a6c842c66ff954fb65e16784d7308a52b27f06",
+      "result_sha256": "dd4fac72d0382fd99857165495a6c842c66ff954fb65e16784d7308a52b27f06",
+      "target_snapshot": "versions/1197-01-before.json",
+      "result_snapshot": "versions/1197-01-after.json",
+      "findings": "519右七・八列と前日の末尾・八日条を照合。刊本の六日は独立の字形照合で確認し、公式翻刻六月はそのまま。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "dd4fac72d0382fd99857165495a6c842c66ff954fb65e16784d7308a52b27f06",
+      "result_sha256": "60149247b74968b31f918b4e26aa70b6918da98708f8958f2be7844c544f8e22",
+      "target_snapshot": "versions/1197-02-before.json",
+      "result_snapshot": "versions/1197-02-after.json",
+      "findings": "誰が向かったかと目的を別の文にし、五日条に続く短い一日として組み直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "60149247b74968b31f918b4e26aa70b6918da98708f8958f2be7844c544f8e22",
+      "result_sha256": "60149247b74968b31f918b4e26aa70b6918da98708f8958f2be7844c544f8e22",
+      "target_snapshot": "versions/1197-03-before.json",
+      "result_snapshot": "versions/1197-03-after.json",
+      "findings": "佐々木三郎と同五郎ら、近江国、訪問先の定綱を照合。定綱のサダツナは底本傍訓。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "60149247b74968b31f918b4e26aa70b6918da98708f8958f2be7844c544f8e22",
+      "result_sha256": "068052a477e60538d2ef2c3df43236551e8a4509fc070fbfcde367df1b417582",
+      "target_snapshot": "versions/1197-04-before.json",
+      "result_snapshot": "versions/1197-04-after.json",
+      "findings": "「同五郎」は同じく佐々木の五郎と示し、兄弟と決めつけず、訪問先の定綱を文末に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "068052a477e60538d2ef2c3df43236551e8a4509fc070fbfcde367df1b417582",
+      "result_sha256": "068052a477e60538d2ef2c3df43236551e8a4509fc070fbfcde367df1b417582",
+      "target_snapshot": "versions/1197-05-before.json",
+      "result_snapshot": "versions/1197-05-after.json",
+      "findings": "庚辰の四月三日、壬午の五日、癸未の六日、乙酉の八日の干支順と、四月大の月題を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "068052a477e60538d2ef2c3df43236551e8a4509fc070fbfcde367df1b417582",
+      "result_sha256": "b7b49bccc78019f9867e2f28733bbcfa8c1d27d4c80d25dba836b51bf10ba85f",
+      "target_snapshot": "versions/1197-06-before.json",
+      "result_snapshot": "versions/1197-06-after.json",
+      "findings": "「近江国へ向かった」までを一息で読めるよう整え、訪問の目的と経緯を混ぜない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b7b49bccc78019f9867e2f28733bbcfa8c1d27d4c80d25dba836b51bf10ba85f",
+      "result_sha256": "b7b49bccc78019f9867e2f28733bbcfa8c1d27d4c80d25dba836b51bf10ba85f",
+      "target_snapshot": "versions/1197-07-before.json",
+      "result_snapshot": "versions/1197-07-after.json",
+      "findings": "定綱を訪ねることは記されるが、どのような知らせを携えたかは書かれていない。目的の範囲を広げない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b7b49bccc78019f9867e2f28733bbcfa8c1d27d4c80d25dba836b51bf10ba85f",
+      "result_sha256": "948e379085b369b5d6b3fc1740750485703f019ff2825988623eb6d9758b1791",
+      "target_snapshot": "versions/1197-08-before.json",
+      "result_snapshot": "versions/1197-08-after.json",
+      "findings": "底本と公式翻刻の違い、日付を定めた根拠を訳注にまとめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "948e379085b369b5d6b3fc1740750485703f019ff2825988623eb6d9758b1791",
+      "result_sha256": "a7239f200045784ebe73146a4387b13d8d20339afb1d7099427014dcae75b4f1",
+      "target_snapshot": "versions/1197-09-before.json",
+      "result_snapshot": "versions/1197-09-after.json",
+      "findings": "題で三郎と五郎の旅を示し、定綱を訪ねるという史料の結びをそのまま残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a7239f200045784ebe73146a4387b13d8d20339afb1d7099427014dcae75b4f1",
+      "result_sha256": "a7239f200045784ebe73146a4387b13d8d20339afb1d7099427014dcae75b4f1",
+      "target_snapshot": "versions/1197-10-before.json",
+      "result_snapshot": "versions/1197-10-after.json",
+      "findings": "公式翻刻六月と本文日付四月六日が訳注で対応する。近江に向かう人物、目的、二十八字と次八日条の境界を確認。"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      519
+    ],
+    "scan_sha256": {
+      "519": "a83c1acf3c52fbcc18895ba15e2fb42622a73779a439192ff78f5d308e6586de"
+    },
+    "physical_files": {
+      "519": "/workspace/azumakagami-source-coverage/verified-source-1193-1208-20261209/evidence/519.jpg"
+    },
+    "evidence_file": "1197-facsimile-review.md",
+    "evidence_sha256": "67053af4304c5b04489db4af9c309ac1513333b34c16cb9432627b3136e95cb6",
+    "findings": "影印519コマ、20頁7〜8列で当該日条2列28字と行境界を照合。根拠は本文確認票。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ae9099c2aeddbe236ac164675574f7785c436f32977441ecf6dc6ab45d6cce35",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "source-line-review-1193-1208.json": "08a970dcf6d026d5f7c7a8a07beb8acd23eaefce0de6e4ccd4249fecd17ec5e2",
+      "variant-11758-date.json": "2ac7387a44327e806b061801ea94ab3069926269116e53560d13cc640c39b872",
+      "date-columns-11758-518-519.jpg": "0e901704a219ce19dbca9ba5ad151a7aa3e41996634ee839dbb0283e3f6c50a0",
+      "source-line-review-1195-1197.json": "05d1a283e3e3ed34628510f7059f224dd2f87b22d2a6e29017dad100a2a3f62d",
+      "source-intake-1195-1197-boundary-only.json": "ae9099c2aeddbe236ac164675574f7785c436f32977441ecf6dc6ab45d6cce35",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447"
+    }
+  },
+  "final_manuscript_sha256": "a7239f200045784ebe73146a4387b13d8d20339afb1d7099427014dcae75b4f1",
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04"
+}

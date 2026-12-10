@@ -1,0 +1,231 @@
+{
+  "number": 1162,
+  "chapter": 3,
+  "title": "帰路の懸河",
+  "period": "巻10・建久元年十二月二十二日",
+  "date_label": "建久元年（一一九〇）十二月二十二日",
+  "summary": "頼朝の帰路を記す十二月二十二日条に、懸河の地名が残る。",
+  "translated": "2026-12-10",
+  "source_start": 11514,
+  "source_end": 11514,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十二月二十二日",
+      "heading": "十二月二十二日",
+      "weather": "壬寅",
+      "source_start": 11514,
+      "source_end": 11514,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝の帰路をたどる記事に、この日は<ruby>懸河<rt>かけがわ</rt></ruby>の名が出てくる。",
+          "source_ids": [
+            11514
+          ],
+          "source_spans": [
+            {
+              "source_id": 11514,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>壬寅<rt>みずのえとら</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本には懸河に「カケガハ」の傍訓がある。比較訓読は現在の静岡県掛川市にあたるとする。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506\">底本影印</a> <a href=\"https://adumakagami.web.fc2.com/aduma10-12.htm\">比較訓読</a>"
+  ],
+  "image": {
+    "file": "1162-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "帰路に記された懸河の風景（想像図）。",
+    "alt": "枯れ草に沿う冬の山道。手前の松から葉を落とした丘と谷の細い流れを望む。くらんぽ版『吾妻鏡』第1162話の創作挿絵。",
+    "focus_y": 0.53
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十二月二十二日",
+  "title_html": "帰路の<ruby>懸河<rt>かけがわ</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f3a963fd73e54752eacb2d6f4bbc4301c48a93d83b232cf27abe74197aad8b1d",
+      "result_sha256": "f3a963fd73e54752eacb2d6f4bbc4301c48a93d83b232cf27abe74197aad8b1d",
+      "target_snapshot": "versions/1162-01-before.json",
+      "result_snapshot": "versions/1162-01-after.json",
+      "findings": "底本列ごとの字句と段落の全字対応、前後の日条境界を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f3a963fd73e54752eacb2d6f4bbc4301c48a93d83b232cf27abe74197aad8b1d",
+      "result_sha256": "7befce4f69aecc6e5942ed94d48fd0b227c99495c5811bf21f91e16d50d2e57e",
+      "target_snapshot": "versions/1162-02-before.json",
+      "result_snapshot": "versions/1162-02-after.json",
+      "findings": "日条の第一段落を整え、開頭を当日の日条と結び、地名を見せた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7befce4f69aecc6e5942ed94d48fd0b227c99495c5811bf21f91e16d50d2e57e",
+      "result_sha256": "7befce4f69aecc6e5942ed94d48fd0b227c99495c5811bf21f91e16d50d2e57e",
+      "target_snapshot": "versions/1162-03-before.json",
+      "result_snapshot": "versions/1162-03-after.json",
+      "findings": "暦日・干支・傍訓の読みを影印・六十干支表と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7befce4f69aecc6e5942ed94d48fd0b227c99495c5811bf21f91e16d50d2e57e",
+      "result_sha256": "7a64e7eed057a96cd25257273c029fd621ba55cb2c2aed028a2211f8dac300aa",
+      "target_snapshot": "versions/1162-04-before.json",
+      "result_snapshot": "versions/1162-04-after.json",
+      "findings": "文の中心に地名を置き、帰路の流れが見えるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7a64e7eed057a96cd25257273c029fd621ba55cb2c2aed028a2211f8dac300aa",
+      "result_sha256": "7a64e7eed057a96cd25257273c029fd621ba55cb2c2aed028a2211f8dac300aa",
+      "target_snapshot": "versions/1162-05-before.json",
+      "result_snapshot": "versions/1162-05-after.json",
+      "findings": "第11514列に「廿二日」「壬寅」「懸河」を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7a64e7eed057a96cd25257273c029fd621ba55cb2c2aed028a2211f8dac300aa",
+      "result_sha256": "0bbdcb39e043a0c3fd3e4eee0af8f83600f5669ff17f67d92618baa9a0c585aa",
+      "target_snapshot": "versions/1162-06-before.json",
+      "result_snapshot": "versions/1162-06-after.json",
+      "findings": "本文を妨げない位置に底本の差・用語の短い訳注を設けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0bbdcb39e043a0c3fd3e4eee0af8f83600f5669ff17f67d92618baa9a0c585aa",
+      "result_sha256": "0bbdcb39e043a0c3fd3e4eee0af8f83600f5669ff17f67d92618baa9a0c585aa",
+      "target_snapshot": "versions/1162-07-before.json",
+      "result_snapshot": "versions/1162-07-after.json",
+      "findings": "底本傍訓のカケガハを検証し、掛川市の比定は比較訓読に帰した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0bbdcb39e043a0c3fd3e4eee0af8f83600f5669ff17f67d92618baa9a0c585aa",
+      "result_sha256": "1ace889c31c2c52d2a4741a968b7881b43d97c58a3cdd64cba11bb2e50dc27f2",
+      "target_snapshot": "versions/1162-08-before.json",
+      "result_snapshot": "versions/1162-08-after.json",
+      "findings": "本文を読み通し、帰路の地名が伝わる題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1ace889c31c2c52d2a4741a968b7881b43d97c58a3cdd64cba11bb2e50dc27f2",
+      "result_sha256": "c34382eaed722f3f8fbbc5c2414ee8f8ce9725af310433507deb90d58e7b6d32",
+      "target_snapshot": "versions/1162-09-before.json",
+      "result_snapshot": "versions/1162-09-after.json",
+      "findings": "出来事を補わず、地名が書かれた事実を平易な一文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c34382eaed722f3f8fbbc5c2414ee8f8ce9725af310433507deb90d58e7b6d32",
+      "result_sha256": "c34382eaed722f3f8fbbc5c2414ee8f8ce9725af310433507deb90d58e7b6d32",
+      "target_snapshot": "versions/1162-10-before.json",
+      "result_snapshot": "versions/1162-10-after.json",
+      "findings": "完成本文の史料対応、日付・地名・ルビ・段落のつながりを照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11514,
+      "canvas": 506,
+      "locations": "date_label_html",
+      "reading_basis": "元号辞典と底本の日条を照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "壬寅",
+      "reading": "みずのえとら",
+      "source_id": 11514,
+      "canvas": 506,
+      "locations": "訳注",
+      "reading_basis": "国立国会図書館の六十干支表と底本の日条を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "懸河",
+      "reading": "かけがわ",
+      "source_id": 11514,
+      "canvas": 506,
+      "locations": "題・本文",
+      "reading_basis": "底本影印の傍訓「カケガハ」とその翻刻を照合した。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/506",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "29dc9b44acbc91fa2d3fa4fb162bc5561ab8e76e80a131fc892b305d5b25fb7e",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      506
+    ],
+    "scan_sha256": {
+      "506": "05468f6650b76e8099babeca460d4e7e19d009eed99230704258b4669409d11a"
+    },
+    "evidence_file": "1162-facsimile-review.md",
+    "evidence_sha256": "433a3a963f9138cd972f1299bf07baa0387d8446935a6c6221c5ff24956a20e6",
+    "findings": "国書DBの影印[506]で11514〜11514の全1列9字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9dd1b62d475398f7ab1e299bc79a34f0f62be8885dde99181985a3035e381ca2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "big12.txt": "8c6a47c1ff31760b5cc85195913e26b7703112e7776cb1e78633917f02b34fe3",
+      "facsimile-contact-1.jpg": "a52bf5a5f8ad0387a237d2e84a051ef25612772514e52c582886b3da353f7263",
+      "fc12.txt": "088222be869f2b137880b86249faf83e231c09e6a0925b0aa1f1fa9581759766",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "29dc9b44acbc91fa2d3fa4fb162bc5561ab8e76e80a131fc892b305d5b25fb7e"
+    }
+  },
+  "final_manuscript_sha256": "c34382eaed722f3f8fbbc5c2414ee8f8ce9725af310433507deb90d58e7b6d32",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

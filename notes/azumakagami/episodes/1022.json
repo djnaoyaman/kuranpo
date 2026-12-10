@@ -1,0 +1,310 @@
+{
+  "number": 1022,
+  "chapter": 3,
+  "title": "元日、鶴岡八幡宮へ",
+  "period": "巻10・文治六年正月一日",
+  "date_label": "文治六年（一一九〇）正月一日",
+  "summary": "文治六年元日、頼朝は鶴岡八幡宮へ出向いて幣を奉る。戻ると埦飯の儀が執り行われたという。",
+  "translated": "2026-12-10",
+  "source_start": 9990,
+  "source_end": 9992,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "正月一日",
+      "heading": "元日の参拝",
+      "weather": "",
+      "source_start": 9990,
+      "source_end": 9992,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "小の月の正月、その元日。<ruby>頼朝<rt>よりとも</rt></ruby>が<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>に参り、<ruby>幣<rt>へい</rt></ruby>を奉った。",
+          "source_ids": [
+            9990,
+            9991
+          ],
+          "source_spans": [
+            {
+              "source_id": 9990,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 9991,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "戻ってから、<ruby>埦飯<rt>おうばん</rt></ruby>の儀を行ったという。",
+          "source_ids": [
+            9991,
+            9992
+          ],
+          "source_spans": [
+            {
+              "source_id": 9991,
+              "start": 21,
+              "end": 22
+            },
+            {
+              "source_id": 9992,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "正月一日の干支は<ruby>丙辰<rt>ひのえたつ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「正月小」は旧暦の正月が二十九日の月であることを示す月見出し。「鶴岳八幡宮」は底本の表記。幣は神前に奉るもの。",
+    "埦飯は、主君に食事を奉る儀。公式翻刻の本文欄は「■飯」、標準欄は「椀飯」。四四二コマの刻字は土偏に宛の「埦」、傍訓は「ワウバン」と照合した。原文欄は公式翻刻の「■飯」を保った。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/442\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "元日に鶴岡八幡宮へ参り、幣を奉った記事に寄せて（想像図）",
+    "alt": "木造の社の前に控える人々と、白い幣を供える人が見える。",
+    "focus_y": 0.52,
+    "file": "1022-episode.webp"
+  },
+  "volume_front": {
+    "source_ids": [
+      9988,
+      9989
+    ],
+    "translation": "新刊『吾妻鏡』巻十。文治六年、庚戌。この年の四月十一日を建久元年とした。",
+    "caption": "正月の鶴岡、杜の一角（想像図）",
+    "alt": "冬枯れの草と木の柵の向こう、松の木々の間に木造の軒が見える。",
+    "review_evidence": "国書DB200005040、442コマ左1頁1〜2列。巻十扉の作者候補で実稿照合。独立Q04の正式判定は別工程。",
+    "approved_sha256": "40098881be88e6f6432236d4f456bf204f0c52dd45d736e7de149d331622075b"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）正月一日",
+  "title_html": "元日、<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>へ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cf56e37edee8fce1305485e472192c937f4451abac4c1bcf7402af520e997179",
+      "result_sha256": "28ea02765d1937562865dd14726d94059d4abda30e09f0415bad23c201537811",
+      "target_snapshot": "versions/1022-01-before.json",
+      "result_snapshot": "versions/1022-01-after.json",
+      "findings": "底本を全列実見し、仮訳と原文の字位置、記事の日付、割注・巻境を対応させた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "28ea02765d1937562865dd14726d94059d4abda30e09f0415bad23c201537811",
+      "result_sha256": "2fa156e65bd0c55f3a178cbd0ca51e102e77bb9174e30e5b9b0f0f612792b2e8",
+      "target_snapshot": "versions/1022-02-before.json",
+      "result_snapshot": "versions/1022-02-after.json",
+      "findings": "記事の最初に主体と動作を置き、読み手が場面に入っていけるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2fa156e65bd0c55f3a178cbd0ca51e102e77bb9174e30e5b9b0f0f612792b2e8",
+      "result_sha256": "7485631d253c414a37cb24974f8e1ac9261abe1290a823b608d8790f9c845e97",
+      "target_snapshot": "versions/1022-03-before.json",
+      "result_snapshot": "versions/1022-03-after.json",
+      "findings": "人物の呼び方、官職、寺社・食事の用語と読みを、底本と典拠に照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7485631d253c414a37cb24974f8e1ac9261abe1290a823b608d8790f9c845e97",
+      "result_sha256": "841e58288e33db85af853fdc05cae9350e63f54e813db86ef47ceb7f6cc205b0",
+      "target_snapshot": "versions/1022-04-before.json",
+      "result_snapshot": "versions/1022-04-after.json",
+      "findings": "本文の流れを妨げる用語説明を訳注に置き直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "841e58288e33db85af853fdc05cae9350e63f54e813db86ef47ceb7f6cc205b0",
+      "result_sha256": "841e58288e33db85af853fdc05cae9350e63f54e813db86ef47ceb7f6cc205b0",
+      "target_snapshot": "versions/1022-05-before.json",
+      "result_snapshot": "versions/1022-05-after.json",
+      "findings": "年月日、列の前後、数量と事実の主体を訳稿と突き合わせた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "841e58288e33db85af853fdc05cae9350e63f54e813db86ef47ceb7f6cc205b0",
+      "result_sha256": "5cc358bcb6ae050a9177bd248807a2e6d5f2bbfc5239c732e1e080608b440ae1",
+      "target_snapshot": "versions/1022-06-before.json",
+      "result_snapshot": "versions/1022-06-after.json",
+      "findings": "口調と記事の息継ぎを整え、意味を左右する異同と原文の入口を訳注に示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5cc358bcb6ae050a9177bd248807a2e6d5f2bbfc5239c732e1e080608b440ae1",
+      "result_sha256": "5cc358bcb6ae050a9177bd248807a2e6d5f2bbfc5239c732e1e080608b440ae1",
+      "target_snapshot": "versions/1022-07-before.json",
+      "result_snapshot": "versions/1022-07-after.json",
+      "findings": "語義、異本・公式翻刻との差、伝聞や発言の境界を行ごとに再点検した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5cc358bcb6ae050a9177bd248807a2e6d5f2bbfc5239c732e1e080608b440ae1",
+      "result_sha256": "2a7e7cfe091e92337476d1e3361958fccf3b263fd4e32361cf05be2dcb0a9cf1",
+      "target_snapshot": "versions/1022-08-before.json",
+      "result_snapshot": "versions/1022-08-after.json",
+      "findings": "本文の場面と言葉から題を決めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2a7e7cfe091e92337476d1e3361958fccf3b263fd4e32361cf05be2dcb0a9cf1",
+      "result_sha256": "1256cdf5d647d8da285ccbd5f3b9896a4957ede8069c5a1099573b3d48f1769f",
+      "target_snapshot": "versions/1022-09-before.json",
+      "result_snapshot": "versions/1022-09-after.json",
+      "findings": "通読して結びと継ぎ目を整え、目次用の要約も最終本文に合わせた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1256cdf5d647d8da285ccbd5f3b9896a4957ede8069c5a1099573b3d48f1769f",
+      "result_sha256": "1256cdf5d647d8da285ccbd5f3b9896a4957ede8069c5a1099573b3d48f1769f",
+      "target_snapshot": "versions/1022-10-before.json",
+      "result_snapshot": "versions/1022-10-after.json",
+      "findings": "最終稿の全原文対応、日付、ルビ、訳注、本文の結びと版の連鎖を検査した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9991,
+      "canvas": 442,
+      "locations": "date_label_html",
+      "reading_basis": "底本の元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙辰",
+      "reading": "ひのえたつ",
+      "source_id": 9991,
+      "canvas": 442,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 9991,
+      "canvas": 442,
+      "locations": "p-01",
+      "reading_basis": "底本二品。既刊第877話の二品と同じ鎌倉殿を頼朝として訳す。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "source_snapshot": "references/1009-reading-ledger.json",
+      "source_sha256": "28cb8acf2da4c2d24dfd8bcf2c68dd29d5377cb49aee1ff2ebf35c0f27bd9060",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡八幡宮",
+      "reading": "つるがおかはちまんぐう",
+      "source_id": 9991,
+      "canvas": 442,
+      "locations": "p-01、title_html",
+      "reading_basis": "「鶴岳八幡宮」、鶴岳にツルガヲカとある。現在の一般表記を用いる。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/442",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c0f03c842f24caa15eaeb9843df465eaad78ebf88703d7efae296c01619fdacf",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "幣",
+      "reading": "へい",
+      "source_id": 9991,
+      "canvas": 442,
+      "locations": "p-01",
+      "reading_basis": "影印442の御奉幣にホウヘイの傍訓。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/442",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c0f03c842f24caa15eaeb9843df465eaad78ebf88703d7efae296c01619fdacf",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "埦飯",
+      "reading": "おうばん",
+      "source_id": 9992,
+      "canvas": 442,
+      "locations": "p-02",
+      "reading_basis": "影印442の土偏に宛の埦飯とワウバンの傍訓。公式標準欄は「椀飯」。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/442",
+      "source_snapshot": "references/9992-bowl-detail.jpg",
+      "source_sha256": "ae04d1cc4961a355da9965e5c78605ddfa88d89f0d4a48a4d78900c56f187ea7",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      442
+    ],
+    "scan_sha256": {
+      "442": "d349a8f7ba82bf2e9cd5d86f4aca87bb4e3bb77f02761d19c835a53393669d9f"
+    },
+    "evidence_file": "1022-facsimile-review.md",
+    "evidence_sha256": "898783cddc0c9f102a53cf3134d8722e5d954da1a9016d4dac59960ed4c474ab",
+    "findings": "国書DBの影印[442]で9990〜9992の全3列38字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f26f1f6592b865a036cd2551adbc1ebf905772682692e443b88574e26291d354",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1009-reading-ledger.json": "28cb8acf2da4c2d24dfd8bcf2c68dd29d5377cb49aee1ff2ebf35c0f27bd9060",
+      "442-selected-lines.jpg": "e94902911dfc3676f09e7bf90ee90fcf69ee4c86968bbb5932302cfa3c28ae98",
+      "9992-bowl-detail.jpg": "ae04d1cc4961a355da9965e5c78605ddfa88d89f0d4a48a4d78900c56f187ea7",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-442-overview.jpg": "99c0b481593bee8147d3b228dcdc1ff2e8e08145ba2263a82cde69d5fa210aa0",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "c0f03c842f24caa15eaeb9843df465eaad78ebf88703d7efae296c01619fdacf",
+      "volume-ten-cover-author-art.json": "5541b2dce15c8b5abe407985427f2c8a54f440870b68a06cc1fe2fb9865ea16f"
+    }
+  },
+  "final_manuscript_sha256": "1256cdf5d647d8da285ccbd5f3b9896a4957ede8069c5a1099573b3d48f1769f",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

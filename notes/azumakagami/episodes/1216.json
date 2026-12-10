@@ -1,0 +1,305 @@
+{
+  "number": 1216,
+  "source_start": 11976,
+  "source_end": 11977,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "title": "広綱は上醍醐にいる",
+  "summary": "神護寺の文學上人から、駿河守の広綱は遁世したあとも上醍醐にいる、との知らせが届いた。",
+  "period": "巻11・建久二年六月二十四日",
+  "date_label": "建久二年（一一九一）六月二十四日",
+  "sections": [
+    {
+      "date": "六月二十四日",
+      "weather": "辛丑",
+      "heading": "六月二十四日",
+      "source_start": 11976,
+      "source_end": 11977,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "html": "<ruby>神護寺<rt>じんごじ</rt></ruby>の<ruby>文學<rt>もんがく</rt></ruby>上人から、便りが届いた。",
+          "id": "p-01",
+          "source_spans": [
+            {
+              "source_id": 11976,
+              "start": 0,
+              "end": 18
+            }
+          ],
+          "source_ids": [
+            11976
+          ]
+        },
+        {
+          "html": "駿河守の<ruby>広綱<rt>ひろつな</rt></ruby>は<ruby>遁世<rt>とんせい</rt></ruby>したあとも、今なお<ruby>上醍醐<rt>かみだいご</rt></ruby>にいる。そういう確かな知らせを聞きました。",
+          "id": "p-02",
+          "source_spans": [
+            {
+              "source_id": 11976,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "source_id": 11977,
+              "start": 0,
+              "end": 26
+            }
+          ],
+          "source_ids": [
+            11976,
+            11977
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>辛丑<rt>かのとうし</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "刊本は「文學」と記し、「モンガク」と傍訓を付す。六月の比較読み下しは「文覺」とする。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528\">底本影印528コマ</a> <a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/119106.html\">六月の比較読み下し</a>"
+  ],
+  "title_html": "広綱は<ruby>上醍醐<rt>かみだいご</rt></ruby>にいる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）六月二十四日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "影印の前後列、原文全字、段落範囲と月見出しの対応を照合。",
+      "target": "ca3924142cf2aa10b58f3fca722d60c0f9f9e09a58847cebff5385a2654ff750",
+      "result_sha256": "ca3924142cf2aa10b58f3fca722d60c0f9f9e09a58847cebff5385a2654ff750",
+      "target_snapshot": "versions/1216-01-before.json",
+      "result_snapshot": "versions/1216-01-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "日条の中心を題に置き、先行話との混同を避ける表現に変更。",
+      "target": "ca3924142cf2aa10b58f3fca722d60c0f9f9e09a58847cebff5385a2654ff750",
+      "result_sha256": "9796b8cebd01fb089a4a6929027cc02cfc269a82c35e6c910248ea9a81f93058",
+      "target_snapshot": "versions/1216-02-before.json",
+      "result_snapshot": "versions/1216-02-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "題の本文対応、干支、話の両端を台帳に照合。",
+      "target": "9796b8cebd01fb089a4a6929027cc02cfc269a82c35e6c910248ea9a81f93058",
+      "result_sha256": "9796b8cebd01fb089a4a6929027cc02cfc269a82c35e6c910248ea9a81f93058",
+      "target_snapshot": "versions/1216-03-before.json",
+      "result_snapshot": "versions/1216-03-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "第一段と第二段の主語、動作、伝聞または時間のつながりを整えた。",
+      "target": "9796b8cebd01fb089a4a6929027cc02cfc269a82c35e6c910248ea9a81f93058",
+      "result_sha256": "6fcc8cd54cb057d4316d0e86653bca5c14d92d9b9d0262b4db9f86ebb04d00b9",
+      "target_snapshot": "versions/1216-04-before.json",
+      "result_snapshot": "versions/1216-04-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "各日条の記録主体と日付または数量を確認。典拠にない人物の固有名、時刻、場所を補っていない。",
+      "target": "6fcc8cd54cb057d4316d0e86653bca5c14d92d9b9d0262b4db9f86ebb04d00b9",
+      "result_sha256": "6fcc8cd54cb057d4316d0e86653bca5c14d92d9b9d0262b4db9f86ebb04d00b9",
+      "target_snapshot": "versions/1216-05-before.json",
+      "result_snapshot": "versions/1216-05-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "干支の読みと書誌差、前の記事とのつながりを読者注記に加えた。",
+      "target": "6fcc8cd54cb057d4316d0e86653bca5c14d92d9b9d0262b4db9f86ebb04d00b9",
+      "result_sha256": "31e76e536d5dfd5b09f1c0ac169c9f98f4061148fa2db87f192a61cb7cf25cad",
+      "target_snapshot": "versions/1216-06-before.json",
+      "result_snapshot": "versions/1216-06-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "比較読み下しとの差、先行話の参照、固有名の読みを付けない範囲を照合。",
+      "target": "31e76e536d5dfd5b09f1c0ac169c9f98f4061148fa2db87f192a61cb7cf25cad",
+      "result_sha256": "31e76e536d5dfd5b09f1c0ac169c9f98f4061148fa2db87f192a61cb7cf25cad",
+      "target_snapshot": "versions/1216-07-before.json",
+      "result_snapshot": "versions/1216-07-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "元号の読みを日付欄に、本文で確かめた内容を紹介文に反映。",
+      "target": "31e76e536d5dfd5b09f1c0ac169c9f98f4061148fa2db87f192a61cb7cf25cad",
+      "result_sha256": "532ca3c67dc20066c97ea9247fef1a62962ccdfe865e1d036761234dd7fd6c9c",
+      "target_snapshot": "versions/1216-08-before.json",
+      "result_snapshot": "versions/1216-08-after.json"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "短い日条として読み直し、報告・日付・工事の語順や改まり方を整えた。",
+      "target": "532ca3c67dc20066c97ea9247fef1a62962ccdfe865e1d036761234dd7fd6c9c",
+      "result_sha256": "562c9c3324496cb49120237bb9e17d0230df54432df232cc9c9f05730b2d6cbe",
+      "target_snapshot": "versions/1216-09-before.json",
+      "result_snapshot": "versions/1216-09-after.json"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "findings": "最終稿の全字・引用または月見出し・ルビを確認。正式生成器で原文欄と前後話リンクを再現。",
+      "target": "562c9c3324496cb49120237bb9e17d0230df54432df232cc9c9f05730b2d6cbe",
+      "result_sha256": "562c9c3324496cb49120237bb9e17d0230df54432df232cc9c9f05730b2d6cbe",
+      "target_snapshot": "versions/1216-10-before.json",
+      "result_snapshot": "versions/1216-10-after.json"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "status": "confirmed",
+      "source_id": 11976,
+      "canvas": 528,
+      "reading_basis": "国立国会図書館六十干支表または元号辞典で確認。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447"
+    },
+    {
+      "term": "神護寺",
+      "reading": "じんごじ",
+      "status": "confirmed",
+      "source_id": 11976,
+      "canvas": 528,
+      "reading_basis": "刊本の傍訓「シンゴジ」と公式翻刻を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+      "source_snapshot": "references/source-line-review-1209-1221.json",
+      "source_sha256": "27fd1364a706c610f5bd077d49fb24ef226bc0665c65e3d3cfd02a836aa7c1f9"
+    },
+    {
+      "term": "文學",
+      "reading": "もんがく",
+      "status": "confirmed",
+      "source_id": 11976,
+      "canvas": 528,
+      "reading_basis": "刊本の傍訓「モンガク」と公式翻刻を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+      "source_snapshot": "references/source-line-review-1209-1221.json",
+      "source_sha256": "27fd1364a706c610f5bd077d49fb24ef226bc0665c65e3d3cfd02a836aa7c1f9"
+    },
+    {
+      "term": "広綱",
+      "reading": "ひろつな",
+      "status": "confirmed",
+      "source_id": 11977,
+      "canvas": 528,
+      "reading_basis": "刊本の傍訓「ヒロツナ」と公式翻刻を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+      "source_snapshot": "references/source-line-review-1209-1221.json",
+      "source_sha256": "27fd1364a706c610f5bd077d49fb24ef226bc0665c65e3d3cfd02a836aa7c1f9"
+    },
+    {
+      "term": "遁世",
+      "reading": "とんせい",
+      "status": "confirmed",
+      "source_id": 11977,
+      "canvas": 528,
+      "reading_basis": "刊本の傍訓「トンセイ」と公式翻刻を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+      "source_snapshot": "references/source-line-review-1209-1221.json",
+      "source_sha256": "27fd1364a706c610f5bd077d49fb24ef226bc0665c65e3d3cfd02a836aa7c1f9"
+    },
+    {
+      "term": "上醍醐",
+      "reading": "かみだいご",
+      "status": "confirmed",
+      "source_id": 11977,
+      "canvas": 528,
+      "reading_basis": "刊本の傍訓「ダイゴ」と公式翻刻を確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+      "source_snapshot": "references/source-line-review-1209-1221.json",
+      "source_sha256": "27fd1364a706c610f5bd077d49fb24ef226bc0665c65e3d3cfd02a836aa7c1f9"
+    },
+    {
+      "term": "辛丑",
+      "reading": "かのとうし",
+      "status": "confirmed",
+      "source_id": 11976,
+      "canvas": 528,
+      "reading_basis": "国立国会図書館六十干支表または元号辞典で確認。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "562c9c3324496cb49120237bb9e17d0230df54432df232cc9c9f05730b2d6cbe",
+  "scan_verification": {
+    "scans": [
+      528
+    ],
+    "scan_sha256": {
+      "528": "b527715ca4c95c549365ee3e1ccc2799d2ac2ad4489038d46d8d432c8fcba67f"
+    },
+    "evidence_file": "1216-facsimile-review.md",
+    "evidence_sha256": "58f72a97ead5119bec2792f2ae33206284cfc365ef3c5162efb945f95bfb7d1f",
+    "findings": "528コマ右38頁・左39頁の該当する2列47字と前後境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "e25789962ac57dd0d5cd3f3d11ce224c3d138b521420390efa228fca89fcf848",
+    "source_prefix_sha256": "74cfda932c2f65fdfd8f63a33c2c5dbbdc1ccca6741a9220bc4119655915493c",
+    "facsimile_review_sha256": "58f72a97ead5119bec2792f2ae33206284cfc365ef3c5162efb945f95bfb7d1f",
+    "preliminary_checkpoint_sha256": "ac21cc8925adc7f904ce8de5e6c13f1e88310dc4d5ecfa38cfa5429a9e5288ed"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-02",
+    "source_id": 11977,
+    "source_excerpt": "于今、在上醍醐",
+    "scene": "上醍醐を思い起こさせる山中の樹林と道。地形の概略を調べ、寺の現存建物・広綱や知らせを運ぶ人物は描かない。",
+    "status": "author_illustration_awaiting_independent_q04",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/528",
+    "source_spans": [
+      {
+        "source_id": 11977,
+        "start": 8,
+        "end": 15
+      }
+    ],
+    "source_ids": [
+      11977
+    ],
+    "caption": "上醍醐の山道（想像図）。",
+    "alt": "高い木々に囲まれた上り坂の土の道。苔とシダ、道の曲がり角に差す光。くらんぽ版『吾妻鏡』第1216話、上醍醐の想像図。"
+  },
+  "image": {
+    "file": "1216-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "上醍醐の山道（想像図）。",
+    "alt": "高い木々に囲まれた上り坂の土の道。苔とシダ、道の曲がり角に差す光。くらんぽ版『吾妻鏡』第1216話、上醍醐の想像図。",
+    "focus_y": 0.54,
+    "caption_html": "上醍醐の山道（想像図）。"
+  }
+}

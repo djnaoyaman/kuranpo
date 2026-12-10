@@ -1,0 +1,259 @@
+{
+  "number": 1148,
+  "chapter": 3,
+  "title": "三位局から餞別の扇百本",
+  "period": "巻10・建久元年十二月七日",
+  "date_label": "建久元年（一一九〇）十二月七日",
+  "summary": "頼朝が間もなく関東に帰るので、御所の女房三位局が餞別を送った。その中に扇が百本あった。",
+  "translated": "2026-12-10",
+  "source_start": 11477,
+  "source_end": 11479,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "十二月七日",
+      "heading": "十二月七日",
+      "weather": "丁亥",
+      "source_start": 11477,
+      "source_end": 11479,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "前右大将の頼朝が、まもなく関東へ帰ることになっていたので、御所の女房<ruby>三位局<rt>さんみのつぼね</rt></ruby>が餞別を送った。その中には扇が百本あった。",
+          "source_ids": [
+            11477,
+            11478
+          ],
+          "source_spans": [
+            {
+              "source_id": 11477,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 11478,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "これは、院の内々のお考えを受けてのことだったという。",
+          "source_ids": [
+            11478,
+            11479
+          ],
+          "source_spans": [
+            {
+              "source_id": 11478,
+              "start": 20,
+              "end": 22
+            },
+            {
+              "source_id": 11479,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>丁亥<rt>ひのとい</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本は「御所女房三位局」。国史大系の異本欄に「女局」がある。三位局の読みは、同じ人物が出る前月の第1133話と底本傍訓によった。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/504\">底本影印</a>"
+  ],
+  "image": {
+    "file": "1148-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "三位局から届いた餞別には、扇が百本あった（想像図）。",
+    "alt": "木の台に開いた扇が一つ置かれ、閉じた扇を束ねたものが並ぶ。くらんぽ版『吾妻鏡』第1148話の創作挿絵。",
+    "focus_y": 0.54
+  },
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>元年（一一九〇）十二月七日",
+  "title_html": "<ruby>三位局<rt>さんみのつぼね</rt></ruby>から餞別の扇百本",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3316fdaea72b0de5eaacd3b9e434358934c643dbd2615e80e1d6284a1f13c2eb",
+      "result_sha256": "3316fdaea72b0de5eaacd3b9e434358934c643dbd2615e80e1d6284a1f13c2eb",
+      "target_snapshot": "versions/1148-01-before.json",
+      "result_snapshot": "versions/1148-01-after.json",
+      "findings": "底本列ごとの字句と段落の全字対応、前後の日条境界を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3316fdaea72b0de5eaacd3b9e434358934c643dbd2615e80e1d6284a1f13c2eb",
+      "result_sha256": "835d7481cc00c3cc1b9ece4619b25142465aa10a9faa3c3c4115427826f0ac2e",
+      "target_snapshot": "versions/1148-02-before.json",
+      "result_snapshot": "versions/1148-02-after.json",
+      "findings": "日条の第一段落を整え、開頭にこの日の出来事とその主体を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "835d7481cc00c3cc1b9ece4619b25142465aa10a9faa3c3c4115427826f0ac2e",
+      "result_sha256": "835d7481cc00c3cc1b9ece4619b25142465aa10a9faa3c3c4115427826f0ac2e",
+      "target_snapshot": "versions/1148-03-before.json",
+      "result_snapshot": "versions/1148-03-after.json",
+      "findings": "暦日・干支・傍訓の読みを影印・六十干支表と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "835d7481cc00c3cc1b9ece4619b25142465aa10a9faa3c3c4115427826f0ac2e",
+      "result_sha256": "5d043a68030f9f5fca4f8c4af8f29a6e04112404faf1701c59310cf4c2715c58",
+      "target_snapshot": "versions/1148-04-before.json",
+      "result_snapshot": "versions/1148-04-after.json",
+      "findings": "餞別が扇だけと読めないよう、扇がその品の中にあったと明記した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5d043a68030f9f5fca4f8c4af8f29a6e04112404faf1701c59310cf4c2715c58",
+      "result_sha256": "5d043a68030f9f5fca4f8c4af8f29a6e04112404faf1701c59310cf4c2715c58",
+      "target_snapshot": "versions/1148-05-before.json",
+      "result_snapshot": "versions/1148-05-after.json",
+      "findings": "頼朝の関東下向が近づいたこと、三位局、餞物の扇百本を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5d043a68030f9f5fca4f8c4af8f29a6e04112404faf1701c59310cf4c2715c58",
+      "result_sha256": "88eca72fb69c41b7276b1c36798998382596f2b2eefc6f56991580b88ac4a3a7",
+      "target_snapshot": "versions/1148-06-before.json",
+      "result_snapshot": "versions/1148-06-after.json",
+      "findings": "本文を妨げない位置に底本の差・用語の短い訳注を設けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "88eca72fb69c41b7276b1c36798998382596f2b2eefc6f56991580b88ac4a3a7",
+      "result_sha256": "88eca72fb69c41b7276b1c36798998382596f2b2eefc6f56991580b88ac4a3a7",
+      "target_snapshot": "versions/1148-07-before.json",
+      "result_snapshot": "versions/1148-07-after.json",
+      "findings": "「女房」と異本の「女局」、三位局の傍訓と既刊での読み、内々の意向が伝聞であることを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "88eca72fb69c41b7276b1c36798998382596f2b2eefc6f56991580b88ac4a3a7",
+      "result_sha256": "bbe3c90d2d61394b3316203e554cadc0ab812892c282b9f6edfbeb7a13fe130d",
+      "target_snapshot": "versions/1148-08-before.json",
+      "result_snapshot": "versions/1148-08-after.json",
+      "findings": "本文を読み通し、中心となる出来事が伝わる題に改めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bbe3c90d2d61394b3316203e554cadc0ab812892c282b9f6edfbeb7a13fe130d",
+      "result_sha256": "41743cfd42d25ff72a54b188a5891a0801476ee66e90fb4701bb7bae5fabd187",
+      "target_snapshot": "versions/1148-09-before.json",
+      "result_snapshot": "versions/1148-09-after.json",
+      "findings": "品物の数を保ち、院の内々のお考えを別段落で伝聞として結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "41743cfd42d25ff72a54b188a5891a0801476ee66e90fb4701bb7bae5fabd187",
+      "result_sha256": "41743cfd42d25ff72a54b188a5891a0801476ee66e90fb4701bb7bae5fabd187",
+      "target_snapshot": "versions/1148-10-before.json",
+      "result_snapshot": "versions/1148-10-after.json",
+      "findings": "完成本文の史料対応、日付・署名・ルビ・段落のつながりを照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11477,
+      "canvas": 504,
+      "locations": "date_label_html",
+      "reading_basis": "元号辞典と底本の日条を照合。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丁亥",
+      "reading": "ひのとい",
+      "source_id": 11477,
+      "canvas": 504,
+      "locations": "訳注",
+      "reading_basis": "国立国会図書館の六十干支表と底本の日条を照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "三位局",
+      "reading": "さんみのつぼね",
+      "source_id": 11478,
+      "canvas": 504,
+      "locations": "題・本文・訳注",
+      "reading_basis": "底本の局の傍訓と、既刊第1133話が繋いだ当人名の読みを照合。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/464",
+      "source_snapshot": "references/confirmed-1079-reading-ledger.json",
+      "source_sha256": "8c90d4098ce47a2b6cc15e14cac80086031d0d65896d03d5891dcec750af7117",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      504
+    ],
+    "scan_sha256": {
+      "504": "0371c7e5876bb53b1e97c2b14281e83f7a1cbbff4d3cea83d4c5b1bcc7bbc8a9"
+    },
+    "evidence_file": "1148-facsimile-review.md",
+    "evidence_sha256": "e725737642dceb4549812c3eff20d65da4079728955af403e218db9320a1d51f",
+    "findings": "国書DBの影印[504]で11477〜11479の全3列57字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "77d286355fdb4a0ffcfad38a6682614a3a4e44cfe4928db907a3254b64f9d46b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "big12.txt": "8c6a47c1ff31760b5cc85195913e26b7703112e7776cb1e78633917f02b34fe3",
+      "confirmed-1079-reading-ledger.json": "8c90d4098ce47a2b6cc15e14cac80086031d0d65896d03d5891dcec750af7117",
+      "detail-variant-11478-11478-left.jpg": "3621dcb3644714e6e3a61faf7bc933ceff92c4da630270913cc8d41b4ba3c8af",
+      "facsimile-contact-2.jpg": "027bb82468f5ace15a3440e57c6699e90ed49013af8b45239f6d25185e37c630",
+      "fc12.txt": "088222be869f2b137880b86249faf83e231c09e6a0925b0aa1f1fa9581759766",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "9d141766dd1a639a03d205bf301dadc00d0ea03d02f86808f80a9bbbcb7be005"
+    }
+  },
+  "final_manuscript_sha256": "41743cfd42d25ff72a54b188a5891a0801476ee66e90fb4701bb7bae5fabd187",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

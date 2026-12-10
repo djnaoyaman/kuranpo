@@ -1,0 +1,278 @@
+{
+  "number": 1029,
+  "chapter": 3,
+  "title": "雨の二所参りへ",
+  "period": "巻10・文治六年正月十五日",
+  "date_label": "文治六年（一一九〇）正月十五日",
+  "summary": "文治六年正月十五日。ときどき雨が降るなか、頼朝は二所へ出立し、千葉小太郎にねぎらいと戒めを送ります。",
+  "translated": "2026-12-10",
+  "source_start": 10048,
+  "source_end": 10051,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "正月十五日",
+      "heading": "二所への出立",
+      "weather": "庚午",
+      "source_start": 10048,
+      "source_end": 10051,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "雨がときどき降るなか、<ruby>二品<rt>にほん</rt></ruby>は二所へ向けて出立しました。",
+          "source_ids": [
+            10048
+          ],
+          "source_spans": [
+            {
+              "source_id": 10048,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "千葉小太郎は、今度の<ruby>奥州<rt>おうしゅう</rt></ruby>の合戦でひときわよく働きました。頼朝は殊勝に思って御書を送りました。「ただし、合戦では先陣に進まず、自分の身を大切にせよ」と、その文に書いてあったといいます。",
+          "source_ids": [
+            10048,
+            10049,
+            10050,
+            10051
+          ],
+          "source_spans": [
+            {
+              "source_id": 10048,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 10049,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 10050,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 10051,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "正月十五日の干支は<ruby>庚午<rt>かのえうま</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「二品」は従二位の頼朝。「二所」は伊豆山と箱根の権現です。このあと正月十八日条は伊豆山に着いたところから始まります。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/445\">底本影印</a> <a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/119001.html\">前後の正月条</a>",
+    "千葉小太郎の実名はこの条にありません。「先登」は軍勢の先頭に立つことを指し、ここでは先陣へ進むなとの戒めです。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/445\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "雨のなか二所へ向けて出立した記事に寄せて（想像図）",
+    "alt": "雨に濡れた道を、馬に乗った人を含む一行が遠ざかっていく。",
+    "focus_y": 0.67,
+    "file": "1029-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）正月十五日",
+  "title_html": "雨の二所参りへ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "193ead1b4bcabe6bc294e30ed3cf432b032f53549fc1ebd62b529dbac8b34c39",
+      "result_sha256": "57ea31006c6c94e747c47fd9bba5fe5ddaac7f618a364c32e975c49a68020ee1",
+      "target_snapshot": "versions/1029-01-before.json",
+      "result_snapshot": "versions/1029-01-after.json",
+      "findings": "445コマ右6頁頭4列。雨、二所への出立、千葉小太郎への書状、末の云云を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "57ea31006c6c94e747c47fd9bba5fe5ddaac7f618a364c32e975c49a68020ee1",
+      "result_sha256": "139781f9793fc70bbd25217a0565ebeaae623914210adc3cf107e88efe632805",
+      "target_snapshot": "versions/1029-02-before.json",
+      "result_snapshot": "versions/1029-02-after.json",
+      "findings": "出立の絵に対応する雨と二所への出発を、最初の短い文に収めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "139781f9793fc70bbd25217a0565ebeaae623914210adc3cf107e88efe632805",
+      "result_sha256": "19746a494130f16b1e471b246595f1944e7ae713f34c2e153d2ab45e70f04856",
+      "target_snapshot": "versions/1029-03-before.json",
+      "result_snapshot": "versions/1029-03-after.json",
+      "findings": "庚午と二品・奥州の既刊訓を照合。二所の目標を近接する18・20日条で確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "19746a494130f16b1e471b246595f1944e7ae713f34c2e153d2ab45e70f04856",
+      "result_sha256": "4412da72530ce1b19450c8c559e2ef81b4dab15076ec4ce4deb2bf20a157942b",
+      "target_snapshot": "versions/1029-04-before.json",
+      "result_snapshot": "versions/1029-04-after.json",
+      "findings": "役職の呼び名と二所の行き先を注で補い、本文の雨の場面は軽く読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4412da72530ce1b19450c8c559e2ef81b4dab15076ec4ce4deb2bf20a157942b",
+      "result_sha256": "4412da72530ce1b19450c8c559e2ef81b4dab15076ec4ce4deb2bf20a157942b",
+      "target_snapshot": "versions/1029-05-before.json",
+      "result_snapshot": "versions/1029-05-after.json",
+      "findings": "「千」と「葉」が改列でつながること、本文に小太郎の実名はないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4412da72530ce1b19450c8c559e2ef81b4dab15076ec4ce4deb2bf20a157942b",
+      "result_sha256": "98bb35b282088676d57511e28be9875a53570b57589007f285e6fc4cb083ad68",
+      "target_snapshot": "versions/1029-06-before.json",
+      "result_snapshot": "versions/1029-06-after.json",
+      "findings": "「先登」の意味と小太郎の実名を補わない判断を注で示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "98bb35b282088676d57511e28be9875a53570b57589007f285e6fc4cb083ad68",
+      "result_sha256": "98bb35b282088676d57511e28be9875a53570b57589007f285e6fc4cb083ad68",
+      "target_snapshot": "versions/1029-07-before.json",
+      "result_snapshot": "versions/1029-07-after.json",
+      "findings": "二所への出立と小太郎へのねぎらいを分け、先頭に立たない戒めを御書の内容として明記。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "98bb35b282088676d57511e28be9875a53570b57589007f285e6fc4cb083ad68",
+      "result_sha256": "73eb24843708540c1c9a1d33c99fecf2407bcdf977034428f6ea149f6f8f96d9",
+      "target_snapshot": "versions/1029-08-before.json",
+      "result_snapshot": "versions/1029-08-after.json",
+      "findings": "雨と二所参りが読む前にも分かる題へ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "73eb24843708540c1c9a1d33c99fecf2407bcdf977034428f6ea149f6f8f96d9",
+      "result_sha256": "919a45d6f1f6ff0e688ff684f342f02326fe23f5ec5e8649fbd2b7d83964ee99",
+      "target_snapshot": "versions/1029-09-before.json",
+      "result_snapshot": "versions/1029-09-after.json",
+      "findings": "軍功への言葉から身を大切にせよとの文末へ移る流れを音読し、伝聞を保って閉じた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "919a45d6f1f6ff0e688ff684f342f02326fe23f5ec5e8649fbd2b7d83964ee99",
+      "result_sha256": "919a45d6f1f6ff0e688ff684f342f02326fe23f5ec5e8649fbd2b7d83964ee99",
+      "target_snapshot": "versions/1029-10-before.json",
+      "result_snapshot": "versions/1029-10-after.json",
+      "findings": "最終稿の二段落と原文4列を再照合し、時々の雨、今回の合戦、身を慎むようとの発言を保った。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10048,
+      "canvas": 445,
+      "locations": "date_label_html",
+      "reading_basis": "刊本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "庚午",
+      "reading": "かのえうま",
+      "source_id": 10048,
+      "canvas": 445,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "二品",
+      "reading": "にほん",
+      "source_id": 10048,
+      "canvas": 445,
+      "locations": "p-01",
+      "reading_basis": "第1003話にある同じ順位の呼称。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1003.html",
+      "source_snapshot": "references/1003-reading-ledger.json",
+      "source_sha256": "6393f3560420d0af591cca75273239f7f02f620eed5c3510eb4f6bb73a68f959",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 10049,
+      "canvas": 445,
+      "locations": "p-02",
+      "reading_basis": "第997話の地名と読み。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/997.html",
+      "source_snapshot": "references/997-reading-ledger.json",
+      "source_sha256": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      445
+    ],
+    "scan_sha256": {
+      "445": "48a428817910960a88912e859bba0c3aa4d909642d06bae9e6155aef093a177e"
+    },
+    "evidence_file": "1029-facsimile-review.md",
+    "evidence_sha256": "a368dab03617b9724ff0adf16b424839709f30d6d98861d4a257c90e89abc564",
+    "findings": "国書DBの影印[445]で10048〜10051の全4列69字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "653e00c2f31f6e7c03bc5679955cf2d79c5ea5c56871d9033420c9f5822a6916",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1003-reading-ledger.json": "6393f3560420d0af591cca75273239f7f02f620eed5c3510eb4f6bb73a68f959",
+      "997-reading-ledger.json": "733e16241840847ba964b59a88dbfbc98ef26415dde5f585c1f52fbc57f97360",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-445-line-crops.json": "1d3f102e917bc63c6c68c247b5c6a43695807235f828062ef29fd382381ce267",
+      "comparison-119001.html": "7ec7fc9b614ba20d47e378cf4feb8ae6343b76cda3f31cde8e623aef8e876582",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "c6dcb800040b8d2f0e4c4920603bf215861d1feae0414baa15e5d4bd57945c8f"
+    }
+  },
+  "final_manuscript_sha256": "919a45d6f1f6ff0e688ff684f342f02326fe23f5ec5e8649fbd2b7d83964ee99",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

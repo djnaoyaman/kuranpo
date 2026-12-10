@@ -1,0 +1,292 @@
+{
+  "number": 1190,
+  "source_start": 11728,
+  "source_end": 11731,
+  "translated": "2026-12-10",
+  "title": "若宮の礎石を拝む",
+  "period": "巻11・建久二年三月六日",
+  "date_label": "建久二年（一一九一）三月六日",
+  "summary": "頼朝は火災に遭った若宮の礎石を拝み、別当坊で再建について申し渡す。その日の戌の刻には、大きな地震があった。",
+  "sections": [
+    {
+      "date": "三月六日",
+      "weather": "甲寅",
+      "heading": "三月六日",
+      "source_start": 11728,
+      "source_end": 11731,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は若宮の火災をひどく嘆いた。それで<ruby>鶴岡<rt>つるがおか</rt></ruby>へ参り、<ruby>礎石<rt>そせき</rt></ruby>だけを拝んだ。涙も流したのだろうか。すぐに別当坊へ移り、再建について申し渡したという。",
+          "source_ids": [
+            11728,
+            11729,
+            11730
+          ],
+          "source_spans": [
+            {
+              "source_id": 11728,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 11729,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 11730,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>戌<rt>いぬ</rt></ruby>の刻に大きな地震があった。割注には「<ruby>帝尺<rt>たいしゃく</rt></ruby>が動く」とある。たいそうよい兆しだと伝える。",
+          "source_ids": [
+            11731
+          ],
+          "source_spans": [
+            {
+              "source_id": 11731,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "原文の「幕下」はこの日条では頼朝。「御涕泣歟」の「歟」を「だろうか」として残した。「纔」は「わずかに」の意で、ここでは拝む対象が礎石に限られると読んだ。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/518\">底本影印</a>",
+    "「帝尺動」は大地震に付く割注。底本の「帝尺」と傍訓「タイシヤク」に従う。比較訓読には「帝釈動」とあるが、何が動いたとするかは確定しない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/518\">底本影印</a> <a href=\"https://adumakagami.web.fc2.com/aduma11-03.htm\">比較訓読</a>"
+  ],
+  "title_html": "若宮の礎石を拝む",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）三月六日",
+  "image": {
+    "file": "1190-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "焼けた若宮の跡で礎石を拝む頼朝（想像図）。",
+    "alt": "鶴岡の若宮跡で、藍色の装束の人物が並ぶ礎石の前に頭を下げる。くらんぽ版『吾妻鏡』第1190話の挿絵。",
+    "focus_y": 0.55
+  },
+  "chapter": 3,
+  "source_volume": 11,
+  "physical_book": 8,
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b510c85ca526e5e99b02a072ea070a96845661892bbcf849d2cedf20bb5cbe90",
+      "result_sha256": "b510c85ca526e5e99b02a072ea070a96845661892bbcf849d2cedf20bb5cbe90",
+      "target_snapshot": "versions/01-before.json",
+      "result_snapshot": "versions/01-after.json",
+      "findings": "11728〜11731の全4列と冒頭・末尾を影印の該当列で照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b510c85ca526e5e99b02a072ea070a96845661892bbcf849d2cedf20bb5cbe90",
+      "result_sha256": "3c262f80ad1372c0c0c5506b4694532b9bf6d3eaa91ea0f31953ed530d7bc04c",
+      "target_snapshot": "versions/02-before.json",
+      "result_snapshot": "versions/02-after.json",
+      "findings": "日条内の出来事を底本順に置き、訳段落と史料の対応を照合した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3c262f80ad1372c0c0c5506b4694532b9bf6d3eaa91ea0f31953ed530d7bc04c",
+      "result_sha256": "3c262f80ad1372c0c0c5506b4694532b9bf6d3eaa91ea0f31953ed530d7bc04c",
+      "target_snapshot": "versions/03-before.json",
+      "result_snapshot": "versions/03-after.json",
+      "findings": "刊本の固有名・官職・暦日の傍訓、国会図書館の六十干支表と元号辞典を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3c262f80ad1372c0c0c5506b4694532b9bf6d3eaa91ea0f31953ed530d7bc04c",
+      "result_sha256": "bbf543a717f03bacb33dd50e38b62979be705bbc7c8ef81a62b4d3c140ff91fc",
+      "target_snapshot": "versions/04-before.json",
+      "result_snapshot": "versions/04-after.json",
+      "findings": "動作の主体と呼称の読みに目を向け、初出と題・年月日を点検した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bbf543a717f03bacb33dd50e38b62979be705bbc7c8ef81a62b4d3c140ff91fc",
+      "result_sha256": "bbf543a717f03bacb33dd50e38b62979be705bbc7c8ef81a62b4d3c140ff91fc",
+      "target_snapshot": "versions/05-before.json",
+      "result_snapshot": "versions/05-after.json",
+      "findings": "日付、動作の主体、行為の順序と云云の位置を各列の対応表と照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bbf543a717f03bacb33dd50e38b62979be705bbc7c8ef81a62b4d3c140ff91fc",
+      "result_sha256": "87a33ce00bf878b16f1daee4d81aa2b77231897b8502533fe72585acb1fd3a50",
+      "target_snapshot": "versions/06-before.json",
+      "result_snapshot": "versions/06-after.json",
+      "findings": "拝礼、涙への推量、別当坊での申し渡しを分けて音読。地震は同日条の第二段落に区切った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "87a33ce00bf878b16f1daee4d81aa2b77231897b8502533fe72585acb1fd3a50",
+      "result_sha256": "87a33ce00bf878b16f1daee4d81aa2b77231897b8502533fe72585acb1fd3a50",
+      "target_snapshot": "versions/07-before.json",
+      "result_snapshot": "versions/07-after.json",
+      "findings": "歟を疑問の形で残す。帝尺に底本の傍訓を添え、帝釈との差と指示対象の保留を注に残す。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "87a33ce00bf878b16f1daee4d81aa2b77231897b8502533fe72585acb1fd3a50",
+      "result_sha256": "47d54e6debfd4a63d8022393481905e3e409b1431d06e9dfedf81ad69f612e13",
+      "target_snapshot": "versions/08-before.json",
+      "result_snapshot": "versions/08-after.json",
+      "findings": "語義の説明を訳注に置き、本文では出来事を続けて読めるようにした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "47d54e6debfd4a63d8022393481905e3e409b1431d06e9dfedf81ad69f612e13",
+      "result_sha256": "d6140954c22cd2e300c1a3a04978f00b89a7c0d5bd83d4ae7e05fc228d2cd646",
+      "target_snapshot": "versions/09-before.json",
+      "result_snapshot": "versions/09-after.json",
+      "findings": "五日条の参集とは別の日付。八日の着工を先取りせず、戌刻の地震で六日条を閉じる。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d6140954c22cd2e300c1a3a04978f00b89a7c0d5bd83d4ae7e05fc228d2cd646",
+      "result_sha256": "d6140954c22cd2e300c1a3a04978f00b89a7c0d5bd83d4ae7e05fc228d2cd646",
+      "target_snapshot": "versions/10-before.json",
+      "result_snapshot": "versions/10-after.json",
+      "findings": "最終本文と底本の対応、表示する全ルビの典拠、暦日、段落識別子を再照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 11728,
+      "canvas": 518,
+      "locations": "年月日",
+      "reading_basis": "元号辞典と底本の日条。",
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "../references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 11728,
+      "canvas": 518,
+      "locations": "訳注",
+      "reading_basis": "国立国会図書館の六十干支表と底本の暦日。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "../references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 11728,
+      "canvas": 518,
+      "locations": "本文",
+      "reading_basis": "底本傍訓「ツルガヲカ」を当該列で確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/518",
+      "source_snapshot": "../references/source-line-review-1189-1191.json",
+      "source_sha256": "9e2a3809801128de351217a7cc7ef8ac9a70a4fe8ecccaa82c34205f9e6afd19",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "礎石",
+      "reading": "そせき",
+      "source_id": 11729,
+      "canvas": 518,
+      "locations": "本文",
+      "reading_basis": "底本傍訓「ソセキ」を当該列で確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/518",
+      "source_snapshot": "../references/source-line-review-1189-1191.json",
+      "source_sha256": "9e2a3809801128de351217a7cc7ef8ac9a70a4fe8ecccaa82c34205f9e6afd19",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "帝尺",
+      "reading": "たいしゃく",
+      "source_id": 11731,
+      "canvas": 518,
+      "locations": "本文",
+      "reading_basis": "底本傍訓「タイシヤク」を当該列で確認。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/518",
+      "source_snapshot": "../references/source-line-review-1189-1191.json",
+      "source_sha256": "9e2a3809801128de351217a7cc7ef8ac9a70a4fe8ecccaa82c34205f9e6afd19",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戌",
+      "reading": "いぬ",
+      "source_id": 11731,
+      "canvas": 518,
+      "locations": "本文",
+      "reading_basis": "底本の戌を国立国会図書館の十二支の読みと照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "../references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "interpretation_holds": [
+    "割注「帝尺」の指示対象。寛永三年本の帝尺・タイシヤクと比較訓読の帝釈を記録し、帝釈天の像や思し召しとは断定しない。"
+  ],
+  "scan_verification": {
+    "scans": [
+      518
+    ],
+    "scan_sha256": {
+      "518": "7fd6ce27003b495e8f0719a2a57e842024f1d1c7709013e5c0a90a54df9d77d9"
+    },
+    "evidence_file": "1190-facsimile-review.md",
+    "evidence_sha256": "17d24714d0d502d32e7c72cda6fb0b2cf6fabe216a2fbe00a4570a8284b91e6b",
+    "findings": "影印518コマ、18頁1〜4列で当該日条4列69字と行境界を照合。根拠は本文確認票。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "541982333ebf486fbb383aaa188103be63bf190a2c2d2f0d7e45ea04f80c6fc6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "final_manuscript_sha256": "d6140954c22cd2e300c1a3a04978f00b89a7c0d5bd83d4ae7e05fc228d2cd646",
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04"
+}

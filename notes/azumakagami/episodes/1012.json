@@ -1,0 +1,290 @@
+{
+  "number": 1012,
+  "chapter": 3,
+  "title": "鶴岡へ参る若君と二頭の神馬",
+  "period": "巻9・文治五年十二月一日",
+  "date_label": "文治五年（一一八九）十二月一日",
+  "summary": "頼朝の若君が馬に乗って鶴岡に参り、宮寺には二頭の神馬が奉納されました。",
+  "translated": "2026-12-10",
+  "source_start": 9923,
+  "source_end": 9925,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十二月一日",
+      "heading": "十二月一日",
+      "weather": "丙戌",
+      "source_start": 9923,
+      "source_end": 9925,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十二月は三十日まである大の月です。",
+          "source_ids": [
+            9923
+          ],
+          "source_spans": [
+            {
+              "source_id": 9923,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "頼朝の若君が、馬に乗って鶴岡へ参りました。鶴岡の宮寺では神馬二頭が奉納され、<ruby>三浦<rt>みうら</rt></ruby>十郎や<ruby>和田<rt>わだ</rt></ruby>三郎らが馬を引きました。",
+          "source_ids": [
+            9924,
+            9925
+          ],
+          "source_spans": [
+            {
+              "source_id": 9924,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 9925,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十二月一日の干支は<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "「二品」は当時の頼朝の位を指す呼び方です。若君が乗った馬と、宮寺に奉納された神馬二頭は、原文の記述に沿って分けました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/436\">底本影印</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の宮寺に二頭の神馬を納めた記事に寄せて（想像図）",
+    "alt": "木立の中の社の庭を、二頭の馬がそれぞれ人に引かれて進んでいる。",
+    "focus_y": 0.62,
+    "file": "1012-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十二月一日",
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>へ参る若君と二頭の<ruby>神馬<rt>しんめ</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "576ff8ea6ae38149876eb6785f7a599365919f107d074d56d1b3aa75fa4616f3",
+      "result_sha256": "15ba7f58cbdec96cd38beb0b6c79e9de5a93b4ff188b5668ed4776b5ed1d0891",
+      "target_snapshot": "versions/1012-01-before.json",
+      "result_snapshot": "versions/1012-01-after.json",
+      "findings": "寛永刊本の全列を実見。日条と前後行を照合し、各訳文に原文の字位置を割り当てた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "15ba7f58cbdec96cd38beb0b6c79e9de5a93b4ff188b5668ed4776b5ed1d0891",
+      "result_sha256": "e0ffea7faff638af3bc110bb0fac980ebe6aba4dd88090e2ca7670da1fcf70fe",
+      "target_snapshot": "versions/1012-02-before.json",
+      "result_snapshot": "versions/1012-02-after.json",
+      "findings": "語順を整え、日条の冒頭を現代の読者がつかめる文に直した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e0ffea7faff638af3bc110bb0fac980ebe6aba4dd88090e2ca7670da1fcf70fe",
+      "result_sha256": "d122b6a27fc4be0ca10eee91e1b108509c6dd748552b4b0df2ac7937c0c000ca",
+      "target_snapshot": "versions/1012-03-before.json",
+      "result_snapshot": "versions/1012-03-after.json",
+      "findings": "元号・日付・干支と初出の固有語を底本傍訓および読みの拠り所と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d122b6a27fc4be0ca10eee91e1b108509c6dd748552b4b0df2ac7937c0c000ca",
+      "result_sha256": "76661306b809fa540ba095fbadb413913dfbc70cf6df8849b0d80beafebb183c",
+      "target_snapshot": "versions/1012-04-before.json",
+      "result_snapshot": "versions/1012-04-after.json",
+      "findings": "本文に説明を詰め込まず、記事の理解に必要な語義・伝聞の扱いを短い訳注へ移した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "76661306b809fa540ba095fbadb413913dfbc70cf6df8849b0d80beafebb183c",
+      "result_sha256": "76661306b809fa540ba095fbadb413913dfbc70cf6df8849b0d80beafebb183c",
+      "target_snapshot": "versions/1012-05-before.json",
+      "result_snapshot": "versions/1012-05-after.json",
+      "findings": "「十二月大」は独立の月見出し。宮と寺の改列、神馬二頭、三浦・和田の表示を底本で再確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "76661306b809fa540ba095fbadb413913dfbc70cf6df8849b0d80beafebb183c",
+      "result_sha256": "70b2a27085287601f989be1d47cfc341179f5f39c1ecec0ee4c4bb39a15e0696",
+      "target_snapshot": "versions/1012-06-before.json",
+      "result_snapshot": "versions/1012-06-after.json",
+      "findings": "読者が該当する底本を開けるよう、訳注に影印へのリンクと補足を付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "70b2a27085287601f989be1d47cfc341179f5f39c1ecec0ee4c4bb39a15e0696",
+      "result_sha256": "70b2a27085287601f989be1d47cfc341179f5f39c1ecec0ee4c4bb39a15e0696",
+      "target_snapshot": "versions/1012-07-before.json",
+      "result_snapshot": "versions/1012-07-after.json",
+      "findings": "若君の騎馬と奉納の神馬を取り違えていないか、前条・次条と分かれているかを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "70b2a27085287601f989be1d47cfc341179f5f39c1ecec0ee4c4bb39a15e0696",
+      "result_sha256": "fa454c53cb1cd2b629eb74e1234e7a97cbe616e9a6605c528caaa1888872f152",
+      "target_snapshot": "versions/1012-08-before.json",
+      "result_snapshot": "versions/1012-08-after.json",
+      "findings": "話の中で記録された行為が見出しから伝わるように題を整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fa454c53cb1cd2b629eb74e1234e7a97cbe616e9a6605c528caaa1888872f152",
+      "result_sha256": "e22dc794046d78a3d938181b7a5ca405b91a3d3c9698d09ae51148a6839c1cfa",
+      "target_snapshot": "versions/1012-09-before.json",
+      "result_snapshot": "versions/1012-09-after.json",
+      "findings": "文の呼吸と発言の終わりを読み直して正文を整え、目次要約を改めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e22dc794046d78a3d938181b7a5ca405b91a3d3c9698d09ae51148a6839c1cfa",
+      "result_sha256": "e22dc794046d78a3d938181b7a5ca405b91a3d3c9698d09ae51148a6839c1cfa",
+      "target_snapshot": "versions/1012-10-before.json",
+      "result_snapshot": "versions/1012-10-after.json",
+      "findings": "最終稿を本文・日付・ルビ・原文の字位置の各項目で再照合し、対象範囲の欠落がないことを確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9924,
+      "canvas": 436,
+      "locations": "date_label_html",
+      "reading_basis": "底本の記事が属する元号と元号辞典の見出し。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 9924,
+      "canvas": 436,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭の干支を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 9924,
+      "canvas": 436,
+      "locations": "title_html",
+      "reading_basis": "傍訓ツルガヲカを現代仮名遣いに合わせた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/436",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c5e6270e88c509047e9b56f405e88c77f3225c22c527fceca69505fc13d2698f",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "神馬",
+      "reading": "しんめ",
+      "source_id": 9925,
+      "canvas": 436,
+      "locations": "title_html",
+      "reading_basis": "底本「神馬」の「馬」の傍訓メと、宮寺に奉納する馬の語。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/436",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c5e6270e88c509047e9b56f405e88c77f3225c22c527fceca69505fc13d2698f",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "三浦",
+      "reading": "みうら",
+      "source_id": 9925,
+      "canvas": 436,
+      "locations": "p-02",
+      "reading_basis": "刊本の傍訓ミウラ。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/436",
+      "source_snapshot": "references/source-lines.json",
+      "source_sha256": "c5e6270e88c509047e9b56f405e88c77f3225c22c527fceca69505fc13d2698f",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "和田",
+      "reading": "わだ",
+      "source_id": 9925,
+      "canvas": 436,
+      "locations": "p-02",
+      "reading_basis": "既刊第953話の確認済み読みと当該刊本の姓を照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/953.html",
+      "source_snapshot": "references/953-reading-ledger.json",
+      "source_sha256": "2793fd3880af6356576158f01414e30033de92df962f750add17eafd184482a8",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      436
+    ],
+    "scan_sha256": {
+      "436": "bc0b046c51dff4d864c7c3bc3f9235a1e1673ea303c7d0b928597945ac2428fb"
+    },
+    "evidence_file": "1012-facsimile-review.md",
+    "evidence_sha256": "5008cbaf1c4154277393282d5ed9a58ab375855fdb553ddf26199ebd1e1e377c",
+    "findings": "国書DBの影印[436]で9923〜9925の全3列48字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ee233e4201dd6620f9d3ccb647ae1855beb18171d4ad37d8a8e57b732c6e9db3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "953-reading-ledger.json": "2793fd3880af6356576158f01414e30033de92df962f750add17eafd184482a8",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-436-overview.jpg": "abae60894429cd487a1ce107d82f2b9f143bdd1158d3cc04aa3c230b90f6b623",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading-118912-original.html": "21658282fe33f03cb33f1ea0cf168078c42e81eb2d7b4ee8351d5cdcda822715",
+      "source-lines.json": "c5e6270e88c509047e9b56f405e88c77f3225c22c527fceca69505fc13d2698f"
+    }
+  },
+  "final_manuscript_sha256": "e22dc794046d78a3d938181b7a5ca405b91a3d3c9698d09ae51148a6839c1cfa",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,12 +1,12 @@
 {
-  "prepared_on": "2026-12-10",
-  "action": "最新mainを統合し、更新台帳とサイトマップの競合を解消",
-  "main_sha": "010d48411bf9724163bda22a40b448234c2eaabf",
-  "main_translation_pages": 1008,
-  "preserved_main_page_entries": 1090,
-  "new_study_html_pages": 13,
-  "total_date_entries": 1103,
-  "sitemap_urls": 1102,
-  "verification": "元の1090ページの日付・内容指紋を全件維持。考察13ページの指紋と生成一致を再確認。既存翻訳の本文は変更しない。",
-  "approval_status": "会話上の公開承認は受領。GitHub上のレビュアー承認要件は通常のマージで確認する。"
+  "checked_on": "2026-12-10",
+  "integrated_main": "dfc9b633c8826c9ab9df1c2bc99beea02b1bb3f8",
+  "previous_studies_head": "7a026a78e2298ca06bed1d4bcb6411f6f06c336b",
+  "main_public_translation_episodes": 1218,
+  "main_page_entries_preserved": 1300,
+  "new_study_pages": 13,
+  "total_manifest_entries": 1313,
+  "sitemap_urls": 1312,
+  "preservation": "All latest-main paths and blob SHAs are the base. Existing page manifest entries are preserved verbatim as data. The date script was merged with git merge-file and retains the separately hosted image validation.",
+  "validation_scope": "Study generation, 13 study date fingerprints, full tree-to-manifest route equality, complete sitemap dates, existing sitemap fixture and date normalization. Full-site browser tests are not rerun locally because this is a partial checkout."
 }

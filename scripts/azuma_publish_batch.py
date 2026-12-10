@@ -19,6 +19,8 @@ import re
 
 from PIL import Image
 
+from azuma_hosted_assets import load_release_assets, parse_hosted_images
+
 ROOT = Path(__file__).resolve().parents[1]
 NOTES = ROOT / "notes/azumakagami"
 BOOK = ROOT / "azumakagami"
@@ -43,7 +45,7 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久[元二]年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
@@ -55,6 +57,10 @@ def volume_info(e):
         year = "1182"
     elif era == "元暦二年":
         year = "1185"
+    elif era == "建久元年":
+        year = "1190"
+    elif era == "建久二年":
+        year = "1191"
     elif era.startswith("文治"):
         year = str(1185 + "元二三四五六".index(era[2]))
     else:
@@ -117,13 +123,25 @@ VOLUME_EIGHT_START = 7671
 VOLUME_NINE_TRANSITION_SCANS = (373, 377, 377, 377)
 VOLUME_EIGHT_END = 8511
 VOLUME_NINE_START = 8514
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END}
+# 書誌200005040。巻九末題9987は439コマ右。巻十扉9988–9989と
+# 日条の月見出し9990は442コマ左。巻境の葉は日条に含めない。
+VOLUME_TEN_TRANSITION_SCANS = (439, 442, 442, 442)
+VOLUME_NINE_END = 9987
+VOLUME_TEN_START = 9990
+# 書誌200005040。巻十尾題11523は506コマ右。巻十一扉11524–11525と
+# 日条の月見出し11526は509コマ左。507–508コマには日条なし。
+VOLUME_ELEVEN_TRANSITION_SCANS = (506, 509, 509, 509)
+VOLUME_TEN_END = 11523
+VOLUME_ELEVEN_START = 11526
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END}
 VOLUME_STARTS = {
     5: (VOLUME_FIVE_START, "文治元年"),
     6: (VOLUME_SIX_START, "文治二年"),
     7: (VOLUME_SEVEN_START, "文治三年"),
     8: (VOLUME_EIGHT_START, "文治四年"),
     9: (VOLUME_NINE_START, "文治五年"),
+    10: (VOLUME_TEN_START, "文治六年"),
+    11: (VOLUME_ELEVEN_START, "建久二年"),
 }
 
 
@@ -135,6 +153,8 @@ def transition_scans(volume):
         7: VOLUME_SEVEN_TRANSITION_SCANS,
         8: VOLUME_EIGHT_TRANSITION_SCANS,
         9: VOLUME_NINE_TRANSITION_SCANS,
+        10: VOLUME_TEN_TRANSITION_SCANS,
+        11: VOLUME_ELEVEN_TRANSITION_SCANS,
     }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
@@ -179,6 +199,20 @@ def paratext_original(line):
         printed = line.get("printed_reading")
         need(printed == source.replace("巻", "卷") and printed != source, "巻八末題・巻九巻題の底本字形が未照合")
         source = printed
+    if line.get("id") == VOLUME_NINE_END:
+        printed = line.get("printed_reading")
+        need(source == "新刊吾妻鏡巻第九" and printed == "新刊吾妻鏡卷第九", "巻九末題の底本字形が未照合")
+        source = printed
+    if line.get("id") == VOLUME_TEN_START - 2:
+        need(source == "新刊吾妻鏡卷第十", "巻十巻題の底本字形が未照合")
+    volume_titles = {VOLUME_TEN_END: "新刊吾妻鏡巻第十", VOLUME_ELEVEN_START - 2: "新刊吾妻鏡巻第十一"}
+    title = volume_titles.get(line.get("id"))
+    if title is not None:
+        printed = line.get("printed_reading")
+        need(source == title and printed == title.replace("巻", "卷"), "巻十尾題・巻十一巻題の底本字形が未照合")
+        source = printed
+    if line.get("id") == VOLUME_ELEVEN_START - 1:
+        need(source == "△建久二年△辛亥", "巻十一の年記が未照合")
     return source.replace("△", "　")
 
 
@@ -302,7 +336,7 @@ def validate(episodes, rows, first, last):
     return len(covered)
 
 
-def render_article(e, rows, all_titles):
+def render_article(e, rows, all_titles, hosted_images=None):
     n, title = e["number"], episode_title(e)
     volume, era, _year = volume_info(e)
     heading = e.get("title_html", escape(e["title"]))
@@ -311,8 +345,13 @@ def render_article(e, rows, all_titles):
            '<header class="headline"><span class="badge">[新規連載]</span>',
            f'<div class="meta">吾妻鏡　巻{japanese_number(volume)} ／ 第{japanese_number(n)}話</div><h1>{heading}</h1><p class="meta">{date_label}</p></header>']
     image = e["image"]
-    with Image.open(BOOK / image["file"]) as im:
-        width, height = im.size
+    if hosted_images is None:
+        image_url = image["file"]
+        with Image.open(BOOK / image["file"]) as im:
+            width, height = im.size
+    else:
+        illustration = hosted_images.illustration
+        image_url, width, height = illustration.url, illustration.width, illustration.height
     if n == 78:
         out.append('<section id="entry-1332" data-entry-date="巻二・治承五年巻頭" aria-labelledby="heading-entry-1332"><h2 id="heading-entry-1332">巻二のはじまり</h2>')
         out.append('<div id="p-00" class="passage" data-passage><p class="words">新刊『吾妻鏡』巻第二。治承五年辛丑。七月十四日から養和元年と改元される。</p></div>')
@@ -340,7 +379,7 @@ def render_article(e, rows, all_titles):
                 words = f'<blockquote>{words}</blockquote>'
             out.append(f'<div id="{p["id"]}" class="passage" data-passage>{words}</div>')
             if p["id"] == image["after_paragraph"]:
-                out.append(f'<figure class="episode-print"><img src="{escape(image["file"])}" width="{width}" height="{height}" loading="lazy" decoding="async" alt="{escape(image["alt"])}"><figcaption>{escape(image["caption"])}　<span>創作挿絵</span></figcaption></figure>')
+                out.append(f'<figure class="episode-print"><img src="{escape(image_url)}" width="{width}" height="{height}" loading="lazy" decoding="async" alt="{escape(image["alt"])}"><figcaption>{escape(image["caption"])}　<span>創作挿絵</span></figcaption></figure>')
         out.append('</section>')
     out.append('<details class="note"><summary>ことばと人物</summary><div class="note-body">' + ''.join('<p>' + text + '</p>' for text in e["notes"]) + '</div></details>')
     if n == 78:
@@ -429,6 +468,7 @@ def main():
     cli.add_argument('--date', required=True)
     cli.add_argument('--source', default='batch-005-034.json')
     cli.add_argument('--preview', action='store_true', help='隔離試験専用の入稿稿を明示的に生成する')
+    cli.add_argument('--hosted-assets', type=Path, help='今回の話だけに適用する配信用画像台帳')
     cli.add_argument('--next-preview')
     cli.add_argument('--next-at')
     args = cli.parse_args()
@@ -447,6 +487,7 @@ def main():
     else:
         need(not any(e.get('dry_run_only') for e in episodes), '隔離試験専用の入稿稿は公開用には使えません')
     characters = validate(episodes, rows, args.first, args.last)
+    hosted_records = load_release_assets(args.hosted_assets, episodes, BOOK) if args.hosted_assets else {}
     template = (BOOK / f'{args.first-1:03d}.html').read_text()
     prior_volume = re.search(r'<article\b[^>]*\bdata-date="巻([0-9]+)・', template)
     previous_volume = prior_volume[1] if prior_volume else None
@@ -468,7 +509,9 @@ def main():
     titles.update({e['number']: episode_title(e) for e in episodes})
     for e in episodes:
         name = f'{e["number"]:03d}.html'
-        article = render_article(e, rows, titles)
+        record = hosted_records.get(e["number"])
+        hosted_images = parse_hosted_images(record, e["number"]) if record is not None else None
+        article = render_article(e, rows, titles, hosted_images)
         page, count = re.subn(r'<article\b.*?</article>', lambda _: article, template, flags=re.S)
         need(count == 1, 'ひな型の本文範囲が不正')
         need(name not in catalog and name not in anchors and not (BOOK / name).exists(),
@@ -481,6 +524,8 @@ def main():
             catalog[name]['chapter'] = e['chapter']
         if 'focus_y' in e['image']:
             catalog[name]['focus_y'] = e['image']['focus_y']
+        if record is not None:
+            catalog[name]['hosted_images'] = record
         anchors[name] = [p['id'] for s in e['sections'] for p in s['paragraphs']]
         if e["number"] in (78, 221) or volume_front_spec(e) is not None:
             anchors[name].insert(0, "p-00")

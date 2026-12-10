@@ -1,0 +1,264 @@
+{
+  "number": 1055,
+  "chapter": 3,
+  "title": "兼任の死を伝える飛脚",
+  "period": "巻10・文治六年三月二十五日",
+  "date_label": "文治六年（一一九〇）三月二十五日",
+  "summary": "奥州からの飛脚が兼任の死を伝えた。生け捕りになった者も数十人にのぼるという。",
+  "translated": "2026-12-10",
+  "source_start": 10292,
+  "source_end": 10293,
+  "source_volume": 10,
+  "physical_book": 7,
+  "sections": [
+    {
+      "date": "三月二十五日",
+      "heading": "奥州から届いた知らせ",
+      "weather": "己卯",
+      "source_start": 10292,
+      "source_end": 10293,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>奥州<rt>おうしゅう</rt></ruby>から飛脚が来て、<ruby>兼任<rt>かねとう</rt></ruby>は去る十日に討ち取られたと申し上げた。",
+          "source_ids": [
+            10292,
+            10293
+          ],
+          "source_spans": [
+            {
+              "source_id": 10292,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 10293,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "生け捕りになった者も数十人にのぼるという。",
+          "source_ids": [
+            10293
+          ],
+          "source_spans": [
+            {
+              "source_id": 10293,
+              "start": 2,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "三月二十五日の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "兼任が討たれた十日の記事は第1051話。この日条の日付は、飛脚の報告が届いた二十五日。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/455\">底本影印</a> <a href=\"1051.html\">兼任が討たれた三月十日の記事</a>"
+  ],
+  "image": {
+    "file": "1055-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "兼任の死を奥州から報じた飛脚の記事に寄せて（想像図）",
+    "alt": "板張りの縁先で、旅装の男が奥に座る人に向かって頭を下げている。",
+    "focus_y": 0.55
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>六年（一一九〇）三月二十五日",
+  "title_html": "<ruby>兼任<rt>かねとう</rt></ruby>の死を伝える飛脚",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ec7489864aca6ac8065e659d42c2c2af651f6ef04ed87c2936e5c6f5f097dedd",
+      "result_sha256": "4fdc5d6b8e7faf8d16a44f7216cf0946f2084fba977c37e35e5bdf5567519989",
+      "target_snapshot": "versions/1055-01-before.json",
+      "result_snapshot": "versions/1055-01-after.json",
+      "findings": "二十五日の二列を確認し、「飛腳」と「參申」の列継ぎ、末尾の「云云」まで訳に対応させた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4fdc5d6b8e7faf8d16a44f7216cf0946f2084fba977c37e35e5bdf5567519989",
+      "result_sha256": "c81c018f71d355858a604e4a674b81425fad801b7691298c9472ea48f4cb31d5",
+      "target_snapshot": "versions/1055-02-before.json",
+      "result_snapshot": "versions/1055-02-after.json",
+      "findings": "初めに奥州からの飛脚を置き、誰が知らせたかがすぐ分かる形にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c81c018f71d355858a604e4a674b81425fad801b7691298c9472ea48f4cb31d5",
+      "result_sha256": "43f9f0fca0b0a100ee5a65774fb4be947e56583296cacd3a9a6539658637e4df",
+      "target_snapshot": "versions/1055-03-before.json",
+      "result_snapshot": "versions/1055-03-after.json",
+      "findings": "本文は己卯の二十五日、飛脚が伝える討伐の日は三月十日と区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "43f9f0fca0b0a100ee5a65774fb4be947e56583296cacd3a9a6539658637e4df",
+      "result_sha256": "93accae5273e2e0303896421083576c1082e4e14fc61b0b70e4f6d042f2ba7d3",
+      "target_snapshot": "versions/1055-04-before.json",
+      "result_snapshot": "versions/1055-04-after.json",
+      "findings": "生け捕りの人数を独立した二文目で読み取れるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "93accae5273e2e0303896421083576c1082e4e14fc61b0b70e4f6d042f2ba7d3",
+      "result_sha256": "93accae5273e2e0303896421083576c1082e4e14fc61b0b70e4f6d042f2ba7d3",
+      "target_snapshot": "versions/1055-05-before.json",
+      "result_snapshot": "versions/1055-05-after.json",
+      "findings": "「又生虜、及數十人」は死者数の記述ではなく、生け捕りの人数であると確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "93accae5273e2e0303896421083576c1082e4e14fc61b0b70e4f6d042f2ba7d3",
+      "result_sha256": "7969bb147df59fd9bcf666b774807766fb0d28caa51efb3e23c293c5f486a4c7",
+      "target_snapshot": "versions/1055-06-before.json",
+      "result_snapshot": "versions/1055-06-after.json",
+      "findings": "三月十日条への入口を訳注に置き、同日の出来事を二度描く形を避けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7969bb147df59fd9bcf666b774807766fb0d28caa51efb3e23c293c5f486a4c7",
+      "result_sha256": "7969bb147df59fd9bcf666b774807766fb0d28caa51efb3e23c293c5f486a4c7",
+      "target_snapshot": "versions/1055-07-before.json",
+      "result_snapshot": "versions/1055-07-after.json",
+      "findings": "既刊になる三月十日の第1051話と、二十五日に届いた報告との時間差を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7969bb147df59fd9bcf666b774807766fb0d28caa51efb3e23c293c5f486a4c7",
+      "result_sha256": "96bbfa45a6d2ca0e3ba9a193e624792a6f038b082da1c7ea4ae910f6864d002f",
+      "target_snapshot": "versions/1055-08-before.json",
+      "result_snapshot": "versions/1055-08-after.json",
+      "findings": "兼任を伝える飛脚を題にして、二十五日条の中心を示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "96bbfa45a6d2ca0e3ba9a193e624792a6f038b082da1c7ea4ae910f6864d002f",
+      "result_sha256": "5ceb6760d2f6a1f039da446c27790493579d4d861ed16c82e7605f0df8e2dcc1",
+      "target_snapshot": "versions/1055-09-before.json",
+      "result_snapshot": "versions/1055-09-after.json",
+      "findings": "短い報告の間を一文ずつに整え、末尾の「という」で伝聞を保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5ceb6760d2f6a1f039da446c27790493579d4d861ed16c82e7605f0df8e2dcc1",
+      "result_sha256": "5ceb6760d2f6a1f039da446c27790493579d4d861ed16c82e7605f0df8e2dcc1",
+      "target_snapshot": "versions/1055-10-before.json",
+      "result_snapshot": "versions/1055-10-after.json",
+      "findings": "最終稿の全字位置、採用ルビ、挿絵候補の段落、推敲後の版を照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 10292,
+      "canvas": 455,
+      "locations": "date_label_html",
+      "reading_basis": "底本の暦日と元号辞典の項目。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 10292,
+      "canvas": 455,
+      "locations": "notes[0]",
+      "reading_basis": "底本の刻字を国立国会図書館の六十干支表に照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 10292,
+      "canvas": 455,
+      "locations": "p-01",
+      "reading_basis": "影印455右26頁5列の地名。第1033話の確定読みにそろえた。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/455",
+      "source_snapshot": "references/1033-reading-ledger.json",
+      "source_sha256": "585d7e3e89bef08ab9e95101350be939a6a60449ef1f2d37d4027d9f2b1738d0",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "兼任",
+      "reading": "かねとう",
+      "source_id": 10292,
+      "canvas": 455,
+      "locations": "p-01、title_html",
+      "reading_basis": "影印455右26頁5列のカネタフ。第1051話で照合済み。",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/455",
+      "source_snapshot": "references/1051-reading-ledger.json",
+      "source_sha256": "e7ea4bd318c995b35aa222237b48ee6b9ba90c83b529d418491918b47437b22f",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      455
+    ],
+    "scan_sha256": {
+      "455": "dc992a6d9df044fada4456a81ba8aa442dbdf7cda9525b4cf33d6f68b3411022"
+    },
+    "evidence_file": "1055-facsimile-review.md",
+    "evidence_sha256": "b549ac5bb0bceb9875c2d51f906356e5d9706e823e5ff16e5a723d11ea0186eb",
+    "findings": "国書DBの影印[455]で10292〜10293の全2列36字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c05d34bbdc3e985ec5fc827687f9be65206d63a3c0ffcfb2567ece5922e9bf77",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1033-reading-ledger.json": "585d7e3e89bef08ab9e95101350be939a6a60449ef1f2d37d4027d9f2b1738d0",
+      "1051-reading-ledger.json": "e7ea4bd318c995b35aa222237b48ee6b9ba90c83b529d418491918b47437b22f",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-contact-2.jpg": "c935b938f52f77857b40e0496b37db6ab49c684d387950002ac618ef12bce664",
+      "source-lines.json": "135877b03a99f5fd572f1be2c1104c01887341cb4bbe20c18fd94953b78b39a1"
+    }
+  },
+  "final_manuscript_sha256": "5ceb6760d2f6a1f039da446c27790493579d4d861ed16c82e7605f0df8e2dcc1",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

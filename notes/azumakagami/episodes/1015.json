@@ -1,0 +1,232 @@
+{
+  "number": 1015,
+  "chapter": 3,
+  "title": "戌の刻の月食",
+  "period": "巻9・文治五年十二月十六日",
+  "date_label": "文治五年（一一八九）十二月十六日",
+  "summary": "文治五年十二月十六日。戌の刻に月食がありました。",
+  "translated": "2026-12-10",
+  "source_start": 9954,
+  "source_end": 9954,
+  "source_volume": 9,
+  "physical_book": 6,
+  "sections": [
+    {
+      "date": "十二月十六日",
+      "heading": "戌の刻に月が欠ける",
+      "weather": "辛丑",
+      "source_start": 9954,
+      "source_end": 9954,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>戌の刻<rt>いぬのこく</rt></ruby>に、月が欠けました。",
+          "source_ids": [
+            9954
+          ],
+          "source_spans": [
+            {
+              "source_id": 9954,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十二月十六日の干支は<ruby>辛丑<rt>かのとうし</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">六十干支表</a>",
+    "底本の字は「戌」です。戌の刻は今のおおよそ午後八時を中心とする時刻です。月食の始まりや欠け方は本文に記されていません。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/437\">底本影印</a>",
+    "比較に用いた読み下しでは「亥の刻」とします。ここは寛永三年刊本の版面に従いました。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/437\">底本影印</a> <a href=\"https://www5a.biglobe.ne.jp/~micro-8/toshio/azuma/118912.html\">比較の読み下し</a>"
+  ],
+  "image": {
+    "after_paragraph": "p-01",
+    "caption": "戌の刻に記された月食に寄せて（想像図）",
+    "alt": "夜の空で、月の一部が暗く、下に山と枝の影が見える。",
+    "focus_y": 0.31,
+    "file": "1015-episode.webp"
+  },
+  "date_label_html": "<ruby>文治<rt>ぶんじ</rt></ruby>五年（一一八九）十二月十六日",
+  "title_html": "戌の刻の月食",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5b3aed43f8c5fafa462ee568160669c6cd5ad6db4b2672ee220ff0a4627c3f1f",
+      "result_sha256": "8bea8cc40c9dc190d0a106dedc338c731fd7693f0d0e454cc334e47a0285fea0",
+      "target_snapshot": "versions/1015-01-before.json",
+      "result_snapshot": "versions/1015-01-after.json",
+      "findings": "437コマ左121頁第4列、前九日条と次十八日条、十六日辛丑の刻字を再照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8bea8cc40c9dc190d0a106dedc338c731fd7693f0d0e454cc334e47a0285fea0",
+      "result_sha256": "37071ad1dff2ff625225c089ea3cefc3252c8d50ef8fe5eb74e61dac399d3f9d",
+      "target_snapshot": "versions/1015-02-before.json",
+      "result_snapshot": "versions/1015-02-after.json",
+      "findings": "「辛丑」は注で読めるようにし、本文は夜の時刻から短く入る形に。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "37071ad1dff2ff625225c089ea3cefc3252c8d50ef8fe5eb74e61dac399d3f9d",
+      "result_sha256": "7c7b8338f38375cb6032675441dc30ce5d2f3cca9c64a2c32baf9cfb5066f567",
+      "target_snapshot": "versions/1015-03-before.json",
+      "result_snapshot": "versions/1015-03-after.json",
+      "findings": "「辛丑」を六十干支表と、「戌の刻」を刊字と第960話の採用読みに照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7c7b8338f38375cb6032675441dc30ce5d2f3cca9c64a2c32baf9cfb5066f567",
+      "result_sha256": "cd8207cbee77341f89f95bef4d978ee22c04324000cf50e9b8f5011eb43cb068",
+      "target_snapshot": "versions/1015-04-before.json",
+      "result_snapshot": "versions/1015-04-after.json",
+      "findings": "約の時刻と月食の見え方が本文にないことを訳注で説明。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cd8207cbee77341f89f95bef4d978ee22c04324000cf50e9b8f5011eb43cb068",
+      "result_sha256": "cd8207cbee77341f89f95bef4d978ee22c04324000cf50e9b8f5011eb43cb068",
+      "target_snapshot": "versions/1015-05-before.json",
+      "result_snapshot": "versions/1015-05-after.json",
+      "findings": "版面は戌、比較の読み下しは亥。読み替えず、時間の異同を注へ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "cd8207cbee77341f89f95bef4d978ee22c04324000cf50e9b8f5011eb43cb068",
+      "result_sha256": "4d7762f9e96b8e11047c6d5d559de94dbfc9d176860c496f17b33322c2aa60de",
+      "target_snapshot": "versions/1015-06-before.json",
+      "result_snapshot": "versions/1015-06-after.json",
+      "findings": "亥の刻とする比較本文にリンクし、採用した刊字の影印も添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4d7762f9e96b8e11047c6d5d559de94dbfc9d176860c496f17b33322c2aa60de",
+      "result_sha256": "4d7762f9e96b8e11047c6d5d559de94dbfc9d176860c496f17b33322c2aa60de",
+      "target_snapshot": "versions/1015-07-before.json",
+      "result_snapshot": "versions/1015-07-after.json",
+      "findings": "月食の始まり・終わり、見えた場所など本文にない細部を足していない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4d7762f9e96b8e11047c6d5d559de94dbfc9d176860c496f17b33322c2aa60de",
+      "result_sha256": "b050c51e01beb189d2e38c7b2e7cac4fc2fa4a01790fa35bf066bd3a7ccd445f",
+      "target_snapshot": "versions/1015-08-before.json",
+      "result_snapshot": "versions/1015-08-after.json",
+      "findings": "一行が扱う出来事と時刻を短い題にした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b050c51e01beb189d2e38c7b2e7cac4fc2fa4a01790fa35bf066bd3a7ccd445f",
+      "result_sha256": "79f51293cc4205cf68887dd1fde3f16c8aeffae783ea45439d121a722262dc79",
+      "target_snapshot": "versions/1015-09-before.json",
+      "result_snapshot": "versions/1015-09-after.json",
+      "findings": "「月が欠けました」と、起こったことを耳で追える短文にし、地の文に情景を足さない。 底本の時刻を見出しにも残し、一列が伝える月食の場面だけに絞った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "79f51293cc4205cf68887dd1fde3f16c8aeffae783ea45439d121a722262dc79",
+      "result_sha256": "79f51293cc4205cf68887dd1fde3f16c8aeffae783ea45439d121a722262dc79",
+      "target_snapshot": "versions/1015-10-before.json",
+      "result_snapshot": "versions/1015-10-after.json",
+      "findings": "一列の原文が全文入り、月食の絵の欠け方を史料の事実としていない。 追加した見出しを再校正し、原稿との対応と実HTMLの本文見出し・原文見出しの表示を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文治",
+      "reading": "ぶんじ",
+      "source_id": 9954,
+      "canvas": 437,
+      "locations": "date_label_html",
+      "reading_basis": "刊本の元号を元号辞典の見出しと照合。",
+      "source": "https://www.weblio.jp/content/文治",
+      "source_snapshot": "references/bunji-dictionary.html",
+      "source_sha256": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "辛丑",
+      "reading": "かのとうし",
+      "source_id": 9954,
+      "canvas": 437,
+      "locations": "notes[0]",
+      "reading_basis": "底本の日条頭を国立国会図書館の六十干支表と照合。",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戌の刻",
+      "reading": "いぬのこく",
+      "source_id": 9954,
+      "canvas": 437,
+      "locations": "p-01",
+      "reading_basis": "刻字「戌」と第960話の傍訓を照合。",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/960.html",
+      "source_snapshot": "references/960-reading-ledger.json",
+      "source_sha256": "c6778def38a9c3dc304c380b1dedaaf6d3b8a6d76e1e99cd8cd5de75dd3b2758",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "scan_verification": {
+    "scans": [
+      437
+    ],
+    "scan_sha256": {
+      "437": "10902fcb7bf3c5cd941ca8dc43b106513a517fcdd77faec79ed7f057c0617fe2"
+    },
+    "evidence_file": "1015-facsimile-review.md",
+    "evidence_sha256": "131fa7042f30151b46b8c900373f9bec9705eee0b57da89ae44e22a362459196",
+    "findings": "国書DBの影印[437]で9954〜9954の全1列11字と日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9eb942f0d004da6ca1ba9ab1727f5354e0145e6a4320c5fc77e58ecb78d5fc6b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "960-reading-ledger.json": "c6778def38a9c3dc304c380b1dedaaf6d3b8a6d76e1e99cd8cd5de75dd3b2758",
+      "biglobe-118912.html": "21658282fe33f03cb33f1ea0cf168078c42e81eb2d7b4ee8351d5cdcda822715",
+      "bunji-dictionary.html": "9837e54227c8dbc45300dd564b0252f83aadd6d6e96f2d1c961a40b698b18cc6",
+      "canvas-437-line-crops.json": "173274771e39b026fada9a394260a11d9d63ba5a667878ab17b8770062e47720",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-lines.json": "054a4169b61f636ec8050b46ffb7aaa342d8047fd9fe755d65e6405e2e5325eb"
+    }
+  },
+  "final_manuscript_sha256": "79f51293cc4205cf68887dd1fde3f16c8aeffae783ea45439d121a722262dc79",
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,339 @@
+{
+  "number": 1233,
+  "source_start": 12111,
+  "source_end": 12112,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 3,
+  "translated": "2026-12-10",
+  "title": "北条殿の妻の上洛",
+  "summary": "北条殿の妻が京へ向かった。頼朝は餞別を贈り、ほかの人々も手厚く取り計らったという。",
+  "period": "巻11・建久二年九月二十九日",
+  "date_label": "建久二年（一一九一）九月二十九日",
+  "notes": [
+    "この日の干支は<ruby>乙亥<rt>きのとい</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "「室家」はここでは妻。底本では「北條殿室家」とあり、妻の実名と<ruby>氏神<rt>うじがみ</rt></ruby>の社名は本文から確認できない。<ruby>奉幣<rt>ほうへい</rt></ruby>は神に供え物を奉ること。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533\">底本影印533コマ</a>",
+    "餞別は刊本「色々餞物」。公式翻刻の校異欄では「色色：種種」とする。前半と末尾の小字「云云」を、それぞれの「という」に訳した。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/534\">底本影印534コマ</a>"
+  ],
+  "sections": [
+    {
+      "date": "九月二十九日",
+      "weather": "乙亥",
+      "heading": "九月二十九日",
+      "source_start": 12111,
+      "source_end": 12112,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十九日。<ruby>北条<rt>ほうじょう</rt></ruby>殿の妻が京へ上った。<ruby>氏神<rt>うじがみ</rt></ruby>に<ruby>奉幣<rt>ほうへい</rt></ruby>するためだという。",
+          "source_ids": [
+            12111,
+            12112
+          ],
+          "source_spans": [
+            {
+              "source_id": 12111,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 12112,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>幕下<rt>ばっか</rt></ruby>の<ruby>頼朝<rt>よりとも</rt></ruby>は、さまざまな餞別を贈った。ほかの人々も同じように、手厚く取り計らったという。",
+          "source_ids": [
+            12112
+          ],
+          "source_spans": [
+            {
+              "source_id": 12112,
+              "start": 4,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>北条<rt>ほうじょう</rt></ruby>殿の妻の上洛",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）九月二十九日",
+  "image": {
+    "file": "1233-episode.webp",
+    "after_paragraph": "p-01",
+    "caption_html": "北条殿の妻の上洛を題材にした想像図。",
+    "caption": "北条殿の妻の上洛を題材にした想像図。",
+    "alt": "紅葉と木立の間に山道が続き、遠くに小さな人影が見える。くらんぽ版『吾妻鏡』第1233話、上洛の想像図。",
+    "focus_y": 0.55
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "158a54c5d407bd2e8b73aa192d633135ec5e38c56d1b9e61f9bf02ba3111ad97",
+      "target_snapshot": "versions/1233-01-before.json",
+      "result_sha256": "158a54c5d407bd2e8b73aa192d633135ec5e38c56d1b9e61f9bf02ba3111ad97",
+      "result_snapshot": "versions/1233-01-after.json",
+      "findings": "533左49頁12列・534右50頁1列の47字を実見。九月二十六日条末と十月見出しを除外し、全字を順に二段落へ割り付けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "158a54c5d407bd2e8b73aa192d633135ec5e38c56d1b9e61f9bf02ba3111ad97",
+      "target_snapshot": "versions/1233-02-before.json",
+      "result_sha256": "5943109d2f7bf90d83e40d156e6aa0321f89df1151ba7afd7a48f9b43a44ec86",
+      "result_snapshot": "versions/1233-02-after.json",
+      "findings": "年号と干支を日付欄へ移し、二十九日の上洛から読めるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "5943109d2f7bf90d83e40d156e6aa0321f89df1151ba7afd7a48f9b43a44ec86",
+      "target_snapshot": "versions/1233-03-before.json",
+      "result_sha256": "5943109d2f7bf90d83e40d156e6aa0321f89df1151ba7afd7a48f9b43a44ec86",
+      "result_snapshot": "versions/1233-03-after.json",
+      "findings": "乙亥・北條殿室家・上洛・奉幣氏神を照合。次列頭の云云は奉幣の目的に属する。妻の実名と氏神の社名は本文にない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "5943109d2f7bf90d83e40d156e6aa0321f89df1151ba7afd7a48f9b43a44ec86",
+      "target_snapshot": "versions/1233-04-before.json",
+      "result_sha256": "6651137d657d54104bf166939ba4e6468dda570e054cb5e183ee0116e64dc0f7",
+      "result_snapshot": "versions/1233-04-after.json",
+      "findings": "奉幣と氏神の傍訓を確認し、北条は既刊典拠の読みを採用。上洛の目的は「という」で保持した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "6651137d657d54104bf166939ba4e6468dda570e054cb5e183ee0116e64dc0f7",
+      "target_snapshot": "versions/1233-05-before.json",
+      "result_sha256": "6651137d657d54104bf166939ba4e6468dda570e054cb5e183ee0116e64dc0f7",
+      "result_snapshot": "versions/1233-05-after.json",
+      "findings": "幕下被遣色々餞物と諸人の丁寧沙汰を照合。刊本文字は色々、翻刻校異は色色：種種。末尾の云云を残す。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "6651137d657d54104bf166939ba4e6468dda570e054cb5e183ee0116e64dc0f7",
+      "target_snapshot": "versions/1233-06-before.json",
+      "result_sha256": "4812c7708166e0535ae24bb653fdc99927f1ae33ef41bf9f31110236e72ec2b0",
+      "result_snapshot": "versions/1233-06-after.json",
+      "findings": "幕下を頼朝と示し、餞別を贈った主体を先に置いた。先行の日条で確認した幕下の用例と照合した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "4812c7708166e0535ae24bb653fdc99927f1ae33ef41bf9f31110236e72ec2b0",
+      "target_snapshot": "versions/1233-07-before.json",
+      "result_sha256": "4812c7708166e0535ae24bb653fdc99927f1ae33ef41bf9f31110236e72ec2b0",
+      "result_snapshot": "versions/1233-07-after.json",
+      "findings": "典拠付きルビと、上洛・餞別という現代文の補いを区別。両方の云云を別々の「という」として読み返した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "4812c7708166e0535ae24bb653fdc99927f1ae33ef41bf9f31110236e72ec2b0",
+      "target_snapshot": "versions/1233-08-before.json",
+      "result_sha256": "8caac6a83aee41ee7a669eec60080d7d2ef2c71262b0e0a3d0bcd75749c9cb1b",
+      "result_snapshot": "versions/1233-08-after.json",
+      "findings": "「色々餞物」を「さまざまな餞別」と整え、「丁寧沙汰」は人々の取り計らいとして残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "8caac6a83aee41ee7a669eec60080d7d2ef2c71262b0e0a3d0bcd75749c9cb1b",
+      "target_snapshot": "versions/1233-09-before.json",
+      "result_sha256": "f074296b61f8db3593af49f7a6669e419e3cd1ccb4a184ae330c7300d8b1dbbc",
+      "result_snapshot": "versions/1233-09-after.json",
+      "findings": "見出し・読み・二つの云云と校異の注を整え、人物・社名を保留した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "f074296b61f8db3593af49f7a6669e419e3cd1ccb4a184ae330c7300d8b1dbbc",
+      "target_snapshot": "versions/1233-10-before.json",
+      "result_sha256": "f074296b61f8db3593af49f7a6669e419e3cd1ccb4a184ae330c7300d8b1dbbc",
+      "result_snapshot": "versions/1233-10-after.json",
+      "findings": "最終稿・注・配置・読みに関する台帳を再照合。九月二十九日条の原文2列47字と十月の境界を確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "source_id": 12111,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "reading_basis": "当該列の傍訓「ホウヘイ」を照合して現代仮名遣いで示す。",
+      "source_snapshot": "references/1233-facsimile-review.md",
+      "source_sha256": "973ec66d4d910f0d2bf293ff2b41cbaafb7d1f369c9738b8fe8409cd5a6b1845",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "氏神",
+      "reading": "うじがみ",
+      "source_id": 12111,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "reading_basis": "当該列の傍訓「ウヂガミ」を照合して現代仮名遣いで示す。",
+      "source_snapshot": "references/1233-facsimile-review.md",
+      "source_sha256": "973ec66d4d910f0d2bf293ff2b41cbaafb7d1f369c9738b8fe8409cd5a6b1845",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "幕下",
+      "reading": "ばっか",
+      "source_id": 12112,
+      "canvas": 534,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/534",
+      "reading_basis": "当該列の傍訓「バツカ」を照合して現代仮名遣いで示す。",
+      "source_snapshot": "references/1233-facsimile-review.md",
+      "source_sha256": "973ec66d4d910f0d2bf293ff2b41cbaafb7d1f369c9738b8fe8409cd5a6b1845",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 12111,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/392",
+      "reading_basis": "既刊の典拠付き台帳の読みを確認。氏族・人名の読みを使用。",
+      "source_snapshot": "references/1226-reading-ledger.json",
+      "source_sha256": "7e0d9844c501c5acc8187251539e5b2a98e5eb58fa866c3caf61bc714d2b2037",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12112,
+      "canvas": 534,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/435",
+      "reading_basis": "既刊の典拠付き台帳の読みを確認。氏族・人名の読みを使用。",
+      "source_snapshot": "references/1229-reading-ledger.json",
+      "source_sha256": "a593115873ee552417de56aebeaf662110a9b553a3c35c4ef315aaa063a02dc0",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "乙亥",
+      "reading": "きのとい",
+      "source_id": 12111,
+      "canvas": 533,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館の六十干支表で確認。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12111,
+      "canvas": 533,
+      "source": "https://www.weblio.jp/content/建久",
+      "reading_basis": "底本の時代区分と元号辞書で確認。",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "当該本文・題・訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "北条殿の妻の実名",
+      "source_id": 12111,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "source_snapshot": "references/1233-facsimile-review.md",
+      "source_sha256": "973ec66d4d910f0d2bf293ff2b41cbaafb7d1f369c9738b8fe8409cd5a6b1845",
+      "checked_at": "2026-12-10",
+      "status": "held",
+      "reading_basis": "本文は北條殿室家。字形は確認できるが実名を割り当てる記載なし。"
+    },
+    {
+      "term": "氏神の社名",
+      "source_id": 12111,
+      "canvas": 533,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/533",
+      "source_snapshot": "references/1233-facsimile-review.md",
+      "source_sha256": "973ec66d4d910f0d2bf293ff2b41cbaafb7d1f369c9738b8fe8409cd5a6b1845",
+      "checked_at": "2026-12-10",
+      "status": "held",
+      "reading_basis": "本文は氏神に奉幣するとのみ記し、社名を記さない。"
+    }
+  ],
+  "final_manuscript_sha256": "f074296b61f8db3593af49f7a6669e419e3cd1ccb4a184ae330c7300d8b1dbbc",
+  "scan_verification": {
+    "scans": [
+      533,
+      534
+    ],
+    "scan_sha256": {
+      "533": "2aacedd665ead9568fefbd61c342ee5e50b6448a50b4af26a6a57484396d54b4",
+      "534": "850ada96e604549e70f8405b5243cc3f67b2f244a08ac8b89e9181d51148db0a"
+    },
+    "physical_files": {
+      "533": "/workspace/azumakagami-source-coverage/verified-source-1222-1246-20261209/evidence/533.jpg",
+      "534": "/workspace/azumakagami-source-coverage/verified-source-1222-1246-20261209/evidence/534.jpg"
+    },
+    "findings": "最終稿・注・配置・読みに関する台帳を再照合。九月二十九日条の原文2列47字と十月の境界を確認。",
+    "evidence_file": "1233-facsimile-review.md",
+    "evidence_sha256": "973ec66d4d910f0d2bf293ff2b41cbaafb7d1f369c9738b8fe8409cd5a6b1845"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "91304305292279a18733b9e7f1652e4a68b22d978dfc36e639a7b202ab1de61c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "534.jpg": "850ada96e604549e70f8405b5243cc3f67b2f244a08ac8b89e9181d51148db0a",
+      "1229-reading-ledger.json": "a593115873ee552417de56aebeaf662110a9b553a3c35c4ef315aaa063a02dc0",
+      "boundary-12110-12111-left.jpg": "1ba6d01e33d9574a78a4210264d65d8667326bb090d0da12e37ae120adea2379",
+      "source-intake-1233-boundary-only.json": "91304305292279a18733b9e7f1652e4a68b22d978dfc36e639a7b202ab1de61c",
+      "533.jpg": "2aacedd665ead9568fefbd61c342ee5e50b6448a50b4af26a6a57484396d54b4",
+      "1233-facsimile-review.md": "973ec66d4d910f0d2bf293ff2b41cbaafb7d1f369c9738b8fe8409cd5a6b1845",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "1226-reading-ledger.json": "7e0d9844c501c5acc8187251539e5b2a98e5eb58fa866c3caf61bc714d2b2037",
+      "boundary-12112-12114-right.jpg": "d7538a787bcd084d3231c8c7e5d59f28a45e8ad7109ff2bd412ab9367fb8d5b2",
+      "detail-variant-12112-12112-right.jpg": "1bc9cf3b7da38fc147baad2502eb00e6d86b4d98eb1c6437c4430d8204e97b48"
+    }
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04"
+}

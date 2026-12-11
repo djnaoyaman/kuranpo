@@ -1,0 +1,334 @@
+{
+  "number": 1258,
+  "title": "東大寺の柱を運ぶ指図",
+  "summary": "高三位の書状が届き、院庁の御下文も送られてきた。地頭を動員し、東大寺の柱を引いて運ばせるよう求めるものだった。",
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 4,
+  "source_start": 12311,
+  "source_end": 12312,
+  "translated": "2026-12-10",
+  "period": "巻11・建久二年閏十二月五日",
+  "date_label": "建久二年（一一九一）閏十二月五日",
+  "sections": [
+    {
+      "date": "閏十二月五日",
+      "heading": "閏十二月五日",
+      "weather": "己酉",
+      "source_start": 12311,
+      "source_end": 12312,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "高三位の書状が届いた。<ruby>院庁<rt>いんのちょう</rt></ruby>の<ruby>御下文<rt>おんくだしぶみ</rt></ruby>も送られてきた。",
+          "source_ids": [
+            12311,
+            12312
+          ],
+          "source_spans": [
+            {
+              "source_id": 12311,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 12312,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その指図は、<ruby>地頭<rt>じとう</rt></ruby>たちを動員し、<ruby>東大寺<rt>とうだいじ</rt></ruby>の柱を引いて運ばせるように、というものだった。",
+          "source_ids": [
+            12312
+          ],
+          "source_spans": [
+            {
+              "source_id": 12312,
+              "start": 2,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "高三位はこの日条にある呼び方。先の建久二年五月三日条には、高三位のそばに「<ruby>泰経<rt>やすつね</rt></ruby>卿」と小字で記される。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/521\">五月三日条の底本521コマ</a>",
+    "<ruby>院庁<rt>いんのちょう</rt></ruby>は院の政務を扱う機関。<ruby>御下文<rt>おんくだしぶみ</rt></ruby>はその命令を伝える文書で、この日条には趣旨だけが記される。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/542\">底本542コマ</a>"
+  ],
+  "title_html": "<ruby>東大寺<rt>とうだいじ</rt></ruby>の柱を運ぶ指図",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）<ruby>閏<rt>うるう</rt></ruby>十二月五日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3d28d36b529ff61fbc343b54e8b2ea41dfc0744ceec33b032854fd03c72299b9",
+      "target_snapshot": "versions/1258-01-before.json",
+      "result_sha256": "3d28d36b529ff61fbc343b54e8b2ea41dfc0744ceec33b032854fd03c72299b9",
+      "result_snapshot": "versions/1258-01-after.json",
+      "findings": "542コマ右66頁8・9列、2列40字。12310の云云と12313七日辛亥で始終を確認。『御下』と『文也』の改列、および『是』の段落対応を点検。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3d28d36b529ff61fbc343b54e8b2ea41dfc0744ceec33b032854fd03c72299b9",
+      "target_snapshot": "versions/1258-02-before.json",
+      "result_sha256": "86493fb451e228c99ac51fddf40d916fce1a7dcd61d8375860625c5ddca4feeb",
+      "result_snapshot": "versions/1258-02-after.json",
+      "findings": "日付を見出しに任せ、書状が届いたという出来事から始めた。「文也」で到着の段落を閉じ、「是」から指図を述べた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "86493fb451e228c99ac51fddf40d916fce1a7dcd61d8375860625c5ddca4feeb",
+      "target_snapshot": "versions/1258-03-before.json",
+      "result_sha256": "86493fb451e228c99ac51fddf40d916fce1a7dcd61d8375860625c5ddca4feeb",
+      "result_snapshot": "versions/1258-03-after.json",
+      "findings": "高三位の右傍ノ、先行第1208話の泰経卿割注、第1223話の部分傍訓カウを照合。称号全体の推測ルビは付けず、院庁・地頭・東大寺の用語を先行典拠で確定。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "86493fb451e228c99ac51fddf40d916fce1a7dcd61d8375860625c5ddca4feeb",
+      "target_snapshot": "versions/1258-04-before.json",
+      "result_sha256": "f30adc624ad9b2f9b607812dd279825db8f66bea6ec045cac5588f8f7ba8fb5d",
+      "result_snapshot": "versions/1258-04-after.json",
+      "findings": "高三位の書状と院庁の御下文を別の文で示した。送付と運搬の指図を分け、柱をもう運んだように読める言い回しを避けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f30adc624ad9b2f9b607812dd279825db8f66bea6ec045cac5588f8f7ba8fb5d",
+      "target_snapshot": "versions/1258-05-before.json",
+      "result_sha256": "f30adc624ad9b2f9b607812dd279825db8f66bea6ec045cac5588f8f7ba8fb5d",
+      "result_snapshot": "versions/1258-05-after.json",
+      "findings": "建久二年閏十二月五日、己酉。高三位の書状と院庁発給の文書の区別、発給日・柱の数と担当者が記されないことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f30adc624ad9b2f9b607812dd279825db8f66bea6ec045cac5588f8f7ba8fb5d",
+      "target_snapshot": "versions/1258-06-before.json",
+      "result_sha256": "c0ed9baea60a886002ccd3f315055ea59eca908fab1316ee11394429885100dc",
+      "result_snapshot": "versions/1258-06-after.json",
+      "findings": "地頭と東大寺を先に示し、柱を引いて運ぶという指図を読みやすい一文にした。確認済みの役職、寺名、文書語にルビを付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c0ed9baea60a886002ccd3f315055ea59eca908fab1316ee11394429885100dc",
+      "target_snapshot": "versions/1258-07-before.json",
+      "result_sha256": "c0ed9baea60a886002ccd3f315055ea59eca908fab1316ee11394429885100dc",
+      "result_snapshot": "versions/1258-07-after.json",
+      "findings": "相催と可令引を検討。地頭の動員と柱を引き運ばせる指図を採った。後の第1260話の本数や地域はこの日条に混ぜない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c0ed9baea60a886002ccd3f315055ea59eca908fab1316ee11394429885100dc",
+      "target_snapshot": "versions/1258-08-before.json",
+      "result_sha256": "bc6a18583721415c4c1b47987339020a8319cc5ff0cd537d0a5bac6826614b81",
+      "result_snapshot": "versions/1258-08-after.json",
+      "findings": "高三位の先行表記と御下文の意味を訳注に移し、指図を条文そのままの引用に見せない語調に整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "bc6a18583721415c4c1b47987339020a8319cc5ff0cd537d0a5bac6826614b81",
+      "target_snapshot": "versions/1258-09-before.json",
+      "result_sha256": "7ee167012f49a33fc6795efb1d2074d71d1312afbc0fc8e2dca6ad56baca4d72",
+      "result_snapshot": "versions/1258-09-after.json",
+      "findings": "見出しと本文を通読し、発給日と受付日を同一視しない記述を保った。題を整え、日付の建久と閏の読みを確定した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7ee167012f49a33fc6795efb1d2074d71d1312afbc0fc8e2dca6ad56baca4d72",
+      "target_snapshot": "versions/1258-10-before.json",
+      "result_sha256": "7ee167012f49a33fc6795efb1d2074d71d1312afbc0fc8e2dca6ad56baca4d72",
+      "result_snapshot": "versions/1258-10-after.json",
+      "findings": "最終稿と全2列40字を再照合し、原文、日付、原文欄の固定ID、段落対応、ルビと注記を正式生成器で確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "院庁",
+      "reading": "いんのちょう",
+      "source_id": 12311,
+      "canvas": 542,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/521",
+      "source_snapshot": "references/1208-reading-ledger.json",
+      "source_sha256": "234f2a346f2c3af72df437383ea36e7395a752b1a1894bef8b9b320bf6adf5fd",
+      "reading_basis": "当該の「院廳」と公式標準欄「院ノ庁」、第1208話の同語の傍訓インノチヤウ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御下文",
+      "reading": "おんくだしぶみ",
+      "source_id": 12311,
+      "canvas": 542,
+      "source": "https://adumakagami.web.fc2.com/aduma08-07.htm",
+      "source_snapshot": "references/1176-reading-ledger.json",
+      "source_sha256": "378cb06696e069eb6069b4868245c3e04d740bc9110fbb191c1afae59bca6b02",
+      "reading_basis": "12311末御下と12312頭文をつなぐ。第1176話で出典確認済みの同語。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "地頭",
+      "reading": "じとう",
+      "source_id": 12312,
+      "canvas": 542,
+      "source": "https://kotobank.jp/word/%E5%9C%B0%E9%A0%AD",
+      "source_snapshot": "references/1204-reading-ledger.json",
+      "source_sha256": "b9d212f17a07b65806fce4e524eac99532e9fdad21aecc0cca5cd54f5ce4d5b4",
+      "reading_basis": "第1204話の底本・辞典で照合済みの同じ職名。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "東大寺",
+      "reading": "とうだいじ",
+      "source_id": 12312,
+      "canvas": 542,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/392",
+      "source_snapshot": "references/917-reading-ledger.json",
+      "source_sha256": "a1e1c4b333c2abd1fa2a00f94a81f20b1d21e445c39d4cee39010254cfce4da8",
+      "reading_basis": "第917話の底本と同じ寺名。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "泰経",
+      "reading": "やすつね",
+      "source_id": 12311,
+      "canvas": 542,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/521",
+      "source_snapshot": "references/1208-reading-ledger.json",
+      "source_sha256": "234f2a346f2c3af72df437383ea36e7395a752b1a1894bef8b9b320bf6adf5fd",
+      "reading_basis": "訳注で引用する先の五月三日条の傍訓ヤスツネ。今回の刊本本文に人名を足さず呼称との関係を注に示す。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "己酉",
+      "reading": "つちのととり",
+      "source_id": 12311,
+      "canvas": 542,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "日条冒頭に己酉。国立国会図書館の六十干支表で確認。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12311,
+      "canvas": 542,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "元号辞典とこの日条が属する建久二年の年次。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "閏",
+      "reading": "うるう",
+      "source_id": 12311,
+      "canvas": 542,
+      "source": "https://kotobank.jp/word/閏月-35458",
+      "source_snapshot": "references/1257-reading-ledger.json",
+      "source_sha256": "1323d0d8f77236c191fc8ff9a09706d68cffb938a864684f5f985c32acc27511",
+      "reading_basis": "第1257話に月見出し閏十二月小がある。既刊の辞典読みを照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "高三位",
+      "source_id": 12311,
+      "canvas": 542,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/542",
+      "source_snapshot": "references/542.jpg",
+      "source_sha256": "d81448f5e1dedbb65d3cb85e34292c34ac34aaad6e9c6be331ab91ebd5ccf0a2",
+      "status": "held",
+      "checked_at": "2026-12-10",
+      "reading_basis": "右に小字ノを確認。第1223話の部分傍訓カウと第1208話の泰経卿の割注は参照になるが、称号全体の読みの典拠としては採用しない。"
+    }
+  ],
+  "final_manuscript_sha256": "7ee167012f49a33fc6795efb1d2074d71d1312afbc0fc8e2dca6ad56baca4d72",
+  "image": {
+    "file": "1258-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "東大寺へ柱を運ばせる指図にちなんで、柱材を描いた想像図。",
+    "alt": "草木のそばに横たわる太い木材を、年輪の見える切り口から描く。くらんぽ版『吾妻鏡』第1258話、東大寺の柱材の想像図。",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      542
+    ],
+    "scan_sha256": {
+      "542": "d81448f5e1dedbb65d3cb85e34292c34ac34aaad6e9c6be331ab91ebd5ccf0a2"
+    },
+    "evidence_file": "1258-facsimile-review.md",
+    "evidence_sha256": "ce66dad1de90300f3dd8350935b200c73c0266900907e40192c5718ecfdd98c3",
+    "findings": "底本542コマ右66頁の全2列40字と前後境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3de2b12677282c5d37849cd51ba8c2ee9a4a9f447cf58259b8a276d3f346ad0d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-02",
+    "source_id": 12312,
+    "source_excerpt": "相催地頭之輩、可令引東大寺柱",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/542",
+    "source_spans": [
+      {
+        "source_id": 12312,
+        "start": 3,
+        "end": 17
+      }
+    ],
+    "scene": "東大寺に運ぶ柱材を題材にした、御下文の指図の想像図。",
+    "historical_scope": "日条は柱を引いて運ばせる指図を伝える。運搬の実施、日付、現場、人数、柱の本数はこの日条に書かれない。道具を描く場合は、近い時代の図像や資料で検討する。",
+    "avoid": [
+      "運搬がこの日行われたと見える図注",
+      "次の日条に出る本数や人物の持ち込み",
+      "未確認の車輪や輸送手段"
+    ],
+    "status": "illustration_not_started"
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "number": 1291,
+  "title": "千手経三千巻",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年四月五日",
+  "date_label": "建久三年（一一九二）四月五日",
+  "summary": "四月中に千手経三千巻を転読するよう、相模国の寺々に命が下ったという。",
+  "source_start": 12458,
+  "source_end": 12459,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "四月五日",
+      "heading": "四月五日",
+      "weather": "丙午",
+      "source_start": 12458,
+      "source_end": 12459,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>千手経<rt>せんじゅきょう</rt></ruby>三千巻を四月中に<ruby>転読<rt>てんどく</rt></ruby>するよう、<ruby>相模国<rt>さがみのくに</rt></ruby>の寺々に命が下ったという。",
+          "source_ids": [
+            12458,
+            12459
+          ],
+          "source_spans": [
+            {
+              "source_id": 12458,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 12459,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "<ruby>転読<rt>てんどく</rt></ruby>は、経典の一部を読んで全体を読む代わりとする読経の方法。この日条は、<ruby>千手経<rt>せんじゅきょう</rt></ruby>を転読するよう命じたと伝える。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/548\">底本548コマ</a>"
+  ],
+  "title_html": "<ruby>千手経<rt>せんじゅきょう</rt></ruby>三千巻",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）四月五日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1813651f5f12d5a650951975aee20598d6198c9a3299c1c54197675cebcd76b8",
+      "target_snapshot": "versions/1291-01-before.json",
+      "result_sha256": "1813651f5f12d5a650951975aee20598d6198c9a3299c1c54197675cebcd76b8",
+      "result_snapshot": "versions/1291-01-after.json",
+      "findings": "548左79頁7・8列の2列34字を影印と公式翻刻で照合。直前の四日条末と後続の十一日条を分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1813651f5f12d5a650951975aee20598d6198c9a3299c1c54197675cebcd76b8",
+      "target_snapshot": "versions/1291-02-before.json",
+      "result_sha256": "5d2a72fd65868ce71a6b7256c6f2bd7843403986ab1ae774a47e1c713c1c0565",
+      "result_snapshot": "versions/1291-02-after.json",
+      "findings": "見出しに日付と干支を任せ、相模国の寺々への指示を一段落に収めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5d2a72fd65868ce71a6b7256c6f2bd7843403986ab1ae774a47e1c713c1c0565",
+      "target_snapshot": "versions/1291-03-before.json",
+      "result_sha256": "5d2a72fd65868ce71a6b7256c6f2bd7843403986ab1ae774a47e1c713c1c0565",
+      "result_snapshot": "versions/1291-03-after.json",
+      "findings": "読経の対象は千手経。拡大画像と傍訓により、宛先の相摸國寺々を確認。現代表記は相模国。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5d2a72fd65868ce71a6b7256c6f2bd7843403986ab1ae774a47e1c713c1c0565",
+      "target_snapshot": "versions/1291-04-before.json",
+      "result_sha256": "0d9413fd6e41e83e206b9b81dd9aee28b87077523c13d5ec1cb70ac93eeb4947",
+      "result_snapshot": "versions/1291-04-after.json",
+      "findings": "命じた人物は当該条に明示されないため、命令の届く側だけを出した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0d9413fd6e41e83e206b9b81dd9aee28b87077523c13d5ec1cb70ac93eeb4947",
+      "target_snapshot": "versions/1291-05-before.json",
+      "result_sha256": "0d9413fd6e41e83e206b9b81dd9aee28b87077523c13d5ec1cb70ac93eeb4947",
+      "result_snapshot": "versions/1291-05-after.json",
+      "findings": "四月五日丙午、今月中、三千巻をそれぞれ照合。実際に読まれたと断定しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0d9413fd6e41e83e206b9b81dd9aee28b87077523c13d5ec1cb70ac93eeb4947",
+      "target_snapshot": "versions/1291-06-before.json",
+      "result_sha256": "1bc4a8e616fbb28142c90078e9223a025b7ffac48e6fcf1d431fa596cd942248",
+      "result_snapshot": "versions/1291-06-after.json",
+      "findings": "『今月中』は四月の期限なので、読者が隣の記事を読まずにわかるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1bc4a8e616fbb28142c90078e9223a025b7ffac48e6fcf1d431fa596cd942248",
+      "target_snapshot": "versions/1291-07-before.json",
+      "result_sha256": "1bc4a8e616fbb28142c90078e9223a025b7ffac48e6fcf1d431fa596cd942248",
+      "result_snapshot": "versions/1291-07-after.json",
+      "findings": "原文『可轉讀』は指示を表す。転読の一般的な説明を訳注に置き、当日の具体的な方式と混同しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1bc4a8e616fbb28142c90078e9223a025b7ffac48e6fcf1d431fa596cd942248",
+      "target_snapshot": "versions/1291-08-before.json",
+      "result_sha256": "e68e2408cabb3b0e5a948dae0b37f22d3d4cf59a01ebc8666d1c1accd3aa2e31",
+      "result_snapshot": "versions/1291-08-after.json",
+      "findings": "題と本文の難読語、日付の元号に傍訓・典拠に基づくルビを添えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e68e2408cabb3b0e5a948dae0b37f22d3d4cf59a01ebc8666d1c1accd3aa2e31",
+      "target_snapshot": "versions/1291-09-before.json",
+      "result_sha256": "18278d411d3c7b980759f465fe67104224e1335fe596ef155d729a82f046418e",
+      "result_snapshot": "versions/1291-09-after.json",
+      "findings": "巻数・期限・宛先を音読し、ことばの注を添えた。『云云』の伝聞の形を末尾に保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "18278d411d3c7b980759f465fe67104224e1335fe596ef155d729a82f046418e",
+      "target_snapshot": "versions/1291-10-before.json",
+      "result_sha256": "18278d411d3c7b980759f465fe67104224e1335fe596ef155d729a82f046418e",
+      "result_snapshot": "versions/1291-10-after.json",
+      "findings": "日条全列と原文欄の相摸國、ルビ・章・日付・前後話リンクを最終稿と実生成器で照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12458,
+      "canvas": 548,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と元号辞典の読み。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 12458,
+      "canvas": 548,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "当該列の干支文字と傍訓を六十干支表と照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "訳注"
+    },
+    {
+      "term": "千手経",
+      "reading": "せんじゅきょう",
+      "source_id": 12458,
+      "canvas": 548,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/548",
+      "source_snapshot": "references/548l.jpg",
+      "source_sha256": "e45278088c183fb4707e0e170b45bcaf0b0f32ace46161b25a3948df4aee0700",
+      "reading_basis": "当該列の「千手經」の傍訓センジユキヤウを現行かな遣いにした。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "転読",
+      "reading": "てんどく",
+      "source_id": 12458,
+      "canvas": 548,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/548",
+      "source_snapshot": "references/548l.jpg",
+      "source_sha256": "e45278088c183fb4707e0e170b45bcaf0b0f32ace46161b25a3948df4aee0700",
+      "reading_basis": "当該列の「轉讀」の傍訓テンドクを採る。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01、訳注"
+    },
+    {
+      "term": "相模国",
+      "reading": "さがみのくに",
+      "source_id": 12459,
+      "canvas": 548,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/548",
+      "source_snapshot": "references/1099-reading-ledger.json",
+      "source_sha256": "321913da1dd7d29eb617df44cb4c457eda2813d5554041cc68d9bce0becb9094",
+      "reading_basis": "当該列の原欄相摸國、公式標準欄相模ノ国と前例の採録を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "18278d411d3c7b980759f465fe67104224e1335fe596ef155d729a82f046418e",
+  "image": {
+    "file": "1291-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "盆に並ぶ巻物",
+    "alt": "『吾妻鏡』の千手経三千巻の転読の命にちなむ挿絵。板の間に置いた木の盆に、生成りや青灰色の巻物が並ぶ。",
+    "focus_y": 0.55,
+    "caption_html": "盆に並ぶ巻物"
+  },
+  "scan_verification": {
+    "scans": [
+      548
+    ],
+    "scan_sha256": {
+      "548": "a6216535ebc964dcfadc29bb7c2db50b3a3c063404d0cc1b90a0fcf1abad4043"
+    },
+    "evidence_file": "1291-facsimile-review.md",
+    "evidence_sha256": "9de90d2af7f0ba0dba57d918bb46bcd1547933658fb3e8dcccac1588bbce61f3",
+    "findings": "548左79頁、翻刻12458〜12459の全2列と両端の日付境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1f9d4a0022491b9a2dbf58712efb5d806e0b54f6cb8784920dde411756c40ae6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12458,
+    "source_excerpt": "千手經三千卷、今月中、可轉讀",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/548",
+    "source_spans": [
+      {
+        "source_id": 12458,
+        "start": 6,
+        "end": 20
+      }
+    ],
+    "scene": "相模国の寺々に伝えられた転読の指示をもとに、僧と巻子の姿を想起させる木版画調の創作挿絵。",
+    "historical_scope": "本文は転読の指示を記す。実施の場面を記録画として示さず、寺名・建物・僧の人数・容姿や経巻の具体的な形態は限定しない。",
+    "status": "illustration_not_started"
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "chapter": 4,
+  "number": 1274,
+  "title": "弥勒寺の金堂が焼ける",
+  "title_html": "<ruby>弥勒寺<rt>みろくじ</rt></ruby>の<ruby>金堂<rt>こんどう</rt></ruby>が焼ける",
+  "period": "巻12・建久三年二月六日",
+  "date_label": "建久三年（一一九二）二月六日",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）二月六日",
+  "physical_book": 8,
+  "source_volume": 12,
+  "source_start": 12376,
+  "source_end": 12377,
+  "translated": "2026-12-10",
+  "summary": "正月三日に弥勒寺の金堂が焼け、本尊の薬師像などが灰になったという。",
+  "image": {
+    "file": "1274-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "弥勒寺金堂の火災",
+    "caption_html": "弥勒寺金堂の火災",
+    "alt": "木造の堂の軒に小さな炎が見え、灰色の煙が屋根を覆う。くらんぽ版『吾妻鏡』第1274話の創作挿絵。",
+    "focus_y": 0.55
+  },
+  "sections": [
+    {
+      "date": "二月六日",
+      "heading": "二月六日",
+      "weather": "己酉",
+      "source_start": 12376,
+      "source_end": 12377,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            12376,
+            12377
+          ],
+          "source_spans": [
+            {
+              "source_id": 12376,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 12377,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "html": "先月三日、<ruby>弥勒寺<rt>みろくじ</rt></ruby>の<ruby>金堂<rt>こんどう</rt></ruby>が焼けた。<ruby>本尊<rt>ほんぞん</rt></ruby>の<ruby>薬師像<rt>やくしぞう</rt></ruby>、<ruby>日光菩薩<rt>にっこうぼさつ</rt></ruby>、<ruby>毘沙門天<rt>びしゃもんてん</rt></ruby>なども灰になったという。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月六日条の「去月三日」は、建久三年の正月三日を指す。この日の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545\">底本545コマ</a>・<a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>"
+  ],
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "14e406bbb6dea0c781713aba01cff8ef887a56c0bc5186a4323661b6adf56002",
+      "result_sha256": "14e406bbb6dea0c781713aba01cff8ef887a56c0bc5186a4323661b6adf56002",
+      "target_snapshot": "versions/1274-01-before.json",
+      "result_snapshot": "versions/1274-01-after.json",
+      "findings": "545コマ右72頁9〜10列を実見。第1274話の44字を段落の位置に照合し、藥／師像の列またぎを確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "14e406bbb6dea0c781713aba01cff8ef887a56c0bc5186a4323661b6adf56002",
+      "result_sha256": "624305adb9cb17b9d589efc4e5be35a811643575ed661acd7aa365547773c1bf",
+      "target_snapshot": "versions/1274-02-before.json",
+      "result_snapshot": "versions/1274-02-after.json",
+      "findings": "題に焼失した金堂を明示し、藥と師像をつないで本尊の名を残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "624305adb9cb17b9d589efc4e5be35a811643575ed661acd7aa365547773c1bf",
+      "result_sha256": "624305adb9cb17b9d589efc4e5be35a811643575ed661acd7aa365547773c1bf",
+      "target_snapshot": "versions/1274-03-before.json",
+      "result_snapshot": "versions/1274-03-after.json",
+      "findings": "「六日己酉」は記事の日付。「去月三日」は書き留められた火災の日付。建久三年と第四章の対応を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "624305adb9cb17b9d589efc4e5be35a811643575ed661acd7aa365547773c1bf",
+      "result_sha256": "ac94c4eb1d593b14fa3e0129141131de398f4e3ee4f0cb81dd2c20a9203a6079",
+      "target_snapshot": "versions/1274-04-before.json",
+      "result_snapshot": "versions/1274-04-after.json",
+      "findings": "寺名、堂名、三つの像と本尊に傍訓の根拠を持つルビを付け、年号の読みをそろえた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "ac94c4eb1d593b14fa3e0129141131de398f4e3ee4f0cb81dd2c20a9203a6079",
+      "result_sha256": "ac94c4eb1d593b14fa3e0129141131de398f4e3ee4f0cb81dd2c20a9203a6079",
+      "target_snapshot": "versions/1274-05-before.json",
+      "result_snapshot": "versions/1274-05-after.json",
+      "findings": "割注・傍訓と公式翻刻を照らし、寺と堂、像の名、年号のルビを証拠のハッシュと照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "ac94c4eb1d593b14fa3e0129141131de398f4e3ee4f0cb81dd2c20a9203a6079",
+      "result_sha256": "3f63b7044595a06932c942d2bcaf28cba6dc8f153624e3604c18580ecdcaf138",
+      "target_snapshot": "versions/1274-06-before.json",
+      "result_snapshot": "versions/1274-06-after.json",
+      "findings": "二月六日条と火災の起きた正月三日の関係を読者注で示し、干支と影印へのリンクを加えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "3f63b7044595a06932c942d2bcaf28cba6dc8f153624e3604c18580ecdcaf138",
+      "result_sha256": "3f63b7044595a06932c942d2bcaf28cba6dc8f153624e3604c18580ecdcaf138",
+      "target_snapshot": "versions/1274-07-before.json",
+      "result_snapshot": "versions/1274-07-after.json",
+      "findings": "五日条末12375、六日条末12377、十二日条頭12378を照合。正月三日の日付説明を同じ記事内の訳注に置いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "3f63b7044595a06932c942d2bcaf28cba6dc8f153624e3604c18580ecdcaf138",
+      "result_sha256": "24bf7ebc8d3028fc145594e883a69e7efbfd9a2ea59a6544f6bcc50cdf7f61a4",
+      "target_snapshot": "versions/1274-08-before.json",
+      "result_snapshot": "versions/1274-08-after.json",
+      "findings": "「灰燼となった」を「灰になった」に整えた。本文の列挙と小字「云云」の伝聞を残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "24bf7ebc8d3028fc145594e883a69e7efbfd9a2ea59a6544f6bcc50cdf7f61a4",
+      "result_sha256": "b46b525f8ba360c59662c29918b81783656bde1d169058c68390c915d64fac72",
+      "target_snapshot": "versions/1274-09-before.json",
+      "result_snapshot": "versions/1274-09-after.json",
+      "findings": "三像を底本と同じ順の読点で並べた。要約に火災の日と金堂、本尊を残し、伝聞の形で結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "b46b525f8ba360c59662c29918b81783656bde1d169058c68390c915d64fac72",
+      "result_sha256": "b46b525f8ba360c59662c29918b81783656bde1d169058c68390c915d64fac72",
+      "target_snapshot": "versions/1274-10-before.json",
+      "result_snapshot": "versions/1274-10-after.json",
+      "findings": "第五推敲後に本文、要約、原文を再通読。本尊とほかの像の順、灰燼、云云と次話の境界を確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12376,
+      "canvas": 545,
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "元号辞典の見出し。同巻年記・当該日条の暦日注とも照合。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "日付"
+    },
+    {
+      "term": "己酉",
+      "reading": "つちのととり",
+      "source_id": 12376,
+      "canvas": 545,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "底本の干支と国立国会図書館の六十干支表を照合。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "訳注"
+    },
+    {
+      "term": "弥勒寺",
+      "reading": "みろくじ",
+      "source_id": 12376,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12375-12376-right.jpg",
+      "source_sha256": "c65dbfd445ae320427e7a64334b7a2c5743e91b43ad56829329df5e57c23c28c",
+      "reading_basis": "弥勒寺は底本の彌勒寺。影印と公式翻刻の傍訓ミロクジを照合。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "金堂",
+      "reading": "こんどう",
+      "source_id": 12376,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12375-12376-right.jpg",
+      "source_sha256": "c65dbfd445ae320427e7a64334b7a2c5743e91b43ad56829329df5e57c23c28c",
+      "reading_basis": "影印の傍訓および公式翻刻のコンダウを現代仮名とした。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "本尊",
+      "reading": "ほんぞん",
+      "source_id": 12376,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12375-12376-right.jpg",
+      "source_sha256": "c65dbfd445ae320427e7a64334b7a2c5743e91b43ad56829329df5e57c23c28c",
+      "reading_basis": "当該列の傍訓と公式翻刻ホゾンを見比べ、同じ語にホンゾンとある既刊第854話の確定読みに従った。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-01"
+    },
+    {
+      "term": "薬師像",
+      "reading": "やくしぞう",
+      "source_id": 12376,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12375-12376-right.jpg",
+      "source_sha256": "c65dbfd445ae320427e7a64334b7a2c5743e91b43ad56829329df5e57c23c28c",
+      "reading_basis": "底本の藥ヤクが次列の師シ・像ザウに続く。12377の影印と公式翻刻を併照し現代仮名とした。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-01"
+    },
+    {
+      "term": "日光菩薩",
+      "reading": "にっこうぼさつ",
+      "source_id": 12377,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12377-12378-right.jpg",
+      "source_sha256": "27c7c9683d1ccbc06f7a286489b82d59dd2363188a9b37fe742e6a4a2c358e8f",
+      "reading_basis": "影印と公式翻刻の傍訓ニツクワウ・ボサツを現代仮名とした。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-01"
+    },
+    {
+      "term": "毘沙門天",
+      "reading": "びしゃもんてん",
+      "source_id": 12377,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12377-12378-right.jpg",
+      "source_sha256": "27c7c9683d1ccbc06f7a286489b82d59dd2363188a9b37fe742e6a4a2c358e8f",
+      "reading_basis": "影印と公式翻刻の傍訓ビシヤモンデンを照合。表記は現代のびしゃもんてん。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-01"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "b46b525f8ba360c59662c29918b81783656bde1d169058c68390c915d64fac72",
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "scan_verification": {
+    "scans": [
+      545
+    ],
+    "scan_sha256": {
+      "545": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb"
+    },
+    "physical_files": {
+      "545": "/workspace/azuma-1273-1275-reconstruction/verification/source-intake-20261210.VmFLgDZb/evidence/545.jpg"
+    },
+    "findings": "545コマ右72頁9〜10列44字を照合。己酉、去月三日、藥／師像、灰燼と云云、両境界を確認した。",
+    "evidence_file": "1274-facsimile-review.md",
+    "evidence_sha256": "70dd104e2bf9b7b0f245dc29840a1db8b81f08ced5d07cb3f88e4cf8034f73a4"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ab7c3512ea0cf3b90a36cf3ce1f4402c8489f3bbe26feedc02d69bf674d30e83",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1274-facsimile-review.md": "70dd104e2bf9b7b0f245dc29840a1db8b81f08ced5d07cb3f88e4cf8034f73a4",
+      "545.jpg": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb",
+      "854-reading-ledger.json": "96926ce5a2bc104cfff7e22d75832461cb2a8f16ec6a54c0333852e82eba63da",
+      "boundary-12375-12376-right.jpg": "c65dbfd445ae320427e7a64334b7a2c5743e91b43ad56829329df5e57c23c28c",
+      "boundary-12377-12378-right.jpg": "27c7c9683d1ccbc06f7a286489b82d59dd2363188a9b37fe742e6a4a2c358e8f",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    }
+  }
+}

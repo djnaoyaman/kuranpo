@@ -1,0 +1,268 @@
+{
+  "chapter": 4,
+  "number": 1275,
+  "title": "鶴岡の御神楽",
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>御神楽<rt>みかぐら</rt></ruby>",
+  "period": "巻12・建久三年二月十二日",
+  "date_label": "建久三年（一一九二）二月十二日",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）二月十二日",
+  "physical_book": 8,
+  "source_volume": 12,
+  "source_start": 12378,
+  "source_end": 12378,
+  "translated": "2026-12-10",
+  "summary": "建久三年二月十二日、鶴岡の御神楽に頼朝が参ったと伝わる一条。",
+  "image": {
+    "file": "1275-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の御神楽へ参る",
+    "caption_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>御神楽<rt>みかぐら</rt></ruby>へ参る",
+    "alt": "軒下の板敷きに、黒い烏帽子と藍色の衣を着た参拝者が座り、木立の方を向いている。",
+    "focus_y": 0.53
+  },
+  "sections": [
+    {
+      "date": "二月十二日",
+      "heading": "二月十二日",
+      "weather": "乙卯",
+      "source_start": 12378,
+      "source_end": 12378,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>で<ruby>御神楽<rt>みかぐら</rt></ruby>があり、<ruby>頼朝<rt>よりとも</rt></ruby>が参拝したという。",
+          "source_ids": [
+            12378
+          ],
+          "source_spans": [
+            {
+              "source_id": 12378,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「鶴岳」は<ruby>鶴岡<rt>つるがおか</rt></ruby>、「幕下」は<ruby>頼朝<rt>よりとも</rt></ruby>を指す。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545\">底本545コマ</a>",
+    "この日の干支は<ruby>乙卯<rt>きのとう</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>"
+  ],
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "1342123078ade7d6f018733c11fc8a8a6120cdb636bf458887a01249fbab32c2",
+      "result_sha256": "1342123078ade7d6f018733c11fc8a8a6120cdb636bf458887a01249fbab32c2",
+      "target_snapshot": "versions/1275-01-before.json",
+      "result_snapshot": "versions/1275-01-after.json",
+      "findings": "545コマ右72頁11列の十二日乙卯から末の小字云云まで実見し、一列20字の対応と隣の十三日条との境界を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "1342123078ade7d6f018733c11fc8a8a6120cdb636bf458887a01249fbab32c2",
+      "result_sha256": "915e292e681dc72267b56a668dfc7d3622b290626e03f14826c9b32f748a0a09",
+      "target_snapshot": "versions/1275-02-before.json",
+      "result_snapshot": "versions/1275-02-after.json",
+      "findings": "御神楽の記載を先に置き、参詣の記載を続けた。題にも底本と同じ御神楽を用いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "915e292e681dc72267b56a668dfc7d3622b290626e03f14826c9b32f748a0a09",
+      "result_sha256": "915e292e681dc72267b56a668dfc7d3622b290626e03f14826c9b32f748a0a09",
+      "target_snapshot": "versions/1275-03-before.json",
+      "result_snapshot": "versions/1275-03-after.json",
+      "findings": "鶴岳・御神樂・幕下御參を影印と公式翻刻で照合し、鶴岡・御神楽と同年の頼朝の典拠を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "915e292e681dc72267b56a668dfc7d3622b290626e03f14826c9b32f748a0a09",
+      "result_sha256": "45af183e4b18ca94ee57741105152e92a0b980342f1deb8ae634f1c2fe9d09a3",
+      "target_snapshot": "versions/1275-04-before.json",
+      "result_snapshot": "versions/1275-04-after.json",
+      "findings": "幕下を同年の既校閲記事から頼朝と明示した。鶴岡・御神楽・頼朝の読みを添え、史料での呼称を訳注へ移した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "45af183e4b18ca94ee57741105152e92a0b980342f1deb8ae634f1c2fe9d09a3",
+      "result_sha256": "45af183e4b18ca94ee57741105152e92a0b980342f1deb8ae634f1c2fe9d09a3",
+      "target_snapshot": "versions/1275-05-before.json",
+      "result_snapshot": "versions/1275-05-after.json",
+      "findings": "二月十二日乙卯は建久三年（一一九二）と確認した。第1.6版第10.4節の章割りによって第四章。参詣の主体は幕下。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "45af183e4b18ca94ee57741105152e92a0b980342f1deb8ae634f1c2fe9d09a3",
+      "result_sha256": "cdf842d853983a795d44d578dfb4fbc444560a141206c41e679c3fbb75afaf06",
+      "target_snapshot": "versions/1275-06-before.json",
+      "result_snapshot": "versions/1275-06-after.json",
+      "findings": "二つの短文を一文にまとめ、御神楽と参詣の間に因果を足さず、末尾に伝聞を残した。日付に建久の読みを添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "cdf842d853983a795d44d578dfb4fbc444560a141206c41e679c3fbb75afaf06",
+      "result_sha256": "cdf842d853983a795d44d578dfb4fbc444560a141206c41e679c3fbb75afaf06",
+      "target_snapshot": "versions/1275-07-before.json",
+      "result_snapshot": "versions/1275-07-after.json",
+      "findings": "御神楽と参詣を順に記した条である。解釈に関わる校異・判読保留の記録はなく、演者や開始時刻を訳に加えない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "cdf842d853983a795d44d578dfb4fbc444560a141206c41e679c3fbb75afaf06",
+      "result_sha256": "9ec2114c9984022392d15bf117d5a48cf6b45b2518f18c2c4a320c6ee0f833fc",
+      "target_snapshot": "versions/1275-08-before.json",
+      "result_snapshot": "versions/1275-08-after.json",
+      "findings": "底本に戻るリンクを呼称の訳注へ付け、日条冒頭の乙卯は干支表を添えた独立の訳注へ収めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "9ec2114c9984022392d15bf117d5a48cf6b45b2518f18c2c4a320c6ee0f833fc",
+      "result_sha256": "bfa050f7c47642f73e20aaae1124edd6d12a02db10b262466c1e1af79b548faf",
+      "target_snapshot": "versions/1275-09-before.json",
+      "result_snapshot": "versions/1275-09-after.json",
+      "findings": "『参った』を『参拝した』に置き換え、神社での行動と分かる一文に整えた。前後の日条を混ぜず短い結びを保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "bfa050f7c47642f73e20aaae1124edd6d12a02db10b262466c1e1af79b548faf",
+      "result_sha256": "bfa050f7c47642f73e20aaae1124edd6d12a02db10b262466c1e1af79b548faf",
+      "target_snapshot": "versions/1275-10-before.json",
+      "result_snapshot": "versions/1275-10-after.json",
+      "findings": "第五推敲の漢字・ルビ・約物を通読し、影印の11列と本文を再照合。前話末12377と次話冒頭12379、五つの確定ルビを再確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12378,
+      "canvas": 545,
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "元号辞典の見出しと巻十二の年記が一致。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 12378,
+      "canvas": 545,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "底本の日付にある乙卯と六十干支表の訓を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "訳注"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 12378,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12378-12379-right.jpg",
+      "source_sha256": "48a971c8cdbc4f51e41cb4094dbb7b9643bcc791d720ef2474f1d89d7776a4fb",
+      "reading_basis": "底本の鶴岳、本列の傍訓ツルガヲカ。現代仮名遣いでつるがおか。第1253話の日条頭と同じ訓。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "題、p-01、訳注"
+    },
+    {
+      "term": "御神楽",
+      "reading": "みかぐら",
+      "source_id": 12378,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12377-12378-right.jpg",
+      "source_sha256": "27c7c9683d1ccbc06f7a286489b82d59dd2363188a9b37fe742e6a4a2c358e8f",
+      "reading_basis": "底本の御神樂の傍訓ミカグラ。第1253話の傍訓とも一致。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12378,
+      "canvas": 545,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1022.html",
+      "source_snapshot": "references/1264-reading-ledger.json",
+      "source_sha256": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "reading_basis": "本列の幕下を同年の第1264話、第1266話と同様に鎌倉の源頼朝と同定。既刊第1022話の読み。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01、訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "bfa050f7c47642f73e20aaae1124edd6d12a02db10b262466c1e1af79b548faf",
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "scan_verification": {
+    "scans": [
+      545
+    ],
+    "scan_sha256": {
+      "545": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb"
+    },
+    "physical_files": {
+      "545": "/workspace/azuma-1273-1275-reconstruction/verification/source-intake-20261210.VmFLgDZb/evidence/545.jpg"
+    },
+    "evidence_file": "1275-facsimile-review.md",
+    "evidence_sha256": "65c091b73627757a4a64d17f79f03a3941bcb9cdcefd783e044412d48bfc9664",
+    "findings": "545コマ右72頁11列の20字。鶴岳、御神樂、幕下御參、小字云云と十三日条との境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0a48f87d176dda61f322f3d00fcc0f0fdfa7c07f240f0438c17b6d194bd2a962",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "001.html": "573128eb0fc5dc31e2cf521a525ee3f3a5645210c9655f4b0dd825b2bfa1da42",
+      "005.html": "4884b4217eff7e70e3f5a25e2cc397d71071cf360cdec78c9b6af9c6872f3dd8",
+      "007.html": "6d50c4f3f9426b540f03c1461d8c7826c197852d567eb319f29a6ad44533c40d",
+      "009.html": "199cccaddc0851731816c8221b9c1d5ac906fcdcacbaec4117dd4096f5da430c",
+      "010.html": "f6bdd1f10dc3e4cb19b1a10e9c59b990de3b0d7722fc5105b2630869d078d878",
+      "1253-reading-ledger.json": "e3b7dcd47edfdbda9b73d615bb5f84d54e4e9f7af66489aeff081e5a1e22569c",
+      "1264-reading-ledger.json": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "1275-facsimile-review.md": "65c091b73627757a4a64d17f79f03a3941bcb9cdcefd783e044412d48bfc9664",
+      "545.jpg": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb",
+      "boundary-12377-12378-right.jpg": "27c7c9683d1ccbc06f7a286489b82d59dd2363188a9b37fe742e6a4a2c358e8f",
+      "boundary-12378-12379-right.jpg": "48a971c8cdbc4f51e41cb4094dbb7b9643bcc791d720ef2474f1d89d7776a4fb",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    }
+  }
+}

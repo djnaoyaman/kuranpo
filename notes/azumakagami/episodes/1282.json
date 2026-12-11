@@ -1,0 +1,315 @@
+{
+  "number": 1282,
+  "title": "鶴岡の法会と舞楽",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年三月三日",
+  "date_label": "建久三年（一一九二）三月三日",
+  "summary": "建久三年三月三日、鶴岡八幡宮の法会と舞楽が例どおり行われ、頼朝の参詣に若君が付き従った。",
+  "source_start": 12413,
+  "source_end": 12414,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "三月三日",
+      "heading": "三月三日",
+      "weather": "乙亥",
+      "source_start": 12413,
+      "source_end": 12414,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>では、<ruby>法会<rt>ほうえ</rt></ruby>と<ruby>舞楽<rt>ぶがく</rt></ruby>が例どおり行われた。<ruby>頼朝<rt>よりとも</rt></ruby>は参詣し、<ruby>若君<rt>わかぎみ</rt></ruby>が付き従ったという。",
+          "source_ids": [
+            12413,
+            12414
+          ],
+          "source_spans": [
+            {
+              "source_id": 12413,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 12414,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "原文の「鶴岳」は<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>を指す。この日の干支は<ruby>乙亥<rt>きのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546\">底本546コマ</a>・<a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "「若公」とある<ruby>若君<rt>わかぎみ</rt></ruby>は、<ruby>頼家<rt>よりいえ</rt></ruby>。 <a href=\"https://djnaoyaman.github.io/kuranpo/azumakagami/1268.html\">正月十一日の参詣の記事</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>法会<rt>ほうえ</rt></ruby>と<ruby>舞楽<rt>ぶがく</rt></ruby>",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）三月三日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8226afb9dba1a869bfbad7286e73dcaf123908179750ba1178416c6b9aaf553c",
+      "target_snapshot": "versions/1282-01-before.json",
+      "result_sha256": "8226afb9dba1a869bfbad7286e73dcaf123908179750ba1178416c6b9aaf553c",
+      "result_snapshot": "versions/1282-01-after.json",
+      "findings": "546コマ左75頁10・11列の全30字。直前の書状署名12412と直後の四日丙子12415を別記事として照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8226afb9dba1a869bfbad7286e73dcaf123908179750ba1178416c6b9aaf553c",
+      "target_snapshot": "versions/1282-02-before.json",
+      "result_sha256": "c67981836cac37875a3c59e22c22c2bf9c5eb33768cec9076b913463c63bbebe",
+      "result_snapshot": "versions/1282-02-after.json",
+      "findings": "記事日と干支を見出しに任せ、本文を鶴岡の法会と舞楽から始めた。「如例」は年月の周期を補わず、例どおりとした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c67981836cac37875a3c59e22c22c2bf9c5eb33768cec9076b913463c63bbebe",
+      "target_snapshot": "versions/1282-03-before.json",
+      "result_sha256": "c67981836cac37875a3c59e22c22c2bf9c5eb33768cec9076b913463c63bbebe",
+      "result_snapshot": "versions/1282-03-after.json",
+      "findings": "「鶴岳法會舞樂如例」の法会と舞楽を両方保ち、如例の係りと日付を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c67981836cac37875a3c59e22c22c2bf9c5eb33768cec9076b913463c63bbebe",
+      "target_snapshot": "versions/1282-04-before.json",
+      "result_sha256": "ace9aaa35dc809b7cfda158f5f0b7aff6d542e679137e556a060a16d4422a04a",
+      "result_snapshot": "versions/1282-04-after.json",
+      "findings": "鶴岳の指す社名を開き、幕下の参詣と若公の随従を別々の動作として一文に収めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ace9aaa35dc809b7cfda158f5f0b7aff6d542e679137e556a060a16d4422a04a",
+      "target_snapshot": "versions/1282-05-before.json",
+      "result_sha256": "ace9aaa35dc809b7cfda158f5f0b7aff6d542e679137e556a060a16d4422a04a",
+      "result_snapshot": "versions/1282-05-after.json",
+      "findings": "幕下御參の行為者は頼朝、若公／扈從給の行為者は若君。参詣と随従を取り違えない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ace9aaa35dc809b7cfda158f5f0b7aff6d542e679137e556a060a16d4422a04a",
+      "target_snapshot": "versions/1282-06-before.json",
+      "result_sha256": "2d7cf35c6c23498e31d02058c25b2e7968ee72a68fb158cf95886fc21ebb207b",
+      "result_snapshot": "versions/1282-06-after.json",
+      "findings": "社名・法会・舞楽・頼朝・若君に典拠付きルビを付し、原文の小字云云を「という」で受けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2d7cf35c6c23498e31d02058c25b2e7968ee72a68fb158cf95886fc21ebb207b",
+      "target_snapshot": "versions/1282-07-before.json",
+      "result_sha256": "2d7cf35c6c23498e31d02058c25b2e7968ee72a68fb158cf95886fc21ebb207b",
+      "result_snapshot": "versions/1282-07-after.json",
+      "findings": "刊本の傍訓、既刊の同語と人物照合、題・本文・訳注のフリガナを点検。第1283話の神楽秘曲は次条に保つ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2d7cf35c6c23498e31d02058c25b2e7968ee72a68fb158cf95886fc21ebb207b",
+      "target_snapshot": "versions/1282-08-before.json",
+      "result_sha256": "979e89f79feea62cf630da52d5cca08d6a813dd738f7cccd38bb572c23938e9a",
+      "result_snapshot": "versions/1282-08-after.json",
+      "findings": "若公の同定を本文の呼称から離して訳注に添えた。鶴岳の原表記と乙亥の干支を出典付きで示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "979e89f79feea62cf630da52d5cca08d6a813dd738f7cccd38bb572c23938e9a",
+      "target_snapshot": "versions/1282-09-before.json",
+      "result_sha256": "8e8ea8cf5f109abaed11f85864cef2588afb18abda778fc7c928f473059ca17a",
+      "result_snapshot": "versions/1282-09-after.json",
+      "findings": "短い一節を二文で通読し、題と年月へ読みを付した。章4・巻十二と次話へのリンクを確認した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8e8ea8cf5f109abaed11f85864cef2588afb18abda778fc7c928f473059ca17a",
+      "target_snapshot": "versions/1282-10-before.json",
+      "result_sha256": "8e8ea8cf5f109abaed11f85864cef2588afb18abda778fc7c928f473059ca17a",
+      "result_snapshot": "versions/1282-10-after.json",
+      "findings": "三月三日乙亥、原文2列30字と訳一段落の対応を再検査。次の三月四日丙子12415を正式台帳と影印で照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546",
+      "source_snapshot": "references/1268-reading-ledger.json",
+      "source_sha256": "5f097df368a044c4e6395d0f670c2bf23121d4129b84a4e36c4a93f4cdd6447e",
+      "reading_basis": "刊本の「鶴岳」と傍訓ガヲカ、第1268話の同じ表記を照合。題には現在の字体を用いた。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡八幡宮",
+      "reading": "つるがおかはちまんぐう",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546",
+      "source_snapshot": "references/1268-reading-ledger.json",
+      "source_sha256": "5f097df368a044c4e6395d0f670c2bf23121d4129b84a4e36c4a93f4cdd6447e",
+      "reading_basis": "「鶴岳」は巻十二の同社の略記、第1264・1268話の参詣先と照合して社名を開いた。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "法会",
+      "reading": "ほうえ",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546",
+      "source_snapshot": "references/prior-1174-reading-ledger-prior-998-reading-ledger-891-reading-ledger.json",
+      "source_sha256": "830cbd8ea15a3e044ad33b8eabe479b54107fee3ac13fd83575bf48d02f40560",
+      "reading_basis": "刊本法會と会のヱの傍訓。先行の法会の確定読みを参照。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "舞楽",
+      "reading": "ぶがく",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546",
+      "source_snapshot": "references/922-reading-ledger.json",
+      "source_sha256": "010814309c93fc0c95719efc38e2e805e1aecd87587e8b1f2614d87e2be70c2c",
+      "reading_basis": "刊本の傍訓ブガクと、第922話の確定台帳。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546",
+      "source_snapshot": "references/1270-reading-ledger.json",
+      "source_sha256": "ebf2b31ecda8cbad72326bc2f0baa4a181b11767274711b29c26d80733ecc694",
+      "reading_basis": "この日条の幕下は源頼朝を指す。巻十二の参詣記事の用例と前掲台帳を参照。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "若君",
+      "reading": "わかぎみ",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546",
+      "source_snapshot": "references/1268-reading-ledger.json",
+      "source_sha256": "5f097df368a044c4e6395d0f670c2bf23121d4129b84a4e36c4a93f4cdd6447e",
+      "reading_basis": "刊本「若公」の傍訓ワカギミに従った。第1268話の同じ呼称と照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼家",
+      "reading": "よりいえ",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://kotobank.jp/word/%E5%8C%97%E6%9D%A1%E6%99%82%E6%94%BF-132162",
+      "source_snapshot": "references/1268-reading-ledger.json",
+      "source_sha256": "5f097df368a044c4e6395d0f670c2bf23121d4129b84a4e36c4a93f4cdd6447e",
+      "reading_basis": "第1268話の若公の同定と『日本大百科全書』北条時政項の「頼家（よりいえ）」を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "乙亥",
+      "reading": "きのとい",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "本文の乙亥、傍訓キノトと国立国会図書館の六十干支表を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12413,
+      "canvas": 546,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "建久三年の巻十二の年記を元号辞典で照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8e8ea8cf5f109abaed11f85864cef2588afb18abda778fc7c928f473059ca17a",
+  "image": {
+    "file": "1282-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡へ参る二人",
+    "alt": "鶴岡八幡宮の法会と舞楽の日を想像して描いた、大きな木と木造の建物の間を歩く二人の後ろ姿。",
+    "focus_y": 0.53,
+    "caption_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>へ参る二人"
+  },
+  "scan_verification": {
+    "scans": [
+      546
+    ],
+    "scan_sha256": {
+      "546": "ac97b731a1097b69f4f2b2a74b69e19c346fdb47b15b98a999b90005eb67a813"
+    },
+    "evidence_file": "1282-facsimile-review.md",
+    "evidence_sha256": "251942f6676d8b904f1b977426fdd7ebbc7521b73bece04bb1704920616d315d",
+    "findings": "546コマ左75頁10・11列の全2列30字と前後境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "af8771791fde62c89cac1cd00963e908ffbf583f48d97aa60594cdffdc32f2ad",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12413,
+    "source_excerpt": "鶴岳法會舞樂如例",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/546",
+    "source_spans": [
+      {
+        "source_id": 12413,
+        "start": 6,
+        "end": 14
+      }
+    ],
+    "scene": "鶴岡八幡宮の法会と舞楽にちなむ想像図。",
+    "historical_scope": "法会と舞楽、参詣と若君の随従が記される。舞曲、舞人、装束、建物、時刻の細部はこの日条から特定できない。翌日の神楽秘曲伝授とは場面を分ける。",
+    "status": "illustration_not_started"
+  }
+}

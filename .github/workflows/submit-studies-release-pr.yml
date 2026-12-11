@@ -1,0 +1,69 @@
+name: Submit source studies release PR
+
+on:
+  push:
+    branches:
+      - codex/kuranpo-studies-pr-setup-20261211
+    paths:
+      - .github/workflows/submit-studies-release-pr.yml
+
+permissions: {}
+
+concurrency:
+  group: kuranpo-studies-011-012-20261211
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'djnaoyaman/kuranpo' && github.actor == 'djnaoyaman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Mint a repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: '6110289'
+          private-key: ${{ secrets.KURANPO_RELEASE_PR_APP_KEY }}
+          owner: djnaoyaman
+          repositories: kuranpo
+          permission-pull-requests: write
+      - name: Submit the checked studies release candidate as a draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo=djnaoyaman/kuranpo
+          branch=release/azumakagami-studies-011-012-20261211
+          base_sha=2474b43e351cd30981ecbfeb23c327b87225653d
+          head_sha=cf6e823f69e66b10f51199e984729de06a296d61
+          refs=$(git ls-remote --exit-code --heads "https://github.com/$repo.git" refs/heads/main "refs/heads/$branch")
+          base=$(awk '$2 == "refs/heads/main" { print $1 }' <<<"$refs")
+          head=$(awk -v branch_ref="refs/heads/$branch" '$2 == branch_ref { print $1 }' <<<"$refs")
+          [[ "$base" == "$base_sha" && "$head" == "$head_sha" ]]
+          prs=$(gh api --method GET "repos/$repo/pulls" -f state=open -f base=main -f "head=djnaoyaman:$branch")
+          count=$(jq length <<<"$prs")
+          if [[ "$count" == 1 ]]; then
+            jq -e --arg head "$head_sha" --arg base "$base_sha" \
+              '.[0].user.login == "kuranpo-release-pr[bot]" and .[0].user.type == "Bot" and .[0].head.sha == $head and .[0].base.sha == $base' \
+              <<<"$prs" >/dev/null
+            jq -r '.[0].html_url' <<<"$prs"
+            exit 0
+          fi
+          [[ "$count" == 0 ]]
+          cat > "$RUNNER_TEMP/studies-pr.json" <<'STUDIES_PR_JSON'
+          {
+            "head": "release/azumakagami-studies-011-012-20261211",
+            "base": "main",
+            "draft": true,
+            "title": "吾妻鏡の史料考察 将軍任官と腰越状の2本を追加",
+            "body": "## 目的\n\n史料の日付や引用の層を読者が確かめられる考察を2本追加します。1192年の将軍任官と腰越状を取り上げ、出来事・報知・文書の日付を分けて読みます。\n\n## 変更\n\n- AKS-011「頼朝の将軍任官は、いつ鎌倉へ伝わったのか」\n- AKS-012「腰越状は、義経の手紙そのものとして読めるか」\n- 追加本文2,464字、8論点、6出典記録。累計12記事・50論点・47出典記録。\n- 一覧、出典台帳、CSV・JSON、日付、サイトマップを更新。既刊10本の本文・論点を維持し、AKS-010の次記事リンクを追加。\n- 最新mainの翻訳1,254話と、変更対象外の5,376ファイルを保持。\n\n公開先 https://djnaoyaman.github.io/kuranpo/azumakagami-studies/\n\n## 検証\n\n- 執筆者とは別担当のAIが重要引用、日付、論旨を原画像・研究本文と照合。\n- 正本からの生成一致、変更6ページの日付・フィンガープリント、完全な公開パスと台帳・サイトマップの一致。\n- Firefox 153.0の320・390・1440px、一覧・新2記事・出典台帳の12表示で横はみ出しなし。検索・全分類・該当なし表示と復帰、JavaScript無効時の12カードを確認。\n- 変更6ページの235内部参照、アンカー、JSON-LD、18回の出典ジャンプを確認。\n- 新規6出典URLの今回の成功取得を確認。過去の取得でHTTP状態を保存していないものは記録上も未確認と明示。\n\n記録は notes/azumakagami-studies/release-2026-12-11.json、reviews-2026-12-11.json、qa-2026-12-11.json。\n\n## 確認範囲\n\n6件は出典媒体・箇所の記録数で、独立証言の数ではありません。刊本画像、研究翻刻転載、研究本文、編纂説明を区別しています。人間専門家による査読と全伝本校合は未実施です。\n\n全体の画面検査には以前から8件の不一致があります。今回の対象QAは合格しましたが、全サイトの完全合格を意味しません。最新CIの結果もマージ前に確認します。\n\n## 公開手順\n\n既存の公開Botがこの候補を提出します。レビューとマージは所有者アカウントで行い、起動用workflowは別の作業ブランチに置きます。ユーザーは公開・別アカウントからのPR作成・承認を会話で明示的に認めています。\n"
+          }
+          STUDIES_PR_JSON
+          pr=$(gh api --method POST "repos/$repo/pulls" --input "$RUNNER_TEMP/studies-pr.json")
+          jq -e --arg head "$head_sha" --arg base "$base_sha" \
+            '.user.login == "kuranpo-release-pr[bot]" and .user.type == "Bot" and .draft and .head.sha == $head and .base.sha == $base' \
+            <<<"$pr" >/dev/null
+          jq -r '.html_url' <<<"$pr"
+

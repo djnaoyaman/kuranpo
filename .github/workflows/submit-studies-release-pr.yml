@@ -1,0 +1,69 @@
+name: Submit source studies release PR
+
+on:
+  push:
+    branches:
+      - codex/kuranpo-studies-pr-setup-expansion-20261211
+    paths:
+      - .github/workflows/submit-studies-release-pr.yml
+
+permissions: {}
+
+concurrency:
+  group: kuranpo-studies-013-020-20261211
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'djnaoyaman/kuranpo' && github.actor == 'djnaoyaman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Mint a repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: '6110289'
+          private-key: ${{ secrets.KURANPO_RELEASE_PR_APP_KEY }}
+          owner: djnaoyaman
+          repositories: kuranpo
+          permission-pull-requests: write
+      - name: Submit the checked studies release candidate as a draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo=djnaoyaman/kuranpo
+          branch=release/azumakagami-studies-013-020-20261211
+          base_sha=38e63501bff8e8f31316e51165573d5cc40ae8c9
+          head_sha=6e3c977bde20f05f30a842e7e84ac01bbe6c2d67
+          refs=$(git ls-remote --exit-code --heads "https://github.com/$repo.git" refs/heads/main "refs/heads/$branch")
+          base=$(awk '$2 == "refs/heads/main" { print $1 }' <<<"$refs")
+          head=$(awk -v branch_ref="refs/heads/$branch" '$2 == branch_ref { print $1 }' <<<"$refs")
+          [[ "$base" == "$base_sha" && "$head" == "$head_sha" ]]
+          prs=$(gh api --method GET "repos/$repo/pulls" -f state=open -f base=main -f "head=djnaoyaman:$branch")
+          count=$(jq length <<<"$prs")
+          if [[ "$count" == 1 ]]; then
+            jq -e --arg head "$head_sha" --arg base "$base_sha" \
+              '.[0].user.login == "kuranpo-release-pr[bot]" and .[0].user.type == "Bot" and .[0].head.sha == $head and .[0].base.sha == $base' \
+              <<<"$prs" >/dev/null
+            jq -r '.[0].html_url' <<<"$prs"
+            exit 0
+          fi
+          [[ "$count" == 0 ]]
+          cat > "$RUNNER_TEMP/studies-pr.json" <<'STUDIES_PR_JSON'
+          {
+            "head": "release/azumakagami-studies-013-020-20261211",
+            "base": "main",
+            "draft": true,
+            "title": "吾妻鏡の史料考察 火災・造営・任官・災害の8本を追加",
+            "body": "## 目的\n\n同じ記録を重ねて数えず、出来事・申請・決定・後日の解釈を区別して読める考察を8本追加します。火災と寺社造営、朝廷との交渉、御家人任官、暴風雨・雪害と救済を扱います。\n\n## 変更\n\n- AKS-013 鶴岡の火災と仮殿・上宮の造営\n- AKS-014 東大寺供養の大雨と各史料の解釈\n- AKS-015 永福寺の造営段階と供養\n- AKS-016 頼朝の辞任願の提出日と決定日\n- AKS-017 院宣への異議を求めた頼朝書状\n- AKS-018 御家人十人の任官と日次\n- AKS-019 京都・相模の同日の暴風雨\n- AKS-020 奥州の雪害と翌春の種子支給計画\n- 追加本文8,553字、32論点、22出典記録。累計20記事・82論点・69出典記録。\n- 一覧、出典台帳、CSV・JSON、更新日とサイトマップを同期。\n- 既刊12本の本文・論点、翻訳1,254話を保持。既存ファイル5,383件は同一のGit blobを保持。既刊AKS-012には次の記事へのリンクを追加。\n\n公開先 https://djnaoyaman.github.io/kuranpo/azumakagami-studies/\n\n## 検証\n\n- 執筆者とは別担当のAIによる8本すべての史料引用・日付・論旨の照合を完了。\n- 史料の叙述と編集者の推定、申請と決定、救済計画と実施を区別。AKS-018の引用ページを刊本画像に合わせて訂正。\n- 正本と生成物の一致、既刊内容の維持、変更11HTMLの日付・フィンガープリント、公開パスと台帳・サイトマップの一致を確認。\n- Firefox 153.0の320・390・1440px、30表示を確認。横はみ出し・画面エラーなし。\n- 変更11HTMLの534内部参照、66回の出典ジャンプ、追加記事タイトルの検索24回、全分類・該当なしからの復帰、JavaScript無効時の20カードを確認。\n- 22出典記録の18固有URLについて、今回の研究で実際に取得した刊本画像・公的資料の証拠を再利用。記録のないHTTP状態やリダイレクトは未確認値のまま保持。\n\n検証記録は notes/azumakagami-studies/ 以下の release-2026-12-11-expansion.json、reviews-2026-12-11-expansion.json、qa-2026-12-11-expansion.json。\n\n## 確認範囲\n\n出典記録数は独立証言の数ではありません。伝存書状の写真実見と全文判読を区別しています。人間専門家の査読と全伝本校合は未実施です。\n\n全サイトの画面検査には既存の8件の不一致があります。対象を絞った今回のQAは合格済みです。既存テストを変更・削除せず、関連する静的検査と読者導線のCI結果をマージ前に確認します。\n\n## 公開手順\n\n既存の公開Botが固定した候補を提出し、所有者アカウントでレビューと通常のマージを行います。起動用workflowは別ブランチに置き、公開候補に含めません。\n"
+          }
+          STUDIES_PR_JSON
+          pr=$(gh api --method POST "repos/$repo/pulls" --input "$RUNNER_TEMP/studies-pr.json")
+          jq -e --arg head "$head_sha" --arg base "$base_sha" \
+            '.user.login == "kuranpo-release-pr[bot]" and .user.type == "Bot" and .draft and .head.sha == $head and .base.sha == $base' \
+            <<<"$pr" >/dev/null
+          jq -r '.html_url' <<<"$pr"
+

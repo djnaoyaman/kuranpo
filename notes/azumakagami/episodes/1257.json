@@ -1,0 +1,304 @@
+{
+  "number": 1257,
+  "title": "北条殿、伊豆の北条へ",
+  "source_start": 12308,
+  "source_end": 12310,
+  "source_volume": 11,
+  "physical_book": 8,
+  "chapter": 4,
+  "translated": "2026-12-10",
+  "period": "巻11・建久二年閏十二月二日",
+  "date_label": "建久二年（一一九一）閏十二月二日",
+  "summary": "閏十二月二日。脚気を患った北条殿は養生のため、明け方に伊豆の北条へ向かった。そこに留まって年を越すという。",
+  "sections": [
+    {
+      "date": "閏十二月二日",
+      "heading": "閏十二月二日",
+      "weather": "丙午",
+      "source_start": 12308,
+      "source_end": 12310,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            12308,
+            12309,
+            12310
+          ],
+          "source_spans": [
+            {
+              "source_id": 12308,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "source_id": 12309,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 12310,
+              "start": 0,
+              "end": 23
+            }
+          ],
+          "html": "<ruby>北条殿<rt>ほうじょうどの</rt></ruby>は<ruby>脚気<rt>かっけ</rt></ruby>を患われた。養生のため、この明け方に<ruby>伊豆<rt>いず</rt></ruby>の国の<ruby>北条<rt>ほうじょう</rt></ruby>へ下られた。そこで年を越す予定だという。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "原文欄の「閏十二月小」は月の見出し。「小」は二十九日ある月を示す。続く「二日」が日付。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/542\">底本542コマ</a>",
+    "脚気は底本「脚氣」の表記による。この記録から症状や病因までは分からない。"
+  ],
+  "title_html": "<ruby>北条殿<rt>ほうじょうどの</rt></ruby>、<ruby>伊豆<rt>いず</rt></ruby>の<ruby>北条<rt>ほうじょう</rt></ruby>へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>二年（一一九一）<ruby>閏<rt>うるう</rt></ruby>十二月二日",
+  "image": {
+    "file": "1257-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "伊豆へ向かう明け方の道の想像図。",
+    "alt": "淡い朝の空と重なる山並みを背に、枯れ草と葉を落とした木の間を土の道が曲がる。くらんぽ版『吾妻鏡』第1257話、伊豆へ向かう道の想像図。",
+    "focus_y": 0.55,
+    "caption_html": "伊豆へ向かう明け方の道の想像図。"
+  },
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c7590b4dd02346f35a7bdf1b31d19e6abe7b707baed495d79b0558b87679fed8",
+      "result_sha256": "c7590b4dd02346f35a7bdf1b31d19e6abe7b707baed495d79b0558b87679fed8",
+      "target_snapshot": "versions/1257-01-before.json",
+      "result_snapshot": "versions/1257-01-after.json",
+      "findings": "影印542右66頁5〜7列を実見。前話一字末と独立した月見出し、二日丙午と次の五日己酉を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c7590b4dd02346f35a7bdf1b31d19e6abe7b707baed495d79b0558b87679fed8",
+      "result_sha256": "f8417bdba2b94417cd9071db642c7750b5602695b769a34dfbae39a66368757a",
+      "target_snapshot": "versions/1257-02-before.json",
+      "result_snapshot": "versions/1257-02-after.json",
+      "findings": "日付は閏十二月二日に統一し、日付の重複を避けた。北条殿の病を先に置いて、移動の理由を読みやすくした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f8417bdba2b94417cd9071db642c7750b5602695b769a34dfbae39a66368757a",
+      "result_sha256": "f8417bdba2b94417cd9071db642c7750b5602695b769a34dfbae39a66368757a",
+      "target_snapshot": "versions/1257-03-before.json",
+      "result_snapshot": "versions/1257-03-after.json",
+      "findings": "北条殿の脚氣と相勞を区別し、敬語を保ちながら病因や世話をする人物を加えていないことを照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f8417bdba2b94417cd9071db642c7750b5602695b769a34dfbae39a66368757a",
+      "result_sha256": "d8fafc7e0ae2e63bc54090eec45899907aa38eab05216f5406e17e65a07d80bd",
+      "target_snapshot": "versions/1257-04-before.json",
+      "result_snapshot": "versions/1257-04-after.json",
+      "findings": "為相勞之の敬意を保ち、現代医学の説明や世話する人の推定を加えず「養生のため」とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d8fafc7e0ae2e63bc54090eec45899907aa38eab05216f5406e17e65a07d80bd",
+      "result_sha256": "d8fafc7e0ae2e63bc54090eec45899907aa38eab05216f5406e17e65a07d80bd",
+      "target_snapshot": "versions/1257-05-before.json",
+      "result_snapshot": "versions/1257-05-after.json",
+      "findings": "今暁の改行、伊豆國北條の地名、可有御越年の予定と末の小字云云を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d8fafc7e0ae2e63bc54090eec45899907aa38eab05216f5406e17e65a07d80bd",
+      "result_sha256": "091ee19d7bc79d8cd23865fadf9a182070baa6836c2206ba341ac8f718840533",
+      "target_snapshot": "versions/1257-06-before.json",
+      "result_snapshot": "versions/1257-06-after.json",
+      "findings": "列をまたぐ今暁を「この明け方」として置き、当地での越年は予定であることが分かる語尾にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "091ee19d7bc79d8cd23865fadf9a182070baa6836c2206ba341ac8f718840533",
+      "result_sha256": "091ee19d7bc79d8cd23865fadf9a182070baa6836c2206ba341ac8f718840533",
+      "target_snapshot": "versions/1257-07-before.json",
+      "result_snapshot": "versions/1257-07-after.json",
+      "findings": "閏十二月小の原文欄への収録、脚氣の底本傍訓カツケ、北條の傍訓テウを訳と照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "091ee19d7bc79d8cd23865fadf9a182070baa6836c2206ba341ac8f718840533",
+      "result_sha256": "4b7c291381307028e356257b88d3c4d03b771c337d80cd55ea9f7dc1f422a6d7",
+      "target_snapshot": "versions/1257-08-before.json",
+      "result_snapshot": "versions/1257-08-after.json",
+      "findings": "閏十二月小を底本の独立見出しとして原文欄に保持し、「小」の意味と脚気の語に関する注を分けた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "4b7c291381307028e356257b88d3c4d03b771c337d80cd55ea9f7dc1f422a6d7",
+      "result_sha256": "c102e8a1f1847b39062f95e84f2e24ab56842e5486bb500bfa061a4e79278be2",
+      "target_snapshot": "versions/1257-09-before.json",
+      "result_snapshot": "versions/1257-09-after.json",
+      "findings": "北条殿と伊豆の地名北条を分けてルビに結び、題と元号と干支を整えた。挿絵は移動を記すp-01の直後。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c102e8a1f1847b39062f95e84f2e24ab56842e5486bb500bfa061a4e79278be2",
+      "result_sha256": "c102e8a1f1847b39062f95e84f2e24ab56842e5486bb500bfa061a4e79278be2",
+      "target_snapshot": "versions/1257-10-before.json",
+      "result_snapshot": "versions/1257-10-after.json",
+      "findings": "最終稿の全3列50字、題と日付、ルビの全典拠、挿絵の段落IDと正式生成器の巻・年月日を照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "閏",
+      "reading": "うるう",
+      "source_id": 12308,
+      "canvas": 542,
+      "source": "https://kotobank.jp/word/閏月-35458",
+      "reading_basis": "底本の月見出しと第906話に採用した閏月の辞典見出し。",
+      "source_snapshot": "references/906-reading-ledger.json",
+      "source_sha256": "4e30973ca9b9bf31c68fa87578ce97ca4fb6f6b60e25df45c2a4ccb366b2387e",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、日付、訳文、訳注の該当箇所"
+    },
+    {
+      "term": "北条殿",
+      "reading": "ほうじょうどの",
+      "source_id": 12309,
+      "canvas": 542,
+      "source": "https://adumakagami.web.fc2.com/aduma11-11.htm",
+      "reading_basis": "当該列の殿にドノ、既刊第1248話の呼称と比較訓読を照合。",
+      "source_snapshot": "references/1248-reading-ledger.json",
+      "source_sha256": "54652b3b36704bea9d0005247144fcc0a7572d828662b0a41fcf4414e56c4b30",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、日付、訳文、訳注の該当箇所"
+    },
+    {
+      "term": "伊豆",
+      "reading": "いず",
+      "source_id": 12310,
+      "canvas": 542,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/445",
+      "reading_basis": "当該列の伊豆國と第1244話の旧国名・既刊ルビを照合。",
+      "source_snapshot": "references/1244-reading-ledger.json",
+      "source_sha256": "52d91025d5d865968989f394cd6daa801516d92905dd5271b12a61e1b0cf6049",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、日付、訳文、訳注の該当箇所"
+    },
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 12310,
+      "canvas": 542,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/392",
+      "reading_basis": "当該列の地名北條の末にテウ。伊豆の地名に由来する同字北条の既刊読みを参照。",
+      "source_snapshot": "references/1244-reading-ledger.json",
+      "source_sha256": "52d91025d5d865968989f394cd6daa801516d92905dd5271b12a61e1b0cf6049",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、日付、訳文、訳注の該当箇所"
+    },
+    {
+      "term": "脚気",
+      "reading": "かっけ",
+      "source_id": 12309,
+      "canvas": 542,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/542",
+      "reading_basis": "当該列の刊本傍訓「カツケ」を現代かなで示す。",
+      "source_snapshot": "references/542.jpg",
+      "source_sha256": "d81448f5e1dedbb65d3cb85e34292c34ac34aaad6e9c6be331ab91ebd5ccf0a2",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、日付、訳文、訳注の該当箇所"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12308,
+      "canvas": 542,
+      "source": "https://www.weblio.jp/content/建久",
+      "reading_basis": "当該日条の年次・干支を用語辞典と国立国会図書館の暦資料で照合。",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、日付、訳文、訳注の該当箇所"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 12309,
+      "canvas": 542,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "当該日条の年次・干支を用語辞典と国立国会図書館の暦資料で照合。",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、日付、訳文、訳注の該当箇所"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c102e8a1f1847b39062f95e84f2e24ab56842e5486bb500bfa061a4e79278be2",
+  "scan_verification": {
+    "scans": [
+      542
+    ],
+    "scan_sha256": {
+      "542": "d81448f5e1dedbb65d3cb85e34292c34ac34aaad6e9c6be331ab91ebd5ccf0a2"
+    },
+    "physical_files": {
+      "542": "/workspace/azuma-1255-1257-reconstruction/verification/source-intake-20261210.VnhNfLWK/evidence/542.jpg"
+    },
+    "findings": "542右66頁5〜7列の三列50字、月見出し、今暁の改行、前後境界を底本と照合。",
+    "evidence_file": "1257-facsimile-review.md",
+    "evidence_sha256": "da1110cf749906309039c4eff9ce5baef3b09bdddb1bdf09fa70fd83560cb77f"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a75a35cbbb36a001fdd9c36c9e8ea2ee6aca094243269d3333946ffaef8f4c8d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1244-reading-ledger.json": "52d91025d5d865968989f394cd6daa801516d92905dd5271b12a61e1b0cf6049",
+      "1248-reading-ledger.json": "54652b3b36704bea9d0005247144fcc0a7572d828662b0a41fcf4414e56c4b30",
+      "1257-facsimile-review.md": "da1110cf749906309039c4eff9ce5baef3b09bdddb1bdf09fa70fd83560cb77f",
+      "542.jpg": "d81448f5e1dedbb65d3cb85e34292c34ac34aaad6e9c6be331ab91ebd5ccf0a2",
+      "906-reading-ledger.json": "4e30973ca9b9bf31c68fa87578ce97ca4fb6f6b60e25df45c2a4ccb366b2387e",
+      "boundary-12310-12311-right.jpg": "7a89b8e430f421dd2fe882e2404d1d590d70632b8563932a5c968f8ecc9803f0",
+      "detail-month-12308-12309-right.jpg": "c1f580f757b514297c5124fd5c44721bed1f296f4b93469871d73d01318e3a9e",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "source-intake-1257-boundary-only.json": "a75a35cbbb36a001fdd9c36c9e8ea2ee6aca094243269d3333946ffaef8f4c8d"
+    }
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04"
+}

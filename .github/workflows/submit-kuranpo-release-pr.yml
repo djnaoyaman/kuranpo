@@ -1,0 +1,53 @@
+name: Submit Azumakagami release PR
+
+on:
+  push:
+    branches:
+      - codex/kuranpo-release-pr-setup-chapter-repair-1045-1074
+    paths:
+      - .github/workflows/submit-kuranpo-release-pr.yml
+
+permissions: {}
+
+concurrency:
+  group: kuranpo-release-pr-chapter-repair-1045-1074
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'djnaoyaman/kuranpo' && github.actor == 'djnaoyaman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Mint a repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: '6110289'
+          private-key: ${{ secrets.KURANPO_RELEASE_PR_APP_KEY }}
+          owner: djnaoyaman
+          repositories: kuranpo
+          permission-pull-requests: write
+      - name: Submit the checked release candidate as a draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo=djnaoyaman/kuranpo
+          branch=release/azumakagami-chapter-repair-1045-1074
+          base_sha=77be860e4d908003eaadc8ad54c30a8b4d5b13ab
+          head_sha=66933096f4e8d5ac43e87bcf9756558ad1f9d68f
+          refs=$(git ls-remote --exit-code --heads "https://github.com/$repo.git" refs/heads/main "refs/heads/$branch")
+          base=$(awk '$2 == "refs/heads/main" { print $1 }' <<<"$refs")
+          head=$(awk -v branch_ref="refs/heads/$branch" '$2 == branch_ref { print $1 }' <<<"$refs")
+          [[ "$base" == "$base_sha" && "$head" == "$head_sha" ]]
+          prs=$(gh api --method GET "repos/$repo/pulls" -f state=open -f base=main -f "head=djnaoyaman:$branch")
+          [[ "$(jq length <<<"$prs")" == 0 ]]
+          pr=$(gh api --method POST "repos/$repo/pulls" -f "head=$branch" -f base=main -F draft=true \
+            -f 'title=吾妻鏡 第1045〜1074話を第四章へ移す' \
+            -f 'body=第1045〜1074話を第四章へ移します。本文、挿絵、初公開日、訳稿確定日、前後リンクを照合しました。代表3話の5画面幅としおりを確認しました。目次と日付台帳、サイトマップを更新します。')
+          jq -e --arg head "$head_sha" --arg base "$base_sha" \
+            '.user.login == "kuranpo-release-pr[bot]" and .user.type == "Bot" and .draft and .head.sha == $head and .base.sha == $base' \
+            <<<"$pr" >/dev/null
+          jq -r '.html_url' <<<"$pr"

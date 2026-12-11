@@ -1,0 +1,261 @@
+{
+  "number": 1267,
+  "title": "若宮の修正",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年正月九日",
+  "date_label": "建久三年（一一九二）正月九日",
+  "summary": "建久三年正月九日、戌の刻に若宮で修正が行われた。刊本は一夜の勤めと記す。",
+  "source_start": 12343,
+  "source_end": 12343,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "正月九日",
+      "heading": "正月九日",
+      "weather": "壬午",
+      "source_start": 12343,
+      "source_end": 12343,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>戌の刻<rt>いぬのこく</rt></ruby>、<ruby>若宮<rt>わかみや</rt></ruby>で<ruby>修正<rt>しゅじょう</rt></ruby>が行われた。一夜の勤めだった。",
+          "source_ids": [
+            12343
+          ],
+          "source_spans": [
+            {
+              "source_id": 12343,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "<ruby>修正<rt>しゅじょう</rt></ruby>は年の初めに行う仏事。勤めが一夜だったことは、刊本に「一箇夜」と小字で記されている。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543\">底本543コマ</a>"
+  ],
+  "title_html": "<ruby>若宮<rt>わかみや</rt></ruby>の<ruby>修正<rt>しゅじょう</rt></ruby>",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）正月九日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "879642534c5623afc30ad09d9dc0b85a7fd10220d69341f48e871adb1de842f3",
+      "target_snapshot": "versions/1267-01-before.json",
+      "result_sha256": "879642534c5623afc30ad09d9dc0b85a7fd10220d69341f48e871adb1de842f3",
+      "result_snapshot": "versions/1267-01-after.json",
+      "findings": "543左69頁12列全23字を影印と照合。前列の八幡宮、次コマ頭の若公を境界に確認。日付、本文、小字をそれぞれ読んだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "879642534c5623afc30ad09d9dc0b85a7fd10220d69341f48e871adb1de842f3",
+      "target_snapshot": "versions/1267-02-before.json",
+      "result_sha256": "901d36f852fc5e1ea327bf0e3b381ef7724003b7f405b1f013f23a0aab5ad3e1",
+      "result_snapshot": "versions/1267-02-after.json",
+      "findings": "九日と壬午は日条見出しに置き、訳文は戌の刻から始めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "901d36f852fc5e1ea327bf0e3b381ef7724003b7f405b1f013f23a0aab5ad3e1",
+      "target_snapshot": "versions/1267-03-before.json",
+      "result_sha256": "901d36f852fc5e1ea327bf0e3b381ef7724003b7f405b1f013f23a0aab5ad3e1",
+      "result_snapshot": "versions/1267-03-after.json",
+      "findings": "若宮の傍訓ワカミヤを実見し、人物名で伝えず社の名として扱った。戌尅の刻名を既刊典拠と照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "901d36f852fc5e1ea327bf0e3b381ef7724003b7f405b1f013f23a0aab5ad3e1",
+      "target_snapshot": "versions/1267-04-before.json",
+      "result_sha256": "834aba4853907f12042586c3bf1b2cc8455e20040b81496f0202a0caa4970e68",
+      "result_snapshot": "versions/1267-04-after.json",
+      "findings": "若宮で行われた修正を主文に据え、小字の一箇夜は一夜の勤めと別文に訳した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "834aba4853907f12042586c3bf1b2cc8455e20040b81496f0202a0caa4970e68",
+      "target_snapshot": "versions/1267-05-before.json",
+      "result_sha256": "834aba4853907f12042586c3bf1b2cc8455e20040b81496f0202a0caa4970e68",
+      "result_snapshot": "versions/1267-05-after.json",
+      "findings": "建久三年正月九日壬午。時刻の戌と日干支の午を区別。小字一箇夜を一夜とし、被遂行之から執行者や終了時刻を推測しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "834aba4853907f12042586c3bf1b2cc8455e20040b81496f0202a0caa4970e68",
+      "target_snapshot": "versions/1267-06-before.json",
+      "result_sha256": "ec16c0655a8e08f665eb450cbfab4a9eb1db3f6defc63391a37d42fb45b24154",
+      "result_snapshot": "versions/1267-06-after.json",
+      "findings": "時刻・宮・儀礼の初出と題に、刊本と確定台帳で確認したルビを付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ec16c0655a8e08f665eb450cbfab4a9eb1db3f6defc63391a37d42fb45b24154",
+      "target_snapshot": "versions/1267-07-before.json",
+      "result_sha256": "ec16c0655a8e08f665eb450cbfab4a9eb1db3f6defc63391a37d42fb45b24154",
+      "result_snapshot": "versions/1267-07-after.json",
+      "findings": "事の本文を圧迫しないよう訳注で正月の仏事と割注を説明。若宮と八幡宮の修正の区別、語の初出位置を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ec16c0655a8e08f665eb450cbfab4a9eb1db3f6defc63391a37d42fb45b24154",
+      "target_snapshot": "versions/1267-08-before.json",
+      "result_sha256": "d675e55e2d0bf33766a014a207a54b5bd40c02a2b4e33b223e67ec7b7ced4fc3",
+      "result_snapshot": "versions/1267-08-after.json",
+      "findings": "干支、仏事の意味、小字の形を訳注にまとめ、時間換算や儀式の内容の推測は加えなかった。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d675e55e2d0bf33766a014a207a54b5bd40c02a2b4e33b223e67ec7b7ced4fc3",
+      "target_snapshot": "versions/1267-09-before.json",
+      "result_sha256": "0d89acafc8d8a1a770455cd79dac5b9eb653b52f113097dc86e2d7b0ffb61275",
+      "result_snapshot": "versions/1267-09-after.json",
+      "findings": "声に出して読み、時刻に続く主文の言い回しと一夜の補足を整えた。元号の確定ルビを表示に加えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0d89acafc8d8a1a770455cd79dac5b9eb653b52f113097dc86e2d7b0ffb61275",
+      "target_snapshot": "versions/1267-10-before.json",
+      "result_sha256": "0d89acafc8d8a1a770455cd79dac5b9eb653b52f113097dc86e2d7b0ffb61275",
+      "result_snapshot": "versions/1267-10-after.json",
+      "findings": "正月九日条の全23字と最終稿を再照合。正文二文、壬午の見出し、小字の一夜と前後記事の境界、本文と読者注の区別を点検。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "戌の刻",
+      "reading": "いぬのこく",
+      "source_id": 12343,
+      "canvas": 543,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/960.html",
+      "source_snapshot": "references/960-reading-ledger.json",
+      "source_sha256": "c6778def38a9c3dc304c380b1dedaaf6d3b8a6d76e1e99cd8cd5de75dd3b2758",
+      "reading_basis": "当該列の戌尅、傍訓のノとニ。刊本傍訓のある第960話で確定した時刻名を採る。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "若宮",
+      "reading": "わかみや",
+      "source_id": 12343,
+      "canvas": 543,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+      "source_snapshot": "references/boundary-12343-12343-left.jpg",
+      "source_sha256": "19e99619bc9cce562bf4c4123aaa7db279b3d7b98e5f0fc1417570902a56cfd1",
+      "reading_basis": "当該列の若宮の傍訓ワカミヤ。第809話から参照した第713話の読みとも一致。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "修正",
+      "reading": "しゅじょう",
+      "source_id": 12343,
+      "canvas": 543,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+      "source_snapshot": "references/1264-reading-ledger.json",
+      "source_sha256": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "reading_basis": "当該列の傍訓シユと、543左69頁5列の元日条のシユジヤウを照合した。正月の仏事。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 12343,
+      "canvas": 543,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "当該日条の干支。傍訓ミツノヱと国立国会図書館の六十干支表の読みを照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12343,
+      "canvas": 543,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "543左69頁2列の巻頭年記と当該条が属する建久三年を、元号辞典の読みと照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0d89acafc8d8a1a770455cd79dac5b9eb653b52f113097dc86e2d7b0ffb61275",
+  "image": {
+    "file": "1267-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "夜の若宮に寄せて",
+    "alt": "星の出た夜、松の間に木造の建物が見え、右端から明かりが漏れる。くらんぽ版『吾妻鏡』第1267話の創作挿絵。",
+    "focus_y": 0.55,
+    "caption_html": "夜の若宮に寄せて"
+  },
+  "scan_verification": {
+    "scans": [
+      543
+    ],
+    "scan_sha256": {
+      "543": "e11b37d640b8390f8ddd3b9887d32b17fa0448a71f5129fd084e24c0311b620f"
+    },
+    "evidence_file": "1267-facsimile-review.md",
+    "evidence_sha256": "beb26f0d3c4555816f320db89ba1b551c5d9454ffa55e32375c2c4cf8531894c",
+    "findings": "543左69頁12列全23字。小字一箇夜を本文から区別し、前後の日条境界を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d1c24c718e670c5dbf366f2ce9dc71904b4e12b311ceb4f695c579e2ef8fe559",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12343,
+    "source_excerpt": "戌尅、若宮修正、〈一箇夜〉被遂行之",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+    "source_spans": [
+      {
+        "source_id": 12343,
+        "start": 6,
+        "end": 23
+      }
+    ],
+    "scene": "戌の刻に若宮で営まれた一夜の修正にちなむ想像図。",
+    "historical_scope": "戌の刻、若宮、年初の仏事と一夜のみが描写の根拠。人名、建物の内部、祭具や儀礼の手順の記載はない。前日の記事は八幡宮での結願。",
+    "status": "illustration_not_started"
+  }
+}

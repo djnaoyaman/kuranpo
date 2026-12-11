@@ -1,0 +1,273 @@
+{
+  "number": 1266,
+  "title": "八幡宮の修正が結願",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年正月八日",
+  "date_label": "建久三年（一一九二）正月八日",
+  "summary": "建久三年正月八日、八幡宮の修正が結願を迎え、頼朝が参詣した。",
+  "source_start": 12342,
+  "source_end": 12342,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "正月八日",
+      "heading": "正月八日",
+      "weather": "辛巳",
+      "source_start": 12342,
+      "source_end": 12342,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>八幡宮<rt>はちまんぐう</rt></ruby>の<ruby>修正<rt>しゅじょう</rt></ruby>が<ruby>結願<rt>けちがん</rt></ruby>を迎えた。<ruby>頼朝<rt>よりとも</rt></ruby>は参詣した。",
+          "source_ids": [
+            12342
+          ],
+          "source_spans": [
+            {
+              "source_id": 12342,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>辛巳<rt>かのとみ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "<ruby>修正<rt>しゅじょう</rt></ruby>は年の初めに行う仏事。<ruby>結願<rt>けちがん</rt></ruby>は、定めた期間の勤めを終えることをいう。正月一日条では修正が始まったと記し、割注には「七箇夜」とある。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543\">底本543コマ</a>"
+  ],
+  "title_html": "<ruby>八幡宮<rt>はちまんぐう</rt></ruby>の<ruby>修正<rt>しゅじょう</rt></ruby>が<ruby>結願<rt>けちがん</rt></ruby>",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）正月八日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "aeab84bb31f78f35f0781a4cb9b6c9879536f8e8cebacd27b246ccffdf8f1d5a",
+      "target_snapshot": "versions/1266-01-before.json",
+      "result_sha256": "aeab84bb31f78f35f0781a4cb9b6c9879536f8e8cebacd27b246ccffdf8f1d5a",
+      "result_snapshot": "versions/1266-01-after.json",
+      "findings": "543左69頁11列全18字。前列正月五日射手の人名、次列正月九日壬午の若宮修正を境界として照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "aeab84bb31f78f35f0781a4cb9b6c9879536f8e8cebacd27b246ccffdf8f1d5a",
+      "target_snapshot": "versions/1266-02-before.json",
+      "result_sha256": "11db8e63510946b613728a87b12203816b59ae31822162722e9b2b0f95cfa19b",
+      "result_snapshot": "versions/1266-02-after.json",
+      "findings": "八日と辛巳を記事日と元号の表示へ預け、本文は儀礼と参詣から始めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "11db8e63510946b613728a87b12203816b59ae31822162722e9b2b0f95cfa19b",
+      "target_snapshot": "versions/1266-03-before.json",
+      "result_sha256": "11db8e63510946b613728a87b12203816b59ae31822162722e9b2b0f95cfa19b",
+      "result_snapshot": "versions/1266-03-after.json",
+      "findings": "八幡宮修正と結願が一続きで、その後に幕下御參があることを実見。日付を本文から移しても原文割当は全18字。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "11db8e63510946b613728a87b12203816b59ae31822162722e9b2b0f95cfa19b",
+      "target_snapshot": "versions/1266-04-before.json",
+      "result_sha256": "331c1047be12e55f772e57f507fdfb7910785a48387b77685191e42453ad72e3",
+      "result_snapshot": "versions/1266-04-after.json",
+      "findings": "幕下を頼朝に開き、修正が結願を迎えた文と頼朝参詣の文を分けた。参詣の細かな時刻や順序は補わない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "331c1047be12e55f772e57f507fdfb7910785a48387b77685191e42453ad72e3",
+      "target_snapshot": "versions/1266-05-before.json",
+      "result_sha256": "331c1047be12e55f772e57f507fdfb7910785a48387b77685191e42453ad72e3",
+      "result_snapshot": "versions/1266-05-after.json",
+      "findings": "事の主体を区別。結願を迎えたのは修正、参詣した人物は幕下。修正を頼朝が行ったとは訳していない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "331c1047be12e55f772e57f507fdfb7910785a48387b77685191e42453ad72e3",
+      "target_snapshot": "versions/1266-06-before.json",
+      "result_sha256": "8723f0692ccc0ac967d112e9647294b743240a0e52e19a79d6ca61df021cb8c0",
+      "result_snapshot": "versions/1266-06-after.json",
+      "findings": "八幡宮・修正・結願・頼朝の初出を確定台帳どおりにルビ化し、題の三語も同じ読みとした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8723f0692ccc0ac967d112e9647294b743240a0e52e19a79d6ca61df021cb8c0",
+      "target_snapshot": "versions/1266-07-before.json",
+      "result_sha256": "8723f0692ccc0ac967d112e9647294b743240a0e52e19a79d6ca61df021cb8c0",
+      "result_snapshot": "versions/1266-07-after.json",
+      "findings": "刊本の傍訓と過去確定台帳、辞典を照合。八幡宮・修正・結願・頼朝の四語の読みと本文出現箇所を点検。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8723f0692ccc0ac967d112e9647294b743240a0e52e19a79d6ca61df021cb8c0",
+      "target_snapshot": "versions/1266-08-before.json",
+      "result_sha256": "95a3086665e68bac049ac9e05f8609b365f4e47aec2fbe8c8475feb87d6d0a76",
+      "result_snapshot": "versions/1266-08-after.json",
+      "findings": "年初の仏事と結願の意味、元日条の七箇夜を訳注に移した。干支は国会図書館資料に基づいて注記した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "95a3086665e68bac049ac9e05f8609b365f4e47aec2fbe8c8475feb87d6d0a76",
+      "target_snapshot": "versions/1266-09-before.json",
+      "result_sha256": "09307c2a4cc6d3427b14fb589e8531a905d7e1e6eedaa9dc0116933236192160",
+      "result_snapshot": "versions/1266-09-after.json",
+      "findings": "一文目で儀礼の終わり、次文で頼朝の参詣が読めるように整えた。題と本文の関係を通読し、元号へ典拠どおりのルビを付けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "09307c2a4cc6d3427b14fb589e8531a905d7e1e6eedaa9dc0116933236192160",
+      "target_snapshot": "versions/1266-10-before.json",
+      "result_sha256": "09307c2a4cc6d3427b14fb589e8531a905d7e1e6eedaa9dc0116933236192160",
+      "result_snapshot": "versions/1266-10-after.json",
+      "findings": "全18字と版を再照合。建久三年正月八日辛巳、本文の二文、元日条の期間を参照する訳注、次の日付を混ぜていないことを検算。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "八幡宮",
+      "reading": "はちまんぐう",
+      "source_id": 12342,
+      "canvas": 543,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+      "source_snapshot": "references/1264-reading-ledger.json",
+      "source_sha256": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "reading_basis": "当該列の八幡宮。建久三年元日条の鶴岡八幡宮の確定読みと修正の開始を照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "修正",
+      "reading": "しゅじょう",
+      "source_id": 12342,
+      "canvas": 543,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+      "source_snapshot": "references/1264-reading-ledger.json",
+      "source_sha256": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "reading_basis": "当該列の修正の傍訓シユと、元日条（同69頁5列）にあるシユジヤウを合わせて確認した。正月の仏事。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "結願",
+      "reading": "けちがん",
+      "source_id": 12342,
+      "canvas": 543,
+      "source": "https://kotobank.jp/word/%E7%B5%90%E9%A1%98",
+      "source_snapshot": "references/kechigan.html",
+      "source_sha256": "bc7c78d132c8eed9ee609ddf810d4d0188594bc8dd473ec2568b2385d548ac17",
+      "reading_basis": "影印の結願の傍訓ケチグワンと、仏事の勤めを締めくくる意味を辞典で照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12342,
+      "canvas": 543,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1022.html",
+      "source_snapshot": "references/1264-reading-ledger.json",
+      "source_sha256": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "reading_basis": "当該列の幕下は源頼朝。元日条の参詣記事と同じ称。先行の人物典拠と確定読みを照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "辛巳",
+      "reading": "かのとみ",
+      "source_id": 12342,
+      "canvas": 543,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "当該日条の干支。傍訓カノトと国立国会図書館の六十干支表の読みを照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12342,
+      "canvas": 543,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "543左69頁2列の巻頭年記と当該条が属する建久三年を、元号辞典の読みと照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "09307c2a4cc6d3427b14fb589e8531a905d7e1e6eedaa9dc0116933236192160",
+  "image": {
+    "file": "1266-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "修正の結願にちなむ想像図。",
+    "alt": "板敷きの部屋で、僧が低い木の台のわきで白い布を手に取る。柱の間から冬木立が見える。くらんぽ版『吾妻鏡』第1266話、八幡宮の修正の結願にちなむ想像図。",
+    "focus_y": 0.55,
+    "caption_html": "<ruby>修正<rt>しゅじょう</rt></ruby>の<ruby>結願<rt>けちがん</rt></ruby>にちなむ想像図。"
+  },
+  "scan_verification": {
+    "scans": [
+      543
+    ],
+    "scan_sha256": {
+      "543": "e11b37d640b8390f8ddd3b9887d32b17fa0448a71f5129fd084e24c0311b620f"
+    },
+    "evidence_file": "1266-facsimile-review.md",
+    "evidence_sha256": "6789ba3d5d8fa8b6a71ea1ce1ddbd2dda277efc8b86fb88404636dedb687dd8b",
+    "findings": "543左69頁11列全18字の本文と前後境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d934b82e2171fda60ed47168acff7911a404f629f1fecefb1fdf0db0e784ddad",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12342,
+    "source_excerpt": "八幡宮修正、結願",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+    "source_spans": [
+      {
+        "source_id": 12342,
+        "start": 6,
+        "end": 14
+      }
+    ],
+    "scene": "八幡宮の修正の結願にちなむ想像図。",
+    "historical_scope": "結願と幕下の参詣が記される。堂の具体的な形、仏具、時間帯、出仕者のほかの名はこの記事に書かれない。翌日の若宮修正とは場面を分ける。",
+    "status": "illustration_not_started"
+  }
+}

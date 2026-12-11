@@ -1,0 +1,331 @@
+{
+  "chapter": 4,
+  "number": 1279,
+  "title": "広元の使者が伝えた知らせ",
+  "title_html": "<ruby>広元<rt>ひろもと</rt></ruby>の使者が伝えた知らせ",
+  "period": "巻12・建久三年二月二十二日",
+  "date_label": "建久三年（一一九二）二月二十二日",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）二月二十二日",
+  "physical_book": 8,
+  "source_volume": 12,
+  "source_start": 12386,
+  "source_end": 12388,
+  "translated": "2026-12-10",
+  "summary": "広元の使者が京都から着き、後白河法皇の重い病と石清水八幡宮への御剣の奉送を伝えた。",
+  "image": {
+    "file": "1279-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "夜の京へ",
+    "caption_html": "夜の京へ",
+    "alt": "広元の使者が伝えた夜の入京にちなみ、家々の木柵が続く夜道を二人の旅人が歩く。",
+    "focus_y": 0.53
+  },
+  "sections": [
+    {
+      "date": "二月二十二日",
+      "heading": "二月二十二日",
+      "weather": "乙丑",
+      "source_start": 12386,
+      "source_end": 12388,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "source_ids": [
+            12386,
+            12387
+          ],
+          "source_spans": [
+            {
+              "source_id": 12386,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 12387,
+              "start": 0,
+              "end": 11
+            }
+          ],
+          "html": "<ruby>広元<rt>ひろもと</rt></ruby><ruby>朝臣<rt>あそん</rt></ruby>の使者が、京都から着いた。先月十三日、夜に入って京に着いたという。"
+        },
+        {
+          "id": "p-02",
+          "source_ids": [
+            12387,
+            12388
+          ],
+          "source_spans": [
+            {
+              "source_id": 12387,
+              "start": 11,
+              "end": 25
+            },
+            {
+              "source_id": 12388,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "html": "<ruby>後白河法皇<rt>ごしらかわほうおう</rt></ruby>の病は、危篤に近いほど重かった。そのため、<ruby>御剣<rt>ぎょけん</rt></ruby>をすぐ<ruby>石清水八幡宮<rt>いわしみずはちまんぐう</rt></ruby>へ送って奉った、と使者は伝えた。"
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>乙丑<rt>きのとうし</rt></ruby>。「去月十三日」は建久三年正月十三日を指す。入洛した人物を示す主語は省かれている。二月四日条にも広元の上洛が見えるため、二つの記事の旅程の関係は保留した。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545\">底本545コマ</a>・<a href=\"1272.html\">第1272話</a>・<a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "底本の「石清水」は<ruby>石清水八幡宮<rt>いわしみずはちまんぐう</rt></ruby>を指す。 <a href=\"https://kotobank.jp/word/石清水八幡宮-32658\">コトバンク「石清水八幡宮」</a>"
+  ],
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "2599ed09cdee3539600b68ecaadaf32f578237b4a654af98cf4eeb5cc4ca28f5",
+      "result_sha256": "2599ed09cdee3539600b68ecaadaf32f578237b4a654af98cf4eeb5cc4ca28f5",
+      "target_snapshot": "versions/1279-01-before.json",
+      "result_snapshot": "versions/1279-01-after.json",
+      "findings": "545コマ左73頁7〜9列を照合。去月から十三日、則から奉送の列またぎを読み、55字を段落対応に収めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "2599ed09cdee3539600b68ecaadaf32f578237b4a654af98cf4eeb5cc4ca28f5",
+      "result_sha256": "6eeb1fa33c784c35dcdb4eee4a057bca21cea4002788c8734d59f6f17d041f80",
+      "target_snapshot": "versions/1279-02-before.json",
+      "result_snapshot": "versions/1279-02-after.json",
+      "findings": "使者の到着と、先月十三日に京に入ったという記事を分け、入洛する人物を補わなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "6eeb1fa33c784c35dcdb4eee4a057bca21cea4002788c8734d59f6f17d041f80",
+      "result_sha256": "6eeb1fa33c784c35dcdb4eee4a057bca21cea4002788c8734d59f6f17d041f80",
+      "target_snapshot": "versions/1279-03-before.json",
+      "result_snapshot": "versions/1279-03-after.json",
+      "findings": "廿二日乙丑を当日とし、去月十三日は先月の記事内の日付とした。章番号は建久三年の第四章。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "6eeb1fa33c784c35dcdb4eee4a057bca21cea4002788c8734d59f6f17d041f80",
+      "result_sha256": "13413c14bfe8846ceba49e3ed7483020cdcadfba55238fd3156266db15b9c3f7",
+      "target_snapshot": "versions/1279-04-before.json",
+      "result_snapshot": "versions/1279-04-after.json",
+      "findings": "殆危急の切迫の程度と、仍・則の因果・迅速さを訳に残し、奉送を使者の報告として結んだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "13413c14bfe8846ceba49e3ed7483020cdcadfba55238fd3156266db15b9c3f7",
+      "result_sha256": "13413c14bfe8846ceba49e3ed7483020cdcadfba55238fd3156266db15b9c3f7",
+      "target_snapshot": "versions/1279-05-before.json",
+      "result_snapshot": "versions/1279-05-after.json",
+      "findings": "先行二月四日条で法皇と石清水を確認。今条に鳩作など先行記事だけの語を混入させず、使者の報告とした。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "13413c14bfe8846ceba49e3ed7483020cdcadfba55238fd3156266db15b9c3f7",
+      "result_sha256": "f9040482eef17d1e44e5dd1b640bb1444ec7fd6f2a777de08ea339a2d7bb5e4b",
+      "target_snapshot": "versions/1279-06-before.json",
+      "result_snapshot": "versions/1279-06-after.json",
+      "findings": "廣元・朝臣・御劔の傍訓と先行話の典拠から、必要なふりがなを本文・題・年号に実装した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "f9040482eef17d1e44e5dd1b640bb1444ec7fd6f2a777de08ea339a2d7bb5e4b",
+      "result_sha256": "f9040482eef17d1e44e5dd1b640bb1444ec7fd6f2a777de08ea339a2d7bb5e4b",
+      "target_snapshot": "versions/1279-07-before.json",
+      "result_snapshot": "versions/1279-07-after.json",
+      "findings": "傍訓、元号辞典、六十干支表、確定した先行稿・地名事典の証跡を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "f9040482eef17d1e44e5dd1b640bb1444ec7fd6f2a777de08ea339a2d7bb5e4b",
+      "result_sha256": "a2d769692885baa138da32dc7986c8c021df2cbf4bef885fc60313a1679e982e",
+      "target_snapshot": "versions/1279-08-before.json",
+      "result_snapshot": "versions/1279-08-after.json",
+      "findings": "二月二十二日条と正月十三日の関係、主語と旅程の保留、石清水の地名を二つの短い注記にまとめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "a2d769692885baa138da32dc7986c8c021df2cbf4bef885fc60313a1679e982e",
+      "result_sha256": "39789e3bda4d31daac9d31751f87fa3067cb7911c5cb2ec201035bc5db43deb6",
+      "target_snapshot": "versions/1279-09-before.json",
+      "result_snapshot": "versions/1279-09-after.json",
+      "findings": "夜に入ったことを先に置いて文の息を整え、要約には使者が運んだ二つの知らせを残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "scope": "episode_text",
+      "date": "2026-12-10",
+      "target": "39789e3bda4d31daac9d31751f87fa3067cb7911c5cb2ec201035bc5db43deb6",
+      "result_sha256": "39789e3bda4d31daac9d31751f87fa3067cb7911c5cb2ec201035bc5db43deb6",
+      "target_snapshot": "versions/1279-10-before.json",
+      "result_snapshot": "versions/1279-10-after.json",
+      "findings": "第五推敲に続いて通読。前話末12385・次話頭12389、去月十三日と入洛の保留、御剣奉送の終結を確かめた。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12386,
+      "canvas": 545,
+      "source": "https://www.weblio.jp/content/建久",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "元号辞典の見出し。同巻年記、当該条の暦日注を照合。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "日付"
+    },
+    {
+      "term": "乙丑",
+      "reading": "きのとうし",
+      "source_id": 12386,
+      "canvas": 545,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "底本廿二日条の干支と国立国会図書館の六十干支表で照合。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "訳注"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 12386,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12385-12386-left.jpg",
+      "source_sha256": "3bf24b0aa3c617d8d7c28d0780edfe2623b7c121ce11d5f9a103ebfcf1833cf5",
+      "reading_basis": "原文の廣元。影印と公式翻刻のヒロモト、同年二月四日の第1272話の確定読みに拠る。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "朝臣",
+      "reading": "あそん",
+      "source_id": 12386,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/boundary-12385-12386-left.jpg",
+      "source_sha256": "3bf24b0aa3c617d8d7c28d0780edfe2623b7c121ce11d5f9a103ebfcf1833cf5",
+      "reading_basis": "影印のアソンと公式翻刻の傍訓を照合。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-01"
+    },
+    {
+      "term": "後白河法皇",
+      "reading": "ごしらかわほうおう",
+      "source_id": 12387,
+      "canvas": 545,
+      "source": "https://kotobank.jp/word/%E5%BE%8C%E7%99%BD%E6%B2%B3%E6%B3%95%E7%9A%87",
+      "source_snapshot": "references/1272-reading-ledger.json",
+      "source_sha256": "cecadadf359291d2d6332a1c7df697848a552ea318482c8395c722eeb4391f82",
+      "reading_basis": "先行する二月四日条、第1272話の太上法皇の記事と広元・御剣・石清水の照応から同定。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-02"
+    },
+    {
+      "term": "御剣",
+      "reading": "ぎょけん",
+      "source_id": 12387,
+      "canvas": 545,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "source_snapshot": "references/545.jpg",
+      "source_sha256": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb",
+      "reading_basis": "御劔の傍訓ギヨケンを影印・公式翻刻で確認した。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-02"
+    },
+    {
+      "term": "石清水八幡宮",
+      "reading": "いわしみずはちまんぐう",
+      "source_id": 12388,
+      "canvas": 545,
+      "source": "https://kotobank.jp/word/石清水八幡宮-32658",
+      "source_snapshot": "references/iwashimizu.html",
+      "source_sha256": "685e4efe801118ba18e2ed0c0a37490bd960f4038fa49297c9ee2333a4682b89",
+      "reading_basis": "刊本の石清水と傍訓イハシミツ。二月四日条の石清水宮と事典の正式名に拠る。",
+      "status": "confirmed",
+      "checked_at": "2026-12-10",
+      "locations": "p-02、訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "入洛の主語",
+      "source_id": 12387,
+      "canvas": 545,
+      "status": "deferred",
+      "checked_at": "2026-12-10",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/545",
+      "reading_basis": "入洛の直前は去月十三日入夜。動作主を示す主字・割注を確認できない。",
+      "interpretation": "二月四日条には広元の上洛が見える。同じ旅程への比定と入洛の主語は保留し、本文では人物を補わない。",
+      "source_snapshot": "references/545.jpg",
+      "source_sha256": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb",
+      "locations": "p-01、訳注",
+      "comparison": "二月四日条第1272話、12362〜12368。二月二十二日条の去月十三日から入洛・云云まで。"
+    }
+  ],
+  "final_manuscript_sha256": "39789e3bda4d31daac9d31751f87fa3067cb7911c5cb2ec201035bc5db43deb6",
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "scan_verification": {
+    "scans": [
+      545
+    ],
+    "scan_sha256": {
+      "545": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb"
+    },
+    "physical_files": {
+      "545": "/workspace/azuma-1279-1281-reconstruction/verification/source-intake-20261210.NYGqG0hO/evidence/545.jpg"
+    },
+    "findings": "545コマ左73頁7〜9列55字を照合。乙丑、去月／十三日、使者の報告、御剣奉送と前後境界を確認した。",
+    "evidence_file": "1279-facsimile-review.md",
+    "evidence_sha256": "4b840a2c16b61a764a927d0da74690e531bcf91aa80bc240ba5c70c16eea1af4"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6f06e469ae24ddd32d50711f434f5c7b103e86ccd5c7c70fcbf1570ba69e1e8a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "references": {
+      "1272-reading-ledger.json": "cecadadf359291d2d6332a1c7df697848a552ea318482c8395c722eeb4391f82",
+      "1272.json": "c027a9210e906e6a4e4895cae29db42d4512eff2725704507f595ebc11979526",
+      "1279-facsimile-review.md": "4b840a2c16b61a764a927d0da74690e531bcf91aa80bc240ba5c70c16eea1af4",
+      "545.jpg": "4e4bae06b7f21c1719c4ad5ccf135a6b5cc8a47ee8f818d5a15831769576d4eb",
+      "boundary-12385-12386-left.jpg": "3bf24b0aa3c617d8d7c28d0780edfe2623b7c121ce11d5f9a103ebfcf1833cf5",
+      "boundary-12388-12389-left.jpg": "5e542a3a127b9603e129ada7e1618d954d3ec24aa759bbe9437fb1e87a621197",
+      "iwashimizu.html": "685e4efe801118ba18e2ed0c0a37490bd960f4038fa49297c9ee2333a4682b89",
+      "kenkyu-dictionary.html": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "ndl-kanshi.html": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4"
+    }
+  }
+}

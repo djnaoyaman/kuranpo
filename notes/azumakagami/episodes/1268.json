@@ -1,0 +1,388 @@
+{
+  "number": 1268,
+  "title": "若君は輿で鶴岡へ",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年正月十一日",
+  "date_label": "建久三年（一一九二）正月十一日",
+  "summary": "若君は、これまでの騎馬に代えて女房輿で鶴岡八幡宮に参詣した。小山五郎宗政が若君の剣を持った。",
+  "source_start": 12344,
+  "source_end": 12345,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "正月十一日",
+      "heading": "正月十一日",
+      "weather": "甲申",
+      "source_start": 12344,
+      "source_end": 12345,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>若君<rt>わかぎみ</rt></ruby>は<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>に参詣した。",
+          "source_ids": [
+            12344
+          ],
+          "source_spans": [
+            {
+              "source_id": 12344,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "これまでは馬で参詣していたが、この日は<ruby>女房輿<rt>にょうぼうごし</rt></ruby>に乗った。",
+          "source_ids": [
+            12344,
+            12345
+          ],
+          "source_spans": [
+            {
+              "source_id": 12344,
+              "start": 13,
+              "end": 20
+            },
+            {
+              "source_id": 12345,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>小山<rt>おやま</rt></ruby>五郎<ruby>宗政<rt>むねまさ</rt></ruby>が若君の剣を持った。",
+          "source_ids": [
+            12345
+          ],
+          "source_spans": [
+            {
+              "source_id": 12345,
+              "start": 5,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>甲申<rt>きのえさる</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "刊本の「若公」は、頼朝の子の<ruby>万寿<rt>まんじゅ</rt></ruby>。のちの源<ruby>頼家<rt>よりいえ</rt></ruby>を指す。 <a href=\"https://djnaoyaman.github.io/kuranpo/azumakagami/840.html\">第840話</a>・<a href=\"https://djnaoyaman.github.io/kuranpo/azumakagami/1059.html\">第1059話</a>",
+    "<ruby>女房輿<rt>にょうぼうごし</rt></ruby>は<ruby>女房<rt>にょうぼう</rt></ruby>が用いる<ruby>輿<rt>こし</rt></ruby>。輿は人が担いで運ぶ乗り物をいう。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/544\">底本544コマ</a>"
+  ],
+  "title_html": "<ruby>若君<rt>わかぎみ</rt></ruby>は<ruby>輿<rt>こし</rt></ruby>で<ruby>鶴岡<rt>つるがおか</rt></ruby>へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）正月十一日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "69aa4d5016fa9debeb323bcb083f623c99477025069a2bd57aded74b4a9d6506",
+      "target_snapshot": "versions/1268-01-before.json",
+      "result_sha256": "69aa4d5016fa9debeb323bcb083f623c99477025069a2bd57aded74b4a9d6506",
+      "result_snapshot": "versions/1268-01-after.json",
+      "findings": "544右70頁冒頭2列35字を再読。前日の若宮修正でなく、次日条の重源の使者でもない。12344と12345に各字1回の対応を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "69aa4d5016fa9debeb323bcb083f623c99477025069a2bd57aded74b4a9d6506",
+      "target_snapshot": "versions/1268-02-before.json",
+      "result_sha256": "6de57860abc03708020a19e435b57d7b289906fa828b98a818ce28cf8554ab8a",
+      "result_snapshot": "versions/1268-02-after.json",
+      "findings": "重複していた日付と干支を見出しと訳注に預け、本文は若君の参詣で始めた。鶴岳は巻十二の元日条と同じ鶴岡八幡宮。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6de57860abc03708020a19e435b57d7b289906fa828b98a818ce28cf8554ab8a",
+      "target_snapshot": "versions/1268-03-before.json",
+      "result_sha256": "6de57860abc03708020a19e435b57d7b289906fa828b98a818ce28cf8554ab8a",
+      "result_snapshot": "versions/1268-03-after.json",
+      "findings": "若公と鶴岳、先々御騎馬と今日被用女房輿、宗政と持御劔がそれぞれ対応。日付の担当は本文割当p-01に保持。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6de57860abc03708020a19e435b57d7b289906fa828b98a818ce28cf8554ab8a",
+      "target_snapshot": "versions/1268-04-before.json",
+      "result_sha256": "5a0d394f790fd43279e3ed45a2b759c72143da4f3b02faf64fd2fc0457ad9225",
+      "result_snapshot": "versions/1268-04-after.json",
+      "findings": "騎馬は先々の参詣、女房輿は今日の参詣と明示。小山五郎宗政に役が移るところで文を分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5a0d394f790fd43279e3ed45a2b759c72143da4f3b02faf64fd2fc0457ad9225",
+      "target_snapshot": "versions/1268-05-before.json",
+      "result_sha256": "5a0d394f790fd43279e3ed45a2b759c72143da4f3b02faf64fd2fc0457ad9225",
+      "result_snapshot": "versions/1268-05-after.json",
+      "findings": "乗り物の交替を読み直し、若君が参詣し宗政が剣を持つことを区別。剣の所持を日条に従って若君に結んだ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5a0d394f790fd43279e3ed45a2b759c72143da4f3b02faf64fd2fc0457ad9225",
+      "target_snapshot": "versions/1268-06-before.json",
+      "result_sha256": "a0475e1b6a9de07ecc68bb8c8015af7c0e35b808c5d8351ae673e8fa1220121c",
+      "result_snapshot": "versions/1268-06-after.json",
+      "findings": "若君・鶴岡八幡宮・女房輿・小山・宗政・輿・鶴岡に典拠どおりのルビを付けた。巻頭の元号と本日の干支にも付した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a0475e1b6a9de07ecc68bb8c8015af7c0e35b808c5d8351ae673e8fa1220121c",
+      "target_snapshot": "versions/1268-07-before.json",
+      "result_sha256": "a0475e1b6a9de07ecc68bb8c8015af7c0e35b808c5d8351ae673e8fa1220121c",
+      "result_snapshot": "versions/1268-07-after.json",
+      "findings": "刊本ワカギミ、ゴシ、ヲヤマ、ムネマサ、元号、干支、先行の人物識別を典拠と突合。小山はおやま、宗政はむねまさ。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a0475e1b6a9de07ecc68bb8c8015af7c0e35b808c5d8351ae673e8fa1220121c",
+      "target_snapshot": "versions/1268-08-before.json",
+      "result_sha256": "f7bba379121888ee8db11c28fd367edcb47515316e4655d6ac555572bbaa4615",
+      "result_snapshot": "versions/1268-08-after.json",
+      "findings": "若公の同定と女房輿の語義を読者注に置いた。既刊第840・1059話から万寿と源頼家のつながりを示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f7bba379121888ee8db11c28fd367edcb47515316e4655d6ac555572bbaa4615",
+      "target_snapshot": "versions/1268-09-before.json",
+      "result_sha256": "0a33795003c6402da9c50849d3b62025ae6f6ee69b2acb4126aff14fe05110f1",
+      "result_snapshot": "versions/1268-09-after.json",
+      "findings": "題と各段落を通読し、先々と今日の切り替えを短く読みやすくした。供回り、場所の細部、変更理由は読み足さない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0a33795003c6402da9c50849d3b62025ae6f6ee69b2acb4126aff14fe05110f1",
+      "target_snapshot": "versions/1268-10-before.json",
+      "result_sha256": "0a33795003c6402da9c50849d3b62025ae6f6ee69b2acb4126aff14fe05110f1",
+      "result_snapshot": "versions/1268-10-after.json",
+      "findings": "6要素を全列対応に再照合。建久三年正月十一日甲申、若君、社、従前の騎馬、本日の女房輿、宗政の剣。訳注・ルビ・前後日付の取り違えなし。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "若君",
+      "reading": "わかぎみ",
+      "source_id": 12344,
+      "canvas": 544,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/544",
+      "source_snapshot": "references/boundary-12344-12344-right.jpg",
+      "source_sha256": "5181e675267274faf8df7231feb219f2d977238a4e775ce836e2f3e0778348bc",
+      "reading_basis": "刊本「若公」傍訓ワカギミを現代語表記に直した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 12344,
+      "canvas": 544,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/544",
+      "source_snapshot": "references/1264-reading-ledger.json",
+      "source_sha256": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "reading_basis": "当該列の鶴岳はガヲカの傍訓。第1264話の「鶴岳宮」と見比べた。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡八幡宮",
+      "reading": "つるがおかはちまんぐう",
+      "source_id": 12344,
+      "canvas": 544,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/544",
+      "source_snapshot": "references/1264-reading-ledger.json",
+      "source_sha256": "8af560cab547fdc0ade0b4048c122f3089d966890b659b39073784bb8612cf98",
+      "reading_basis": "当該列の鶴岳の指す社。元日条、正月八日の八幡宮と照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "輿",
+      "reading": "こし",
+      "source_id": 12345,
+      "canvas": 544,
+      "source": "https://kotobank.jp/word/%E8%BC%BF-500981",
+      "source_snapshot": "references/koshi.html",
+      "source_sha256": "3cbdfba76a53d01332c59eeefd429f71ef013ccfcf2962f27a1a3e9ba0fd5577",
+      "reading_basis": "『デジタル大辞泉』輿の訓と意味を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "女房",
+      "reading": "にょうぼう",
+      "source_id": 12345,
+      "canvas": 544,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1256.html",
+      "source_snapshot": "references/1256-reading-ledger.json",
+      "source_sha256": "7b6d2ae1a6a163c19c1f83a5ac7dcbf32ce637658f126a52842f4819feb3b807",
+      "reading_basis": "既刊第1256話の読みを照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "女房輿",
+      "reading": "にょうぼうごし",
+      "source_id": 12345,
+      "canvas": 544,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/544",
+      "source_snapshot": "references/boundary-12345-12346-right.jpg",
+      "source_sha256": "b34a1ee3d6f4306e914bd666d6f8bd6aed7ad9c5c51580b6f61d4d04aaecf880",
+      "reading_basis": "当該列の輿にゴシの傍訓。女房は既刊第1256話・第357話の確定読み。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "小山",
+      "reading": "おやま",
+      "source_id": 12345,
+      "canvas": 544,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/361.html",
+      "source_snapshot": "references/361.html",
+      "source_sha256": "a050647b9c72b8f779eab7b325769a7d483a3fd195d5c3893375de8bed947312",
+      "reading_basis": "傍訓ヲヤマおよび既刊第361話の同じ小山五郎宗政。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "宗政",
+      "reading": "むねまさ",
+      "source_id": 12345,
+      "canvas": 544,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1172.html",
+      "source_snapshot": "references/1172-reading-ledger.json",
+      "source_sha256": "bfaa7c105cf8518173af04343705d6a7f1fffbf17ee5a2cc2c8d2c0b5940a4d5",
+      "reading_basis": "傍訓ムネマサ。先行の第361話・第1172話は同じ小山五郎宗政。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "万寿",
+      "reading": "まんじゅ",
+      "source_id": 12344,
+      "canvas": 544,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/840.html",
+      "source_snapshot": "references/840.json",
+      "source_sha256": "949ea21d6ba571e60ef1f0e15028ae64a8c57313a83aabaf2a7f1502eb2d11e1",
+      "reading_basis": "底本358コマ右121頁6列「萬壽公」の傍訓と既刊のルビ、万寿の同定は第1059話の若君の記事で確認。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼家",
+      "reading": "よりいえ",
+      "source_id": 12344,
+      "canvas": 544,
+      "source": "https://kotobank.jp/word/%E5%8C%97%E6%9D%A1%E6%99%82%E6%94%BF-132162",
+      "source_snapshot": "references/tokimasa.html",
+      "source_sha256": "a62a2ad28c68ff8ed3b67e463b5546499140e24c0aa7c772c0df593c2651366c",
+      "reading_basis": "人物の読みは『日本大百科全書』の北条時政項の「頼家（よりいえ）」、若君の実名の根拠は既刊第840・1059話と巻十六頼家略伝。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲申",
+      "reading": "きのえさる",
+      "source_id": 12344,
+      "canvas": 544,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "刊本傍訓キノヱと国立国会図書館「六十干支表」の和訓。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12344,
+      "canvas": 544,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記を確定済み元号辞書と照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0a33795003c6402da9c50849d3b62025ae6f6ee69b2acb4126aff14fe05110f1",
+  "image": {
+    "file": "1268-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "女房輿で参詣",
+    "alt": "二人が木の担い棒を肩に載せ、緑がかった布で覆った輿を野道で運ぶ。くらんぽ版『吾妻鏡』第1268話の創作挿絵。",
+    "focus_y": 0.55,
+    "caption_html": "女房輿で参詣"
+  },
+  "scan_verification": {
+    "scans": [
+      544
+    ],
+    "scan_sha256": {
+      "544": "70be2843b91f5d0e400097394217e2aa86ad91499cda3e5b486663893681b8f1"
+    },
+    "evidence_file": "1268-facsimile-review.md",
+    "evidence_sha256": "1958b8d8de2e2d4499cd03aadb1fc7f5d9346eafb14f4af7b704f889b3cc95fd",
+    "findings": "544右70頁1〜2列全35字と前後の境界を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7ecbe5e63a5785f1d33474d8eb6234b2a8f9389a9fc7650d085ad190f9dbdb9c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-02",
+    "source_ids": [
+      12344,
+      12345
+    ],
+    "source_spans": [
+      {
+        "source_id": 12344,
+        "start": 13,
+        "end": 20
+      },
+      {
+        "source_id": 12345,
+        "start": 0,
+        "end": 5
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/544",
+    "source_quote": "先々御騎馬今日／被用女房輿",
+    "scene": "これまでは騎馬だった若君が、この日には女房輿で鶴岡へ参詣したことを読む絵。",
+    "historical_scope": "女房輿の条文と小山五郎宗政が御剣を持った記述がある。輿の造作、担ぎ手の人数、変更の経緯と鶴岡の施設の具体像は一次資料で確かめてから描く。",
+    "status": "illustration_not_started"
+  }
+}

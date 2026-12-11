@@ -1,0 +1,336 @@
+{
+  "number": 1264,
+  "chapter": 4,
+  "title": "元日の鶴岡参詣",
+  "source_volume": 12,
+  "physical_book": 8,
+  "period": "巻12・建久三年正月一日",
+  "date_label": "建久三年（一一九二）正月一日",
+  "summary": "頼朝は元日の卯の刻に鶴岡八幡宮へ参詣する。八幡宮では七夜の修正が始まり、神前の拝礼のあとに椀飯があったという。",
+  "source_start": 12334,
+  "source_end": 12336,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "正月一日",
+      "heading": "正月一日",
+      "weather": "甲戌",
+      "source_start": 12334,
+      "source_end": 12336,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>卯<rt>う</rt></ruby>の刻、<ruby>頼朝<rt>よりとも</rt></ruby>は<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>に参詣した。",
+          "source_ids": [
+            12334,
+            12335
+          ],
+          "source_spans": [
+            {
+              "source_id": 12334,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 12335,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日から八幡宮で、七夜にわたる<ruby>修正<rt>しゅじょう</rt></ruby>が始まったという。",
+          "source_ids": [
+            12335,
+            12336
+          ],
+          "source_spans": [
+            {
+              "source_id": 12335,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 12336,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "神前の拝礼のあと、<ruby>椀飯<rt>おうばん</rt></ruby>の儀があったという。",
+          "source_ids": [
+            12336
+          ],
+          "source_spans": [
+            {
+              "source_id": 12336,
+              "start": 15,
+              "end": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>甲戌<rt>きのえいぬ</rt></ruby>。「正月大」の「大」は三十日ある月を示す。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "<ruby>修正<rt>しゅじょう</rt></ruby>は年の初めに行う仏事。この日条では「七箇夜」が割注にある。刊本の「鶴岳宮」は<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>を指す。",
+    "<ruby>椀飯<rt>おうばん</rt></ruby>は酒食を供するもてなしの儀式。原文欄には公式翻刻の「■飯」を掲げた。刊本では土偏に「完」の「垸」を用い、「垸飯」とある。傍訓は「ワウバン」。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543\">底本543コマ</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）正月一日",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "05645d85203f3c408f62f2eddc050ca5f116019466aa44cb06a7a1dab4df3cc8",
+      "target_snapshot": "versions-volume-twelve-front/01-before.json",
+      "result_sha256": "241af50426a557b2bd7459c2a26c34e5981fd404648dfe220ba324e38f040385",
+      "result_snapshot": "versions-volume-twelve-front/01-after.json",
+      "findings": "影印の巻題と年記を続け、日条の直前に独立した短い訳を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "241af50426a557b2bd7459c2a26c34e5981fd404648dfe220ba324e38f040385",
+      "target_snapshot": "versions-volume-twelve-front/02-before.json",
+      "result_sha256": "241af50426a557b2bd7459c2a26c34e5981fd404648dfe220ba324e38f040385",
+      "result_snapshot": "versions-volume-twelve-front/02-after.json",
+      "findings": "543コマ左69頁1〜2列の巻題と建久三年壬子を照合。翻刻12332の「巻」と刊本「卷」の字形を別記。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "241af50426a557b2bd7459c2a26c34e5981fd404648dfe220ba324e38f040385",
+      "target_snapshot": "versions-volume-twelve-front/03-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/03-after.json",
+      "findings": "書名を括弧で示し、題と巻数を続けた。年記を別文に置いて巻の開始が分かるようにした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "target_snapshot": "versions-volume-twelve-front/04-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/04-after.json",
+      "findings": "元日条の干支甲戌と巻頭の年干支壬子を区別。前巻末題12331、巻題・年記12332〜12333、正月大12334を順に確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "target_snapshot": "versions-volume-twelve-front/05-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/05-after.json",
+      "findings": "一行の図注で巻の年と季節を伝え、画像の波打ち際と枯れ草・遠景はaltで伝える承認済みの構成を採った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "target_snapshot": "versions-volume-twelve-front/06-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/06-after.json",
+      "findings": "独立Q04と同一の原画・公開用WebP、図注、altを照合。巻前の浜の想像図と参詣の本文挿絵を区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "target_snapshot": "versions-volume-twelve-front/07-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/07-after.json",
+      "findings": "巻扉をp-00に、日条の最初の段落を既存どおりp-01に置いた。扉の訳から日条へ読み進めても話の始まりが追える順にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "target_snapshot": "versions-volume-twelve-front/08-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/08-after.json",
+      "findings": "正式生成器の隔離出力で扉原文2列と日条3列56字を別々に確認。扉と本文の画像位置、出典と年記の表示を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "target_snapshot": "versions-volume-twelve-front/09-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/09-after.json",
+      "findings": "元の第1264話の題、本文、訳注、ルビ、画像に手を入れず、巻頭と日条を通読して構成を確定。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "volume_twelve_front_only",
+      "target": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "target_snapshot": "versions-volume-twelve-front/10-before.json",
+      "result_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+      "result_snapshot": "versions-volume-twelve-front/10-after.json",
+      "findings": "巻十二の訳、原文、画像の版を再照合。元の本文の最終ハッシュと十回の記録を保持し、巻扉追加後の版のハッシュを確定。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "卯",
+      "reading": "う",
+      "source_id": 12335,
+      "canvas": 543,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/005.html",
+      "source_snapshot": "references/005.html",
+      "source_sha256": "4884b4217eff7e70e3f5a25e2cc397d71071cf360cdec78c9b6af9c6872f3dd8",
+      "reading_basis": "刊本の「卯尅」と既刊第5話の「卯の刻」の訓を照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12335,
+      "canvas": 543,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1022.html",
+      "source_snapshot": "references/1022-reading-ledger.json",
+      "source_sha256": "f558cdee899c7b6bcf0178f2997e400fcc6937627d967a3443335c4b5bb70baf",
+      "reading_basis": "この時期の幕下を源頼朝として訳し、既刊第1022話の人物読みを使用した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "鶴岡八幡宮",
+      "reading": "つるがおかはちまんぐう",
+      "source_id": 12335,
+      "canvas": 543,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1022.html",
+      "source_snapshot": "references/1022-reading-ledger.json",
+      "source_sha256": "f558cdee899c7b6bcf0178f2997e400fcc6937627d967a3443335c4b5bb70baf",
+      "reading_basis": "刊本の「鶴岳宮」にはガヲカとミヤの傍訓があり、続く「八幡宮」とも照合した。既刊第1022話の寺社名にそろえた。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "修正",
+      "reading": "しゅじょう",
+      "source_id": 12336,
+      "canvas": 543,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+      "source_snapshot": "references/543.jpg",
+      "source_sha256": "e11b37d640b8390f8ddd3b9887d32b17fa0448a71f5129fd084e24c0311b620f",
+      "reading_basis": "刊本左69頁5列の当該傍訓「シユジヤウ」を現代仮名遣いに移した。正月に行う仏事。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "椀飯",
+      "reading": "おうばん",
+      "source_id": 12336,
+      "canvas": 543,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+      "source_snapshot": "references/detail-identified-glyph-12336-12336-left.jpg",
+      "source_sha256": "d306a7905c4cef44f97bdb33aa1bf50b8df3076f87378682fca761772d21d6ec",
+      "reading_basis": "当該刊本の「垸飯」、傍訓と標準欄注音「ワウバン」。表記と現代仮名遣いは既刊第1250話の照合例を参照した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲戌",
+      "reading": "きのえいぬ",
+      "source_id": 12335,
+      "canvas": 543,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "刊本の日条に「甲戌」。国立国会図書館「六十干支表」の読みを照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12334,
+      "canvas": 543,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記「建久三年」と元号辞典の読みに従う。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "06e27dd5144e83092b940bfaa578fb97c73e43a8d7392c33a9fc86f069030aca",
+  "image": {
+    "file": "1264-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "元日の鶴岡参詣",
+    "alt": "朝焼けの空の下、烏帽子をかぶった人が土の道を歩く。木立の間に木造の建物が見える。くらんぽ版『吾妻鏡』第1264話の創作挿絵。",
+    "focus_y": 0.55,
+    "caption_html": "元日の鶴岡参詣"
+  },
+  "scan_verification": {
+    "scans": [
+      543
+    ],
+    "scan_sha256": {
+      "543": "e11b37d640b8390f8ddd3b9887d32b17fa0448a71f5129fd084e24c0311b620f"
+    },
+    "evidence_file": "1264-facsimile-review.md",
+    "evidence_sha256": "ab9fb5ddda5bfb114f0f049ab6b852f7a0b7fdde7140d1fbd3b77fe1a5fe9ea0",
+    "findings": "543コマ左69頁3〜5列の3列56字、独立した巻題と年記、末尾の云云と翌日条の境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b9219f8107be0df94dad110f2ad4d90ed652f85d8500a148b0251c48d21b79cd",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12335,
+    "source_excerpt": "卯尅、幕下、御參鶴岳宮",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/543",
+    "source_spans": [
+      {
+        "source_id": 12335,
+        "start": 6,
+        "end": 17
+      }
+    ],
+    "scene": "元日の卯の刻に鶴岡八幡宮へ向かう頼朝の参詣を想像する。",
+    "historical_scope": "社殿の姿、列の人数・並び、天候、祭具や料理、拝礼の動作は日条に明示されない。巻十二扉とは別の一話の挿絵とする。",
+    "status": "illustration_not_started"
+  },
+  "volume_front": {
+    "source_ids": [
+      12332,
+      12333
+    ],
+    "translation": "新刊『吾妻鏡』巻第十二。建久三年壬子。",
+    "alt": "淡い朝の光が砂浜に映る。手前に枯れ草と波打ち際、遠くに低い丘が見える。くらんぽ版『吾妻鏡』巻十二の扉絵（想像図）。",
+    "caption": "建久三年、正月の浜",
+    "approved_sha256": "4024ca5117ccfe66131f5d4c146d68b5e9dcc4ec7de5a4dca783a2199acef664",
+    "review_evidence": "verification/independent-illustration-review/vol-12-q04-evidence.json"
+  }
+}

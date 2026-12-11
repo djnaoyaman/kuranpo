@@ -1,0 +1,364 @@
+{
+  "number": 1287,
+  "title": "岩殿の観音堂へ",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年三月二十三日",
+  "date_label": "建久三年（一一九二）三月二十三日",
+  "summary": "建久三年三月二十三日、頼朝が岩殿の観音堂に参詣した。三浦介らが付き従い、大多和三郎が垸飯を献じたという。",
+  "source_start": 12438,
+  "source_end": 12439,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "三月二十三日",
+      "heading": "三月二十三日",
+      "weather": "乙未",
+      "source_start": 12438,
+      "source_end": 12439,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>頼朝<rt>よりとも</rt></ruby>は<ruby>岩殿<rt>いわやど</rt></ruby>の<ruby>観音堂<rt>かんのんどう</rt></ruby>へ参詣した。",
+          "source_ids": [
+            12438
+          ],
+          "source_spans": [
+            {
+              "source_id": 12438,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>三浦介<rt>みうらのすけ</rt></ruby>と、同じ三浦の<ruby>左衛門尉<rt>さえもんのじょう</rt></ruby>らがお供をした。",
+          "source_ids": [
+            12438,
+            12439
+          ],
+          "source_spans": [
+            {
+              "source_id": 12438,
+              "start": 16,
+              "end": 21
+            },
+            {
+              "source_id": 12439,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "大多和三郎は<ruby>垸飯<rt>わんばん</rt></ruby>を献じたという。",
+          "source_ids": [
+            12439
+          ],
+          "source_spans": [
+            {
+              "source_id": 12439,
+              "start": 10,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>乙未<rt>きのとひつじ</rt></ruby>。 <a href=\"https://www.ndl.go.jp/koyomi/chapter3/s1.html\">国立国会図書館「六十干支表」</a>",
+    "底本の<ruby>岩殿<rt>いわやど</rt></ruby>には「イハヤド」の傍訓がある。観音堂の所在地はこの日条からは確定できない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547\">底本547コマ</a>",
+    "公式翻刻の原文欄は「■飯」、標準欄は「椀飯」。刊本の字は土偏に「完」で、脇に「ワン」とある。訳では<ruby>垸飯<rt>わんばん</rt></ruby>とした。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547\">底本547コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>岩殿<rt>いわやど</rt></ruby>の<ruby>観音堂<rt>かんのんどう</rt></ruby>へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）三月二十三日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0513eb0f4ed3b26a2cf90d01abd9e1523e392d72740b8c39e38822cb281bfb5c",
+      "target_snapshot": "versions/1287-01-before.json",
+      "result_sha256": "0513eb0f4ed3b26a2cf90d01abd9e1523e392d72740b8c39e38822cb281bfb5c",
+      "result_snapshot": "versions/1287-01-after.json",
+      "findings": "547コマ左77頁11・12列の2列44字を実見。前話の雑色の列末12437と次話の二十六日条12440を別記事として確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0513eb0f4ed3b26a2cf90d01abd9e1523e392d72740b8c39e38822cb281bfb5c",
+      "target_snapshot": "versions/1287-02-before.json",
+      "result_sha256": "8e867e36f873d7b04f673258064126c9d12cc4b8408c57336b6172eb8932eff9",
+      "result_snapshot": "versions/1287-02-after.json",
+      "findings": "日付と干支を見出しに任せ、地の文では頼朝の観音堂参詣から始めた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8e867e36f873d7b04f673258064126c9d12cc4b8408c57336b6172eb8932eff9",
+      "target_snapshot": "versions/1287-03-before.json",
+      "result_sha256": "8e867e36f873d7b04f673258064126c9d12cc4b8408c57336b6172eb8932eff9",
+      "result_snapshot": "versions/1287-03-after.json",
+      "findings": "参詣の幕下は同巻の頼朝。次の三浦介から供の記載が始まり、参詣先の所在地は確認できない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8e867e36f873d7b04f673258064126c9d12cc4b8408c57336b6172eb8932eff9",
+      "target_snapshot": "versions/1287-04-before.json",
+      "result_sha256": "8f2fb14127a2266e5315f44ee82ba411b58785f14c62ddbfa571f0ce8d50c074",
+      "result_snapshot": "versions/1287-04-after.json",
+      "findings": "供人は改列をまたぐ『三浦介、同左衛門尉』を続けて読み、同を同じ三浦の官名として開いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8f2fb14127a2266e5315f44ee82ba411b58785f14c62ddbfa571f0ce8d50c074",
+      "target_snapshot": "versions/1287-05-before.json",
+      "result_sha256": "8f2fb14127a2266e5315f44ee82ba411b58785f14c62ddbfa571f0ce8d50c074",
+      "result_snapshot": "versions/1287-05-after.json",
+      "findings": "本文の『三浦介、同』と次列の『左衛門尉以下、候御供』がつながり、大多和三郎以下が献上を伝える。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "8f2fb14127a2266e5315f44ee82ba411b58785f14c62ddbfa571f0ce8d50c074",
+      "target_snapshot": "versions/1287-06-before.json",
+      "result_sha256": "15a7536872f20da524d8dec75fed29dd6ddc542db59dcedf964946ecce74bedc",
+      "result_snapshot": "versions/1287-06-after.json",
+      "findings": "大多和三郎の献上は供人の列挙から分け、版面で確認した垸飯を採った。末尾の小字云云は伝聞として残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "15a7536872f20da524d8dec75fed29dd6ddc542db59dcedf964946ecce74bedc",
+      "target_snapshot": "versions/1287-07-before.json",
+      "result_sha256": "15a7536872f20da524d8dec75fed29dd6ddc542db59dcedf964946ecce74bedc",
+      "result_snapshot": "versions/1287-07-after.json",
+      "findings": "字形は土偏と旁完、脇書はワン。公式原欄の■を残し標準欄の椀と区別。垸飯の読みと小字云云を再検査した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "15a7536872f20da524d8dec75fed29dd6ddc542db59dcedf964946ecce74bedc",
+      "target_snapshot": "versions/1287-08-before.json",
+      "result_sha256": "c3589b49879f11ce8d346f4915519491d9c36b654792ab00fc5b7a4ae293929b",
+      "result_snapshot": "versions/1287-08-after.json",
+      "findings": "傍訓で確定する岩殿の読みと典拠がある官名・人名をルビにし、所在と大多和三郎の現代読みは保留として記録した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c3589b49879f11ce8d346f4915519491d9c36b654792ab00fc5b7a4ae293929b",
+      "target_snapshot": "versions/1287-09-before.json",
+      "result_sha256": "2b7dbd884c3aecb2233e2860135fb3740a2d3d1004b333d1ff8eef5e4aa5db17",
+      "result_snapshot": "versions/1287-09-after.json",
+      "findings": "献上の訳を音読し、日付と題を整えた。『■飯』『椀飯』『垸飯』を原欄・標準欄・版面の順で訳注に明示した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2b7dbd884c3aecb2233e2860135fb3740a2d3d1004b333d1ff8eef5e4aa5db17",
+      "target_snapshot": "versions/1287-10-before.json",
+      "result_sha256": "2b7dbd884c3aecb2233e2860135fb3740a2d3d1004b333d1ff8eef5e4aa5db17",
+      "result_snapshot": "versions/1287-10-after.json",
+      "findings": "各段落の文字範囲、傍訓と既刊に基づく8組の読み、同巻の正式生成器での章4と原文表示を再点検した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12438,
+      "canvas": 547,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と元号辞典の読み。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙未",
+      "reading": "きのとひつじ",
+      "source_id": 12438,
+      "canvas": 547,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "本文の乙未、傍訓キノトと六十干支表を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "訳注"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12438,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/1275-reading-ledger.json",
+      "source_sha256": "9bc9d6b5e01d1ec7b8fc27b4cf5543d5070d47d680c39a7e985608ee44a43948",
+      "reading_basis": "同巻の第1264話・第1275話と同じ幕下。異称の記載と地の文を照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "岩殿",
+      "reading": "いわやど",
+      "source_id": 12438,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/boundary-12437-12438-left.jpg",
+      "source_sha256": "5bd5ffe55debdf67610a1b80c80842b7238a359e2074f919781cd65ff4f636ee",
+      "reading_basis": "当該列の「岩殿」に沿う刊本傍訓イハヤドを現代仮名遣いとした。後続の傍書ノは助詞。所在の比定に用いない。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "題、p-01、訳注"
+    },
+    {
+      "term": "観音堂",
+      "reading": "かんのんどう",
+      "source_id": 12438,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/1230-reading-ledger.json",
+      "source_sha256": "6a582ffb89e268c0c4005c84da7e9ed1fe409597f4cba41d5808e06f8bf7dccb",
+      "reading_basis": "当該列の「觀音堂」と既刊第1230話の傍訓クワンヲンダウを照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "三浦介",
+      "reading": "みうらのすけ",
+      "source_id": 12438,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/confirmed-812-reading-ledger.json",
+      "source_sha256": "37beb352236d4249abcbd837e6bf227ba53060d91c3083e95d643b25d93f0498",
+      "reading_basis": "当該の三浦介（浦の脇にノ）と同官名が見える第812話の訓読を照合。個人名は補わない。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "左衛門尉",
+      "reading": "さえもんのじょう",
+      "source_id": 12439,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/1067-reading-ledger.json",
+      "source_sha256": "27a69569df874e507adbde4104dcb5b9e8220fbe9d39fa1c980f3e48fd8cc01b",
+      "reading_basis": "当該列左衛門尉と公式標準欄の左衛門ノ尉、第1067話の同官名を照合。個人名は補わない。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "垸飯",
+      "reading": "わんばん",
+      "source_id": 12439,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/detail-glyph-12439-12439-left.jpg",
+      "source_sha256": "32e2eb98f765b20c270a64a0b08d3aea9a9c09a9e1fb3fe56c4dbec5dc739c98",
+      "reading_basis": "土偏と旁完、脇のワンに従って垸を採る。韻尾を含む連続の読みは既刊第1172話の垸飯（わんばん）を照合した。公式原欄は■飯、標準欄は椀飯。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed",
+      "locations": "p-03、訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大多和三郎",
+      "source_id": 12439,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/boundary-12439-12439-left.jpg",
+      "source_sha256": "32e2eb98f765b20c270a64a0b08d3aea9a9c09a9e1fb3fe56c4dbec5dc739c98",
+      "status": "held",
+      "checked_at": "2026-12-10",
+      "reading_basis": "姓の傍訓はオホタウ。大多和三郎の名全体の現代読み・個人の同定は確定させず、刊本の表記でルビを付けない。"
+    },
+    {
+      "term": "岩殿の観音堂の所在地",
+      "source_id": 12438,
+      "canvas": 547,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+      "source_snapshot": "references/boundary-12437-12438-left.jpg",
+      "source_sha256": "5bd5ffe55debdf67610a1b80c80842b7238a359e2074f919781cd65ff4f636ee",
+      "status": "held",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本の表記と傍訓イハヤドを確認。現存するどの観音堂を指すかの比定は本文の記載だけでは確定できない。"
+    }
+  ],
+  "final_manuscript_sha256": "2b7dbd884c3aecb2233e2860135fb3740a2d3d1004b333d1ff8eef5e4aa5db17",
+  "image": {
+    "file": "1287-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "観音堂の軒の前",
+    "alt": "木造の堂の軒が左に張り出し、烏帽子の人物が石の散る土の上に立つ。",
+    "focus_y": 0.53,
+    "caption_html": "<ruby>観音堂<rt>かんのんどう</rt></ruby>の軒の前"
+  },
+  "scan_verification": {
+    "scans": [
+      547
+    ],
+    "scan_sha256": {
+      "547": "ff229d28a243f3a431ca5ea80c08b29e6fd16ca848a361e03eeec165649409f7"
+    },
+    "evidence_file": "1287-facsimile-review.md",
+    "evidence_sha256": "7746da88efa6b4e415e28415462dd1b11fdd0bc2616cb32aff85ebd078fa1654",
+    "findings": "547コマ左77頁11・12列の2列44字、原字『垸』の旁書、前後境界を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "af2a2a804230af4c0f4ea80310fbfb6a9127fdc793ddabd2b74a54103adbb1fc",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "glyph_comparison_sha256": "940cdc18a08fdd2949097ad9b32b5b36c9789253a6d80b1b822256cc8639cbc6"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12438,
+    "source_excerpt": "幕下御參岩殿觀音堂",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/547",
+    "source_spans": [
+      {
+        "source_id": 12438,
+        "start": 7,
+        "end": 16
+      }
+    ],
+    "scene": "岩殿の観音堂への参詣を想起させる創作挿絵。建具や境内の全景より、参詣者と堂の軒の距離を描く。",
+    "historical_scope": "参詣先の字面と随行記事は底本にある。所在地、建物の構造や地勢、供の人数、人物の容貌と衣、天候・時刻は未確認。現存する堂をモデルとして表示しない。",
+    "status": "illustration_not_started"
+  }
+}

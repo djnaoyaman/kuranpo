@@ -1,0 +1,607 @@
+{
+  "preparation_started_at_utc": "2026-12-11T00:30:28Z",
+  "qa_started_at_utc": "2026-12-11T00:31:45Z",
+  "execution_started_at_utc": "2026-12-11T00:34:26.350259+00:00",
+  "scope": "追加2記事・一覧・出典台帳をFirefoxの3幅で確認。構造検査は変更HTML6件のみ。",
+  "unchanged_site_retested": false,
+  "repository_modified": false,
+  "structure": [
+    {
+      "page": "azumakagami-studies/index.html",
+      "json_ld": "pass",
+      "json_ld_types": [
+        "CollectionPage"
+      ],
+      "internal_refs_checked": 40,
+      "missing_refs": [],
+      "missing_fragments": [],
+      "duplicate_ids": []
+    },
+    {
+      "page": "azumakagami-studies/how-to-read.html",
+      "json_ld": "pass",
+      "json_ld_types": [
+        "Article"
+      ],
+      "internal_refs_checked": 18,
+      "missing_refs": [],
+      "missing_fragments": [],
+      "duplicate_ids": []
+    },
+    {
+      "page": "azumakagami-studies/sources.html",
+      "json_ld": "pass",
+      "json_ld_types": [
+        "Article"
+      ],
+      "internal_refs_checked": 32,
+      "missing_refs": [],
+      "missing_fragments": [],
+      "duplicate_ids": []
+    },
+    {
+      "page": "azumakagami-studies/1190-entry-delay.html",
+      "json_ld": "pass",
+      "json_ld_types": [
+        "Article"
+      ],
+      "internal_refs_checked": 53,
+      "missing_refs": [],
+      "missing_fragments": [],
+      "duplicate_ids": []
+    },
+    {
+      "page": "azumakagami-studies/1192-shogun-appointment.html",
+      "json_ld": "pass",
+      "json_ld_types": [
+        "Article"
+      ],
+      "internal_refs_checked": 47,
+      "missing_refs": [],
+      "missing_fragments": [],
+      "duplicate_ids": []
+    },
+    {
+      "page": "azumakagami-studies/1185-koshigoe-letter.html",
+      "json_ld": "pass",
+      "json_ld_types": [
+        "Article"
+      ],
+      "internal_refs_checked": 45,
+      "missing_refs": [],
+      "missing_fragments": [],
+      "duplicate_ids": []
+    }
+  ],
+  "browser_checks": [
+    {
+      "page": "index",
+      "width": 320,
+      "client_width": 320,
+      "scroll_width": 320,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "initial_cards": 12,
+      "categories": {
+        "合戦": {
+          "expected": 2,
+          "actual": 2
+        },
+        "寺社": {
+          "expected": 1,
+          "actual": 1
+        },
+        "政治": {
+          "expected": 5,
+          "actual": 5
+        },
+        "災害・暮らし": {
+          "expected": 2,
+          "actual": 2
+        },
+        "儀礼": {
+          "expected": 2,
+          "actual": 2
+        }
+      },
+      "new_article_searches": [
+        {
+          "id": "AKS-011",
+          "result_count": 1,
+          "href": "1192-shogun-appointment.html"
+        },
+        {
+          "id": "AKS-012",
+          "result_count": 1,
+          "href": "1185-koshigoe-letter.html"
+        }
+      ],
+      "zero_result_and_restore": "pass"
+    },
+    {
+      "page": "azumakagami-studies/1192-shogun-appointment.html",
+      "width": 320,
+      "client_width": 320,
+      "scroll_width": 320,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "source_jumps": [
+        {
+          "target": "source-SC-1192-A",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1192-K",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1192-S",
+          "visible_after_click": true
+        }
+      ]
+    },
+    {
+      "page": "azumakagami-studies/1185-koshigoe-letter.html",
+      "width": 320,
+      "client_width": 320,
+      "scroll_width": 320,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "source_jumps": [
+        {
+          "target": "source-SC-1185-K-A",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1185-K-R",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1185-K-D",
+          "visible_after_click": true
+        }
+      ]
+    },
+    {
+      "page": "sources",
+      "width": 320,
+      "client_width": 320,
+      "scroll_width": 320,
+      "horizontal_overflow": false,
+      "missing_local_anchors": []
+    },
+    {
+      "page": "index",
+      "width": 390,
+      "client_width": 390,
+      "scroll_width": 390,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "initial_cards": 12,
+      "categories": {
+        "合戦": {
+          "expected": 2,
+          "actual": 2
+        },
+        "寺社": {
+          "expected": 1,
+          "actual": 1
+        },
+        "政治": {
+          "expected": 5,
+          "actual": 5
+        },
+        "災害・暮らし": {
+          "expected": 2,
+          "actual": 2
+        },
+        "儀礼": {
+          "expected": 2,
+          "actual": 2
+        }
+      },
+      "new_article_searches": [
+        {
+          "id": "AKS-011",
+          "result_count": 1,
+          "href": "1192-shogun-appointment.html"
+        },
+        {
+          "id": "AKS-012",
+          "result_count": 1,
+          "href": "1185-koshigoe-letter.html"
+        }
+      ],
+      "zero_result_and_restore": "pass"
+    },
+    {
+      "page": "azumakagami-studies/1192-shogun-appointment.html",
+      "width": 390,
+      "client_width": 390,
+      "scroll_width": 390,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "source_jumps": [
+        {
+          "target": "source-SC-1192-A",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1192-K",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1192-S",
+          "visible_after_click": true
+        }
+      ]
+    },
+    {
+      "page": "azumakagami-studies/1185-koshigoe-letter.html",
+      "width": 390,
+      "client_width": 390,
+      "scroll_width": 390,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "source_jumps": [
+        {
+          "target": "source-SC-1185-K-A",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1185-K-R",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1185-K-D",
+          "visible_after_click": true
+        }
+      ]
+    },
+    {
+      "page": "sources",
+      "width": 390,
+      "client_width": 390,
+      "scroll_width": 390,
+      "horizontal_overflow": false,
+      "missing_local_anchors": []
+    },
+    {
+      "page": "index",
+      "width": 1440,
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "initial_cards": 12,
+      "categories": {
+        "合戦": {
+          "expected": 2,
+          "actual": 2
+        },
+        "寺社": {
+          "expected": 1,
+          "actual": 1
+        },
+        "政治": {
+          "expected": 5,
+          "actual": 5
+        },
+        "災害・暮らし": {
+          "expected": 2,
+          "actual": 2
+        },
+        "儀礼": {
+          "expected": 2,
+          "actual": 2
+        }
+      },
+      "new_article_searches": [
+        {
+          "id": "AKS-011",
+          "result_count": 1,
+          "href": "1192-shogun-appointment.html"
+        },
+        {
+          "id": "AKS-012",
+          "result_count": 1,
+          "href": "1185-koshigoe-letter.html"
+        }
+      ],
+      "zero_result_and_restore": "pass"
+    },
+    {
+      "page": "azumakagami-studies/1192-shogun-appointment.html",
+      "width": 1440,
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "source_jumps": [
+        {
+          "target": "source-SC-1192-A",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1192-K",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1192-S",
+          "visible_after_click": true
+        }
+      ]
+    },
+    {
+      "page": "azumakagami-studies/1185-koshigoe-letter.html",
+      "width": 1440,
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "horizontal_overflow": false,
+      "missing_local_anchors": [],
+      "source_jumps": [
+        {
+          "target": "source-SC-1185-K-A",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1185-K-R",
+          "visible_after_click": true
+        },
+        {
+          "target": "source-SC-1185-K-D",
+          "visible_after_click": true
+        }
+      ]
+    },
+    {
+      "page": "sources",
+      "width": 1440,
+      "client_width": 1440,
+      "scroll_width": 1440,
+      "horizontal_overflow": false,
+      "missing_local_anchors": []
+    }
+  ],
+  "page_errors": [],
+  "failures": [],
+  "existing_fragment_targets_outside_local_checkout": [],
+  "limitations": "ローカル表示のFirefox確認であり、実機・全ブラウザ・外部出典のHTTP到達性検査ではない。",
+  "browser": "Firefox 153.0 / Playwright",
+  "no_javascript_visible_cards": 12,
+  "execution_finished_at_utc": "2026-12-11T00:34:43.483329+00:00",
+  "result": "pass",
+  "qa_completed_at_utc": "2026-12-11T00:35:45Z",
+  "qa_wall_seconds": 240,
+  "preparation_wall_seconds": 77,
+  "authoritative_time_source": "開始・終了はclock__curr_time。execution_*は実行プロセス時計。",
+  "final_snapshot_sha256": {
+    "azumakagami-studies/index.html": "87b72da0e941f1ced1032e07c7bfd79d0ec1651d09124c9eb88b9be74f8b21db",
+    "azumakagami-studies/how-to-read.html": "315cea928c63609595027b05e87f2fd0723e042bc56a3a43fe7991ae8739d437",
+    "azumakagami-studies/sources.html": "af933a70d37ea7727563e3b67f453725e9dffeab8f9908507fe5a4eafcc06d29",
+    "azumakagami-studies/1190-entry-delay.html": "e79d0d6585311f13c3896175c0b4c951195454e2c140fa2cb08d126221df03bb",
+    "azumakagami-studies/1192-shogun-appointment.html": "5f6d1e385ec158fe086081ba24b96433cb223de817b4d67cedd3e897cc95dd74",
+    "azumakagami-studies/1185-koshigoe-letter.html": "f596532488fb0a5c080a4b41e7e32300e0db1b40eec13ed94fa8d0372b57f81e"
+  },
+  "known_route_sources": [
+    "research/performance-20261211/all-public-paths.json",
+    "research/resume_main_paths_latest.json"
+  ],
+  "verification_detail": "HTML6件の235内部参照・アンカー、重複ID、JSON-LD構文と型、一覧JSON-LDの12件を確認。外部URL本文・到達性は本QAの範囲外。",
+  "corrected_source_date_snapshot": "AKS-012出典の日付訂正・再生成完了連絡の後に最終実行を行った。",
+  "visual_review": {
+    "result": "pass",
+    "screenshots": [
+      "qa-aks-011-320.png",
+      "qa-aks-012-320.png",
+      "qa-index-390.png"
+    ],
+    "no_clipping": true,
+    "optional_typography_note": "320pxではAKS-011の「いつ」が行をまたぎ、AKS-012末尾の「か」が単独行になる。文字欠けや横はみ出しはなく、公開を止める問題ではない。題名の改行調整は任意。"
+  },
+  "first_run_note": "初回のブラウザー表示・操作はPASS。検査側の相対パス正規化と既知パス集合を補正し、日付訂正後の最終成果物で再実行した。初回記録はtargeted-qa-first-run.json。",
+  "source_register_display": "出典台帳HTMLは記事別一覧とCSV/JSONダウンロードへの案内。新2記事の行と参照箇所3件ずつを確認。個別のsource_idアンカーを持つ設計ではない。",
+  "visual_review_completed_at_utc": "2026-12-11T00:34:50Z",
+  "source_links": {
+    "scope": "AKS-011 and AKS-012 sources[].url only",
+    "checker": "study_011",
+    "checked_on": "2026-12-11",
+    "started_at_utc": "2026-12-11T00:32:45Z",
+    "policy": "Previously successful retrievals from this run reused. Only the unverified NIJL viewer URL was newly fetched. Previously unrecorded HTTP status codes or redirect targets were not guessed.",
+    "totals": {
+      "source_records": 6,
+      "unique_urls": 6,
+      "previous_success_records_reused": 5,
+      "new_get_requests": 1,
+      "known_failed_urls": 0
+    },
+    "links": [
+      {
+        "article": "AKS-011",
+        "source_id": "SC-1192-A",
+        "url": "https://clioimg.hi.u-tokyo.ac.jp/viewer/api/image/idata%2F850%2F8500%2F02%2F0404%2F0117.jpg",
+        "http_state": "successfully_downloaded_in_this_run",
+        "http_status": null,
+        "http_status_note": "Earlier urllib GET succeeded and returned a viewable JPEG. The exact response code was not logged.",
+        "final_url": null,
+        "final_url_note": "Earlier response redirect target was not logged; requested URL is known.",
+        "route": "東京大学史料編纂所DIP検索結果→画像APIのフルサイズ刊本画像→保存画像を実見",
+        "evidence_file": "dip-0404-117.jpg",
+        "observed_bytes": 545014,
+        "checkpoint_utc": "2026-12-11T00:23:17Z",
+        "content_checked": "刊本画像として表示できた。引用本文の再レビューはこのリンク点検ではしていない。",
+        "unverified": [
+          "HTTP応答コードの数値",
+          "HTTPリダイレクト後の最終URL"
+        ]
+      },
+      {
+        "article": "AKS-011",
+        "source_id": "SC-1192-K",
+        "url": "https://clioimg.hi.u-tokyo.ac.jp/viewer/api/image/idata%2F850%2F8500%2F02%2F0404%2F0116.jpg",
+        "http_state": "successfully_downloaded_in_this_run",
+        "http_status": null,
+        "http_status_note": "Earlier urllib GET succeeded and returned a viewable JPEG. The exact response code was not logged.",
+        "final_url": null,
+        "final_url_note": "Earlier response redirect target was not logged; requested URL is known.",
+        "route": "東京大学史料編纂所DIP検索結果→画像APIのフルサイズ刊本画像→保存画像を実見",
+        "evidence_file": "dip-0404-116.jpg",
+        "observed_bytes": 451691,
+        "checkpoint_utc": "2026-12-11T00:23:17Z",
+        "content_checked": "刊本画像として表示できた。",
+        "unverified": [
+          "HTTP応答コードの数値",
+          "HTTPリダイレクト後の最終URL"
+        ]
+      },
+      {
+        "article": "AKS-011",
+        "source_id": "SC-1192-S",
+        "url": "https://archives.pref.kanagawa.jp/exhibition/2024/09/11/2016_kamakura_pamphlet.pdf#page=19",
+        "request_url": "https://archives.pref.kanagawa.jp/exhibition/2024/09/11/2016_kamakura_pamphlet.pdf",
+        "fragment": "page=19",
+        "http_state": "successfully_downloaded_in_this_run",
+        "http_status": null,
+        "http_status_note": "Earlier urllib GET returned the PDF, which was parsed and rendered successfully. The exact response code was not logged.",
+        "final_url": null,
+        "final_url_note": "Earlier response redirect target was not logged. The page fragment is a viewer locator and is not sent as part of the HTTP request.",
+        "route": "神奈川県立公文書館の公式展示PDF→PDF19頁をローカルで描画して閲覧",
+        "evidence_file": "kanagawa-2016.pdf",
+        "observed_bytes": 2939280,
+        "page_render_evidence": "kanagawa-p19.png",
+        "checkpoint_utc": "2026-12-11T00:23:17Z",
+        "content_checked": "PDF本体取得と19頁の表示を確認済み。",
+        "unverified": [
+          "HTTP応答コードの数値",
+          "HTTPリダイレクト後の最終URL",
+          "利用者のPDF閲覧環境での#page=19の自動移動"
+        ]
+      },
+      {
+        "article": "AKS-012",
+        "source_id": "SC-1185-K-A",
+        "url": "https://kokusho.nijl.ac.jp/biblio/200005040/184",
+        "http_state": "success",
+        "http_status": 200,
+        "final_url": "https://kokusho.nijl.ac.jp/biblio/200005040/184",
+        "content_type": "text/html; charset=utf-8",
+        "observed_bytes": 4858,
+        "route": "国書データベースの184コマ閲覧URLへGET。以前の調査では同じ書誌IDのIIIF manifestから183〜185コマの画像を取得・実見済み。",
+        "evidence_file": "source-link-nijl-184-response.json",
+        "checkpoint_utc": "2026-12-11T00:33:27Z",
+        "content_checked": "HTML取得成功。画像自体は既往の刊本閲覧で確認済み。",
+        "unverified": [
+          "閲覧ページのJavaScriptを実行したブラウザ表示",
+          "利用者環境で指定コマが初期表示される動作"
+        ]
+      },
+      {
+        "article": "AKS-012",
+        "source_id": "SC-1185-K-R",
+        "url": "https://da.lib.kobe-u.ac.jp/da/kernel/D1005128/D1005128.pdf#page=20",
+        "request_url": "https://da.lib.kobe-u.ac.jp/da/kernel/D1005128/D1005128.pdf",
+        "fragment": "page=20",
+        "http_state": "successfully_downloaded_in_this_run",
+        "http_status": null,
+        "http_status_note": "Study_012 downloaded the full PDF during the present run. The file was parsed and page20 independently viewed by study_011. The exact response code is not in the retained retrieval notes.",
+        "final_url": null,
+        "final_url_note": "Earlier response redirect target was not logged. Fragment is a PDF viewer locator.",
+        "route": "神戸大学Kernelの全文PDF→PDF20頁（本文16頁）を描画して閲覧",
+        "evidence_file": "aks-012-kobe.pdf",
+        "page_render_evidence": "aks-012-kobe-p20.png",
+        "independent_view_checkpoint_utc": "2026-12-11T00:31:06Z",
+        "content_checked": "PDF本体と対象頁を確認済み。リンク点検で冒頭の書誌欄も確認。",
+        "unverified": [
+          "HTTP応答コードの数値",
+          "HTTPリダイレクト後の最終URL",
+          "利用者のPDF閲覧環境での#page=20の自動移動"
+        ]
+      },
+      {
+        "article": "AKS-012",
+        "source_id": "SC-1185-K-D",
+        "url": "https://www.hi.u-tokyo.ac.jp/publication/dainihonshiryo_shiryosoran/",
+        "http_state": "successfully_read_by_web_tool_in_this_run",
+        "http_status": null,
+        "http_status_note": "The web open tool returned the official page title, URL and full relevant text; it did not expose an HTTP response code.",
+        "final_url": null,
+        "final_url_note": "Tool output displayed the requested official URL but did not expose redirect telemetry.",
+        "url_displayed_by_tool": "https://www.hi.u-tokyo.ac.jp/publication/dainihonshiryo_shiryosoran/",
+        "route": "東京大学史料編纂所公式ページをウェブ閲覧ツールでopen。独立レビューで説明本文と編別範囲を確認。",
+        "tool_reference": "turn808707816view0",
+        "independent_view_checkpoint_utc": "2026-12-11T00:31:06Z",
+        "content_checked": "公式説明本文を読み出せた。",
+        "unverified": [
+          "HTTP応答コードの数値",
+          "HTTPリダイレクト後の最終URL"
+        ]
+      }
+    ],
+    "bibliographic_followup": [
+      {
+        "source_id": "SC-1185-K-R",
+        "type": "clarify_metadata_labels_across_HTML_and_PDF",
+        "finding": "保存PDF冒頭のリポジトリ表紙にはDate of Publication 2011-10-03、Date of Degree 2011-03-25。論文本体表紙には平成二十二年十二月八日。study_012によればリポジトリHTMLは刊行日2010-12-08・公開日2011-10-03と表示していた。日付の値自体より、媒体ごとの項目名の対応を明示する必要がある。",
+        "observed_evidence": "aks-012-kobe.txt 冒頭。rootも同箇所を独立確認した旨の返信あり。",
+        "proposed_source_date": "論文本体表紙2010年12月8日、学位授与2011年3月25日、リポジトリ表紙の刊行日2011年10月3日",
+        "owner": "root",
+        "status": "root accepted clarification; this checker did not edit the article",
+        "review_note": "初回レビューの必須修正0件は当時の結果として保持し、後続の書誌表記明確化として記録する。論文本文の議論・引用の判定は変わらない。"
+      }
+    ],
+    "limitations": [
+      "リンク点検の対象は2原稿のsources[].urlだけ。その他のURL、サイト全体、引用本文の再検証は対象外。",
+      "過去のGETでコードやredirect先が保存されていない箇所はnullとし、200や同一URLだったと推測していない。",
+      "取得できた媒体の閲覧経路を確認した。将来のURL維持や利用者ごとのブラウザ表示を保証するものではない。",
+      "本文・共有正本・リポジトリは編集していない。"
+    ],
+    "completed_at_utc": "2026-12-11T00:34:25Z",
+    "completed_at_jst": "2026-12-11T09:34:25+09:00",
+    "elapsed_seconds": 100
+  },
+  "preservation": {
+    "base": "2474b43e351cd30981ecbfeb23c327b87225653d",
+    "changes": [
+      "azumakagami-studies/sources.csv",
+      "azumakagami-studies/index.html",
+      "azumakagami-studies/how-to-read.html",
+      "azumakagami-studies/1192-shogun-appointment.html",
+      "azumakagami-studies/claims.csv",
+      "azumakagami-studies/1190-entry-delay.html",
+      "azumakagami-studies/studies.json",
+      "azumakagami-studies/1185-koshigoe-letter.html",
+      "azumakagami-studies/sources.html",
+      "scripts/render_azumakagami_studies.py",
+      "notes/azumakagami-studies/studies.json",
+      "notes/azumakagami-studies/progress.md",
+      "notes/azumakagami-studies/README.md",
+      "notes/azumakagami-studies/release-2026-12-11.json",
+      "notes/azumakagami-studies/reviews-2026-12-11.json",
+      "page-updates.json",
+      "sitemap.xml"
+    ],
+    "unchanged": [
+      "azumakagami-studies/hachimangu-guso-1180.html",
+      "azumakagami-studies/genryaku-earthquake-dates.html",
+      "azumakagami-studies/fujikawa-1180.html",
+      "azumakagami-studies/kiyomori-last-words-kio.html",
+      "azumakagami-studies/1189-yasuhira-report.html",
+      "azumakagami-studies/yoriie-birth-ritual.html",
+      "azumakagami-studies/style.css",
+      "azumakagami-studies/1185-shugo-jito.html",
+      "azumakagami-studies/app.js",
+      "azumakagami-studies/yowa-famine-regional-evidence.html",
+      "azumakagami-studies/ichinotani-1184.html"
+    ],
+    "dependency_sha_checks": [
+      "notes/azumakagami-studies/catalog.json",
+      "azumakagami-studies/style.css",
+      "azumakagami-studies/app.js",
+      "scripts/update_page_dates.py",
+      "scripts/generate_sitemap.py",
+      "scripts/azuma_hosted_assets.py"
+    ],
+    "unchanged_main_blobs": 5376,
+    "total_main_blobs": 5389
+  }
+}

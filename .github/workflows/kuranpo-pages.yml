@@ -82,6 +82,13 @@ jobs:
           VOLUME14_GENERATOR_AFTER = '39ead45a7fb891a1edb4eb8c2e37608131bd0690'
           VOLUME14_COVER_BLOB = 'bad8bfede24e79b5655df86df0550f3c1031e97c'
 
+          VOLUME15_RANGE = (1594, 1623)
+          VOLUME15_COVER = 'azumakagami/vol-15.webp'
+          VOLUME15_GENERATOR = 'scripts/azuma_publish_batch.py'
+          VOLUME15_GENERATOR_BEFORE = '39ead45a7fb891a1edb4eb8c2e37608131bd0690'
+          VOLUME15_GENERATOR_AFTER = 'd34e7b5029008cad681fed3a99218c49dd5d332d'
+          VOLUME15_COVER_BLOB = 'fca1eb628d6e199997adeb980d226aa7031fae79'
+
           HEX = re.compile(r"[0-9a-f]+")
 
 
@@ -130,6 +137,9 @@ jobs:
               if (first, last) == VOLUME14_RANGE:
                   need(volume_covers == {VOLUME14_COVER}, "This release requires exactly the volume XIV cover")
                   changed.add(VOLUME14_GENERATOR)
+              if (first, last) == VOLUME15_RANGE:
+                  need(volume_covers == {VOLUME15_COVER}, "This release requires exactly the volume XV cover")
+                  changed.add(VOLUME15_GENERATOR)
               need(set(paths) == added | changed | volume_covers, "Outside the numbered publication path scope")
               return request, added | volume_covers, changed
 
@@ -314,6 +324,14 @@ jobs:
                        and (prior_generator["sha"], approved_generator["sha"], approved_cover["sha"])
                        == (VOLUME14_GENERATOR_BEFORE, VOLUME14_GENERATOR_AFTER, VOLUME14_COVER_BLOB),
                        "Unreviewed volume XIII/XIV generator or cover bytes")
+              if (request["first"], request["last"]) == VOLUME15_RANGE:
+                  prior_generator = api(f"contents/{VOLUME15_GENERATOR}?ref={previous}")
+                  approved_generator = api(f"contents/{VOLUME15_GENERATOR}?ref={approved}")
+                  approved_cover = api(f"contents/{VOLUME15_COVER}?ref={approved}")
+                  need(all(item["type"] == "file" for item in (prior_generator, approved_generator, approved_cover))
+                       and (prior_generator["sha"], approved_generator["sha"], approved_cover["sha"])
+                       == (VOLUME15_GENERATOR_BEFORE, VOLUME15_GENERATOR_AFTER, VOLUME15_COVER_BLOB),
+                       "Unreviewed volume XIV/XV generator or cover bytes")
               main = api("branches/main")
               need(main["protected"] and main["commit"]["commit"]["verification"]["verified"], "Main is not signed and protected")
               if deploying:

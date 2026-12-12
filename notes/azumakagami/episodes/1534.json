@@ -1,0 +1,250 @@
+{
+  "number": 1534,
+  "title": "遠江守に連なる五人が名越で処刑される",
+  "sections": [
+    {
+      "date": "八月二十日",
+      "heading": "八月二十日",
+      "weather": "戊申",
+      "source_start": 13840,
+      "source_end": 13842,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "遠江守に連なる五人が、<ruby>名越<rt>なごえ</rt></ruby>のあたりで処刑された。",
+          "source_ids": [
+            13840
+          ],
+          "source_spans": [
+            {
+              "source_id": 13840,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "前滝口の榎下重兼、前右馬允の宮道遠式、麻生平太胤国、柴藤藤三、武藤五郎である。",
+          "source_ids": [
+            13840,
+            13841,
+            13842
+          ],
+          "source_spans": [
+            {
+              "source_id": 13840,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 13841,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13842,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の繰り返し符を開いて「柴藤藤三」とした。比較本は「柴藤三郎」。",
+    "公式標準欄は国史大系によって「和田左衛門尉義盛奉行此事云々。」を補う。底本では五人の列挙のあと、次の二十一日の記事に移る。",
+    "八月二十日の干支は<ruby>戊申<rt>つちのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/610\">底本610コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "遠江守に連なる五人が名越で処刑される",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月二十日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月二十日",
+  "date_label": "建久五年（一一九四）八月二十日",
+  "summary": "遠江守に連なる五人が、名越のあたりで処刑された。記事には五人の名が記される。",
+  "source_start": 13840,
+  "source_end": 13842,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "610右77頁3〜5列を実見。廿日戊申、遠江守伴類五人、名越邊、刎首と五人を確認した。",
+      "target_snapshot": "versions/1534-01-before.json",
+      "target": "e83dfc11181728338c308e420d1a7bfc2700fab89cd18cc2ffad73ba800eabc5",
+      "result_snapshot": "versions/1534-01-after.json",
+      "result_sha256": "e83dfc11181728338c308e420d1a7bfc2700fab89cd18cc2ffad73ba800eabc5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "処刑の記事と五人の名簿を二段にした。",
+      "target_snapshot": "versions/1534-02-before.json",
+      "target": "e83dfc11181728338c308e420d1a7bfc2700fab89cd18cc2ffad73ba800eabc5",
+      "result_snapshot": "versions/1534-02-after.json",
+      "result_sha256": "6f3aed57d8d4d0c14122327f87373201d059500286a9b8f6fe979ee46da85eb1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "所／謂と麻生平太／胤國が列をまたぐため、二列の続きとして読み、五名を原順に保持。",
+      "target_snapshot": "versions/1534-03-before.json",
+      "target": "6f3aed57d8d4d0c14122327f87373201d059500286a9b8f6fe979ee46da85eb1",
+      "result_snapshot": "versions/1534-03-after.json",
+      "result_sha256": "6f3aed57d8d4d0c14122327f87373201d059500286a9b8f6fe979ee46da85eb1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伴類を「連なる」、刎首を「処刑された」とし、前の官職を二人の名に残した。",
+      "target_snapshot": "versions/1534-04-before.json",
+      "target": "6f3aed57d8d4d0c14122327f87373201d059500286a9b8f6fe979ee46da85eb1",
+      "result_snapshot": "versions/1534-04-after.json",
+      "result_sha256": "9595972c4c25d29667b18868ae4e8c0bd37f9384adef458f9abb0f50b7bee558"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "柴藤々三と比較三郎、比較だけの和田左衛門尉義盛奉行の文を刻字と区別した。",
+      "target_snapshot": "versions/1534-05-before.json",
+      "target": "9595972c4c25d29667b18868ae4e8c0bd37f9384adef458f9abb0f50b7bee558",
+      "result_snapshot": "versions/1534-05-after.json",
+      "result_sha256": "9595972c4c25d29667b18868ae4e8c0bd37f9384adef458f9abb0f50b7bee558"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "名越邊を「名越のあたり」として処刑場を特定しない。",
+      "target_snapshot": "versions/1534-06-before.json",
+      "target": "9595972c4c25d29667b18868ae4e8c0bd37f9384adef458f9abb0f50b7bee558",
+      "result_snapshot": "versions/1534-06-after.json",
+      "result_sha256": "f26424752511c8e56286b80425215af2bdeee703fcb7cb9f9ec096fdea19da71"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "戊申を六十干支表で照合。人名はここでは刊本の字形を本文で追えるようにした。 底本13840の「名越邊」と既刊第423話の典拠控え（日本大百科全書「鎌倉〔市〕」の「名越(なごえ)切通」）を照合。読みに用い、地点を切通と比定しない。",
+      "target_snapshot": "versions/1534-07-before.json",
+      "target": "f26424752511c8e56286b80425215af2bdeee703fcb7cb9f9ec096fdea19da71",
+      "result_snapshot": "versions/1534-07-after.json",
+      "result_sha256": "b573ff2b3996f8bd7b0dc48a7b8499846188343daef06391ed44b97524158965"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に人数を示し、比較本だけの奉行記事は注の引用に収めた。",
+      "target_snapshot": "versions/1534-08-before.json",
+      "target": "b573ff2b3996f8bd7b0dc48a7b8499846188343daef06391ed44b97524158965",
+      "result_snapshot": "versions/1534-08-after.json",
+      "result_sha256": "1e083a2d6f113d0fa0d05be5040f05bad7aaaae078973776ace086f3772aec4a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "次の日の義盛の恩賞とこの日の関係を推定で書き足さなかった。",
+      "target_snapshot": "versions/1534-09-before.json",
+      "target": "1e083a2d6f113d0fa0d05be5040f05bad7aaaae078973776ace086f3772aec4a",
+      "result_snapshot": "versions/1534-09-after.json",
+      "result_sha256": "bf9500b9ad0deddd55b9e315b7628fba8b4c9a3de7c8df04a9c9175c91e4fa87"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列58字・五名を再照合。原文の等也の後は別の二十一日条。",
+      "target_snapshot": "versions/1534-10-before.json",
+      "target": "bf9500b9ad0deddd55b9e315b7628fba8b4c9a3de7c8df04a9c9175c91e4fa87",
+      "result_snapshot": "versions/1534-10-after.json",
+      "result_sha256": "bf9500b9ad0deddd55b9e315b7628fba8b4c9a3de7c8df04a9c9175c91e4fa87"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "名越",
+      "reading": "なごえ",
+      "source_id": 13840,
+      "canvas": 610,
+      "source": "https://kotobank.jp/word/%E9%8E%8C%E5%80%89-466181",
+      "source_snapshot": "references/kamakura.html",
+      "source_sha256": "5d7c0e7795c4c0a00378a5a07124a7aff08cd023078854e3a3b1c512a411fca4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本13840の「名越邊」と既刊第423話の典拠控え（日本大百科全書「鎌倉〔市〕」の「名越(なごえ)切通」）を照合。読みに用い、地点を切通と比定しない。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13840,
+      "canvas": 610,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊申",
+      "reading": "つちのえさる",
+      "source_id": 13840,
+      "canvas": 610,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "bf9500b9ad0deddd55b9e315b7628fba8b4c9a3de7c8df04a9c9175c91e4fa87",
+  "image": {
+    "file": "1534-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "記事は処刑の場所を名越のあたりとする（山道の想像図）。",
+    "alt": "木の生えた低い山の間を、誰もいない土の道が曲がっていく。くらんぽ版『吾妻鏡』第1534話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      610
+    ],
+    "scan_sha256": {
+      "610": "685e0b1af0e51c69b97a1600f19ad90765947e85177be329d9b28bd0d7f9d089"
+    },
+    "evidence_file": "1534-facsimile-review.md",
+    "evidence_sha256": "c5951ed3f9941040cdd775aa632b56f5fcb67e240bfb12ce743c8b498eca9575",
+    "findings": "610右77頁3〜5列を実見。廿日戊申、遠江守伴類五人、名越邊、刎首と五人を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c9d30e0a0bea4463a792340f010603dc346f8eea9ab54225faa7a06f0c00186d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

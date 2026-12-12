@@ -1,0 +1,302 @@
+{
+  "number": 1547,
+  "title": "一条前黄門の使者が京都から着く",
+  "sections": [
+    {
+      "date": "閏八月十六日",
+      "heading": "閏八月十六日",
+      "weather": "癸酉",
+      "source_start": 13898,
+      "source_end": 13900,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "一条<ruby>前<rt>さき</rt></ruby>の<ruby>黄門<rt>こうもん</rt></ruby>の使者が、京都から到着した。",
+          "source_ids": [
+            13898
+          ],
+          "source_spans": [
+            {
+              "source_id": 13898,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "使者は、さる二日、前黄門が病のため、かねての願いを遂げたと伝えたという。今年、四十八歳だという。",
+          "source_ids": [
+            13898,
+            13899
+          ],
+          "source_spans": [
+            {
+              "source_id": 13898,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 13899,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "近くに仕えていた三兵衛尉<ruby>兼経<rt>かねつね</rt></ruby>、<ruby>小舎人<rt>こどねり</rt></ruby>の荒四郎らが出家したという。",
+          "source_ids": [
+            13899,
+            13900
+          ],
+          "source_spans": [
+            {
+              "source_id": 13899,
+              "start": 25,
+              "end": 27
+            },
+            {
+              "source_id": 13900,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「前黄門」は中納言を務めた人への呼び方。底本は前黄門が「素懐を遂げた」と記し、近侍らについては「出家」と明記する。",
+    "閏八月十六日の干支は<ruby>癸酉<rt>みずのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612\">底本612コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "一条前黄門の使者が京都から着く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）閏八月十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年閏八月十六日",
+  "date_label": "建久五年（一一九四）閏八月十六日",
+  "summary": "京都から着いた使者が、一条前黄門が病のため年来の願いを遂げたと伝えた。近侍らの出家も記される。",
+  "source_start": 13898,
+  "source_end": 13900,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "612左82頁1〜3列を実見。十六日癸酉、去／二日、四十八、三兵衛尉・小舎人の順。",
+      "target_snapshot": "versions/1547-01-before.json",
+      "target": "65b97a9788b7e41455e0c7167332ffc2e4cd006e70998d550d4a5f2d825774ed",
+      "result_snapshot": "versions/1547-01-after.json",
+      "result_sha256": "65b97a9788b7e41455e0c7167332ffc2e4cd006e70998d550d4a5f2d825774ed"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使者の着到、使者の報告と年齢、近侍の出家の三段にした。",
+      "target_snapshot": "versions/1547-02-before.json",
+      "target": "65b97a9788b7e41455e0c7167332ffc2e4cd006e70998d550d4a5f2d825774ed",
+      "result_snapshot": "versions/1547-02-after.json",
+      "result_sha256": "159f28cbef9e5f6732338d121b8c73ca79e66c3f72deaa106c88d76bac396260"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使者の着到が十六日、報告された日の二日と別であることを確認。",
+      "target_snapshot": "versions/1547-03-before.json",
+      "target": "159f28cbef9e5f6732338d121b8c73ca79e66c3f72deaa106c88d76bac396260",
+      "result_snapshot": "versions/1547-03-after.json",
+      "result_sha256": "159f28cbef9e5f6732338d121b8c73ca79e66c3f72deaa106c88d76bac396260"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "素懐を宿願とし、前黄門についての動詞に死去や出家を加えない。",
+      "target_snapshot": "versions/1547-04-before.json",
+      "target": "159f28cbef9e5f6732338d121b8c73ca79e66c3f72deaa106c88d76bac396260",
+      "result_snapshot": "versions/1547-04-after.json",
+      "result_sha256": "fb4731664aa7473c208afe6b6f7f0c27acae69b1e6f2fc96651091179ea07010"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「今年四十八」と小字の云云の位置を再確認した。",
+      "target_snapshot": "versions/1547-05-before.json",
+      "target": "fb4731664aa7473c208afe6b6f7f0c27acae69b1e6f2fc96651091179ea07010",
+      "result_snapshot": "versions/1547-05-after.json",
+      "result_sha256": "fb4731664aa7473c208afe6b6f7f0c27acae69b1e6f2fc96651091179ea07010"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "兼経、荒四郎らを近侍として示し、前黄門と別の文にした。",
+      "target_snapshot": "versions/1547-06-before.json",
+      "target": "fb4731664aa7473c208afe6b6f7f0c27acae69b1e6f2fc96651091179ea07010",
+      "result_snapshot": "versions/1547-06-after.json",
+      "result_sha256": "fafa4e125572c713df02a1aeea3dc8952562820d8c86837f0aadb70ee23f0d25"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "兼経と小舎人の傍訓を確認し、荒四郎の未確認の読みは付さなかった。",
+      "target_snapshot": "versions/1547-07-before.json",
+      "target": "fafa4e125572c713df02a1aeea3dc8952562820d8c86837f0aadb70ee23f0d25",
+      "result_snapshot": "versions/1547-07-after.json",
+      "result_sha256": "5434acc84eb66f2f8078181700ac91976e2b8cbe90d6486e36f7a4e9c8e91e84"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻中の呼称の一条前黄門を題に使った。",
+      "target_snapshot": "versions/1547-08-before.json",
+      "target": "5434acc84eb66f2f8078181700ac91976e2b8cbe90d6486e36f7a4e9c8e91e84",
+      "result_snapshot": "versions/1547-08-after.json",
+      "result_sha256": "8187de254b75c6dfe3648bf31dc89ce3c8776825b935579976d17608238e1a07"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「病のため」を使者が伝えた内容に限った。",
+      "target_snapshot": "versions/1547-09-before.json",
+      "target": "8187de254b75c6dfe3648bf31dc89ce3c8776825b935579976d17608238e1a07",
+      "result_snapshot": "versions/1547-09-after.json",
+      "result_sha256": "c049a31f6f4f2b9489b07d477086a1b4ec58cb0b7906c2675bea95f0449f0844"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "70字のすべてを三段に対応させ、次の廿一日を含まない。",
+      "target_snapshot": "versions/1547-10-before.json",
+      "target": "c049a31f6f4f2b9489b07d477086a1b4ec58cb0b7906c2675bea95f0449f0844",
+      "result_snapshot": "versions/1547-10-after.json",
+      "result_sha256": "c049a31f6f4f2b9489b07d477086a1b4ec58cb0b7906c2675bea95f0449f0844"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "前",
+      "reading": "さき",
+      "source_id": 13898,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "前の傍訓サキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "黄門",
+      "reading": "こうもん",
+      "source_id": 13898,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓クワウモンを現代の仮名にした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "兼経",
+      "reading": "かねつね",
+      "source_id": 13900,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カネツネ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "小舎人",
+      "reading": "こどねり",
+      "source_id": 13900,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓コドネリ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13898,
+      "canvas": 612,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸酉",
+      "reading": "みずのととり",
+      "source_id": 13898,
+      "canvas": 612,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c049a31f6f4f2b9489b07d477086a1b4ec58cb0b7906c2675bea95f0449f0844",
+  "image": {
+    "file": "1547-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "近くに仕えた兼経、荒四郎らが出家したと伝わる（旅支度の想像図）。",
+    "alt": "木の床に無地の濃い布がたたまれ、その隣に小さな袋がある。くらんぽ版『吾妻鏡』第1547話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      612
+    ],
+    "scan_sha256": {
+      "612": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21"
+    },
+    "evidence_file": "1547-facsimile-review.md",
+    "evidence_sha256": "ce22beaf1cf77c41fe566fe5efe7c5a9340d79436efd14e64b69b353471c3968",
+    "findings": "612左82頁1〜3列を実見。十六日癸酉、去／二日、四十八、三兵衛尉・小舎人の順。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ee33f1507df24e4fd7727da382fa147040bb4d0a978e29d0f3fb35dc523ca25b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

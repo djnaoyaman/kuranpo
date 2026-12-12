@@ -1,0 +1,285 @@
+{
+  "number": 1551,
+  "title": "東大寺供養の布施に充てる費用が京都へ送られる",
+  "sections": [
+    {
+      "date": "九月二日",
+      "heading": "九月二日",
+      "weather": "己丑",
+      "source_start": 13908,
+      "source_end": 13910,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "九月大。東大寺の供養で布施に充てる費用が、京都へ送られた。",
+          "source_ids": [
+            13908,
+            13909
+          ],
+          "source_spans": [
+            {
+              "source_id": 13908,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 13909,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>仲業<rt>なかなり</rt></ruby>と<ruby>行政<rt>ゆきまさ</rt></ruby>らが奉行を務め、使いに立つ<ruby>雑色<rt>ざっしき</rt></ruby>の<ruby>時沢清常<rt>ときざわきよつね</rt></ruby>に送り状を渡した。",
+          "source_ids": [
+            13910
+          ],
+          "source_spans": [
+            {
+              "source_id": 13910,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「九月大」が月の見出しで、次列が二日の記事。「時沢清常」は刊本「時澤清常」の表記を取った。公式の標準欄は「清経」。比較本の末尾には「云々」がある。",
+    "送り状が渡されたことが記され、文面や金額は見えない。",
+    "九月二日の干支は<ruby>己丑<rt>つちのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612\">底本612コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613\">底本613コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "東大寺供養の布施に充てる費用が京都へ送られる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）九月二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年九月二日",
+  "date_label": "建久五年（一一九四）九月二日",
+  "summary": "東大寺供養の布施にあてる費用が京都へ送られ、奉行を務める仲業と行政らが、使いの時沢清常に送り状を渡した。",
+  "source_start": 13908,
+  "source_end": 13910,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "612左82頁11〜12列と613右83頁初列を実見。九月大と二日己丑、京都への送付を照合した。",
+      "target_snapshot": "versions/1551-01-before.json",
+      "target": "5a95dbc9b868fc55aae6caf56444b90799d129b8411d0dc409896f663e57deb2",
+      "result_snapshot": "versions/1551-01-after.json",
+      "result_sha256": "5a95dbc9b868fc55aae6caf56444b90799d129b8411d0dc409896f663e57deb2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "見出しと送付を第一段、奉行・使いと送り状を第二段にした。",
+      "target_snapshot": "versions/1551-02-before.json",
+      "target": "5a95dbc9b868fc55aae6caf56444b90799d129b8411d0dc409896f663e57deb2",
+      "result_snapshot": "versions/1551-02-after.json",
+      "result_sha256": "9b6a2332c05c9faac4b3953084c2bdb523135221dc7641b82ec89638bd0a3dc0"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「東大寺供養御布施用途」を連ねて確認し、供養そのものが当日に行われたとはしない。",
+      "target_snapshot": "versions/1551-03-before.json",
+      "target": "9b6a2332c05c9faac4b3953084c2bdb523135221dc7641b82ec89638bd0a3dc0",
+      "result_snapshot": "versions/1551-03-after.json",
+      "result_sha256": "9b6a2332c05c9faac4b3953084c2bdb523135221dc7641b82ec89638bd0a3dc0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "用途は布施にあてる費用とし、金額を補わなかった。",
+      "target_snapshot": "versions/1551-04-before.json",
+      "target": "9b6a2332c05c9faac4b3953084c2bdb523135221dc7641b82ec89638bd0a3dc0",
+      "result_snapshot": "versions/1551-04-after.json",
+      "result_sha256": "bc3dfda9ea7e59c387016f63f9237cc1318ca00da99da318d6b36f4152f8016a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻末側に回った列の「時澤清常」と標準欄の清経の差を確認した。",
+      "target_snapshot": "versions/1551-05-before.json",
+      "target": "bc3dfda9ea7e59c387016f63f9237cc1318ca00da99da318d6b36f4152f8016a",
+      "result_snapshot": "versions/1551-05-after.json",
+      "result_sha256": "bc3dfda9ea7e59c387016f63f9237cc1318ca00da99da318d6b36f4152f8016a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「下送文」は使者に送り状を渡したこととした。",
+      "target_snapshot": "versions/1551-06-before.json",
+      "target": "bc3dfda9ea7e59c387016f63f9237cc1318ca00da99da318d6b36f4152f8016a",
+      "result_snapshot": "versions/1551-06-after.json",
+      "result_sha256": "5839b8bb6996ff259887ac1dc2f142b16efd7822f7e480540eb8b83e75f380e3"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "仲業、行政、雑色、時沢清常の傍訓を再照合した。",
+      "target_snapshot": "versions/1551-07-before.json",
+      "target": "5839b8bb6996ff259887ac1dc2f142b16efd7822f7e480540eb8b83e75f380e3",
+      "result_snapshot": "versions/1551-07-after.json",
+      "result_sha256": "ec854e26d403315373ed0f3c620e6716cdc5eb12cbceb8919c6573cec1297408"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文末に比較本の云々を取り込まず、注に分けた。",
+      "target_snapshot": "versions/1551-08-before.json",
+      "target": "ec854e26d403315373ed0f3c620e6716cdc5eb12cbceb8919c6573cec1297408",
+      "result_snapshot": "versions/1551-08-after.json",
+      "result_sha256": "13b2235f03f2e631c6a5f9ae8dc0ff3bf78aafb1a194f2fab4ce3143c7c91ec5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "人名の二者と使者の別を保ち、送り状の文面を推測しない。",
+      "target_snapshot": "versions/1551-09-before.json",
+      "target": "13b2235f03f2e631c6a5f9ae8dc0ff3bf78aafb1a194f2fab4ce3143c7c91ec5",
+      "result_snapshot": "versions/1551-09-after.json",
+      "result_sha256": "ea62333cea42e0267ea35902233962f5d963dcfecc1becac23a3bd438ecd5445"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "49字と、次の三日庚寅との区切りを確認した。",
+      "target_snapshot": "versions/1551-10-before.json",
+      "target": "ea62333cea42e0267ea35902233962f5d963dcfecc1becac23a3bd438ecd5445",
+      "result_snapshot": "versions/1551-10-after.json",
+      "result_sha256": "ea62333cea42e0267ea35902233962f5d963dcfecc1becac23a3bd438ecd5445"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "仲業",
+      "reading": "なかなり",
+      "source_id": 13910,
+      "canvas": 613,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613",
+      "source_snapshot": "references/613.jpg",
+      "source_sha256": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ナカナリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 13910,
+      "canvas": 613,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613",
+      "source_snapshot": "references/613.jpg",
+      "source_sha256": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ユキマサ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "雑色",
+      "reading": "ざっしき",
+      "source_id": 13910,
+      "canvas": 613,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613",
+      "source_snapshot": "references/613.jpg",
+      "source_sha256": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ザツシキ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "時沢清常",
+      "reading": "ときざわきよつね",
+      "source_id": 13910,
+      "canvas": 613,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613",
+      "source_snapshot": "references/613.jpg",
+      "source_sha256": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキザワ・キヨツネ。清常が刊本の刻字。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13909,
+      "canvas": 612,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 13909,
+      "canvas": 612,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ea62333cea42e0267ea35902233962f5d963dcfecc1becac23a3bd438ecd5445",
+  "image": {
+    "file": "1551-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "布施の費用が送られ、使いには送り状が渡された（送り状の想像図）。",
+    "alt": "無地の折り文と木の文箱が低い台に置かれている。くらんぽ版『吾妻鏡』第1551話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      612,
+      613
+    ],
+    "scan_sha256": {
+      "612": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "613": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67"
+    },
+    "evidence_file": "1551-facsimile-review.md",
+    "evidence_sha256": "5b564533c5212e9945236b2db533d5970eafd326bb0e51d41a948954ffe992f6",
+    "findings": "612左82頁11〜12列と613右83頁初列を実見。九月大と二日己丑、京都への送付を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1ac2606e950791faa3d5374173090aff944b980def4232b92006fa0e62b9e955",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

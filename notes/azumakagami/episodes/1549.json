@@ -1,0 +1,256 @@
+{
+  "number": 1549,
+  "title": "甘縄宮に参り、帰りに盛長の家へ寄る",
+  "sections": [
+    {
+      "date": "閏八月二十二日",
+      "heading": "閏八月二十二日",
+      "weather": "己卯",
+      "source_start": 13903,
+      "source_end": 13904,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は<ruby>甘縄<rt>あまなわ</rt></ruby>の宮にお参りになった。小字に「伊勢の別宮」と記す。",
+          "source_ids": [
+            13903
+          ],
+          "source_spans": [
+            {
+              "source_id": 13903,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "お帰りの途中で、藤九郎<ruby>盛長<rt>もりなが</rt></ruby>の家にお入りになったという。",
+          "source_ids": [
+            13903,
+            13904
+          ],
+          "source_spans": [
+            {
+              "source_id": 13903,
+              "start": 21,
+              "end": 23
+            },
+            {
+              "source_id": 13904,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "甘縄の刊本傍訓は「タマナワ」。比較訓および本版で確認済みの訓に従って、訳には「あまなわ」と添えた。",
+    "閏八月二十二日の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612\">底本612コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "甘縄宮に参り、帰りに盛長の家へ寄る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）閏八月二十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年閏八月二十二日",
+  "date_label": "建久五年（一一九四）閏八月二十二日",
+  "summary": "将軍家は甘縄宮にお参りになり、帰りに藤九郎盛長の家にお入りになった。刊本には甘縄宮の脇に伊勢の別宮とある。",
+  "source_start": 13903,
+  "source_end": 13904,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "612左82頁6〜7列で、廿二日、己卯、甘縄宮、伊勢別宮の小字を実見。",
+      "target_snapshot": "versions/1549-01-before.json",
+      "target": "5f1c94718f32934103752b9925cc32a34f23c59c79677a02342e3ed738cc04ea",
+      "result_snapshot": "versions/1549-01-after.json",
+      "result_sha256": "5f1c94718f32934103752b9925cc32a34f23c59c79677a02342e3ed738cc04ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣と帰路の行動の二段にし、小字は参詣に添えた。",
+      "target_snapshot": "versions/1549-02-before.json",
+      "target": "5f1c94718f32934103752b9925cc32a34f23c59c79677a02342e3ed738cc04ea",
+      "result_snapshot": "versions/1549-02-after.json",
+      "result_sha256": "dd47fd552c9fc7ffbf0ef1122ac2929bd478303b14e4639e81bc48cff415df95"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「還／向」は列をまたぐ復路の語、「入御」は盛長の家への動作と確認。",
+      "target_snapshot": "versions/1549-03-before.json",
+      "target": "dd47fd552c9fc7ffbf0ef1122ac2929bd478303b14e4639e81bc48cff415df95",
+      "result_snapshot": "versions/1549-03-after.json",
+      "result_sha256": "dd47fd552c9fc7ffbf0ef1122ac2929bd478303b14e4639e81bc48cff415df95"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰路の滞在時間・目的地の追加は見送った。",
+      "target_snapshot": "versions/1549-04-before.json",
+      "target": "dd47fd552c9fc7ffbf0ef1122ac2929bd478303b14e4639e81bc48cff415df95",
+      "result_snapshot": "versions/1549-04-after.json",
+      "result_sha256": "cb950d0d4ca957fb6df26f02e88a124fa1ba235c5fdb86bc31a3a2e8766565f9"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "甘縄のタマナワと既刊のあまなわ、盛長のモリナカの傍訓を再確認。",
+      "target_snapshot": "versions/1549-05-before.json",
+      "target": "cb950d0d4ca957fb6df26f02e88a124fa1ba235c5fdb86bc31a3a2e8766565f9",
+      "result_snapshot": "versions/1549-05-after.json",
+      "result_sha256": "cb950d0d4ca957fb6df26f02e88a124fa1ba235c5fdb86bc31a3a2e8766565f9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "盛長の家にお入りとし、参詣した所との区別を保った。",
+      "target_snapshot": "versions/1549-06-before.json",
+      "target": "cb950d0d4ca957fb6df26f02e88a124fa1ba235c5fdb86bc31a3a2e8766565f9",
+      "result_snapshot": "versions/1549-06-after.json",
+      "result_sha256": "854c1b476b5ac626841f58c0dd1c1407426f31b6b51044fdf36b4db10f426ca9"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小字「伊勢別宮」を宮の異称と誤読せぬよう「小字に」と置いた。",
+      "target_snapshot": "versions/1549-07-before.json",
+      "target": "854c1b476b5ac626841f58c0dd1c1407426f31b6b51044fdf36b4db10f426ca9",
+      "result_snapshot": "versions/1549-07-after.json",
+      "result_sha256": "a75ddb8f54d3b05a375cac70f264dd3c4c08625b11305335d22d5f08c115b37b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に二つの行き先を順に置いた。",
+      "target_snapshot": "versions/1549-08-before.json",
+      "target": "a75ddb8f54d3b05a375cac70f264dd3c4c08625b11305335d22d5f08c115b37b",
+      "result_snapshot": "versions/1549-08-after.json",
+      "result_sha256": "a44fc1df31a07f35c6bceed65422b981a58626f23e92cfbdeff799e15547daeb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日は閏八月を継承し、刊本の廿二も日付照合票に示した。",
+      "target_snapshot": "versions/1549-09-before.json",
+      "target": "a44fc1df31a07f35c6bceed65422b981a58626f23e92cfbdeff799e15547daeb",
+      "result_snapshot": "versions/1549-09-after.json",
+      "result_sha256": "f521eaab6b278787d29d31182920be221ec292e1833a84846ef919787d960976"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全39字、次の日条は廿八日乙酉。",
+      "target_snapshot": "versions/1549-10-before.json",
+      "target": "f521eaab6b278787d29d31182920be221ec292e1833a84846ef919787d960976",
+      "result_snapshot": "versions/1549-10-after.json",
+      "result_sha256": "f521eaab6b278787d29d31182920be221ec292e1833a84846ef919787d960976"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "甘縄",
+      "reading": "あまなわ",
+      "source_id": 13903,
+      "canvas": 612,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/1342-reading-ledger.json",
+      "source_sha256": "51a68f23e9a7ae5ddbe4ab62943bfd26706d197f922203d44292e929a584f209",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓タマナワと、第1342話で確認した比較訓あまなわを区別した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "盛長",
+      "reading": "もりなが",
+      "source_id": 13904,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓モリナカを現代の通常の読みで表記。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13903,
+      "canvas": 612,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 13903,
+      "canvas": 612,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "f521eaab6b278787d29d31182920be221ec292e1833a84846ef919787d960976",
+  "image": {
+    "file": "1549-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "甘縄の宮からの帰りに、盛長の家に立ち寄ったと伝わる（家の庭の想像図）。",
+    "alt": "土の小道の先に、木の門と家のひさしが見える。くらんぽ版『吾妻鏡』第1549話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      612
+    ],
+    "scan_sha256": {
+      "612": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21"
+    },
+    "evidence_file": "1549-facsimile-review.md",
+    "evidence_sha256": "d51f370bd1c350fd887b44ba7ff41815021035fe34e0ea41359b3714cc1fc9ae",
+    "findings": "612左82頁6〜7列で、廿二日、己卯、甘縄宮、伊勢別宮の小字を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1ac2606e950791faa3d5374173090aff944b980def4232b92006fa0e62b9e955",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

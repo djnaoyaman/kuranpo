@@ -1,0 +1,283 @@
+{
+  "number": 1553,
+  "title": "三崎の別業で若宮の者が舞い、小笠懸が行われる",
+  "sections": [
+    {
+      "date": "九月六日",
+      "heading": "九月六日",
+      "weather": "癸巳",
+      "source_start": 13912,
+      "source_end": 13913,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は三浦の<ruby>三崎<rt>みさき</rt></ruby>にある別邸へおいでになった。",
+          "source_ids": [
+            13912
+          ],
+          "source_spans": [
+            {
+              "source_id": 13912,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "若宮の<ruby>垂髪<rt>すいはつ</rt></ruby>の者たちをお召しになった。舞の袖は雪がめぐるようにひるがえったという。",
+          "source_ids": [
+            13912,
+            13913
+          ],
+          "source_spans": [
+            {
+              "source_id": 13912,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 13913,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そのあと、<ruby>小笠懸<rt>こかさがけ</rt></ruby>の勝負があったという。",
+          "source_ids": [
+            13913
+          ],
+          "source_spans": [
+            {
+              "source_id": 13913,
+              "start": 14,
+              "end": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「垂髪」は髪を垂らした姿を示す呼び名。刊本の「迴雪」は、舞の袖を舞いめぐる雪にたとえた表現。",
+    "九月六日の干支は<ruby>癸巳<rt>みずのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613\">底本613コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "三崎の別業で若宮の者が舞い、小笠懸が行われる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）九月六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年九月六日",
+  "date_label": "建久五年（一一九四）九月六日",
+  "summary": "将軍家は三崎の別業においでになった。若宮の垂髪の者たちが舞い、その後、小笠懸の勝負があった。",
+  "source_start": 13912,
+  "source_end": 13913,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "613右83頁3〜4列を実見。六日癸巳、三浦三崎別業、若宮垂髪と二つの云云の位置。",
+      "target_snapshot": "versions/1553-01-before.json",
+      "target": "bfe58e315733a8a78c508cd8475044bdb1f28ed7825e104d49bd46dd1556a7f7",
+      "result_snapshot": "versions/1553-01-after.json",
+      "result_sha256": "bfe58e315733a8a78c508cd8475044bdb1f28ed7825e104d49bd46dd1556a7f7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着、舞、小笠懸の三段とした。",
+      "target_snapshot": "versions/1553-02-before.json",
+      "target": "bfe58e315733a8a78c508cd8475044bdb1f28ed7825e104d49bd46dd1556a7f7",
+      "result_snapshot": "versions/1553-02-after.json",
+      "result_sha256": "4287d7b748aaff91fed97d7eb957d15483f27e184ac2ea30cb39c219e6c41082"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「被召」は若宮の垂髪らを召すところにつなぎ、別邸の語と誤結合しない。",
+      "target_snapshot": "versions/1553-03-before.json",
+      "target": "4287d7b748aaff91fed97d7eb957d15483f27e184ac2ea30cb39c219e6c41082",
+      "result_snapshot": "versions/1553-03-after.json",
+      "result_sha256": "4287d7b748aaff91fed97d7eb957d15483f27e184ac2ea30cb39c219e6c41082"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "別業を別邸とし、三浦の三崎にあることだけを示した。",
+      "target_snapshot": "versions/1553-04-before.json",
+      "target": "4287d7b748aaff91fed97d7eb957d15483f27e184ac2ea30cb39c219e6c41082",
+      "result_snapshot": "versions/1553-04-after.json",
+      "result_sha256": "fb9c264954c59a0618dc95d979c6d4bbe21253f50dc5acae08737f100cee043e"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「翻迴雪袖」と「其後小笠懸勝負」を分けた。",
+      "target_snapshot": "versions/1553-05-before.json",
+      "target": "fb9c264954c59a0618dc95d979c6d4bbe21253f50dc5acae08737f100cee043e",
+      "result_snapshot": "versions/1553-05-after.json",
+      "result_sha256": "fb9c264954c59a0618dc95d979c6d4bbe21253f50dc5acae08737f100cee043e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雪の比喩は舞の袖を述べ、降雪記事にしなかった。",
+      "target_snapshot": "versions/1553-06-before.json",
+      "target": "fb9c264954c59a0618dc95d979c6d4bbe21253f50dc5acae08737f100cee043e",
+      "result_snapshot": "versions/1553-06-after.json",
+      "result_sha256": "bab15a99ea64766f9e4cf14acec823a9cb16c41bb6beaac58926ab3e32a15fc6"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "垂髪スイハツと小笠懸コカサカゲの傍訓を確認。",
+      "target_snapshot": "versions/1553-07-before.json",
+      "target": "bab15a99ea64766f9e4cf14acec823a9cb16c41bb6beaac58926ab3e32a15fc6",
+      "result_snapshot": "versions/1553-07-after.json",
+      "result_sha256": "a67abf05595d31dc686d5e8c5c6f790840c064b21d5dd47df4b6642d5b36c8fa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に若宮の者たちが舞ったことと競技の順を示した。",
+      "target_snapshot": "versions/1553-08-before.json",
+      "target": "a67abf05595d31dc686d5e8c5c6f790840c064b21d5dd47df4b6642d5b36c8fa",
+      "result_snapshot": "versions/1553-08-after.json",
+      "result_sha256": "eeb55eb51d68e943bf19e7a2c3736d71f35adb2fc489ad84f2307efbf7e403ba"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "勝負に勝者や射手の名を補わなかった。",
+      "target_snapshot": "versions/1553-09-before.json",
+      "target": "eeb55eb51d68e943bf19e7a2c3736d71f35adb2fc489ad84f2307efbf7e403ba",
+      "result_snapshot": "versions/1553-09-after.json",
+      "result_sha256": "d622b4f97e7ccbfe462827480df4878ee77fb9672a42f6d8e5d752a95f537d32"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "46字を覆い、次の十一日永福寺の位置を確認。",
+      "target_snapshot": "versions/1553-10-before.json",
+      "target": "d622b4f97e7ccbfe462827480df4878ee77fb9672a42f6d8e5d752a95f537d32",
+      "result_snapshot": "versions/1553-10-after.json",
+      "result_sha256": "d622b4f97e7ccbfe462827480df4878ee77fb9672a42f6d8e5d752a95f537d32"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三崎",
+      "reading": "みさき",
+      "source_id": 13912,
+      "canvas": 613,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613",
+      "source_snapshot": "references/613.jpg",
+      "source_sha256": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ミサキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "垂髪",
+      "reading": "すいはつ",
+      "source_id": 13913,
+      "canvas": 613,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613",
+      "source_snapshot": "references/613.jpg",
+      "source_sha256": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓スイハツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "小笠懸",
+      "reading": "こかさがけ",
+      "source_id": 13913,
+      "canvas": 613,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/613",
+      "source_snapshot": "references/613.jpg",
+      "source_sha256": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓コカサカゲ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13912,
+      "canvas": 613,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸巳",
+      "reading": "みずのとみ",
+      "source_id": 13912,
+      "canvas": 613,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "d622b4f97e7ccbfe462827480df4878ee77fb9672a42f6d8e5d752a95f537d32",
+  "image": {
+    "file": "1553-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "三崎で若宮の者が舞い、袖が雪のようにひるがえったと伝わる（舞の想像図）。",
+    "alt": "横を向いた小さな人影の白い袖が、木立を背景に広がっている。くらんぽ版『吾妻鏡』第1553話の挿絵",
+    "focus_y": 0.49
+  },
+  "scan_verification": {
+    "scans": [
+      613
+    ],
+    "scan_sha256": {
+      "613": "7eb8cd2c65c1d6841aad75eec7da1311f270a451915563211bb5e3840a672e67"
+    },
+    "evidence_file": "1553-facsimile-review.md",
+    "evidence_sha256": "3dacae76928cc61d0692ca372451eb22249f1cab63cbd6cd32a8a92db9c5c439",
+    "findings": "613右83頁3〜4列を実見。六日癸巳、三浦三崎別業、若宮垂髪と二つの云云の位置。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6575eb9396ef0b0df2900bc073d13f91441744206031d877497e67e1bbfbb685",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,236 @@
+{
+  "number": 1542,
+  "title": "江間殿が義定朝臣の屋敷地を拝領する",
+  "sections": [
+    {
+      "date": "閏八月七日",
+      "heading": "閏八月七日",
+      "weather": "甲子",
+      "source_start": 13875,
+      "source_end": 13875,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>義定<rt>よしさだ</rt></ruby>朝臣が残した屋敷地を、<ruby>江間殿<rt>えまどの</rt></ruby>が拝領された。",
+          "source_ids": [
+            13875
+          ],
+          "source_spans": [
+            {
+              "source_id": 13875,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「跡屋地」は義定朝臣の屋敷の敷地を指す。建物についての記載はない。",
+    "閏八月七日の干支は<ruby>甲子<rt>きのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/611\">底本611コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "江間殿が義定朝臣の屋敷地を拝領する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）閏八月七日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年閏八月七日",
+  "date_label": "建久五年（一一九四）閏八月七日",
+  "summary": "義定朝臣が残した屋敷地は、江間殿が拝領された。",
+  "source_start": 13875,
+  "source_end": 13875,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "611左80頁2列の七日甲子、義定朝臣、跡屋地、江間殿を逐字照合。",
+      "target_snapshot": "versions/1542-01-before.json",
+      "target": "2c6f7a93fa58717ec3579edc4e37c8ab0be94943f53608a3d90871748a699566",
+      "result_snapshot": "versions/1542-01-after.json",
+      "result_sha256": "2c6f7a93fa58717ec3579edc4e37c8ab0be94943f53608a3d90871748a699566"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "短い譲与記事として一段にした。",
+      "target_snapshot": "versions/1542-02-before.json",
+      "target": "2c6f7a93fa58717ec3579edc4e37c8ab0be94943f53608a3d90871748a699566",
+      "result_snapshot": "versions/1542-02-after.json",
+      "result_sha256": "d8b551eca6af29628d0cae0410b737af0ef3a17f824b397393496123180fe732"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "跡・屋・地の並びと、江間殿が主語になる助字を見直した。",
+      "target_snapshot": "versions/1542-03-before.json",
+      "target": "d8b551eca6af29628d0cae0410b737af0ef3a17f824b397393496123180fe732",
+      "result_snapshot": "versions/1542-03-after.json",
+      "result_sha256": "d8b551eca6af29628d0cae0410b737af0ef3a17f824b397393496123180fe732"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "屋地を屋敷地とし、建物の引き渡しは書かない。",
+      "target_snapshot": "versions/1542-04-before.json",
+      "target": "d8b551eca6af29628d0cae0410b737af0ef3a17f824b397393496123180fe732",
+      "result_snapshot": "versions/1542-04-after.json",
+      "result_sha256": "117ef3175ecd89588c7b5a3f3c18f55dd1cb4bf576708c7e9fa94c29b01faf13"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義定と江間殿の傍訓、甲のキノヱを確認。",
+      "target_snapshot": "versions/1542-05-before.json",
+      "target": "117ef3175ecd89588c7b5a3f3c18f55dd1cb4bf576708c7e9fa94c29b01faf13",
+      "result_snapshot": "versions/1542-05-after.json",
+      "result_sha256": "117ef3175ecd89588c7b5a3f3c18f55dd1cb4bf576708c7e9fa94c29b01faf13"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「拝領された」として江間殿の敬意を保持。",
+      "target_snapshot": "versions/1542-06-before.json",
+      "target": "117ef3175ecd89588c7b5a3f3c18f55dd1cb4bf576708c7e9fa94c29b01faf13",
+      "result_snapshot": "versions/1542-06-after.json",
+      "result_sha256": "5d87164fcd171a8d78ddbaa1a0ecb0265eb38b072d2585f4a9eeca1f9e22d279"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廿や月見出しの加筆はせず、日付に閏八月を継承。",
+      "target_snapshot": "versions/1542-07-before.json",
+      "target": "5d87164fcd171a8d78ddbaa1a0ecb0265eb38b072d2585f4a9eeca1f9e22d279",
+      "result_snapshot": "versions/1542-07-after.json",
+      "result_sha256": "6b3663c14605053ed4d7758a1ee05b0a597fe9829b88e5b1499e61a1bad023fc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義定朝臣の朝臣を残し、江間殿の別名は加えない。",
+      "target_snapshot": "versions/1542-08-before.json",
+      "target": "6b3663c14605053ed4d7758a1ee05b0a597fe9829b88e5b1499e61a1bad023fc",
+      "result_snapshot": "versions/1542-08-after.json",
+      "result_sha256": "156e3605e952f8747576c1cdcbae6e58748d0af010774cb132e27541a0d191de"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "拝領の背景や土地の範囲を推測しない。",
+      "target_snapshot": "versions/1542-09-before.json",
+      "target": "156e3605e952f8747576c1cdcbae6e58748d0af010774cb132e27541a0d191de",
+      "result_snapshot": "versions/1542-09-after.json",
+      "result_sha256": "36a4607e1fb45b6a4866ffc15f691ab83b17398d4d53af57c747a085cc151875"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "23字を照合し、八日条の仏事の結願を入れない。",
+      "target_snapshot": "versions/1542-10-before.json",
+      "target": "36a4607e1fb45b6a4866ffc15f691ab83b17398d4d53af57c747a085cc151875",
+      "result_snapshot": "versions/1542-10-after.json",
+      "result_sha256": "36a4607e1fb45b6a4866ffc15f691ab83b17398d4d53af57c747a085cc151875"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義定",
+      "reading": "よしさだ",
+      "source_id": 13875,
+      "canvas": 611,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/611",
+      "source_snapshot": "references/611.jpg",
+      "source_sha256": "2ce5419ac4c8c72ea984332aafab036a3dff5df5bfb6f85bbd2253694d435f0b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシサダ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "江間殿",
+      "reading": "えまどの",
+      "source_id": 13875,
+      "canvas": 611,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/611",
+      "source_snapshot": "references/611.jpg",
+      "source_sha256": "2ce5419ac4c8c72ea984332aafab036a3dff5df5bfb6f85bbd2253694d435f0b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓エマドノ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13875,
+      "canvas": 611,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲子",
+      "reading": "きのえね",
+      "source_id": 13875,
+      "canvas": 611,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "36a4607e1fb45b6a4866ffc15f691ab83b17398d4d53af57c747a085cc151875",
+  "image": {
+    "file": "1542-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "江間殿は義定朝臣が残した屋敷地を拝領した（屋敷地の想像図）。",
+    "alt": "草のまばらな土地の端に低い枝垣があり、その先に木々と山が見える。くらんぽ版『吾妻鏡』第1542話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      611
+    ],
+    "scan_sha256": {
+      "611": "2ce5419ac4c8c72ea984332aafab036a3dff5df5bfb6f85bbd2253694d435f0b"
+    },
+    "evidence_file": "1542-facsimile-review.md",
+    "evidence_sha256": "0b2fcecf9771427c6f4314d19ee472afb2cbf8f1d080eb9805775de6f889cd0d",
+    "findings": "611左80頁2列の七日甲子、義定朝臣、跡屋地、江間殿を逐字照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "73d82f932aae95577eeeb7dd9a94a089109dfb68d80ade75db6575b5419a9814",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

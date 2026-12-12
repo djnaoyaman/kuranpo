@@ -1,0 +1,256 @@
+{
+  "number": 1606,
+  "title": "将軍家が三崎の港を訪れ、船の上で遊興する",
+  "sections": [
+    {
+      "date": "正月二十五日",
+      "heading": "正月二十五日",
+      "weather": "辛亥",
+      "source_start": 14163,
+      "source_end": 14164,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家が三浦の<ruby>三崎<rt>みさき</rt></ruby>の港においでになった。",
+          "source_ids": [
+            14163
+          ],
+          "source_spans": [
+            {
+              "source_id": 14163,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "船で遊興などがあったという。<ruby>義澄<rt>よしずみ</rt></ruby>の一族らが、食べ物を用意したという。",
+          "source_ids": [
+            14163,
+            14164
+          ],
+          "source_spans": [
+            {
+              "source_id": 14163,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "source_id": 14164,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「駄餉」は食事のために取りそろえたもの。底本には「ダコウ」と傍訓がある。食べ物の内容は記されない。",
+    "正月二十五日の干支は<ruby>辛亥<rt>かのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626\">底本626コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が三崎の港を訪れ、船の上で遊興する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）正月二十五日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年正月二十五日",
+  "date_label": "建久六年（一一九五）正月二十五日",
+  "summary": "将軍家が三崎の港へおいでになり、船上で遊興があった。三浦介義澄の一族らが食べ物を用意した。",
+  "source_start": 14163,
+  "source_end": 14164,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "626左3頁9〜10列を実見し、廿五日辛亥、三浦三崎津、船中を確認。",
+      "target_snapshot": "versions/1606-01-before.json",
+      "target": "d74555e5171eb0ced245c1456baec14125c0edeef5fb1a6558ec9906f2e77839",
+      "result_snapshot": "versions/1606-01-after.json",
+      "result_sha256": "d74555e5171eb0ced245c1456baec14125c0edeef5fb1a6558ec9906f2e77839"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "港への移動と船上の出来事を二段にした。",
+      "target_snapshot": "versions/1606-02-before.json",
+      "target": "d74555e5171eb0ced245c1456baec14125c0edeef5fb1a6558ec9906f2e77839",
+      "result_snapshot": "versions/1606-02-after.json",
+      "result_sha256": "eadc7695c80ed4b77ed20149117da735a7d30464ce50f5905ef2a1082ba612f9"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "有舩中／遊興等をつないで確認。",
+      "target_snapshot": "versions/1606-03-before.json",
+      "target": "eadc7695c80ed4b77ed20149117da735a7d30464ce50f5905ef2a1082ba612f9",
+      "result_snapshot": "versions/1606-03-after.json",
+      "result_sha256": "eadc7695c80ed4b77ed20149117da735a7d30464ce50f5905ef2a1082ba612f9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "津を港とし、船で港まで来たとは決めなかった。",
+      "target_snapshot": "versions/1606-04-before.json",
+      "target": "eadc7695c80ed4b77ed20149117da735a7d30464ce50f5905ef2a1082ba612f9",
+      "result_snapshot": "versions/1606-04-after.json",
+      "result_sha256": "00b734076fed57d4c0754aee558737c92d5c3962cb57b2c588476f8e626b308a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「義澄一族等」と儲駄餉、二つの云云を確認。",
+      "target_snapshot": "versions/1606-05-before.json",
+      "target": "00b734076fed57d4c0754aee558737c92d5c3962cb57b2c588476f8e626b308a",
+      "result_snapshot": "versions/1606-05-after.json",
+      "result_sha256": "00b734076fed57d4c0754aee558737c92d5c3962cb57b2c588476f8e626b308a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "駄餉を用意された食べ物とし、提供の時刻を特定しなかった。",
+      "target_snapshot": "versions/1606-06-before.json",
+      "target": "00b734076fed57d4c0754aee558737c92d5c3962cb57b2c588476f8e626b308a",
+      "result_snapshot": "versions/1606-06-after.json",
+      "result_sha256": "009a87df910967b6d5cced4dee82d25a3e7e23ac6be8b9085dfd22f130dc441c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三崎・義澄の傍訓を照合。",
+      "target_snapshot": "versions/1606-07-before.json",
+      "target": "009a87df910967b6d5cced4dee82d25a3e7e23ac6be8b9085dfd22f130dc441c",
+      "result_snapshot": "versions/1606-07-after.json",
+      "result_sha256": "0574288bcc9aa321f68350fea83b6a75ada44f1abdb9fec917d4531e33ce44d0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に港への訪問と船上の遊興を残した。",
+      "target_snapshot": "versions/1606-08-before.json",
+      "target": "0574288bcc9aa321f68350fea83b6a75ada44f1abdb9fec917d4531e33ce44d0",
+      "result_snapshot": "versions/1606-08-after.json",
+      "result_sha256": "8a88e0ae2100c0e4f0d2e16bfac4068c09d1aca381a2ba3d4f4bf7fbe7ee58d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "遊興の内容や食材を補わなかった。",
+      "target_snapshot": "versions/1606-09-before.json",
+      "target": "8a88e0ae2100c0e4f0d2e16bfac4068c09d1aca381a2ba3d4f4bf7fbe7ee58d3",
+      "result_snapshot": "versions/1606-09-after.json",
+      "result_sha256": "2208a2237fd3551b604020b8c2c864e7d4840b3d2f3b1ffddaa8f56b88c5c0b9"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "40字と次の廿七日を照合。 年表示を底本と再照合し、建久六年（一一九五）を見出しに確認。",
+      "target_snapshot": "versions/1606-10-before.json",
+      "target": "2208a2237fd3551b604020b8c2c864e7d4840b3d2f3b1ffddaa8f56b88c5c0b9",
+      "result_snapshot": "versions/1606-10-after.json",
+      "result_sha256": "2208a2237fd3551b604020b8c2c864e7d4840b3d2f3b1ffddaa8f56b88c5c0b9"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三崎",
+      "reading": "みさき",
+      "source_id": 14163,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ミサキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義澄",
+      "reading": "よしずみ",
+      "source_id": 14164,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシズミ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14163,
+      "canvas": 626,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛亥",
+      "reading": "かのとい",
+      "source_id": 14163,
+      "canvas": 626,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "2208a2237fd3551b604020b8c2c864e7d4840b3d2f3b1ffddaa8f56b88c5c0b9",
+  "image": {
+    "file": "1606-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "将軍家は三浦の三崎の港を訪れ、船で遊興などがあったという（港の想像図）。",
+    "alt": "波のおだやかな入江に小さな木の船が浮かび、対岸の岬が続く。くらんぽ版『吾妻鏡』第1606話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      626
+    ],
+    "scan_sha256": {
+      "626": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0"
+    },
+    "evidence_file": "1606-facsimile-review.md",
+    "evidence_sha256": "6965d5af8892a603277b50c33ad776d20d5d76bd75a9eba5aed460d39ea043ed",
+    "findings": "626左3頁9〜10列を実見し、廿五日辛亥、三浦三崎津、船中を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "80730c9a76f9485da1df7bdf05c151c87dbb141549b2ebfe61ea6bae14516e17",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

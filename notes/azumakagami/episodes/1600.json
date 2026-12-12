@@ -1,0 +1,269 @@
+{
+  "number": 1600,
+  "title": "将軍家が甘縄の盛長の家を訪れる",
+  "sections": [
+    {
+      "date": "正月四日",
+      "heading": "正月四日",
+      "weather": "庚寅",
+      "source_start": 14139,
+      "source_end": 14140,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は、藤九郎<ruby>盛長<rt>もりなが</rt></ruby>の<ruby>甘縄<rt>あまなわ</rt></ruby>の家にお入りになった。",
+          "source_ids": [
+            14139
+          ],
+          "source_spans": [
+            {
+              "source_id": 14139,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "三浦介の<ruby>義澄<rt>よしずみ</rt></ruby>らをお供に連れられたという。",
+          "source_ids": [
+            14139,
+            14140
+          ],
+          "source_spans": [
+            {
+              "source_id": 14139,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 14140,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の甘縄の傍訓は「タマナワ」。本版が比較訓で確認した「あまなわ」を添えた。",
+    "正月四日の干支は<ruby>庚寅<rt>かのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/625\">底本625コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が甘縄の盛長の家を訪れる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）正月四日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年正月四日",
+  "date_label": "建久六年（一一九五）正月四日",
+  "summary": "将軍家は、藤九郎盛長の甘縄の家にお入りになった。三浦介義澄らをお供に連れられたという。",
+  "source_start": 14139,
+  "source_end": 14140,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "625左1頁9〜10列を実見。四日庚寅、藤九郎盛長、甘縄の家、三浦介義澄。",
+      "target_snapshot": "versions/1600-01-before.json",
+      "target": "7b8817c1ee9a370072901d85b05e327b3817353f47d7364b17dd4d839a718c9a",
+      "result_snapshot": "versions/1600-01-after.json",
+      "result_sha256": "7b8817c1ee9a370072901d85b05e327b3817353f47d7364b17dd4d839a718c9a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "訪問と供奉を二段にした。",
+      "target_snapshot": "versions/1600-02-before.json",
+      "target": "7b8817c1ee9a370072901d85b05e327b3817353f47d7364b17dd4d839a718c9a",
+      "result_snapshot": "versions/1600-02-after.json",
+      "result_sha256": "a00b757b7c9e363f5178dad078cf31001458da22e5f13cd54ec48b30f6c4047b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「三／浦」の列をつなげて三浦介の官称を確認。",
+      "target_snapshot": "versions/1600-03-before.json",
+      "target": "a00b757b7c9e363f5178dad078cf31001458da22e5f13cd54ec48b30f6c4047b",
+      "result_snapshot": "versions/1600-03-after.json",
+      "result_sha256": "a00b757b7c9e363f5178dad078cf31001458da22e5f13cd54ec48b30f6c4047b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「入御」を家にお入りになったとした。",
+      "target_snapshot": "versions/1600-04-before.json",
+      "target": "a00b757b7c9e363f5178dad078cf31001458da22e5f13cd54ec48b30f6c4047b",
+      "result_snapshot": "versions/1600-04-after.json",
+      "result_sha256": "12793c3c205d6efae5ac764405f49f0803971e11fe22139114af8bb2c92f5652"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供奉には以下と小字云云があると照合。",
+      "target_snapshot": "versions/1600-05-before.json",
+      "target": "12793c3c205d6efae5ac764405f49f0803971e11fe22139114af8bb2c92f5652",
+      "result_snapshot": "versions/1600-05-after.json",
+      "result_sha256": "12793c3c205d6efae5ac764405f49f0803971e11fe22139114af8bb2c92f5652"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供をしたことを示し、人数や他の供奉者の名は補わない。",
+      "target_snapshot": "versions/1600-06-before.json",
+      "target": "12793c3c205d6efae5ac764405f49f0803971e11fe22139114af8bb2c92f5652",
+      "result_snapshot": "versions/1600-06-after.json",
+      "result_sha256": "70d6d4bbf6a8a08d1e35d83d4da877f73b9400002bb538eb15129e54e27f32c4"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "盛長、甘縄の採用訓、義澄と庚寅を照合。",
+      "target_snapshot": "versions/1600-07-before.json",
+      "target": "70d6d4bbf6a8a08d1e35d83d4da877f73b9400002bb538eb15129e54e27f32c4",
+      "result_snapshot": "versions/1600-07-after.json",
+      "result_sha256": "4f879ba0ddce681f4215c090a445c46730e4f0660cc191bfca81e706d2f4237f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題では名のある訪問先と訪問の行為を述べた。",
+      "target_snapshot": "versions/1600-08-before.json",
+      "target": "4f879ba0ddce681f4215c090a445c46730e4f0660cc191bfca81e706d2f4237f",
+      "result_snapshot": "versions/1600-08-after.json",
+      "result_sha256": "bdf064de178650407535f65dadf4d9a345e7457ac6b9853f8955d3f54c085e23"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "訪問の理由や宴、帰り方は補わない。",
+      "target_snapshot": "versions/1600-09-before.json",
+      "target": "bdf064de178650407535f65dadf4d9a345e7457ac6b9853f8955d3f54c085e23",
+      "result_snapshot": "versions/1600-09-after.json",
+      "result_sha256": "57b1dc6880c639b575877778f2379e93b4c8b63d53cd4e409fb7b1529b1c0d3a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全35字と次の八日甲午との境を確認。 年表示を底本と再照合し、建久六年（一一九五）を見出しに確認。",
+      "target_snapshot": "versions/1600-10-before.json",
+      "target": "57b1dc6880c639b575877778f2379e93b4c8b63d53cd4e409fb7b1529b1c0d3a",
+      "result_snapshot": "versions/1600-10-after.json",
+      "result_sha256": "57b1dc6880c639b575877778f2379e93b4c8b63d53cd4e409fb7b1529b1c0d3a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "盛長",
+      "reading": "もりなが",
+      "source_id": 14139,
+      "canvas": 625,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/625",
+      "source_snapshot": "references/625.jpg",
+      "source_sha256": "d0a420d4890d3f7d28774ac3ad287e426b1628586c580abddda767386e5c23ca",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓モリナガ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "甘縄",
+      "reading": "あまなわ",
+      "source_id": 14139,
+      "canvas": 625,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/1342-reading-ledger.json",
+      "source_sha256": "51a68f23e9a7ae5ddbe4ab62943bfd26706d197f922203d44292e929a584f209",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓タマナワと照合済みの採用訓を区別。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義澄",
+      "reading": "よしずみ",
+      "source_id": 14140,
+      "canvas": 625,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/625",
+      "source_snapshot": "references/625.jpg",
+      "source_sha256": "d0a420d4890d3f7d28774ac3ad287e426b1628586c580abddda767386e5c23ca",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシズミ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14139,
+      "canvas": 625,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚寅",
+      "reading": "かのえとら",
+      "source_id": 14139,
+      "canvas": 625,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "57b1dc6880c639b575877778f2379e93b4c8b63d53cd4e409fb7b1529b1c0d3a",
+  "image": {
+    "file": "1600-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼朝は甘縄にある藤九郎盛長の家に入ったという（訪れに寄せた想像図）。",
+    "alt": "草むら沿いの土道が、木の建物へ続く。くらんぽ版『吾妻鏡』第1600話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      625
+    ],
+    "scan_sha256": {
+      "625": "d0a420d4890d3f7d28774ac3ad287e426b1628586c580abddda767386e5c23ca"
+    },
+    "evidence_file": "1600-facsimile-review.md",
+    "evidence_sha256": "c93043f7d70e2309f2e3602d10e322922dd96c27d1013cdd2afe562d18fb071f",
+    "findings": "625左1頁9〜10列を実見。四日庚寅、藤九郎盛長、甘縄の家、三浦介義澄。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c3b948bc34224412edd6ca5e6dcda9b699e2983704918458ac9551e250d9ea77",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

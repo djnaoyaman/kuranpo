@@ -1,0 +1,466 @@
+{
+  "number": 1614,
+  "title": "将軍家が、鶴岡八幡宮の神楽に参る",
+  "sections": [
+    {
+      "date": "二月十一日",
+      "heading": "二月十一日",
+      "weather": "丁卯",
+      "source_start": 14186,
+      "source_end": 14189,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>の<ruby>神楽<rt>かぐら</rt></ruby>の日で、将軍家が宮にお参りになった。",
+          "source_ids": [
+            14186,
+            14187
+          ],
+          "source_spans": [
+            {
+              "source_id": 14186,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14187,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>梶原<rt>かじわら</rt></ruby><ruby>源太<rt>げんた</rt></ruby><ruby>左衛門<rt>さえもん</rt></ruby>の<ruby>尉<rt>じょう</rt></ruby><ruby>景季<rt>かげすえ</rt></ruby>は<ruby>御剣<rt>ぎょけん</rt></ruby>を持って<ruby>御幣殿<rt>ごへいでん</rt></ruby>へ。お供の武士たちは<ruby>回廊<rt>かいろう</rt></ruby>の外にいた。",
+          "source_ids": [
+            14187,
+            14188
+          ],
+          "source_spans": [
+            {
+              "source_id": 14187,
+              "start": 1,
+              "end": 21
+            },
+            {
+              "source_id": 14188,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "神前では<ruby>法華経<rt>ほけきょう</rt></ruby>の<ruby>供養<rt>くよう</rt></ruby>が行われ、弁<ruby>法橋<rt>ほっきょう</rt></ruby><ruby>定豪<rt>じょうごう</rt></ruby>が<ruby>導師<rt>どうし</rt></ruby>を務めたという。",
+          "source_ids": [
+            14188,
+            14189
+          ],
+          "source_spans": [
+            {
+              "source_id": 14188,
+              "start": 7,
+              "end": 21
+            },
+            {
+              "source_id": 14189,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「鶴岳」は傍訓「ツルガヲカ」に従い、公式翻刻の標準表記「鶴岡」で示した。「御幣殿」と回廊の外とでは、人の居場所が異なる。",
+    "「辨法橋定／豪」は二列にまたがる。「法橋」は僧の位。定豪は刊本の傍訓「ジヤウガウ」を現代の仮名遣いに直した。通称の「弁」を含む一続きの呼び名の読みは保留した。",
+    "二月十一日の干支は<ruby>丁卯<rt>ひのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627\">底本627コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が、<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>の<ruby>神楽<rt>かぐら</rt></ruby>に参る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）二月十一日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年二月十一日",
+  "date_label": "建久六年（一一九五）二月十一日",
+  "summary": "鶴岡八幡宮の神楽の日。将軍家が参拝し、景季は剣を持って御幣殿へ。神前では法華経の供養が行われた。",
+  "source_start": 14186,
+  "source_end": 14189,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "627左5頁8〜11列を実見。御／參宮、隨／兵、定／豪、導師をつないで照合。",
+      "target_snapshot": "versions/1614-01-before.json",
+      "target": "4e23ab9b7c76938764bddb3b0bd674af035107ce68aaf4d6add384e47e5e365d",
+      "result_snapshot": "versions/1614-01-after.json",
+      "result_sha256": "4e23ab9b7c76938764bddb3b0bd674af035107ce68aaf4d6add384e47e5e365d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神楽と参宮、参列中の場所、法華経供養を区切った。",
+      "target_snapshot": "versions/1614-02-before.json",
+      "target": "4e23ab9b7c76938764bddb3b0bd674af035107ce68aaf4d6add384e47e5e365d",
+      "result_snapshot": "versions/1614-02-after.json",
+      "result_sha256": "0461c1e29ddc44291ff3380d986ac21d9d8d8cfc3d074fa231fe07df7a799515"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "梶原景季が持剣、随兵が廊外、定豪が導師。異なる三者の役を確認。",
+      "target_snapshot": "versions/1614-03-before.json",
+      "target": "0461c1e29ddc44291ff3380d986ac21d9d8d8cfc3d074fa231fe07df7a799515",
+      "result_snapshot": "versions/1614-03-after.json",
+      "result_sha256": "0461c1e29ddc44291ff3380d986ac21d9d8d8cfc3d074fa231fe07df7a799515"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御剣が景季個人の剣とは定めず、神楽を景季や定豪が舞ったとは補わない。",
+      "target_snapshot": "versions/1614-04-before.json",
+      "target": "0461c1e29ddc44291ff3380d986ac21d9d8d8cfc3d074fa231fe07df7a799515",
+      "result_snapshot": "versions/1614-04-after.json",
+      "result_sha256": "1620a67ef8607c74e2fe63d45d865e5f92e0626775d734b1298bc1b35b10132c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神楽・参宮・供養を二月十一日の記事として保持。",
+      "target_snapshot": "versions/1614-05-before.json",
+      "target": "1620a67ef8607c74e2fe63d45d865e5f92e0626775d734b1298bc1b35b10132c",
+      "result_snapshot": "versions/1614-05-after.json",
+      "result_sha256": "1620a67ef8607c74e2fe63d45d865e5f92e0626775d734b1298bc1b35b10132c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "既刊の声にそろえ、随兵を「お供の武士たち」とやわらげて所在をはっきりさせた。",
+      "target_snapshot": "versions/1614-06-before.json",
+      "target": "1620a67ef8607c74e2fe63d45d865e5f92e0626775d734b1298bc1b35b10132c",
+      "result_snapshot": "versions/1614-06-after.json",
+      "result_sha256": "c155c9fd5506c21e3ca9b58beeb62bd041fd2065d0bfc7f256cc8477f594e1ef"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鶴岳、御釼、廻廊、ジヤウガウの表記・傍訓を照合し、読み未確定の通称を分離。",
+      "target_snapshot": "versions/1614-07-before.json",
+      "target": "c155c9fd5506c21e3ca9b58beeb62bd041fd2065d0bfc7f256cc8477f594e1ef",
+      "result_snapshot": "versions/1614-07-after.json",
+      "result_sha256": "d6847e532069c26479454e52da9382f063b25ab5d162117d8245adab10a52e24"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参拝、武士の場所、神前の導師へと焦点を移し、最後を導師の名で閉じた。",
+      "target_snapshot": "versions/1614-08-before.json",
+      "target": "d6847e532069c26479454e52da9382f063b25ab5d162117d8245adab10a52e24",
+      "result_snapshot": "versions/1614-08-after.json",
+      "result_sha256": "76c4f2e50ce2e8e024f85474e89a39e51771a1c9096a4809df61d0e142e1b535"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読して神楽と法華経供養の関係を根拠なく因果づけないよう確認。",
+      "target_snapshot": "versions/1614-09-before.json",
+      "target": "76c4f2e50ce2e8e024f85474e89a39e51771a1c9096a4809df61d0e142e1b535",
+      "result_snapshot": "versions/1614-09-after.json",
+      "result_sha256": "0362f89c6532d5fdbf1b89dcfc0e89da18f57ca9bd07cba456029cf1707abb84"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "4列72字、丁卯と建久六年1195、十二日戊辰の境を照合。",
+      "target_snapshot": "versions/1614-10-before.json",
+      "target": "0362f89c6532d5fdbf1b89dcfc0e89da18f57ca9bd07cba456029cf1707abb84",
+      "result_snapshot": "versions/1614-10-after.json",
+      "result_sha256": "0362f89c6532d5fdbf1b89dcfc0e89da18f57ca9bd07cba456029cf1707abb84"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡八幡宮",
+      "reading": "つるがおかはちまんぐう",
+      "source_id": 14186,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "鶴岳のツルガヲカと宮のグウの傍訓、八幡宮の社名。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "神楽",
+      "reading": "かぐら",
+      "source_id": 14186,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本御神樂の傍訓ミカグラ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "梶原",
+      "reading": "かじわら",
+      "source_id": 14187,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カヂハラ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "源太",
+      "reading": "げんた",
+      "source_id": 14187,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "武家の通称としての源太。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "左衛門",
+      "reading": "さえもん",
+      "source_id": 14187,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "衛門府の左衛門。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "尉",
+      "reading": "じょう",
+      "source_id": 14187,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "衛門府の判官の官名。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "景季",
+      "reading": "かげすえ",
+      "source_id": 14187,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カゲスヱ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御剣",
+      "reading": "ぎょけん",
+      "source_id": 14187,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本御釼の傍訓ギヨケン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御幣殿",
+      "reading": "ごへいでん",
+      "source_id": 14187,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本幣殿の傍訓ヘイデンに敬称の御。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "回廊",
+      "reading": "かいろう",
+      "source_id": 14188,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本廻廊の傍訓クワイラウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "法華経",
+      "reading": "ほけきょう",
+      "source_id": 14188,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ホツケウ、法華経の経名。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "供養",
+      "reading": "くよう",
+      "source_id": 14188,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓クヤフ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 14188,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "僧位の法橋。版面法橋の傍訓を確認。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "定豪",
+      "reading": "じょうごう",
+      "source_id": 14188,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "定／豪にまたがる底本の傍訓ジヤウガウ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 14189,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ダウシ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14186,
+      "canvas": 627,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁卯",
+      "reading": "ひのとう",
+      "source_id": 14186,
+      "canvas": 627,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "弁法橋",
+      "reading": null,
+      "source_id": 14188,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "法橋の位は確認済み。弁を含む通称全体の読みの採用は保留。",
+      "status": "held",
+      "locations": "p-03・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "0362f89c6532d5fdbf1b89dcfc0e89da18f57ca9bd07cba456029cf1707abb84",
+  "image": {
+    "file": "1614-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡八幡宮の神楽の日、お供の武士たちは回廊の外にいたという（回廊に寄せた想像図）。",
+    "alt": "木の柱が並ぶ廊から、柱の外側の土の広がりが見える。くらんぽ版『吾妻鏡』第1614話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      627
+    ],
+    "scan_sha256": {
+      "627": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb"
+    },
+    "evidence_file": "1614-facsimile-review.md",
+    "evidence_sha256": "d4aa8d40418830c56b0b0d19502b76156daf7393731de8bb351b4a8750b76422",
+    "findings": "627左5頁8〜11列を実見。御／參宮、隨／兵、定／豪、導師をつないで照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4e20ee8a2563e8c24310556d56071670c91555cebae2e9e10dcc8a9bbf94ca90",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

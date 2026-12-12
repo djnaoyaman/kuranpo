@@ -1,0 +1,295 @@
+{
+  "number": 1620,
+  "title": "隆保が六波羅で将軍家に会う",
+  "sections": [
+    {
+      "date": "三月七日",
+      "heading": "三月七日",
+      "weather": "壬辰",
+      "source_start": 14217,
+      "source_end": 14218,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>右馬<rt>うま</rt></ruby>の<ruby>頭<rt>かみ</rt></ruby><ruby>隆保<rt>たかやす</rt></ruby><ruby>朝臣<rt>あそん</rt></ruby>が、<ruby>六波羅<rt>ろくはら</rt></ruby>のお屋敷を訪ねた。将軍家と対面し、贈り物などもあったという。",
+          "source_ids": [
+            14217,
+            14218
+          ],
+          "source_spans": [
+            {
+              "source_id": 14217,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14218,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そのほかにも、大勢の人々が参上した。",
+          "source_ids": [
+            14218
+          ],
+          "source_spans": [
+            {
+              "source_id": 14218,
+              "start": 18,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の刊本は「右馬頭隆保朝臣」。比較本の「左馬頭」と、同月九日条に刻まれた「左馬頭」とは区別した。贈り物の品目・数・贈った側は本文に記されない。",
+    "三月七日の干支は<ruby>壬辰<rt>みずのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629\">底本629コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>隆保<rt>たかやす</rt></ruby>が<ruby>六波羅<rt>ろくはら</rt></ruby>で将軍家に会う",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）三月七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年三月七日",
+  "date_label": "建久六年（一一九五）三月七日",
+  "summary": "隆保が六波羅の屋敷を訪ね、将軍家と対面した。贈り物のほか、多くの人の参上も記される。",
+  "source_start": 14217,
+  "source_end": 14218,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "629右8頁3〜4列を実見し、右馬頭、隆保、六波羅御亭、御贈物、群参を確認。",
+      "target_snapshot": "versions/1620-01-before.json",
+      "target": "2b045242fb8dbe9c49de18e85de4703ffcf8ab1661aa4d6bad8e16164a52bcff",
+      "result_snapshot": "versions/1620-01-after.json",
+      "result_sha256": "2b045242fb8dbe9c49de18e85de4703ffcf8ab1661aa4d6bad8e16164a52bcff"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "訪問・対面・贈り物を一段目に、他の参上者を二段目にした。",
+      "target_snapshot": "versions/1620-02-before.json",
+      "target": "2b045242fb8dbe9c49de18e85de4703ffcf8ab1661aa4d6bad8e16164a52bcff",
+      "result_snapshot": "versions/1620-02-after.json",
+      "result_sha256": "1167a900f1663902ee58c78469bbaf2c4fb0bc2de71908ad058006d407db002c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本右馬頭を採り、比較本左馬頭と九日条の左馬頭を取り違えない。",
+      "target_snapshot": "versions/1620-03-before.json",
+      "target": "1167a900f1663902ee58c78469bbaf2c4fb0bc2de71908ad058006d407db002c",
+      "result_snapshot": "versions/1620-03-after.json",
+      "result_sha256": "1167a900f1663902ee58c78469bbaf2c4fb0bc2de71908ad058006d407db002c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「御贈物」から特定の送り手・受け手・品目を補わない。",
+      "target_snapshot": "versions/1620-04-before.json",
+      "target": "1167a900f1663902ee58c78469bbaf2c4fb0bc2de71908ad058006d407db002c",
+      "result_snapshot": "versions/1620-04-after.json",
+      "result_sha256": "220d80a25fb7f4d7314ce10ee9d4269e6a8617347062019dc756fcec6b163be7"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "この日七日の対面と、別の日の参詣を混ぜなかった。",
+      "target_snapshot": "versions/1620-05-before.json",
+      "target": "220d80a25fb7f4d7314ce10ee9d4269e6a8617347062019dc756fcec6b163be7",
+      "result_snapshot": "versions/1620-05-after.json",
+      "result_sha256": "220d80a25fb7f4d7314ce10ee9d4269e6a8617347062019dc756fcec6b163be7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "固有官名を右馬の頭とし、訪ねた場所が読者に追えるようにした。",
+      "target_snapshot": "versions/1620-06-before.json",
+      "target": "220d80a25fb7f4d7314ce10ee9d4269e6a8617347062019dc756fcec6b163be7",
+      "result_snapshot": "versions/1620-06-after.json",
+      "result_sha256": "23e2f5b4e341dc38dae56a82e817f7ff7eae63ce35e7c9b0b7189ea180341a21"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "タカヤス・アソンの傍訓と右の字を再照合。",
+      "target_snapshot": "versions/1620-07-before.json",
+      "target": "23e2f5b4e341dc38dae56a82e817f7ff7eae63ce35e7c9b0b7189ea180341a21",
+      "result_snapshot": "versions/1620-07-after.json",
+      "result_sha256": "bc8fb8c233280ece64ce3bf939c27cf16d1a2580f294d9e71cbdcf2893742e6e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「群参」を大勢の人々が参上したと取り、余分な名を挙げない。",
+      "target_snapshot": "versions/1620-08-before.json",
+      "target": "bc8fb8c233280ece64ce3bf939c27cf16d1a2580f294d9e71cbdcf2893742e6e",
+      "result_snapshot": "versions/1620-08-after.json",
+      "result_sha256": "9495bf19fef9ae7752d5f1d6c6e09a1248e91b9fb41a74e3481aa1c6ea630db4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読し先の六条若宮への訪問と、六波羅の館での対面を別の話に保った。",
+      "target_snapshot": "versions/1620-09-before.json",
+      "target": "9495bf19fef9ae7752d5f1d6c6e09a1248e91b9fb41a74e3481aa1c6ea630db4",
+      "result_snapshot": "versions/1620-09-after.json",
+      "result_sha256": "12c60cb99146f5fe946e5199be3520fcf256694c6ced582fd704265a4b90c21a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "2列47字と壬辰、建久六年1195、次の九日甲午を照合。",
+      "target_snapshot": "versions/1620-10-before.json",
+      "target": "12c60cb99146f5fe946e5199be3520fcf256694c6ced582fd704265a4b90c21a",
+      "result_snapshot": "versions/1620-10-after.json",
+      "result_sha256": "12c60cb99146f5fe946e5199be3520fcf256694c6ced582fd704265a4b90c21a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "右馬",
+      "reading": "うま",
+      "source_id": 14217,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "右馬寮の右馬。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "頭",
+      "reading": "かみ",
+      "source_id": 14217,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "隆保",
+      "reading": "たかやす",
+      "source_id": 14217,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓タカヤス。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "朝臣",
+      "reading": "あそん",
+      "source_id": 14217,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓アソン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "六波羅",
+      "reading": "ろくはら",
+      "source_id": 14217,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "京の六波羅の地名。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14217,
+      "canvas": 629,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬辰",
+      "reading": "みずのえたつ",
+      "source_id": 14217,
+      "canvas": 629,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "12c60cb99146f5fe946e5199be3520fcf256694c6ced582fd704265a4b90c21a",
+  "image": {
+    "file": "1620-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "隆保朝臣は六波羅で将軍家と対面したという（対面に寄せた想像図）。",
+    "alt": "板敷きの向こうに土の広場があり、遠くに小さな人影が見える。くらんぽ版『吾妻鏡』第1620話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      629
+    ],
+    "scan_sha256": {
+      "629": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094"
+    },
+    "evidence_file": "1620-facsimile-review.md",
+    "evidence_sha256": "943ec5173ba88ce4c9e226e8b2aa4994fa9775aac6f0501c57ff46f20d6b3e46",
+    "findings": "629右8頁3〜4列を実見し、右馬頭、隆保、六波羅御亭、御贈物、群参を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "209fdca7daf9c0a5c4b786ed425784dd52ca05570484b54d0628fcd9af7d3543",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

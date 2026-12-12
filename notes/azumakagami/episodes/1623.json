@@ -1,0 +1,367 @@
+{
+  "number": 1623,
+  "title": "将軍家が東大寺に馬千頭を寄進する",
+  "sections": [
+    {
+      "date": "三月十一日",
+      "heading": "三月十一日",
+      "weather": "丙申",
+      "source_start": 14346,
+      "source_end": 14348,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は<ruby>東大寺<rt>とうだいじ</rt></ruby>に馬千頭を<ruby>寄進<rt>きしん</rt></ruby>させた。",
+          "source_ids": [
+            14346,
+            14347
+          ],
+          "source_spans": [
+            {
+              "source_id": 14346,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14347,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>義盛<rt>よしもり</rt></ruby>、<ruby>景時<rt>かげとき</rt></ruby>、<ruby>成尋<rt>しょうじん</rt></ruby>、<ruby>昌寛<rt>しょうかん</rt></ruby>らが、その取り仕切りにあたった。",
+          "source_ids": [
+            14347
+          ],
+          "source_spans": [
+            {
+              "source_id": 14347,
+              "start": 1,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "奉納の品は、合わせて米一万<ruby>石<rt>こく</rt></ruby>、黄金千<ruby>両<rt>りょう</rt></ruby>、上等の絹千<ruby>疋<rt>ひき</rt></ruby>であったという。",
+          "source_ids": [
+            14347,
+            14348
+          ],
+          "source_spans": [
+            {
+              "source_id": 14347,
+              "start": 17,
+              "end": 25
+            },
+            {
+              "source_id": 14348,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「八木」は米を指す。馬の「千疋」は千頭とし、絹の数量は底本の単位「疋」で示した。「凡御奉加」の列挙は馬を寄進させた文に続く。",
+    "三月十一日の干支は<ruby>丙申<rt>ひのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634\">底本634コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が<ruby>東大寺<rt>とうだいじ</rt></ruby>に馬千頭を<ruby>寄進<rt>きしん</rt></ruby>する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）三月十一日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年三月十一日",
+  "date_label": "建久六年（一一九五）三月十一日",
+  "summary": "将軍家は東大寺に馬千頭を寄進させた。続く奉納品の記録に、米一万石、黄金千両、上等の絹千疋がある。",
+  "source_start": 14346,
+  "source_end": 14348,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "634右18頁末と左19頁1〜2列を実見し、馬千疋、奉行四名、八木一萬石、黄金一千兩、上絹一千疋を照合。",
+      "target_snapshot": "versions/1623-01-before.json",
+      "target": "a4936e1069e63f565827d477620ac18f391de3743000e68c7c9911f13bd5f140",
+      "result_snapshot": "versions/1623-01-after.json",
+      "result_sha256": "a4936e1069e63f565827d477620ac18f391de3743000e68c7c9911f13bd5f140"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "馬を寄進させること、奉行の四人、奉加の品を三段に分けた。",
+      "target_snapshot": "versions/1623-02-before.json",
+      "target": "a4936e1069e63f565827d477620ac18f391de3743000e68c7c9911f13bd5f140",
+      "result_snapshot": "versions/1623-02-after.json",
+      "result_sha256": "8858c2b6b132e6902c04216ab1946018c28437cd79197b0fceec24e8a96f3f87"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義盛・景時・成尋・昌寛を原順のまま保ち、姓を推定して足さなかった。",
+      "target_snapshot": "versions/1623-03-before.json",
+      "target": "8858c2b6b132e6902c04216ab1946018c28437cd79197b0fceec24e8a96f3f87",
+      "result_snapshot": "versions/1623-03-after.json",
+      "result_sha256": "8858c2b6b132e6902c04216ab1946018c28437cd79197b0fceec24e8a96f3f87"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家が寄進させるという使役と四人が奉行することを分けた。",
+      "target_snapshot": "versions/1623-04-before.json",
+      "target": "8858c2b6b132e6902c04216ab1946018c28437cd79197b0fceec24e8a96f3f87",
+      "result_snapshot": "versions/1623-04-after.json",
+      "result_sha256": "8cc3de3cded4883edaef763df45d25dc04c83917966297618bb604147d6626b5"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "馬千、米一万石、黄金千両、絹千疋の数と単位を照合。",
+      "target_snapshot": "versions/1623-05-before.json",
+      "target": "8cc3de3cded4883edaef763df45d25dc04c83917966297618bb604147d6626b5",
+      "result_snapshot": "versions/1623-05-after.json",
+      "result_sha256": "8cc3de3cded4883edaef763df45d25dc04c83917966297618bb604147d6626b5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八木を米、上絹を上等の絹と開き、単位まで目で追える文に整えた。",
+      "target_snapshot": "versions/1623-06-before.json",
+      "target": "8cc3de3cded4883edaef763df45d25dc04c83917966297618bb604147d6626b5",
+      "result_snapshot": "versions/1623-06-after.json",
+      "result_sha256": "dddeedc2661eda43370158821081f4714e8fb3111765a29c38da610597bcd3e4"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "成尋シヤウジン、昌寛シヤウクワン、絹の疋にヒキの傍訓を確認。",
+      "target_snapshot": "versions/1623-07-before.json",
+      "target": "dddeedc2661eda43370158821081f4714e8fb3111765a29c38da610597bcd3e4",
+      "result_snapshot": "versions/1623-07-after.json",
+      "result_sha256": "b340cb070534dde3b2e35ce7266e39af1699afb8f3c34fff057013220a76a51e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "奉加の列挙を一文で結び、翌日の供養の情景を先取りしなかった。",
+      "target_snapshot": "versions/1623-08-before.json",
+      "target": "b340cb070534dde3b2e35ce7266e39af1699afb8f3c34fff057013220a76a51e",
+      "result_snapshot": "versions/1623-08-after.json",
+      "result_sha256": "38d5d56f006e4f57b1fbcfb0311d846d67f419dfe676fc3fcf6fc28bdf06db01"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読し、馬の数を後段の奉加三品のいずれかに加算しなかった。",
+      "target_snapshot": "versions/1623-09-before.json",
+      "target": "38d5d56f006e4f57b1fbcfb0311d846d67f419dfe676fc3fcf6fc28bdf06db01",
+      "result_snapshot": "versions/1623-09-after.json",
+      "result_sha256": "ddd90032541561fbc66978859df1bf6a9b569e6aca572806285fb4b19509107b"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "3列65字、丙申と建久六年1195、次の丁酉の境を再照合。",
+      "target_snapshot": "versions/1623-10-before.json",
+      "target": "ddd90032541561fbc66978859df1bf6a9b569e6aca572806285fb4b19509107b",
+      "result_snapshot": "versions/1623-10-after.json",
+      "result_sha256": "ddd90032541561fbc66978859df1bf6a9b569e6aca572806285fb4b19509107b"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "東大寺",
+      "reading": "とうだいじ",
+      "source_id": 14346,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "奈良東大寺の寺名。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "寄進",
+      "reading": "きしん",
+      "source_id": 14346,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "仏寺に品を奉る寄進。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "義盛",
+      "reading": "よしもり",
+      "source_id": 14347,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ヨシモリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source_id": 14347,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カゲトキ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "成尋",
+      "reading": "しょうじん",
+      "source_id": 14347,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓シヤウジン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "昌寛",
+      "reading": "しょうかん",
+      "source_id": 14347,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓シヤウクワン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "石",
+      "reading": "こく",
+      "source_id": 14348,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "穀物の一万石の単位。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "両",
+      "reading": "りょう",
+      "source_id": 14348,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "黄金一千両の単位。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "疋",
+      "reading": "ひき",
+      "source_id": 14348,
+      "canvas": 634,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/634",
+      "source_snapshot": "references/634.jpg",
+      "source_sha256": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ヒキ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14346,
+      "canvas": 634,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙申",
+      "reading": "ひのえさる",
+      "source_id": 14346,
+      "canvas": 634,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ddd90032541561fbc66978859df1bf6a9b569e6aca572806285fb4b19509107b",
+  "image": {
+    "file": "1623-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家は東大寺に馬千頭を寄進させたという（寄進の馬に寄せた想像図）。",
+    "alt": "なだらかな草地の向こうに、いくつかの小さな馬の姿が見える。くらんぽ版『吾妻鏡』第1623話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      634
+    ],
+    "scan_sha256": {
+      "634": "9e4c0335fb6808ee8c918293dbbddae37b64062bc02f5c1091cd20daea392d2b"
+    },
+    "evidence_file": "1623-facsimile-review.md",
+    "evidence_sha256": "241b1f1833f366f32b9eb92d32cce4cbed653468719c284fbd79dfae9a98cc54",
+    "findings": "634右18頁末と左19頁1〜2列を実見し、馬千疋、奉行四名、八木一萬石、黄金一千兩、上絹一千疋を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "17a0f504a2fb6f2c29241e833ec3b7ffba24582a32688cfa66e8a81d7a1c53ac",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

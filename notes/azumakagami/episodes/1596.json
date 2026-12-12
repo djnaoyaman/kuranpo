@@ -1,0 +1,275 @@
+{
+  "number": 1596,
+  "title": "供養が無事に済み、永福寺の薬師堂で礼仏する",
+  "sections": [
+    {
+      "date": "十二月二十八日",
+      "heading": "十二月二十八日",
+      "weather": "甲申",
+      "source_start": 14128,
+      "source_end": 14129,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家、<ruby>御台所<rt>みだいどころ</rt></ruby>、<ruby>若公<rt>わかぎみ</rt></ruby>らが、<ruby>永福寺<rt>ようふくじ</rt></ruby>の薬師堂にお参りになった。",
+          "source_ids": [
+            14128,
+            14129
+          ],
+          "source_spans": [
+            {
+              "source_id": 14128,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14129,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "供養がつつがなく済んだので、お礼の礼仏を行われたという。",
+          "source_ids": [
+            14129
+          ],
+          "source_spans": [
+            {
+              "source_id": 14129,
+              "start": 6,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の巻十四、建久五年十二月二十八日の末日条として扱った。公式翻刻CSVの和暦欄はこの二列を「建久六年」と記す。日条のあとに巻十四の末題があり、巻十五巻頭の年記は建久六年乙卯。",
+    "「無為」はここでは無事、つつがなく済んだこと。巻末題と次の巻題・年記は話の本文に含めない。",
+    "十二月二十八日の干支は<ruby>甲申<rt>きのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/622\">底本622コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "供養が無事に済み、永福寺の薬師堂で礼仏する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十二月二十八日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十二月二十八日",
+  "date_label": "建久五年（一一九四）十二月二十八日",
+  "summary": "将軍家、御台所、若公らが永福寺の薬師堂に参った。先の供養が無事に済んだことへの礼仏だった。",
+  "source_start": 14128,
+  "source_end": 14129,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "622右101頁3〜4列を実見。廿八日甲申、将軍家・御台所・若公等、礼仏。",
+      "target_snapshot": "versions/1596-01-before.json",
+      "target": "bad09bcb0d58823c4b19fe5ebe91a0ec3feeec76dd66693548b1f1e030e403d5",
+      "result_snapshot": "versions/1596-01-after.json",
+      "result_sha256": "bad09bcb0d58823c4b19fe5ebe91a0ec3feeec76dd66693548b1f1e030e403d5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣と無事に済んだ供養への礼を二段にした。",
+      "target_snapshot": "versions/1596-02-before.json",
+      "target": "bad09bcb0d58823c4b19fe5ebe91a0ec3feeec76dd66693548b1f1e030e403d5",
+      "result_snapshot": "versions/1596-02-after.json",
+      "result_sha256": "ddf3b22fca327d82fa28154ae1b2ca97bda9b152f4e74ff0424aab7d6f593abc"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "永／福寺の改列、供養無為と「御禮佛儀」を確認。",
+      "target_snapshot": "versions/1596-03-before.json",
+      "target": "ddf3b22fca327d82fa28154ae1b2ca97bda9b152f4e74ff0424aab7d6f593abc",
+      "result_snapshot": "versions/1596-03-after.json",
+      "result_sha256": "ddf3b22fca327d82fa28154ae1b2ca97bda9b152f4e74ff0424aab7d6f593abc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "無為はつつがなく済んだこととし、仏教の別の意味を入れなかった。",
+      "target_snapshot": "versions/1596-04-before.json",
+      "target": "ddf3b22fca327d82fa28154ae1b2ca97bda9b152f4e74ff0424aab7d6f593abc",
+      "result_snapshot": "versions/1596-04-after.json",
+      "result_sha256": "188da9dc89db25bcb3440970d8017a30df584fcc16182c95c8d16d334f9786f0"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "14128・14129の公式CSV和暦欄の建久六年表記を確認し、刊本の巻と日付とを区別。",
+      "target_snapshot": "versions/1596-05-before.json",
+      "target": "188da9dc89db25bcb3440970d8017a30df584fcc16182c95c8d16d334f9786f0",
+      "result_snapshot": "versions/1596-05-after.json",
+      "result_sha256": "188da9dc89db25bcb3440970d8017a30df584fcc16182c95c8d16d334f9786f0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻十四の末題は本文二列の後の別欄とした。",
+      "target_snapshot": "versions/1596-06-before.json",
+      "target": "188da9dc89db25bcb3440970d8017a30df584fcc16182c95c8d16d334f9786f0",
+      "result_snapshot": "versions/1596-06-after.json",
+      "result_sha256": "902fc7fcf232ab2db2a9555797e51ba03ddf14cb3d9129b153f4ed43e64630ce"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御台所、若公、永福寺と甲申の根拠を照合。",
+      "target_snapshot": "versions/1596-07-before.json",
+      "target": "902fc7fcf232ab2db2a9555797e51ba03ddf14cb3d9129b153f4ed43e64630ce",
+      "result_snapshot": "versions/1596-07-after.json",
+      "result_sha256": "03a66d7fb736bb7cecefbf79d26e56f456c1ece7c2b7c16c24ca600a9a0ac5eb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "礼仏の行為を題に置き、導師や新たな儀礼の次第は補わなかった。",
+      "target_snapshot": "versions/1596-08-before.json",
+      "target": "03a66d7fb736bb7cecefbf79d26e56f456c1ece7c2b7c16c24ca600a9a0ac5eb",
+      "result_snapshot": "versions/1596-08-after.json",
+      "result_sha256": "04fe092cb45b659e6d743dacd3ed5d7c85dbfeb0c62de518125682ffb12c08ff"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "14130の尾題、14131の巻題、14132の年記と、次の日条の月見出しを区分した。",
+      "target_snapshot": "versions/1596-09-before.json",
+      "target": "04fe092cb45b659e6d743dacd3ed5d7c85dbfeb0c62de518125682ffb12c08ff",
+      "result_snapshot": "versions/1596-09-after.json",
+      "result_sha256": "f76674128979e87ede8fb82087ddbbd7ad8cd843b899cf0be98f3a97df76fda7"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "46字のすべてを照合して巻十四の末話として閉じた。",
+      "target_snapshot": "versions/1596-10-before.json",
+      "target": "f76674128979e87ede8fb82087ddbbd7ad8cd843b899cf0be98f3a97df76fda7",
+      "result_snapshot": "versions/1596-10-after.json",
+      "result_sha256": "f76674128979e87ede8fb82087ddbbd7ad8cd843b899cf0be98f3a97df76fda7"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 14128,
+      "canvas": 622,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/622",
+      "source_snapshot": "references/622.jpg",
+      "source_sha256": "3c618761c4e585d4f3c57887a0d1fb18ba58bafd75fd26d99e34b849020ddb16",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "若公",
+      "reading": "わかぎみ",
+      "source_id": 14128,
+      "canvas": 622,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/622",
+      "source_snapshot": "references/622.jpg",
+      "source_sha256": "3c618761c4e585d4f3c57887a0d1fb18ba58bafd75fd26d99e34b849020ddb16",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ワカギミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "永福寺",
+      "reading": "ようふくじ",
+      "source_id": 14128,
+      "canvas": 622,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/1471-reading-ledger.json",
+      "source_sha256": "3f303cf2e6a7e16502667247f0a66c833d35e25cd6217e327db32cb46930207e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "永に続く傍訓エウブクジと同名の照合済み訓。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14128,
+      "canvas": 622,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲申",
+      "reading": "きのえさる",
+      "source_id": 14128,
+      "canvas": 622,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c61fd42159d94fd6d1fb41b95b928011f13fd0322c7806cafd072bb0be518391",
+  "image": {
+    "file": "1596-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "供養が無事に済んだので、薬師堂で礼仏されたという（薬師堂に寄せた想像図）。",
+    "alt": "木の堂の内から、奥に落ちる淡い光と深い影が見える。くらんぽ版『吾妻鏡』第1596話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      622
+    ],
+    "scan_sha256": {
+      "622": "3c618761c4e585d4f3c57887a0d1fb18ba58bafd75fd26d99e34b849020ddb16"
+    },
+    "evidence_file": "1596-facsimile-review.md",
+    "evidence_sha256": "781d7ec8d4122ac0b7133ecd9cf5ee4c5c4d3369a6fa1a0e04212b0084f9e3d4",
+    "findings": "622右101頁3〜4列を実見。廿八日甲申、将軍家・御台所・若公等、礼仏。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "aa0115482f4681653e1dfc2154d2f07301724d918b2df201b74372bdbce432d8",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review",
+  "volume_end": {
+    "source_id": 14130,
+    "translation": "新刊『吾妻鏡』巻第十四。",
+    "review_evidence": "独立巻境審査、末題14130影印と原文開閉5幅を照合。"
+  }
+}

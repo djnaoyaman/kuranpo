@@ -1,0 +1,283 @@
+{
+  "number": 1631,
+  "title": "将軍家が参内する。門前で一人が捕えられる",
+  "sections": [
+    {
+      "date": "三月三十日",
+      "heading": "三月三十日",
+      "weather": "甲寅",
+      "source_start": 14452,
+      "source_end": 14453,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は<ruby>参内<rt>さんだい</rt></ruby>され、<ruby>殿下<rt>でんか</rt></ruby>もお出ましになったという。",
+          "source_ids": [
+            14452
+          ],
+          "source_spans": [
+            {
+              "source_id": 14452,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その間に、門前で<ruby>本間<rt>ほんま</rt></ruby>右馬允が犯人を捕らえたという。",
+          "source_ids": [
+            14452,
+            14453
+          ],
+          "source_spans": [
+            {
+              "source_id": 14452,
+              "start": 23,
+              "end": 24
+            },
+            {
+              "source_id": 14453,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は殿下の「御參會」と、その間に門前であった捕縛を続けて記す。犯人の名や罪状、参会との因果は記されない。右馬允のこの箇所の傍訓には「カミ」があり、全官名の読みは確定しない。",
+    "三月三十日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638\">底本638コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が<ruby>参内<rt>さんだい</rt></ruby>する。門前で一人が捕えられる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）三月三十日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年三月三十日",
+  "date_label": "建久六年（一一九五）三月三十日",
+  "summary": "将軍家が参内し、殿下もお出ましになった。その間に、本間右馬允が門前で犯人を捕らえたという。",
+  "source_start": 14452,
+  "source_end": 14453,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "638左27頁10〜11列を実見し、卅日甲寅と、二つの云云、「此／間」を読んだ。",
+      "target_snapshot": "versions/1631-01-before.json",
+      "target": "3c573c807261009172aae921d5c9b927d5c01afd2932b193f188a548548d8c0f",
+      "result_snapshot": "versions/1631-01-after.json",
+      "result_sha256": "3c573c807261009172aae921d5c9b927d5c01afd2932b193f188a548548d8c0f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参内と捕縛を別段にした。",
+      "target_snapshot": "versions/1631-02-before.json",
+      "target": "3c573c807261009172aae921d5c9b927d5c01afd2932b193f188a548548d8c0f",
+      "result_snapshot": "versions/1631-02-after.json",
+      "result_sha256": "b74f206c5733411855e47a7a8d385a83ad7b840c2644fa4a7e07e7f0c122185b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家の参内、殿下の参会、本間の捕縛の主語がそれぞれ違う。",
+      "target_snapshot": "versions/1631-03-before.json",
+      "target": "b74f206c5733411855e47a7a8d385a83ad7b840c2644fa4a7e07e7f0c122185b",
+      "result_snapshot": "versions/1631-03-after.json",
+      "result_sha256": "b74f206c5733411855e47a7a8d385a83ad7b840c2644fa4a7e07e7f0c122185b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「御參會」はお出ましとし、朝廷の儀の次第を補わなかった。",
+      "target_snapshot": "versions/1631-04-before.json",
+      "target": "b74f206c5733411855e47a7a8d385a83ad7b840c2644fa4a7e07e7f0c122185b",
+      "result_snapshot": "versions/1631-04-after.json",
+      "result_sha256": "8ae5bc03764cbab7e97f94e21c8094f1250fd53810dd132dfe432c15b646ca2d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "捕縛はその間の出来事。名・罪状・参会との因果に書き足さない。",
+      "target_snapshot": "versions/1631-05-before.json",
+      "target": "8ae5bc03764cbab7e97f94e21c8094f1250fd53810dd132dfe432c15b646ca2d",
+      "result_snapshot": "versions/1631-05-after.json",
+      "result_sha256": "8ae5bc03764cbab7e97f94e21c8094f1250fd53810dd132dfe432c15b646ca2d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二つの云云を二段に残し、読者が一事件と混同しない文にした。",
+      "target_snapshot": "versions/1631-06-before.json",
+      "target": "8ae5bc03764cbab7e97f94e21c8094f1250fd53810dd132dfe432c15b646ca2d",
+      "result_snapshot": "versions/1631-06-after.json",
+      "result_sha256": "14a2fcbc4ca9be7a00514439722b6c05be26d59d7d928be19cd04b2cc96d55c7"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本間の傍訓、字は右馬允、傍訓カミと一般官名との差を保留として照合。",
+      "target_snapshot": "versions/1631-07-before.json",
+      "target": "14a2fcbc4ca9be7a00514439722b6c05be26d59d7d928be19cd04b2cc96d55c7",
+      "result_snapshot": "versions/1631-07-after.json",
+      "result_sha256": "af27b0ca4e65489d7baeddf03618d5de30edb4b32fa248842d11e2299f864c43"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "門前の記述で閉じ、翌月条の父子の捕縛とは別にした。",
+      "target_snapshot": "versions/1631-08-before.json",
+      "target": "af27b0ca4e65489d7baeddf03618d5de30edb4b32fa248842d11e2299f864c43",
+      "result_snapshot": "versions/1631-08-after.json",
+      "result_sha256": "30ef9735d0af328049d3e91637e23dfdc1266b334417576e612dea794e862d8d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読し、参会を捕縛の原因とする接続を削った。",
+      "target_snapshot": "versions/1631-09-before.json",
+      "target": "30ef9735d0af328049d3e91637e23dfdc1266b334417576e612dea794e862d8d",
+      "result_snapshot": "versions/1631-09-after.json",
+      "result_sha256": "c6e627fb92a798e9dff812abc72137eac5257f2d574e67fd93a30f242c50c779"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "2列43字と甲寅、建久六年1195、四月小の見出しの境を確認。",
+      "target_snapshot": "versions/1631-10-before.json",
+      "target": "c6e627fb92a798e9dff812abc72137eac5257f2d574e67fd93a30f242c50c779",
+      "result_snapshot": "versions/1631-10-after.json",
+      "result_sha256": "c6e627fb92a798e9dff812abc72137eac5257f2d574e67fd93a30f242c50c779"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "参内",
+      "reading": "さんだい",
+      "source_id": 14452,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓サンダイ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "殿下",
+      "reading": "でんか",
+      "source_id": 14452,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓テンガ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "本間",
+      "reading": "ほんま",
+      "source_id": 14453,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ホンマ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14452,
+      "canvas": 638,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 14452,
+      "canvas": 638,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "右馬允",
+      "reading": null,
+      "source_id": 14453,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "字に対しこの箇所の傍訓にカミ。官名全体の読みは確定しない。",
+      "status": "held",
+      "locations": "p-02・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "c6e627fb92a798e9dff812abc72137eac5257f2d574e67fd93a30f242c50c779",
+  "image": {
+    "file": "1631-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "参内の間に、門前で本間右馬允が犯人を捕らえたという（門前に寄せた想像図）。",
+    "alt": "幅のある木の門柱の向こうに、土の道と塀が見える。くらんぽ版『吾妻鏡』第1631話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      638
+    ],
+    "scan_sha256": {
+      "638": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24"
+    },
+    "evidence_file": "1631-facsimile-review.md",
+    "evidence_sha256": "cb50b5fa60f9ff9546bff0ce12bee39f91c2da363fddee33039682539e424bc8",
+    "findings": "638左27頁10〜11列を実見し、卅日甲寅と、二つの云云、「此／間」を読んだ。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2fe69eb26c0f7b740d0616006bf90e4f51428a26b536f939b5c32a501e96b085",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

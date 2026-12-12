@@ -1,0 +1,361 @@
+{
+  "number": 1638,
+  "title": "丹後二品が来訪する。将軍家が賀茂の見物を止める",
+  "sections": [
+    {
+      "date": "四月十七日",
+      "heading": "四月十七日",
+      "weather": "壬申",
+      "source_start": 14495,
+      "source_end": 14498,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>丹後二品<rt>たんごのにほん</rt></ruby>の<ruby>局<rt>つぼね</rt></ruby>が<ruby>六波羅<rt>ろくはら</rt></ruby>のお屋敷を訪れた。<ruby>御台所<rt>みだいどころ</rt></ruby>や姫君たちが対面された。",
+          "source_ids": [
+            14495,
+            14496
+          ],
+          "source_spans": [
+            {
+              "source_id": 14495,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14496,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、<ruby>殿下<rt>でんか</rt></ruby>が<ruby>賀茂<rt>かも</rt></ruby>の社にお参りになったという。そこで、将軍家は<ruby>御家人<rt>ごけにん</rt></ruby>らに、こう仰せになった。",
+          "source_ids": [
+            14496,
+            14497
+          ],
+          "source_spans": [
+            {
+              "source_id": 14496,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "source_id": 14497,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "このことを見物しようと、出ていってはならない。",
+          "source_ids": [
+            14497,
+            14498
+          ],
+          "source_spans": [
+            {
+              "source_id": 14497,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "source_id": 14498,
+              "start": 0,
+              "end": 1
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-04",
+          "html": "将軍家ご自身が見物には出られないためであった。",
+          "source_ids": [
+            14498
+          ],
+          "source_spans": [
+            {
+              "source_id": 14498,
+              "start": 1,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「此事」は直前の殿下の賀茂の社への参詣を指す。「御見物なし」の主体は将軍家と取った。上社・下社の別や殿下の名は書かれていない。四月十七日の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640\">底本640コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>丹後二品<rt>たんごのにほん</rt></ruby>が来訪する。将軍家が<ruby>賀茂<rt>かも</rt></ruby>の見物を止める",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）四月十七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年四月十七日",
+  "date_label": "建久六年（一一九五）四月十七日",
+  "summary": "丹後二品の局が六波羅を訪ねた。同日、殿下が賀茂に参り、将軍家はその見物に出ないよう御家人に仰せられた。",
+  "source_start": 14495,
+  "source_end": 14498,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "640左31頁5〜8列を実見し、丹後二品局、御／臺所、賀茂社、曰と「罷／出」、末の理由を照合。",
+      "target_snapshot": "versions/1638-01-before.json",
+      "target": "8dc09c8867cae74aa6f1eaa1717d602db6303fd4fa840ea3386a653dd6067408",
+      "result_snapshot": "versions/1638-01-after.json",
+      "result_sha256": "8dc09c8867cae74aa6f1eaa1717d602db6303fd4fa840ea3386a653dd6067408"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "局の来訪、殿下の参詣、仰せの引用、理由を四段に区切った。",
+      "target_snapshot": "versions/1638-02-before.json",
+      "target": "8dc09c8867cae74aa6f1eaa1717d602db6303fd4fa840ea3386a653dd6067408",
+      "result_snapshot": "versions/1638-02-after.json",
+      "result_sha256": "0a453b720109c0e8ce0a96e9dbe3c50910e5a7f83a79047706c187be8a587f60"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "対面したのは御台所や姫君たち、賀茂へ行ったのは殿下、禁止の言葉は将軍家。",
+      "target_snapshot": "versions/1638-03-before.json",
+      "target": "0a453b720109c0e8ce0a96e9dbe3c50910e5a7f83a79047706c187be8a587f60",
+      "result_snapshot": "versions/1638-03-after.json",
+      "result_sha256": "0a453b720109c0e8ce0a96e9dbe3c50910e5a7f83a79047706c187be8a587f60"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「此事」を直前の賀茂参詣とし、局の来訪を見物する意味にはしなかった。",
+      "target_snapshot": "versions/1638-04-before.json",
+      "target": "0a453b720109c0e8ce0a96e9dbe3c50910e5a7f83a79047706c187be8a587f60",
+      "result_snapshot": "versions/1638-04-after.json",
+      "result_sha256": "d4eea4f3e4b06dcdc220b2cf043f6782740350514477c8f7ad6a63a7cb108273"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "夜や時刻は補わず、同日と原因の文を原順で読む。",
+      "target_snapshot": "versions/1638-05-before.json",
+      "target": "d4eea4f3e4b06dcdc220b2cf043f6782740350514477c8f7ad6a63a7cb108273",
+      "result_snapshot": "versions/1638-05-after.json",
+      "result_sha256": "d4eea4f3e4b06dcdc220b2cf043f6782740350514477c8f7ad6a63a7cb108273"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「此事爲見物不可罷出」を短い命令にし、引用を本文から分けた。",
+      "target_snapshot": "versions/1638-06-before.json",
+      "target": "d4eea4f3e4b06dcdc220b2cf043f6782740350514477c8f7ad6a63a7cb108273",
+      "result_snapshot": "versions/1638-06-after.json",
+      "result_sha256": "560b519afbae7823f7f9ba7e6a7f4005bdbc9a37642943d81a2218b2df000eb2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "丹後二品局と賀茂社の傍訓を確認。上社・下社を指定しない。",
+      "target_snapshot": "versions/1638-07-before.json",
+      "target": "560b519afbae7823f7f9ba7e6a7f4005bdbc9a37642943d81a2218b2df000eb2",
+      "result_snapshot": "versions/1638-07-after.json",
+      "result_sha256": "f39a861e447f1a4ceaabe6cc15e289296023edaba27864fa09c28beecb15b61a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "終わりの「是依無御見物也」は将軍家の側の理由として結んだ。",
+      "target_snapshot": "versions/1638-08-before.json",
+      "target": "f39a861e447f1a4ceaabe6cc15e289296023edaba27864fa09c28beecb15b61a",
+      "result_snapshot": "versions/1638-08-after.json",
+      "result_sha256": "57b2a1438ed21ed4da5a333171b81b2bd3d52e8fc3e7008d6c44241d01ef1e30"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読して、局の来訪と見物禁止を因果でつないでいないことを確認。",
+      "target_snapshot": "versions/1638-09-before.json",
+      "target": "57b2a1438ed21ed4da5a333171b81b2bd3d52e8fc3e7008d6c44241d01ef1e30",
+      "result_snapshot": "versions/1638-09-after.json",
+      "result_sha256": "620e0834d02dfdd77416553e429469defeb57793281e05a2aa868585ddfc9e9e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "4列81字と壬申、建久六年1195、次の廿一日丙子を再照合。",
+      "target_snapshot": "versions/1638-10-before.json",
+      "target": "620e0834d02dfdd77416553e429469defeb57793281e05a2aa868585ddfc9e9e",
+      "result_snapshot": "versions/1638-10-after.json",
+      "result_sha256": "620e0834d02dfdd77416553e429469defeb57793281e05a2aa868585ddfc9e9e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "丹後二品",
+      "reading": "たんごのにほん",
+      "source_id": 14495,
+      "canvas": 640,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640",
+      "source_snapshot": "references/640.jpg",
+      "source_sha256": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ゴ・ニホン、三月二十九日条14447と照合。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "局",
+      "reading": "つぼね",
+      "source_id": 14495,
+      "canvas": 640,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640",
+      "source_snapshot": "references/640.jpg",
+      "source_sha256": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ツボネ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "六波羅",
+      "reading": "ろくはら",
+      "source_id": 14495,
+      "canvas": 640,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640",
+      "source_snapshot": "references/640.jpg",
+      "source_sha256": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ロクハラ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 14495,
+      "canvas": 640,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640",
+      "source_snapshot": "references/640.jpg",
+      "source_sha256": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "御／臺所の底本傍訓ミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "殿下",
+      "reading": "でんか",
+      "source_id": 14496,
+      "canvas": 640,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640",
+      "source_snapshot": "references/640.jpg",
+      "source_sha256": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓テンガ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "賀茂",
+      "reading": "かも",
+      "source_id": 14496,
+      "canvas": 640,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640",
+      "source_snapshot": "references/640.jpg",
+      "source_sha256": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カモ。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 14497,
+      "canvas": 640,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/640",
+      "source_snapshot": "references/640.jpg",
+      "source_sha256": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本御家人、幕府に仕える御家人の称。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14495,
+      "canvas": 640,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 14495,
+      "canvas": 640,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "620e0834d02dfdd77416553e429469defeb57793281e05a2aa868585ddfc9e9e",
+  "image": {
+    "file": "1638-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "丹後二品の局は六波羅を訪れ、御台所や姫君たちと対面したという（来訪に寄せた想像図）。",
+    "alt": "木の柱に挟まれた空の板間に、明るい光が落ちている。くらんぽ版『吾妻鏡』第1638話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      640
+    ],
+    "scan_sha256": {
+      "640": "38983ed16a029995f6e8716942777777661400ab4c80404bbbe9a6f6777df3fe"
+    },
+    "evidence_file": "1638-facsimile-review.md",
+    "evidence_sha256": "ba80cf703912c6137415c91873c6d791e4aad5059066afd4017e724d2c504dba",
+    "findings": "640左31頁5〜8列を実見し、丹後二品局、御／臺所、賀茂社、曰と「罷／出」、末の理由を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d2d4cece5ec5e1aa08c1a754f6c798e61719fddfab31c96885ce5523d3385892",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

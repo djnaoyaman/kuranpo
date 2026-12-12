@@ -1,0 +1,282 @@
+{
+  "number": 1650,
+  "title": "頼朝、六条殿から法華堂へ参る",
+  "sections": [
+    {
+      "date": "五月二十三日",
+      "heading": "五月二十三日",
+      "weather": "丁未",
+      "source_start": 14586,
+      "source_end": 14587,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は<ruby>六条殿<rt>ろくじょうどの</rt></ruby>へ参った。",
+          "source_ids": [
+            14586
+          ],
+          "source_spans": [
+            {
+              "source_id": 14586,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "退出したあと、亡き院の<ruby>法華堂<rt>ほっけどう</rt></ruby>に参り、<ruby>供僧<rt>くそう</rt></ruby>たちに施しをしたという。",
+          "source_ids": [
+            14586,
+            14587
+          ],
+          "source_spans": [
+            {
+              "source_id": 14586,
+              "start": 13,
+              "end": 22
+            },
+            {
+              "source_id": 14587,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "法華堂の脇に小字で「<ruby>法住寺<rt>ほうじゅうじ</rt></ruby>」とある。供僧は堂で仏事を勤める僧。",
+    "日付は五月二十三日、干支は<ruby>丁未<rt>ひのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644\">底本644コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝、六条殿から法華堂へ参る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）五月二十三日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年五月二十三日",
+  "date_label": "建久六年（一一九五）五月二十三日",
+  "summary": "頼朝は六条殿から退出したあと、亡き院の法華堂を参詣し、供僧たちに施しをした。",
+  "source_start": 14586,
+  "source_end": 14587,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廿三日丁未と六條殿の刻字・付訓を照合。",
+      "target_snapshot": "versions/1650-01-before.json",
+      "target": "ec9c889f0b8b088b0f5d4d4ac8526113f7a59416254a0f79a23eebeb1eda086b",
+      "result_snapshot": "versions/1650-01-after.json",
+      "result_sha256": "ec9c889f0b8b088b0f5d4d4ac8526113f7a59416254a0f79a23eebeb1eda086b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "最初の訪問と退出後の参詣を区別する。",
+      "target_snapshot": "versions/1650-02-before.json",
+      "target": "ec9c889f0b8b088b0f5d4d4ac8526113f7a59416254a0f79a23eebeb1eda086b",
+      "result_snapshot": "versions/1650-02-after.json",
+      "result_sha256": "11e32af29f31d009f1786d3d79dab8b48e3155153870507a126264d787b2f1b1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "14586末の舊と14587頭の院を続けて読む。",
+      "target_snapshot": "versions/1650-03-before.json",
+      "target": "11e32af29f31d009f1786d3d79dab8b48e3155153870507a126264d787b2f1b1",
+      "result_snapshot": "versions/1650-03-after.json",
+      "result_sha256": "11e32af29f31d009f1786d3d79dab8b48e3155153870507a126264d787b2f1b1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "旧院を亡き院とし、本文で固有名を補わない。",
+      "target_snapshot": "versions/1650-04-before.json",
+      "target": "11e32af29f31d009f1786d3d79dab8b48e3155153870507a126264d787b2f1b1",
+      "result_snapshot": "versions/1650-04-after.json",
+      "result_sha256": "f2ab276a5ec21a44bdcc33ce618c130c8361509cb46cf1d75c9f3fe9861f3669"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "法住寺の脇小字に本行への混入がないことを確認。",
+      "target_snapshot": "versions/1650-05-before.json",
+      "target": "f2ab276a5ec21a44bdcc33ce618c130c8361509cb46cf1d75c9f3fe9861f3669",
+      "result_snapshot": "versions/1650-05-after.json",
+      "result_sha256": "f2ab276a5ec21a44bdcc33ce618c130c8361509cb46cf1d75c9f3fe9861f3669"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "脇小字を訳注に掲げて底本の階層を示す。",
+      "target_snapshot": "versions/1650-06-before.json",
+      "target": "f2ab276a5ec21a44bdcc33ce618c130c8361509cb46cf1d75c9f3fe9861f3669",
+      "result_snapshot": "versions/1650-06-after.json",
+      "result_sha256": "9cffb1f4cf8cca49f4e69c5c327145e095cd3519ae85b60597baa93f9e20f71e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "施物と供僧等を照合。",
+      "target_snapshot": "versions/1650-07-before.json",
+      "target": "9cffb1f4cf8cca49f4e69c5c327145e095cd3519ae85b60597baa93f9e20f71e",
+      "result_snapshot": "versions/1650-07-after.json",
+      "result_sha256": "ba6b7a41329af11c24dbaf3f523dd309cf407ae8b8a832b3ef85e24e0e7e60e5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供僧の役割を注で解き、施物の内訳を加えない。",
+      "target_snapshot": "versions/1650-08-before.json",
+      "target": "ba6b7a41329af11c24dbaf3f523dd309cf407ae8b8a832b3ef85e24e0e7e60e5",
+      "result_snapshot": "versions/1650-08-after.json",
+      "result_sha256": "5f7da17248a75baa2463ad778cb9a13d57133ad80625a7f29732090093c7d2b2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全2列43字と次の廿四日条の境界を照合。",
+      "target_snapshot": "versions/1650-09-before.json",
+      "target": "5f7da17248a75baa2463ad778cb9a13d57133ad80625a7f29732090093c7d2b2",
+      "result_snapshot": "versions/1650-09-after.json",
+      "result_sha256": "a818b9cb0d959e865cd1d7609bb437fc27da3b253ed1e039605b1880bf26e286"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二つの訪問先、供僧、刊本の小字としおり用の段落を校正。",
+      "target_snapshot": "versions/1650-10-before.json",
+      "target": "a818b9cb0d959e865cd1d7609bb437fc27da3b253ed1e039605b1880bf26e286",
+      "result_snapshot": "versions/1650-10-after.json",
+      "result_sha256": "a818b9cb0d959e865cd1d7609bb437fc27da3b253ed1e039605b1880bf26e286"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "六条殿",
+      "reading": "ろくじょうどの",
+      "source_id": 14586,
+      "canvas": 644,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644",
+      "source_snapshot": "references/644.jpg",
+      "source_sha256": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本六條殿とドノ傍訓。地名の六条を現代仮名で示す。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "法華堂",
+      "reading": "ほっけどう",
+      "source_id": 14587,
+      "canvas": 644,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644",
+      "source_snapshot": "references/644.jpg",
+      "source_sha256": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字刊本の傍訓ホウケタウと寺堂名の慣用読み。",
+      "status": "confirmed",
+      "locations": "題・p-02・訳注"
+    },
+    {
+      "term": "供僧",
+      "reading": "くそう",
+      "source_id": 14587,
+      "canvas": 644,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644",
+      "source_snapshot": "references/644.jpg",
+      "source_sha256": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の傍訓クゾウと仏事の職称の現代慣用読み。",
+      "status": "confirmed",
+      "locations": "p-02・訳注"
+    },
+    {
+      "term": "法住寺",
+      "reading": "ほうじゅうじ",
+      "source_id": 14587,
+      "canvas": 644,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644",
+      "source_snapshot": "references/644.jpg",
+      "source_sha256": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同列小字とホウヂウジの傍訓。",
+      "status": "confirmed",
+      "locations": "訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14586,
+      "canvas": 644,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁未",
+      "reading": "ひのとひつじ",
+      "source_id": 14586,
+      "canvas": 644,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a818b9cb0d959e865cd1d7609bb437fc27da3b253ed1e039605b1880bf26e286",
+  "image": {
+    "file": "1650-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "六条殿を退出した頼朝は、亡き院の法華堂へ参り供僧たちに施しをしたという（法華堂に寄せた想像図）。",
+    "alt": "草地の先に、木立に囲まれた小さな堂と入口が見える。くらんぽ版『吾妻鏡』第1650話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      644
+    ],
+    "scan_sha256": {
+      "644": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074"
+    },
+    "evidence_file": "1650-facsimile-review.md",
+    "evidence_sha256": "ebf4e2bbe8e5cf706ec8ac27354c07c042fcd79f9547642063793fb91418775a",
+    "findings": "廿三日丁未と六條殿の刻字・付訓を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f4d901b79d4f6ed7d440e9954507adc01561383ad8a80fab42688313e6fd1587",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

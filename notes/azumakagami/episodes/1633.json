@@ -1,0 +1,267 @@
+{
+  "number": 1633,
+  "title": "将軍家と御台所たちが、石清水などを巡礼する",
+  "sections": [
+    {
+      "date": "四月三日",
+      "heading": "四月三日",
+      "weather": "戊午",
+      "source_start": 14458,
+      "source_end": 14459,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は<ruby>御台所<rt>みだいどころ</rt></ruby>や姫君たちと、ひそかに<ruby>石清水<rt>いわしみず</rt></ruby>をはじめとする<ruby>霊地<rt>れいち</rt></ruby>を<ruby>巡礼<rt>じゅんれい</rt></ruby>されたという。",
+          "source_ids": [
+            14458,
+            14459
+          ],
+          "source_spans": [
+            {
+              "source_id": 14458,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14459,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「石清水以下」は石清水をはじめとする霊地で、他の具体的な巡礼先や同行者の名前は書かれていない。四月三日の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/639\">底本639コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家と<ruby>御台所<rt>みだいどころ</rt></ruby>たちが、<ruby>石清水<rt>いわしみず</rt></ruby>などを<ruby>巡礼<rt>じゅんれい</rt></ruby>する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）四月三日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年四月三日",
+  "date_label": "建久六年（一一九五）四月三日",
+  "summary": "将軍家は御台所、姫君たちと、ひそかに石清水をはじめとする霊地を巡礼されたという。",
+  "source_start": 14458,
+  "source_end": 14459,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "639右28頁4〜5列を実見し、密々、石清／水以下、霊地、巡禮を確認。",
+      "target_snapshot": "versions/1633-01-before.json",
+      "target": "4ec6f670a494495c0ae1d127ef87fdf41318ac33939363597539c9c88ad5ad0e",
+      "result_snapshot": "versions/1633-01-after.json",
+      "result_sha256": "4ec6f670a494495c0ae1d127ef87fdf41318ac33939363597539c9c88ad5ad0e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "主体と巡礼先を一文で追えるようにした。",
+      "target_snapshot": "versions/1633-02-before.json",
+      "target": "4ec6f670a494495c0ae1d127ef87fdf41318ac33939363597539c9c88ad5ad0e",
+      "result_snapshot": "versions/1633-02-after.json",
+      "result_sha256": "d5a8ee620bebc6056de756bdcb4a6539af4eb241c4ec8f87a2338333b006d34b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "同行者は御台所と姫君たち。個人名は書かれない。",
+      "target_snapshot": "versions/1633-03-before.json",
+      "target": "d5a8ee620bebc6056de756bdcb4a6539af4eb241c4ec8f87a2338333b006d34b",
+      "result_snapshot": "versions/1633-03-after.json",
+      "result_sha256": "d5a8ee620bebc6056de756bdcb4a6539af4eb241c4ec8f87a2338333b006d34b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「以下」を「はじめとする」と取り、巡礼先を石清水だけにしない。",
+      "target_snapshot": "versions/1633-04-before.json",
+      "target": "d5a8ee620bebc6056de756bdcb4a6539af4eb241c4ec8f87a2338333b006d34b",
+      "result_snapshot": "versions/1633-04-after.json",
+      "result_sha256": "9ec08e1e309c9035e83d7993c003a17f1a8cc4f711adb32904141c4705b11371"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "この日の記事の日付は四月三日、前条一日とは別。",
+      "target_snapshot": "versions/1633-05-before.json",
+      "target": "9ec08e1e309c9035e83d7993c003a17f1a8cc4f711adb32904141c4705b11371",
+      "result_snapshot": "versions/1633-05-after.json",
+      "result_sha256": "9ec08e1e309c9035e83d7993c003a17f1a8cc4f711adb32904141c4705b11371"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「密々」をひそかにと言い換え、事情を加えなかった。",
+      "target_snapshot": "versions/1633-06-before.json",
+      "target": "9ec08e1e309c9035e83d7993c003a17f1a8cc4f711adb32904141c4705b11371",
+      "result_snapshot": "versions/1633-06-after.json",
+      "result_sha256": "7dd09770d58aef320d79ef27868f2588c1b90f64108ef5a3703c8bab6d5652ee"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御臺所・石清水・霊地・巡禮の傍訓を確認した。",
+      "target_snapshot": "versions/1633-07-before.json",
+      "target": "7dd09770d58aef320d79ef27868f2588c1b90f64108ef5a3703c8bab6d5652ee",
+      "result_snapshot": "versions/1633-07-after.json",
+      "result_sha256": "6700bfaedcf80f16897f083a751b8db09d42c5f24a46c84e30d39e2a255a8abf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「巡礼されたという」で原文の傍訓と伝聞をまとめた。",
+      "target_snapshot": "versions/1633-08-before.json",
+      "target": "6700bfaedcf80f16897f083a751b8db09d42c5f24a46c84e30d39e2a255a8abf",
+      "result_snapshot": "versions/1633-08-after.json",
+      "result_sha256": "84863ffb293450a41818e86a6992e95fe1c752037ef0ed031cbe01cefda91fae"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "読み直して信仰の動機や旅の順路を加えていないことを確認。",
+      "target_snapshot": "versions/1633-09-before.json",
+      "target": "84863ffb293450a41818e86a6992e95fe1c752037ef0ed031cbe01cefda91fae",
+      "result_snapshot": "versions/1633-09-after.json",
+      "result_sha256": "433df96bd2658ea5b727929b9ee6210d76aa366b32efc248d92ac47cc6fe94b9"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "2列36字、戊午と建久六年1195、次の庚申を再照合。",
+      "target_snapshot": "versions/1633-10-before.json",
+      "target": "433df96bd2658ea5b727929b9ee6210d76aa366b32efc248d92ac47cc6fe94b9",
+      "result_snapshot": "versions/1633-10-after.json",
+      "result_sha256": "433df96bd2658ea5b727929b9ee6210d76aa366b32efc248d92ac47cc6fe94b9"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 14458,
+      "canvas": 639,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/639",
+      "source_snapshot": "references/639.jpg",
+      "source_sha256": "2af1ce5f4244b77fdae019c88053a1567d6d439cc45bc0206f6fceb43a328fb9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ミダイドコロ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "石清水",
+      "reading": "いわしみず",
+      "source_id": 14458,
+      "canvas": 639,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/639",
+      "source_snapshot": "references/639.jpg",
+      "source_sha256": "2af1ce5f4244b77fdae019c88053a1567d6d439cc45bc0206f6fceb43a328fb9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "二列にまたがる石清／水。底本傍訓イハシミツ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "霊地",
+      "reading": "れいち",
+      "source_id": 14459,
+      "canvas": 639,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/639",
+      "source_snapshot": "references/639.jpg",
+      "source_sha256": "2af1ce5f4244b77fdae019c88053a1567d6d439cc45bc0206f6fceb43a328fb9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓レイチ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "巡礼",
+      "reading": "じゅんれい",
+      "source_id": 14459,
+      "canvas": 639,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/639",
+      "source_snapshot": "references/639.jpg",
+      "source_sha256": "2af1ce5f4244b77fdae019c88053a1567d6d439cc45bc0206f6fceb43a328fb9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本巡禮の傍訓ジユンレイ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14458,
+      "canvas": 639,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 14458,
+      "canvas": 639,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "433df96bd2658ea5b727929b9ee6210d76aa366b32efc248d92ac47cc6fe94b9",
+  "image": {
+    "file": "1633-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家は御台所や姫君たちと石清水などを巡礼したという（巡礼に寄せた想像図）。",
+    "alt": "木立の間を、石のそばの細い土道が奥へ続いている。くらんぽ版『吾妻鏡』第1633話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      639
+    ],
+    "scan_sha256": {
+      "639": "2af1ce5f4244b77fdae019c88053a1567d6d439cc45bc0206f6fceb43a328fb9"
+    },
+    "evidence_file": "1633-facsimile-review.md",
+    "evidence_sha256": "35791d61d70ff8fb25dcebb93137db65a0c4c6bfb3088542203926379dc64229",
+    "findings": "639右28頁4〜5列を実見し、密々、石清／水以下、霊地、巡禮を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1f29a80f02b947d6487b858e478d74b91137fc0761f18d6bdcf9ae742910c02f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

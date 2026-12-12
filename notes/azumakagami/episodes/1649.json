@@ -1,0 +1,256 @@
+{
+  "number": 1649,
+  "title": "頼朝、殿下と都や地方の政を語る",
+  "sections": [
+    {
+      "date": "五月二十二日",
+      "heading": "五月二十二日",
+      "weather": "丙午",
+      "source_start": 14584,
+      "source_end": 14585,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は<ruby>参内<rt>さんだい</rt></ruby>した。その折に<ruby>殿下<rt>てんが</rt></ruby>と対面した。",
+          "source_ids": [
+            14584,
+            14585
+          ],
+          "source_spans": [
+            {
+              "source_id": 14584,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14585,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "都や地方をどう治めるか、さまざまな話を交わしたという。",
+          "source_ids": [
+            14585
+          ],
+          "source_spans": [
+            {
+              "source_id": 14585,
+              "start": 1,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本「殿下」の傍訓は「テンガ」。人物を名では記していない。ここでいう「都鄙」の「鄙」は都を離れた地方を指す。",
+    "日付は五月二十二日、干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644\">底本644コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝、殿下と都や地方の政を語る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）五月二十二日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年五月二十二日",
+  "date_label": "建久六年（一一九五）五月二十二日",
+  "summary": "参内した頼朝は殿下と対面し、都や地方を治めることについてさまざまな話をした。",
+  "source_start": 14584,
+  "source_end": 14585,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廿二日丙午・将軍家の主語を確認。",
+      "target_snapshot": "versions/1649-01-before.json",
+      "target": "4e85ce11a16fc5ea0bfe031872271eafe153f1232e05405e6fb1c1867bc68bac",
+      "result_snapshot": "versions/1649-01-after.json",
+      "result_sha256": "4e85ce11a16fc5ea0bfe031872271eafe153f1232e05405e6fb1c1867bc68bac"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "以此次を「その折に」とし、参内と殿下との対面の関係を見せる。",
+      "target_snapshot": "versions/1649-02-before.json",
+      "target": "4e85ce11a16fc5ea0bfe031872271eafe153f1232e05405e6fb1c1867bc68bac",
+      "result_snapshot": "versions/1649-02-after.json",
+      "result_sha256": "26f2a6dc513f284bbfdb55798f30350cc9c8d94dec0218b22537f24c51f9387a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "14584末の御對と14585頭の面を結ぶ。",
+      "target_snapshot": "versions/1649-03-before.json",
+      "target": "26f2a6dc513f284bbfdb55798f30350cc9c8d94dec0218b22537f24c51f9387a",
+      "result_snapshot": "versions/1649-03-after.json",
+      "result_sha256": "26f2a6dc513f284bbfdb55798f30350cc9c8d94dec0218b22537f24c51f9387a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "都鄙理世を「都や地方をどう治めるか」とする。",
+      "target_snapshot": "versions/1649-04-before.json",
+      "target": "26f2a6dc513f284bbfdb55798f30350cc9c8d94dec0218b22537f24c51f9387a",
+      "result_snapshot": "versions/1649-04-after.json",
+      "result_sha256": "859f2ae1f6054f9f8c618379c4ccc6554582a08973bd1e344a2c2f6a922b376a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "殿下のテンガを刊本で確かめ、暦の見方と混同しない。",
+      "target_snapshot": "versions/1649-05-before.json",
+      "target": "859f2ae1f6054f9f8c618379c4ccc6554582a08973bd1e344a2c2f6a922b376a",
+      "result_snapshot": "versions/1649-05-after.json",
+      "result_sha256": "859f2ae1f6054f9f8c618379c4ccc6554582a08973bd1e344a2c2f6a922b376a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "会話の内容が多岐にわたることを別段落にする。",
+      "target_snapshot": "versions/1649-06-before.json",
+      "target": "859f2ae1f6054f9f8c618379c4ccc6554582a08973bd1e344a2c2f6a922b376a",
+      "result_snapshot": "versions/1649-06-after.json",
+      "result_sha256": "176cb3b828025ff91949cd907d856232af174d750d170eae9b799af0a2cfd211"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "非一は話の数の多さを表し、合意・決裁の本文はない。",
+      "target_snapshot": "versions/1649-07-before.json",
+      "target": "176cb3b828025ff91949cd907d856232af174d750d170eae9b799af0a2cfd211",
+      "result_snapshot": "versions/1649-07-after.json",
+      "result_sha256": "b27be0d6b9c174da0d9811d1758be64809f56e944dc6f23c85ff57ccf06bb571"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "固有の題名は役職呼称だけを保持。",
+      "target_snapshot": "versions/1649-08-before.json",
+      "target": "b27be0d6b9c174da0d9811d1758be64809f56e944dc6f23c85ff57ccf06bb571",
+      "result_snapshot": "versions/1649-08-after.json",
+      "result_sha256": "41e5e8be2b32a684f40e984d4c4324959a0d63b3863ee0d057c91e07709ff0bb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "2列39字と五月二十三日条の分離を確認。",
+      "target_snapshot": "versions/1649-09-before.json",
+      "target": "41e5e8be2b32a684f40e984d4c4324959a0d63b3863ee0d057c91e07709ff0bb",
+      "result_snapshot": "versions/1649-09-after.json",
+      "result_sha256": "b9c0a7dcb1950285ae944276edfddb5b6f9c572f96c6c69c0b3f02bac119ffaf"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文の政の話、背景注、刊本のルビを再点検。",
+      "target_snapshot": "versions/1649-10-before.json",
+      "target": "b9c0a7dcb1950285ae944276edfddb5b6f9c572f96c6c69c0b3f02bac119ffaf",
+      "result_snapshot": "versions/1649-10-after.json",
+      "result_sha256": "b9c0a7dcb1950285ae944276edfddb5b6f9c572f96c6c69c0b3f02bac119ffaf"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "参内",
+      "reading": "さんだい",
+      "source_id": 14584,
+      "canvas": 644,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644",
+      "source_snapshot": "references/644.jpg",
+      "source_sha256": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の御參内とコサンダイ傍訓。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "殿下",
+      "reading": "てんが",
+      "source_id": 14584,
+      "canvas": 644,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/644",
+      "source_snapshot": "references/644.jpg",
+      "source_sha256": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同列傍訓テンガを採用。宮廷官位の呼称で、人物までは断定しない。",
+      "status": "confirmed",
+      "locations": "題・p-01・訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14584,
+      "canvas": 644,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 14584,
+      "canvas": 644,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "b9c0a7dcb1950285ae944276edfddb5b6f9c572f96c6c69c0b3f02bac119ffaf",
+  "image": {
+    "file": "1649-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "頼朝は参内の際、殿下と都や地方の政についてさまざまな話を交わしたという（対面に寄せた想像図）。",
+    "alt": "光の当たる板間の奥に、無地の敷物が見える。くらんぽ版『吾妻鏡』第1649話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      644
+    ],
+    "scan_sha256": {
+      "644": "2cd7e9548295c84f79ca9482a811aa59b27d933624ef7a29dad77cf787e9e074"
+    },
+    "evidence_file": "1649-facsimile-review.md",
+    "evidence_sha256": "229cea1cee94317892c76d3177e0c9fa2d44b46465b790ced2f5c448bb5fa699",
+    "findings": "廿二日丙午・将軍家の主語を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f4d901b79d4f6ed7d440e9954507adc01561383ad8a80fab42688313e6fd1587",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

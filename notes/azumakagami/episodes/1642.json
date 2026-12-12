@@ -1,0 +1,329 @@
+{
+  "number": 1642,
+  "title": "梶原景時、住吉に馬と一首を奉る",
+  "sections": [
+    {
+      "date": "四月二十七日",
+      "heading": "四月二十七日",
+      "weather": "壬午",
+      "source_start": 14505,
+      "source_end": 14508,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は<ruby>梶原景時<rt>かじわらかげとき</rt></ruby>を使いに立て、<ruby>住吉社<rt>すみよしのやしろ</rt></ruby>に<ruby>奉幣<rt>ほうへい</rt></ruby>し、<ruby>神馬<rt>じんめ</rt></ruby>を奉った。",
+          "source_ids": [
+            14505,
+            14506
+          ],
+          "source_spans": [
+            {
+              "source_id": 14505,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14506,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "夕方、景時は社に到着し、<ruby>釣殿<rt>つりどの</rt></ruby>の柱に和歌を一首書きつけたという。",
+          "source_ids": [
+            14506,
+            14507
+          ],
+          "source_spans": [
+            {
+              "source_id": 14506,
+              "start": 12,
+              "end": 23
+            },
+            {
+              "source_id": 14507,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "わが君の<ruby>手向<rt>たむ</rt></ruby>けの駒を引き連れて来た。行く末の遠いしるしをお示しください。",
+          "source_ids": [
+            14508
+          ],
+          "source_spans": [
+            {
+              "source_id": 14508,
+              "start": 0,
+              "end": 25
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "奉幣は神に供え物を奉ること。景時は刊本では「梶原平三景時」。歌の「行末」は、刻字と傍訓に即して「行く末」とした。",
+    "日付は四月二十七日、干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641\">底本641コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "梶原景時、住吉に馬と一首を奉る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）四月二十七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年四月二十七日",
+  "date_label": "建久六年（一一九五）四月二十七日",
+  "summary": "頼朝の使いとして住吉を訪れた梶原景時。神馬を奉り、釣殿の柱に一首を書きつけた。",
+  "source_start": 14505,
+  "source_end": 14508,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廿七日壬午と梶原平三景時の刻字・傍訓を照合。",
+      "target_snapshot": "versions/1642-01-before.json",
+      "target": "c044de5cf679f6c1196846c8ea16aaf8c96c2354d5f6892ba0b6750d152ae46b",
+      "result_snapshot": "versions/1642-01-after.json",
+      "result_sha256": "c044de5cf679f6c1196846c8ea16aaf8c96c2354d5f6892ba0b6750d152ae46b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使者の任命と奉幣・神馬の二件を冒頭でまとめる。",
+      "target_snapshot": "versions/1642-02-before.json",
+      "target": "c044de5cf679f6c1196846c8ea16aaf8c96c2354d5f6892ba0b6750d152ae46b",
+      "result_snapshot": "versions/1642-02-after.json",
+      "result_sha256": "4783d6b2db6d83088fbd25e7a7955c51751011bc7299754c3900a423c2d99395"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "14506「神馬」「今夕」の境を確認。",
+      "target_snapshot": "versions/1642-03-before.json",
+      "target": "4783d6b2db6d83088fbd25e7a7955c51751011bc7299754c3900a423c2d99395",
+      "result_snapshot": "versions/1642-03-after.json",
+      "result_sha256": "4783d6b2db6d83088fbd25e7a7955c51751011bc7299754c3900a423c2d99395"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "今夕をその日の夕方、社頭に参着を平明に「社に到着」とする。",
+      "target_snapshot": "versions/1642-04-before.json",
+      "target": "4783d6b2db6d83088fbd25e7a7955c51751011bc7299754c3900a423c2d99395",
+      "result_snapshot": "versions/1642-04-after.json",
+      "result_sha256": "82c88657a64220dbe7aa62379a76730d922070a8214ca00cbc88bb7152c95f53"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "釣殿と柱、一首に欠落がない。",
+      "target_snapshot": "versions/1642-05-before.json",
+      "target": "82c88657a64220dbe7aa62379a76730d922070a8214ca00cbc88bb7152c95f53",
+      "result_snapshot": "versions/1642-05-after.json",
+      "result_sha256": "82c88657a64220dbe7aa62379a76730d922070a8214ca00cbc88bb7152c95f53"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "歌を本文から独立させ、歌の叙述と祈りの二節を写す。",
+      "target_snapshot": "versions/1642-06-before.json",
+      "target": "82c88657a64220dbe7aa62379a76730d922070a8214ca00cbc88bb7152c95f53",
+      "result_snapshot": "versions/1642-06-after.json",
+      "result_sha256": "bab6c8630b541aa89d52cde162052cac78f20b479dd02c9ba7fea088e43e4269"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "行末のユクスヱと遠キの位置、我君ノ・手向ノ・駒ヲの係りを確認。",
+      "target_snapshot": "versions/1642-07-before.json",
+      "target": "bab6c8630b541aa89d52cde162052cac78f20b479dd02c9ba7fea088e43e4269",
+      "result_snapshot": "versions/1642-07-after.json",
+      "result_sha256": "a492beb03541ff2267cf3d9ce1d7ad2d5858ff5177c2cb3a004a3b6e6d3b4d0f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "長寿など一義に絞らず、行く末が遠いしるしを願うとする。",
+      "target_snapshot": "versions/1642-08-before.json",
+      "target": "a492beb03541ff2267cf3d9ce1d7ad2d5858ff5177c2cb3a004a3b6e6d3b4d0f",
+      "result_snapshot": "versions/1642-08-after.json",
+      "result_sha256": "f58ca8320c0f5496170c2ae44cea0e4fb736ccaeb88224b6e608efb5b6488f18"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "引用原文1列25字、記事全4列84字の順序を照合。",
+      "target_snapshot": "versions/1642-09-before.json",
+      "target": "f58ca8320c0f5496170c2ae44cea0e4fb736ccaeb88224b6e608efb5b6488f18",
+      "result_snapshot": "versions/1642-09-after.json",
+      "result_sha256": "98a550ed498a93f07053b48273893e0d92b20f35f3a222929b8e445a70405344"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "和歌の引用要素、訳注の奉幣、景時の呼称を校正。",
+      "target_snapshot": "versions/1642-10-before.json",
+      "target": "98a550ed498a93f07053b48273893e0d92b20f35f3a222929b8e445a70405344",
+      "result_snapshot": "versions/1642-10-after.json",
+      "result_sha256": "98a550ed498a93f07053b48273893e0d92b20f35f3a222929b8e445a70405344"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "梶原景時",
+      "reading": "かじわらかげとき",
+      "source_id": 14505,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字梶原平三景時とカヂハラ・カゲトキの同列傍訓。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "住吉社",
+      "reading": "すみよしのやしろ",
+      "source_id": 14506,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "住吉にスミヨシ、社にヤシロの刊本傍訓。連体補助の「の」を補う。",
+      "status": "confirmed",
+      "locations": "p-01・訳注"
+    },
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "source_id": 14506,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同列傍訓ホウヘイ。",
+      "status": "confirmed",
+      "locations": "p-01・訳注"
+    },
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "source_id": 14506,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同列傍訓ジンメ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "釣殿",
+      "reading": "つりどの",
+      "source_id": 14507,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同列傍訓ツリドノ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "手向",
+      "reading": "たむ",
+      "source_id": 14508,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字の「手向」に傍訓タムケ。現代送り仮名を外に置く。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14505,
+      "canvas": 641,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 14505,
+      "canvas": 641,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "98a550ed498a93f07053b48273893e0d92b20f35f3a222929b8e445a70405344",
+  "image": {
+    "file": "1642-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "景時は夕方に住吉社へ着き、釣殿の柱に和歌を一首書きつけたという（釣殿に寄せた想像図）。",
+    "alt": "夕方の淡い光の中、木の柱の先に静かな水面が見える。くらんぽ版『吾妻鏡』第1642話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      641
+    ],
+    "scan_sha256": {
+      "641": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61"
+    },
+    "evidence_file": "1642-facsimile-review.md",
+    "evidence_sha256": "5d3e1e51542225748cfba13f944701c35ddb604f215158c2418dd067cd3a8ffd",
+    "findings": "廿七日壬午と梶原平三景時の刻字・傍訓を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5a01f3015013a0aff3e64f53403b62d23e2e544fec1ead055ff02b5e44645ef4",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

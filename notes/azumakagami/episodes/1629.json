@@ -1,0 +1,521 @@
+{
+  "number": 1629,
+  "title": "将軍家が参内する。最後尾を行く八騎",
+  "sections": [
+    {
+      "date": "三月二十七日",
+      "heading": "三月二十七日",
+      "weather": "辛亥",
+      "source_start": 14441,
+      "source_end": 14446,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は<ruby>参内<rt>さんだい</rt></ruby>された。先払いをした者は二、三人。最後尾のお供の武士は八騎で、名は次のとおりである。",
+          "source_ids": [
+            14441,
+            14442
+          ],
+          "source_spans": [
+            {
+              "source_id": 14441,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14442,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>北条<rt>ほうじょう</rt></ruby>小四郎<ruby>義時<rt>よしとき</rt></ruby>／<ruby>宇佐美<rt>うさみ</rt></ruby>三郎<ruby>祐茂<rt>すけしげ</rt></ruby><br><ruby>小山<rt>おやま</rt></ruby>七郎<ruby>朝光<rt>ともみつ</rt></ruby>／<ruby>榛谷<rt>はんがい</rt></ruby>四郎<ruby>重朝<rt>しげとも</rt></ruby><br><ruby>三浦<rt>みうら</rt></ruby>平六<ruby>兵衛<rt>ひょうえ</rt></ruby><ruby>尉<rt>じょう</rt></ruby><ruby>義村<rt>よしむら</rt></ruby>／<ruby>梶原<rt>かじわら</rt></ruby>平二<ruby>左衛門<rt>さえもん</rt></ruby>尉<ruby>景高<rt>かげたか</rt></ruby><br><ruby>下河辺<rt>しもこうべ</rt></ruby><ruby>庄司<rt>しょうじ</rt></ruby><ruby>行平<rt>ゆきひら</rt></ruby>／<ruby>千葉<rt>ちば</rt></ruby>平二兵衛尉<ruby>常秀<rt>つねひで</rt></ruby>",
+          "source_ids": [
+            14443,
+            14444,
+            14445,
+            14446
+          ],
+          "source_spans": [
+            {
+              "source_id": 14443,
+              "start": 0,
+              "end": 17
+            },
+            {
+              "source_id": 14444,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "source_id": 14445,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14446,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「参内」は宮中へ参ること。前に立つ二、三人と最後尾の八騎は別。三浦義村と梶原景高の間は刻字の読点で、名簿ではこの列にも二人いる。",
+    "朝光はこの日条では「小山七郎」。供養の記事で朝光が名乗った「結城七郎」とは別に記す。千葉常秀の傍訓はこの日の版面で「ツネヒデ」。三月二十七日の干支は<ruby>辛亥<rt>かのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638\">底本638コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が<ruby>参内<rt>さんだい</rt></ruby>する。最後尾を行く八騎",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）三月二十七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年三月二十七日",
+  "date_label": "建久六年（一一九五）三月二十七日",
+  "summary": "将軍家の参内では、先払いが二、三人、最後尾のお供が八騎。その八騎の名が記されている。",
+  "source_start": 14441,
+  "source_end": 14446,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "638右26頁11〜12列と左27頁1〜4列を実見し、前駈兩三輩、最末、名簿の読点を確認。",
+      "target_snapshot": "versions/1629-01-before.json",
+      "target": "ce938b43782571d80537d99e59ad240cbfd81f1dc6e62dbf50575c199bcfe7f9",
+      "result_snapshot": "versions/1629-01-after.json",
+      "result_sha256": "ce938b43782571d80537d99e59ad240cbfd81f1dc6e62dbf50575c199bcfe7f9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参内の記述と最後尾の名簿を二段に分けた。",
+      "target_snapshot": "versions/1629-02-before.json",
+      "target": "ce938b43782571d80537d99e59ad240cbfd81f1dc6e62dbf50575c199bcfe7f9",
+      "result_snapshot": "versions/1629-02-after.json",
+      "result_sha256": "dd3e900d35c83dd77871e647a06d6fc3edaa94fde12803fcd9d66111edbab91d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列を二人ずつとし、通称の小山七郎、平六、平二を表記どおりに保った。",
+      "target_snapshot": "versions/1629-03-before.json",
+      "target": "dd3e900d35c83dd77871e647a06d6fc3edaa94fde12803fcd9d66111edbab91d",
+      "result_snapshot": "versions/1629-03-after.json",
+      "result_sha256": "dd3e900d35c83dd77871e647a06d6fc3edaa94fde12803fcd9d66111edbab91d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八騎は最後尾の随兵であり、先払いの二、三人は数えない。",
+      "target_snapshot": "versions/1629-04-before.json",
+      "target": "dd3e900d35c83dd77871e647a06d6fc3edaa94fde12803fcd9d66111edbab91d",
+      "result_snapshot": "versions/1629-04-after.json",
+      "result_sha256": "c600d14f7f61e0ebd5e5a6586a88afadecdfd4adc230de14f0a161e42cffa917"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三浦義村・梶原景高は一列の別人。千葉常秀の傍訓と平二の刻字を確認。",
+      "target_snapshot": "versions/1629-05-before.json",
+      "target": "c600d14f7f61e0ebd5e5a6586a88afadecdfd4adc230de14f0a161e42cffa917",
+      "result_snapshot": "versions/1629-05-after.json",
+      "result_sha256": "c600d14f7f61e0ebd5e5a6586a88afadecdfd4adc230de14f0a161e42cffa917"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "名簿の刻字順を分かりやすく四行に並べ、並足などの様子は補わない。",
+      "target_snapshot": "versions/1629-06-before.json",
+      "target": "c600d14f7f61e0ebd5e5a6586a88afadecdfd4adc230de14f0a161e42cffa917",
+      "result_snapshot": "versions/1629-06-after.json",
+      "result_sha256": "99cf27a89f505c16a1f038cfe28ef0cb2f267b32ce822658683ffa50bc13c37f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "榛谷ハンガヘ、祐茂スケシゲ、常秀ツネヒデを当日の底本で照合。",
+      "target_snapshot": "versions/1629-07-before.json",
+      "target": "99cf27a89f505c16a1f038cfe28ef0cb2f267b32ce822658683ffa50bc13c37f",
+      "result_snapshot": "versions/1629-07-after.json",
+      "result_sha256": "ccac972d70ccac7fe0a50410612a1c34d3d7df41049d929f5771e93b56a59d9f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "重朝の榛谷と、先の朝光記事の結城七郎を混ぜなかった。",
+      "target_snapshot": "versions/1629-08-before.json",
+      "target": "ccac972d70ccac7fe0a50410612a1c34d3d7df41049d929f5771e93b56a59d9f",
+      "result_snapshot": "versions/1629-08-after.json",
+      "result_sha256": "f69fc61576a7dc0817a9622f7d4e2b797db391f2292c4fc2185a61d5695e4126"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読し八騎を最末として結び、次の日の贈り物を先取りしなかった。",
+      "target_snapshot": "versions/1629-09-before.json",
+      "target": "f69fc61576a7dc0817a9622f7d4e2b797db391f2292c4fc2185a61d5695e4126",
+      "result_snapshot": "versions/1629-09-after.json",
+      "result_sha256": "fbc59b5b4af8299af263fc20e0a1ef7a1e8c8126cd740ea8c64e3b532723a8e8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "6列104字と辛亥、建久六年1195、次の廿九日癸丑を確認。",
+      "target_snapshot": "versions/1629-10-before.json",
+      "target": "fbc59b5b4af8299af263fc20e0a1ef7a1e8c8126cd740ea8c64e3b532723a8e8",
+      "result_snapshot": "versions/1629-10-after.json",
+      "result_sha256": "fbc59b5b4af8299af263fc20e0a1ef7a1e8c8126cd740ea8c64e3b532723a8e8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "参内",
+      "reading": "さんだい",
+      "source_id": 14441,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ゴサンダイ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 14443,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "北條氏の姓。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "義時",
+      "reading": "よしとき",
+      "source_id": 14443,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同巻14371の底本傍訓ヨシトキ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "宇佐美",
+      "reading": "うさみ",
+      "source_id": 14443,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ウサミ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "祐茂",
+      "reading": "すけしげ",
+      "source_id": 14443,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "この箇所の底本傍訓スケシゲ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "小山",
+      "reading": "おやま",
+      "source_id": 14444,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ヲヤマ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "朝光",
+      "reading": "ともみつ",
+      "source_id": 14444,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓トモミツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "榛谷",
+      "reading": "はんがい",
+      "source_id": 14444,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ハンガヘ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "重朝",
+      "reading": "しげとも",
+      "source_id": 14444,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓シゲトモ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "三浦",
+      "reading": "みうら",
+      "source_id": 14445,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ミウラ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "兵衛",
+      "reading": "ひょうえ",
+      "source_id": 14445,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "兵衛府の官名。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "尉",
+      "reading": "じょう",
+      "source_id": 14445,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "中世兵衛・衛門府の官名。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "義村",
+      "reading": "よしむら",
+      "source_id": 14445,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ヨシムラ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "梶原",
+      "reading": "かじわら",
+      "source_id": 14445,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カチハラ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "左衛門",
+      "reading": "さえもん",
+      "source_id": 14445,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "左衛門府の官名。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "景高",
+      "reading": "かげたか",
+      "source_id": 14445,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カゲタカ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "下河辺",
+      "reading": "しもこうべ",
+      "source_id": 14446,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓シモカウベ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "庄司",
+      "reading": "しょうじ",
+      "source_id": 14446,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同巻14233の底本傍訓シヤウジ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "行平",
+      "reading": "ゆきひら",
+      "source_id": 14446,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ユキヒラ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "千葉",
+      "reading": "ちば",
+      "source_id": 14446,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓チバ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "常秀",
+      "reading": "つねひで",
+      "source_id": 14446,
+      "canvas": 638,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/638",
+      "source_snapshot": "references/638.jpg",
+      "source_sha256": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ツネヒデ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14441,
+      "canvas": 638,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛亥",
+      "reading": "かのとい",
+      "source_id": 14441,
+      "canvas": 638,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "fbc59b5b4af8299af263fc20e0a1ef7a1e8c8126cd740ea8c64e3b532723a8e8",
+  "image": {
+    "file": "1629-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家の参内ではお供の武士八騎が最後尾についたという（最後尾に寄せた想像図）。",
+    "alt": "木の軒の向こうの土道に、遠ざかる騎馬の姿が小さく見える。くらんぽ版『吾妻鏡』第1629話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      638
+    ],
+    "scan_sha256": {
+      "638": "71e39df737043b3e2ff3cd3dbe2e5dd1addce97b19de3d3f1b0277a7856c3a24"
+    },
+    "evidence_file": "1629-facsimile-review.md",
+    "evidence_sha256": "685eb20a4d60a86bb582c1065b602b1d41b7b497bf75e350edd8f09c613d6f3b",
+    "findings": "638右26頁11〜12列と左27頁1〜4列を実見し、前駈兩三輩、最末、名簿の読点を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3a9a4080b77d7319b4c8b682eb85e5b77671b10b94cd7485cebab0484b2db07c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,274 @@
+{
+  "number": 1643,
+  "title": "頼朝、鞍馬寺に剣を奉る",
+  "sections": [
+    {
+      "date": "五月三日",
+      "heading": "五月三日",
+      "weather": "丁亥",
+      "source_start": 14509,
+      "source_end": 14511,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は、<ruby>相模<rt>さがみ</rt></ruby>の<ruby>守<rt>かみ</rt></ruby><ruby>惟義<rt>これよし</rt></ruby>を使いに立て、<ruby>鞍馬寺<rt>くらまでら</rt></ruby>に剣を奉った。",
+          "source_ids": [
+            14509,
+            14510,
+            14511
+          ],
+          "source_spans": [
+            {
+              "source_id": 14509,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 14510,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14511,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「五月小」は五月が二十九日までの小の月であることを表す。刊本は「相摸守」と刻む。",
+    "日付は五月三日、干支は<ruby>丁亥<rt>ひのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641\">底本641コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝、鞍馬寺に剣を奉る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）五月三日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年五月三日",
+  "date_label": "建久六年（一一九五）五月三日",
+  "summary": "頼朝は相模の守惟義を使いに立て、鞍馬寺に剣を奉った。",
+  "source_start": 14509,
+  "source_end": 14511,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月標「五月小」と五月三日丁亥の別列を照合。",
+      "target_snapshot": "versions/1643-01-before.json",
+      "target": "1542d014c513d8ca18393b7fd9a02bba0c41db4720196e61671ddfa7e40dc96f",
+      "result_snapshot": "versions/1643-01-after.json",
+      "result_sha256": "1542d014c513d8ca18393b7fd9a02bba0c41db4720196e61671ddfa7e40dc96f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小の月の説明は日条の行動から区別して注に置く。",
+      "target_snapshot": "versions/1643-02-before.json",
+      "target": "1542d014c513d8ca18393b7fd9a02bba0c41db4720196e61671ddfa7e40dc96f",
+      "result_snapshot": "versions/1643-02-after.json",
+      "result_sha256": "b7f9bafc9878c3d6ca8a5ded58e0764e9bfaa983bc4907bfaa499c5f6a9f56dc"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御劔と鞍馬寺の刻字を確認。",
+      "target_snapshot": "versions/1643-03-before.json",
+      "target": "b7f9bafc9878c3d6ca8a5ded58e0764e9bfaa983bc4907bfaa499c5f6a9f56dc",
+      "result_snapshot": "versions/1643-03-after.json",
+      "result_sha256": "b7f9bafc9878c3d6ca8a5ded58e0764e9bfaa983bc4907bfaa499c5f6a9f56dc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "剣の型や銘などを足さず「剣」とする。",
+      "target_snapshot": "versions/1643-04-before.json",
+      "target": "b7f9bafc9878c3d6ca8a5ded58e0764e9bfaa983bc4907bfaa499c5f6a9f56dc",
+      "result_snapshot": "versions/1643-04-after.json",
+      "result_sha256": "4cab1e6695b7b1dd026a005be51c4b82ca95aae04773824f28695f46f6d56b4e"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "相摸守と惟義が列をまたぐ。",
+      "target_snapshot": "versions/1643-05-before.json",
+      "target": "4cab1e6695b7b1dd026a005be51c4b82ca95aae04773824f28695f46f6d56b4e",
+      "result_snapshot": "versions/1643-05-after.json",
+      "result_sha256": "4cab1e6695b7b1dd026a005be51c4b82ca95aae04773824f28695f46f6d56b4e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使いの惟義を先に置き、一文で訪問先と奉納品が分かるようにする。",
+      "target_snapshot": "versions/1643-06-before.json",
+      "target": "4cab1e6695b7b1dd026a005be51c4b82ca95aae04773824f28695f46f6d56b4e",
+      "result_snapshot": "versions/1643-06-after.json",
+      "result_sha256": "d5031c61a9a70ef84a13339bd0eff5070a63f3acbe6f35eb46741e37aa5aa6dd"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御使と、頼朝本人の参詣を本文で取り違えない。",
+      "target_snapshot": "versions/1643-07-before.json",
+      "target": "d5031c61a9a70ef84a13339bd0eff5070a63f3acbe6f35eb46741e37aa5aa6dd",
+      "result_snapshot": "versions/1643-07-after.json",
+      "result_sha256": "720da2c5fbc8d4926a26677c634c79714c0048541a32250553df4a14fdfffcd6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "国名は慣用表記を使い、刻字相摸は原文と注に保存。",
+      "target_snapshot": "versions/1643-08-before.json",
+      "target": "720da2c5fbc8d4926a26677c634c79714c0048541a32250553df4a14fdfffcd6",
+      "result_snapshot": "versions/1643-08-after.json",
+      "result_sha256": "987908a5c3e9b269c60df34b4d55603e7c457e0f17306b679ba38a29dbcef722"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "3列30字の順序と次の十日条との切れ目を照合。",
+      "target_snapshot": "versions/1643-09-before.json",
+      "target": "987908a5c3e9b269c60df34b4d55603e7c457e0f17306b679ba38a29dbcef722",
+      "result_snapshot": "versions/1643-09-after.json",
+      "result_sha256": "b8eb95f29444d41967136c7cbcd7a660e333129c644310bf336ac4be44a65072"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五月初出の注、印刷日付、読む順に沿う原文および書誌を校正。",
+      "target_snapshot": "versions/1643-10-before.json",
+      "target": "b8eb95f29444d41967136c7cbcd7a660e333129c644310bf336ac4be44a65072",
+      "result_snapshot": "versions/1643-10-after.json",
+      "result_sha256": "b8eb95f29444d41967136c7cbcd7a660e333129c644310bf336ac4be44a65072"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "相模",
+      "reading": "さがみ",
+      "source_id": 14510,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の「相摸」、相模国の国名読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "守",
+      "reading": "かみ",
+      "source_id": 14510,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本同字傍訓カミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "惟義",
+      "reading": "これよし",
+      "source_id": 14511,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本同列傍訓コレヨシ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "鞍馬寺",
+      "reading": "くらまでら",
+      "source_id": 14510,
+      "canvas": 641,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/641",
+      "source_snapshot": "references/641.jpg",
+      "source_sha256": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本同列傍訓クラマデラ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14510,
+      "canvas": 641,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁亥",
+      "reading": "ひのとい",
+      "source_id": 14510,
+      "canvas": 641,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "b8eb95f29444d41967136c7cbcd7a660e333129c644310bf336ac4be44a65072",
+  "image": {
+    "file": "1643-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼朝は惟義を使いに立て、鞍馬寺に剣を奉ったという（奉納の剣に寄せた想像図）。",
+    "alt": "古い板の上に、赤みのある鞘に収まった剣が置かれている。くらんぽ版『吾妻鏡』第1643話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      641
+    ],
+    "scan_sha256": {
+      "641": "ea3362fb2f0e05f0e0cc8198077840aa11f3239c7cd86f84598830edc9ab3a61"
+    },
+    "evidence_file": "1643-facsimile-review.md",
+    "evidence_sha256": "0dc8ec06bf8086898aa99e65ca8a0915607fd5928ea05e32e822133dd7e6659f",
+    "findings": "月標「五月小」と五月三日丁亥の別列を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5a01f3015013a0aff3e64f53403b62d23e2e544fec1ead055ff02b5e44645ef4",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -137,7 +137,7 @@ jobs:
               return {file["filename"]: file["status"] for file in value["files"]}
 
 
-          def approved_merge(number, base):
+          def approved_merge(number, base, *, signed_head=False):
               pr = api(f"pulls/{number}")
               need(pr["merged"] is True and not pr["draft"] and pr["base"]["ref"] == "main"
                    and pr["base"]["repo"]["full_name"] == REPO
@@ -146,8 +146,9 @@ jobs:
                    "Wrong reviewed PR, author or repository")
               head = pr["head"]["sha"]
               merged = commit(pr["merge_commit_sha"])
-              need([item["sha"] for item in merged["parents"]] == [base, head] and
-                   commit(head)["tree"]["sha"] == merged["tree"]["sha"], "Reviewed head differs from published tree")
+              reviewed = commit(head) if signed_head else api(f"git/commits/{head}")
+              need(reviewed["sha"] == head and [item["sha"] for item in merged["parents"]] == [base, head] and
+                   reviewed["tree"]["sha"] == merged["tree"]["sha"], "Reviewed head differs from published tree")
               approvals = [
                   review for review in api(f"pulls/{number}/reviews?per_page=100")
                   if review["state"] == "APPROVED" and review["commit_id"] == head
@@ -283,7 +284,7 @@ jobs:
                   need(main["commit"]["sha"] == current, "Production revision is no longer main")
                   if approved != current:
                       need(request["workflow_pr"] is not None, "Control-only merge requires its own reviewed PR")
-                      _, control, _ = approved_merge(request["workflow_pr"], approved)
+                      _, control, _ = approved_merge(request["workflow_pr"], approved, signed_head=True)
                       need(control["sha"] == current and compare(approved, current) == {WORKFLOW: "modified"},
                            "Production control does not contain exactly the approved workflow change")
                   else:

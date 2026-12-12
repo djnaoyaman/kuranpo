@@ -1,0 +1,289 @@
+{
+  "number": 1431,
+  "title": "景義と義実、かねての願いを遂げる",
+  "sections": [
+    {
+      "date": "八月二十四日",
+      "heading": "八月二十四日",
+      "weather": "戊午",
+      "source_start": 13412,
+      "source_end": 13414,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "大庭平太<ruby>景義<rt>かげよし</rt></ruby>、<ruby>岡崎<rt>おかざき</rt></ruby>四郎<ruby>義実<rt>よしざね</rt></ruby>らが出家した。",
+          "source_ids": [
+            13412,
+            13413
+          ],
+          "source_spans": [
+            {
+              "source_id": 13412,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13413,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "特別な事情があったわけではない。めいめい年をとって体が衰えたため、許しを受け、かねての願いを遂げたという。",
+          "source_ids": [
+            13413,
+            13414
+          ],
+          "source_spans": [
+            {
+              "source_id": 13413,
+              "start": 2,
+              "end": 22
+            },
+            {
+              "source_id": 13414,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「義實」と刻す。「素懐」は日頃から抱いていた願いで、この日条では出家を指す。",
+    "八月二十四日の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591\">底本591コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>景義<rt>かげよし</rt></ruby>と<ruby>義実<rt>よしざね</rt></ruby>、かねての願いを遂げる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）八月二十四日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年八月二十四日",
+  "date_label": "建久四年（一一九三）八月二十四日",
+  "summary": "大庭平太景義と岡崎四郎義実らが出家した。年を重ねて衰えたため許しを受け、かねての願いを遂げたという。",
+  "source_start": 13412,
+  "source_end": 13414,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "591左41頁4〜6列を照合。戊午、人名二名と等、出家、御免、素懐、末列の畢と小字云云を確認した。",
+      "target_snapshot": "versions/1431-01-before.json",
+      "target": "9fcea2a1446bd3c19e14f32a7eec8553a8b91a3e9ea4137ed2585729ddb2dde2",
+      "result_snapshot": "versions/1431-01-after.json",
+      "result_sha256": "9fcea2a1446bd3c19e14f32a7eec8553a8b91a3e9ea4137ed2585729ddb2dde2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "列をまたぐ出家までを冒頭に置き、理由と許し、願いを次の段に分けた。",
+      "target_snapshot": "versions/1431-02-before.json",
+      "target": "9fcea2a1446bd3c19e14f32a7eec8553a8b91a3e9ea4137ed2585729ddb2dde2",
+      "result_snapshot": "versions/1431-02-after.json",
+      "result_sha256": "5c2c2acb15d96e268b482c021986415413688e492c47897f2867f9ba7decd1f3"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大庭平太景義と岡崎四郎義實を肩書ごと照合し、「等」が示すほかの参加者を省かなかった。",
+      "target_snapshot": "versions/1431-03-before.json",
+      "target": "5c2c2acb15d96e268b482c021986415413688e492c47897f2867f9ba7decd1f3",
+      "result_snapshot": "versions/1431-03-after.json",
+      "result_sha256": "5c2c2acb15d96e268b482c021986415413688e492c47897f2867f9ba7decd1f3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "殊所存なしを特別な事情なし、各をめいめいとし、辞職や政治的な背景を足さずに整えた。",
+      "target_snapshot": "versions/1431-04-before.json",
+      "target": "5c2c2acb15d96e268b482c021986415413688e492c47897f2867f9ba7decd1f3",
+      "result_snapshot": "versions/1431-04-after.json",
+      "result_sha256": "1f42eabd2a329d0abe50dbf6f8a485ab04e9bbd963519e2a1cfaceacb5eae2f7"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廿四日戊午と相前後する二十三日、二十九日の干支・記事境界を分けた。",
+      "target_snapshot": "versions/1431-05-before.json",
+      "target": "1f42eabd2a329d0abe50dbf6f8a485ab04e9bbd963519e2a1cfaceacb5eae2f7",
+      "result_snapshot": "versions/1431-05-after.json",
+      "result_sha256": "1f42eabd2a329d0abe50dbf6f8a485ab04e9bbd963519e2a1cfaceacb5eae2f7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "出家と理由節の関係が聞き取りやすいよう、事情の一文と年齢・許しの一文にした。",
+      "target_snapshot": "versions/1431-06-before.json",
+      "target": "1f42eabd2a329d0abe50dbf6f8a485ab04e9bbd963519e2a1cfaceacb5eae2f7",
+      "result_snapshot": "versions/1431-06-after.json",
+      "result_sha256": "c146114496e8b2de7e6fdd8d7361ae0eb6c03ac368136d35dd806e75f6adb3a7"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義實を現代の字体に整え、刊本の刻字を注に記録した。素懐は継続して抱いた願いとした。",
+      "target_snapshot": "versions/1431-07-before.json",
+      "target": "c146114496e8b2de7e6fdd8d7361ae0eb6c03ac368136d35dd806e75f6adb3a7",
+      "result_snapshot": "versions/1431-07-after.json",
+      "result_sha256": "9aeff4c77d2947771c832b847fb5a733cc23dd0c10d003e94a022da474bfae40"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を願いに寄せ、本文は誰が何をしたかから始める形にした。許した者は書き加えなかった。",
+      "target_snapshot": "versions/1431-08-before.json",
+      "target": "9aeff4c77d2947771c832b847fb5a733cc23dd0c10d003e94a022da474bfae40",
+      "result_snapshot": "versions/1431-08-after.json",
+      "result_sha256": "82231d0ff04f09e5af9850621bbf83a5cba993c1fb7418079ee95a0516a00504"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前条に続けて通読し、日条が別であることと「遂畢」の完了、末尾の伝聞を保った。",
+      "target_snapshot": "versions/1431-09-before.json",
+      "target": "82231d0ff04f09e5af9850621bbf83a5cba993c1fb7418079ee95a0516a00504",
+      "result_snapshot": "versions/1431-09-after.json",
+      "result_sha256": "588641d816fe5097f28eb227e7aa2471fc6729b23af08a2a16a459aff013fe15"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13412〜13414を最終稿と再照合。人名、「等」、衰老、許し、願いと次の日条の区切りを確認した。",
+      "target_snapshot": "versions/1431-10-before.json",
+      "target": "588641d816fe5097f28eb227e7aa2471fc6729b23af08a2a16a459aff013fe15",
+      "result_snapshot": "versions/1431-10-after.json",
+      "result_sha256": "588641d816fe5097f28eb227e7aa2471fc6729b23af08a2a16a459aff013fe15"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "景義",
+      "reading": "かげよし",
+      "source_id": 13412,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本景義の傍訓カゲヨシを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "岡崎",
+      "reading": "おかざき",
+      "source_id": 13412,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本岡崎の傍訓ヲカサキを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義実",
+      "reading": "よしざね",
+      "source_id": 13412,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本義實の傍訓ヨシザネを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13412,
+      "canvas": 591,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 13412,
+      "canvas": 591,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大庭",
+      "reading": null,
+      "source_id": 13412,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "版面と公式注記のオホハは確認し、現代における姓の読みの清濁をこの列だけで断定しなかった。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "588641d816fe5097f28eb227e7aa2471fc6729b23af08a2a16a459aff013fe15",
+  "image": {
+    "file": "1431-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "大庭景義と岡崎義実らは出家し、かねての願いを遂げた（想像図）。",
+    "alt": "木造の堂に向かい、僧衣を着た二人が縁側に座っている。くらんぽ版『吾妻鏡』第1431話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      591
+    ],
+    "scan_sha256": {
+      "591": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61"
+    },
+    "evidence_file": "1431-facsimile-review.md",
+    "evidence_sha256": "d52ea23118be399fe9f435ccbbabfa7497482be6a710b77679f71b1558f22423",
+    "findings": "591左41頁4〜6列を照合。戊午、人名二名と等、出家、御免、素懐、末列の畢と小字云云を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "23a5223aac19cb31ddbc46d62234677eb06451afdfb5611637f4b2c3fe816d16",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

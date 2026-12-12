@@ -1,0 +1,271 @@
+{
+  "number": 1441,
+  "title": "若君が江間殿の新しい花亭へ",
+  "sections": [
+    {
+      "date": "十月一日",
+      "heading": "十月一日",
+      "weather": "甲午",
+      "source_start": 13446,
+      "source_end": 13448,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十月大",
+          "source_ids": [
+            13446
+          ],
+          "source_spans": [
+            {
+              "source_id": 13446,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "跡継ぎの若君は、江間殿が新たに造った<ruby>花亭<rt>かてい</rt></ruby>へお渡りになった。",
+          "source_ids": [
+            13447
+          ],
+          "source_spans": [
+            {
+              "source_id": 13447,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "馬や剣などが献上されたという。",
+          "source_ids": [
+            13447,
+            13448
+          ],
+          "source_spans": [
+            {
+              "source_id": 13447,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 13448,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「十月大」は十月が三十日ある大の月であることを示す。底本の「家督若公」はこの若君の呼び方。馬や剣を誰が献じたかは日条には記されない。",
+    "十月一日の干支は<ruby>甲午<rt>きのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593\">底本593コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "若君が江間殿の新しい<ruby>花亭<rt>かてい</rt></ruby>へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十月一日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十月一日",
+  "date_label": "建久四年（一一九三）十月一日",
+  "summary": "跡継ぎの若君が、江間殿が新たに造った花亭を訪ねた。馬や剣などが献上されたという。",
+  "source_start": 13446,
+  "source_end": 13448,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "593右44頁2〜4列を影印・公式翻刻で照合。十月大、一日甲午、家督若公、新造花亭、被献、末尾云云を確認した。",
+      "target_snapshot": "versions/1441-01-before.json",
+      "target": "5e1a115687bf36cfb35ae245670f9a614704383ab91c8494e1ab59253479850b",
+      "result_snapshot": "versions/1441-01-after.json",
+      "result_sha256": "5e1a115687bf36cfb35ae245670f9a614704383ab91c8494e1ab59253479850b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しを独立させ、若君の訪れと献上を二段に分けた。",
+      "target_snapshot": "versions/1441-02-before.json",
+      "target": "5e1a115687bf36cfb35ae245670f9a614704383ab91c8494e1ab59253479850b",
+      "result_snapshot": "versions/1441-02-after.json",
+      "result_sha256": "5c3cc20ef9d729c39594d7ddff7a72d6c25907bf46ba544c67c3a53d7aa59347"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "家督若公を渡御の主体、江間殿を花亭に係る呼称とした。二人の実名は加えなかった。",
+      "target_snapshot": "versions/1441-03-before.json",
+      "target": "5c3cc20ef9d729c39594d7ddff7a72d6c25907bf46ba544c67c3a53d7aa59347",
+      "result_snapshot": "versions/1441-03-after.json",
+      "result_sha256": "5c3cc20ef9d729c39594d7ddff7a72d6c25907bf46ba544c67c3a53d7aa59347"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "渡御の敬意は「お渡りになった」で保ち、献上の誰から誰へを確定しなかった。",
+      "target_snapshot": "versions/1441-04-before.json",
+      "target": "5c3cc20ef9d729c39594d7ddff7a72d6c25907bf46ba544c67c3a53d7aa59347",
+      "result_snapshot": "versions/1441-04-after.json",
+      "result_sha256": "16ee71124e49b17b411402e557f0b0b9b189a44edd1a63eb2d0e79c5b1a2ffa8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一日甲午を干支表と照合。前話九月三十日および十月二日の貢馬は別の日条。",
+      "target_snapshot": "versions/1441-05-before.json",
+      "target": "16ee71124e49b17b411402e557f0b0b9b189a44edd1a63eb2d0e79c5b1a2ffa8",
+      "result_snapshot": "versions/1441-05-after.json",
+      "result_sha256": "16ee71124e49b17b411402e557f0b0b9b189a44edd1a63eb2d0e79c5b1a2ffa8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "新造を「新たに造った」とし、訪れた場所が先に伝わる語順にした。",
+      "target_snapshot": "versions/1441-06-before.json",
+      "target": "16ee71124e49b17b411402e557f0b0b9b189a44edd1a63eb2d0e79c5b1a2ffa8",
+      "result_snapshot": "versions/1441-06-after.json",
+      "result_sha256": "8c10a9d92b6a63f7dc902c77f9d1dbdf1ae733e558b3b9173c2a9fff2a7f92f1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "花亭の刻字とクワテイ、底本劔と標準剣を照合。花亭の施設の詳細や贈り物の用途は足さなかった。",
+      "target_snapshot": "versions/1441-07-before.json",
+      "target": "8c10a9d92b6a63f7dc902c77f9d1dbdf1ae733e558b3b9173c2a9fff2a7f92f1",
+      "result_snapshot": "versions/1441-07-after.json",
+      "result_sha256": "ee7fec0134dc674a0dd742a7561f102a90b44753359e659e7bc25cc6acf8ef7c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "短い題に若君、江間殿、花亭を残し、月の説明を注にまとめた。",
+      "target_snapshot": "versions/1441-08-before.json",
+      "target": "ee7fec0134dc674a0dd742a7561f102a90b44753359e659e7bc25cc6acf8ef7c",
+      "result_snapshot": "versions/1441-08-after.json",
+      "result_sha256": "bcdd31c679500c503fd6b594ca5d6c2ea723e7077fbc112ea51c8d2dbd174205"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前話の御堂供養と次話の京都への馬・金を通して読み、本日の馬・剣との同一視を避けた。",
+      "target_snapshot": "versions/1441-09-before.json",
+      "target": "bcdd31c679500c503fd6b594ca5d6c2ea723e7077fbc112ea51c8d2dbd174205",
+      "result_snapshot": "versions/1441-09-after.json",
+      "result_sha256": "fe2b69925f86cee3c7581ced77009beabde27703bc3cff1969cdb9324c42e260"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "底本13446〜13448の三列35字を最終稿と対照。被献が列をまたぐことと云云の伝聞を確認した。",
+      "target_snapshot": "versions/1441-10-before.json",
+      "target": "fe2b69925f86cee3c7581ced77009beabde27703bc3cff1969cdb9324c42e260",
+      "result_snapshot": "versions/1441-10-after.json",
+      "result_sha256": "fe2b69925f86cee3c7581ced77009beabde27703bc3cff1969cdb9324c42e260"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "花亭",
+      "reading": "かてい",
+      "source_id": 13447,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の花、亭に続く傍訓クワとテイを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13447,
+      "canvas": 593,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 13447,
+      "canvas": 593,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "家督若公",
+      "reading": null,
+      "source_id": 13447,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "家督のカトク、若公のワカギミを確認。人物を比定せず、「跡継ぎの若君」と訳した。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "fe2b69925f86cee3c7581ced77009beabde27703bc3cff1969cdb9324c42e260",
+  "image": {
+    "file": "1441-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "若君は江間殿が新造した花亭を訪れた（建物の想像図）。",
+    "alt": "松と岩のある庭に、新しい木の柱と屋根を備えた亭が建つ。くらんぽ版『吾妻鏡』第1441話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      593
+    ],
+    "scan_sha256": {
+      "593": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741"
+    },
+    "evidence_file": "1441-facsimile-review.md",
+    "evidence_sha256": "05158bb9eb224752318a5f58782a0ebfacb4b2cf4505b55e2c1610eafb9474e7",
+    "findings": "593右44頁2〜4列を影印・公式翻刻で照合。十月大、一日甲午、家督若公、新造花亭、被献、末尾云云を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4ace59b0c3b35b4e97b80f207aa254c78a993786e0f1b389e8c5c9c616b987a6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

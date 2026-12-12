@@ -1,0 +1,242 @@
+{
+  "number": 1747,
+  "title": "時長、姫君に丸薬を献じる",
+  "sections": [
+    {
+      "date": "五月八日",
+      "heading": "五月八日",
+      "weather": "己亥",
+      "source_start": 15018,
+      "source_end": 15019,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "曇り。<ruby>時長<rt>ときなが</rt></ruby>は初めて姫君に<ruby>朱砂丸<rt>しゅしゃがん</rt></ruby>を献じた。これにより、砂金二十両をはじめとする禄を賜ったという。",
+          "source_ids": [
+            15018,
+            15019
+          ],
+          "source_spans": [
+            {
+              "source_id": 15018,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15019,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "朱砂丸は刊本に記される薬の名前。「砂金二十両以下」は禄として与えられた物を挙げる文。姫君へ献じた薬の量とは区分した。",
+    "日付は五月八日、刊本の干支は<ruby>己亥<rt>つちのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662\">底本662コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>時長<rt>ときなが</rt></ruby>、姫君に丸薬を献じる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）五月八日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年五月八日",
+  "date_label": "正治元年（一一九九）五月八日",
+  "summary": "医師時長が姫君に丸薬を献じ、禄を賜った。",
+  "source_start": 15018,
+  "source_end": 15019,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "662左75頁7・8列の八日己亥陰、始献朱砂丸、砂金廿兩以下禄を照合。",
+      "target_snapshot": "versions/1747-01-before.json",
+      "target": "947eb71e9311595354eaf9830d956b197c68812acfd0454bf481c1b89a98284b",
+      "result_snapshot": "versions/1747-01-after.json",
+      "result_sha256": "947eb71e9311595354eaf9830d956b197c68812acfd0454bf481c1b89a98284b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "薬の献上とそれに対する禄を二文で読めるようにした。",
+      "target_snapshot": "versions/1747-02-before.json",
+      "target": "947eb71e9311595354eaf9830d956b197c68812acfd0454bf481c1b89a98284b",
+      "result_snapshot": "versions/1747-02-after.json",
+      "result_sha256": "865102600bad8db257a005285deee3a41aceb976bce439f926570113577802ab"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "献じた主体の時長、受ける姫君、禄を受ける時長を確認。",
+      "target_snapshot": "versions/1747-03-before.json",
+      "target": "865102600bad8db257a005285deee3a41aceb976bce439f926570113577802ab",
+      "result_snapshot": "versions/1747-03-after.json",
+      "result_sha256": "865102600bad8db257a005285deee3a41aceb976bce439f926570113577802ab"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「初めて」は時長が薬を献じたことに掛けた。",
+      "target_snapshot": "versions/1747-04-before.json",
+      "target": "865102600bad8db257a005285deee3a41aceb976bce439f926570113577802ab",
+      "result_snapshot": "versions/1747-04-after.json",
+      "result_sha256": "16ffaf3e7dda4785639a347bbb389dda314c7d17d3ca65d2d84f51bbe8768974"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "砂と金が別の列にあることと禄を再確認。",
+      "target_snapshot": "versions/1747-05-before.json",
+      "target": "16ffaf3e7dda4785639a347bbb389dda314c7d17d3ca65d2d84f51bbe8768974",
+      "result_snapshot": "versions/1747-05-after.json",
+      "result_sha256": "16ffaf3e7dda4785639a347bbb389dda314c7d17d3ca65d2d84f51bbe8768974"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「以下」を20両以下の量とせず、この種の禄として品目を挙げる意味にした。",
+      "target_snapshot": "versions/1747-06-before.json",
+      "target": "16ffaf3e7dda4785639a347bbb389dda314c7d17d3ca65d2d84f51bbe8768974",
+      "result_snapshot": "versions/1747-06-after.json",
+      "result_sha256": "b1b26b4019fa68f2158d8ba8768b882bd1b843202a9180ff91ca46c679827e40"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "記事に治癒や反応は書かれていないことを点検。",
+      "target_snapshot": "versions/1747-07-before.json",
+      "target": "b1b26b4019fa68f2158d8ba8768b882bd1b843202a9180ff91ca46c679827e40",
+      "result_snapshot": "versions/1747-07-after.json",
+      "result_sha256": "63f0e23ebd263486241338c84b42082cdd5f3885121e0d8f3a47ca580a857a48"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を献上の動作に置き、薬の名称と禄の関係だけを注で示す。",
+      "target_snapshot": "versions/1747-08-before.json",
+      "target": "63f0e23ebd263486241338c84b42082cdd5f3885121e0d8f3a47ca580a857a48",
+      "result_snapshot": "versions/1747-08-after.json",
+      "result_sha256": "0212e06aacd7cb9f3729d2ddeba0b1a7720c29691c9a159cf2ed13e94018f6fc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時長と朱砂丸の傍訓、陰の天候の意味を確認。",
+      "target_snapshot": "versions/1747-09-before.json",
+      "target": "0212e06aacd7cb9f3729d2ddeba0b1a7720c29691c9a159cf2ed13e94018f6fc",
+      "result_snapshot": "versions/1747-09-after.json",
+      "result_sha256": "9641090c407d5ca4016760ed91dae4c567457c8052c11a0e20101880e2c83202"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列全字と次十三日条の境界、名と数量を再照合。",
+      "target_snapshot": "versions/1747-10-before.json",
+      "target": "9641090c407d5ca4016760ed91dae4c567457c8052c11a0e20101880e2c83202",
+      "result_snapshot": "versions/1747-10-after.json",
+      "result_sha256": "9641090c407d5ca4016760ed91dae4c567457c8052c11a0e20101880e2c83202"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "時長",
+      "reading": "ときなが",
+      "source_id": 15018,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキナガ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "朱砂丸",
+      "reading": "しゅしゃがん",
+      "source_id": 15018,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シユシヤグワン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15018,
+      "canvas": 662,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己亥",
+      "reading": "つちのとい",
+      "source_id": 15018,
+      "canvas": 662,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9641090c407d5ca4016760ed91dae4c567457c8052c11a0e20101880e2c83202",
+  "image": {
+    "file": "1747-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "時長は初めて姫君に朱砂丸を献じた（献上の記事に寄せた想像図）。",
+    "alt": "素焼きの器とその蓋が、木の板に並んでいる。くらんぽ版『吾妻鏡』第1747話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      662
+    ],
+    "scan_sha256": {
+      "662": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7"
+    },
+    "evidence_file": "1747-facsimile-review.md",
+    "evidence_sha256": "8fb12d087d5ddbdbc36c5b81b5f342bb5b9833775ccfdff11a860ad09acf2b99",
+    "findings": "662左75頁7・8列の八日己亥陰、始献朱砂丸、砂金廿兩以下禄を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "818f051b3c0a6883ed67cfb63e249b64f73912cf9ad7c3f3f4b835f05659e8ab",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

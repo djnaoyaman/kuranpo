@@ -1,0 +1,263 @@
+{
+  "number": 1745,
+  "title": "水の便のよい荒野を開く",
+  "sections": [
+    {
+      "date": "四月二十七日",
+      "heading": "四月二十七日",
+      "weather": "戊子",
+      "source_start": 15007,
+      "source_end": 15009,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "東国方の<ruby>地頭<rt>じとう</rt></ruby>らに、水の便のよい荒野を新たに開くよう仰せがあった。この日、その取り計らいがなされた。",
+          "source_ids": [
+            15007,
+            15008
+          ],
+          "source_spans": [
+            {
+              "source_id": 15007,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15008,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一方、荒れて不作だと申し立て、年貢が減っている土地については、今後の支配を許さないとも定められたという。<ruby>広元<rt>ひろもと</rt></ruby>がこれを取り仕切った。",
+          "source_ids": [
+            15008,
+            15009
+          ],
+          "source_spans": [
+            {
+              "source_id": 15008,
+              "start": 10,
+              "end": 22
+            },
+            {
+              "source_id": 15009,
+              "start": 0,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "建久十年四月二十七日は正治元年への改元日。巻十六の巻頭年記14922と日条の和暦欄に従った。",
+    "開く荒野の水の便と、荒廃を申し立て年貢が減った土地の領掌停止は別の定め。不作が虚偽だったとは本文は述べない。",
+    "日付は四月二十七日、刊本の干支は<ruby>戊子<rt>つちのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662\">底本662コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "水の便のよい荒野を開く",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）四月二十七日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年四月二十七日",
+  "date_label": "正治元年（一一九九）四月二十七日",
+  "summary": "東国方の地頭に荒野の開発を命じ、荒廃を理由に年貢が減っている土地の支配も定めた。",
+  "source_start": 15007,
+  "source_end": 15009,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "662右74頁8〜10列の廿七日戊子、新開水便荒野、乃貢減少、領掌、広元を照合。",
+      "target_snapshot": "versions/1745-01-before.json",
+      "target": "fc94b942188a10f92122262db81fc36e3b967db9af43dfc7230a353c9fcb2b64",
+      "result_snapshot": "versions/1745-01-after.json",
+      "result_sha256": "fc94b942188a10f92122262db81fc36e3b967db9af43dfc7230a353c9fcb2b64"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "荒野開発と年貢が減った土地の定めを凡の前後で分段。",
+      "target_snapshot": "versions/1745-02-before.json",
+      "target": "fc94b942188a10f92122262db81fc36e3b967db9af43dfc7230a353c9fcb2b64",
+      "result_snapshot": "versions/1745-02-after.json",
+      "result_sha256": "4a3e54b37bef8a124dc3d72d6b36eebc8dfa4fa78d3e68c5a100cd853ab3a605"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "新開の条件は水の便。荒地一般の開発と広げずに確認。",
+      "target_snapshot": "versions/1745-03-before.json",
+      "target": "4a3e54b37bef8a124dc3d72d6b36eebc8dfa4fa78d3e68c5a100cd853ab3a605",
+      "result_snapshot": "versions/1745-03-after.json",
+      "result_sha256": "4a3e54b37bef8a124dc3d72d6b36eebc8dfa4fa78d3e68c5a100cd853ab3a605"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "荒不作を荒れて不作だとの申し立てとし、虚偽や罰金などを補わない。",
+      "target_snapshot": "versions/1745-04-before.json",
+      "target": "4a3e54b37bef8a124dc3d72d6b36eebc8dfa4fa78d3e68c5a100cd853ab3a605",
+      "result_snapshot": "versions/1745-04-after.json",
+      "result_sha256": "a041a91a9650fc56e55cf4d731a9cb94ca9231f67fbad6cb1f2ca508f69ad139"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "年貢が減った土地に領掌を許さないことと広元奉行を区分。",
+      "target_snapshot": "versions/1745-05-before.json",
+      "target": "a041a91a9650fc56e55cf4d731a9cb94ca9231f67fbad6cb1f2ca508f69ad139",
+      "result_snapshot": "versions/1745-05-after.json",
+      "result_sha256": "a041a91a9650fc56e55cf4d731a9cb94ca9231f67fbad6cb1f2ca508f69ad139"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「この日」の手配と向後の支配停止を時間順に整えた。",
+      "target_snapshot": "versions/1745-06-before.json",
+      "target": "a041a91a9650fc56e55cf4d731a9cb94ca9231f67fbad6cb1f2ca508f69ad139",
+      "result_snapshot": "versions/1745-06-after.json",
+      "result_sha256": "0a20cc716334b8ea37f98646d52c377cd6e5753a6bd913fa1e8eb374d6776fee"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻頭年記14922と公式欄の正治元年、前話の建久十年四月二十三日を区別。",
+      "target_snapshot": "versions/1745-07-before.json",
+      "target": "0a20cc716334b8ea37f98646d52c377cd6e5753a6bd913fa1e8eb374d6776fee",
+      "result_snapshot": "versions/1745-07-after.json",
+      "result_sha256": "4d23b814fa68f466be4a1fb3045093ae5a96e497835cbc1f6cc2d23a6938ae4a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "水の便の条件を題に表し、改元日を読者注で示す。",
+      "target_snapshot": "versions/1745-08-before.json",
+      "target": "4d23b814fa68f466be4a1fb3045093ae5a96e497835cbc1f6cc2d23a6938ae4a",
+      "result_snapshot": "versions/1745-08-after.json",
+      "result_sha256": "7c76ba4d68854d87272da793290b5e5068de01261118b93b35890d0662da0712"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "地頭・広元の傍訓と正治の元号の典拠を照合して実装。",
+      "target_snapshot": "versions/1745-09-before.json",
+      "target": "7c76ba4d68854d87272da793290b5e5068de01261118b93b35890d0662da0712",
+      "result_snapshot": "versions/1745-09-after.json",
+      "result_sha256": "6d50c11089afc810330ab337e0a216c4f480c8d5a4562aa5cf77cb76c1462e75"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列すべて、前後話の元号と五月月見出しの境を再確認。",
+      "target_snapshot": "versions/1745-10-before.json",
+      "target": "6d50c11089afc810330ab337e0a216c4f480c8d5a4562aa5cf77cb76c1462e75",
+      "result_snapshot": "versions/1745-10-after.json",
+      "result_sha256": "6d50c11089afc810330ab337e0a216c4f480c8d5a4562aa5cf77cb76c1462e75"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "地頭",
+      "reading": "じとう",
+      "source_id": 15007,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓トウを含む既刊の地頭の読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 15009,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヒロモト。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15007,
+      "canvas": 662,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊子",
+      "reading": "つちのえね",
+      "source_id": 15007,
+      "canvas": 662,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "6d50c11089afc810330ab337e0a216c4f480c8d5a4562aa5cf77cb76c1462e75",
+  "image": {
+    "file": "1745-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "東国の地頭らに、水の便のよい荒野を新たに開くよう仰せがあった（開発の記事に寄せた想像図）。",
+    "alt": "低い草の間に澄んだ細い流れが続く。くらんぽ版『吾妻鏡』第1745話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      662
+    ],
+    "scan_sha256": {
+      "662": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7"
+    },
+    "evidence_file": "1745-facsimile-review.md",
+    "evidence_sha256": "56f5c42ac2af399871a7e1f3f1c53a5cdd1f767a25b7526efe7bc044a21b202b",
+    "findings": "662右74頁8〜10列の廿七日戊子、新開水便荒野、乃貢減少、領掌、広元を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7aaef46e1808b050b1f9819199b6a8c6c665efff990c2e995c62cecdce879323",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

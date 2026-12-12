@@ -1,0 +1,263 @@
+{
+  "number": 1768,
+  "title": "安達景盛が三河から戻る",
+  "sections": [
+    {
+      "date": "八月十八日",
+      "heading": "八月十八日",
+      "weather": "戊寅",
+      "source_start": 15090,
+      "source_end": 15093,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "安達九郎<ruby>景盛<rt>かげもり</rt></ruby>が、三河から鎌倉へ戻った。",
+          "source_ids": [
+            15090
+          ],
+          "source_spans": [
+            {
+              "source_id": 15090,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "こう申し上げた。「その国に数日とどまり、よく考えて<ruby>郎従<rt>ろうじゅう</rt></ruby>たちを各方面へ遣わしました。重広が横行していた所々を捜しましたが、すでに逃げ去っていました。行方が分からないため、帰ってまいりました。」",
+          "source_ids": [
+            15091,
+            15092,
+            15093
+          ],
+          "source_spans": [
+            {
+              "source_id": 15091,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15092,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15093,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「横行」していたのは重広。景盛の報告はその所在を捜した経緯と帰参理由を述べる。追討の任を受けて出立した記事は七月十六日。",
+    "日付は八月十八日、刊本の干支は<ruby>戊寅<rt>つちのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665\">底本665コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "安達<ruby>景盛<rt>かげもり</rt></ruby>が三河から戻る",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）八月十八日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年八月十八日",
+  "date_label": "正治元年（一一九九）八月十八日",
+  "summary": "重広を捜した景盛は、すでに逃げたあとで行方が分からなかったと報告した。",
+  "source_start": 15090,
+  "source_end": 15093,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "665左81頁7〜10列、十八日戊寅、帰参、数日、分遣、捜求、逐電を実見。",
+      "target_snapshot": "versions/1768-01-before.json",
+      "target": "fe6a473182d6af5b641d344ae35b3286d187380e53cc816588a19602ca914640",
+      "result_snapshot": "versions/1768-01-after.json",
+      "result_sha256": "fe6a473182d6af5b641d344ae35b3286d187380e53cc816588a19602ca914640"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰参を伝える地の文と景盛の報告に分けた。",
+      "target_snapshot": "versions/1768-02-before.json",
+      "target": "fe6a473182d6af5b641d344ae35b3286d187380e53cc816588a19602ca914640",
+      "result_snapshot": "versions/1768-02-after.json",
+      "result_sha256": "949f85513fdf8adc77591a19b6a828ab6ea17f23aedb1e7f464a7f132efc2d20"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "数日は三河にいた日数で、旅程は補わない。",
+      "target_snapshot": "versions/1768-03-before.json",
+      "target": "949f85513fdf8adc77591a19b6a828ab6ea17f23aedb1e7f464a7f132efc2d20",
+      "result_snapshot": "versions/1768-03-after.json",
+      "result_sha256": "949f85513fdf8adc77591a19b6a828ab6ea17f23aedb1e7f464a7f132efc2d20"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "郎従を各方面に振り分けたことを保つ。",
+      "target_snapshot": "versions/1768-04-before.json",
+      "target": "949f85513fdf8adc77591a19b6a828ab6ea17f23aedb1e7f464a7f132efc2d20",
+      "result_snapshot": "versions/1768-04-after.json",
+      "result_sha256": "5140334a7409f240d51d13120e4915b241ca7d0bd9e59ee3206fa21d5baf9e6f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "横行した所々の捜索と現在の所在不明を区分。",
+      "target_snapshot": "versions/1768-05-before.json",
+      "target": "5140334a7409f240d51d13120e4915b241ca7d0bd9e59ee3206fa21d5baf9e6f",
+      "result_snapshot": "versions/1768-05-after.json",
+      "result_sha256": "5140334a7409f240d51d13120e4915b241ca7d0bd9e59ee3206fa21d5baf9e6f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "逃げた主体は重広。",
+      "target_snapshot": "versions/1768-06-before.json",
+      "target": "5140334a7409f240d51d13120e4915b241ca7d0bd9e59ee3206fa21d5baf9e6f",
+      "result_snapshot": "versions/1768-06-after.json",
+      "result_sha256": "97823b51ec5658bd0b73c31f0b7663023746199103236ad46e9f6869398de37d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "報告の終端の云云を確認し実際の処罰の記載は加えない。",
+      "target_snapshot": "versions/1768-07-before.json",
+      "target": "97823b51ec5658bd0b73c31f0b7663023746199103236ad46e9f6869398de37d",
+      "result_snapshot": "versions/1768-07-after.json",
+      "result_sha256": "23e35fef8bced07c07717b6da2d09579230ac2bd1b7abfa15608829b0d558661"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は誰がどこから戻ったかに絞った。",
+      "target_snapshot": "versions/1768-08-before.json",
+      "target": "23e35fef8bced07c07717b6da2d09579230ac2bd1b7abfa15608829b0d558661",
+      "result_snapshot": "versions/1768-08-after.json",
+      "result_sha256": "28e6117ff229f916791ca018663483f2c60e52d16634f9b720fa43bfca17d6cf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景盛・郎従の傍訓に基づく読みを付した。",
+      "target_snapshot": "versions/1768-09-before.json",
+      "target": "28e6117ff229f916791ca018663483f2c60e52d16634f9b720fa43bfca17d6cf",
+      "result_snapshot": "versions/1768-09-after.json",
+      "result_sha256": "ed6ce60e9a55a13a69178011f22dce21265f2e423a2497ce466764753ff1305e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列と発向日・次の日条の追討中止を照合。",
+      "target_snapshot": "versions/1768-10-before.json",
+      "target": "ed6ce60e9a55a13a69178011f22dce21265f2e423a2497ce466764753ff1305e",
+      "result_snapshot": "versions/1768-10-after.json",
+      "result_sha256": "ed6ce60e9a55a13a69178011f22dce21265f2e423a2497ce466764753ff1305e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "景盛",
+      "reading": "かげもり",
+      "source_id": 15090,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カゲモリ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "郎従",
+      "reading": "ろうじゅう",
+      "source_id": 15091,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ラウジユウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15090,
+      "canvas": 665,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊寅",
+      "reading": "つちのえとら",
+      "source_id": 15090,
+      "canvas": 665,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ed6ce60e9a55a13a69178011f22dce21265f2e423a2497ce466764753ff1305e",
+  "image": {
+    "file": "1768-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "三河から戻った安達景盛は、重広がすでに逃れ行方が分からなかったと報告した（帰着の記事に寄せた想像図）。",
+    "alt": "湿った草の間を、少し傾いた無人の土の坂が続く。くらんぽ版『吾妻鏡』第1768話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      665
+    ],
+    "scan_sha256": {
+      "665": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e"
+    },
+    "evidence_file": "1768-facsimile-review.md",
+    "evidence_sha256": "c88520780756cc9b18cf2dea6049cf53fa8292c533e9144793b1cc4e587067c7",
+    "findings": "665左81頁7〜10列、十八日戊寅、帰参、数日、分遣、捜求、逐電を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2efecc8673985eed8f804371c3db77e39adaa67921cb488230fef4c9f4df5204",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

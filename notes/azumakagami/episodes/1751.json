@@ -1,0 +1,235 @@
+{
+  "number": 1751,
+  "title": "浜辺で三十余軒の火災",
+  "sections": [
+    {
+      "date": "五月二十二日",
+      "heading": "五月二十二日",
+      "weather": "癸丑",
+      "source_start": 15029,
+      "source_end": 15031,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "丑の刻、浜辺で火事があった。三十軒余りの人家が被害を受け、その中には平民部大夫、中沢兵衛尉、<ruby>飯富<rt>いいとみ</rt></ruby>源太らの家もあったという。",
+          "source_ids": [
+            15029,
+            15030,
+            15031
+          ],
+          "source_spans": [
+            {
+              "source_id": 15029,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15030,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15031,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「三十餘家」は概数。三人の役名・通称を原順で示した。官称「民部大夫」に個人名を補っていない。",
+    "日付は五月二十二日、刊本の干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663\">底本663コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "浜辺で三十余軒の火災",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）五月二十二日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年五月二十二日",
+  "date_label": "正治元年（一一九九）五月二十二日",
+  "summary": "丑の刻に浜辺で出火し、三十軒余りの人家が被害を受けた。",
+  "source_start": 15029,
+  "source_end": 15031,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "663右76頁6〜8列、二十二日癸丑と丑刻の別、焼亡・三十餘家・三者の名を実見。",
+      "target_snapshot": "versions/1751-01-before.json",
+      "target": "77abde4d06d32224b2936421705e6e3ac46502e8ae2b636a31e14b4864783253",
+      "result_snapshot": "versions/1751-01-after.json",
+      "result_sha256": "77abde4d06d32224b2936421705e6e3ac46502e8ae2b636a31e14b4864783253"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "出火と被害範囲、住人名を読みやすく順に置く。",
+      "target_snapshot": "versions/1751-02-before.json",
+      "target": "77abde4d06d32224b2936421705e6e3ac46502e8ae2b636a31e14b4864783253",
+      "result_snapshot": "versions/1751-02-after.json",
+      "result_sha256": "6b990ef23e147dabbb8eb0b21e1f48ec8760a727d6c1582b8b531461875accb7"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "干支の丑と時刻の丑を混同しない。",
+      "target_snapshot": "versions/1751-03-before.json",
+      "target": "6b990ef23e147dabbb8eb0b21e1f48ec8760a727d6c1582b8b531461875accb7",
+      "result_snapshot": "versions/1751-03-after.json",
+      "result_sha256": "6b990ef23e147dabbb8eb0b21e1f48ec8760a727d6c1582b8b531461875accb7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "人屋と之家で人家に起きた被害を明確にする。",
+      "target_snapshot": "versions/1751-04-before.json",
+      "target": "6b990ef23e147dabbb8eb0b21e1f48ec8760a727d6c1582b8b531461875accb7",
+      "result_snapshot": "versions/1751-04-after.json",
+      "result_sha256": "0d1ad450cfa21e8be65f5ca773533fe0c9810958e12bc1623841a660dcbdc38f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三十余りで概数の餘を訳に残す。",
+      "target_snapshot": "versions/1751-05-before.json",
+      "target": "0d1ad450cfa21e8be65f5ca773533fe0c9810958e12bc1623841a660dcbdc38f",
+      "result_snapshot": "versions/1751-05-after.json",
+      "result_sha256": "0d1ad450cfa21e8be65f5ca773533fe0c9810958e12bc1623841a660dcbdc38f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "焼け尽くした軒数と断定しない。",
+      "target_snapshot": "versions/1751-06-before.json",
+      "target": "0d1ad450cfa21e8be65f5ca773533fe0c9810958e12bc1623841a660dcbdc38f",
+      "result_snapshot": "versions/1751-06-after.json",
+      "result_sha256": "685408e817d03a1e00ec627447422e91ad486d67d7a7c53344d14decbc23c21e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の澤・冨と本文の沢・富の対応を照合。",
+      "target_snapshot": "versions/1751-07-before.json",
+      "target": "685408e817d03a1e00ec627447422e91ad486d67d7a7c53344d14decbc23c21e",
+      "result_snapshot": "versions/1751-07-after.json",
+      "result_sha256": "45dc3d907a422d8c0009457c78ff793068944da5e77a18e35fa6cb53e178685d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に場所と全体の規模を置く。",
+      "target_snapshot": "versions/1751-08-before.json",
+      "target": "45dc3d907a422d8c0009457c78ff793068944da5e77a18e35fa6cb53e178685d",
+      "result_snapshot": "versions/1751-08-after.json",
+      "result_sha256": "9336abd30483b06fca5ea4699b9e388f9038f06db915941ae8cadaabf0b8ff35"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三人のうち読みに根拠のある飯富を採用。",
+      "target_snapshot": "versions/1751-09-before.json",
+      "target": "9336abd30483b06fca5ea4699b9e388f9038f06db915941ae8cadaabf0b8ff35",
+      "result_snapshot": "versions/1751-09-after.json",
+      "result_sha256": "13a9fa9385bc4cba072380c653822f0775cdaf4be08a3ef0eb867a28d5acc2fb"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "云云を含む三列と次条の日付を逐字照合。",
+      "target_snapshot": "versions/1751-10-before.json",
+      "target": "13a9fa9385bc4cba072380c653822f0775cdaf4be08a3ef0eb867a28d5acc2fb",
+      "result_snapshot": "versions/1751-10-after.json",
+      "result_sha256": "13a9fa9385bc4cba072380c653822f0775cdaf4be08a3ef0eb867a28d5acc2fb"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "飯富",
+      "reading": "いいとみ",
+      "source_id": 15030,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓イヽドミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15029,
+      "canvas": 663,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 15029,
+      "canvas": 663,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "13a9fa9385bc4cba072380c653822f0775cdaf4be08a3ef0eb867a28d5acc2fb",
+  "image": {
+    "file": "1751-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "丑の刻に浜辺で火事があり、三十軒余りの人家が被害を受けた（浜辺の記事に寄せた想像図）。",
+    "alt": "暗い浜に小さな波が寄せ、沖の空が少し明るい。くらんぽ版『吾妻鏡』第1751話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      663
+    ],
+    "scan_sha256": {
+      "663": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e"
+    },
+    "evidence_file": "1751-facsimile-review.md",
+    "evidence_sha256": "b5e2b3682d3917e552c3a8eccf2a362490021aee21be1c4e013443387d49b283",
+    "findings": "663右76頁6〜8列、二十二日癸丑と丑刻の別、焼亡・三十餘家・三者の名を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f2a68623185783b734087e4b178096fddff368daea7123d6ca5aaac9518dbed7",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

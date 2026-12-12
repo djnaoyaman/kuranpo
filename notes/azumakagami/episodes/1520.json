@@ -1,0 +1,229 @@
+{
+  "number": 1520,
+  "title": "大井庄の年貢は十一月中に京へ納める",
+  "sections": [
+    {
+      "date": "七月十六日",
+      "heading": "七月十六日",
+      "weather": "乙亥",
+      "source_start": 13754,
+      "source_end": 13755,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "信濃国の<ruby>大井<rt>おおい</rt></ruby>庄の年貢は、今年は十一月中に京都へ納め終えるようにとの仰せがあったという。",
+          "source_ids": [
+            13754,
+            13755
+          ],
+          "source_spans": [
+            {
+              "source_id": 13754,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13755,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「乃貢」。ここでは年貢と訳した。「究済」は納め終えること。記事は期限についての仰せを伝える。",
+    "七月十六日の干支は<ruby>乙亥<rt>きのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/606\">底本606コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>大井<rt>おおい</rt></ruby>庄の年貢は十一月中に京へ納める",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）七月十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年七月十六日",
+  "date_label": "建久五年（一一九四）七月十六日",
+  "summary": "信濃国の大井庄は、今年の年貢を十一月中に京都へ納め終えるよう命じられたという。",
+  "source_start": 13754,
+  "source_end": 13755,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "606左70頁1〜2列を実見。十六日乙亥、信濃國大井庄乃貢、今年、十一月中、究濟京都を照合。",
+      "target_snapshot": "versions/1520-01-before.json",
+      "target": "5e7b12a6b31110f0d1a65102e42945ddb2a790131baf18566a5207b54a2c4201",
+      "result_snapshot": "versions/1520-01-after.json",
+      "result_sha256": "5e7b12a6b31110f0d1a65102e42945ddb2a790131baf18566a5207b54a2c4201"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "所領、今年の適用、期限、納め先を一段にそろえた。",
+      "target_snapshot": "versions/1520-02-before.json",
+      "target": "5e7b12a6b31110f0d1a65102e42945ddb2a790131baf18566a5207b54a2c4201",
+      "result_snapshot": "versions/1520-02-after.json",
+      "result_sha256": "f111ea7eb30481370390d27974583b0aad164775773aab392b26e4c6e1d3b394"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "乃貢とナフグの傍訓を底本記録と照合し、訳では年貢とした。",
+      "target_snapshot": "versions/1520-03-before.json",
+      "target": "f111ea7eb30481370390d27974583b0aad164775773aab392b26e4c6e1d3b394",
+      "result_snapshot": "versions/1520-03-after.json",
+      "result_sha256": "f111ea7eb30481370390d27974583b0aad164775773aab392b26e4c6e1d3b394"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "究済は全て納め終える期限。実際に納めた日、額、内訳は補わなかった。",
+      "target_snapshot": "versions/1520-04-before.json",
+      "target": "f111ea7eb30481370390d27974583b0aad164775773aab392b26e4c6e1d3b394",
+      "result_snapshot": "versions/1520-04-after.json",
+      "result_sha256": "934f2a84c9ee700b08f69eb8b4a7e7d67d4f3c7e2f2fc653afdd40fcf5820f5a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "今年者から十一月中へ列が続くことを確かめ、翌年まで一般化しない。",
+      "target_snapshot": "versions/1520-05-before.json",
+      "target": "934f2a84c9ee700b08f69eb8b4a7e7d67d4f3c7e2f2fc653afdd40fcf5820f5a",
+      "result_snapshot": "versions/1520-05-after.json",
+      "result_sha256": "934f2a84c9ee700b08f69eb8b4a7e7d67d4f3c7e2f2fc653afdd40fcf5820f5a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「京都に究済する」を「京都へ納め終える」に移し、期限のかかる動作を明確にした。",
+      "target_snapshot": "versions/1520-06-before.json",
+      "target": "934f2a84c9ee700b08f69eb8b4a7e7d67d4f3c7e2f2fc653afdd40fcf5820f5a",
+      "result_snapshot": "versions/1520-06-after.json",
+      "result_sha256": "67ac85bb827977a567d2a05da4b70f2b73d691782b04601deb075e23aa044617"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大井のオホヰ、乙亥の読みを原本と六十干支表で確認。",
+      "target_snapshot": "versions/1520-07-before.json",
+      "target": "67ac85bb827977a567d2a05da4b70f2b73d691782b04601deb075e23aa044617",
+      "result_snapshot": "versions/1520-07-after.json",
+      "result_sha256": "9f01330796b900f60bcf7db17c8649fab5b0c8ade4348909224b414066a68695"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に庄と期限を示し、乃貢と究済の語を注に置いた。",
+      "target_snapshot": "versions/1520-08-before.json",
+      "target": "9f01330796b900f60bcf7db17c8649fab5b0c8ade4348909224b414066a68695",
+      "result_snapshot": "versions/1520-08-after.json",
+      "result_sha256": "c645c0da63d1e0f80587be1b2a3673681f44eb4dcee71b4b27eb38fa7e75a274"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "期限の伝達と実際の納入結果を区別し、末尾の云云を残した。",
+      "target_snapshot": "versions/1520-09-before.json",
+      "target": "c645c0da63d1e0f80587be1b2a3673681f44eb4dcee71b4b27eb38fa7e75a274",
+      "result_snapshot": "versions/1520-09-after.json",
+      "result_sha256": "f8d6aabac9dbbf380b1c12e127a8f86c9f3ae00dfedbf694c251ec38c0a1d88c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列43字と次の廿日の鎮西への奉納との境界を確認した。",
+      "target_snapshot": "versions/1520-10-before.json",
+      "target": "f8d6aabac9dbbf380b1c12e127a8f86c9f3ae00dfedbf694c251ec38c0a1d88c",
+      "result_snapshot": "versions/1520-10-after.json",
+      "result_sha256": "f8d6aabac9dbbf380b1c12e127a8f86c9f3ae00dfedbf694c251ec38c0a1d88c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大井",
+      "reading": "おおい",
+      "source_id": 13754,
+      "canvas": 606,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/606",
+      "source_snapshot": "references/606.jpg",
+      "source_sha256": "60f86de809a80749b84b0a16edb389724c669deb3fbdcc2d7dfc7abe29cc29bd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓オホヰを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13754,
+      "canvas": 606,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙亥",
+      "reading": "きのとい",
+      "source_id": 13754,
+      "canvas": 606,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "f8d6aabac9dbbf380b1c12e127a8f86c9f3ae00dfedbf694c251ec38c0a1d88c",
+  "image": {
+    "file": "1520-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大井庄の年貢を十一月中に京都へ納めるよう命じられた（荷の想像図）。",
+    "alt": "木の軒先に紐で結んだ荷が置かれ、向こうの道が山の方へ続く。くらんぽ版『吾妻鏡』第1520話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      606
+    ],
+    "scan_sha256": {
+      "606": "60f86de809a80749b84b0a16edb389724c669deb3fbdcc2d7dfc7abe29cc29bd"
+    },
+    "evidence_file": "1520-facsimile-review.md",
+    "evidence_sha256": "c4d0d1dbae8f2cf8aa3027ea8585b9e5756a4ab3c6d2f22320342aaa58c8e47e",
+    "findings": "606左70頁1〜2列を実見。十六日乙亥、信濃國大井庄乃貢、今年、十一月中、究濟京都を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "51e8d1b970d04860b86c4e9d060de3c9fcc61464556a330912adb180631328b2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

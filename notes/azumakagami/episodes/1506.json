@@ -1,0 +1,295 @@
+{
+  "number": 1506,
+  "title": "公田百余町をめぐる訴えが将軍家に届く",
+  "sections": [
+    {
+      "date": "五月二十日",
+      "heading": "五月二十日",
+      "weather": "庚辰",
+      "source_start": 13700,
+      "source_end": 13703,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "宇都宮左衛門尉の<ruby>朝綱<rt>ともつな</rt></ruby>法師が、公田百余町を奪い取ったとの訴えがあった。",
+          "source_ids": [
+            13700,
+            13701
+          ],
+          "source_spans": [
+            {
+              "source_id": 13700,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13701,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "下野国司の<ruby>行房<rt>ゆきふさ</rt></ruby>は朝廷に奏上したうえで、<ruby>目代<rt>もくだい</rt></ruby>を遣わし、この件を訴えた。",
+          "source_ids": [
+            13701,
+            13702
+          ],
+          "source_spans": [
+            {
+              "source_id": 13701,
+              "start": 7,
+              "end": 23
+            },
+            {
+              "source_id": 13702,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "将軍家はたいそう驚いてお聞きになった。目代の申し立てが事実なら、重い罰に処すべきだと仰せになったという。",
+          "source_ids": [
+            13702,
+            13703
+          ],
+          "source_spans": [
+            {
+              "source_id": 13702,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 13703,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「百余町」は底本の面積表記を残した。将軍家の仰せは目代の申し立てが事実であることを条件とし、この日条に裁決の結果は記されない。",
+    "五月二十日の干支は<ruby>庚辰<rt>かのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604\">底本604コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "公田百余町をめぐる訴えが将軍家に届く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）五月二十日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年五月二十日",
+  "date_label": "建久五年（一一九四）五月二十日",
+  "summary": "公田百余町をめぐる訴えが将軍家に届き、目代の申し立てが事実なら重い罰に処すよう仰せがあったという。",
+  "source_start": 13700,
+  "source_end": 13703,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "604右65頁7〜10列を実見。廿日庚辰、朝綱法師、掠領公田百餘町、行房の奏聞、目代、有其實者を確認。",
+      "target_snapshot": "versions/1506-01-before.json",
+      "target": "7a78bc20d14ab559953222b117d0a7b8e1d7ec0e3c64d1365b9c1046f03a79ed",
+      "result_snapshot": "versions/1506-01-after.json",
+      "result_sha256": "7a78bc20d14ab559953222b117d0a7b8e1d7ec0e3c64d1365b9c1046f03a79ed"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "申し立ての内容、下野国司の奏上と目代、将軍家の反応と条件の三段に分けた。",
+      "target_snapshot": "versions/1506-02-before.json",
+      "target": "7a78bc20d14ab559953222b117d0a7b8e1d7ec0e3c64d1365b9c1046f03a79ed",
+      "result_snapshot": "versions/1506-02-after.json",
+      "result_sha256": "ee8bf84e209afee4c28f1d7f353d0ecdc3de3d7bb880d59c5fd7b20ae652875b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "公田と目代の二語は列をまたぐ。面積の百余町は前段の訴えに置いた。",
+      "target_snapshot": "versions/1506-03-before.json",
+      "target": "ee8bf84e209afee4c28f1d7f353d0ecdc3de3d7bb880d59c5fd7b20ae652875b",
+      "result_snapshot": "versions/1506-03-after.json",
+      "result_sha256": "ee8bf84e209afee4c28f1d7f353d0ecdc3de3d7bb880d59c5fd7b20ae652875b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "掠領を「奪い取ったとの訴え」、奏聞を「朝廷に奏上」とし、事実関係を断定しない。",
+      "target_snapshot": "versions/1506-04-before.json",
+      "target": "ee8bf84e209afee4c28f1d7f353d0ecdc3de3d7bb880d59c5fd7b20ae652875b",
+      "result_snapshot": "versions/1506-04-after.json",
+      "result_sha256": "9a6ec670575e4cbb430e06ec766e6e3a480385f96aa52583a5b3eca8b9ef617f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "有其實者と可行重科の関係を照合。重科は条件付きの仰せで、裁決済みとはしない。",
+      "target_snapshot": "versions/1506-05-before.json",
+      "target": "9a6ec670575e4cbb430e06ec766e6e3a480385f96aa52583a5b3eca8b9ef617f",
+      "result_snapshot": "versions/1506-05-after.json",
+      "result_sha256": "9a6ec670575e4cbb430e06ec766e6e3a480385f96aa52583a5b3eca8b9ef617f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "末段を驚きと条件の二文に分け、目代の申し立て以上の証拠を補わない。",
+      "target_snapshot": "versions/1506-06-before.json",
+      "target": "9a6ec670575e4cbb430e06ec766e6e3a480385f96aa52583a5b3eca8b9ef617f",
+      "result_snapshot": "versions/1506-06-after.json",
+      "result_sha256": "956989642c856ba0bc1129b472fa39e1d3e5befb53fc0473ae72e7ca7a145038"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "朝綱、行房、目代の傍訓と庚辰の六十干支表を確認した。",
+      "target_snapshot": "versions/1506-07-before.json",
+      "target": "956989642c856ba0bc1129b472fa39e1d3e5befb53fc0473ae72e7ca7a145038",
+      "result_snapshot": "versions/1506-07-after.json",
+      "result_sha256": "8fc972bb1517906a5c2aef1241bd9c61bd6b4bdfb8d986a5c3445217fd938386"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で訴えが届いたことを示し、現代面積へ換算しないことと条件の範囲を注で明確にした。",
+      "target_snapshot": "versions/1506-08-before.json",
+      "target": "8fc972bb1517906a5c2aef1241bd9c61bd6b4bdfb8d986a5c3445217fd938386",
+      "result_snapshot": "versions/1506-08-after.json",
+      "result_sha256": "deca0327987a821a2310d5d246a478f4fa6af2d2f71931ad291f3433a4ebc01c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "下野国司・目代・将軍家の役を見直し、処罰されたとする記述を置かなかった。",
+      "target_snapshot": "versions/1506-09-before.json",
+      "target": "deca0327987a821a2310d5d246a478f4fa6af2d2f71931ad291f3433a4ebc01c",
+      "result_snapshot": "versions/1506-09-after.json",
+      "result_sha256": "a5915cafdee24a85e5a5ccd38f6c7c32383b75888703024a3db062de0b763a38"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列84字を三段の原順で見直し、末尾の云云と次の廿四日の侍所の記載を分けた。",
+      "target_snapshot": "versions/1506-10-before.json",
+      "target": "a5915cafdee24a85e5a5ccd38f6c7c32383b75888703024a3db062de0b763a38",
+      "result_snapshot": "versions/1506-10-after.json",
+      "result_sha256": "a5915cafdee24a85e5a5ccd38f6c7c32383b75888703024a3db062de0b763a38"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "朝綱",
+      "reading": "ともつな",
+      "source_id": 13700,
+      "canvas": 604,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604",
+      "source_snapshot": "references/604.jpg",
+      "source_sha256": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓トモツナを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "行房",
+      "reading": "ゆきふさ",
+      "source_id": 13701,
+      "canvas": 604,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604",
+      "source_snapshot": "references/604.jpg",
+      "source_sha256": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ユキフサを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "目代",
+      "reading": "もくだい",
+      "source_id": 13701,
+      "canvas": 604,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604",
+      "source_snapshot": "references/604.jpg",
+      "source_sha256": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3",
+      "checked_at": "2026-12-11",
+      "reading_basis": "13701末と13702頭をつなぎ、刊本傍訓モクダイを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13700,
+      "canvas": 604,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚辰",
+      "reading": "かのえたつ",
+      "source_id": 13700,
+      "canvas": 604,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a5915cafdee24a85e5a5ccd38f6c7c32383b75888703024a3db062de0b763a38",
+  "image": {
+    "file": "1506-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "公田百余町をめぐる訴えが届く（田地の想像図）。",
+    "alt": "土のあぜと細い水路で区切られた田が遠くの山の手前に広がる。くらんぽ版『吾妻鏡』第1506話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      604
+    ],
+    "scan_sha256": {
+      "604": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3"
+    },
+    "evidence_file": "1506-facsimile-review.md",
+    "evidence_sha256": "8f5268e16238c9d56787aa9b8ed045c08abebd58533e6816906068dffeb1f27f",
+    "findings": "604右65頁7〜10列を実見。廿日庚辰、朝綱法師、掠領公田百餘町、行房の奏聞、目代、有其實者を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "022520b49625106c787afebef8bee55fd2b6b84c67c38020fe825433cfe1fca2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

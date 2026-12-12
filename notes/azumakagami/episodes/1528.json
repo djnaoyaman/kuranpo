@@ -1,0 +1,256 @@
+{
+  "number": 1528,
+  "title": "季厳阿闍梨に左女牛での祈祷を命じる",
+  "sections": [
+    {
+      "date": "八月十二日",
+      "heading": "八月十二日",
+      "weather": "己亥",
+      "source_start": 13816,
+      "source_end": 13817,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "左女牛の宮寺のそばで念を入れて祈祷をするよう、<ruby>季厳<rt>きごん</rt></ruby><ruby>阿闍梨<rt>あじゃり</rt></ruby>に仰せが伝えられたという。",
+          "source_ids": [
+            13816,
+            13817
+          ],
+          "source_spans": [
+            {
+              "source_id": 13816,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13817,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「宮寺側」、比較本は「宮寺。別可抽」と続く。ここでは宮寺のそばと訳した。左女牛には公式注記にサメウジとある。",
+    "八月十二日の刻字は<ruby>己亥<rt>つちのとい</rt></ruby>。八日の丙申と十四日の壬寅の間の日順では庚子に当たる。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609\">底本609コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>季厳<rt>きごん</rt></ruby>阿闍梨に左女牛での祈祷を命じる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月十二日",
+  "date_label": "建久五年（一一九四）八月十二日",
+  "summary": "左女牛の宮寺のそばで念を入れて祈祷するよう、季厳阿闍梨に仰せが伝えられたという。",
+  "source_start": 13816,
+  "source_end": 13817,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "609右75頁3〜4列を実見。十二日己亥、左女牛宮寺側、抽御祈祷、季嚴阿闍梨の刻字と傍訓を照合。",
+      "target_snapshot": "versions/1528-01-before.json",
+      "target": "141a0ec0bdb151262749c82ecac8a080a47f279274aa4c1c6f69f1b7771eeefb",
+      "result_snapshot": "versions/1528-01-after.json",
+      "result_sha256": "141a0ec0bdb151262749c82ecac8a080a47f279274aa4c1c6f69f1b7771eeefb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "場所、仰せの内容、受け手を一段に置き、祈祷の実施を別に追加しなかった。",
+      "target_snapshot": "versions/1528-02-before.json",
+      "target": "141a0ec0bdb151262749c82ecac8a080a47f279274aa4c1c6f69f1b7771eeefb",
+      "result_snapshot": "versions/1528-02-after.json",
+      "result_sha256": "3d8d086dfb11e0829a144e22f82abd83c57750dafd32e28d1fa3fbb9f3938ed5"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の側と、公式校異に付された宮寺と別の切れ目を見て、場所に差があると確認した。",
+      "target_snapshot": "versions/1528-03-before.json",
+      "target": "3d8d086dfb11e0829a144e22f82abd83c57750dafd32e28d1fa3fbb9f3938ed5",
+      "result_snapshot": "versions/1528-03-after.json",
+      "result_sha256": "3d8d086dfb11e0829a144e22f82abd83c57750dafd32e28d1fa3fbb9f3938ed5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "抽を念を入れるとし、祈祷の方法・回数・祈願の対象を本文に補わない。",
+      "target_snapshot": "versions/1528-04-before.json",
+      "target": "3d8d086dfb11e0829a144e22f82abd83c57750dafd32e28d1fa3fbb9f3938ed5",
+      "result_snapshot": "versions/1528-04-after.json",
+      "result_sha256": "61511b10530a10d1f434958075077170c48961ab8c39492c801975c315b12423"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "己亥は刊本の日条、暦順の庚子は八日丙申と十四日壬寅の両側から確かめ、訳注に分けた。",
+      "target_snapshot": "versions/1528-05-before.json",
+      "target": "61511b10530a10d1f434958075077170c48961ab8c39492c801975c315b12423",
+      "result_snapshot": "versions/1528-05-after.json",
+      "result_sha256": "61511b10530a10d1f434958075077170c48961ab8c39492c801975c315b12423"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "仰遣を仰せが伝えられたと整え、行われたことを述べた文に改めなかった。",
+      "target_snapshot": "versions/1528-06-before.json",
+      "target": "61511b10530a10d1f434958075077170c48961ab8c39492c801975c315b12423",
+      "result_snapshot": "versions/1528-06-after.json",
+      "result_sha256": "b39252543c17775d2d4a5918852320c27f09d593a442d88124ef9997c461bc0f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "季厳、阿闍梨、己亥の読みを確認し、左女牛は傍訓を記したうえで読者向けルビを保留した。",
+      "target_snapshot": "versions/1528-07-before.json",
+      "target": "b39252543c17775d2d4a5918852320c27f09d593a442d88124ef9997c461bc0f",
+      "result_snapshot": "versions/1528-07-after.json",
+      "result_sha256": "dc98e7fa64e4025a0082f927a5568375358bbea4946e05ae2c6de47b832d22c1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は祈祷の命令に絞り、版面・校異・日順を訳注で読めるようにした。",
+      "target_snapshot": "versions/1528-08-before.json",
+      "target": "dc98e7fa64e4025a0082f927a5568375358bbea4946e05ae2c6de47b832d22c1",
+      "result_snapshot": "versions/1528-08-after.json",
+      "result_sha256": "b3f7af382441cda0690e555dc487b607e18224fc6bd9e2b07d30c73821f0c18d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八日の日向山での祈りの動機をこの日条の祈祷にも推定して書き足さなかった。",
+      "target_snapshot": "versions/1528-09-before.json",
+      "target": "b3f7af382441cda0690e555dc487b607e18224fc6bd9e2b07d30c73821f0c18d",
+      "result_snapshot": "versions/1528-09-after.json",
+      "result_sha256": "9ac00e7d4c1bec17d45dab0fe1a5d542fced5570e144e49dcfe4f91d84e1d355"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "35字を再照合し、命令と末尾云云、次の高能の記事との境を確認した。",
+      "target_snapshot": "versions/1528-10-before.json",
+      "target": "9ac00e7d4c1bec17d45dab0fe1a5d542fced5570e144e49dcfe4f91d84e1d355",
+      "result_snapshot": "versions/1528-10-after.json",
+      "result_sha256": "9ac00e7d4c1bec17d45dab0fe1a5d542fced5570e144e49dcfe4f91d84e1d355"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "季厳",
+      "reading": "きごん",
+      "source_id": 13817,
+      "canvas": 609,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609",
+      "source_snapshot": "references/609.jpg",
+      "source_sha256": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓キゴンを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "阿闍梨",
+      "reading": "あじゃり",
+      "source_id": 13817,
+      "canvas": 609,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609",
+      "source_snapshot": "references/609.jpg",
+      "source_sha256": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓アジヤリを現代仮名表記にした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13816,
+      "canvas": 609,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己亥",
+      "reading": "つちのとい",
+      "source_id": 13816,
+      "canvas": 609,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "左女牛",
+      "reading": null,
+      "source_id": 13816,
+      "canvas": 609,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609",
+      "source_snapshot": "references/609.jpg",
+      "source_sha256": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刻字の傍訓サメウジを保全し、通用読とあわせた全読・比定を確定させていない。",
+      "status": "held",
+      "locations": "題、p-01"
+    }
+  ],
+  "final_manuscript_sha256": "9ac00e7d4c1bec17d45dab0fe1a5d542fced5570e144e49dcfe4f91d84e1d355",
+  "image": {
+    "file": "1528-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "左女牛の宮寺のそばで祈るよう命じられた（祈祷の支度の想像図）。",
+    "alt": "木の踏段の横に数珠と折った布が置かれ、外の庭石が見える。くらんぽ版『吾妻鏡』第1528話の挿絵",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      609
+    ],
+    "scan_sha256": {
+      "609": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8"
+    },
+    "evidence_file": "1528-facsimile-review.md",
+    "evidence_sha256": "30e9f47f62acc5efec75e31950c805616b7ded442f17dc5b21a4b736bd47ed30",
+    "findings": "609右75頁3〜4列を実見。十二日己亥、左女牛宮寺側、抽御祈祷、季嚴阿闍梨の刻字と傍訓を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c0e1500250f96682ac8f13d25f143e1a9293c7511dfcbd2d0c62e3e34883d212",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

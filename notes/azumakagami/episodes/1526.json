@@ -1,0 +1,269 @@
+{
+  "number": 1526,
+  "title": "毘沙門天の絵像を供養する",
+  "sections": [
+    {
+      "date": "八月三日",
+      "heading": "八月三日",
+      "weather": "辛卯",
+      "source_start": 13776,
+      "source_end": 13777,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "御所で、<ruby>毘沙門天<rt>びしゃもんてん</rt></ruby>の絵像の供養が行われた。",
+          "source_ids": [
+            13776
+          ],
+          "source_spans": [
+            {
+              "source_id": 13776,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "導師は<ruby>法橋<rt>ほっきょう</rt></ruby>の<ruby>行慧<rt>ぎょうえ</rt></ruby>だったという。",
+          "source_ids": [
+            13776,
+            13777
+          ],
+          "source_spans": [
+            {
+              "source_id": 13776,
+              "start": 19,
+              "end": 22
+            },
+            {
+              "source_id": 13777,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「営中」は御所と訳した。供養を行った細かな場所や絵の作者は記されない。",
+    "八月三日の干支は<ruby>辛卯<rt>かのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607\">底本607コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>毘沙門天<rt>びしゃもんてん</rt></ruby>の絵像を供養する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月三日",
+  "date_label": "建久五年（一一九四）八月三日",
+  "summary": "御所で毘沙門天の絵像が供養された。導師は法橋の行慧だったという。",
+  "source_start": 13776,
+  "source_end": 13777,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "607右71頁11〜12列の三日辛卯、営中、繪像毘沙門天、導師法橋行慧を実見。",
+      "target_snapshot": "versions/1526-01-before.json",
+      "target": "19b9a2237ac77fe5d1ef708b4c0a44ba58a3bc32d74042d435eb09d790d3ed86",
+      "result_snapshot": "versions/1526-01-after.json",
+      "result_sha256": "19b9a2237ac77fe5d1ef708b4c0a44ba58a3bc32d74042d435eb09d790d3ed86"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供養の対象・場所と導師を二段にした。第二段は前列末の導師から始めた。",
+      "target_snapshot": "versions/1526-02-before.json",
+      "target": "19b9a2237ac77fe5d1ef708b4c0a44ba58a3bc32d74042d435eb09d790d3ed86",
+      "result_snapshot": "versions/1526-02-after.json",
+      "result_sha256": "4aec354f7e3f6aaae24196977d029302ff896380416433f59fd02f7625c6f48d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "対象は絵に表された毘沙門天。像の制作や前からあったかどうかは補わない。",
+      "target_snapshot": "versions/1526-03-before.json",
+      "target": "4aec354f7e3f6aaae24196977d029302ff896380416433f59fd02f7625c6f48d",
+      "result_snapshot": "versions/1526-03-after.json",
+      "result_sha256": "4aec354f7e3f6aaae24196977d029302ff896380416433f59fd02f7625c6f48d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "営中を御所と訳し、部屋名や参列者、法会の進行を推定しなかった。",
+      "target_snapshot": "versions/1526-04-before.json",
+      "target": "4aec354f7e3f6aaae24196977d029302ff896380416433f59fd02f7625c6f48d",
+      "result_snapshot": "versions/1526-04-after.json",
+      "result_sha256": "51302f72b4bd8b3a1f138773bde09cf75ecf2cdb09e784f75b34cab6e02e3c18"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "行慧は導師、法橋は称。末尾云云を次の参詣に混ぜない。",
+      "target_snapshot": "versions/1526-05-before.json",
+      "target": "51302f72b4bd8b3a1f138773bde09cf75ecf2cdb09e784f75b34cab6e02e3c18",
+      "result_snapshot": "versions/1526-05-after.json",
+      "result_sha256": "51302f72b4bd8b3a1f138773bde09cf75ecf2cdb09e784f75b34cab6e02e3c18"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「絵像の毘沙門天」を「毘沙門天の絵像」と読みやすい語順に整えた。",
+      "target_snapshot": "versions/1526-06-before.json",
+      "target": "51302f72b4bd8b3a1f138773bde09cf75ecf2cdb09e784f75b34cab6e02e3c18",
+      "result_snapshot": "versions/1526-06-after.json",
+      "result_sha256": "e1bf008e5a20bc8fa6a86da1e3a48a0610954da30a88ec6006b66cbda153dc7f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "ビシヤモンテン、ホツケウ、ギヤウヱと辛卯を典拠で照合した。",
+      "target_snapshot": "versions/1526-07-before.json",
+      "target": "e1bf008e5a20bc8fa6a86da1e3a48a0610954da30a88ec6006b66cbda153dc7f",
+      "result_snapshot": "versions/1526-07-after.json",
+      "result_sha256": "c634fc1310605c4f3ddf99b1a2860de98147c3ee5c7e8d2d45a2f7db1948cbe3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題には対象と供養を示し、営中の訳語の範囲を注に置いた。",
+      "target_snapshot": "versions/1526-08-before.json",
+      "target": "c634fc1310605c4f3ddf99b1a2860de98147c3ee5c7e8d2d45a2f7db1948cbe3",
+      "result_snapshot": "versions/1526-08-after.json",
+      "result_sha256": "e80033122fad7d83fba1714e87190476fe5bece3975436a55bd8adbec1ad1035"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「だったという」で導師を伝え、誰を導師に選んだかは書き足さなかった。",
+      "target_snapshot": "versions/1526-09-before.json",
+      "target": "e80033122fad7d83fba1714e87190476fe5bece3975436a55bd8adbec1ad1035",
+      "result_snapshot": "versions/1526-09-after.json",
+      "result_sha256": "f5ae07668e5972af9bdf81b78058de7d7d0cb778ff4ce7a533293ebb5885923f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列30字を再照合し、頁をめくった八日の参詣と分けた。",
+      "target_snapshot": "versions/1526-10-before.json",
+      "target": "f5ae07668e5972af9bdf81b78058de7d7d0cb778ff4ce7a533293ebb5885923f",
+      "result_snapshot": "versions/1526-10-after.json",
+      "result_sha256": "f5ae07668e5972af9bdf81b78058de7d7d0cb778ff4ce7a533293ebb5885923f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "毘沙門天",
+      "reading": "びしゃもんてん",
+      "source_id": 13776,
+      "canvas": 607,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607",
+      "source_snapshot": "references/607.jpg",
+      "source_sha256": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本ビシヤモンテンを現代の仮名表記にした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 13777,
+      "canvas": 607,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607",
+      "source_snapshot": "references/607.jpg",
+      "source_sha256": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ホツケウを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "行慧",
+      "reading": "ぎょうえ",
+      "source_id": 13777,
+      "canvas": 607,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607",
+      "source_snapshot": "references/607.jpg",
+      "source_sha256": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ギヤウヱを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13776,
+      "canvas": 607,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛卯",
+      "reading": "かのとう",
+      "source_id": 13776,
+      "canvas": 607,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "f5ae07668e5972af9bdf81b78058de7d7d0cb778ff4ce7a533293ebb5885923f",
+  "image": {
+    "file": "1526-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御所で毘沙門天の絵像が供養された（供養の想像図）。",
+    "alt": "木造の室内に毘沙門天を描いた絵が掛けられ、その下に灯がともる。くらんぽ版『吾妻鏡』第1526話の挿絵",
+    "focus_y": 0.49
+  },
+  "scan_verification": {
+    "scans": [
+      607
+    ],
+    "scan_sha256": {
+      "607": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529"
+    },
+    "evidence_file": "1526-facsimile-review.md",
+    "evidence_sha256": "f591df5094103a904bed58db7e50e4ab7be36a56574481b1e58dfa44a3e799a3",
+    "findings": "607右71頁11〜12列の三日辛卯、営中、繪像毘沙門天、導師法橋行慧を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "e2f4bd9c86d21fffa8f93fc2647a9446e039141930131291a137e5a9a7d12969",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

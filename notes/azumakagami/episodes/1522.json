@@ -1,0 +1,256 @@
+{
+  "number": 1522,
+  "title": "江間殿が願成就院を修理するため伊豆へ向かう",
+  "sections": [
+    {
+      "date": "七月二十三日",
+      "heading": "七月二十三日",
+      "weather": "壬午",
+      "source_start": 13759,
+      "source_end": 13760,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>江間殿<rt>えまどの</rt></ruby>は伊豆国へお向かいになった。",
+          "source_ids": [
+            13759
+          ],
+          "source_spans": [
+            {
+              "source_id": 13759,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>に傷んだところがあり、そこを修理するためだったという。",
+          "source_ids": [
+            13759,
+            13760
+          ],
+          "source_spans": [
+            {
+              "source_id": 13759,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "source_id": 13760,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "記事は願成就院の破損と下向の目的を伝える。傷んだ場所や工事が終わった日は記されない。",
+    "七月二十三日の干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/606\">底本606コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>江間殿<rt>えまどの</rt></ruby>が<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>を修理するため伊豆へ向かう",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）七月二十三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年七月二十三日",
+  "date_label": "建久五年（一一九四）七月二十三日",
+  "summary": "願成就院の傷んだ箇所に修理を加えるため、江間殿は伊豆国へお向かいになったという。",
+  "source_start": 13759,
+  "source_end": 13760,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "606左70頁6〜7列の廿三日壬午、江間殿、伊豆國、願成就／院、破損、修理を実見。",
+      "target_snapshot": "versions/1522-01-before.json",
+      "target": "6be3afda4aebda3b6ba25c4b4651e4295f144b3717902c9793226fe40a5b9818",
+      "result_snapshot": "versions/1522-01-after.json",
+      "result_sha256": "6be3afda4aebda3b6ba25c4b4651e4295f144b3717902c9793226fe40a5b9818"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伊豆へ向かったこと、破損と修理の目的を二段に分けた。",
+      "target_snapshot": "versions/1522-02-before.json",
+      "target": "6be3afda4aebda3b6ba25c4b4651e4295f144b3717902c9793226fe40a5b9818",
+      "result_snapshot": "versions/1522-02-after.json",
+      "result_sha256": "1725c55a7022e918b7bc3659706e3e25b1b11878df4dbfc59a07fb15c6f5084c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "願成就院の院が次列頭にある。訳の段は願成就から始め、名称を分けなかった。",
+      "target_snapshot": "versions/1522-03-before.json",
+      "target": "1725c55a7022e918b7bc3659706e3e25b1b11878df4dbfc59a07fb15c6f5084c",
+      "result_snapshot": "versions/1522-03-after.json",
+      "result_sha256": "1725c55a7022e918b7bc3659706e3e25b1b11878df4dbfc59a07fb15c6f5084c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "下向は伊豆国へ向かうこととし、道順や着いた時期は本文に入れない。",
+      "target_snapshot": "versions/1522-04-before.json",
+      "target": "1725c55a7022e918b7bc3659706e3e25b1b11878df4dbfc59a07fb15c6f5084c",
+      "result_snapshot": "versions/1522-04-after.json",
+      "result_sha256": "95803683a4b63e6f5c333b56cf1c8869ab168b7b44e327ba28b5b649a308bb24"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "破損と修理の目的は書かれるが、損傷した建物の場所や工事完了は記されない。",
+      "target_snapshot": "versions/1522-05-before.json",
+      "target": "95803683a4b63e6f5c333b56cf1c8869ab168b7b44e327ba28b5b649a308bb24",
+      "result_snapshot": "versions/1522-05-after.json",
+      "result_sha256": "95803683a4b63e6f5c333b56cf1c8869ab168b7b44e327ba28b5b649a308bb24"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「破損に修理を加える」を「傷んだところがあり、そこを修理する」に整えた。",
+      "target_snapshot": "versions/1522-06-before.json",
+      "target": "95803683a4b63e6f5c333b56cf1c8869ab168b7b44e327ba28b5b649a308bb24",
+      "result_snapshot": "versions/1522-06-after.json",
+      "result_sha256": "9ce2ccbd46ad3c764639e52cb9eb89e96093fe5dcb0d49e543f137992613dd96"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江間殿と願成就院の傍訓、壬午の六十干支表を照合した。",
+      "target_snapshot": "versions/1522-07-before.json",
+      "target": "9ce2ccbd46ad3c764639e52cb9eb89e96093fe5dcb0d49e543f137992613dd96",
+      "result_snapshot": "versions/1522-07-after.json",
+      "result_sha256": "d2b696af8beec9b550fa5084e5e29f2f5ab6d79103d9f92eb8d228f3c799e369"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は行動と目的に絞り、修理の記載範囲は注で確認できるようにした。",
+      "target_snapshot": "versions/1522-08-before.json",
+      "target": "d2b696af8beec9b550fa5084e5e29f2f5ab6d79103d9f92eb8d228f3c799e369",
+      "result_snapshot": "versions/1522-08-after.json",
+      "result_sha256": "fa35dc7b5ea31cd65a7d886f454a49f2c174425e8287e8ec42c3598573d8274d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江間殿の実名を足さず、修理が目的だと伝える云云を末尾に保った。",
+      "target_snapshot": "versions/1522-09-before.json",
+      "target": "fa35dc7b5ea31cd65a7d886f454a49f2c174425e8287e8ec42c3598573d8274d",
+      "result_snapshot": "versions/1522-09-after.json",
+      "result_sha256": "627ae6b167c66deb7d28d33cee9430ea48cf1c636205ec01ae951b1d1cbd9275"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列37字を訳稿と照合し、次の一條中納言の飛脚と分けた。",
+      "target_snapshot": "versions/1522-10-before.json",
+      "target": "627ae6b167c66deb7d28d33cee9430ea48cf1c636205ec01ae951b1d1cbd9275",
+      "result_snapshot": "versions/1522-10-after.json",
+      "result_sha256": "627ae6b167c66deb7d28d33cee9430ea48cf1c636205ec01ae951b1d1cbd9275"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "江間殿",
+      "reading": "えまどの",
+      "source_id": 13759,
+      "canvas": 606,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/606",
+      "source_snapshot": "references/606.jpg",
+      "source_sha256": "60f86de809a80749b84b0a16edb389724c669deb3fbdcc2d7dfc7abe29cc29bd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓エマドノを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "願成就院",
+      "reading": "がんじょうじゅいん",
+      "source_id": 13759,
+      "canvas": 606,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/606",
+      "source_snapshot": "references/606.jpg",
+      "source_sha256": "60f86de809a80749b84b0a16edb389724c669deb3fbdcc2d7dfc7abe29cc29bd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "願成就から次列頭の院までにかかるグワンジヤウジユインの傍訓を採った。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13759,
+      "canvas": 606,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 13759,
+      "canvas": 606,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "627ae6b167c66deb7d28d33cee9430ea48cf1c636205ec01ae951b1d1cbd9275",
+  "image": {
+    "file": "1522-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "傷んだ願成就院を修理するため、江間殿は伊豆に向かった（傷んだ軒の想像図）。",
+    "alt": "小堂の軒に浮いた屋根板が見え、縁側のそばに角材が置かれている。くらんぽ版『吾妻鏡』第1522話の挿絵",
+    "focus_y": 0.57
+  },
+  "scan_verification": {
+    "scans": [
+      606
+    ],
+    "scan_sha256": {
+      "606": "60f86de809a80749b84b0a16edb389724c669deb3fbdcc2d7dfc7abe29cc29bd"
+    },
+    "evidence_file": "1522-facsimile-review.md",
+    "evidence_sha256": "dfadb3e3a96567513fa87d286228a0fd960a951649a4a8196e58688b48fc4436",
+    "findings": "606左70頁6〜7列の廿三日壬午、江間殿、伊豆國、願成就／院、破損、修理を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c6ba65ccc48e1f48bffa76a83e200bad27e7b00f6b31f5d5e578b35cceb1f754",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

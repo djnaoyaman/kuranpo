@@ -1,0 +1,279 @@
+{
+  "number": 1516,
+  "title": "大河戸御厨の争いを調べるため、行光を遣わす",
+  "sections": [
+    {
+      "date": "六月三十日",
+      "heading": "六月三十日",
+      "weather": "己未",
+      "source_start": 13740,
+      "source_end": 13742,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "武蔵国の<ruby>大河戸<rt>おおかわと</rt></ruby>御厨で、久伊豆宮の神人らがかかわる争いが起きたとの知らせがあった。",
+          "source_ids": [
+            13740,
+            13741
+          ],
+          "source_spans": [
+            {
+              "source_id": 13740,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13741,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍家は驚かれ、事情を調べて取り計らわせるため、掃部允の<ruby>行光<rt>ゆきみつ</rt></ruby>を遣わされたという。",
+          "source_ids": [
+            13741,
+            13742
+          ],
+          "source_spans": [
+            {
+              "source_id": 13741,
+              "start": 13,
+              "end": 24
+            },
+            {
+              "source_id": 13742,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "宮名の刻字は「又伊豆宮」に見え、公式翻刻は「久伊豆宮」、比較注に「与」がある。訳文は公式翻刻の表記を用いた。比定と読みは保留した。",
+    "公式の標準欄で刊本文を読むと、大河戸御厨は争いの場所になる。比較注には、大河戸御厨と伊豆宮の神人らを争いの双方に取る読みもある。",
+    "六月三十日の干支は<ruby>己未<rt>つちのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605\">底本605コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/606\">底本606コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>大河戸<rt>おおかわと</rt></ruby>御厨の争いを調べるため、<ruby>行光<rt>ゆきみつ</rt></ruby>を遣わす",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）六月三十日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年六月三十日",
+  "date_label": "建久五年（一一九四）六月三十日",
+  "summary": "武蔵国の大河戸御厨で争いが起きたと伝わり、事情を調べて取り計らうため、行光が遣わされたという。",
+  "source_start": 13740,
+  "source_end": 13742,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "605左68頁11列から606右69頁1列まで目視。卅日己未と御厨、又に見える宮名、神人、掃部允行光を確認。",
+      "target_snapshot": "versions/1516-01-before.json",
+      "target": "c5b26027431fa7563ffc38a08d995d9989c1433f99005af320c2a363fd605f88",
+      "result_snapshot": "versions/1516-01-after.json",
+      "result_sha256": "c5b26027431fa7563ffc38a08d995d9989c1433f99005af320c2a363fd605f88"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "争いの知らせと、それを受けた派遣の二段に分け、驚きは決定の段に続けた。",
+      "target_snapshot": "versions/1516-02-before.json",
+      "target": "c5b26027431fa7563ffc38a08d995d9989c1433f99005af320c2a363fd605f88",
+      "result_snapshot": "versions/1516-02-after.json",
+      "result_sha256": "46b3181ebd9407219ea71e0467387282801f4dbdf704633d4fdf04d4ec70b03e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神／人等が605の連続列。遣わす行光は606頭で、日付の冒頭に続く記事と確認した。",
+      "target_snapshot": "versions/1516-03-before.json",
+      "target": "46b3181ebd9407219ea71e0467387282801f4dbdf704633d4fdf04d4ec70b03e",
+      "result_snapshot": "versions/1516-03-after.json",
+      "result_sha256": "46b3181ebd9407219ea71e0467387282801f4dbdf704633d4fdf04d4ec70b03e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "公式欄の場所としての大河戸御厨を採り、争った一方または双方を特定しない訳にした。",
+      "target_snapshot": "versions/1516-04-before.json",
+      "target": "46b3181ebd9407219ea71e0467387282801f4dbdf704633d4fdf04d4ec70b03e",
+      "result_snapshot": "versions/1516-04-after.json",
+      "result_sha256": "83cf627d3192d9d02114b22083e184e7dc903bfa74eba5365f3b67e85c6b1826"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字又、公式久、比較与と、返り点による読みの差を再照合して注に置いた。",
+      "target_snapshot": "versions/1516-05-before.json",
+      "target": "83cf627d3192d9d02114b22083e184e7dc903bfa74eba5365f3b67e85c6b1826",
+      "result_snapshot": "versions/1516-05-after.json",
+      "result_sha256": "83cf627d3192d9d02114b22083e184e7dc903bfa74eba5365f3b67e85c6b1826"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「尋ね沙汰」を事情を調べて取り計らわせるとし、調査結果や処分を足さない。",
+      "target_snapshot": "versions/1516-06-before.json",
+      "target": "83cf627d3192d9d02114b22083e184e7dc903bfa74eba5365f3b67e85c6b1826",
+      "result_snapshot": "versions/1516-06-after.json",
+      "result_sha256": "5684a7ec8baa51237a12ac8e5db1b47737908dea3d22dc0b9139473449ef3d71"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大河戸、行光、己未の読みを照合。宮名の読みは全体の比定とともに保留した。",
+      "target_snapshot": "versions/1516-07-before.json",
+      "target": "5684a7ec8baa51237a12ac8e5db1b47737908dea3d22dc0b9139473449ef3d71",
+      "result_snapshot": "versions/1516-07-after.json",
+      "result_sha256": "6b2a1045e29f4d18d71ef28d6b7b5aaead19a8a4d7d3a11a488644df535be9c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に知らせの場所と行光を置き、宮名の異同と句の取り方を別の注で確認できるようにした。",
+      "target_snapshot": "versions/1516-08-before.json",
+      "target": "6b2a1045e29f4d18d71ef28d6b7b5aaead19a8a4d7d3a11a488644df535be9c5",
+      "result_snapshot": "versions/1516-08-after.json",
+      "result_sha256": "c2fe394d06c28542fdfb63b79a75ed20d295bea7861fdb1876f913754cd924d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "派遣の目的を確かめ、朝廷・現地の裁決やどの神人かを文に補わなかった。",
+      "target_snapshot": "versions/1516-09-before.json",
+      "target": "c2fe394d06c28542fdfb63b79a75ed20d295bea7861fdb1876f913754cd924d3",
+      "result_snapshot": "versions/1516-09-after.json",
+      "result_sha256": "2271597c11415a5f735a4e36c8667653cfedd4897420f8e79f895a26b42482a1"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "57字を二段と再照合し、六月末と後続の七月小13743を区分した。",
+      "target_snapshot": "versions/1516-10-before.json",
+      "target": "2271597c11415a5f735a4e36c8667653cfedd4897420f8e79f895a26b42482a1",
+      "result_snapshot": "versions/1516-10-after.json",
+      "result_sha256": "2271597c11415a5f735a4e36c8667653cfedd4897420f8e79f895a26b42482a1"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大河戸",
+      "reading": "おおかわと",
+      "source_id": 13740,
+      "canvas": 605,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605",
+      "source_snapshot": "references/605.jpg",
+      "source_sha256": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓オホカハトを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "行光",
+      "reading": "ゆきみつ",
+      "source_id": 13742,
+      "canvas": 606,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/606",
+      "source_snapshot": "references/606.jpg",
+      "source_sha256": "60f86de809a80749b84b0a16edb389724c669deb3fbdcc2d7dfc7abe29cc29bd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ユキミツを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13740,
+      "canvas": 605,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 13740,
+      "canvas": 605,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "久伊豆宮",
+      "reading": null,
+      "source_id": 13740,
+      "canvas": 605,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605",
+      "source_snapshot": "references/605.jpg",
+      "source_sha256": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の又に見える刻字、公式久、比較与を区別。宮名の全読と現代の比定は未確定。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "2271597c11415a5f735a4e36c8667653cfedd4897420f8e79f895a26b42482a1",
+  "image": {
+    "file": "1516-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "争いを調べるため行光が遣わされた（出立の想像図）。",
+    "alt": "青みがかった旅装の者が、木の軒の下から石段を下りていく。くらんぽ版『吾妻鏡』第1516話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      605,
+      606
+    ],
+    "scan_sha256": {
+      "605": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4",
+      "606": "60f86de809a80749b84b0a16edb389724c669deb3fbdcc2d7dfc7abe29cc29bd"
+    },
+    "evidence_file": "1516-facsimile-review.md",
+    "evidence_sha256": "84f3a67946eca0636a3d5a52e3d5b6a0d034e3bc69f7064aed8e6c2707ca78fd",
+    "findings": "605左68頁11列から606右69頁1列まで目視。卅日己未と御厨、又に見える宮名、神人、掃部允行光を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8251abb7cf8760f80a6f222ec4629ed444699a17c7a1872c9d3630cd2664fa68",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

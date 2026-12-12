@@ -1,0 +1,243 @@
+{
+  "number": 1531,
+  "title": "江間太郎が初めて流鏑馬を射る",
+  "sections": [
+    {
+      "date": "八月十六日",
+      "heading": "八月十六日",
+      "weather": "甲辰",
+      "source_start": 13823,
+      "source_end": 13824,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "馬場の<ruby>流鏑馬<rt>やぶさめ</rt></ruby>などは例のとおり行われ、将軍家がお参りになった。",
+          "source_ids": [
+            13823,
+            13824
+          ],
+          "source_spans": [
+            {
+              "source_id": 13823,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13824,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "江間太郎は初めて流鏑馬を射て、褒美を受けたという。",
+          "source_ids": [
+            13824
+          ],
+          "source_spans": [
+            {
+              "source_id": 13824,
+              "start": 2,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「江間太郎」と記す。射た数や褒美の中身はこの日条に記されない。",
+    "八月十六日の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609\">底本609コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "江間太郎が初めて<ruby>流鏑馬<rt>やぶさめ</rt></ruby>を射る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月十六日",
+  "date_label": "建久五年（一一九四）八月十六日",
+  "summary": "馬場の流鏑馬などが例どおり行われ、初めて射た江間太郎は褒美を受けたという。",
+  "source_start": 13823,
+  "source_end": 13824,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "609右75頁10〜11列を実見。十六日甲辰、馬場流鏑馬以下如例、將軍家御參、江間太郎始射預禄を照合。",
+      "target_snapshot": "versions/1531-01-before.json",
+      "target": "458ebaba8edb4fda81c93d7b79763658f04b6cd823557c9f04468f3532935611",
+      "result_snapshot": "versions/1531-01-after.json",
+      "result_sha256": "458ebaba8edb4fda81c93d7b79763658f04b6cd823557c9f04468f3532935611"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "馬場での催しと参詣を第一段、江間太郎の初射と褒美を第二段にした。",
+      "target_snapshot": "versions/1531-02-before.json",
+      "target": "458ebaba8edb4fda81c93d7b79763658f04b6cd823557c9f04468f3532935611",
+      "result_snapshot": "versions/1531-02-after.json",
+      "result_sha256": "906ca7f58c345fd93a356531eb898a1bf7da67b83b3abb82f8346fdec96154af"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前列末の將軍家は次列頭御參と続く。江間太郎はそこから別の動作と確認した。",
+      "target_snapshot": "versions/1531-03-before.json",
+      "target": "906ca7f58c345fd93a356531eb898a1bf7da67b83b3abb82f8346fdec96154af",
+      "result_snapshot": "versions/1531-03-after.json",
+      "result_sha256": "906ca7f58c345fd93a356531eb898a1bf7da67b83b3abb82f8346fdec96154af"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "預禄を褒美を受けたとし、褒美の品や命中の数は補わない。",
+      "target_snapshot": "versions/1531-04-before.json",
+      "target": "906ca7f58c345fd93a356531eb898a1bf7da67b83b3abb82f8346fdec96154af",
+      "result_snapshot": "versions/1531-04-after.json",
+      "result_sha256": "453de56ac44d6bc5814d1589afa19d7084716ef2dbac9dffc39dd3b5074e6d74"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "以下と如例を確かめ、流鏑馬などが例どおりと訳した。",
+      "target_snapshot": "versions/1531-05-before.json",
+      "target": "453de56ac44d6bc5814d1589afa19d7084716ef2dbac9dffc39dd3b5074e6d74",
+      "result_snapshot": "versions/1531-05-after.json",
+      "result_sha256": "453de56ac44d6bc5814d1589afa19d7084716ef2dbac9dffc39dd3b5074e6d74"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "初めての射と褒美の順を保ち、射ったことを競技の優勝と書き換えなかった。",
+      "target_snapshot": "versions/1531-06-before.json",
+      "target": "453de56ac44d6bc5814d1589afa19d7084716ef2dbac9dffc39dd3b5074e6d74",
+      "result_snapshot": "versions/1531-06-after.json",
+      "result_sha256": "72cb67fd037baf6b73b9562ccb838829706879f9e3bfb2c2893572ad6aea7c55"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "流鏑馬ヤブサメと六十干支表の甲辰を照合した。",
+      "target_snapshot": "versions/1531-07-before.json",
+      "target": "72cb67fd037baf6b73b9562ccb838829706879f9e3bfb2c2893572ad6aea7c55",
+      "result_snapshot": "versions/1531-07-after.json",
+      "result_sha256": "2a0a6819438b149261f7ccd9b3f2450b6b48adc104cfa2122bf922b6f097abcf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に刻字の江間太郎と初射を置き、改名の詳細を補わない。",
+      "target_snapshot": "versions/1531-08-before.json",
+      "target": "2a0a6819438b149261f7ccd9b3f2450b6b48adc104cfa2122bf922b6f097abcf",
+      "result_snapshot": "versions/1531-08-after.json",
+      "result_sha256": "3e88ba492deed2349c1fc07313fe18e9db780bdb6be22fc6fbd684db921188b6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前日の舞楽とこの日の馬場を分け、云云は初射と褒美の記事に残した。",
+      "target_snapshot": "versions/1531-09-before.json",
+      "target": "3e88ba492deed2349c1fc07313fe18e9db780bdb6be22fc6fbd684db921188b6",
+      "result_snapshot": "versions/1531-09-after.json",
+      "result_sha256": "5863fe42aaac2a4d499691f52d13ffc36ff050cf33db3c7ea7de464c8a61a9ab"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "41字を二段の最終稿と照合し、次の十八日の姫君の記事と分けた。",
+      "target_snapshot": "versions/1531-10-before.json",
+      "target": "5863fe42aaac2a4d499691f52d13ffc36ff050cf33db3c7ea7de464c8a61a9ab",
+      "result_snapshot": "versions/1531-10-after.json",
+      "result_sha256": "5863fe42aaac2a4d499691f52d13ffc36ff050cf33db3c7ea7de464c8a61a9ab"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 13823,
+      "canvas": 609,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609",
+      "source_snapshot": "references/609.jpg",
+      "source_sha256": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヤブサメを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13823,
+      "canvas": 609,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 13823,
+      "canvas": 609,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5863fe42aaac2a4d499691f52d13ffc36ff050cf33db3c7ea7de464c8a61a9ab",
+  "image": {
+    "file": "1531-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "江間太郎は初めて流鏑馬を射て褒美を受けた（馬場の想像図）。",
+    "alt": "草の間の道に馬と騎乗者の後ろ姿があり、木の柵の向こうに山が見える。くらんぽ版『吾妻鏡』第1531話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      609
+    ],
+    "scan_sha256": {
+      "609": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8"
+    },
+    "evidence_file": "1531-facsimile-review.md",
+    "evidence_sha256": "6a0b50f05695d97378bb1370bb20dcb0abe7af19a95a11390bac883b91dc3c0a",
+    "findings": "609右75頁10〜11列を実見。十六日甲辰、馬場流鏑馬以下如例、將軍家御參、江間太郎始射預禄を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "af66b2bb3588711ca0ddb54e16a8630e9cf77066df08f76afcc6b50fc0f5cdba",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

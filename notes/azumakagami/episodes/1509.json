@@ -1,0 +1,307 @@
+{
+  "number": 1509,
+  "title": "馬を射殺した件で源五七郎が拘束される",
+  "sections": [
+    {
+      "date": "六月十日",
+      "heading": "六月十日",
+      "weather": "乙亥",
+      "source_start": 13712,
+      "source_end": 13717,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "六月大。皇后宮大進の<ruby>為宗<rt>ためむね</rt></ruby>に仕える源五七郎を、左衛門尉の<ruby>義盛<rt>よしもり</rt></ruby>が命を受けて呼び出し、拘束した。",
+          "source_ids": [
+            13712,
+            13713,
+            13714
+          ],
+          "source_spans": [
+            {
+              "source_id": 13712,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 13713,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13714,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "前年、横山権守の<ruby>時広<rt>ときひろ</rt></ruby>が献上した珍しい馬が、奥州へ送られることになった。五七郎にはさしさわりがあって、その道中で馬を射殺した。",
+          "source_ids": [
+            13714,
+            13715,
+            13716
+          ],
+          "source_spans": [
+            {
+              "source_id": 13714,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "source_id": 13715,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 13716,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "事が露見すると、五七郎はすぐに逃げた。主人に命じて捜させたところ、近ごろ、たまたま呼び出して差し出したという。",
+          "source_ids": [
+            13716,
+            13717
+          ],
+          "source_spans": [
+            {
+              "source_id": 13716,
+              "start": 2,
+              "end": 23
+            },
+            {
+              "source_id": 13717,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「併有煩」に対し、比較本は「併」を「称」とする。返り点にも差があり、何がさしさわりだったかは特定しない。",
+    "六月十日の刻字は<ruby>乙亥<rt>きのとい</rt></ruby>。五月小の五月二十九日己丑と六月十五日甲辰の間の日順から見ると、六月十日は己亥に当たる。六月大は日条とは別の見出し。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604\">底本604コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "馬を射殺した件で源五七郎が拘束される",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）六月十日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年六月十日",
+  "date_label": "建久五年（一一九四）六月十日",
+  "summary": "義盛が、皇后宮大進為宗の家人の源五七郎を拘束した。前年に奥州へ送られる途中の馬を射殺し、逃げていた者だったという。",
+  "source_start": 13712,
+  "source_end": 13717,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "604左66頁7〜12列を実見。六月大、十日乙亥、源五七郎の召禁、前年の異馬、途中の射殺、逐電と捜索を照合した。",
+      "target_snapshot": "versions/1509-01-before.json",
+      "target": "a64188106252461485eeb7e35b346a854887f4ee0a46b1084ac93edca320a535",
+      "result_snapshot": "versions/1509-01-after.json",
+      "result_sha256": "a64188106252461485eeb7e35b346a854887f4ee0a46b1084ac93edca320a535"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "今の拘束、前年の馬と事件、その後の逃亡・捜索・召進を三段に分けた。",
+      "target_snapshot": "versions/1509-02-before.json",
+      "target": "a64188106252461485eeb7e35b346a854887f4ee0a46b1084ac93edca320a535",
+      "result_snapshot": "versions/1509-02-after.json",
+      "result_sha256": "02cdfa7e7dd2f9452402091835b171ab13d06bdf1a99b3a0e4b1ea5bce674e1e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "射／殺が列をまたいで「之」と続く。この之が先に出た横山権守時広の献上の馬を指すことを確認した。",
+      "target_snapshot": "versions/1509-03-before.json",
+      "target": "02cdfa7e7dd2f9452402091835b171ab13d06bdf1a99b3a0e4b1ea5bce674e1e",
+      "result_snapshot": "versions/1509-03-after.json",
+      "result_sha256": "02cdfa7e7dd2f9452402091835b171ab13d06bdf1a99b3a0e4b1ea5bce674e1e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "併有煩の主体や事情を拡張せず、さしさわりとして訳した。比較本の称と返り点を別記。",
+      "target_snapshot": "versions/1509-04-before.json",
+      "target": "02cdfa7e7dd2f9452402091835b171ab13d06bdf1a99b3a0e4b1ea5bce674e1e",
+      "result_snapshot": "versions/1509-04-after.json",
+      "result_sha256": "d3a89b444e8d2752d181c7e05624aabe7a9ed62601674240b8cc6bcb2710e571"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字乙亥と公式翻刻を確認した。五月小、五月廿九日己丑、六月十五日甲辰の両側から推す己亥とは分けた。",
+      "target_snapshot": "versions/1509-05-before.json",
+      "target": "d3a89b444e8d2752d181c7e05624aabe7a9ed62601674240b8cc6bcb2710e571",
+      "result_snapshot": "versions/1509-05-after.json",
+      "result_sha256": "d3a89b444e8d2752d181c7e05624aabe7a9ed62601674240b8cc6bcb2710e571"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "召禁を呼び出して拘束、逐電を逃げたとし、拘束の方法や逃げた先を補わなかった。",
+      "target_snapshot": "versions/1509-06-before.json",
+      "target": "d3a89b444e8d2752d181c7e05624aabe7a9ed62601674240b8cc6bcb2710e571",
+      "result_snapshot": "versions/1509-06-after.json",
+      "result_sha256": "c4a4844208c9f263c520032e1bb005cfc2bddaffdfbbf1db9c0f61c4074ff17c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "為宗・義盛・時広の確定した傍訓と、六十干支表の乙亥を再照合した。",
+      "target_snapshot": "versions/1509-07-before.json",
+      "target": "c4a4844208c9f263c520032e1bb005cfc2bddaffdfbbf1db9c0f61c4074ff17c",
+      "result_snapshot": "versions/1509-07-after.json",
+      "result_sha256": "5e29c3736c0421161c9051fba8c07f5dea6cb54bcfbfc7edb0928d1b47606dcc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に拘束の理由を示し、日付と事件の事情に関係する異同は訳注に移した。",
+      "target_snapshot": "versions/1509-08-before.json",
+      "target": "5e29c3736c0421161c9051fba8c07f5dea6cb54bcfbfc7edb0928d1b47606dcc",
+      "result_snapshot": "versions/1509-08-after.json",
+      "result_sha256": "4048ebf327cb7b638270ba3ca5f69c856645c0277c7fc9993417c51dbe89a550"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前年の馬の献上と、露見・逃走、命じて捜したこと、近ごろ差し出されたことを混ぜない。",
+      "target_snapshot": "versions/1509-09-before.json",
+      "target": "4048ebf327cb7b638270ba3ca5f69c856645c0277c7fc9993417c51dbe89a550",
+      "result_snapshot": "versions/1509-09-after.json",
+      "result_sha256": "b570bcc6e4bf532a892bc50ab401427462af4339549ae07de9d4bf0f0f84ec7f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しを含む六列103字を照合し、今条の乙亥と次の十一日丙子の刻字の順を保持した。",
+      "target_snapshot": "versions/1509-10-before.json",
+      "target": "b570bcc6e4bf532a892bc50ab401427462af4339549ae07de9d4bf0f0f84ec7f",
+      "result_snapshot": "versions/1509-10-after.json",
+      "result_sha256": "b570bcc6e4bf532a892bc50ab401427462af4339549ae07de9d4bf0f0f84ec7f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "為宗",
+      "reading": "ためむね",
+      "source_id": 13713,
+      "canvas": 604,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604",
+      "source_snapshot": "references/604.jpg",
+      "source_sha256": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の爲宗の傍訓タメムネを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義盛",
+      "reading": "よしもり",
+      "source_id": 13714,
+      "canvas": 604,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604",
+      "source_snapshot": "references/604.jpg",
+      "source_sha256": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨシモリを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "時広",
+      "reading": "ときひろ",
+      "source_id": 13714,
+      "canvas": 604,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604",
+      "source_snapshot": "references/604.jpg",
+      "source_sha256": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の時廣に添う傍訓トキヒロを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13713,
+      "canvas": 604,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙亥",
+      "reading": "きのとい",
+      "source_id": 13713,
+      "canvas": 604,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "b570bcc6e4bf532a892bc50ab401427462af4339549ae07de9d4bf0f0f84ec7f",
+  "image": {
+    "file": "1509-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "献上された馬が奥州へ送られることになった（道中の想像図）。",
+    "alt": "木立に囲まれた道を、一人が茶色い馬を引いて歩いていく。くらんぽ版『吾妻鏡』第1509話の挿絵",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      604
+    ],
+    "scan_sha256": {
+      "604": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3"
+    },
+    "evidence_file": "1509-facsimile-review.md",
+    "evidence_sha256": "7dc7c0f46212abbacebc8b2581967de0023b932b9eb3195aa125bc2ed9e47b6a",
+    "findings": "604左66頁7〜12列を実見。六月大、十日乙亥、源五七郎の召禁、前年の異馬、途中の射殺、逐電と捜索を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a09240fb5c5dea9f07c54f7c597ca5f562041b0aeb313b320144609ba7771980",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

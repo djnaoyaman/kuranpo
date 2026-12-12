@@ -1,0 +1,374 @@
+{
+  "number": 1425,
+  "title": "鶴岡の放生会、前後の列",
+  "sections": [
+    {
+      "date": "八月十五日",
+      "heading": "八月十五日",
+      "weather": "己酉",
+      "source_start": 13386,
+      "source_end": 13389,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>八幡宮の<ruby>放生会<rt>ほうじょうえ</rt></ruby>の日。将軍が参詣なさった。",
+          "source_ids": [
+            13386,
+            13387
+          ],
+          "source_spans": [
+            {
+              "source_id": 13386,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 13387,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "供の武士三十人は、前後に分かれて付き従った。",
+          "source_ids": [
+            13387
+          ],
+          "source_spans": [
+            {
+              "source_id": 13387,
+              "start": 3,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>結城<rt>ゆうき</rt></ruby>七郎<ruby>朝光<rt>ともみつ</rt></ruby>が将軍の<ruby>御剣<rt>ぎょけん</rt></ruby>を持ち、梶原源太左衛門尉<ruby>景季<rt>かげすえ</rt></ruby>が将軍の<ruby>甲<rt>よろい</rt></ruby>を着け、<ruby>宇佐美<rt>うさみ</rt></ruby>三郎祐茂が御調度を懸けたという。",
+          "source_ids": [
+            13387,
+            13388,
+            13389
+          ],
+          "source_spans": [
+            {
+              "source_id": 13387,
+              "start": 15,
+              "end": 21
+            },
+            {
+              "source_id": 13388,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13389,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の刻字は「鶴岳」。傍訓と公式標準欄を照合して鶴岡とした。「随兵三十人」は前後を合わせた数。御調度の具体的な品目はこの日条には記されていない。",
+    "八月十五日の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590\">底本590コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>放生会<rt>ほうじょうえ</rt></ruby>、前後の列",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）八月十五日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年八月十五日",
+  "date_label": "建久四年（一一九三）八月十五日",
+  "summary": "鶴岡八幡宮の放生会に将軍が参詣した。前後に分かれた武士は三十人。記録は御剣・御甲・御調度を担った三人を伝える。",
+  "source_start": 13386,
+  "source_end": 13389,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "590左39頁2〜5列、4列74字を見直した。刻字鶴岳、随兵三十人、三人の役割と小字云云を照合した。",
+      "target_snapshot": "versions/1425-01-before.json",
+      "target": "bc3627feb6b6ea3989ff4f1338ee7593d3675d8ee96a3f430fdecfe966cd507a",
+      "result_snapshot": "versions/1425-01-after.json",
+      "result_sha256": "bc3627feb6b6ea3989ff4f1338ee7593d3675d8ee96a3f430fdecfe966cd507a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "放生会の参詣、供人の前後の列、三人が担当した装具の順に三段とした。",
+      "target_snapshot": "versions/1425-02-before.json",
+      "target": "bc3627feb6b6ea3989ff4f1338ee7593d3675d8ee96a3f430fdecfe966cd507a",
+      "result_snapshot": "versions/1425-02-after.json",
+      "result_sha256": "f24b7858e1fc98ac729cdb2956a200bf1b4b58f51ff184af4f41586da46d1423"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "朝光・景季・祐茂を前の記事と対照。剣を持つ、甲を着ける、御調度を懸けるの三つを分けた。",
+      "target_snapshot": "versions/1425-03-before.json",
+      "target": "f24b7858e1fc98ac729cdb2956a200bf1b4b58f51ff184af4f41586da46d1423",
+      "result_snapshot": "versions/1425-03-after.json",
+      "result_sha256": "f24b7858e1fc98ac729cdb2956a200bf1b4b58f51ff184af4f41586da46d1423"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全体三十人であるとした。「前後」に人数の内訳や立ち位置の断定を補わなかった。",
+      "target_snapshot": "versions/1425-04-before.json",
+      "target": "f24b7858e1fc98ac729cdb2956a200bf1b4b58f51ff184af4f41586da46d1423",
+      "result_snapshot": "versions/1425-04-after.json",
+      "result_sha256": "2c84b43c805e7716bd890b03ff4172130ead7effb87a9237edef79effdc95829"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八月十五日己酉と翌十六日の流鏑馬を別記事とし、両日の鶴岡を混同しない。",
+      "target_snapshot": "versions/1425-05-before.json",
+      "target": "2c84b43c805e7716bd890b03ff4172130ead7effb87a9237edef79effdc95829",
+      "result_snapshot": "versions/1425-05-after.json",
+      "result_sha256": "2c84b43c805e7716bd890b03ff4172130ead7effb87a9237edef79effdc95829"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "人数と行列の文をひと息で読めるよう独立。役を並べた一文は語順を保った。",
+      "target_snapshot": "versions/1425-06-before.json",
+      "target": "2c84b43c805e7716bd890b03ff4172130ead7effb87a9237edef79effdc95829",
+      "result_snapshot": "versions/1425-06-after.json",
+      "result_sha256": "cdea581b8ccbfb5a6dbca72bb97c9b0f1e6b90ac4462ccb3e8348207fa37bad8"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字鶴岳と鶴岡、御剣・御甲・御調度の原字と付訓、末尾の伝聞を再確認した。",
+      "target_snapshot": "versions/1425-07-before.json",
+      "target": "cdea581b8ccbfb5a6dbca72bb97c9b0f1e6b90ac4462ccb3e8348207fa37bad8",
+      "result_snapshot": "versions/1425-07-after.json",
+      "result_sha256": "1173fdd196b7c6fefb5ed8d3a10a8680279909116d7608d437e3f4cc0f50be06"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を放生会と前後の位置に寄せ、本文は七郎、左衛門尉、三郎の通称を残す。",
+      "target_snapshot": "versions/1425-08-before.json",
+      "target": "1173fdd196b7c6fefb5ed8d3a10a8680279909116d7608d437e3f4cc0f50be06",
+      "result_snapshot": "versions/1425-08-after.json",
+      "result_sha256": "b7280a26c6d25902babf06d71dd21c49289e5dbbac368feeeaa76264d3dc4ed9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣から列の前後、担当者へ下りる視点を通読。次話の射手の人名を足していない。",
+      "target_snapshot": "versions/1425-09-before.json",
+      "target": "b7280a26c6d25902babf06d71dd21c49289e5dbbac368feeeaa76264d3dc4ed9",
+      "result_snapshot": "versions/1425-09-after.json",
+      "result_sha256": "e90b2ec1ee6917f47ce38fb4f820492139b9e1a3b5aa6286af1298f57c6ba8ad"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "4列74字を最終稿と再照合。三十人、三役、鶴岳の版面と次日条の境界、読み保留を再確認した。",
+      "target_snapshot": "versions/1425-10-before.json",
+      "target": "e90b2ec1ee6917f47ce38fb4f820492139b9e1a3b5aa6286af1298f57c6ba8ad",
+      "result_snapshot": "versions/1425-10-after.json",
+      "result_sha256": "e90b2ec1ee6917f47ce38fb4f820492139b9e1a3b5aa6286af1298f57c6ba8ad"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13386,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "鶴岳の傍訓ツルカヲカと公式標準欄「鶴岡」を照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "放生会",
+      "reading": "ほうじょうえ",
+      "source_id": 13386,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/589",
+      "source_snapshot": "references/589.jpg",
+      "source_sha256": "e98d9c530d7aeddb249f25681c93e5bced89cf95bd643f7281dde0df2d35b429",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同巻八月九日条13366の傍訓ハウジヤウヱに従った。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "結城",
+      "reading": "ゆうき",
+      "source_id": 13387,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "前日条13373の傍訓ユフキと同じ結城七郎朝光。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "朝光",
+      "reading": "ともみつ",
+      "source_id": 13387,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "13387の傍訓トモミツ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "御剣",
+      "reading": "ぎょけん",
+      "source_id": 13388,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "13388御劔の傍訓ギヨケン。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "景季",
+      "reading": "かげすえ",
+      "source_id": 13388,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "景季の傍訓カゲスヱを現代仮名遣いで表した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "甲",
+      "reading": "よろい",
+      "source_id": 13388,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "御甲の傍訓ンヨロヒ。内容語の読みを付けて敬称は「将軍の」とした。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "宇佐美",
+      "reading": "うさみ",
+      "source_id": 13388,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "宇佐美の傍訓ウサミ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13386,
+      "canvas": 590,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己酉",
+      "reading": "つちのととり",
+      "source_id": 13386,
+      "canvas": 590,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "祐茂",
+      "reading": null,
+      "source_id": 13389,
+      "canvas": 590,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/590",
+      "source_snapshot": "references/590.jpg",
+      "source_sha256": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd",
+      "checked_at": "2026-12-11",
+      "reading_basis": "前話の読み保留を引継ぎ、祐のスケは把握したが名全体の読みを補わない。",
+      "status": "held",
+      "locations": "p-03"
+    }
+  ],
+  "final_manuscript_sha256": "e90b2ec1ee6917f47ce38fb4f820492139b9e1a3b5aa6286af1298f57c6ba8ad",
+  "image": {
+    "file": "1425-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "鶴岡の放生会では、結城朝光が将軍の御剣を持った（想像図）。",
+    "alt": "緑の木立と社のそばで、烏帽子の男が布に包んだ細長い物を抱えて進む。くらんぽ版『吾妻鏡』第1425話の挿絵",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      590
+    ],
+    "scan_sha256": {
+      "590": "e36887cdd80fd21b4114dc10d039f98f31b006b0bd63d6a8592e1fca4c353bdd"
+    },
+    "evidence_file": "1425-facsimile-review.md",
+    "evidence_sha256": "de4875258ac01a0fc5d6cdc0c714325b646fa0f7ed9adaa185025b2a8c7a081f",
+    "findings": "590左39頁2〜5列、4列74字を見直した。刻字鶴岳、随兵三十人、三人の役割と小字云云を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "21d604ea2c6b1fb5415cddbfb08504dd6031901027756f431c5d164151a55a32",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

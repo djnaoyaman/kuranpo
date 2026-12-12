@@ -1,0 +1,257 @@
+{
+  "number": 1432,
+  "title": "御台所、岩殿観音堂に詣でる",
+  "sections": [
+    {
+      "date": "八月二十九日",
+      "heading": "八月二十九日",
+      "weather": "癸亥",
+      "source_start": 13415,
+      "source_end": 13416,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "御台所は岩殿<ruby>観音堂<rt>かんのんどう</rt></ruby>にお参りなさった。",
+          "source_ids": [
+            13415
+          ],
+          "source_spans": [
+            {
+              "source_id": 13415,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "北条五郎がお供をした。",
+          "source_ids": [
+            13415,
+            13416
+          ],
+          "source_spans": [
+            {
+              "source_id": 13415,
+              "start": 17,
+              "end": 21
+            },
+            {
+              "source_id": 13416,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "岩殿に続く「觀音堂」に傍訓がある。北条五郎はこの日条の呼称を掲げた。",
+    "八月二十九日の干支は<ruby>癸亥<rt>みずのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591\">底本591コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御台所、岩殿<ruby>観音堂<rt>かんのんどう</rt></ruby>に詣でる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）八月二十九日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年八月二十九日",
+  "date_label": "建久四年（一一九三）八月二十九日",
+  "summary": "御台所が岩殿観音堂に参詣なさった。北条五郎が付き従った。",
+  "source_start": 13415,
+  "source_end": 13416,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "591左41頁7〜8列に廿九日癸亥、参詣先、北條五と次列郎、御共を確認した。",
+      "target_snapshot": "versions/1432-01-before.json",
+      "target": "b0b754a98bce9c553c732f7d3f70e700f777a21aad79731d01658ab3bc052727",
+      "result_snapshot": "versions/1432-01-after.json",
+      "result_sha256": "b0b754a98bce9c553c732f7d3f70e700f777a21aad79731d01658ab3bc052727"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣とお供の人を二段で示し、二つの主語が独立して読めるようにした。",
+      "target_snapshot": "versions/1432-02-before.json",
+      "target": "b0b754a98bce9c553c732f7d3f70e700f777a21aad79731d01658ab3bc052727",
+      "result_snapshot": "versions/1432-02-after.json",
+      "result_sha256": "b8dbd650347a72f3bc51290bb60d7acf5dee9507ef53bf0d358bbf7cf9b3fbd7"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御台所と北条五郎を役・通称として扱い、別の名に置き換えない。北條五と郎を合わせた。",
+      "target_snapshot": "versions/1432-03-before.json",
+      "target": "b8dbd650347a72f3bc51290bb60d7acf5dee9507ef53bf0d358bbf7cf9b3fbd7",
+      "result_snapshot": "versions/1432-03-after.json",
+      "result_sha256": "b8dbd650347a72f3bc51290bb60d7acf5dee9507ef53bf0d358bbf7cf9b3fbd7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "詣給と候御共の敬語と動作を確認し、お参りなさった、お供をしたに改めた。",
+      "target_snapshot": "versions/1432-04-before.json",
+      "target": "b8dbd650347a72f3bc51290bb60d7acf5dee9507ef53bf0d358bbf7cf9b3fbd7",
+      "result_snapshot": "versions/1432-04-after.json",
+      "result_sha256": "20fd2437a67d0811608d48b67f18456880b5f7a090fde00b590db7d4db5b940c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の二十九日癸亥を六十干支表と公式翻刻で照合。次列近くの九月大を次話に分けた。",
+      "target_snapshot": "versions/1432-05-before.json",
+      "target": "20fd2437a67d0811608d48b67f18456880b5f7a090fde00b590db7d4db5b940c",
+      "result_snapshot": "versions/1432-05-after.json",
+      "result_sha256": "20fd2437a67d0811608d48b67f18456880b5f7a090fde00b590db7d4db5b940c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二事を二つの短文にし、伺候を口にしやすい表現に直した。",
+      "target_snapshot": "versions/1432-06-before.json",
+      "target": "20fd2437a67d0811608d48b67f18456880b5f7a090fde00b590db7d4db5b940c",
+      "result_snapshot": "versions/1432-06-after.json",
+      "result_sha256": "3c4428ce46d0051c867951108319809dc5c390e50efe47e97a4b42fc38dba304"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "堂名の刻字と傍訓を比べ、観音堂のルビを採る。岩殿の場所は比定せず、表記を維持した。",
+      "target_snapshot": "versions/1432-07-before.json",
+      "target": "3c4428ce46d0051c867951108319809dc5c390e50efe47e97a4b42fc38dba304",
+      "result_snapshot": "versions/1432-07-after.json",
+      "result_sha256": "ec10c0a9fd0d3c2790ec5c20f76db07150ac1935ab11436f7e78afb6dd3a82a6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は参詣した御台所と堂名に絞った。北条五郎をお供として出す本文の順を保った。",
+      "target_snapshot": "versions/1432-08-before.json",
+      "target": "ec10c0a9fd0d3c2790ec5c20f76db07150ac1935ab11436f7e78afb6dd3a82a6",
+      "result_snapshot": "versions/1432-08-after.json",
+      "result_sha256": "3c54586ebd0110a2f943d48fb025cb0ccc4c186eae4911f447284af1ce2d961b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八月末の記事として読み直し、九月条の所領や登場者をこの日の本文に含めなかった。",
+      "target_snapshot": "versions/1432-09-before.json",
+      "target": "3c54586ebd0110a2f943d48fb025cb0ccc4c186eae4911f447284af1ce2d961b",
+      "result_snapshot": "versions/1432-09-after.json",
+      "result_sha256": "e53058de76c74f3f1e06b7a94f5a77499139455b1979e939aeb60a114baf6ae3"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13415〜13416を最終稿と照合し、二文と列をまたぐ北条五郎、九月大の境を確認した。",
+      "target_snapshot": "versions/1432-10-before.json",
+      "target": "e53058de76c74f3f1e06b7a94f5a77499139455b1979e939aeb60a114baf6ae3",
+      "result_snapshot": "versions/1432-10-after.json",
+      "result_sha256": "e53058de76c74f3f1e06b7a94f5a77499139455b1979e939aeb60a114baf6ae3"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "観音堂",
+      "reading": "かんのんどう",
+      "source_id": 13415,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本觀音堂に付く傍訓クワンヲンダウを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13415,
+      "canvas": 591,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸亥",
+      "reading": "みずのとい",
+      "source_id": 13415,
+      "canvas": 591,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "岩殿",
+      "reading": null,
+      "source_id": 13415,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "クワンヲンダウの傍訓は觀音堂に掛かる。ここでの岩殿自体の読みや場所の比定は保留した。",
+      "status": "held",
+      "locations": "題、p-01"
+    }
+  ],
+  "final_manuscript_sha256": "e53058de76c74f3f1e06b7a94f5a77499139455b1979e939aeb60a114baf6ae3",
+  "image": {
+    "file": "1432-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御台所は岩殿観音堂に参詣した（想像図）。",
+    "alt": "岩と木立に囲まれた草葺きの堂へ、二人が石段を上っていく。くらんぽ版『吾妻鏡』第1432話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      591
+    ],
+    "scan_sha256": {
+      "591": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61"
+    },
+    "evidence_file": "1432-facsimile-review.md",
+    "evidence_sha256": "2dc9a3919e5072ee6ca6bd852c80d78391c4f4e2ca85cfb869419728e1d55d7b",
+    "findings": "591左41頁7〜8列に廿九日癸亥、参詣先、北條五と次列郎、御共を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "411f3c4e5a6aa53e0d231a8bbb21d79edcebc9f442255a4f7323ef508675d120",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

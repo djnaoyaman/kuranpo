@@ -1,0 +1,282 @@
+{
+  "number": 1439,
+  "title": "導師の下向をめぐり、重頼のもとへ仰せ",
+  "sections": [
+    {
+      "date": "九月二十七日",
+      "heading": "九月二十七日",
+      "weather": "庚寅",
+      "source_start": 13441,
+      "source_end": 13442,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "来月の<ruby>御堂<rt>みどう</rt></ruby><ruby>供養<rt>くよう</rt></ruby>で、<ruby>導師<rt>どうし</rt></ruby>が下向する件について、宮内大輔<ruby>重頼<rt>しげより</rt></ruby>のもとに仰せが遣わされたという。",
+          "source_ids": [
+            13441,
+            13442
+          ],
+          "source_spans": [
+            {
+              "source_id": 13441,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13442,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "次の供養に向けた仰せを記す。御堂の名、導師の名、仰せの具体的な文言は、この日条には出てこない。",
+    "九月二十七日の干支は<ruby>庚寅<rt>かのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592\">底本592コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "導師の下向をめぐり、<ruby>重頼<rt>しげより</rt></ruby>のもとへ仰せ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）九月二十七日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年九月二十七日",
+  "date_label": "建久四年（一一九三）九月二十七日",
+  "summary": "来月の御堂供養に向け、導師の下向に関する仰せが宮内大輔重頼のもとに遣わされた。",
+  "source_start": 13441,
+  "source_end": 13442,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "592の左43頁9〜10列を実見し、九月廿七日、来月御堂供養導師、宮内大輔重頼、末尾云云を読んだ。",
+      "target_snapshot": "versions/1439-01-before.json",
+      "target": "7b9e1cc5904a3c2086c27abe2d917f4882456eb1b56899f543542c2bf54bf526",
+      "result_snapshot": "versions/1439-01-after.json",
+      "result_sha256": "7b9e1cc5904a3c2086c27abe2d917f4882456eb1b56899f543542c2bf54bf526"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "下向という件と仰せの宛先を一つの段落に収めた。",
+      "target_snapshot": "versions/1439-02-before.json",
+      "target": "7b9e1cc5904a3c2086c27abe2d917f4882456eb1b56899f543542c2bf54bf526",
+      "result_snapshot": "versions/1439-02-after.json",
+      "result_sha256": "3c43c2d522587bd1f7b8e1e736700d556c9852a18e3a5380d6042536c21b954a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "下向する側の導師と、仰せが遣わされる相手である重頼を区別した。",
+      "target_snapshot": "versions/1439-03-before.json",
+      "target": "3c43c2d522587bd1f7b8e1e736700d556c9852a18e3a5380d6042536c21b954a",
+      "result_snapshot": "versions/1439-03-after.json",
+      "result_sha256": "3c43c2d522587bd1f7b8e1e736700d556c9852a18e3a5380d6042536c21b954a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「之間事」を下向の件とし、仰せに具体的な命令の内容を補わなかった。",
+      "target_snapshot": "versions/1439-04-before.json",
+      "target": "3c43c2d522587bd1f7b8e1e736700d556c9852a18e3a5380d6042536c21b954a",
+      "result_snapshot": "versions/1439-04-after.json",
+      "result_sha256": "56812e747ba3483b0909c3640d425c590269efbc6e190b52f2ccb8b06a42bc9d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "庚寅の日条と来月の供養を区別し、供養がこの日に行われたような書き方を避けた。",
+      "target_snapshot": "versions/1439-05-before.json",
+      "target": "56812e747ba3483b0909c3640d425c590269efbc6e190b52f2ccb8b06a42bc9d",
+      "result_snapshot": "versions/1439-05-after.json",
+      "result_sha256": "56812e747ba3483b0909c3640d425c590269efbc6e190b52f2ccb8b06a42bc9d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "出来事から宛先、仰せの順に一文を整え、伝聞の結びを残した。",
+      "target_snapshot": "versions/1439-06-before.json",
+      "target": "56812e747ba3483b0909c3640d425c590269efbc6e190b52f2ccb8b06a42bc9d",
+      "result_snapshot": "versions/1439-06-after.json",
+      "result_sha256": "5f840d807f8b5483ea52186af1268874372588bf0c3306c936fe890c5acd708e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御堂、供養、導師、重頼の傍訓を実見し、宮内大輔の読みは補わなかった。",
+      "target_snapshot": "versions/1439-07-before.json",
+      "target": "5f840d807f8b5483ea52186af1268874372588bf0c3306c936fe890c5acd708e",
+      "result_snapshot": "versions/1439-07-after.json",
+      "result_sha256": "6ae32c1cecf0f4784e6a0324afb8a66a7e3695d01b322da36ba2e8a251001d6b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題では下向と宛先を示し、よく分からない施設名や僧名を持ち込まなかった。",
+      "target_snapshot": "versions/1439-08-before.json",
+      "target": "6ae32c1cecf0f4784e6a0324afb8a66a7e3695d01b322da36ba2e8a251001d6b",
+      "result_snapshot": "versions/1439-08-after.json",
+      "result_sha256": "0c3e1aa5b880edd9fa49cbf1fa8abc6f42dd7e8a72008dea553e0443a666000a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前条の遺領の仰せ、次条の警固の奉書と区別して読み通した。",
+      "target_snapshot": "versions/1439-09-before.json",
+      "target": "0c3e1aa5b880edd9fa49cbf1fa8abc6f42dd7e8a72008dea553e0443a666000a",
+      "result_snapshot": "versions/1439-09-after.json",
+      "result_sha256": "c19b198ccc111046896046c25c99804bf332ea5cca74cccb854ad9922fccb878"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "2列37字を再照合し、原文の導師・下向・仰遣・許と末尾の云云を落としていないことを確かめた。",
+      "target_snapshot": "versions/1439-10-before.json",
+      "target": "c19b198ccc111046896046c25c99804bf332ea5cca74cccb854ad9922fccb878",
+      "result_snapshot": "versions/1439-10-after.json",
+      "result_sha256": "c19b198ccc111046896046c25c99804bf332ea5cca74cccb854ad9922fccb878"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御堂",
+      "reading": "みどう",
+      "source_id": 13441,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "御堂の傍訓「ミダウ」を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "供養",
+      "reading": "くよう",
+      "source_id": 13441,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "供養の傍訓「クヤウ」を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 13441,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "導師の傍訓「ダウシ」を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "重頼",
+      "reading": "しげより",
+      "source_id": 13442,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "重頼の傍訓「シゲヨリ」を確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13441,
+      "canvas": 592,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚寅",
+      "reading": "かのえとら",
+      "source_id": 13441,
+      "canvas": 592,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "宮内大輔",
+      "reading": null,
+      "source_id": 13442,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "官名をそのまま採用し、この日条に傍訓のない官名全体には読みを足さなかった。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "c19b198ccc111046896046c25c99804bf332ea5cca74cccb854ad9922fccb878",
+  "image": {
+    "file": "1439-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "導師の下向について、重頼に仰せが遣わされた（伝達の想像図）。",
+    "alt": "柱を挟んで、一人が折った紙を差し出し、もう一人が受けようと手を伸ばす。くらんぽ版『吾妻鏡』第1439話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      592
+    ],
+    "scan_sha256": {
+      "592": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb"
+    },
+    "evidence_file": "1439-facsimile-review.md",
+    "evidence_sha256": "f4f2ede610054a5375a283d885fad82d5309ecb335e93cc4407a288ad7994461",
+    "findings": "592の左43頁9〜10列を実見し、九月廿七日、来月御堂供養導師、宮内大輔重頼、末尾云云を読んだ。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f9943c8560e30cc222bdce077cd7f8c56958debd938642c36badc4f953c68f63",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

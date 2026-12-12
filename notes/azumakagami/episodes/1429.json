@@ -1,0 +1,270 @@
+{
+  "number": 1429,
+  "title": "京小次郎、範頼の件に連座する",
+  "sections": [
+    {
+      "date": "八月二十日",
+      "heading": "八月二十日",
+      "weather": "甲寅",
+      "source_start": 13409,
+      "source_end": 13410,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "亡くなった<ruby>曾我<rt>そが</rt></ruby>十郎<ruby>祐成<rt>すけなり</rt></ruby>と母を同じくする兄弟、京小次郎が処刑された。",
+          "source_ids": [
+            13409,
+            13410
+          ],
+          "source_spans": [
+            {
+              "source_id": 13409,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13410,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "参河守範頼の件に連座したためだという。",
+          "source_ids": [
+            13410
+          ],
+          "source_spans": [
+            {
+              "source_id": 13410,
+              "start": 5,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「一腹兄弟」は母を同じくする兄弟。「参州」は第1427話の参河守範頼を指す。刊本の「縁坐」は本文で「連座」とした。",
+    "八月二十日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591\">底本591コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "京小次郎、範頼の件に連座する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）八月二十日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年八月二十日",
+  "date_label": "建久四年（一一九三）八月二十日",
+  "summary": "曾我十郎祐成と母を同じくする京小次郎が処刑された。記録は参河守範頼の件に連座したためと伝える。",
+  "source_start": 13409,
+  "source_end": 13410,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "591左41頁1〜2列の20日条を照合。右頁の十八日条と左頁の二十三日条から区分した。",
+      "target_snapshot": "versions/1429-01-before.json",
+      "target": "f4dc1ceb25f9dabd10424add9591e80debf847771cf097a3928e579839d1df43",
+      "result_snapshot": "versions/1429-01-after.json",
+      "result_sha256": "f4dc1ceb25f9dabd10424add9591e80debf847771cf097a3928e579839d1df43"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一腹の関係と処刑を一段、処刑の理由として書かれた縁坐を次段とした。",
+      "target_snapshot": "versions/1429-02-before.json",
+      "target": "f4dc1ceb25f9dabd10424add9591e80debf847771cf097a3928e579839d1df43",
+      "result_snapshot": "versions/1429-02-after.json",
+      "result_sha256": "497d1fc19ac62d37fcffd75898032aaea24ecfe5eb4665e2795db8e22a3890a5"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "京小次郎が被誅の主体で、故人とされるのが曾我十郎祐成であることを照合した。",
+      "target_snapshot": "versions/1429-03-before.json",
+      "target": "497d1fc19ac62d37fcffd75898032aaea24ecfe5eb4665e2795db8e22a3890a5",
+      "result_snapshot": "versions/1429-03-after.json",
+      "result_sha256": "497d1fc19ac62d37fcffd75898032aaea24ecfe5eb4665e2795db8e22a3890a5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一腹を母を同じくすると示し、二人の長幼や父の同異を補わないよう整えた。",
+      "target_snapshot": "versions/1429-04-before.json",
+      "target": "497d1fc19ac62d37fcffd75898032aaea24ecfe5eb4665e2795db8e22a3890a5",
+      "result_snapshot": "versions/1429-04-after.json",
+      "result_sha256": "f4aa4dc3d8b8f3d0866a3e0c48a6c74bfeddbd03b8d15bed486d611ddec6981c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本廿日甲寅と公式二十日を照合し、参州は十七日条の参河守範頼と突き合わせた。",
+      "target_snapshot": "versions/1429-05-before.json",
+      "target": "f4aa4dc3d8b8f3d0866a3e0c48a6c74bfeddbd03b8d15bed486d611ddec6981c",
+      "result_snapshot": "versions/1429-05-after.json",
+      "result_sha256": "f4aa4dc3d8b8f3d0866a3e0c48a6c74bfeddbd03b8d15bed486d611ddec6981c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "長い修飾の後の実名と述語を近づけ、第二段を「件に連座したためだという」と整えた。",
+      "target_snapshot": "versions/1429-06-before.json",
+      "target": "f4aa4dc3d8b8f3d0866a3e0c48a6c74bfeddbd03b8d15bed486d611ddec6981c",
+      "result_snapshot": "versions/1429-06-after.json",
+      "result_sha256": "ae81c40caeddf3c66d969563c7f30e44fe62eaab91b9c61fbe75bfe717b4aa68"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字縁坐を注に保持。曾我・祐成の既刊典拠と京小次郎を追加ルビなしで残す根拠を照合した。",
+      "target_snapshot": "versions/1429-07-before.json",
+      "target": "ae81c40caeddf3c66d969563c7f30e44fe62eaab91b9c61fbe75bfe717b4aa68",
+      "result_snapshot": "versions/1429-07-after.json",
+      "result_sha256": "7ee1ab275797ae511f00abe8efd3a74c54dc2b4a3f2363a8d0a772fcb5d94b19"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に人名と連座を出し、本文では罪状や事件の具体像を加えないようにした。",
+      "target_snapshot": "versions/1429-08-before.json",
+      "target": "7ee1ab275797ae511f00abe8efd3a74c54dc2b4a3f2363a8d0a772fcb5d94b19",
+      "result_snapshot": "versions/1429-08-after.json",
+      "result_sha256": "66cfec5f3f44199b7f6f8a7fb09d0ce30d7f382b3e4776ea4d96ae600bca3dac"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "範頼の前々話と今回、次の姫君の行事を三つの日条として通読した。",
+      "target_snapshot": "versions/1429-09-before.json",
+      "target": "66cfec5f3f44199b7f6f8a7fb09d0ce30d7f382b3e4776ea4d96ae600bca3dac",
+      "result_snapshot": "versions/1429-09-after.json",
+      "result_sha256": "c4030ed9e3bd380abc452350b211586b9e3e52ac126350049da2993b463634d8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13409〜13410と最終稿を再照合。京小次郎の列またぎと末尾の云云を確認した。",
+      "target_snapshot": "versions/1429-10-before.json",
+      "target": "c4030ed9e3bd380abc452350b211586b9e3e52ac126350049da2993b463634d8",
+      "result_snapshot": "versions/1429-10-after.json",
+      "result_sha256": "c4030ed9e3bd380abc452350b211586b9e3e52ac126350049da2993b463634d8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "曾我",
+      "reading": "そが",
+      "source_id": 13409,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/584",
+      "source_snapshot": "references/1405-reading-ledger.json",
+      "source_sha256": "c8dae520824f3ab4f2c0c497d6332334607142391f6772bbc97ea6a083bb3437",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同巻13248の傍訓と、影印13409の曽我を照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "祐成",
+      "reading": "すけなり",
+      "source_id": 13409,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本祐成の傍訓スケナリを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13409,
+      "canvas": 591,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 13409,
+      "canvas": 591,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "京小次郎",
+      "reading": null,
+      "source_id": 13409,
+      "canvas": 591,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/591",
+      "source_snapshot": "references/591.jpg",
+      "source_sha256": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字は列をまたぐ京小次郎。公式標準欄は京ノ小次郎とする。京を含めた全読を補わない。",
+      "status": "held",
+      "locations": "題、p-01"
+    }
+  ],
+  "final_manuscript_sha256": "c4030ed9e3bd380abc452350b211586b9e3e52ac126350049da2993b463634d8",
+  "image": {
+    "file": "1429-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "京小次郎は、範頼の件に連座したという（人物の想像図）。",
+    "alt": "木造の縁側に座り、緑の庭を向く藍色の衣の男。くらんぽ版『吾妻鏡』第1429話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      591
+    ],
+    "scan_sha256": {
+      "591": "a8fc2e7fb0291c34b250797c41012709e6dcec5d120995aafd4a8f0d227b4a61"
+    },
+    "evidence_file": "1429-facsimile-review.md",
+    "evidence_sha256": "5f22248db544d0ac39707f7ec1aba8a16ebd2e5527f1582a21e9bebc03170572",
+    "findings": "591左41頁1〜2列の20日条を照合。右頁の十八日条と左頁の二十三日条から区分した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "23a5223aac19cb31ddbc46d62234677eb06451afdfb5611637f4b2c3fe816d16",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,309 @@
+{
+  "number": 1443,
+  "title": "御堂供養の導師、その道中の手配",
+  "sections": [
+    {
+      "date": "十月三日",
+      "heading": "十月三日",
+      "weather": "丙申",
+      "source_start": 13450,
+      "source_end": 13453,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "御堂供養の<ruby>導師<rt>どうし</rt></ruby>が都から下るのに備え、海道の宿駅での用務や、道中で送り継ぎを担う人夫の手配を御家人らに割り当てた。",
+          "source_ids": [
+            13450,
+            13451
+          ],
+          "source_spans": [
+            {
+              "source_id": 13450,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13451,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、雑色らを付けて遣わした。来たる二十日ごろに、導師を都から発たせる予定だという。",
+          "source_ids": [
+            13451,
+            13452
+          ],
+          "source_spans": [
+            {
+              "source_id": 13451,
+              "start": 14,
+              "end": 22
+            },
+            {
+              "source_id": 13452,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>仲業<rt>なかなり</rt></ruby>、行政、<ruby>頼平<rt>よりひら</rt></ruby>らが、この件の奉行を務めたという。",
+          "source_ids": [
+            13452,
+            13453
+          ],
+          "source_spans": [
+            {
+              "source_id": 13452,
+              "start": 16,
+              "end": 27
+            },
+            {
+              "source_id": 13453,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「送夫」の傍訓は「ヲクリブ」。道中の送り継ぎを担う人夫を指す。「雑色らを付けて遣わした」とあるが、誰に付けたかは記されない。",
+    "十月三日の干支は<ruby>丙申<rt>ひのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593\">底本593コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御堂供養の<ruby>導師<rt>どうし</rt></ruby>、その道中の手配",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十月三日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十月三日",
+  "date_label": "建久四年（一一九三）十月三日",
+  "summary": "導師を迎えるため、宿駅の用務や送り人夫の手配を御家人らに割り当てた。都を出立するのは二十日ごろの予定だった。",
+  "source_start": 13450,
+  "source_end": 13453,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "593右44頁6〜9列を照合。導師の下向、海道の駅家、送夫、付雑色等、二十日ころ、奉行三名、二つの云云を確認した。",
+      "target_snapshot": "versions/1443-01-before.json",
+      "target": "dabbf61aeb8e619c976f5a6007561b0b28949b39487935201b3268c5b0996ebf",
+      "result_snapshot": "versions/1443-01-after.json",
+      "result_sha256": "dabbf61aeb8e619c976f5a6007561b0b28949b39487935201b3268c5b0996ebf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御家人への割当、この日の遣使と二十日ごろの予定、奉行の担当を三段に分けた。",
+      "target_snapshot": "versions/1443-02-before.json",
+      "target": "dabbf61aeb8e619c976f5a6007561b0b28949b39487935201b3268c5b0996ebf",
+      "result_snapshot": "versions/1443-02-after.json",
+      "result_sha256": "78c450de505d4bb46b5286e63f12eae464a9f242ac2b1f0691743a7f823b7ab4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御家人を割当の受け手、仲業・行政・頼平らを奉行として区別し、遣わされた人を確定しなかった。",
+      "target_snapshot": "versions/1443-03-before.json",
+      "target": "78c450de505d4bb46b5286e63f12eae464a9f242ac2b1f0691743a7f823b7ab4",
+      "result_snapshot": "versions/1443-03-after.json",
+      "result_sha256": "78c450de505d4bb46b5286e63f12eae464a9f242ac2b1f0691743a7f823b7ab4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「送夫」は道中の送りを受け継ぐ人夫とし、人員が運ぶ品目を本文に加えなかった。",
+      "target_snapshot": "versions/1443-04-before.json",
+      "target": "78c450de505d4bb46b5286e63f12eae464a9f242ac2b1f0691743a7f823b7ab4",
+      "result_snapshot": "versions/1443-04-after.json",
+      "result_sha256": "9c9ecfd00f19070128b47a319e3f0e248d60401397788a291e3bdc283bdb7b6a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十月三日丙申と来たる二十日ごろを別に置いた。「比」と「可令出京」を目安と予定で表した。",
+      "target_snapshot": "versions/1443-05-before.json",
+      "target": "9c9ecfd00f19070128b47a319e3f0e248d60401397788a291e3bdc283bdb7b6a",
+      "result_snapshot": "versions/1443-05-after.json",
+      "result_sha256": "9c9ecfd00f19070128b47a319e3f0e248d60401397788a291e3bdc283bdb7b6a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "用務と人夫の配置から遣使へ移る段落の切れ目を「今日」に合わせ、予定の主語を周辺から読み取れる範囲で示した。",
+      "target_snapshot": "versions/1443-06-before.json",
+      "target": "9c9ecfd00f19070128b47a319e3f0e248d60401397788a291e3bdc283bdb7b6a",
+      "result_snapshot": "versions/1443-06-after.json",
+      "result_sha256": "0a484010871d3357b8d0527715f26f8f760428877aeb9c7a68c57c261949ac6f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字雑色と小字ザツシキ、仲業と頼平の傍訓を照合。行政に根拠のある読みを見いだせず刻字を保った。",
+      "target_snapshot": "versions/1443-07-before.json",
+      "target": "0a484010871d3357b8d0527715f26f8f760428877aeb9c7a68c57c261949ac6f",
+      "result_snapshot": "versions/1443-07-after.json",
+      "result_sha256": "fe86dc4c82658d8ef3f4060de7b21f474656073b541c06bb9d2dd6acbfd4f13b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に供養と導師を示し、本文には宿駅と割当、末段の奉行を残した。二つの云云をそれぞれの段で保持した。",
+      "target_snapshot": "versions/1443-08-before.json",
+      "target": "fe86dc4c82658d8ef3f4060de7b21f474656073b541c06bb9d2dd6acbfd4f13b",
+      "result_snapshot": "versions/1443-08-after.json",
+      "result_sha256": "efc107dd8b2ba62013f63d770b03244775684e520102edd1b00faa472f4f2a22"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "先行の重頼宛ての仰せと警固、次話の多好節を通読。到着や出京が実現したように読めない形に整えた。",
+      "target_snapshot": "versions/1443-09-before.json",
+      "target": "efc107dd8b2ba62013f63d770b03244775684e520102edd1b00faa472f4f2a22",
+      "result_snapshot": "versions/1443-09-after.json",
+      "result_sha256": "7c1f271a1e38e08fcf5d3ff83996dc63fc7665529984c6467555c6f850e61017"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13450〜13453の四列77字を最終稿と照合。割当の受け手と奉行、二つの日と十月七日への境界を確認した。",
+      "target_snapshot": "versions/1443-10-before.json",
+      "target": "7c1f271a1e38e08fcf5d3ff83996dc63fc7665529984c6467555c6f850e61017",
+      "result_snapshot": "versions/1443-10-after.json",
+      "result_sha256": "7c1f271a1e38e08fcf5d3ff83996dc63fc7665529984c6467555c6f850e61017"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 13450,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "導師の傍訓ダウシを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "仲業",
+      "reading": "なかなり",
+      "source_id": 13452,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字仲業の傍訓ナカナリを同巻の直前記事13445の傍訓と照合した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "頼平",
+      "reading": "よりひら",
+      "source_id": 13452,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の頼平に付く傍訓ヨリヒラを確認した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13450,
+      "canvas": 593,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙申",
+      "reading": "ひのえさる",
+      "source_id": 13450,
+      "canvas": 593,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "行政",
+      "reading": null,
+      "source_id": 13452,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "仲業と頼平の間に行政と刻す。この日条では人名の傍訓がなく、別記事の同名人物を当てず読みを保つ。",
+      "status": "held",
+      "locations": "p-03"
+    }
+  ],
+  "final_manuscript_sha256": "7c1f271a1e38e08fcf5d3ff83996dc63fc7665529984c6467555c6f850e61017",
+  "image": {
+    "file": "1443-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "導師の下向に備え、海道の宿駅や送り継ぐ人夫を手配した（海道の想像図）。",
+    "alt": "海沿いの道を、荷を背負った二人が草葺きの建物へ歩く。くらんぽ版『吾妻鏡』第1443話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      593
+    ],
+    "scan_sha256": {
+      "593": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741"
+    },
+    "evidence_file": "1443-facsimile-review.md",
+    "evidence_sha256": "0aa4f471b63178602893be8a399103567c39a1a9214abfe7eba886b59e0574b4",
+    "findings": "593右44頁6〜9列を照合。導師の下向、海道の駅家、送夫、付雑色等、二十日ころ、奉行三名、二つの云云を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4ace59b0c3b35b4e97b80f207aa254c78a993786e0f1b389e8c5c9c616b987a6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

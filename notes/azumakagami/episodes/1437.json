@@ -1,0 +1,309 @@
+{
+  "number": 1437,
+  "title": "仲経に美濃の多良庄が与えられる",
+  "sections": [
+    {
+      "date": "九月二十一日",
+      "heading": "九月二十一日",
+      "weather": "甲申",
+      "source_start": 13436,
+      "source_end": 13437,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "御外舅と記される<ruby>憲実<rt>けんじつ</rt></ruby>法眼の子、玄番助大夫<ruby>仲経<rt>なかつね</rt></ruby>は、美濃国の<ruby>土岐<rt>とき</rt></ruby><ruby>多良<rt>たら</rt></ruby>庄を賜った。",
+          "source_ids": [
+            13436,
+            13437
+          ],
+          "source_spans": [
+            {
+              "source_id": 13436,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13437,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "かねてからの親交が格別だったためである。",
+          "source_ids": [
+            13437
+          ],
+          "source_spans": [
+            {
+              "source_id": 13437,
+              "start": 12,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「御外舅」は憲実法眼に添えられた原文の呼び方。翌記事にも同じ呼び方が出る。底本の官名は「玄番」、名は「仲經」と刻す。",
+    "九月二十一日の干支は<ruby>甲申<rt>きのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592\">底本592コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>仲経<rt>なかつね</rt></ruby>に美濃の<ruby>多良<rt>たら</rt></ruby>庄が与えられる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）九月二十一日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年九月二十一日",
+  "date_label": "建久四年（一一九三）九月二十一日",
+  "summary": "憲実法眼の子、玄番助大夫仲経が美濃国の土岐多良庄を賜った。かねてからの親交が格別だったためである。",
+  "source_start": 13436,
+  "source_end": 13437,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "592左43頁4〜5列を照合。廿一日甲申、御外舅憲實法眼子、玄番助大夫と次列仲經、土岐多良庄を確認した。",
+      "target_snapshot": "versions/1437-01-before.json",
+      "target": "6a8f001926a8833deb25a67a0724e62b6f1250cbc304d87747700bbd472e5157",
+      "result_snapshot": "versions/1437-01-after.json",
+      "result_sha256": "6a8f001926a8833deb25a67a0724e62b6f1250cbc304d87747700bbd472e5157"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "所領を受けた人物と所領を一段に置き、賜った理由のみを次段に分けた。",
+      "target_snapshot": "versions/1437-02-before.json",
+      "target": "6a8f001926a8833deb25a67a0724e62b6f1250cbc304d87747700bbd472e5157",
+      "result_snapshot": "versions/1437-02-after.json",
+      "result_sha256": "cd11f76e52fa0464a483bc8f29772455d4490b487d618f7830fe9603abeeffcb"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "憲実法眼とその子の仲経を取り違えないよう、列をまたぐ玄番助大夫仲經をまとめて照合した。",
+      "target_snapshot": "versions/1437-03-before.json",
+      "target": "cd11f76e52fa0464a483bc8f29772455d4490b487d618f7830fe9603abeeffcb",
+      "result_snapshot": "versions/1437-03-after.json",
+      "result_sha256": "cd11f76e52fa0464a483bc8f29772455d4490b487d618f7830fe9603abeeffcb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御外舅を本文の称呼として残し、旧好異他を格別な親交とした。続柄や親交の相手の実名は加えなかった。",
+      "target_snapshot": "versions/1437-04-before.json",
+      "target": "cd11f76e52fa0464a483bc8f29772455d4490b487d618f7830fe9603abeeffcb",
+      "result_snapshot": "versions/1437-04-after.json",
+      "result_sha256": "bec5de23eb638789381f22db32c399a9918879065fd558213b29c2684e6ee566"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "九月二十一日の甲申と前後の十八日、二十六日を対照。後家の来訪は次条。",
+      "target_snapshot": "versions/1437-05-before.json",
+      "target": "bec5de23eb638789381f22db32c399a9918879065fd558213b29c2684e6ee566",
+      "result_snapshot": "versions/1437-05-after.json",
+      "result_sha256": "bec5de23eb638789381f22db32c399a9918879065fd558213b29c2684e6ee566"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "人名を受け手として読みやすい語順にし、由来まで一文に詰め込まず二段に分けた。",
+      "target_snapshot": "versions/1437-06-before.json",
+      "target": "bec5de23eb638789381f22db32c399a9918879065fd558213b29c2684e6ee566",
+      "result_snapshot": "versions/1437-06-after.json",
+      "result_sha256": "754dc4a056bbc91c51b597043814223f1b0530545f76b9899d55336a1883fa9d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "玄番と仲經、土岐多良庄の刻字を照合し、地名に推測による区切りや別称を加えなかった。",
+      "target_snapshot": "versions/1437-07-before.json",
+      "target": "754dc4a056bbc91c51b597043814223f1b0530545f76b9899d55336a1883fa9d",
+      "result_snapshot": "versions/1437-07-after.json",
+      "result_sha256": "05f698e04e2aae547d9c66fb0a2c4f3c499515f0b0aa646a2929611b6146bdb2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に受領者と土地を示した。本文の御外舅の意味付けを注で固定しない形に整えた。",
+      "target_snapshot": "versions/1437-08-before.json",
+      "target": "05f698e04e2aae547d9c66fb0a2c4f3c499515f0b0aa646a2929611b6146bdb2",
+      "result_snapshot": "versions/1437-08-after.json",
+      "result_sha256": "aeff7fdcff4a351d6f00cdc73cb3b9ba351055478b5fe275ac32f9b2542cac90"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "次話の御外舅憲實法眼後家と通読し、この日の受け手を仲経とすることを再確認した。",
+      "target_snapshot": "versions/1437-09-before.json",
+      "target": "aeff7fdcff4a351d6f00cdc73cb3b9ba351055478b5fe275ac32f9b2542cac90",
+      "result_snapshot": "versions/1437-09-after.json",
+      "result_sha256": "a95e6bdfc366213e2915adc7db65ece45c081986ff0a2120c3716e7ddef23712"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列39字を最終稿と照合。日付、続柄の称呼、官名、賜与と理由が残ることを確認した。",
+      "target_snapshot": "versions/1437-10-before.json",
+      "target": "a95e6bdfc366213e2915adc7db65ece45c081986ff0a2120c3716e7ddef23712",
+      "result_snapshot": "versions/1437-10-after.json",
+      "result_sha256": "a95e6bdfc366213e2915adc7db65ece45c081986ff0a2120c3716e7ddef23712"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "憲実",
+      "reading": "けんじつ",
+      "source_id": 13436,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本憲實の傍訓ケンジツを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "仲経",
+      "reading": "なかつね",
+      "source_id": 13437,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本仲經の傍訓ナカツネを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "土岐",
+      "reading": "とき",
+      "source_id": 13437,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "土岐の傍訓トキを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "多良",
+      "reading": "たら",
+      "source_id": 13437,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "多良の傍訓タラを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13436,
+      "canvas": 592,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲申",
+      "reading": "きのえさる",
+      "source_id": 13436,
+      "canvas": 592,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "御外舅",
+      "reading": null,
+      "source_id": 13436,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "ゴグワイキウの傍訓は確認した。ここで具体的な姻戚関係を固定せず、本文に呼称を保った。",
+      "status": "held",
+      "locations": "p-01"
+    },
+    {
+      "term": "玄番助大夫",
+      "reading": null,
+      "source_id": 13436,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の玄番助大夫と対照。助大夫を含む全体の読みは補わない。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "a95e6bdfc366213e2915adc7db65ece45c081986ff0a2120c3716e7ddef23712",
+  "image": {
+    "file": "1437-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "仲経に美濃国の土岐多良庄が与えられた（田野の想像図）。",
+    "alt": "川に沿う田野に草葺きの家があり、霞んだ山並みが向こうまで続く。くらんぽ版『吾妻鏡』第1437話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      592
+    ],
+    "scan_sha256": {
+      "592": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb"
+    },
+    "evidence_file": "1437-facsimile-review.md",
+    "evidence_sha256": "2c2a5a888e76839c880cd70a5331aa1fddb3cbbc2ed997628d49e079b2f6f501",
+    "findings": "592左43頁4〜5列を照合。廿一日甲申、御外舅憲實法眼子、玄番助大夫と次列仲經、土岐多良庄を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "e5319b9385609cac9b0ad06a1a0d78fb0193b8834616da325a7b994f947afd11",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,302 @@
+{
+  "number": 1421,
+  "title": "伊豆から召された宇佐美三郎",
+  "sections": [
+    {
+      "date": "八月六日",
+      "heading": "八月六日",
+      "weather": "庚子",
+      "source_start": 13360,
+      "source_end": 13364,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>宇佐美<rt>うさみ</rt></ruby>三郎祐茂が、伊豆国から参上した。将軍が申し付けることがあり、召し寄せられたのである。",
+          "source_ids": [
+            13360,
+            13361
+          ],
+          "source_spans": [
+            {
+              "source_id": 13360,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13361,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "祐茂は、もともと将軍の御意にかなう者だった。左衛門尉<ruby>祐経<rt>すけつね</rt></ruby>が不慮の死を遂げたあとには、格別に近くに仕えるよう言い含められていた。これまで、そのようには勤めていなかったという。",
+          "source_ids": [
+            13361,
+            13362,
+            13363
+          ],
+          "source_spans": [
+            {
+              "source_id": 13361,
+              "start": 12,
+              "end": 22
+            },
+            {
+              "source_id": 13362,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13363,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "ほかにも、将軍は腹心の武士たちを呼び集めた。このところ、備えておくことがあったからである。",
+          "source_ids": [
+            13363,
+            13364
+          ],
+          "source_spans": [
+            {
+              "source_id": 13363,
+              "start": 13,
+              "end": 25
+            },
+            {
+              "source_id": 13364,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「日来然るべからざる」は、日ごろ将軍の間近に仕えるよう言われていた祐茂についての伝聞。近ごろの備えの中身は記されていない。",
+    "八月六日の干支は<ruby>庚子<rt>かのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/589\">底本589コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "伊豆から召された<ruby>宇佐美<rt>うさみ</rt></ruby>三郎",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）八月六日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年八月六日",
+  "date_label": "建久四年（一一九三）八月六日",
+  "summary": "宇佐美三郎祐茂が伊豆から参上した。将軍は近ごろの備えのため、ほかにも腹心の武士を呼び集めていた。",
+  "source_start": 13360,
+  "source_end": 13364,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "589右36頁12列と左37頁1〜4列の5列98字を影印で追い、六日・庚子から御用意の結びまで確認した。",
+      "target_snapshot": "versions/1421-01-before.json",
+      "target": "8bb1bb16dcea61091174b3d4b61e7cb8f2693f3142a3cbd736f558b0e1c41d4f",
+      "result_snapshot": "versions/1421-01-after.json",
+      "result_sha256": "8bb1bb16dcea61091174b3d4b61e7cb8f2693f3142a3cbd736f558b0e1c41d4f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "召出し、以前の近侍の命令、ほかの腹心の召集という三段に分け、祐経の横死は第二段に置いた。",
+      "target_snapshot": "versions/1421-02-before.json",
+      "target": "8bb1bb16dcea61091174b3d4b61e7cb8f2693f3142a3cbd736f558b0e1c41d4f",
+      "result_snapshot": "versions/1421-02-after.json",
+      "result_sha256": "958a5cb6e447ee4072c73551db802357d37468dffb3c7244397b235628a065ea"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "祐茂と祐経の名を別人として照合。宇佐美の傍訓と祐経の全読を見比べ、祐茂の全読は保留とした。",
+      "target_snapshot": "versions/1421-03-before.json",
+      "target": "958a5cb6e447ee4072c73551db802357d37468dffb3c7244397b235628a065ea",
+      "result_snapshot": "versions/1421-03-after.json",
+      "result_sha256": "958a5cb6e447ee4072c73551db802357d37468dffb3c7244397b235628a065ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "仰せ付ける者を文脈に沿い将軍とし、近侍の命を祐茂、横死を祐経に結び付けた。",
+      "target_snapshot": "versions/1421-04-before.json",
+      "target": "958a5cb6e447ee4072c73551db802357d37468dffb3c7244397b235628a065ea",
+      "result_snapshot": "versions/1421-04-after.json",
+      "result_sha256": "9c889c34b3cac46ded8071d3eaeb0afa6b7e4182cd23f4c0aec1f98534f661ea"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八月六日庚子、祐経の死後、日来、近日を区別。備えを理由とするのは直前の腹心の召集までとした。",
+      "target_snapshot": "versions/1421-05-before.json",
+      "target": "9c889c34b3cac46ded8071d3eaeb0afa6b7e4182cd23f4c0aec1f98534f661ea",
+      "result_snapshot": "versions/1421-05-after.json",
+      "result_sha256": "9c889c34b3cac46ded8071d3eaeb0afa6b7e4182cd23f4c0aec1f98534f661ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「近くに仕える」と「これまで、そのようには勤めていなかったという」の二文に分けて伝聞の位置を示した。",
+      "target_snapshot": "versions/1421-06-before.json",
+      "target": "9c889c34b3cac46ded8071d3eaeb0afa6b7e4182cd23f4c0aec1f98534f661ea",
+      "result_snapshot": "versions/1421-06-after.json",
+      "result_sha256": "f3c0594e32a961086b2d897bb5f730c884d3101dcc572d38176005e5b7557824"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "眤近と横死の原字を確認。「日来不可然」に命令違反の理由を補わず、小字の云云を報告調に反映した。",
+      "target_snapshot": "versions/1421-07-before.json",
+      "target": "f3c0594e32a961086b2d897bb5f730c884d3101dcc572d38176005e5b7557824",
+      "result_snapshot": "versions/1421-07-after.json",
+      "result_sha256": "beabadf0b6becd082641a7597de20384f11c5b4f41939ac5a476842250a73d5e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "備えの内容は述べず、召出しと武士の召集を別々に描いた。題は本文の宇佐美三郎と伊豆を用いた。",
+      "target_snapshot": "versions/1421-08-before.json",
+      "target": "beabadf0b6becd082641a7597de20384f11c5b4f41939ac5a476842250a73d5e",
+      "result_snapshot": "versions/1421-08-after.json",
+      "result_sha256": "e0e45c92878bbf25129f01ea5d667acbdcbf600ea42d015ff1f04a6356a4f1e4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "固有名と「御意」の読みやすさを通読。八月二日の範頼とは別の日条、次の流鏑馬とも別の出来事と確認した。",
+      "target_snapshot": "versions/1421-09-before.json",
+      "target": "e0e45c92878bbf25129f01ea5d667acbdcbf600ea42d015ff1f04a6356a4f1e4",
+      "result_snapshot": "versions/1421-09-after.json",
+      "result_sha256": "fa1fd87887dd4c908de4d7cc07e6e77376cc22c2333d2564adb46a498d86b283"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "5列98字を最終稿と照合。日来と近日の違い、召しと横死の主体、保留するルビ、訳注を再確認した。",
+      "target_snapshot": "versions/1421-10-before.json",
+      "target": "fa1fd87887dd4c908de4d7cc07e6e77376cc22c2333d2564adb46a498d86b283",
+      "result_snapshot": "versions/1421-10-after.json",
+      "result_sha256": "fa1fd87887dd4c908de4d7cc07e6e77376cc22c2333d2564adb46a498d86b283"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "宇佐美",
+      "reading": "うさみ",
+      "source_id": 13360,
+      "canvas": 589,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/589",
+      "source_snapshot": "references/589.jpg",
+      "source_sha256": "e98d9c530d7aeddb249f25681c93e5bced89cf95bd643f7281dde0df2d35b429",
+      "checked_at": "2026-12-11",
+      "reading_basis": "589右36頁12列の傍訓ウサミを確認。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "祐経",
+      "reading": "すけつね",
+      "source_id": 13362,
+      "canvas": 589,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/589",
+      "source_snapshot": "references/589.jpg",
+      "source_sha256": "e98d9c530d7aeddb249f25681c93e5bced89cf95bd643f7281dde0df2d35b429",
+      "checked_at": "2026-12-11",
+      "reading_basis": "589左37頁2列の傍訓スケツネを確認。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13360,
+      "canvas": 589,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚子",
+      "reading": "かのえね",
+      "source_id": 13360,
+      "canvas": 589,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "祐茂",
+      "reading": null,
+      "source_id": 13360,
+      "canvas": 589,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/589",
+      "source_snapshot": "references/589.jpg",
+      "source_sha256": "e98d9c530d7aeddb249f25681c93e5bced89cf95bd643f7281dde0df2d35b429",
+      "checked_at": "2026-12-11",
+      "reading_basis": "祐の傍訓スケを確認。名の全体を底本の当該付訓だけでは確定しない。",
+      "status": "held",
+      "locations": "p-01、p-02"
+    }
+  ],
+  "final_manuscript_sha256": "fa1fd87887dd4c908de4d7cc07e6e77376cc22c2333d2564adb46a498d86b283",
+  "image": {
+    "file": "1421-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍に召された宇佐美三郎祐茂は、伊豆国から参上した（想像図）。",
+    "alt": "木々の茂る山道を、藍色の衣を着た男が歩いていく。くらんぽ版『吾妻鏡』第1421話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      589
+    ],
+    "scan_sha256": {
+      "589": "e98d9c530d7aeddb249f25681c93e5bced89cf95bd643f7281dde0df2d35b429"
+    },
+    "evidence_file": "1421-facsimile-review.md",
+    "evidence_sha256": "585da345e5eeeb9c433b90c6ef532e6a5e6017f05a7d90ed693e43f504d251b8",
+    "findings": "589右36頁12列と左37頁1〜4列の5列98字を影印で追い、六日・庚子から御用意の結びまで確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0f52d6ba75b4b8d2d57d70b5263a509e819acec5bc3072361fb135fb3e85b706",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

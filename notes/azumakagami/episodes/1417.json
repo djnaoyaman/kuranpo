@@ -1,0 +1,363 @@
+{
+  "number": 1417,
+  "title": "神楽の「宮人」を久家に",
+  "sections": [
+    {
+      "date": "七月十八日",
+      "heading": "七月十八日",
+      "weather": "壬午",
+      "source_start": 13317,
+      "source_end": 13321,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby><ruby>若宮<rt>わかみや</rt></ruby>の<ruby>陪従<rt>はいじゅう</rt></ruby>、江右近将監<ruby>久家<rt>ひさいえ</rt></ruby>は、右近将監<ruby>好方<rt>よしかた</rt></ruby>に師事していた。<ruby>神楽<rt>かぐら</rt></ruby>の秘曲を習うため、急に遠路の旅を思い立ち、先ごろ京に上った。事情はあらかじめ申し入れてあった。",
+          "source_ids": [
+            13317,
+            13318,
+            13319
+          ],
+          "source_spans": [
+            {
+              "source_id": 13317,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13318,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13319,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、<ruby>好方<rt>よしかた</rt></ruby>のもとに、次の趣旨の書状が遣わされたという。",
+          "source_ids": [
+            13319
+          ],
+          "source_spans": [
+            {
+              "source_id": 13319,
+              "start": 9,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "「宮人」の曲を秘伝として守っておられるのは、もっともなことです。それでも<ruby>久家<rt>ひさいえ</rt></ruby>にお伝えくだされば、将軍はご自身が授かったのと同じこととお考えになるでしょう。",
+          "source_ids": [
+            13320,
+            13321
+          ],
+          "source_spans": [
+            {
+              "source_id": 13320,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 13321,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本には「鶴岳」と刻され、傍訓は「ツルガヲカ」。訳文は公式標準欄に従い「鶴岡」とした。「陪従」はここでは若宮の神楽などに奉仕する役。「宮人」は曲名。",
+    "江の姓と曲名「宮人」には読みを付けていない。久家の上洛と好方に書状を遣わした日を分けた。記事は書状の趣旨までを伝える。",
+    "七月十八日の干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587\">底本587コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>神楽<rt>かぐら</rt></ruby>の「宮人」を<ruby>久家<rt>ひさいえ</rt></ruby>に",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）七月十八日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年七月十八日",
+  "date_label": "建久四年（一一九三）七月十八日",
+  "summary": "鶴岡若宮の久家が神楽の秘曲を学ぶため、京へ上った。その師に曲を伝えるよう求める書状が遣わされた。",
+  "source_start": 13317,
+  "source_end": 13321,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "587左33頁5〜9列の全5列103字を影印と照合。鶴岳の刻字、好方二出、宮人と末尾小字の云云を採録。",
+      "target_snapshot": "versions/1417-01-before.json",
+      "target": "704eb02a8a2146e97faf4f657006f23e517657601e86cc1db95d41de0391078f",
+      "result_snapshot": "versions/1417-01-after.json",
+      "result_sha256": "704eb02a8a2146e97faf4f657006f23e517657601e86cc1db95d41de0391078f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一次訳の「秘曲を伝授を」を改め、久家の先行する上洛、当日の書状、その趣旨を三段にした。",
+      "target_snapshot": "versions/1417-02-before.json",
+      "target": "704eb02a8a2146e97faf4f657006f23e517657601e86cc1db95d41de0391078f",
+      "result_snapshot": "versions/1417-02-after.json",
+      "result_sha256": "a4d02b9929773985bc3438aef4267c143fdfa6d2d837a053473d12b8aa183184"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江右近将監久家と右近将監好方を別人として確認。鶴岳の刻字と公式標準欄「鶴岡」、神楽の曲名を分けた。",
+      "target_snapshot": "versions/1417-03-before.json",
+      "target": "a4d02b9929773985bc3438aef4267c143fdfa6d2d837a053473d12b8aa183184",
+      "result_snapshot": "versions/1417-03-after.json",
+      "result_sha256": "a4d02b9929773985bc3438aef4267c143fdfa6d2d837a053473d12b8aa183184"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「属」と「客路遠行」の語順を戻って確認し、好方に師事する久家と旅に出た事情を短文に分けた。",
+      "target_snapshot": "versions/1417-04-before.json",
+      "target": "a4d02b9929773985bc3438aef4267c143fdfa6d2d837a053473d12b8aa183184",
+      "result_snapshot": "versions/1417-04-after.json",
+      "result_sha256": "d0ffa202c86b582ae5c8c580c30c92635717c88119129f88932fb07672af4a1f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日条七月十八日壬午、去比、予、今日を順に確認。書状の要求と伝授が成立したという記述の有無を点検。",
+      "target_snapshot": "versions/1417-05-before.json",
+      "target": "d0ffa202c86b582ae5c8c580c30c92635717c88119129f88932fb07672af4a1f",
+      "result_snapshot": "versions/1417-05-after.json",
+      "result_sha256": "d0ffa202c86b582ae5c8c580c30c92635717c88119129f88932fb07672af4a1f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御消息を「書状」とし、差出人を補わずに好方を宛先にした。「次の趣旨」で入る引用に整えた。",
+      "target_snapshot": "versions/1417-06-before.json",
+      "target": "d0ffa202c86b582ae5c8c580c30c92635717c88119129f88932fb07672af4a1f",
+      "result_snapshot": "versions/1417-06-after.json",
+      "result_sha256": "146f6b88eafe53afdab36eeec5e6093854640f2360e02fce1a14f5eb54f4ebd0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "可思食準也の比較は久家への伝授を将軍への伝授に準ずる趣旨。小字云云は本文の報告口調に反映。",
+      "target_snapshot": "versions/1417-07-before.json",
+      "target": "146f6b88eafe53afdab36eeec5e6093854640f2360e02fce1a14f5eb54f4ebd0",
+      "result_snapshot": "versions/1417-07-after.json",
+      "result_sha256": "2ba5222a515118ec2304eb9201ae345495f32934c95f8502cfce96752723a9c3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "曲名ににじり寄る題を保ち、書状の敬語を好方宛てとして整えた。姓と曲名の保留を訳注にした。",
+      "target_snapshot": "versions/1417-08-before.json",
+      "target": "2ba5222a515118ec2304eb9201ae345495f32934c95f8502cfce96752723a9c3",
+      "result_snapshot": "versions/1417-08-after.json",
+      "result_sha256": "0d214cb6f63f22f98f88c2f24000694a535e515e06d9c38d1ce0cfc16ac57dcb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "第1・7・10話の短い導入と引用区分を参照。鶴岡・若宮・陪従・久家・好方・神楽の読みと文中の表示を点検。",
+      "target_snapshot": "versions/1417-09-before.json",
+      "target": "0d214cb6f63f22f98f88c2f24000694a535e515e06d9c38d1ce0cfc16ac57dcb",
+      "result_snapshot": "versions/1417-09-after.json",
+      "result_sha256": "74338438f2f8b40bde10070475362d516ad5da239cefa2200d535d91e1de18af"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全5列と最終稿を再照合。壬午、鶴岳、書状内の宮人、将軍への比喩、残した二つの読み保留を確認。",
+      "target_snapshot": "versions/1417-10-before.json",
+      "target": "74338438f2f8b40bde10070475362d516ad5da239cefa2200d535d91e1de18af",
+      "result_snapshot": "versions/1417-10-after.json",
+      "result_sha256": "74338438f2f8b40bde10070475362d516ad5da239cefa2200d535d91e1de18af"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13317,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字は鶴岳。傍訓ツルガヲカと公式標準欄の鶴岡を実見。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "若宮",
+      "reading": "わかみや",
+      "source_id": 13317,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ワカミヤを実見。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "陪従",
+      "reading": "はいじゅう",
+      "source_id": 13317,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ハイジユウを実見し、拗音を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "久家",
+      "reading": "ひさいえ",
+      "source_id": 13317,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヒサイヱを実見。第13320列でも確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01、p-03"
+    },
+    {
+      "term": "好方",
+      "reading": "よしかた",
+      "source_id": 13319,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "二度目の好方の傍訓ヨシカタを実見。",
+      "status": "confirmed",
+      "locations": "p-01〜02"
+    },
+    {
+      "term": "神楽",
+      "reading": "かぐら",
+      "source_id": 13318,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カグラを実見。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13317,
+      "canvas": 587,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 13317,
+      "canvas": 587,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "江",
+      "reading": null,
+      "source_id": 13317,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "字形と公式訓読の江ノを確認。ここでの姓の全読の確証が得られないため表記を保持。",
+      "status": "held",
+      "locations": "p-01"
+    },
+    {
+      "term": "宮人",
+      "reading": null,
+      "source_id": 13320,
+      "canvas": 587,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/587",
+      "source_snapshot": "references/587.jpg",
+      "source_sha256": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本には曲への傍訓がある。曲名全体の読みを当該証拠から確定できないため表記を保持。",
+      "status": "held",
+      "locations": "題、p-03"
+    }
+  ],
+  "final_manuscript_sha256": "74338438f2f8b40bde10070475362d516ad5da239cefa2200d535d91e1de18af",
+  "image": {
+    "file": "1417-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "神楽の曲を久家に伝えてほしいという書状が、好方に遣わされた（想像図）。",
+    "alt": "簑を着た使いが、烏帽子をかぶった男に折りたたんだ書状を差し出す。くらんぽ版『吾妻鏡』第1417話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      587
+    ],
+    "scan_sha256": {
+      "587": "cdbe98bd715cb54a50d15c09cbde12aef9e856e103411ad31e6fbedd4b35da05"
+    },
+    "evidence_file": "1417-facsimile-review.md",
+    "evidence_sha256": "f583dfb336a113d07d79ee517d1e07e43802e6854778a7bdbfb80de63712a15d",
+    "findings": "587左33頁5〜9列の全5列103字を影印と照合。鶴岳の刻字、好方二出、宮人と末尾小字の云云を採録。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4387ce03c44be1464aa2791f7ab454868b34f47701b7b194ed556bc3295f5466",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

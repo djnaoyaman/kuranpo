@@ -1,0 +1,270 @@
+{
+  "number": 1436,
+  "title": "願を立てた二つの観音堂へ",
+  "sections": [
+    {
+      "date": "九月十八日",
+      "heading": "九月十八日",
+      "weather": "辛巳",
+      "source_start": 13434,
+      "source_end": 13435,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍は岩殿と<ruby>大蔵<rt>おおくら</rt></ruby>の二つの<ruby>観音堂<rt>かんのんどう</rt></ruby>にお詣りになった。",
+          "source_ids": [
+            13434,
+            13435
+          ],
+          "source_spans": [
+            {
+              "source_id": 13434,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13435,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "姫君のお加減が悪かった折に、立てておかれた願によるものだという。",
+          "source_ids": [
+            13435
+          ],
+          "source_spans": [
+            {
+              "source_id": 13435,
+              "start": 2,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では岩殿の傍訓を「イハヤド」、大藏の傍訓を「オホクラ」とする。日条には二つの堂の所在地や願の内容は記されていない。",
+    "九月十八日の干支は<ruby>辛巳<rt>かのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592\">底本592コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "願を立てた二つの<ruby>観音堂<rt>かんのんどう</rt></ruby>へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）九月十八日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年九月十八日",
+  "date_label": "建久四年（一一九三）九月十八日",
+  "summary": "将軍は岩殿と大蔵の観音堂にお参りになった。姫君の病の折に立てておかれた願による参詣だったという。",
+  "source_start": 13434,
+  "source_end": 13435,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "592左43頁2〜3列を対照。十八日辛巳、岩殿・大藏・兩觀音堂、姫君御不例と立願、小字云云を確認した。",
+      "target_snapshot": "versions/1436-01-before.json",
+      "target": "3faad22aa722d568b461342211a4dec442fe0ee7d6c53e95149ce59f478696f1",
+      "result_snapshot": "versions/1436-01-after.json",
+      "result_sha256": "3faad22aa722d568b461342211a4dec442fe0ee7d6c53e95149ce59f478696f1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "当日の二つの参詣先を先に述べ、以前の願によることは次段に分けた。",
+      "target_snapshot": "versions/1436-02-before.json",
+      "target": "3faad22aa722d568b461342211a4dec442fe0ee7d6c53e95149ce59f478696f1",
+      "result_snapshot": "versions/1436-02-after.json",
+      "result_sha256": "f9fbdc8fbcb7214b5a2c77b19319d2ff6d2e17007dc9fee631683b0ed9637e5c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣したのは将軍、病の人は姫君。姫君の名や場所の同定は本文に加えなかった。",
+      "target_snapshot": "versions/1436-03-before.json",
+      "target": "f9fbdc8fbcb7214b5a2c77b19319d2ff6d2e17007dc9fee631683b0ed9637e5c",
+      "result_snapshot": "versions/1436-03-after.json",
+      "result_sha256": "f9fbdc8fbcb7214b5a2c77b19319d2ff6d2e17007dc9fee631683b0ed9637e5c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "兩の数を「二つ」とし、等があるからといって三か所以上へ広げず、二つの堂を列挙した。",
+      "target_snapshot": "versions/1436-04-before.json",
+      "target": "f9fbdc8fbcb7214b5a2c77b19319d2ff6d2e17007dc9fee631683b0ed9637e5c",
+      "result_snapshot": "versions/1436-04-after.json",
+      "result_sha256": "8622a7c813adfcd89a4114c56042fb67db6a2680eab7068da06e7a3c4d6effc3"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "九月十八日の辛巳を六十干支表と照合。御不例の時期は当日と固定しなかった。",
+      "target_snapshot": "versions/1436-05-before.json",
+      "target": "8622a7c813adfcd89a4114c56042fb67db6a2680eab7068da06e7a3c4d6effc3",
+      "result_snapshot": "versions/1436-05-after.json",
+      "result_sha256": "8622a7c813adfcd89a4114c56042fb67db6a2680eab7068da06e7a3c4d6effc3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "両観音堂を二つの観音堂と言い換え、別段の願は「立てておかれた」と時制を整えた。",
+      "target_snapshot": "versions/1436-06-before.json",
+      "target": "8622a7c813adfcd89a4114c56042fb67db6a2680eab7068da06e7a3c4d6effc3",
+      "result_snapshot": "versions/1436-06-after.json",
+      "result_sha256": "c0ad5a91d01b959443b9de22b9ae7fe6f9308180d9dee018e1daa0abca8adb36"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "岩殿のイハヤド、大藏のオホクラ、觀音堂が句をまたぐことを照合し、岩殿の傍訓は注に示した。",
+      "target_snapshot": "versions/1436-07-before.json",
+      "target": "c0ad5a91d01b959443b9de22b9ae7fe6f9308180d9dee018e1daa0abca8adb36",
+      "result_snapshot": "versions/1436-07-after.json",
+      "result_sha256": "935d204e7f32c34a45b2857bc8402b347a3bc3f01d1a2a6b5f943c59490b911c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題の願と二つの堂から、正文の参詣とその理由へ接続するよう整えた。",
+      "target_snapshot": "versions/1436-08-before.json",
+      "target": "935d204e7f32c34a45b2857bc8402b347a3bc3f01d1a2a6b5f943c59490b911c",
+      "result_snapshot": "versions/1436-08-after.json",
+      "result_sha256": "00150b2feec523d8a341d939d56ad9a18afeca6a9053cdc2ce4ea1e0c243e69a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前話の矢祭と次話の賜与を読み、姫君の不調を九月十八日当日の病状と誤読させない文を確認した。",
+      "target_snapshot": "versions/1436-09-before.json",
+      "target": "00150b2feec523d8a341d939d56ad9a18afeca6a9053cdc2ce4ea1e0c243e69a",
+      "result_snapshot": "versions/1436-09-after.json",
+      "result_sha256": "ea5c661d65c1cf35418ad3bb3b49b4cb8127d290f08006f04a52e243aee4cc8c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列38字を最終稿と再照合。兩、御立願と云云を落とさず、堂名と正式な次話の境界を確認した。",
+      "target_snapshot": "versions/1436-10-before.json",
+      "target": "ea5c661d65c1cf35418ad3bb3b49b4cb8127d290f08006f04a52e243aee4cc8c",
+      "result_snapshot": "versions/1436-10-after.json",
+      "result_sha256": "ea5c661d65c1cf35418ad3bb3b49b4cb8127d290f08006f04a52e243aee4cc8c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大蔵",
+      "reading": "おおくら",
+      "source_id": 13434,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本大藏の傍訓オホクラを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "観音堂",
+      "reading": "かんのんどう",
+      "source_id": 13434,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "両觀音堂に付くリヤウクワンヲンダウのうちクワンヲンダウを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13434,
+      "canvas": 592,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛巳",
+      "reading": "かのとみ",
+      "source_id": 13434,
+      "canvas": 592,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "岩殿",
+      "reading": null,
+      "source_id": 13434,
+      "canvas": 592,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/592",
+      "source_snapshot": "references/592.jpg",
+      "source_sha256": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓イハヤドを注に採った。現行の堂名や地名と同定した読みは補わない。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "ea5c661d65c1cf35418ad3bb3b49b4cb8127d290f08006f04a52e243aee4cc8c",
+  "image": {
+    "file": "1436-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍は立てた願により、岩殿と大蔵の観音堂に詣でた（道の想像図）。",
+    "alt": "木々の下を通る道を、淡い衣の人が、屋根の見える方へ歩いていく。くらんぽ版『吾妻鏡』第1436話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      592
+    ],
+    "scan_sha256": {
+      "592": "c4eba475ede4a1dc3dfd07eb7609e44eadbf6be1adcad459bf48ff488910ddbb"
+    },
+    "evidence_file": "1436-facsimile-review.md",
+    "evidence_sha256": "a13ef42ebf3d436a1c85d550f8c2357362266b20e8847965628a43f8da6e091e",
+    "findings": "592左43頁2〜3列を対照。十八日辛巳、岩殿・大藏・兩觀音堂、姫君御不例と立願、小字云云を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "e5319b9385609cac9b0ad06a1a0d78fb0193b8834616da325a7b994f947afd11",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

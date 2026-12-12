@@ -1,0 +1,53 @@
+name: Prepare the Pages cutover review
+
+on:
+  push:
+    branches:
+      - pages-actions-following-pr-setup-1774-1803
+    paths:
+      - .github/workflows/prepare-pages-cutover-review.yml
+
+permissions: {}
+
+concurrency:
+  group: kuranpo-pages-cutover-draft
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'djnaoyaman/kuranpo' && github.actor == 'djnaoyaman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Mint a repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: '6110289'
+          private-key: ${{ secrets.KURANPO_RELEASE_PR_APP_KEY }}
+          owner: djnaoyaman
+          repositories: kuranpo
+          permission-pull-requests: write
+      - name: Submit the checked release candidate as a draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo=djnaoyaman/kuranpo
+          branch=release/pages-actions-following-1774-1803
+          base_sha=346e98b256955faebc744157812f91f08e11f34a
+          head_sha=227133037496d8146661bc23b0f681f1ef2ec994
+          refs=$(git ls-remote --exit-code --heads "https://github.com/$repo.git" refs/heads/main "refs/heads/$branch")
+          base=$(awk '$2 == "refs/heads/main" { print $1 }' <<<"$refs")
+          head=$(awk -v branch_ref="refs/heads/$branch" '$2 == branch_ref { print $1 }' <<<"$refs")
+          [[ "$base" == "$base_sha" && "$head" == "$head_sha" ]]
+          prs=$(gh api --method GET "repos/$repo/pulls" -f state=open -f base=main -f "head=djnaoyaman:$branch")
+          [[ "$(jq length <<<"$prs")" == 0 ]]
+          pr=$(gh api --method POST "repos/$repo/pulls" -f "head=$branch" -f base=main -F draft=true \
+            -f 'title=巻十六の年記検査をGitHub Actionsに追加する' \
+            -f 'body=第1774〜1803話で隔離検証したActions設定です。正治二年年記に対応する生成器の旧版と新版のblobをこの公開範囲に限って照合します。')
+          jq -e --arg head "$head_sha" --arg base "$base_sha" \
+            '.user.login == "kuranpo-release-pr[bot]" and .user.type == "Bot" and .draft and .head.sha == $head and .base.sha == $base' \
+            <<<"$pr" >/dev/null
+          jq -r '.html_url' <<<"$pr"

@@ -1,0 +1,281 @@
+{
+  "number": 1773,
+  "title": "雨で蹴鞠をやめ、諏方に奉納する",
+  "sections": [
+    {
+      "date": "九月二十三日",
+      "heading": "九月二十三日",
+      "weather": "壬子",
+      "source_start": 15128,
+      "source_end": 15131,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "昼から日暮れまで雨が降り、雷が何度も鳴った。中将家の頼家が<ruby>永福寺<rt>ようふくじ</rt></ruby>にお越しになった。蹴鞠をするはずであったが、雨で取りやめ、和田左衛門の屋敷に入られた。",
+          "source_ids": [
+            15128,
+            15129,
+            15130
+          ],
+          "source_spans": [
+            {
+              "source_id": 15128,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15129,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15130,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "仰せによって、<ruby>諏方<rt>すわ</rt></ruby>の上宮へ<ruby>神馬<rt>じんめ</rt></ruby>が送られた。鹿毛のぶちで、大切にしていた馬に白い鞍を置いた。下宮への奉納は剣で、金作り、文様は亀甲であったという。",
+          "source_ids": [
+            15130,
+            15131
+          ],
+          "source_spans": [
+            {
+              "source_id": 15130,
+              "start": 7,
+              "end": 31
+            },
+            {
+              "source_id": 15131,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "馬の毛色・白鞍と、剣の金作り・亀甲文は刊本の小字。比較本にある相撲と九月二十五日甲寅の記事は、採用底本のここでは刻まれず、和田左衛門にも「尉」は足さない。",
+    "日付は九月二十三日、刊本の干支は<ruby>壬子<rt>みずのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/667\">底本667コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "雨で蹴鞠をやめ、<ruby>諏方<rt>すわ</rt></ruby>に奉納する",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）九月二十三日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年九月二十三日",
+  "date_label": "正治元年（一一九九）九月二十三日",
+  "summary": "頼家の永福寺での蹴鞠が雨で中止となり、諏方の上宮に馬、下宮に剣が奉納された。",
+  "source_start": 15128,
+  "source_end": 15131,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "667右84頁9〜12列、廿三日壬子、日中から黄昏、御鞠停止、上宮・下宮と二つの小字を実見。",
+      "target_snapshot": "versions/1773-01-before.json",
+      "target": "2668359a50c56e225b964f447804005cffdefb52710f55e39977b312bb480219",
+      "result_snapshot": "versions/1773-01-after.json",
+      "result_sha256": "2668359a50c56e225b964f447804005cffdefb52710f55e39977b312bb480219"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雨による予定変更と神社への奉納を二段にした。",
+      "target_snapshot": "versions/1773-02-before.json",
+      "target": "2668359a50c56e225b964f447804005cffdefb52710f55e39977b312bb480219",
+      "result_snapshot": "versions/1773-02-after.json",
+      "result_sha256": "67e2347aaa87346f7cc9d4a8e74cbac91debb8599d38a904809aae6ae30a4df7"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "頼家が永福寺に越した後に蹴鞠が止まった。",
+      "target_snapshot": "versions/1773-03-before.json",
+      "target": "67e2347aaa87346f7cc9d4a8e74cbac91debb8599d38a904809aae6ae30a4df7",
+      "result_snapshot": "versions/1773-03-after.json",
+      "result_sha256": "67e2347aaa87346f7cc9d4a8e74cbac91debb8599d38a904809aae6ae30a4df7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "屋敷の呼称を和田左衛門とした。",
+      "target_snapshot": "versions/1773-04-before.json",
+      "target": "67e2347aaa87346f7cc9d4a8e74cbac91debb8599d38a904809aae6ae30a4df7",
+      "result_snapshot": "versions/1773-04-after.json",
+      "result_sha256": "1bac381b52b7d0591761537178cb316c1b5c1f05dcd57334c8049032fce97839"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神馬は上宮、剣は下宮に対応。",
+      "target_snapshot": "versions/1773-05-before.json",
+      "target": "1bac381b52b7d0591761537178cb316c1b5c1f05dcd57334c8049032fce97839",
+      "result_snapshot": "versions/1773-05-after.json",
+      "result_sha256": "1bac381b52b7d0591761537178cb316c1b5c1f05dcd57334c8049032fce97839"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "馬の毛色・鞍、剣の作り・文様を混ぜない。",
+      "target_snapshot": "versions/1773-06-before.json",
+      "target": "1bac381b52b7d0591761537178cb316c1b5c1f05dcd57334c8049032fce97839",
+      "result_snapshot": "versions/1773-06-after.json",
+      "result_sha256": "fcfdcd5154ff71ef8e723e6b1739802d5b69616a6158e5d7e9e766bfa5021176"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "宮名は諏方、比較本の相撲・二十五日を補わない。",
+      "target_snapshot": "versions/1773-07-before.json",
+      "target": "fcfdcd5154ff71ef8e723e6b1739802d5b69616a6158e5d7e9e766bfa5021176",
+      "result_snapshot": "versions/1773-07-after.json",
+      "result_sha256": "a8b1013e6cba89c7e135a154686c672f9f078dd697df71cadbbe0adf91c9812a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "記事を雨天の蹴鞠と奉納で結んだ題。",
+      "target_snapshot": "versions/1773-08-before.json",
+      "target": "a8b1013e6cba89c7e135a154686c672f9f078dd697df71cadbbe0adf91c9812a",
+      "result_snapshot": "versions/1773-08-after.json",
+      "result_sha256": "c4d12c9ea24f62ad77b67df16380f92ac99d06784f67a5050777a35dd143fe6b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "永福寺・神馬・諏方の傍訓を確認。",
+      "target_snapshot": "versions/1773-09-before.json",
+      "target": "c4d12c9ea24f62ad77b67df16380f92ac99d06784f67a5050777a35dd143fe6b",
+      "result_snapshot": "versions/1773-09-after.json",
+      "result_sha256": "edc4cf951b99653a39795ee76ccbfdd3e6b107e87feb241bd13e8fd711dfbf8a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列、小字二件、次は二十六日条で切れることを確認。",
+      "target_snapshot": "versions/1773-10-before.json",
+      "target": "edc4cf951b99653a39795ee76ccbfdd3e6b107e87feb241bd13e8fd711dfbf8a",
+      "result_snapshot": "versions/1773-10-after.json",
+      "result_sha256": "edc4cf951b99653a39795ee76ccbfdd3e6b107e87feb241bd13e8fd711dfbf8a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "永福寺",
+      "reading": "ようふくじ",
+      "source_id": 15129,
+      "canvas": 667,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/667",
+      "source_snapshot": "references/667.jpg",
+      "source_sha256": "ee7e340d0c29add16e663faba7eadcd819804e08f47d32537b52ecedb7e10e8d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓エウブクジ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "source_id": 15130,
+      "canvas": 667,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/667",
+      "source_snapshot": "references/667.jpg",
+      "source_sha256": "ee7e340d0c29add16e663faba7eadcd819804e08f47d32537b52ecedb7e10e8d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ジンメ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "諏方",
+      "reading": "すわ",
+      "source_id": 15130,
+      "canvas": 667,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/667",
+      "source_snapshot": "references/667.jpg",
+      "source_sha256": "ee7e340d0c29add16e663faba7eadcd819804e08f47d32537b52ecedb7e10e8d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "諏の傍訓スワを確認。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15128,
+      "canvas": 667,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬子",
+      "reading": "みずのえね",
+      "source_id": 15128,
+      "canvas": 667,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "edc4cf951b99653a39795ee76ccbfdd3e6b107e87feb241bd13e8fd711dfbf8a",
+  "image": {
+    "file": "1773-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "永福寺で予定していた蹴鞠は、雨のため取りやめになった（雨の記事に寄せた想像図）。",
+    "alt": "小石のそばに雨水がたまり、雨粒がつくる波紋が見える。くらんぽ版『吾妻鏡』第1773話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      667
+    ],
+    "scan_sha256": {
+      "667": "ee7e340d0c29add16e663faba7eadcd819804e08f47d32537b52ecedb7e10e8d"
+    },
+    "evidence_file": "1773-facsimile-review.md",
+    "evidence_sha256": "3e0b41e8c075ecadc5d7fc2138278a021e7a4b39510d123034076437c2c9c57b",
+    "findings": "667右84頁9〜12列、廿三日壬子、日中から黄昏、御鞠停止、上宮・下宮と二つの小字を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "55a12cecd895aa846ef529275f76d936499846a2f444e5ceb6d1500a40dd69b9",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

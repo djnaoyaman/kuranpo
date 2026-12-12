@@ -1,0 +1,303 @@
+{
+  "number": 1762,
+  "title": "景盛の留守に女を呼び出す",
+  "sections": [
+    {
+      "date": "七月二十日",
+      "heading": "七月二十日",
+      "weather": "庚成",
+      "source_start": 15067,
+      "source_end": 15071,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "申の刻を過ぎると、雷が鳴り、激しい雨が降った。夜更けには月が明るく照った。やがて明け方の鐘の時刻となった。",
+          "source_ids": [
+            15067,
+            15068
+          ],
+          "source_spans": [
+            {
+              "source_id": 15067,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15068,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "中将家の頼家は、中野五郎<ruby>能成<rt>よしなり</rt></ruby>を遣わして<ruby>景盛<rt>かげもり</rt></ruby>の妾を無理に呼び寄せた。小笠原弥太郎の屋敷を指定して女を住まわせ、とりわけ深く寵愛したという。",
+          "source_ids": [
+            15068,
+            15069
+          ],
+          "source_spans": [
+            {
+              "source_id": 15068,
+              "start": 5,
+              "end": 24
+            },
+            {
+              "source_id": 15069,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "頼家は前々から女に思いを寄せ、その気持ちを抑えられずに書状を送り、使いを往復させていた。幾度に及んでも女は決して承知しなかったので、このようにしたという。",
+          "source_ids": [
+            15069,
+            15070,
+            15071
+          ],
+          "source_spans": [
+            {
+              "source_id": 15069,
+              "start": 24,
+              "end": 25
+            },
+            {
+              "source_id": 15070,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15071,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「猥召」と「敢以不諾」を別々に訳した。女は繰り返し承知せず、「寵愛」は頼家の行動についての史料の語。女の名は本文に記されない。",
+    "刻字と公式翻刻の「庚成」は後ろを戌に置き換えずに掲げ、比較本の庚戌を別に示した。十六日丙午から四日、二十三日癸丑の三日前はいずれも暦順で庚戌となる。",
+    "日付は七月二十日。刊本の干支欄は「庚成」、比較本と暦順での干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/664\">底本664コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>景盛<rt>かげもり</rt></ruby>の留守に女を呼び出す",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）七月二十日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年七月二十日",
+  "date_label": "正治元年（一一九九）七月二十日",
+  "summary": "頼家は、使いを通じて何度も断っていた女を、景盛の留守中に無理に呼び寄せた。",
+  "source_start": 15067,
+  "source_end": 15071,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "664左79頁8〜12列を実見し、庚成、申刻、雷鳴、甚雨、月明、暁鐘と召しの本文を照合。",
+      "target_snapshot": "versions/1762-01-before.json",
+      "target": "3f8cb21356c9ffd81b8e9e90596561b7ae380494cb3d7a417a8adb854ff1a2c5",
+      "result_snapshot": "versions/1762-01-after.json",
+      "result_sha256": "3f8cb21356c9ffd81b8e9e90596561b7ae380494cb3d7a417a8adb854ff1a2c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "天候と夜の推移、召しと配所、書状往復の回顧の三段とした。",
+      "target_snapshot": "versions/1762-02-before.json",
+      "target": "3f8cb21356c9ffd81b8e9e90596561b7ae380494cb3d7a417a8adb854ff1a2c5",
+      "result_snapshot": "versions/1762-02-after.json",
+      "result_sha256": "50a1e15b1bffd1335fc2cecd36f95112b6dc6c1971890aeddf11c7b3bf36ec7f"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "申刻から暁鐘へ時刻が移る点を明確化。",
+      "target_snapshot": "versions/1762-03-before.json",
+      "target": "50a1e15b1bffd1335fc2cecd36f95112b6dc6c1971890aeddf11c7b3bf36ec7f",
+      "result_snapshot": "versions/1762-03-after.json",
+      "result_sha256": "50a1e15b1bffd1335fc2cecd36f95112b6dc6c1971890aeddf11c7b3bf36ec7f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "中野能成が使者、小笠原弥太郎の屋敷が行き先。",
+      "target_snapshot": "versions/1762-04-before.json",
+      "target": "50a1e15b1bffd1335fc2cecd36f95112b6dc6c1971890aeddf11c7b3bf36ec7f",
+      "result_snapshot": "versions/1762-04-after.json",
+      "result_sha256": "0d597b2a8246a400a3e8713e032aa5ac0abd1798dcd46b51fbcd887dfa377d25"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "色を女への思いと取り、女側の気持ちを付け加えない。",
+      "target_snapshot": "versions/1762-05-before.json",
+      "target": "0d597b2a8246a400a3e8713e032aa5ac0abd1798dcd46b51fbcd887dfa377d25",
+      "result_snapshot": "versions/1762-05-after.json",
+      "result_sha256": "0d597b2a8246a400a3e8713e032aa5ac0abd1798dcd46b51fbcd887dfa377d25"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "迫られた側の不承知を末段の明確な動作とした。",
+      "target_snapshot": "versions/1762-06-before.json",
+      "target": "0d597b2a8246a400a3e8713e032aa5ac0abd1798dcd46b51fbcd887dfa377d25",
+      "result_snapshot": "versions/1762-06-after.json",
+      "result_sha256": "89adb8fea822c6367ea9c0f6b1cbc1ac17088fd6e7efaac48d5bd38d9daf494d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "庚成の右下の成形と公式翻刻を影印で確認。前後の暦順と比較本の庚戌を別扱い。",
+      "target_snapshot": "versions/1762-07-before.json",
+      "target": "89adb8fea822c6367ea9c0f6b1cbc1ac17088fd6e7efaac48d5bd38d9daf494d",
+      "result_snapshot": "versions/1762-07-after.json",
+      "result_sha256": "83f8eb6358cc64d695b7211ee2444ce30ff915bce4ee50bfc27e572d822bc1bb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を行為の内容に合わせ、寵愛は史料の叙述に限った。",
+      "target_snapshot": "versions/1762-08-before.json",
+      "target": "83f8eb6358cc64d695b7211ee2444ce30ff915bce4ee50bfc27e572d822bc1bb",
+      "result_snapshot": "versions/1762-08-after.json",
+      "result_sha256": "eeee3e16a9a03c4adfc37e1b4f04937805a1a52e39137820141a47a6411e992d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "能成・景盛は傍訓と照合し庚成に推測ルビを付けない。",
+      "target_snapshot": "versions/1762-09-before.json",
+      "target": "eeee3e16a9a03c4adfc37e1b4f04937805a1a52e39137820141a47a6411e992d",
+      "result_snapshot": "versions/1762-09-after.json",
+      "result_sha256": "100f10b6d393e8390bbe716f2bc5ad704981531c375b8099d4b946b0e67e718f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列と次の弔問の記事の接続を点検。",
+      "target_snapshot": "versions/1762-10-before.json",
+      "target": "100f10b6d393e8390bbe716f2bc5ad704981531c375b8099d4b946b0e67e718f",
+      "result_snapshot": "versions/1762-10-after.json",
+      "result_sha256": "100f10b6d393e8390bbe716f2bc5ad704981531c375b8099d4b946b0e67e718f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "能成",
+      "reading": "よしなり",
+      "source_id": 15068,
+      "canvas": 664,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/664",
+      "source_snapshot": "references/664.jpg",
+      "source_sha256": "707f0c06af9b4d8d07b58a8203277424ab2a02d0b752f7089d0ff714c0c87432",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシナリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "景盛",
+      "reading": "かげもり",
+      "source_id": 15068,
+      "canvas": 664,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/664",
+      "source_snapshot": "references/664.jpg",
+      "source_sha256": "707f0c06af9b4d8d07b58a8203277424ab2a02d0b752f7089d0ff714c0c87432",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カゲモリ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15067,
+      "canvas": 664,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 15067,
+      "canvas": 664,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本表記ではなく、比較本と暦日順の干支を国立国会図書館の表で照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "庚成",
+      "reading": null,
+      "source_id": 15067,
+      "canvas": 664,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/664",
+      "source_snapshot": "references/664.jpg",
+      "source_sha256": "707f0c06af9b4d8d07b58a8203277424ab2a02d0b752f7089d0ff714c0c87432",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本・公式翻刻の表記を保ち、比較本と暦日順の庚戌とは別記する。",
+      "status": "held",
+      "locations": "日付・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "100f10b6d393e8390bbe716f2bc5ad704981531c375b8099d4b946b0e67e718f",
+  "image": {
+    "file": "1762-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "雷と雨が過ぎた夜更け、月が明るく照ったとある（夜更けの記事に寄せた想像図）。",
+    "alt": "雲の切れ間に月の光がにじみ、下に濡れた木立が見える。くらんぽ版『吾妻鏡』第1762話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      664
+    ],
+    "scan_sha256": {
+      "664": "707f0c06af9b4d8d07b58a8203277424ab2a02d0b752f7089d0ff714c0c87432"
+    },
+    "evidence_file": "1762-facsimile-review.md",
+    "evidence_sha256": "bfba3f24c52776130266fc75835bdab5cf2446d79de4a58ed528c8cb2dde9fb1",
+    "findings": "664左79頁8〜12列を実見し、庚成、申刻、雷鳴、甚雨、月明、暁鐘と召しの本文を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a82cfbae36659ea09f31ed2987cd6297ab40c75597008e4ef0c646358e47eb25",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

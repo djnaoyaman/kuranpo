@@ -1,0 +1,276 @@
+{
+  "number": 1749,
+  "title": "大地震と二つの御厨の寄進",
+  "sections": [
+    {
+      "date": "五月十六日",
+      "heading": "五月十六日",
+      "weather": "丁未",
+      "source_start": 15024,
+      "source_end": 15026,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "丑の刻、大きな地震があった。",
+          "source_ids": [
+            15024
+          ],
+          "source_spans": [
+            {
+              "source_id": 15024,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、三河国の<ruby>薑御厨<rt>はじかみのみくりや</rt></ruby>と橋良御厨の地頭職を手放し、大神宮へ進められた。兵庫頭の<ruby>広元<rt>ひろもと</rt></ruby>がこれを取り仕切ったという。",
+          "source_ids": [
+            15024,
+            15025,
+            15026
+          ],
+          "source_spans": [
+            {
+              "source_id": 15024,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "source_id": 15025,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15026,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "地震と寄進は同じ日の別の出来事。兵庫頭は広元の官職。橋良御厨の表記を保ち、名前全体の読みや所在地の比定は保留した。",
+    "日付は五月十六日、刊本の干支は<ruby>丁未<rt>ひのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663\">底本663コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "大地震と二つの御厨の寄進",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）五月十六日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年五月十六日",
+  "date_label": "正治元年（一一九九）五月十六日",
+  "summary": "大地震があり、同日、三河の二つの御厨の地頭職が大神宮へ寄進された。",
+  "source_start": 15024,
+  "source_end": 15026,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "663右76頁1〜3列、丁未、丑尅、大地震、二御厨、大神宮、兵庫頭廣元を再照合。",
+      "target_snapshot": "versions/1749-01-before.json",
+      "target": "74f6500d620cd6c171102dafa702b4c391f9a7ae2f4c79479a6fb83d2ba720ea",
+      "result_snapshot": "versions/1749-01-after.json",
+      "result_sha256": "74f6500d620cd6c171102dafa702b4c391f9a7ae2f4c79479a6fb83d2ba720ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "丑の刻の地震と今日以下の寄進を別段。",
+      "target_snapshot": "versions/1749-02-before.json",
+      "target": "74f6500d620cd6c171102dafa702b4c391f9a7ae2f4c79479a6fb83d2ba720ea",
+      "result_snapshot": "versions/1749-02-after.json",
+      "result_sha256": "4199aa78d3fd187c668b4c87172c802c65f4c4e39cc9400714506e6c7ed44131"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三河国の二つの御厨の地頭職が寄進対象。土地そのものと単純に同一視しない。",
+      "target_snapshot": "versions/1749-03-before.json",
+      "target": "4199aa78d3fd187c668b4c87172c802c65f4c4e39cc9400714506e6c7ed44131",
+      "result_snapshot": "versions/1749-03-after.json",
+      "result_sha256": "4199aa78d3fd187c668b4c87172c802c65f4c4e39cc9400714506e6c7ed44131"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「令去進」を地頭職から離れて大神宮へ進上する、と順を保つ。",
+      "target_snapshot": "versions/1749-04-before.json",
+      "target": "4199aa78d3fd187c668b4c87172c802c65f4c4e39cc9400714506e6c7ed44131",
+      "result_snapshot": "versions/1749-04-after.json",
+      "result_sha256": "f0a717df6b9e25f3ec89255e1069de74fcc2f67e4fa5b0abb167a64a7e8944e8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "正治元年五月十六日、受け手の大神宮と執行の広元を確認。",
+      "target_snapshot": "versions/1749-05-before.json",
+      "target": "f0a717df6b9e25f3ec89255e1069de74fcc2f67e4fa5b0abb167a64a7e8944e8",
+      "result_snapshot": "versions/1749-05-after.json",
+      "result_sha256": "f0a717df6b9e25f3ec89255e1069de74fcc2f67e4fa5b0abb167a64a7e8944e8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "寄進が地震の結果だとは本文に書かない。",
+      "target_snapshot": "versions/1749-06-before.json",
+      "target": "f0a717df6b9e25f3ec89255e1069de74fcc2f67e4fa5b0abb167a64a7e8944e8",
+      "result_snapshot": "versions/1749-06-after.json",
+      "result_sha256": "8f07d39231eb0125becc45123ba85995e273b6c928b865494d5307834f714d58"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廣から元への列継ぎを見て兵庫頭との結び付きと人の名を確認。",
+      "target_snapshot": "versions/1749-07-before.json",
+      "target": "8f07d39231eb0125becc45123ba85995e273b6c928b865494d5307834f714d58",
+      "result_snapshot": "versions/1749-07-after.json",
+      "result_sha256": "dc38edafbd945b95c01a5d9ba741f703872c0ec5c51075e5a14986c3dba77b9d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題と短い注を調整し、橋良御厨の所在地は推定しない。",
+      "target_snapshot": "versions/1749-08-before.json",
+      "target": "dc38edafbd945b95c01a5d9ba741f703872c0ec5c51075e5a14986c3dba77b9d",
+      "result_snapshot": "versions/1749-08-after.json",
+      "result_sha256": "efa6a469bc9582a12a334e0f68bb63683ea8768d0797d6a82c5219be98e828c2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "薑と御厨の傍訓、広元の読みを実装した。",
+      "target_snapshot": "versions/1749-09-before.json",
+      "target": "efa6a469bc9582a12a334e0f68bb63683ea8768d0797d6a82c5219be98e828c2",
+      "result_snapshot": "versions/1749-09-after.json",
+      "result_sha256": "fd186826fba5bf62fadf3fb777afe1711780275417f3e82cb08de708cf6d8543"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列全字、二か所の地名、次十七日条との区切りを確認。",
+      "target_snapshot": "versions/1749-10-before.json",
+      "target": "fd186826fba5bf62fadf3fb777afe1711780275417f3e82cb08de708cf6d8543",
+      "result_snapshot": "versions/1749-10-after.json",
+      "result_sha256": "fd186826fba5bf62fadf3fb777afe1711780275417f3e82cb08de708cf6d8543"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "薑御厨",
+      "reading": "はじかみのみくりや",
+      "source_id": 15024,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ハジカミ・ミクリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 15025,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "末字廣にヒロモトの傍訓。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15024,
+      "canvas": 663,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁未",
+      "reading": "ひのとひつじ",
+      "source_id": 15024,
+      "canvas": 663,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "橋良御厨",
+      "reading": null,
+      "source_id": 15025,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "本文は橋良御厨。所在地の比定と全読を保留。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "fd186826fba5bf62fadf3fb777afe1711780275417f3e82cb08de708cf6d8543",
+  "image": {
+    "file": "1749-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "三河国にある二つの御厨の地頭職を手放し、大神宮へ進められた（御厨に寄せた想像図）。",
+    "alt": "低い草の丘に続いて、穂の伸びた耕地が広がる。くらんぽ版『吾妻鏡』第1749話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      663
+    ],
+    "scan_sha256": {
+      "663": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e"
+    },
+    "evidence_file": "1749-facsimile-review.md",
+    "evidence_sha256": "13177f48b0789f821fe1127400d0677bc593bf246218d3bd8c6e9826458882a2",
+    "findings": "663右76頁1〜3列、丁未、丑尅、大地震、二御厨、大神宮、兵庫頭廣元を再照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "818f051b3c0a6883ed67cfb63e249b64f73912cf9ad7c3f3f4b835f05659e8ab",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

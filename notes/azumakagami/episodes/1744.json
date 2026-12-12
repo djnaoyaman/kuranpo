@@ -1,0 +1,313 @@
+{
+  "number": 1744,
+  "title": "故将軍の百か日",
+  "sections": [
+    {
+      "date": "四月二十三日",
+      "heading": "四月二十三日",
+      "weather": "甲申",
+      "source_start": 15004,
+      "source_end": 15006,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "故将軍の百か日の忌日である。<ruby>御持仏堂<rt>ごじぶつどう</rt></ruby>で仏事が営まれた。新たに描いたのは、<ruby>釈迦<rt>しゃか</rt></ruby>と<ruby>阿弥陀<rt>あみだ</rt></ruby>の仏画一鋪ずつ。経は<ruby>法華経<rt>ほけきょう</rt></ruby>六部で、導師は<ruby>荘厳房<rt>しょうごんぼう</rt></ruby><ruby>阿闍梨<rt>あじゃり</rt></ruby>の<ruby>行勇<rt>ぎょうゆう</rt></ruby>だったという。",
+          "source_ids": [
+            15004,
+            15005,
+            15006
+          ],
+          "source_spans": [
+            {
+              "source_id": 15004,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 15005,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15006,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "百か日は死後百日目の追善。導師は行勇。三月二日の四十九日の記事で導師を務めた行慈とは別人。",
+    "日付は四月二十三日、刊本の干支は<ruby>甲申<rt>きのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662\">底本662コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "故将軍の百か日",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>十年（一一九九）四月二十三日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・建久十年四月二十三日",
+  "date_label": "建久十年（一一九九）四月二十三日",
+  "summary": "故将軍の百か日の仏事で、二鋪の仏画と法華経六部を用いた。",
+  "source_start": 15004,
+  "source_end": 15006,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "662右74頁5〜7列に甲申、百箇日、御持仏堂、新図各一鋪、経六部、行勇を確認。",
+      "target_snapshot": "versions/1744-01-before.json",
+      "target": "24cd0d3f91c1165c958b858cf65e0311c28cc6e6cd50208ce327c38e4656717f",
+      "result_snapshot": "versions/1744-01-after.json",
+      "result_sha256": "24cd0d3f91c1165c958b858cf65e0311c28cc6e6cd50208ce327c38e4656717f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "忌日、会場、仏画と経、導師を読みやすい文に分けた。",
+      "target_snapshot": "versions/1744-02-before.json",
+      "target": "24cd0d3f91c1165c958b858cf65e0311c28cc6e6cd50208ce327c38e4656717f",
+      "result_snapshot": "versions/1744-02-after.json",
+      "result_sha256": "1e5344922408f7656348ea3c28798689524cad6175c42b73dfd4750e1e5b35aa"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "釈迦と阿弥陀を一鋪ずつとし、経六部との数の対応を確認。",
+      "target_snapshot": "versions/1744-03-before.json",
+      "target": "1e5344922408f7656348ea3c28798689524cad6175c42b73dfd4750e1e5b35aa",
+      "result_snapshot": "versions/1744-03-after.json",
+      "result_sha256": "1e5344922408f7656348ea3c28798689524cad6175c42b73dfd4750e1e5b35aa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "新図を新たに描いた仏画とし、制作した人物は補わない。",
+      "target_snapshot": "versions/1744-04-before.json",
+      "target": "1e5344922408f7656348ea3c28798689524cad6175c42b73dfd4750e1e5b35aa",
+      "result_snapshot": "versions/1744-04-after.json",
+      "result_sha256": "9a0f33a68411be88396f6724e68ed057bab2734463166e40a4daa842e61c8c5a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三月二日行慈の四十九日と四月二十三日行勇の百か日を区別。",
+      "target_snapshot": "versions/1744-05-before.json",
+      "target": "9a0f33a68411be88396f6724e68ed057bab2734463166e40a4daa842e61c8c5a",
+      "result_snapshot": "versions/1744-05-after.json",
+      "result_sha256": "9a0f33a68411be88396f6724e68ed057bab2734463166e40a4daa842e61c8c5a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "行勇が導師を務めたという記事の口調に整えた。",
+      "target_snapshot": "versions/1744-06-before.json",
+      "target": "9a0f33a68411be88396f6724e68ed057bab2734463166e40a4daa842e61c8c5a",
+      "result_snapshot": "versions/1744-06-after.json",
+      "result_sha256": "8bd1ce6467115b10a58ce1447bb03bd911775fe39e1240fdd1fc7d9d02080bff"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "佛堂と経の語、荘厳房阿闍梨を原順で再確認。",
+      "target_snapshot": "versions/1744-07-before.json",
+      "target": "8bd1ce6467115b10a58ce1447bb03bd911775fe39e1240fdd1fc7d9d02080bff",
+      "result_snapshot": "versions/1744-07-after.json",
+      "result_sha256": "5ff250a70d32a479ec5f40911bee1f7b43a3e025c8fb9bfc6bdf474492f556f8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "百か日と題に示し、別法会を注記にとどめた。",
+      "target_snapshot": "versions/1744-08-before.json",
+      "target": "5ff250a70d32a479ec5f40911bee1f7b43a3e025c8fb9bfc6bdf474492f556f8",
+      "result_snapshot": "versions/1744-08-after.json",
+      "result_sha256": "d4fbaa20976790d6883adb237c761f5ce069a7a7809e6a98ef075ddd99dca858"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "釈迦、阿弥陀、法華経、行勇などの読みを傍訓と照合。",
+      "target_snapshot": "versions/1744-09-before.json",
+      "target": "d4fbaa20976790d6883adb237c761f5ce069a7a7809e6a98ef075ddd99dca858",
+      "result_snapshot": "versions/1744-09-after.json",
+      "result_sha256": "9cc6813d36e7a243fc1e17acd36eba8ce6459c9197f9ea000fcf66f5591fe70c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列、甲申、次の廿七日戊子との境を確認。",
+      "target_snapshot": "versions/1744-10-before.json",
+      "target": "9cc6813d36e7a243fc1e17acd36eba8ce6459c9197f9ea000fcf66f5591fe70c",
+      "result_snapshot": "versions/1744-10-after.json",
+      "result_sha256": "9cc6813d36e7a243fc1e17acd36eba8ce6459c9197f9ea000fcf66f5591fe70c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御持仏堂",
+      "reading": "ごじぶつどう",
+      "source_id": 15004,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "列末ヂフツから次列の仏堂へつなぐ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "釈迦",
+      "reading": "しゃか",
+      "source_id": 15005,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シヤカ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "阿弥陀",
+      "reading": "あみだ",
+      "source_id": 15005,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓アミダ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "法華経",
+      "reading": "ほけきょう",
+      "source_id": 15005,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ホケキヤウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "荘厳房",
+      "reading": "しょうごんぼう",
+      "source_id": 15006,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シヤウゴンバウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "阿闍梨",
+      "reading": "あじゃり",
+      "source_id": 15006,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓アジヤリ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "行勇",
+      "reading": "ぎょうゆう",
+      "source_id": 15006,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ギヤウユウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 15004,
+      "canvas": 662,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲申",
+      "reading": "きのえさる",
+      "source_id": 15004,
+      "canvas": 662,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9cc6813d36e7a243fc1e17acd36eba8ce6459c9197f9ea000fcf66f5591fe70c",
+  "image": {
+    "file": "1744-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "故将軍の百か日の仏事にあたり、釈迦と阿弥陀の仏画が一鋪ずつ新たに描かれた（仏事に寄せた想像図）。",
+    "alt": "木の板に淡い色の巻子が二つ並んでいる。くらんぽ版『吾妻鏡』第1744話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      662
+    ],
+    "scan_sha256": {
+      "662": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7"
+    },
+    "evidence_file": "1744-facsimile-review.md",
+    "evidence_sha256": "717ea18056d3f61eb83398f72bf4075500474a337faf31804946a65f4c48d2c4",
+    "findings": "662右74頁5〜7列に甲申、百箇日、御持仏堂、新図各一鋪、経六部、行勇を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7aaef46e1808b050b1f9819199b6a8c6c665efff990c2e995c62cecdce879323",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,302 @@
+{
+  "number": 1764,
+  "title": "信季が帰京し砂金と良馬を送る",
+  "sections": [
+    {
+      "date": "七月二十五日",
+      "heading": "七月二十五日",
+      "weather": "乙卯",
+      "source_start": 15074,
+      "source_end": 15076,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>信季<rt>のぶすえ</rt></ruby>が、都へ帰った。",
+          "source_ids": [
+            15074
+          ],
+          "source_spans": [
+            {
+              "source_id": 15074,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>は<ruby>行光<rt>ゆきみつ</rt></ruby>を使いとして、砂金三十両を送られた。",
+          "source_ids": [
+            15074,
+            15075
+          ],
+          "source_spans": [
+            {
+              "source_id": 15074,
+              "start": 13,
+              "end": 23
+            },
+            {
+              "source_id": 15075,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>羽林<rt>うりん</rt></ruby>の頼家も良馬五匹を贈られた。その使いは比企三郎が務めたという。",
+          "source_ids": [
+            15075,
+            15076
+          ],
+          "source_spans": [
+            {
+              "source_id": 15075,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "source_id": 15076,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「龍蹄」はここでは優れた馬を指す。砂金と良馬の贈り手・数量・使者は二組で、先の弔問の使い信季と区別される。",
+    "日付は七月二十五日、刊本の干支は<ruby>乙卯<rt>きのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665\">底本665コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>信季<rt>のぶすえ</rt></ruby>が帰京し砂金と良馬を送る",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）七月二十五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年七月二十五日",
+  "date_label": "正治元年（一一九九）七月二十五日",
+  "summary": "信季が帰京し、尼御台所は砂金三十両を、頼家は良馬五匹を贈った。",
+  "source_start": 15074,
+  "source_end": 15076,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "665右80頁3〜5列、廿五日乙卯、信季、帰洛、行光と三十両、比企三郎と五匹を実見。",
+      "target_snapshot": "versions/1764-01-before.json",
+      "target": "0bc8dff40fdbb50f424dbb3bbbfbb5ed928116fc866821850e0cb10366498dcf",
+      "result_snapshot": "versions/1764-01-after.json",
+      "result_sha256": "0bc8dff40fdbb50f424dbb3bbbfbb5ed928116fc866821850e0cb10366498dcf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰洛、砂金、馬の三段に分けた。",
+      "target_snapshot": "versions/1764-02-before.json",
+      "target": "0bc8dff40fdbb50f424dbb3bbbfbb5ed928116fc866821850e0cb10366498dcf",
+      "result_snapshot": "versions/1764-02-after.json",
+      "result_sha256": "5aebc0b051b887df077b671ae066df36f6f02e8774b6068e121cb4758c3bbc2a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "信季の役目と二人の使者を区分。",
+      "target_snapshot": "versions/1764-03-before.json",
+      "target": "5aebc0b051b887df077b671ae066df36f6f02e8774b6068e121cb4758c3bbc2a",
+      "result_snapshot": "versions/1764-03-after.json",
+      "result_sha256": "5aebc0b051b887df077b671ae066df36f6f02e8774b6068e121cb4758c3bbc2a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三十両は砂金、五匹は馬に係る。",
+      "target_snapshot": "versions/1764-04-before.json",
+      "target": "5aebc0b051b887df077b671ae066df36f6f02e8774b6068e121cb4758c3bbc2a",
+      "result_snapshot": "versions/1764-04-after.json",
+      "result_sha256": "b0fe1faded57112eb11ca921b623cb8447be870df2aae683cb385e15ded11011"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "尼御台所に行光、頼家に比企三郎を対応させた。",
+      "target_snapshot": "versions/1764-05-before.json",
+      "target": "b0fe1faded57112eb11ca921b623cb8447be870df2aae683cb385e15ded11011",
+      "result_snapshot": "versions/1764-05-after.json",
+      "result_sha256": "b0fe1faded57112eb11ca921b623cb8447be870df2aae683cb385e15ded11011"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "龍蹄を良馬とし敬意を贈り手に付けた。",
+      "target_snapshot": "versions/1764-06-before.json",
+      "target": "b0fe1faded57112eb11ca921b623cb8447be870df2aae683cb385e15ded11011",
+      "result_snapshot": "versions/1764-06-after.json",
+      "result_sha256": "72b86e23adaea31d6adb38a67d037502f1778e196487a75c3fa5e155cbf488bb"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "比企三郎に原文にない個人名を足していない。",
+      "target_snapshot": "versions/1764-07-before.json",
+      "target": "72b86e23adaea31d6adb38a67d037502f1778e196487a75c3fa5e155cbf488bb",
+      "result_snapshot": "versions/1764-07-after.json",
+      "result_sha256": "030c49846542d895d64cf33fc413f0a81d579b52f899372d851c24e08d9bb9d1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題とあらすじのうち、数値詳細はあらすじへ。",
+      "target_snapshot": "versions/1764-08-before.json",
+      "target": "030c49846542d895d64cf33fc413f0a81d579b52f899372d851c24e08d9bb9d1",
+      "result_snapshot": "versions/1764-08-after.json",
+      "result_sha256": "71661ca7cd989542f354e9a6d253ab68944c3311bcfb730e58f1fc75fe288317"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "信季・行光・尼御台所・羽林の傍訓を確認。",
+      "target_snapshot": "versions/1764-09-before.json",
+      "target": "71661ca7cd989542f354e9a6d253ab68944c3311bcfb730e58f1fc75fe288317",
+      "result_snapshot": "versions/1764-09-after.json",
+      "result_sha256": "248e7dcfab4af0d9efa6bd780d3c3482f529b28ed34560013b648699a75510ee"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列、贈答二組、次日の北向御所の分離を再確認。",
+      "target_snapshot": "versions/1764-10-before.json",
+      "target": "248e7dcfab4af0d9efa6bd780d3c3482f529b28ed34560013b648699a75510ee",
+      "result_snapshot": "versions/1764-10-after.json",
+      "result_sha256": "248e7dcfab4af0d9efa6bd780d3c3482f529b28ed34560013b648699a75510ee"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "信季",
+      "reading": "のぶすえ",
+      "source_id": 15074,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓スヱ、直前15072のノブスヱ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "尼御台所",
+      "reading": "あまみだいどころ",
+      "source_id": 15074,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓アマミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "行光",
+      "reading": "ゆきみつ",
+      "source_id": 15074,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ユキミツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "羽林",
+      "reading": "うりん",
+      "source_id": 15075,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ウリン。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15074,
+      "canvas": 665,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 15074,
+      "canvas": 665,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "248e7dcfab4af0d9efa6bd780d3c3482f529b28ed34560013b648699a75510ee",
+  "image": {
+    "file": "1764-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "尼御台所は行光を使いとして砂金三十両を送られ、頼家も良馬五匹を贈られた（贈り物に寄せた想像図）。",
+    "alt": "低い木の台に蓋を閉じた小さな木箱が一つ載っている。くらんぽ版『吾妻鏡』第1764話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      665
+    ],
+    "scan_sha256": {
+      "665": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e"
+    },
+    "evidence_file": "1764-facsimile-review.md",
+    "evidence_sha256": "37c9d4759417c318f3b6e54eb8d2c1d39e36ca28338f572e0fc6554175b5fb89",
+    "findings": "665右80頁3〜5列、廿五日乙卯、信季、帰洛、行光と三十両、比企三郎と五匹を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a82cfbae36659ea09f31ed2987cd6297ab40c75597008e4ef0c646358e47eb25",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

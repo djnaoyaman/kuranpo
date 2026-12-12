@@ -1,0 +1,282 @@
+{
+  "number": 1760,
+  "title": "三河の宿から騒ぎが伝わる",
+  "sections": [
+    {
+      "date": "七月十日",
+      "heading": "七月十日",
+      "weather": "庚子",
+      "source_start": 15058,
+      "source_end": 15061,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "晩になって、三河から飛脚が来て申し上げた。<ruby>室平<rt>むろひら</rt></ruby>四郎<ruby>重広<rt>しげひろ</rt></ruby>が、盗みを働く者たちを引き連れ、国の宿駅で武威を振るい、計略を巡らせている。",
+          "source_ids": [
+            15058,
+            15059,
+            15060
+          ],
+          "source_spans": [
+            {
+              "source_id": 15058,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15059,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15060,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そのために、道を行き来する人々が難儀している。",
+          "source_ids": [
+            15060
+          ],
+          "source_spans": [
+            {
+              "source_id": 15060,
+              "start": 2,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "取り締まって罰しなければ、国内の平穏を取り戻すのは難しいという。",
+          "source_ids": [
+            15060,
+            15061
+          ],
+          "source_spans": [
+            {
+              "source_id": 15060,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 15061,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "記事の後半は飛脚の報告。「若干」はここでは人数を特定しない。「強竊盗人」は字面を注に残し、訳は盗みを働く者たちとした。罰は報告が求めた対応。",
+    "日付は七月十日、刊本の干支は<ruby>庚子<rt>かのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/664\">底本664コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "三河の宿から騒ぎが伝わる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）七月十日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年七月十日",
+  "date_label": "正治元年（一一九九）七月十日",
+  "summary": "往来の人々が難儀していると、三河からの飛脚が訴えた。",
+  "source_start": 15058,
+  "source_end": 15061,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "664右78頁11〜12列、左79頁1〜2列を照合。飛脚・重広・騒ぎ・条件の順を確認。",
+      "target_snapshot": "versions/1760-01-before.json",
+      "target": "0ca7c50b3a5185edb8f439b205191b74f302450ba5f23ccb07267ae310ae3d21",
+      "result_snapshot": "versions/1760-01-after.json",
+      "result_sha256": "0ca7c50b3a5185edb8f439b205191b74f302450ba5f23ccb07267ae310ae3d21"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "報告の導入、往来の被害、処罰の条件を三段にした。",
+      "target_snapshot": "versions/1760-02-before.json",
+      "target": "0ca7c50b3a5185edb8f439b205191b74f302450ba5f23ccb07267ae310ae3d21",
+      "result_snapshot": "versions/1760-02-after.json",
+      "result_sha256": "1ac4c443c0caba7c82e41b74740e54dc07c774640ac0c6c8398c0724b0ee2f6b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "晩の到着であり事件全体の時刻としない。",
+      "target_snapshot": "versions/1760-03-before.json",
+      "target": "1ac4c443c0caba7c82e41b74740e54dc07c774640ac0c6c8398c0724b0ee2f6b",
+      "result_snapshot": "versions/1760-03-after.json",
+      "result_sha256": "1ac4c443c0caba7c82e41b74740e54dc07c774640ac0c6c8398c0724b0ee2f6b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "謀計廻らすの主体は重広。",
+      "target_snapshot": "versions/1760-04-before.json",
+      "target": "1ac4c443c0caba7c82e41b74740e54dc07c774640ac0c6c8398c0724b0ee2f6b",
+      "result_snapshot": "versions/1760-04-after.json",
+      "result_sha256": "a7fb2229f98a2fe60ccaa2ef42445c33fa565100193f960fe29e72dd0bed342b"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "往反庶民を道を行き来する人々とした。",
+      "target_snapshot": "versions/1760-05-before.json",
+      "target": "a7fb2229f98a2fe60ccaa2ef42445c33fa565100193f960fe29e72dd0bed342b",
+      "result_snapshot": "versions/1760-05-after.json",
+      "result_sha256": "a7fb2229f98a2fe60ccaa2ef42445c33fa565100193f960fe29e72dd0bed342b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "若干に具体的人数を当てない。",
+      "target_snapshot": "versions/1760-06-before.json",
+      "target": "a7fb2229f98a2fe60ccaa2ef42445c33fa565100193f960fe29e72dd0bed342b",
+      "result_snapshot": "versions/1760-06-after.json",
+      "result_sha256": "9138420d351c56ac2b2627e7cf385a93febad07ba48d72f987c5f6c9d67b1766"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "不被加治罰者の仮定条件を保つ。",
+      "target_snapshot": "versions/1760-07-before.json",
+      "target": "9138420d351c56ac2b2627e7cf385a93febad07ba48d72f987c5f6c9d67b1766",
+      "result_snapshot": "versions/1760-07-after.json",
+      "result_sha256": "42a135618696771de6cf72cc1af1d263543736bbc2c237b3afdcf763b1016e25"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題では飛脚がもたらした知らせを表した。",
+      "target_snapshot": "versions/1760-08-before.json",
+      "target": "42a135618696771de6cf72cc1af1d263543736bbc2c237b3afdcf763b1016e25",
+      "result_snapshot": "versions/1760-08-after.json",
+      "result_sha256": "c93d086af29ad1ddabee307f50ca3ffeb18aa571def3ce4243fcea8183403019"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "室平と重広は傍訓を採用。",
+      "target_snapshot": "versions/1760-09-before.json",
+      "target": "c93d086af29ad1ddabee307f50ca3ffeb18aa571def3ce4243fcea8183403019",
+      "result_snapshot": "versions/1760-09-after.json",
+      "result_sha256": "9179d0efd911d0ca51235a83be356e946e14a82230f20e4f44595d13fcdea340"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列、性格の違う報告と次条の派遣を再照合。",
+      "target_snapshot": "versions/1760-10-before.json",
+      "target": "9179d0efd911d0ca51235a83be356e946e14a82230f20e4f44595d13fcdea340",
+      "result_snapshot": "versions/1760-10-after.json",
+      "result_sha256": "9179d0efd911d0ca51235a83be356e946e14a82230f20e4f44595d13fcdea340"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "室平",
+      "reading": "むろひら",
+      "source_id": 15058,
+      "canvas": 664,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/664",
+      "source_snapshot": "references/664.jpg",
+      "source_sha256": "707f0c06af9b4d8d07b58a8203277424ab2a02d0b752f7089d0ff714c0c87432",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ムロヒラ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "重広",
+      "reading": "しげひろ",
+      "source_id": 15059,
+      "canvas": 664,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/664",
+      "source_snapshot": "references/664.jpg",
+      "source_sha256": "707f0c06af9b4d8d07b58a8203277424ab2a02d0b752f7089d0ff714c0c87432",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シゲヒロ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15058,
+      "canvas": 664,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚子",
+      "reading": "かのえね",
+      "source_id": 15058,
+      "canvas": 664,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9179d0efd911d0ca51235a83be356e946e14a82230f20e4f44595d13fcdea340",
+  "image": {
+    "file": "1760-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "三河から来た飛脚は、宿駅の騒ぎで道を行き来する人々が難儀していると伝えた（街道の記事に寄せた想像図）。",
+    "alt": "暮れかけた空の下に、草と木立の間の細い道が続く。くらんぽ版『吾妻鏡』第1760話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      664
+    ],
+    "scan_sha256": {
+      "664": "707f0c06af9b4d8d07b58a8203277424ab2a02d0b752f7089d0ff714c0c87432"
+    },
+    "evidence_file": "1760-facsimile-review.md",
+    "evidence_sha256": "d4a82e71a841666f681d30a0b9518361dc65649762b74a62324aca0aefd6fbcf",
+    "findings": "664右78頁11〜12列、左79頁1〜2列を照合。飛脚・重広・騒ぎ・条件の順を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2b19cf951523910a4e3d1d76bb5a59f1d9bf0cff8e5ae060dd03523c7c544c92",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

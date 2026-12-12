@@ -1,0 +1,277 @@
+{
+  "number": 1755,
+  "title": "姫君の目を案じる時長",
+  "sections": [
+    {
+      "date": "六月十四日",
+      "heading": "六月十四日",
+      "weather": "甲戌",
+      "source_start": 15039,
+      "source_end": 15041,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>姫君<rt>ひめぎみ</rt></ruby>は、まだお疲れの様子であった。そのうえ、去る十二日から目のあたりにも異変があった。",
+          "source_ids": [
+            15039,
+            15040
+          ],
+          "source_spans": [
+            {
+              "source_id": 15039,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15040,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "このことはとりわけ不吉な兆しだと、<ruby>時長<rt>ときなが</rt></ruby>は驚いて申し上げた。いま、いくらかの望みを託せようか。およそ人の力が及ぶところではない。",
+          "source_ids": [
+            15040,
+            15041
+          ],
+          "source_spans": [
+            {
+              "source_id": 15040,
+              "start": 2,
+              "end": 23
+            },
+            {
+              "source_id": 15041,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "目の箇所の刊本は「御目上瞳御」と読め、傍訓ヒトミがある。比較本の「腫」と区別し、本文では病状を診断名で特定せず、目のあたりの異変とした。",
+    "時長の報告に続く「少其恃歟」は疑問の形を保った。六月十四日の記事と十二日の異変を区分。",
+    "日付は六月十四日、刊本の干支は<ruby>甲戌<rt>きのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663\">底本663コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>姫君<rt>ひめぎみ</rt></ruby>の目を案じる<ruby>時長<rt>ときなが</rt></ruby>",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）六月十四日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年六月十四日",
+  "date_label": "正治元年（一一九九）六月十四日",
+  "summary": "姫君の疲れは続き、時長が目に出た兆しを案じた。",
+  "source_start": 15039,
+  "source_end": 15041,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "663左77頁4〜6列で十四日、十二日起点、疲勞、瞳、凶相、恃歟を実見。",
+      "target_snapshot": "versions/1755-01-before.json",
+      "target": "d6a5b4053f231c4fbc7d1968056a7dcbeee1b540f1a485996234995ecc882545",
+      "result_snapshot": "versions/1755-01-after.json",
+      "result_sha256": "d6a5b4053f231c4fbc7d1968056a7dcbeee1b540f1a485996234995ecc882545"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "姫君の経過と時長の言葉以後の叙述を二段に整理。",
+      "target_snapshot": "versions/1755-02-before.json",
+      "target": "d6a5b4053f231c4fbc7d1968056a7dcbeee1b540f1a485996234995ecc882545",
+      "result_snapshot": "versions/1755-02-after.json",
+      "result_sha256": "7d7c4ffca09fe679c2bf64e355411f84ef348a22f7da55c9c3bccc79e930c416"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十四日から異変が出たかのように書かない。",
+      "target_snapshot": "versions/1755-03-before.json",
+      "target": "7d7c4ffca09fe679c2bf64e355411f84ef348a22f7da55c9c3bccc79e930c416",
+      "result_snapshot": "versions/1755-03-after.json",
+      "result_sha256": "7d7c4ffca09fe679c2bf64e355411f84ef348a22f7da55c9c3bccc79e930c416"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「剰」で疲れに重なる症状を示した。",
+      "target_snapshot": "versions/1755-04-before.json",
+      "target": "7d7c4ffca09fe679c2bf64e355411f84ef348a22f7da55c9c3bccc79e930c416",
+      "result_snapshot": "versions/1755-04-after.json",
+      "result_sha256": "f551e54f9b8cebab8b8aa68d9cfa82d337bfa9817ba410077df8b637e244ecd6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "凶相は時長の所見として述べる。",
+      "target_snapshot": "versions/1755-05-before.json",
+      "target": "f551e54f9b8cebab8b8aa68d9cfa82d337bfa9817ba410077df8b637e244ecd6",
+      "result_snapshot": "versions/1755-05-after.json",
+      "result_sha256": "f551e54f9b8cebab8b8aa68d9cfa82d337bfa9817ba410077df8b637e244ecd6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "末尾の歟と人力の限界を地の文に保つ。",
+      "target_snapshot": "versions/1755-06-before.json",
+      "target": "f551e54f9b8cebab8b8aa68d9cfa82d337bfa9817ba410077df8b637e244ecd6",
+      "result_snapshot": "versions/1755-06-after.json",
+      "result_sha256": "69081421d305b5b05d8d0031f31ef7f992054ff462b8af109793af014323d21c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "瞳・傍訓ヒトミと比較本腫を区別。",
+      "target_snapshot": "versions/1755-07-before.json",
+      "target": "69081421d305b5b05d8d0031f31ef7f992054ff462b8af109793af014323d21c",
+      "result_snapshot": "versions/1755-07-after.json",
+      "result_sha256": "0b8fd617c73e3d04e1b15638963e414957b1338ebef914d631bfa7839013f608"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題の担い手を時長とした。",
+      "target_snapshot": "versions/1755-08-before.json",
+      "target": "0b8fd617c73e3d04e1b15638963e414957b1338ebef914d631bfa7839013f608",
+      "result_snapshot": "versions/1755-08-after.json",
+      "result_sha256": "2f4c84e7782f841746b64588fbee7ea425de2fb5f6a02e46cb8e1273189c93be"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "姫君・時長の傍訓を確認、症状の語は読み保留。",
+      "target_snapshot": "versions/1755-09-before.json",
+      "target": "2f4c84e7782f841746b64588fbee7ea425de2fb5f6a02e46cb8e1273189c93be",
+      "result_snapshot": "versions/1755-09-after.json",
+      "result_sha256": "6697b4b9daff0b042bc980a32c46b4fc52f88cdb031313a8434c498e790c8069"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "条の三列全字と次の親能到着日を再点検。",
+      "target_snapshot": "versions/1755-10-before.json",
+      "target": "6697b4b9daff0b042bc980a32c46b4fc52f88cdb031313a8434c498e790c8069",
+      "result_snapshot": "versions/1755-10-after.json",
+      "result_sha256": "6697b4b9daff0b042bc980a32c46b4fc52f88cdb031313a8434c498e790c8069"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "姫君",
+      "reading": "ひめぎみ",
+      "source_id": 15039,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヒメギミ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "時長",
+      "reading": "ときなが",
+      "source_id": 15040,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキナガ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15039,
+      "canvas": 663,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲戌",
+      "reading": "きのえいぬ",
+      "source_id": 15039,
+      "canvas": 663,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "御目上瞳御",
+      "reading": null,
+      "source_id": 15040,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の瞳と比較本腫の差があり、複合表現の読みを補わない。",
+      "status": "held",
+      "locations": "訳注"
+    }
+  ],
+  "final_manuscript_sha256": "6697b4b9daff0b042bc980a32c46b4fc52f88cdb031313a8434c498e790c8069",
+  "image": {
+    "file": "1755-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "姫君の目の異変を時長が案じ、凶相と申し上げたという（案じる場面に寄せた想像図）。",
+    "alt": "木の室内に、開いた窓からの細い光が落ちている。くらんぽ版『吾妻鏡』第1755話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      663
+    ],
+    "scan_sha256": {
+      "663": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e"
+    },
+    "evidence_file": "1755-facsimile-review.md",
+    "evidence_sha256": "426a8163895181887dacbff2326c8e35b4ed614185bdadbcc4e6e82ccf0b3f69",
+    "findings": "663左77頁4〜6列で十四日、十二日起点、疲勞、瞳、凶相、恃歟を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "24f8c7e46172dcf005c22793c01b36517831244b47a7e4d436b9544f3ee07d3c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

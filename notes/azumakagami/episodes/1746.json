@@ -1,0 +1,373 @@
+{
+  "number": 1746,
+  "title": "医師時長、姫君に近い宿へ移る",
+  "sections": [
+    {
+      "date": "五月七日",
+      "heading": "五月七日",
+      "weather": "戊戌",
+      "source_start": 15010,
+      "source_end": 15017,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "雨が降った。医師の<ruby>時長<rt>ときなが</rt></ruby>は昨日、京から着いた。左近将監の<ruby>能直<rt>よしなお</rt></ruby>が付き添い、伊勢路を回って来たという。",
+          "source_ids": [
+            15010,
+            15011,
+            15012
+          ],
+          "source_spans": [
+            {
+              "source_id": 15010,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 15011,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15012,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "宿などのことは、兵庫頭と八田右衛門尉<ruby>知家<rt>ともいえ</rt></ruby>らが取り計らうようにと仰せがあった。",
+          "source_ids": [
+            15012,
+            15013,
+            15014
+          ],
+          "source_spans": [
+            {
+              "source_id": 15012,
+              "start": 20,
+              "end": 25
+            },
+            {
+              "source_id": 15013,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15014,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "その日、時長は掃部頭の<ruby>亀谷<rt>かめがやつ</rt></ruby>の家を出て、畠山次郎<ruby>重忠<rt>しげただ</rt></ruby>の南御門の家へ移った。姫君のそば近くに控え、病を治療するためである。",
+          "source_ids": [
+            15014,
+            15015,
+            15016
+          ],
+          "source_spans": [
+            {
+              "source_id": 15014,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 15015,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15016,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "時長はそれまで何度も辞退していたが、先月、早く関東に参上するよう<ruby>院宣<rt>いんぜん</rt></ruby>が下されたので、このようになったという。",
+          "source_ids": [
+            15016,
+            15017
+          ],
+          "source_spans": [
+            {
+              "source_id": 15016,
+              "start": 4,
+              "end": 22
+            },
+            {
+              "source_id": 15017,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "五月小は月見出し。七日は記事の日付で、時長が京から着いたのは前日。院宣は先月。兵庫頭・知家らによる宿の手配は、能直の同行とは別の役割。",
+    "亀谷の表記と南御門への移動を保つ。病の治療にあたるための移動で、それによる回復をこの時点では記していない。",
+    "日付は五月七日、刊本の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662\">底本662コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "医師<ruby>時長<rt>ときなが</rt></ruby>、姫君に近い宿へ移る",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）五月七日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年五月七日",
+  "date_label": "正治元年（一一九九）五月七日",
+  "summary": "京から着いた医師時長は、姫君の近くで治療するため南御門の家に移った。",
+  "source_start": 15010,
+  "source_end": 15017,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "662右74頁11・12列から左75頁1〜6列、五月小・七日戊戌・雨降・昨日・今日・院宣を照合。",
+      "target_snapshot": "versions/1746-01-before.json",
+      "target": "51e1b6308d61b5c0604aab6ef4d3779684206623f6118c0d0f63160ce00e91fe",
+      "result_snapshot": "versions/1746-01-after.json",
+      "result_sha256": "51e1b6308d61b5c0604aab6ef4d3779684206623f6118c0d0f63160ce00e91fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着・同行、宿の手配、移動、前月の院宣の四段。",
+      "target_snapshot": "versions/1746-02-before.json",
+      "target": "51e1b6308d61b5c0604aab6ef4d3779684206623f6118c0d0f63160ce00e91fe",
+      "result_snapshot": "versions/1746-02-after.json",
+      "result_sha256": "d69db9bc1269f0076018dbd87d204c7ba4f54a604dd99e93e92ab4eb7fbf3602"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伊勢路を回ったこと、左近将監の能直の役割を確認。",
+      "target_snapshot": "versions/1746-03-before.json",
+      "target": "d69db9bc1269f0076018dbd87d204c7ba4f54a604dd99e93e92ab4eb7fbf3602",
+      "result_snapshot": "versions/1746-03-after.json",
+      "result_sha256": "d69db9bc1269f0076018dbd87d204c7ba4f54a604dd99e93e92ab4eb7fbf3602"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "兵庫頭、知家らに命じた内容を宿の手配と明確にする。",
+      "target_snapshot": "versions/1746-04-before.json",
+      "target": "d69db9bc1269f0076018dbd87d204c7ba4f54a604dd99e93e92ab4eb7fbf3602",
+      "result_snapshot": "versions/1746-04-after.json",
+      "result_sha256": "936b2bfcc470656449765a94e74109752ed7c46817c061d7dce7eafabf309cdd"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "亀谷の掃部頭宅から重忠の南御門宅への方向を列継ぎで確かめた。",
+      "target_snapshot": "versions/1746-05-before.json",
+      "target": "936b2bfcc470656449765a94e74109752ed7c46817c061d7dce7eafabf309cdd",
+      "result_snapshot": "versions/1746-05-after.json",
+      "result_sha256": "936b2bfcc470656449765a94e74109752ed7c46817c061d7dce7eafabf309cdd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "病に近く控えるため移ったので、結果としての治癒を補わない。",
+      "target_snapshot": "versions/1746-06-before.json",
+      "target": "936b2bfcc470656449765a94e74109752ed7c46817c061d7dce7eafabf309cdd",
+      "result_snapshot": "versions/1746-06-after.json",
+      "result_sha256": "847ac0b1c0a6a2c35dd90f16c73fd35451f160a7cd83d200fbd658de338ebdc2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前の拒否と先月の院宣を逆転しないよう、本文終止を確認。",
+      "target_snapshot": "versions/1746-07-before.json",
+      "target": "847ac0b1c0a6a2c35dd90f16c73fd35451f160a7cd83d200fbd658de338ebdc2",
+      "result_snapshot": "versions/1746-07-after.json",
+      "result_sha256": "4bdd7a9cc78522a9f4f14de7c0002e2b6132122ee73f4a9ffb165d958cf9dc2b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題と注で翌日と前日、月見出しと日条をはっきりさせた。",
+      "target_snapshot": "versions/1746-08-before.json",
+      "target": "4bdd7a9cc78522a9f4f14de7c0002e2b6132122ee73f4a9ffb165d958cf9dc2b",
+      "result_snapshot": "versions/1746-08-after.json",
+      "result_sha256": "96878241b34557311dc852e23f2c0842fa4e935d9412b77e5e7798844ce24b7f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時長、能直、知家、亀谷、重忠、院宣に傍訓の読みを付けた。",
+      "target_snapshot": "versions/1746-09-before.json",
+      "target": "96878241b34557311dc852e23f2c0842fa4e935d9412b77e5e7798844ce24b7f",
+      "result_snapshot": "versions/1746-09-after.json",
+      "result_sha256": "1188ca785ab75641b6f95287eafb72f3df572708af89d767efedca06a3065581"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "左右八列、旧暦と正治元年、次八日条との境界を再点検。",
+      "target_snapshot": "versions/1746-10-before.json",
+      "target": "1188ca785ab75641b6f95287eafb72f3df572708af89d767efedca06a3065581",
+      "result_snapshot": "versions/1746-10-after.json",
+      "result_sha256": "1188ca785ab75641b6f95287eafb72f3df572708af89d767efedca06a3065581"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "時長",
+      "reading": "ときなが",
+      "source_id": 15011,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキナガ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "能直",
+      "reading": "よしなお",
+      "source_id": 15012,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシナフ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "知家",
+      "reading": "ともいえ",
+      "source_id": 15013,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トモイヱ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "亀谷",
+      "reading": "かめがやつ",
+      "source_id": 15014,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カメガヤと鎌倉の地名の通用読み。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "重忠",
+      "reading": "しげただ",
+      "source_id": 15015,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シゲタヾ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "院宣",
+      "reading": "いんぜん",
+      "source_id": 15017,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓インゼン。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15011,
+      "canvas": 662,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 15011,
+      "canvas": 662,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "1188ca785ab75641b6f95287eafb72f3df572708af89d767efedca06a3065581",
+  "image": {
+    "file": "1746-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "医師の時長は姫君の近くに控えるため、南御門にある畠山重忠の家へ移ったという（移った宿に寄せた想像図）。",
+    "alt": "木の戸口の内側に、淡い光の差す空の部屋が見える。くらんぽ版『吾妻鏡』第1746話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      662
+    ],
+    "scan_sha256": {
+      "662": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7"
+    },
+    "evidence_file": "1746-facsimile-review.md",
+    "evidence_sha256": "7c35b0aba811a0e176757ddc122ccd1cb30f2e1c25fb8836001745e2cc6c22d0",
+    "findings": "662右74頁11・12列から左75頁1〜6列、五月小・七日戊戌・雨降・昨日・今日・院宣を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7aaef46e1808b050b1f9819199b6a8c6c665efff990c2e995c62cecdce879323",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

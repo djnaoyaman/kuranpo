@@ -1,0 +1,301 @@
+{
+  "number": 1766,
+  "title": "広元が使いとして放生会へ赴く",
+  "sections": [
+    {
+      "date": "八月十五日",
+      "heading": "八月十五日",
+      "weather": "乙亥",
+      "source_start": 15082,
+      "source_end": 15086,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "鶴岡八幡宮の<ruby>放生会<rt>ほうじょうえ</rt></ruby>であった。中将家の頼家は参拝されなかった。",
+          "source_ids": [
+            15082,
+            15083,
+            15084
+          ],
+          "source_spans": [
+            {
+              "source_id": 15082,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 15083,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15084,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "兵庫頭の<ruby>広元<rt>ひろもと</rt></ruby>朝臣が束帯を着け、使いとして神前で拝礼した。家子二人、郎等二十人が供をした。道中は徒歩の作法であった。",
+          "source_ids": [
+            15084,
+            15085
+          ],
+          "source_spans": [
+            {
+              "source_id": 15084,
+              "start": 3,
+              "end": 22
+            },
+            {
+              "source_id": 15085,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "中将家の<ruby>小舎人<rt>こどねり</rt></ruby>らが先を歩いたという。",
+          "source_ids": [
+            15085,
+            15086
+          ],
+          "source_spans": [
+            {
+              "source_id": 15085,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "source_id": 15086,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「八月小」は月見出し。家子二人と郎等二十人は広元の供で、先を歩く小舎人らの人数は示されない。翌日の流鏑馬は別条。",
+    "日付は八月十五日、刊本の干支は<ruby>乙亥<rt>きのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665\">底本665コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>広元<rt>ひろもと</rt></ruby>が使いとして<ruby>放生会<rt>ほうじょうえ</rt></ruby>へ赴く",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）八月十五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年八月十五日",
+  "date_label": "正治元年（一一九九）八月十五日",
+  "summary": "頼家に代わって広元が鶴岡八幡宮へ向かい、小舎人らが先を歩いた。",
+  "source_start": 15082,
+  "source_end": 15086,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "665右80頁11〜12列と左81頁1〜3列で八月小、放生会、無御参宮、束帯、二と二十、歩儀・前行を確認。",
+      "target_snapshot": "versions/1766-01-before.json",
+      "target": "579b4e0b30bd51c307013e23daa1db9013ff368e90b91e2ee6cd3f46f210084d",
+      "result_snapshot": "versions/1766-01-after.json",
+      "result_sha256": "579b4e0b30bd51c307013e23daa1db9013ff368e90b91e2ee6cd3f46f210084d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "放生会、代理参拝と供、先導に三分。",
+      "target_snapshot": "versions/1766-02-before.json",
+      "target": "579b4e0b30bd51c307013e23daa1db9013ff368e90b91e2ee6cd3f46f210084d",
+      "result_snapshot": "versions/1766-02-after.json",
+      "result_sha256": "8098c0b9b8c7d934620c9cc2b59d34186de7d079706505a060af56c5f753abe1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "無御参宮は中将家に係る。",
+      "target_snapshot": "versions/1766-03-before.json",
+      "target": "8098c0b9b8c7d934620c9cc2b59d34186de7d079706505a060af56c5f753abe1",
+      "result_snapshot": "versions/1766-03-after.json",
+      "result_sha256": "8098c0b9b8c7d934620c9cc2b59d34186de7d079706505a060af56c5f753abe1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "兵庫頭は使い広元の官、束帯は装束。",
+      "target_snapshot": "versions/1766-04-before.json",
+      "target": "8098c0b9b8c7d934620c9cc2b59d34186de7d079706505a060af56c5f753abe1",
+      "result_snapshot": "versions/1766-04-after.json",
+      "result_sha256": "fba61f54b478cfb45309d7a413d1685a3c5399223b414cba93a1283740c84a89"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "家子二人と郎等二十人の人数を入れ替えない。",
+      "target_snapshot": "versions/1766-05-before.json",
+      "target": "fba61f54b478cfb45309d7a413d1685a3c5399223b414cba93a1283740c84a89",
+      "result_snapshot": "versions/1766-05-after.json",
+      "result_sha256": "fba61f54b478cfb45309d7a413d1685a3c5399223b414cba93a1283740c84a89"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "徒歩は道中の儀で乗馬を補わない。",
+      "target_snapshot": "versions/1766-06-before.json",
+      "target": "fba61f54b478cfb45309d7a413d1685a3c5399223b414cba93a1283740c84a89",
+      "result_snapshot": "versions/1766-06-after.json",
+      "result_sha256": "8d7c7665daa8bd8e409bb765ba6f904e2385062a44f2284a0c084bce4dc66714"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小舎人を供の数に加えない。",
+      "target_snapshot": "versions/1766-07-before.json",
+      "target": "8d7c7665daa8bd8e409bb765ba6f904e2385062a44f2284a0c084bce4dc66714",
+      "result_snapshot": "versions/1766-07-after.json",
+      "result_sha256": "2a267037d8adfcce8e430e9eab44fe2d45fdb6d01f910f254c41befde3733e54"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を代理を務めた広元に絞った。",
+      "target_snapshot": "versions/1766-08-before.json",
+      "target": "2a267037d8adfcce8e430e9eab44fe2d45fdb6d01f910f254c41befde3733e54",
+      "result_snapshot": "versions/1766-08-after.json",
+      "result_sha256": "b8db669c8a60be8e78577c72bd06e047c74483a72ad57f57f5deb5645a1a56a0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "放生会・広元・小舎人の傍訓を確認。",
+      "target_snapshot": "versions/1766-09-before.json",
+      "target": "b8db669c8a60be8e78577c72bd06e047c74483a72ad57f57f5deb5645a1a56a0",
+      "result_snapshot": "versions/1766-09-after.json",
+      "result_sha256": "263af60cb4cf184a7bbcc0de15ef188405751db82b50b68b952f0ca32fa60558"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列、月の大小、翌日の神事の境を確認。",
+      "target_snapshot": "versions/1766-10-before.json",
+      "target": "263af60cb4cf184a7bbcc0de15ef188405751db82b50b68b952f0ca32fa60558",
+      "result_snapshot": "versions/1766-10-after.json",
+      "result_sha256": "263af60cb4cf184a7bbcc0de15ef188405751db82b50b68b952f0ca32fa60558"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "放生会",
+      "reading": "ほうじょうえ",
+      "source_id": 15083,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "字に添うハウジヤウヱ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 15084,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヒロモト。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "小舎人",
+      "reading": "こどねり",
+      "source_id": 15085,
+      "canvas": 665,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/665",
+      "source_snapshot": "references/665.jpg",
+      "source_sha256": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓コトネリ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15083,
+      "canvas": 665,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙亥",
+      "reading": "きのとい",
+      "source_id": 15083,
+      "canvas": 665,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "263af60cb4cf184a7bbcc0de15ef188405751db82b50b68b952f0ca32fa60558",
+  "image": {
+    "file": "1766-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡八幡宮の放生会には、兵庫頭広元が頼家の使いとして神前で拝礼した（参詣の道に寄せた想像図）。",
+    "alt": "木立の間に、薄日の差す土の道が続く。くらんぽ版『吾妻鏡』第1766話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      665
+    ],
+    "scan_sha256": {
+      "665": "7a403c4f0824a4cb4b72119b4a1ac3f9032f6774effd8506655a84c2f38e889e"
+    },
+    "evidence_file": "1766-facsimile-review.md",
+    "evidence_sha256": "9e2b833626fde62105e3d8798fb15de9672ddf59412f32c96c54ef854e1cb7cd",
+    "findings": "665右80頁11〜12列と左81頁1〜3列で八月小、放生会、無御参宮、束帯、二と二十、歩儀・前行を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "79be05d42f04a58896e41ed1aaee8687e9db3d243059306e3211b2d61d055373",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

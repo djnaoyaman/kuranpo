@@ -1,0 +1,268 @@
+{
+  "number": 1748,
+  "title": "医師時長をもてなす当番",
+  "sections": [
+    {
+      "date": "五月十三日",
+      "heading": "五月十三日",
+      "weather": "甲辰",
+      "source_start": 15020,
+      "source_end": 15023,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "北条殿、三浦介、同じく三浦の十郎左衛門尉、八田右衛門尉、梶原平三らが当番を組み、それぞれ医師をもてなすよう定められた。",
+          "source_ids": [
+            15020,
+            15021,
+            15022
+          ],
+          "source_spans": [
+            {
+              "source_id": 15020,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15021,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15022,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その定めに従い、この日、北条殿が<ruby>時長<rt>ときなが</rt></ruby>に<ruby>垸飯<rt>おうばん</rt></ruby>を振る舞われたという。",
+          "source_ids": [
+            15022,
+            15023
+          ],
+          "source_spans": [
+            {
+              "source_id": 15022,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "source_id": 15023,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "垸飯はもてなしの膳。寛永三年刊本の刻字は「垸飯」、傍訓は「ワウバン」。国文学研究資料館の電子翻刻原欄は「■飯」、標準欄は「椀飯」。この日の献立は本文に記録がない。",
+    "日付は五月十三日、刊本の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662\">底本662コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "医師<ruby>時長<rt>ときなが</rt></ruby>をもてなす当番",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）五月十三日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年五月十三日",
+  "date_label": "正治元年（一一九九）五月十三日",
+  "summary": "医師を順番にもてなす定めに従い、北条殿が時長に食事を出した。",
+  "source_start": 15020,
+  "source_end": 15023,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "662左75頁9〜12列の当番・饗応、15022の土偏＋完「垸」と傍訓ワウ・バンを全列・拡大で確認。",
+      "target_snapshot": "versions/1748-01-before.json",
+      "target": "1bc565a9f4a0d59e8dbd28ab85074a56753629ed5cef6ccd60c060821f3e8989",
+      "result_snapshot": "versions/1748-01-after.json",
+      "result_sha256": "1bc565a9f4a0d59e8dbd28ab85074a56753629ed5cef6ccd60c060821f3e8989"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "当番の定めと実際に行われたこの日のもてなしを別段にした。",
+      "target_snapshot": "versions/1748-02-before.json",
+      "target": "1bc565a9f4a0d59e8dbd28ab85074a56753629ed5cef6ccd60c060821f3e8989",
+      "result_snapshot": "versions/1748-02-after.json",
+      "result_sha256": "c25b88a985519f2746ca45a73b9f400a0ec160d2d7bc96b55ba7eda96b1ff8e5"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「同」を三浦と受けて十郎左衛門尉を別人として保持。",
+      "target_snapshot": "versions/1748-03-before.json",
+      "target": "c25b88a985519f2746ca45a73b9f400a0ec160d2d7bc96b55ba7eda96b1ff8e5",
+      "result_snapshot": "versions/1748-03-after.json",
+      "result_sha256": "c25b88a985519f2746ca45a73b9f400a0ec160d2d7bc96b55ba7eda96b1ff8e5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "それぞれの番で行うことを「それぞれ医師をもてなす」と訳す。",
+      "target_snapshot": "versions/1748-04-before.json",
+      "target": "c25b88a985519f2746ca45a73b9f400a0ec160d2d7bc96b55ba7eda96b1ff8e5",
+      "result_snapshot": "versions/1748-04-after.json",
+      "result_sha256": "7e6204442922acae54e73f813976d669bea914f1d8116a006f5f2db5f9f240ea"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "電子翻刻の■飯と標準欄椀飯を資料内に保持。刊本の原文表示一字と本文語を垸飯に採用。",
+      "target_snapshot": "versions/1748-05-before.json",
+      "target": "7e6204442922acae54e73f813976d669bea914f1d8116a006f5f2db5f9f240ea",
+      "result_snapshot": "versions/1748-05-after.json",
+      "result_sha256": "7e6204442922acae54e73f813976d669bea914f1d8116a006f5f2db5f9f240ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前列の饗応を受け、北条殿が時長に垸飯を振る舞ったと訳す。",
+      "target_snapshot": "versions/1748-06-before.json",
+      "target": "7e6204442922acae54e73f813976d669bea914f1d8116a006f5f2db5f9f240ea",
+      "result_snapshot": "versions/1748-06-after.json",
+      "result_sha256": "141311812cb77c11fda2661ee147e6154ea8369bcbd2c3c30d88ce86ee620fa6"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "名の列を四列で再確認。已下を残して人数を断定しない。",
+      "target_snapshot": "versions/1748-07-before.json",
+      "target": "141311812cb77c11fda2661ee147e6154ea8369bcbd2c3c30d88ce86ee620fa6",
+      "result_snapshot": "versions/1748-07-after.json",
+      "result_sha256": "68f11e4d5e66d0485c681d38324652642332d1b89cd76978130ad6a6f2f221d5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "垸飯はこの日医師をもてなした膳。原欄・標準欄の表記差と典拠を注記。",
+      "target_snapshot": "versions/1748-08-before.json",
+      "target": "68f11e4d5e66d0485c681d38324652642332d1b89cd76978130ad6a6f2f221d5",
+      "result_snapshot": "versions/1748-08-after.json",
+      "result_sha256": "06d98334dde95e71b6e7eabfeb33bcbb1a40a890f1bb6fc229061dcba6742f7b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "時長の既存典拠とともに、垸飯の新ルビおうばんを刊本傍訓ワウバンから付ける。",
+      "target_snapshot": "versions/1748-09-before.json",
+      "target": "06d98334dde95e71b6e7eabfeb33bcbb1a40a890f1bb6fc229061dcba6742f7b",
+      "result_snapshot": "versions/1748-09-after.json",
+      "result_sha256": "a5cce5ba6ed992b7f1b5a650b544dbaed343f99d5c09fda36137f50c478b3d11"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "本文二段、四列全字、当番の定めと施行、原文表示一字・注・ルビと直後の十六日条を照合。",
+      "target_snapshot": "versions/1748-10-before.json",
+      "target": "a5cce5ba6ed992b7f1b5a650b544dbaed343f99d5c09fda36137f50c478b3d11",
+      "result_snapshot": "versions/1748-10-after.json",
+      "result_sha256": "a5cce5ba6ed992b7f1b5a650b544dbaed343f99d5c09fda36137f50c478b3d11"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "時長",
+      "reading": "ときなが",
+      "source_id": 15023,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662.jpg",
+      "source_sha256": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7",
+      "checked_at": "2026-12-12",
+      "reading_basis": "列を跨ぐキ・ナガの傍訓と15018のトキナガを照合。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "垸飯",
+      "reading": "おうばん",
+      "source_id": 15022,
+      "canvas": 662,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662",
+      "source_snapshot": "references/662-food-bowl-glyph.png",
+      "source_sha256": "69c8da72fc0619775089aea8c38e983487e5652378671fee9044bac63176573c",
+      "checked_at": "2026-12-12",
+      "reading_basis": "662左75頁11列。垸の右のワウ、飯の右のバン。同一底本の刻字を対照。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15020,
+      "canvas": 662,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 15020,
+      "canvas": 662,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a5cce5ba6ed992b7f1b5a650b544dbaed343f99d5c09fda36137f50c478b3d11",
+  "image": {
+    "file": "1748-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "もてなしの当番の定めに従い、この日は北条殿が時長に食事を振る舞われた（もてなしに寄せた想像図）。",
+    "alt": "淡い光の中、低い木の台に浅い空の盆が置かれている。くらんぽ版『吾妻鏡』第1748話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      662
+    ],
+    "scan_sha256": {
+      "662": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7"
+    },
+    "evidence_file": "1748-facsimile-review.md",
+    "evidence_sha256": "7799238e29044b03d56a2c1e109995c60f4938f8a93d7a19f979b4584360d4ff",
+    "findings": "662左75頁9〜12列の当番・饗応、15022の土偏＋完「垸」と傍訓ワウ・バンを全列・拡大で確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "818f051b3c0a6883ed67cfb63e249b64f73912cf9ad7c3f3f4b835f05659e8ab",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

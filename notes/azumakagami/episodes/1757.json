@@ -1,0 +1,309 @@
+{
+  "number": 1757,
+  "title": "医師時長が都へ帰る",
+  "sections": [
+    {
+      "date": "六月二十六日",
+      "heading": "六月二十六日",
+      "weather": "丙戌",
+      "source_start": 15044,
+      "source_end": 15047,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "医師の<ruby>時長<rt>ときなが</rt></ruby>が都へ帰った。",
+          "source_ids": [
+            15044
+          ],
+          "source_spans": [
+            {
+              "source_id": 15044,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "中将家から、馬五匹と道中の食糧や用具、<ruby>送夫<rt>おくりぶ</rt></ruby>二十人、<ruby>国雑色<rt>くにざっしき</rt></ruby>二人、それに兵士を与えられた。また、兵庫頭以下の人々も馬を贈った。",
+          "source_ids": [
+            15044,
+            15045,
+            15046
+          ],
+          "source_spans": [
+            {
+              "source_id": 15044,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "source_id": 15045,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15046,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "先ごろ帰る許しは出ていたが、守宮の下向を待つため、いままで滞在が延びていたという。",
+          "source_ids": [
+            15046,
+            15047
+          ],
+          "source_spans": [
+            {
+              "source_id": 15046,
+              "start": 8,
+              "end": 23
+            },
+            {
+              "source_id": 15047,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "送夫は道中の供や運搬を担う人。中将家が出した馬・送夫・国雑色には数がある。兵士と兵庫頭以下の引馬の数は未記載。「守宮」の人物の同定と全体の読みは保留。",
+    "日付は六月二十六日、刊本の干支は<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663\">底本663コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "医師<ruby>時長<rt>ときなが</rt></ruby>が都へ帰る",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）六月二十六日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年六月二十六日",
+  "date_label": "正治元年（一一九九）六月二十六日",
+  "summary": "京へ戻る時長に、中将家と兵庫頭らが馬などを用意した。",
+  "source_start": 15044,
+  "source_end": 15047,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "663左77頁9〜12列、帰洛・中将家の支度・兵庫頭の引馬・守宮待ちを実見。",
+      "target_snapshot": "versions/1757-01-before.json",
+      "target": "b5f56a8a0991d8a9f7d0742874fef232020e412db17e637f8b46e7050d36c5f7",
+      "result_snapshot": "versions/1757-01-after.json",
+      "result_sha256": "b5f56a8a0991d8a9f7d0742874fef232020e412db17e637f8b46e7050d36c5f7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰洛、支度、遅留の理由を三段にした。",
+      "target_snapshot": "versions/1757-02-before.json",
+      "target": "b5f56a8a0991d8a9f7d0742874fef232020e412db17e637f8b46e7050d36c5f7",
+      "result_snapshot": "versions/1757-02-after.json",
+      "result_sha256": "aca54150ee6fe7ede09a15d2cf9117fc9db7b34a3dc729f7cbffd5f0a2390e80"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "中将家の馬は五匹、送夫二十、国雑色二。",
+      "target_snapshot": "versions/1757-03-before.json",
+      "target": "aca54150ee6fe7ede09a15d2cf9117fc9db7b34a3dc729f7cbffd5f0a2390e80",
+      "result_snapshot": "versions/1757-03-after.json",
+      "result_sha256": "aca54150ee6fe7ede09a15d2cf9117fc9db7b34a3dc729f7cbffd5f0a2390e80"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雑事を道中の用具とし個別品目を補わない。",
+      "target_snapshot": "versions/1757-04-before.json",
+      "target": "aca54150ee6fe7ede09a15d2cf9117fc9db7b34a3dc729f7cbffd5f0a2390e80",
+      "result_snapshot": "versions/1757-04-after.json",
+      "result_sha256": "4105344a04089a51e37be3c954bfa5fe6b1cabf58896a199962ff6dd158260c9"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「又」で兵庫頭以下の引馬に贈り手が替わる。",
+      "target_snapshot": "versions/1757-05-before.json",
+      "target": "4105344a04089a51e37be3c954bfa5fe6b1cabf58896a199962ff6dd158260c9",
+      "result_snapshot": "versions/1757-05-after.json",
+      "result_sha256": "4105344a04089a51e37be3c954bfa5fe6b1cabf58896a199962ff6dd158260c9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "暇は休暇の一般訳を避けて帰る許しとした。",
+      "target_snapshot": "versions/1757-06-before.json",
+      "target": "4105344a04089a51e37be3c954bfa5fe6b1cabf58896a199962ff6dd158260c9",
+      "result_snapshot": "versions/1757-06-after.json",
+      "result_sha256": "22e3e629ae59a5c35479ecbe849c55c63c6578a09837a22cd63e42338875bca0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「守宮」は刊字を残し人物・用途を断定しない。",
+      "target_snapshot": "versions/1757-07-before.json",
+      "target": "22e3e629ae59a5c35479ecbe849c55c63c6578a09837a22cd63e42338875bca0",
+      "result_snapshot": "versions/1757-07-after.json",
+      "result_sha256": "13b44e5369615b88542d1e6a8cbfba52dbaccce8ed37640f0908a7559783bbc4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で医師の帰る先を示した。",
+      "target_snapshot": "versions/1757-08-before.json",
+      "target": "13b44e5369615b88542d1e6a8cbfba52dbaccce8ed37640f0908a7559783bbc4",
+      "result_snapshot": "versions/1757-08-after.json",
+      "result_sha256": "a2951df6d66b961425b20519eb12c9b4cb5a53bd9135c58e30ee15eb3b2f7f4a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時長・送夫・国雑色の読みは実見の傍訓を採用。",
+      "target_snapshot": "versions/1757-09-before.json",
+      "target": "a2951df6d66b961425b20519eb12c9b4cb5a53bd9135c58e30ee15eb3b2f7f4a",
+      "result_snapshot": "versions/1757-09-after.json",
+      "result_sha256": "26298f94396229b5fa3d8c2d99e63cbc464ee56310642263adf29219ceb7c330"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列、人数、兵士と引馬の数不記載、次の三十日条と照合。",
+      "target_snapshot": "versions/1757-10-before.json",
+      "target": "26298f94396229b5fa3d8c2d99e63cbc464ee56310642263adf29219ceb7c330",
+      "result_snapshot": "versions/1757-10-after.json",
+      "result_sha256": "26298f94396229b5fa3d8c2d99e63cbc464ee56310642263adf29219ceb7c330"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "時長",
+      "reading": "ときなが",
+      "source_id": 15044,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキナガ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "送夫",
+      "reading": "おくりぶ",
+      "source_id": 15045,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヲクリブ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "国雑色",
+      "reading": "くにざっしき",
+      "source_id": 15045,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓クニ・ザツシキ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15044,
+      "canvas": 663,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 15044,
+      "canvas": 663,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "守宮",
+      "reading": null,
+      "source_id": 15046,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "人物の同定が確定しない。刊本表記を保持。",
+      "status": "held",
+      "locations": "p-03・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "26298f94396229b5fa3d8c2d99e63cbc464ee56310642263adf29219ceb7c330",
+  "image": {
+    "file": "1757-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "医師時長は都へ帰り、中将家から馬や道中の用具、送夫などを与えられた（帰京の旅に寄せた想像図）。",
+    "alt": "草地を通る細い道が、木立と低い丘の先へ続く。くらんぽ版『吾妻鏡』第1757話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      663
+    ],
+    "scan_sha256": {
+      "663": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e"
+    },
+    "evidence_file": "1757-facsimile-review.md",
+    "evidence_sha256": "20860eb91429ba387e08f29d0539bcbc06f5c8b9bce3d0dd1accbaedd3e755f4",
+    "findings": "663左77頁9〜12列、帰洛・中将家の支度・兵庫頭の引馬・守宮待ちを実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ed8571a490c75c3ac005c18b7276cc8da2fa5fd526b5f8803a0a6f0e15b873ff",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

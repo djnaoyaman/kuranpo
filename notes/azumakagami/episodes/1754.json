@@ -1,0 +1,255 @@
+{
+  "number": 1754,
+  "title": "都から星祭の報告が届く",
+  "sections": [
+    {
+      "date": "六月八日",
+      "heading": "六月八日",
+      "weather": "戊辰",
+      "source_start": 15037,
+      "source_end": 15038,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>主計頭<rt>かずえのかみ</rt></ruby>の<ruby>資元<rt>すけもと</rt></ruby>朝臣が遣わした使者が、都から到着した。中将家のその年の<ruby>星祭<rt>ほしまつり</rt></ruby>を、先月二十三日に始めたと申し上げたという。",
+          "source_ids": [
+            15037,
+            15038
+          ],
+          "source_spans": [
+            {
+              "source_id": 15037,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15038,
+              "start": 0,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "日条は六月八日。使者の報告にある「去月廿三日」は五月二十三日で、祭が始まった日。星祭は年の星に対して行う祭。資元が祈禱を命じられた三月六日とは別の日付。",
+    "日付は六月八日、刊本の干支は<ruby>戊辰<rt>つちのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663\">底本663コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "都から<ruby>星祭<rt>ほしまつり</rt></ruby>の報告が届く",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）六月八日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年六月八日",
+  "date_label": "正治元年（一一九九）六月八日",
+  "summary": "資元の使者が、中将家の星祭は五月二十三日に始まったと伝えた。",
+  "source_start": 15037,
+  "source_end": 15038,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "663左77頁2〜3列、八日戊辰・晴と使者・報告・五月開始を実見。",
+      "target_snapshot": "versions/1754-01-before.json",
+      "target": "d1577eb2ee0c7a5fdfdce88b8ddd07b37e14edf70e2aac8f7bfad1ccf18ae379",
+      "result_snapshot": "versions/1754-01-after.json",
+      "result_sha256": "d1577eb2ee0c7a5fdfdce88b8ddd07b37e14edf70e2aac8f7bfad1ccf18ae379"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使者が着いた日と祭が始まった日を分けた。",
+      "target_snapshot": "versions/1754-02-before.json",
+      "target": "d1577eb2ee0c7a5fdfdce88b8ddd07b37e14edf70e2aac8f7bfad1ccf18ae379",
+      "result_snapshot": "versions/1754-02-after.json",
+      "result_sha256": "f9781be16e462a4948183f5199d48f3ab748d160ecd99925617ec07180824966"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "主計頭は資元の官、資元は使者を遣わした人。",
+      "target_snapshot": "versions/1754-03-before.json",
+      "target": "f9781be16e462a4948183f5199d48f3ab748d160ecd99925617ec07180824966",
+      "result_snapshot": "versions/1754-03-after.json",
+      "result_sha256": "f9781be16e462a4948183f5199d48f3ab748d160ecd99925617ec07180824966"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "星祭の対象を文中の中将家に結びつけた。",
+      "target_snapshot": "versions/1754-04-before.json",
+      "target": "f9781be16e462a4948183f5199d48f3ab748d160ecd99925617ec07180824966",
+      "result_snapshot": "versions/1754-04-after.json",
+      "result_sha256": "e9ab7c4811eb475e9e383a241ddb2e932266f7fbb36330a437b0d2ab4bb7d463"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "去月の対応月を前見出し六月大で再確認。",
+      "target_snapshot": "versions/1754-05-before.json",
+      "target": "e9ab7c4811eb475e9e383a241ddb2e932266f7fbb36330a437b0d2ab4bb7d463",
+      "result_snapshot": "versions/1754-05-after.json",
+      "result_sha256": "e9ab7c4811eb475e9e383a241ddb2e932266f7fbb36330a437b0d2ab4bb7d463"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "報告の「始行」を終了の意味に広げない。",
+      "target_snapshot": "versions/1754-06-before.json",
+      "target": "e9ab7c4811eb475e9e383a241ddb2e932266f7fbb36330a437b0d2ab4bb7d463",
+      "result_snapshot": "versions/1754-06-after.json",
+      "result_sha256": "80d1c3df961b074d0b4045a056b8e74215540d2c1cf53dad41acf22a8bc192fe"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "当年星祭という原語を再照合。",
+      "target_snapshot": "versions/1754-07-before.json",
+      "target": "80d1c3df961b074d0b4045a056b8e74215540d2c1cf53dad41acf22a8bc192fe",
+      "result_snapshot": "versions/1754-07-after.json",
+      "result_sha256": "ef6785cd10bef06c73ba45710532f3afe0da6f8bf983c722f21e87d0941bec35"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を使者による報告に絞った。",
+      "target_snapshot": "versions/1754-08-before.json",
+      "target": "ef6785cd10bef06c73ba45710532f3afe0da6f8bf983c722f21e87d0941bec35",
+      "result_snapshot": "versions/1754-08-after.json",
+      "result_sha256": "34a635e64d2029b8ee0c7b2bc10d657d89c3905c3c17ec597eb866720169eec2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "主計頭・資元・星祭の傍訓を確認。",
+      "target_snapshot": "versions/1754-09-before.json",
+      "target": "34a635e64d2029b8ee0c7b2bc10d657d89c3905c3c17ec597eb866720169eec2",
+      "result_snapshot": "versions/1754-09-after.json",
+      "result_sha256": "6b85e07a74987172c4bf96431d518bbb9d382bceb939e329762b926fa19a0da4"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列・巻の月順・次条への接続を照合。",
+      "target_snapshot": "versions/1754-10-before.json",
+      "target": "6b85e07a74987172c4bf96431d518bbb9d382bceb939e329762b926fa19a0da4",
+      "result_snapshot": "versions/1754-10-after.json",
+      "result_sha256": "6b85e07a74987172c4bf96431d518bbb9d382bceb939e329762b926fa19a0da4"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "主計頭",
+      "reading": "かずえのかみ",
+      "source_id": 15037,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カズヱ・カミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "資元",
+      "reading": "すけもと",
+      "source_id": 15037,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓スケモト。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "星祭",
+      "reading": "ほしまつり",
+      "source_id": 15038,
+      "canvas": 663,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/663",
+      "source_snapshot": "references/663.jpg",
+      "source_sha256": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ホシマツリ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15037,
+      "canvas": 663,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊辰",
+      "reading": "つちのえたつ",
+      "source_id": 15037,
+      "canvas": 663,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "6b85e07a74987172c4bf96431d518bbb9d382bceb939e329762b926fa19a0da4",
+  "image": {
+    "file": "1754-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "都から来た使者は、中将家のその年の星祭を先月二十三日に始めたと報告した（星祭の報告に寄せた想像図）。",
+    "alt": "薄い雲のある青い空が、遠い木立の上に広がっている。くらんぽ版『吾妻鏡』第1754話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      663
+    ],
+    "scan_sha256": {
+      "663": "ccba8d169aaf7e045868528401d8749fd19d9887ed4a56b9ed1a431cb04ce86e"
+    },
+    "evidence_file": "1754-facsimile-review.md",
+    "evidence_sha256": "a12bbfb57d1de49d29f9aa64fcd8fc202d5f347d89cb577b487dca4e1801bc83",
+    "findings": "663左77頁2〜3列、八日戊辰・晴と使者・報告・五月開始を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "24f8c7e46172dcf005c22793c01b36517831244b47a7e4d436b9544f3ee07d3c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

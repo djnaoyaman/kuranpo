@@ -1,12 +1,16 @@
 name: Build and publish Kuranpo Pages
 on:
   push:
-    branches: [pages-actions-preflight-20261212]
-    paths: [.github/workflows/kuranpo-pages.yml]
+    branches: [pages-actions-preflight-*]
+    paths: [.github/workflows/kuranpo-pages.yml, .github/kuranpo-pages-stage.json]
   workflow_dispatch:
     inputs:
-      expected_main:
-        description: Exact signed protected main SHA containing the reviewed workflow
+      expected_revision:
+        description: Exact signed SHA of protected main
+        required: true
+        type: string
+      release_spec:
+        description: Sealed previous Q10, exact approved manuscript and release scope JSON
         required: true
         type: string
       deploy:
@@ -18,10 +22,6 @@ permissions: {}
 concurrency:
   group: kuranpo-pages-${{ github.ref }}
   cancel-in-progress: false
-env:
-  PREVIOUS_CONTENT: 6ff81cc27c8c406d495e69d920340b80ba6b24a7
-  APPROVED_CONTENT: 0db670c09d95ad2edf28245733e58b4a620b5a54
-  APPROVED_TREE: 0ba530954792785f52236d2f25c15123a4393f0c
 
 jobs:
   build:
@@ -30,44 +30,305 @@ jobs:
     permissions:
       contents: read
       pages: read
+      deployments: read
+      actions: read
+      pull-requests: read
+    outputs:
+      previous_deployment: ${{ steps.release.outputs.prior_deployment }}
     steps:
-      - name: Check workflow event and signed release provenance
+      - name: Bind the signed manuscript, predecessor and staged workflow to this release
+        id: release
         env:
           GH_TOKEN: ${{ github.token }}
-          EXPECTED_MAIN: ${{ inputs.expected_main }}
-          DEPLOY: ${{ inputs.deploy || false }}
+          EXPECTED_REVISION: ${{ inputs.expected_revision }}
+          RELEASE_SPEC: ${{ inputs.release_spec }}
+          DEPLOY: ${{ inputs.deploy }}
         run: |
-          set -euo pipefail
-          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
-            [[ "$GITHUB_REF" == refs/heads/main && "$EXPECTED_MAIN" == "$GITHUB_SHA" ]]
-            gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq '
-              {sha:.commit.sha, protected, signed:.commit.commit.verification.verified}' |
-              jq -e --arg sha "$GITHUB_SHA" '.sha==$sha and .protected and .signed'
-            gh api "repos/$GITHUB_REPOSITORY/compare/$APPROVED_CONTENT...$GITHUB_SHA" |
-              jq -e --arg base "$APPROVED_CONTENT" '
-                .status=="ahead" and .merge_base_commit.sha==$base and
-                [.files[].filename]==[".github/workflows/kuranpo-pages.yml"]'
-            if [[ "$DEPLOY" == true ]]; then
-              gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type | grep -Fx workflow
-            fi
-          else
-            [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/heads/pages-actions-preflight-20261212 ]]
-          fi
-          gh api "repos/$GITHUB_REPOSITORY/pulls/208" |
-            jq -e --arg sha "$APPROVED_CONTENT" '.merged and .merge_commit_sha==$sha'
-          gh api "repos/$GITHUB_REPOSITORY/commits/$APPROVED_CONTENT" |
-            jq -e --arg tree "$APPROVED_TREE" '.commit.verification.verified and .commit.tree.sha==$tree'
+          python3 - <<'PYTHON_GATE'
+          import base64
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import subprocess
+          import sys
+          from tempfile import TemporaryDirectory
+          from urllib.parse import quote
+          from zipfile import ZipFile
+
+          REPO = "djnaoyaman/kuranpo"
+          SITE = "https://djnaoyaman.github.io/kuranpo/"
+          WORKFLOW = ".github/workflows/kuranpo-pages.yml"
+          WORKFLOW_NAME = "Build and publish Kuranpo Pages"
+          STAGE_SPEC = ".github/kuranpo-pages-stage.json"
+          MAIN_REF = "refs/heads/main"
+          FIELDS = {
+              "previous_main", "previous_build_revision", "previous_q10_sha256",
+              "preflight_sha256", "candidate_tree", "manuscript_pr", "first", "last", "paths",
+              "workflow_pr", "staging_run",
+          }
+          HEX = re.compile(r"[0-9a-f]+")
+
+
+          def need(condition, reason):
+              if not condition:
+                  raise ValueError(reason)
+
+
+          def digest(value, length):
+              return isinstance(value, str) and len(value) == length and HEX.fullmatch(value) is not None
+
+
+          def positive(value):
+              return type(value) is int and value > 0
+
+
+          def request_from_text(raw):
+              request = json.loads(raw)
+              need(type(request) is dict and request.keys() == FIELDS, "Unexpected release specification")
+              for name in ("previous_main", "previous_build_revision", "candidate_tree"):
+                  need(digest(request[name], 40), f"Invalid {name}")
+              for name in ("previous_q10_sha256", "preflight_sha256"):
+                  need(digest(request[name], 64), f"Invalid {name}")
+              for name in ("manuscript_pr", "first", "last"):
+                  need(positive(request[name]), f"Invalid {name}")
+              for name in ("workflow_pr", "staging_run"):
+                  need(request[name] is None or positive(request[name]), f"Invalid {name}")
+              first, last = request["first"], request["last"]
+              need(1294 <= first <= last <= 5348 and last - first < 30, "Wrong numbered release range")
+              paths = request["paths"]
+              need(isinstance(paths, list) and paths == sorted(set(paths)), "Path list must be sorted and unique")
+              added = {f"azumakagami/{number}.html" for number in range(first, last + 1)}
+              added |= {f"notes/azumakagami/episodes/{number}.json" for number in range(first, last + 1)}
+              added.add(f"notes/azumakagami/sources/batch-{first}-{last}.json")
+              changed = {
+                  f"azumakagami/{first-1}.html", "azumakagami/index.html",
+                  "notes/azumakagami/discovery.json", "notes/azumakagami/reading-anchors.json",
+                  "page-updates.json", "sitemap.xml",
+              }
+              volume_covers = {
+                  path for path in paths if re.fullmatch(r"azumakagami/vol-[1-9][0-9]*\.webp", path)
+              }
+              need(set(paths) == added | changed | volume_covers, "Outside the numbered publication path scope")
+              return request, added | volume_covers, changed
+
+
+          def api(endpoint, output=None):
+              command = ["gh", "api", "--method", "GET", f"repos/{REPO}/{endpoint}"]
+              if output is not None:
+                  with output.open("xb") as stream:
+                      subprocess.run(command, stdout=stream, stderr=subprocess.DEVNULL, check=True, timeout=45)
+              else:
+                  return json.loads(subprocess.check_output(command, timeout=45))
+
+
+          def commit(sha):
+              value = api(f"git/commits/{sha}")
+              need(value["sha"] == sha and value["verification"]["verified"] and
+                   value["verification"]["reason"] == "valid", f"Unsigned revision {sha}")
+              return value
+
+
+          def compare(base, head):
+              value = api(f"compare/{base}...{head}?per_page=100")
+              need(value["status"] == "ahead" and value["behind_by"] == 0 and
+                   value["merge_base_commit"]["sha"] == base, "Revisions are not ordered ancestors")
+              return {file["filename"]: file["status"] for file in value["files"]}
+
+
+          def approved_merge(number, base, *, signed_head=False):
+              pr = api(f"pulls/{number}")
+              need(pr["merged"] is True and not pr["draft"] and pr["base"]["ref"] == "main"
+                   and pr["base"]["repo"]["full_name"] == REPO
+                   and pr["head"]["repo"]["full_name"] == REPO
+                   and pr["user"]["login"] == "kuranpo-release-pr[bot]",
+                   "Wrong reviewed PR, author or repository")
+              head = pr["head"]["sha"]
+              merged = commit(pr["merge_commit_sha"])
+              reviewed = commit(head) if signed_head else api(f"git/commits/{head}")
+              need(reviewed["sha"] == head and [item["sha"] for item in merged["parents"]] == [base, head] and
+                   reviewed["tree"]["sha"] == merged["tree"]["sha"], "Reviewed head differs from published tree")
+              approvals = [
+                  review for review in api(f"pulls/{number}/reviews?per_page=100")
+                  if review["state"] == "APPROVED" and review["commit_id"] == head
+                  and review["user"]["login"] == pr["merged_by"]["login"]
+                  and review["user"]["login"] != pr["user"]["login"]
+                  and review.get("author_association") in {"OWNER", "MEMBER", "COLLABORATOR"}
+              ]
+              need(approvals, "The authorized merger's exact-head review is absent")
+              return pr, merged, approvals[-1]
+
+
+          def workflow_identity(sha):
+              result = api(f"contents/{WORKFLOW}?ref={quote(sha, safe='')}")
+              need(digest(result["sha"], 40) and result["type"] == "file", "Workflow path differs")
+              return result["sha"]
+
+
+          def prior_deployed(revision):
+              site = api("pages")
+              need(site["build_type"] == "workflow" and site["html_url"] == SITE and site["https_enforced"],
+                   "Production source, HTTPS or URL differs")
+              history = api("deployments?environment=github-pages&per_page=10")
+              need(history and history[0]["sha"] == revision, "Latest deployment is not the exact Q10 predecessor")
+              latest = history[0]
+              statuses = api(f'deployments/{latest["id"]}/statuses?per_page=20')
+              need(statuses and statuses[0]["state"] == "success" and statuses[0]["environment_url"] == SITE,
+                   "Latest deployment has not completed at the existing URL")
+              pattern = rf"https://github\.com/{REPO}/actions/runs/([1-9][0-9]*)/job/([1-9][0-9]*)"
+              link = re.fullmatch(pattern, statuses[0]["log_url"])
+              need(link is not None, "Previous deployment has no exact Actions job")
+              run = api(f"actions/runs/{link[1]}")
+              need(run["conclusion"] == "success" and run["status"] == "completed" and run["head_sha"] == revision
+                   and run["path"] == WORKFLOW and run["head_branch"] == "main" and run["event"] == "workflow_dispatch",
+                   "The predecessor was not published from this protected workflow")
+              jobs = api(f'actions/runs/{link[1]}/attempts/{run["run_attempt"]}/jobs')
+              need(any(job["id"] == int(link[2]) and job["name"] == "deploy" and job["conclusion"] == "success"
+                       for job in jobs["jobs"]), "The predecessor's linked deploy job did not pass")
+              for snapshot in history[1:]:
+                  states = api(f'deployments/{snapshot["id"]}/statuses?per_page=1')
+                  need(states and states[0]["state"] not in {"queued", "pending", "in_progress", "waiting"},
+                       "Overlapping Pages deployment")
+              return latest["id"]
+
+
+          def staging_branch(first, last):
+              return f"pages-actions-preflight-{first}-{last}"
+
+
+          def staged_evidence(run_id, expected_record):
+              run = api(f"actions/runs/{run_id}")
+              need(run["name"] == WORKFLOW_NAME and run["path"] == WORKFLOW and
+                   run["head_branch"] == staging_branch(expected_record["first"], expected_record["last"]) and run["event"] == "push"
+                   and run["status"] == "completed" and run["conclusion"] == "success",
+                   "The stated isolated workflow run did not pass")
+              jobs = api(f'actions/runs/{run_id}/attempts/{run["run_attempt"]}/jobs')["jobs"]
+              need(sorted((job["name"], job["conclusion"]) for job in jobs) ==
+                   [("build", "success"), ("deploy", "skipped")], "Staging build and deploy states differ")
+              results = api(f"actions/runs/{run_id}/artifacts?per_page=100")["artifacts"]
+              candidates = [artifact for artifact in results if artifact["name"] == "pages-validation-evidence"]
+              need(len(candidates) == 1 and not any(a["name"] == "github-pages" for a in results),
+                   "Staging must retain validation evidence and no deployment artifact")
+              artifact, = candidates
+              need(not artifact["expired"] and artifact["workflow_run"]["id"] == run_id and
+                   artifact["workflow_run"]["head_sha"] == run["head_sha"] and
+                   0 < artifact["size_in_bytes"] < 2_000_000, "Wrong staging artifact")
+              with TemporaryDirectory() as temporary:
+                  path = Path(temporary) / "proof.zip"
+                  api(f'actions/artifacts/{artifact["id"]}/zip', path)
+                  content = path.read_bytes()
+                  need(len(content) == artifact["size_in_bytes"] and
+                       artifact["digest"] == "sha256:" + hashlib.sha256(content).hexdigest(), "Wrong staging ZIP bytes")
+                  with ZipFile(path) as archive:
+                      members = archive.infolist()
+                      need({item.filename for item in members} == {"build.json", "reading.json", "output-manifest.json"}
+                           and len(members) == 3 and sum(item.file_size for item in members) < 16_000_000,
+                           "Unexpected staging archive")
+                      build = json.loads(archive.read("build.json"))
+                      reading = json.loads(archive.read("reading.json"))["results"]
+                      manifest = json.loads(archive.read("output-manifest.json"))
+              need(build["release_route"] == expected_record and build["control_revision"] == run["head_sha"] and
+                   build["github_run_id"] == str(run_id) and build["github_run_attempt"] == str(run["run_attempt"])
+                   and workflow_identity(run["head_sha"]) == expected_record["workflow_blob"], "Staging release provenance differs")
+              first, last = expected_record["first"], expected_record["last"]
+              screens = {(number, width) for number in range(first - 1, last + 1)
+                         for width in (320, 375, 390, 430, 1280)}
+              need(len(reading) == len(screens) and {(item["episode"], item["width"]) for item in reading} == screens
+                   and sum(bool(item["bookmark"]) for item in reading) == last - first + 1
+                   and all(item["originalToggle"] and item["passageTargets"] for item in reading), "Staged reader evidence differs")
+              need(build["file_count"] == len(manifest) and build["file_bytes"] == sum(row["bytes"] for row in manifest.values())
+                   and isinstance(build["tar_bytes"], int) and build["file_bytes"] <= build["tar_bytes"] <= 1_000_000_000,
+                   "Staging package measurements differ")
+              Path("expected-stage-output.json").write_text(json.dumps(manifest, sort_keys=True) + "\n", encoding="utf-8")
+              return {"id": artifact["id"], "digest": artifact["digest"], "run": run_id}
+
+
+          def main():
+              ref, current = os.environ["GITHUB_REF"], os.environ["GITHUB_SHA"]
+              event = os.environ["GITHUB_EVENT_NAME"]
+              deploying = event == "workflow_dispatch" and os.environ["DEPLOY"] == "true"
+              need(os.environ["GITHUB_REPOSITORY"] == REPO and digest(current, 40), "Wrong repository or revision")
+              if deploying:
+                  need(os.environ["EXPECTED_REVISION"] == current, "Dispatch revision moved")
+                  raw = os.environ["RELEASE_SPEC"]
+              else:
+                  need(event == "push" and ref.startswith("refs/heads/pages-actions-preflight-"), "Wrong staging event")
+                  stage_input = api(f"contents/{STAGE_SPEC}?ref={current}")
+                  need(stage_input["encoding"] == "base64" and 0 < stage_input["size"] < 16_000, "Wrong staging release specification")
+                  raw = base64.b64decode(stage_input["content"]).decode()
+              request, additions, changes = request_from_text(raw)
+              expected_ref = MAIN_REF if deploying else f'refs/heads/{staging_branch(request["first"], request["last"])}'
+              need(ref == expected_ref, "This ref cannot do the requested operation")
+              need(bool(request["staging_run"]) == deploying and (deploying or request["workflow_pr"] is None),
+                   "Production requires the isolated successful run ID and stage cannot authorize a workflow merge")
+              source = request["previous_build_revision"]
+              previous = request["previous_main"]
+              commit(previous)
+              if source != previous:
+                  commit(source)
+                  need(compare(source, previous) in ({WORKFLOW: "added"}, {WORKFLOW: "modified"}),
+                       "Previous Jekyll build and Q10 publication had different content")
+              prior_id = prior_deployed(previous)
+
+              pr, manuscript, review = approved_merge(request["manuscript_pr"], previous)
+              need(pr["head"]["ref"] == f'release/azumakagami-{request["first"]}-{request["last"]}', "Wrong ordered PR head")
+              need(manuscript["tree"]["sha"] == request["candidate_tree"], "Protected manuscript differs from the sealed formal candidate tree")
+              approved = manuscript["sha"]
+              delta = compare(previous, approved)
+              need(delta == {**{path: "added" for path in additions}, **{path: "modified" for path in changes}},
+                   "Protected manuscript changed paths differ from the reviewed scope")
+              main = api("branches/main")
+              need(main["protected"] and main["commit"]["commit"]["verification"]["verified"], "Main is not signed and protected")
+              if deploying:
+                  need(main["commit"]["sha"] == current, "Production revision is no longer main")
+                  if approved != current:
+                      need(request["workflow_pr"] is not None, "Control-only merge requires its own reviewed PR")
+                      _, control, _ = approved_merge(request["workflow_pr"], approved, signed_head=True)
+                      need(control["sha"] == current and compare(approved, current) == {WORKFLOW: "modified"},
+                           "Production control does not contain exactly the approved workflow change")
+                  else:
+                      need(request["workflow_pr"] is None, "The reviewed manuscript is already main")
+              else:
+                  need(main["commit"]["sha"] == approved, "Stage after the exclusive manuscript merge")
+                  commit(current)
+                  staging_delta = compare(approved, current)
+                  need(staging_delta in ({STAGE_SPEC: "added"}, {STAGE_SPEC: "added", WORKFLOW: "modified"}),
+                       "Staging revision may add only its isolated spec and optionally change the workflow")
+
+              route = dict(request)
+              del route["staging_run"]
+              del route["workflow_pr"]
+              route.update(workflow_blob=workflow_identity(current), manuscript_revision=approved,
+                           manuscript_tree=manuscript["tree"]["sha"], approval_review_id=review["id"],
+                           previous_deployment_id=prior_id)
+              evidence = staged_evidence(request["staging_run"], route) if deploying else None
+              Path("release-route.json").write_text(json.dumps(route, sort_keys=True) + "\n", encoding="utf-8")
+              Path("release-staging.json").write_text(json.dumps(evidence, sort_keys=True) + "\n", encoding="utf-8")
+              with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as outputs:
+                  print(f"previous_content={previous}", f"previous_build_revision={source}",
+                        f"approved_content={approved}", f"approved_tree={manuscript['tree']['sha']}",
+                        f"first={request['first']}", f"last={request['last']}", f"prior_deployment={prior_id}", sep="\n", file=outputs)
+
+
+          if __name__ == "__main__":
+              try:
+                  main()
+              except (ValueError, KeyError, TypeError, subprocess.SubprocessError) as error:
+                  print(f"Release gate failed: {error}", file=sys.stderr)
+                  sys.exit(1)
+          PYTHON_GATE
 
       - name: Check out last verified and approved content
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: ${{ env.PREVIOUS_CONTENT }}
+          ref: ${{ steps.release.outputs.previous_content }}
           path: baseline
           persist-credentials: false
       - name: Check out approved manuscript tree
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
         with:
-          ref: ${{ env.APPROVED_CONTENT }}
+          ref: ${{ steps.release.outputs.approved_content }}
           path: candidate
           persist-credentials: false
       - name: Configure the existing Pages site without changing source settings
@@ -79,24 +340,32 @@ jobs:
         with:
           source: ./baseline
           destination: ./previous-site
-          build_revision: ${{ env.PREVIOUS_CONTENT }}
+          build_revision: ${{ steps.release.outputs.previous_build_revision }}
           verbose: false
       - name: Build the approved Pages output
         uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697
         with:
           source: ./candidate
           destination: ./site
-          build_revision: ${{ env.APPROVED_CONTENT }}
+          build_revision: ${{ steps.release.outputs.approved_content }}
           verbose: false
 
       - name: Compare output, approved changes, image bytes and package size
+        env:
+          PREVIOUS_CONTENT: ${{ steps.release.outputs.previous_content }}
+          PREVIOUS_BUILD_REVISION: ${{ steps.release.outputs.previous_build_revision }}
+          APPROVED_CONTENT: ${{ steps.release.outputs.approved_content }}
+          APPROVED_TREE: ${{ steps.release.outputs.approved_tree }}
+          FIRST: ${{ steps.release.outputs.first }}
+          LAST: ${{ steps.release.outputs.last }}
         run: |
           set -euo pipefail
           [[ "$(git -C baseline rev-parse HEAD)" == "$PREVIOUS_CONTENT" ]]
           [[ "$(git -C candidate rev-parse HEAD)" == "$APPROVED_CONTENT" ]]
           [[ "$(git -C candidate rev-parse 'HEAD^{tree}')" == "$APPROVED_TREE" ]]
           mkdir -p proof
-          tar --dereference --hard-dereference --directory site             --exclude=.git --exclude=.github -cf "$RUNNER_TEMP/kuranpo-pages.tar" .
+          tar --dereference --hard-dereference --directory site \
+            --exclude=.git --exclude=.github -cf "$RUNNER_TEMP/kuranpo-pages.tar" .
           export TAR_BYTES="$(stat -c %s "$RUNNER_TEMP/kuranpo-pages.tar")"
           rm "$RUNNER_TEMP/kuranpo-pages.tar"
           python3 - <<'PY'
@@ -131,7 +400,10 @@ jobs:
           changes = sorted(name for name in old_paths & new_paths if baseline[name] != candidate[name])
           losses = sorted(old_paths - new_paths)
           assert not losses, losses
-          authorized = {name for name in set(new_tree)|set(old_tree) if old_tree.get(name)!=new_tree.get(name)}
+          route = json.loads(Path('release-route.json').read_bytes())
+          staging = json.loads(Path('release-staging.json').read_bytes())
+          authorized = {name for name in set(new_tree) | set(old_tree) if old_tree.get(name) != new_tree.get(name)}
+          assert authorized == set(route['paths']), sorted(authorized ^ set(route['paths']))
           unexpected = (set(additions)|set(changes))-authorized
           metadata_only = []
           unresolved = []
@@ -151,7 +423,7 @@ jobs:
                   text = re.sub(quoted_query, r'\g<1>BUILD_REVISION', text)
                   return re.sub(r'(github\.com/djnaoyaman/kuranpo/(?:edit|blob|tree)/)' + revision + r'(?=/)',
                                 r'\g<1>BUILD_REVISION', text)
-              fixed = (normalized(old, os.environ['PREVIOUS_CONTENT']), normalized(new, os.environ['APPROVED_CONTENT']))
+              fixed = (normalized(old, os.environ['PREVIOUS_BUILD_REVISION']), normalized(new, os.environ['APPROVED_CONTENT']))
               if fixed[0]==fixed[1]:
                   metadata_only.append(name)
               else:
@@ -163,9 +435,17 @@ jobs:
                       print('Unresolved generated-page comparison', *(line[:300] for line in islice(diagnostic, 20)), sep='\n')
           assert not unresolved, unresolved
           assert not [name for name in changes if Path(name).suffix.lower() in {'.png','.jpg','.jpeg','.webp','.svg','.gif'}], changes
-          new_articles = [f'azumakagami/{n}.html' for n in range(1264,1294)]
+          first, last = int(os.environ['FIRST']), int(os.environ['LAST'])
+          new_articles = [f'azumakagami/{number}.html' for number in range(first, last + 1)]
+          expected_old = {f'azumakagami/{number:03}.html' for number in range(1, first)}
+          existing_numbered = {name for name in baseline if re.fullmatch(r'azumakagami/\d+\.html', name)}
+          all_numbered = {name for name in candidate if re.fullmatch(r'azumakagami/\d+\.html', name)}
+          assert expected_old == existing_numbered, sorted(expected_old ^ existing_numbered)
+          assert expected_old | set(new_articles) == all_numbered, sorted((expected_old | set(new_articles)) ^ all_numbered)
           assert set(new_articles) <= set(additions), additions
-          assert 'azumakagami/1263.html' in candidate and 'azumakagami/1294.html' not in candidate
+          if staging is not None:
+              staged = json.loads(Path('expected-stage-output.json').read_bytes())
+              assert candidate == staged, sorted(name for name in set(candidate) | set(staged) if candidate.get(name) != staged.get(name))
           for name in new_articles:
               text = (Path('site')/name).read_text()
               assert '原文と底本を見る' in text and 'data-passage' in text and '<ruby>' in text, name
@@ -173,12 +453,12 @@ jobs:
 
           total = sum(item['bytes'] for item in candidate.values())
           tar_bytes = int(os.environ['TAR_BYTES'])
-          assert 0 < total <= 1_000_000_000, total
-          assert tar_bytes >= total, tar_bytes
+          assert 0 < total <= tar_bytes <= 1_000_000_000, (total, tar_bytes)
           proof = {
               'control_revision': os.environ['GITHUB_SHA'], 'approved_content': os.environ['APPROVED_CONTENT'],
               'previous_content': os.environ['PREVIOUS_CONTENT'], 'approved_tree': os.environ['APPROVED_TREE'],
-              'github_run_id': os.environ['GITHUB_RUN_ID'], 'file_bytes': total, 'tar_bytes': tar_bytes,
+              'github_run_id': os.environ['GITHUB_RUN_ID'], 'github_run_attempt': os.environ['GITHUB_RUN_ATTEMPT'],
+              'release_route': route, 'matching_staging_artifact': staging, 'file_bytes': total, 'tar_bytes': tar_bytes,
               'file_count': len(candidate), 'retained_path_count': len(baseline),
               'new_files': additions, 'changed_approved_files': sorted(set(changes)-set(metadata_only)),
               'generated_markdown_build_revision_only': metadata_only,
@@ -197,6 +477,9 @@ jobs:
           npx --no-install playwright install --with-deps chromium
       - name: Verify reading and the first and last published routes
         timeout-minutes: 7
+        env:
+          FIRST: ${{ steps.release.outputs.first }}
+          LAST: ${{ steps.release.outputs.last }}
         run: |
           set -euo pipefail
           mkdir -p "$RUNNER_TEMP/serve"
@@ -209,6 +492,8 @@ jobs:
           const fs = require('node:fs');
           const {chromium} = require(process.cwd() + '/candidate/node_modules/@playwright/test');
           const base = 'http://127.0.0.1:8123/kuranpo/azumakagami/';
+          const first = Number(process.env.FIRST);
+          const last = Number(process.env.LAST);
           async function main() {
             const browser = await chromium.launch();
             const results = [];
@@ -220,7 +505,7 @@ jobs:
                 const page = await context.newPage();
                 const errors = [];
                 page.on('pageerror', error => errors.push(error.message));
-                for (let n = 1263; n <= 1293; n++) {
+                for (let n = first - 1; n <= last; n++) {
                   const response = await page.goto(base+n+'.html');
                   assert.equal(response.status(), 200);
                   const title = page.locator('article h1');
@@ -238,7 +523,7 @@ jobs:
                   assert.ok(noOverflow, `overflow ${n} at ${width}`);
                   assert.deepEqual(errors, []);
                   let bookmark = false;
-                  if (width === 390 && n >= 1264) {
+                  if (width === 390 && n >= first) {
                     const mark = page.locator('#p-01 button.mark');
                     assert.equal(await mark.getAttribute('aria-pressed'), 'false');
                     await mark.press('Enter');
@@ -255,7 +540,7 @@ jobs:
                 if (width === 390) {
                   const panel = page.locator('details#bookmarks');
                   if (await panel.getAttribute('open') === null) await panel.locator('summary').press('Enter');
-                  const target = base + '1264.html?reading=bookmark#p-01';
+                  const target = base + first + '.html?reading=bookmark#p-01';
                   await page.locator('#bookmarks [data-marks] a[href="' + target + '"]').click();
                   await page.waitForURL(target);
                   assert.ok(await page.locator('#p-01').isVisible());
@@ -265,7 +550,7 @@ jobs:
             } finally {
               await browser.close();
             }
-            assert.equal(results.length, 155);
+            assert.equal(results.length, (last - first + 2) * widths.length);
             fs.writeFileSync('proof/reading.json', JSON.stringify({results},null,2)+'\n');
           }
           main().catch(error=>{console.error(error);process.exitCode=1;});
@@ -292,6 +577,7 @@ jobs:
     timeout-minutes: 12
     permissions:
       contents: read
+      deployments: read
       pages: write
       id-token: write
     environment:
@@ -301,9 +587,18 @@ jobs:
       - name: Recheck main and Pages source before publishing
         env:
           GH_TOKEN: ${{ github.token }}
+          PREVIOUS_DEPLOYMENT: ${{ needs.build.outputs.previous_deployment }}
         run: |
+          set -euo pipefail
           gh api "repos/$GITHUB_REPOSITORY/branches/main" |
             jq -e --arg sha "$GITHUB_SHA" '.protected and .commit.sha==$sha and .commit.commit.verification.verified'
           gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type | grep -Fx workflow
+          previous="$(
+            gh api "repos/$GITHUB_REPOSITORY/deployments?environment=github-pages&per_page=5" |
+              jq -er --arg sha "$GITHUB_SHA" 'map(select(.sha != $sha))[0].id'
+          )"
+          test "$previous" = "$PREVIOUS_DEPLOYMENT"
+          gh api "repos/$GITHUB_REPOSITORY/deployments/$previous/statuses?per_page=1" |
+            jq -e '.[0].state == "success"'
       - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
         id: deployment

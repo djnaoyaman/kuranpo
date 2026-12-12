@@ -1,0 +1,243 @@
+{
+  "number": 1536,
+  "title": "将軍家が歯をわずらい、京に薬を求める",
+  "sections": [
+    {
+      "date": "八月二十二日",
+      "heading": "八月二十二日",
+      "weather": "庚戌",
+      "source_start": 13845,
+      "source_end": 13846,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は少し具合が悪く、歯をわずらわれたという。",
+          "source_ids": [
+            13845
+          ],
+          "source_spans": [
+            {
+              "source_id": 13845,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そのため、<ruby>雑色<rt>ぞうしき</rt></ruby>を京へ遣わし、よい薬を探させたという。",
+          "source_ids": [
+            13845,
+            13846
+          ],
+          "source_spans": [
+            {
+              "source_id": 13845,
+              "start": 23,
+              "end": 25
+            },
+            {
+              "source_id": 13846,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「歯労」は歯の不調とした。この日条には薬の名や、入手・服用したことは記されない。",
+    "八月二十二日の干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/610\">底本610コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が歯をわずらい、京に薬を求める",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月二十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月二十二日",
+  "date_label": "建久五年（一一九四）八月二十二日",
+  "summary": "将軍家が歯をわずらわれ、雑色を京都へ遣わしてよい薬を探させたという。",
+  "source_start": 13845,
+  "source_end": 13846,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "610右77頁8〜9列の廿二日庚戌、聊御不例、御齒勞、雑色上洛、良藥を実見。",
+      "target_snapshot": "versions/1536-01-before.json",
+      "target": "86645a7048ee306bf7f2426b9bc6b44a0a0e9506529c8f0d48bef1eeac39c526",
+      "result_snapshot": "versions/1536-01-after.json",
+      "result_sha256": "86645a7048ee306bf7f2426b9bc6b44a0a0e9506529c8f0d48bef1eeac39c526"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "歯の不調と、雑色を京へ遣わして薬を探させたことを二段にした。",
+      "target_snapshot": "versions/1536-02-before.json",
+      "target": "86645a7048ee306bf7f2426b9bc6b44a0a0e9506529c8f0d48bef1eeac39c526",
+      "result_snapshot": "versions/1536-02-after.json",
+      "result_sha256": "1807e001f4920d5c24fe066514c66860e86e4bdd1667d64cdc085194bdb33d81"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原文の二つの云云の位置を確認し、「依之」を第二段へ入れた。",
+      "target_snapshot": "versions/1536-03-before.json",
+      "target": "1807e001f4920d5c24fe066514c66860e86e4bdd1667d64cdc085194bdb33d81",
+      "result_snapshot": "versions/1536-03-after.json",
+      "result_sha256": "1807e001f4920d5c24fe066514c66860e86e4bdd1667d64cdc085194bdb33d81"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御齒勞は歯の不調を告げる。特定の病名は補わなかった。",
+      "target_snapshot": "versions/1536-04-before.json",
+      "target": "1807e001f4920d5c24fe066514c66860e86e4bdd1667d64cdc085194bdb33d81",
+      "result_snapshot": "versions/1536-04-after.json",
+      "result_sha256": "0c5f7c83a0caca1dcd5b2380dbd83f0fb2f5c2414b31d5307ee0d39a4313a245"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "上洛は雑色の行動。将軍家本人が京に出向いたわけではない。",
+      "target_snapshot": "versions/1536-05-before.json",
+      "target": "0c5f7c83a0caca1dcd5b2380dbd83f0fb2f5c2414b31d5307ee0d39a4313a245",
+      "result_snapshot": "versions/1536-05-after.json",
+      "result_sha256": "0c5f7c83a0caca1dcd5b2380dbd83f0fb2f5c2414b31d5307ee0d39a4313a245"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "良藥を「よい薬」、尋を「探させた」として当時の行動を平易にした。",
+      "target_snapshot": "versions/1536-06-before.json",
+      "target": "0c5f7c83a0caca1dcd5b2380dbd83f0fb2f5c2414b31d5307ee0d39a4313a245",
+      "result_snapshot": "versions/1536-06-after.json",
+      "result_sha256": "ddfd8d1af5fac584d7d9c840e6e0c51d72e54ffdfc6b0e694c3db0fbcc6d7584"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "庚戌の読みを暦表で照合。原文の雑色は字の表記を保った。 底本13846の「雜色上洛」と既刊第547話の辞書典拠控えの職名「雑色【ぞうしき】」を照合。",
+      "target_snapshot": "versions/1536-07-before.json",
+      "target": "ddfd8d1af5fac584d7d9c840e6e0c51d72e54ffdfc6b0e694c3db0fbcc6d7584",
+      "result_snapshot": "versions/1536-07-after.json",
+      "result_sha256": "522face5ee4c8b9e572eedebfeaa66152ae304e0fff4bae8c564aabb5ac8c53b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に歯と京の薬を示し、調達の結果が記されない範囲を注で示した。",
+      "target_snapshot": "versions/1536-08-before.json",
+      "target": "522face5ee4c8b9e572eedebfeaa66152ae304e0fff4bae8c564aabb5ac8c53b",
+      "result_snapshot": "versions/1536-08-after.json",
+      "result_sha256": "0c4499f59be39c7471cd322ac486daa9d2600a5657b12f6bc8828d254ef88664"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "探す仰せと入手・使用の実績を区別し、二つの云云を反映した。",
+      "target_snapshot": "versions/1536-09-before.json",
+      "target": "0c4499f59be39c7471cd322ac486daa9d2600a5657b12f6bc8828d254ef88664",
+      "result_snapshot": "versions/1536-09-after.json",
+      "result_sha256": "8a3905f9bbbd9f8d6c156b83e6be1909c67281fb2f273dd7d55e1b1c451e112f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "38字を二段と照合し、次の廿六日の快方をこの日には書き足さなかった。",
+      "target_snapshot": "versions/1536-10-before.json",
+      "target": "8a3905f9bbbd9f8d6c156b83e6be1909c67281fb2f273dd7d55e1b1c451e112f",
+      "result_snapshot": "versions/1536-10-after.json",
+      "result_sha256": "8a3905f9bbbd9f8d6c156b83e6be1909c67281fb2f273dd7d55e1b1c451e112f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "雑色",
+      "reading": "ぞうしき",
+      "source_id": 13846,
+      "canvas": 610,
+      "source": "https://kotobank.jp/word/%E9%9B%91%E8%89%B2-89393",
+      "source_snapshot": "references/dict-雑色.html",
+      "source_sha256": "94d8124488ed35ed796620ecce8ed8a4088b5300232f3da072440527a94d5ec4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本13846の「雜色上洛」と既刊第547話の辞書典拠控えの職名「雑色【ぞうしき】」を照合。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13845,
+      "canvas": 610,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 13845,
+      "canvas": 610,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8a3905f9bbbd9f8d6c156b83e6be1909c67281fb2f273dd7d55e1b1c451e112f",
+  "image": {
+    "file": "1536-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "京へよい薬を探しに行かせたと伝わる（容器の想像図）。",
+    "alt": "木の台に編んだ籠と紐で結んだ包み、布を掛けた容器が並ぶ。くらんぽ版『吾妻鏡』第1536話の挿絵",
+    "focus_y": 0.51
+  },
+  "scan_verification": {
+    "scans": [
+      610
+    ],
+    "scan_sha256": {
+      "610": "685e0b1af0e51c69b97a1600f19ad90765947e85177be329d9b28bd0d7f9d089"
+    },
+    "evidence_file": "1536-facsimile-review.md",
+    "evidence_sha256": "4adb8bed3306e32f28dc36fb74729a66bad181bbd49c2774d6d6c4e49c2ad537",
+    "findings": "610右77頁8〜9列の廿二日庚戌、聊御不例、御齒勞、雑色上洛、良藥を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c9d30e0a0bea4463a792340f010603dc346f8eea9ab54225faa7a06f0c00186d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

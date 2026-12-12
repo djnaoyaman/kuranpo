@@ -1,0 +1,255 @@
+{
+  "number": 1546,
+  "title": "将軍家が鶴岡宮へ参り、御供の役を勤めさせる",
+  "sections": [
+    {
+      "date": "閏八月十五日",
+      "heading": "閏八月十五日",
+      "weather": "壬申",
+      "source_start": 13896,
+      "source_end": 13897,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は<ruby>鶴岡<rt>つるがおか</rt></ruby>の宮にお参りになり、みずから「<ruby>御供<rt>ごくう</rt></ruby>の<ruby>役送<rt>やくそう</rt></ruby>」を勤めさせたという。",
+          "source_ids": [
+            13896,
+            13897
+          ],
+          "source_spans": [
+            {
+              "source_id": 13896,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13897,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では「御供」に「ゴクウ」、「役送」に「ヤクサウ」の傍訓がある。役送がどんな務めで、誰が勤めたかはこの日条には出ない。",
+    "閏八月十五日の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612\">底本612コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が鶴岡宮へ参り、御供の役を勤めさせる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）閏八月十五日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年閏八月十五日",
+  "date_label": "建久五年（一一九四）閏八月十五日",
+  "summary": "将軍家は鶴岡宮に参り、みずから「御供の役送」を勤めさせたという。",
+  "source_start": 13896,
+  "source_end": 13897,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "612右81頁11〜12列の十五日壬申と将軍家の鶴岡宮参詣を実見。",
+      "target_snapshot": "versions/1546-01-before.json",
+      "target": "86615e651a4e430764aa42c5a1022b54184ade48e9b2c97d59a1c07f74a716c1",
+      "result_snapshot": "versions/1546-01-after.json",
+      "result_sha256": "86615e651a4e430764aa42c5a1022b54184ade48e9b2c97d59a1c07f74a716c1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣と「御供の役送」の動きを一段にした。",
+      "target_snapshot": "versions/1546-02-before.json",
+      "target": "86615e651a4e430764aa42c5a1022b54184ade48e9b2c97d59a1c07f74a716c1",
+      "result_snapshot": "versions/1546-02-after.json",
+      "result_sha256": "9b56eacd55cb5edc1222f343da2e2b87617680d8430d377ce5217b702435e4c1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御供と役送が列をまたぐことを確認。",
+      "target_snapshot": "versions/1546-03-before.json",
+      "target": "9b56eacd55cb5edc1222f343da2e2b87617680d8430d377ce5217b702435e4c1",
+      "result_snapshot": "versions/1546-03-after.json",
+      "result_sha256": "9b56eacd55cb5edc1222f343da2e2b87617680d8430d377ce5217b702435e4c1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「自令勤」は、みずから勤めさせたと使役を残した。",
+      "target_snapshot": "versions/1546-04-before.json",
+      "target": "9b56eacd55cb5edc1222f343da2e2b87617680d8430d377ce5217b702435e4c1",
+      "result_snapshot": "versions/1546-04-after.json",
+      "result_sha256": "c069a739c46a07b1e5cb22c9acf2f786a2c855757776b6f6e170c594aa2499b8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御供の「ゴクウ」、役送の「ヤクサウ」を傍訓で再確認。",
+      "target_snapshot": "versions/1546-05-before.json",
+      "target": "c069a739c46a07b1e5cb22c9acf2f786a2c855757776b6f6e170c594aa2499b8",
+      "result_snapshot": "versions/1546-05-after.json",
+      "result_sha256": "c069a739c46a07b1e5cb22c9acf2f786a2c855757776b6f6e170c594aa2499b8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "務めを一語に決めず、本文では原語を保った。",
+      "target_snapshot": "versions/1546-06-before.json",
+      "target": "c069a739c46a07b1e5cb22c9acf2f786a2c855757776b6f6e170c594aa2499b8",
+      "result_snapshot": "versions/1546-06-after.json",
+      "result_sha256": "33ac1c6768b8b851aa4f105d7c98d1ea9e178530f896efb3203d3d39492c5220"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "放生会や名簿を補う根拠がこの日の二列にないことを確認。",
+      "target_snapshot": "versions/1546-07-before.json",
+      "target": "33ac1c6768b8b851aa4f105d7c98d1ea9e178530f896efb3203d3d39492c5220",
+      "result_snapshot": "versions/1546-07-after.json",
+      "result_sha256": "143cc6fcb85076cb5e6e505b215d7de92c96447115cceee47893b1ddc180feec"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を役送の原語を読まずにも行為がつかめる範囲にした。",
+      "target_snapshot": "versions/1546-08-before.json",
+      "target": "143cc6fcb85076cb5e6e505b215d7de92c96447115cceee47893b1ddc180feec",
+      "result_snapshot": "versions/1546-08-after.json",
+      "result_sha256": "b9a98be6dd607827b3168f415f93a92a199d1415b4a4cdd2da043fcfcc721c4e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "云云は「という」で残し、文を一息で読める長さにした。",
+      "target_snapshot": "versions/1546-09-before.json",
+      "target": "b9a98be6dd607827b3168f415f93a92a199d1415b4a4cdd2da043fcfcc721c4e",
+      "result_snapshot": "versions/1546-09-after.json",
+      "result_sha256": "7c418f27f16d9f6dcbaa8882de18224203ceb480df3cbbdc91f78c5cab76f92b"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全28字と、次日条の左頁頭への移りを確認。",
+      "target_snapshot": "versions/1546-10-before.json",
+      "target": "7c418f27f16d9f6dcbaa8882de18224203ceb480df3cbbdc91f78c5cab76f92b",
+      "result_snapshot": "versions/1546-10-after.json",
+      "result_sha256": "7c418f27f16d9f6dcbaa8882de18224203ceb480df3cbbdc91f78c5cab76f92b"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13896,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ツルガヲカ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "御供",
+      "reading": "ごくう",
+      "source_id": 13896,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ゴクウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "役送",
+      "reading": "やくそう",
+      "source_id": 13897,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヤクサウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13896,
+      "canvas": 612,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 13896,
+      "canvas": 612,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "7c418f27f16d9f6dcbaa8882de18224203ceb480df3cbbdc91f78c5cab76f92b",
+  "image": {
+    "file": "1546-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家は鶴岡の宮にお参りになった（参詣の想像図）。",
+    "alt": "木立の奥に静かな社の屋根が見え、手前に石の段が続いている。くらんぽ版『吾妻鏡』第1546話の挿絵",
+    "focus_y": 0.51
+  },
+  "scan_verification": {
+    "scans": [
+      612
+    ],
+    "scan_sha256": {
+      "612": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21"
+    },
+    "evidence_file": "1546-facsimile-review.md",
+    "evidence_sha256": "06282eaaec59419e8541025187791df968fde52255ee4872a5098a82938bd914",
+    "findings": "612右81頁11〜12列の十五日壬申と将軍家の鶴岡宮参詣を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ee33f1507df24e4fd7727da382fa147040bb4d0a978e29d0f3fb35dc523ca25b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

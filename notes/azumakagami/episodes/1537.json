@@ -1,0 +1,256 @@
+{
+  "number": 1537,
+  "title": "将軍家が右武衛を伴って参詣し、川辺を歩く",
+  "sections": [
+    {
+      "date": "八月二十六日",
+      "heading": "八月二十六日",
+      "weather": "甲寅",
+      "source_start": 13847,
+      "source_end": 13848,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "お体の具合がよくなられたので、将軍家は右武衛を伴い、<ruby>勝長寿院<rt>しょうちょうじゅいん</rt></ruby>や<ruby>永福寺<rt>ようふくじ</rt></ruby>などにお参りになった。",
+          "source_ids": [
+            13847,
+            13848
+          ],
+          "source_spans": [
+            {
+              "source_id": 13847,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13848,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その後、多古江の川辺を散策された。",
+          "source_ids": [
+            13848
+          ],
+          "source_spans": [
+            {
+              "source_id": 13848,
+              "start": 10,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "右武衛はこの記事の呼称。前の二十二日条には歯の不調と薬を探したことがあるが、この日条は具合がよくなったことを記す。",
+    "八月二十六日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/610\">底本610コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が右武衛を伴って参詣し、川辺を歩く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月二十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月二十六日",
+  "date_label": "建久五年（一一九四）八月二十六日",
+  "summary": "将軍家は快方に向かい、右武衛を伴って勝長寿院や永福寺などに参詣した。その後、多古江の川辺を散策された。",
+  "source_start": 13847,
+  "source_end": 13848,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "610右77頁10〜11列を実見。廿六日甲寅、御不例減氣、相具右武衛、御／參、寺名と多古江河辺を確認。",
+      "target_snapshot": "versions/1537-01-before.json",
+      "target": "0f11c7552e0f35447356d7058e418cbb0a2c13f6dc564985dfd7de86beb80898",
+      "result_snapshot": "versions/1537-01-after.json",
+      "result_sha256": "0f11c7552e0f35447356d7058e418cbb0a2c13f6dc564985dfd7de86beb80898"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "快方と参詣を第一段、次に続く川辺の行動を第二段にした。",
+      "target_snapshot": "versions/1537-02-before.json",
+      "target": "0f11c7552e0f35447356d7058e418cbb0a2c13f6dc564985dfd7de86beb80898",
+      "result_snapshot": "versions/1537-02-after.json",
+      "result_sha256": "1bb0b814feb32ca29e0507ec4d156af63dd48b0858f506135e234ddc391af53e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御と參が列をまたぎ、列中の「等」が二寺以外も含むことを照合した。",
+      "target_snapshot": "versions/1537-03-before.json",
+      "target": "1bb0b814feb32ca29e0507ec4d156af63dd48b0858f506135e234ddc391af53e",
+      "result_snapshot": "versions/1537-03-after.json",
+      "result_sha256": "1bb0b814feb32ca29e0507ec4d156af63dd48b0858f506135e234ddc391af53e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "減氣を具合がよくなられたとし、すっかり治った日とは特定しない。",
+      "target_snapshot": "versions/1537-04-before.json",
+      "target": "1bb0b814feb32ca29e0507ec4d156af63dd48b0858f506135e234ddc391af53e",
+      "result_snapshot": "versions/1537-04-after.json",
+      "result_sha256": "999cf418ba4336e9c221998944866be52a93457891870d7fec025f876cbc1176"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "勝長壽院と永福寺の刻字、次逍遥と多古江の位置を再照合した。",
+      "target_snapshot": "versions/1537-05-before.json",
+      "target": "999cf418ba4336e9c221998944866be52a93457891870d7fec025f876cbc1176",
+      "result_snapshot": "versions/1537-05-after.json",
+      "result_sha256": "999cf418ba4336e9c221998944866be52a93457891870d7fec025f876cbc1176"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "逍遥を散策と訳して、参詣後の移動の順を明確にした。",
+      "target_snapshot": "versions/1537-06-before.json",
+      "target": "999cf418ba4336e9c221998944866be52a93457891870d7fec025f876cbc1176",
+      "result_snapshot": "versions/1537-06-after.json",
+      "result_sha256": "72700a06d2f894354cad84a42f2b614ad58b7bad3a7ccb271b4e8d62c2db0fbf"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "勝長寿院、永福寺と甲寅の読みを典拠で確認した。",
+      "target_snapshot": "versions/1537-07-before.json",
+      "target": "72700a06d2f894354cad84a42f2b614ad58b7bad3a7ccb271b4e8d62c2db0fbf",
+      "result_snapshot": "versions/1537-07-after.json",
+      "result_sha256": "6946cf991b84537fe6f55420774f77d00a78af238f2f5799273d807fe4499f3f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は本文の右武衛を保ち、実名や寺々の道順を補わなかった。",
+      "target_snapshot": "versions/1537-08-before.json",
+      "target": "6946cf991b84537fe6f55420774f77d00a78af238f2f5799273d807fe4499f3f",
+      "result_snapshot": "versions/1537-08-after.json",
+      "result_sha256": "28a5ae4582d0379e98a474bf5f696cd14d88bfef81ecaa3233e4a4cdafc5c8cc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前の日条で探した薬と、この日の快方の因果を推定しなかった。",
+      "target_snapshot": "versions/1537-09-before.json",
+      "target": "28a5ae4582d0379e98a474bf5f696cd14d88bfef81ecaa3233e4a4cdafc5c8cc",
+      "result_snapshot": "versions/1537-09-after.json",
+      "result_sha256": "537ab1639512063aa4d618badf4331de5949a7ad2423c8c2a1892c72727db491"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "41字の二段と、次の廿七日の金泥法華経との境を確かめた。",
+      "target_snapshot": "versions/1537-10-before.json",
+      "target": "537ab1639512063aa4d618badf4331de5949a7ad2423c8c2a1892c72727db491",
+      "result_snapshot": "versions/1537-10-after.json",
+      "result_sha256": "537ab1639512063aa4d618badf4331de5949a7ad2423c8c2a1892c72727db491"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "勝長寿院",
+      "reading": "しょうちょうじゅいん",
+      "source_id": 13848,
+      "canvas": 610,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/610",
+      "source_snapshot": "references/610.jpg",
+      "source_sha256": "685e0b1af0e51c69b97a1600f19ad90765947e85177be329d9b28bd0d7f9d089",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本セウチヤウジユインを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "永福寺",
+      "reading": "ようふくじ",
+      "source_id": 13848,
+      "canvas": 610,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/1471-reading-ledger.json",
+      "source_sha256": "3f303cf2e6a7e16502667247f0a66c833d35e25cd6217e327db32cb46930207e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本エウフクジと同巻の確認済みルビを照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13847,
+      "canvas": 610,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 13847,
+      "canvas": 610,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "537ab1639512063aa4d618badf4331de5949a7ad2423c8c2a1892c72727db491",
+  "image": {
+    "file": "1537-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "参詣の後、多古江の川辺を散策された（川辺の想像図）。",
+    "alt": "細い流れの向こうで、草に覆われた岸を二人の人物が歩く。くらんぽ版『吾妻鏡』第1537話の挿絵",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      610
+    ],
+    "scan_sha256": {
+      "610": "685e0b1af0e51c69b97a1600f19ad90765947e85177be329d9b28bd0d7f9d089"
+    },
+    "evidence_file": "1537-facsimile-review.md",
+    "evidence_sha256": "57d8743a132136212d18349bd88022d234c7b4d85b98fa410a98304258308753",
+    "findings": "610右77頁10〜11列を実見。廿六日甲寅、御不例減氣、相具右武衛、御／參、寺名と多古江河辺を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b765dc60a095e8828dee3ef7b9319dc43ea81fa1ddcbc93916eeb66529a5fd42",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,249 @@
+{
+  "number": 1550,
+  "title": "時定の遺領を子孫に領有させる沙汰",
+  "sections": [
+    {
+      "date": "閏八月二十八日",
+      "heading": "閏八月二十八日",
+      "weather": "乙酉",
+      "source_start": 13905,
+      "source_end": 13907,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "平六左衛門尉<ruby>時定<rt>ときさだ</rt></ruby>の遺領は、子孫に領有させることになった。",
+          "source_ids": [
+            13905,
+            13906
+          ],
+          "source_spans": [
+            {
+              "source_id": 13905,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13906,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "なお、もとの所領のうち、すでに知行されている土地がいくらかでもあれば、その地は早く返すべきだとのことだったという。",
+          "source_ids": [
+            13906,
+            13907
+          ],
+          "source_spans": [
+            {
+              "source_id": 13906,
+              "start": 6,
+              "end": 23
+            },
+            {
+              "source_id": 13907,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「遺跡」はこの条では相続の対象となる所領。「少々有知行事」は比較本と返り点に違いがあり、土地を知行していた人や対象となる地名は本文には記されない。",
+    "閏八月二十八日の干支は<ruby>乙酉<rt>きのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612\">底本612コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "時定の遺領を子孫に領有させる沙汰",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）閏八月二十八日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年閏八月二十八日",
+  "date_label": "建久五年（一一九四）閏八月二十八日",
+  "summary": "平六左衛門尉時定の遺領は子孫に継がせ、もとの所領のうち知行されている土地は早く返すようにとの沙汰があった。",
+  "source_start": 13905,
+  "source_end": 13907,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "612左82頁8〜10列を実見。廿八日乙酉、平六左衛門尉時定、遺跡、子孫領掌を確認。",
+      "target_snapshot": "versions/1550-01-before.json",
+      "target": "a252c6e278c36b56017674d7ab20db364a8bad0aa7a5c6cfd985a8e268a741a9",
+      "result_snapshot": "versions/1550-01-after.json",
+      "result_sha256": "a252c6e278c36b56017674d7ab20db364a8bad0aa7a5c6cfd985a8e268a741a9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "遺領の継承と旧所領の返還条件を二段にした。",
+      "target_snapshot": "versions/1550-02-before.json",
+      "target": "a252c6e278c36b56017674d7ab20db364a8bad0aa7a5c6cfd985a8e268a741a9",
+      "result_snapshot": "versions/1550-02-after.json",
+      "result_sha256": "fd731c2b94b257cad94b555f820f7d743dd26632bfa09728df0af8b512d58b00"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「尚本所領」と「少々有知行事」の字順を確認し、比較の返り点差を残した。",
+      "target_snapshot": "versions/1550-03-before.json",
+      "target": "fd731c2b94b257cad94b555f820f7d743dd26632bfa09728df0af8b512d58b00",
+      "result_snapshot": "versions/1550-03-after.json",
+      "result_sha256": "fd731c2b94b257cad94b555f820f7d743dd26632bfa09728df0af8b512d58b00"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "遺跡を所領の相続の意味の遺領とした。",
+      "target_snapshot": "versions/1550-04-before.json",
+      "target": "fd731c2b94b257cad94b555f820f7d743dd26632bfa09728df0af8b512d58b00",
+      "result_snapshot": "versions/1550-04-after.json",
+      "result_sha256": "164d379bc8e57898322fe4601590ee092dd9c176ccd6213288870925974f16bb"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「於其地者」の範囲が直前に知行されている土地に限られることを確認。",
+      "target_snapshot": "versions/1550-05-before.json",
+      "target": "164d379bc8e57898322fe4601590ee092dd9c176ccd6213288870925974f16bb",
+      "result_snapshot": "versions/1550-05-after.json",
+      "result_sha256": "164d379bc8e57898322fe4601590ee092dd9c176ccd6213288870925974f16bb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "少々を落とさず、わずかでもあれば返還する条件として表した。",
+      "target_snapshot": "versions/1550-06-before.json",
+      "target": "164d379bc8e57898322fe4601590ee092dd9c176ccd6213288870925974f16bb",
+      "result_snapshot": "versions/1550-06-after.json",
+      "result_sha256": "22997c6908c3a13949ceead4e6fbf032268be60599d1665e263e52cb38a51936"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時定の傍訓トキサダと乙酉を確認。",
+      "target_snapshot": "versions/1550-07-before.json",
+      "target": "22997c6908c3a13949ceead4e6fbf032268be60599d1665e263e52cb38a51936",
+      "result_snapshot": "versions/1550-07-after.json",
+      "result_sha256": "c50cd0acb3572ad5848babd054f44edb4f1505992d17a12ed320c865503906da"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題には相続の決定を置き、返す主体の個人名は推定しなかった。",
+      "target_snapshot": "versions/1550-08-before.json",
+      "target": "c50cd0acb3572ad5848babd054f44edb4f1505992d17a12ed320c865503906da",
+      "result_snapshot": "versions/1550-08-after.json",
+      "result_sha256": "56ff577d4130a437288d043a6fa120125c70f10c09e072d76fa52d520574263b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "主語のはっきりしない返付は土地を主題にして読みやすくした。",
+      "target_snapshot": "versions/1550-09-before.json",
+      "target": "56ff577d4130a437288d043a6fa120125c70f10c09e072d76fa52d520574263b",
+      "result_snapshot": "versions/1550-09-after.json",
+      "result_sha256": "a288024f96c8f62f84fa96b11a2f31eda54230d65bfcc533e4ebf7848c633315"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全53字と、後続する九月大の改月を確認。",
+      "target_snapshot": "versions/1550-10-before.json",
+      "target": "a288024f96c8f62f84fa96b11a2f31eda54230d65bfcc533e4ebf7848c633315",
+      "result_snapshot": "versions/1550-10-after.json",
+      "result_sha256": "a288024f96c8f62f84fa96b11a2f31eda54230d65bfcc533e4ebf7848c633315"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "時定",
+      "reading": "ときさだ",
+      "source_id": 13905,
+      "canvas": 612,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/612",
+      "source_snapshot": "references/612.jpg",
+      "source_sha256": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓トキサダ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13905,
+      "canvas": 612,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙酉",
+      "reading": "きのととり",
+      "source_id": 13905,
+      "canvas": 612,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a288024f96c8f62f84fa96b11a2f31eda54230d65bfcc533e4ebf7848c633315",
+  "image": {
+    "file": "1550-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "時定の遺領は子孫に領有させることになった（里の想像図）。",
+    "alt": "手前の草地の先に畑と小さな家並みが見える。くらんぽ版『吾妻鏡』第1550話の挿絵",
+    "focus_y": 0.49
+  },
+  "scan_verification": {
+    "scans": [
+      612
+    ],
+    "scan_sha256": {
+      "612": "9f1a8042284ef77d987f93e9db248e920041d94f672a7714b9b25deeb7328c21"
+    },
+    "evidence_file": "1550-facsimile-review.md",
+    "evidence_sha256": "0ed223fd558382964f8d901aa77073beca9d23544afb5bde4a55d63a23dddfbe",
+    "findings": "612左82頁8〜10列を実見。廿八日乙酉、平六左衛門尉時定、遺跡、子孫領掌を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1ac2606e950791faa3d5374173090aff944b980def4232b92006fa0e62b9e955",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

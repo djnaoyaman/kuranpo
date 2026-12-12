@@ -1,0 +1,282 @@
+{
+  "number": 1787,
+  "title": "景時が鎌倉から追われる",
+  "sections": [
+    {
+      "date": "十二月十八日",
+      "heading": "十二月十八日",
+      "weather": "丙子",
+      "source_start": 15243,
+      "source_end": 15246,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>景時<rt>かげとき</rt></ruby>の件は、人々の連署状を受けて、このところ何度も審議されてきた。",
+          "source_ids": [
+            15243,
+            15244
+          ],
+          "source_spans": [
+            {
+              "source_id": 15243,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15244,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、景時は鎌倉から追い出された。和田左衛門尉義盛、三浦兵衛尉義村らが、この処置を取り仕切った。",
+          "source_ids": [
+            15244,
+            15245
+          ],
+          "source_spans": [
+            {
+              "source_id": 15244,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 15245,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そこで景時は相模国の一宮へ下った。その後、もとの家屋は取り壊され、<ruby>永福<rt>ようふく</rt></ruby>の僧坊に寄進されたという。",
+          "source_ids": [
+            15245,
+            15246
+          ],
+          "source_spans": [
+            {
+              "source_id": 15245,
+              "start": 12,
+              "end": 21
+            },
+            {
+              "source_id": 15246,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「永福僧坊」が刊本の表記。「寺」を比較本から加えず、寄進された物の細目は未記載。追放の前の帰参は十二月九日。",
+    "日付は十二月十八日、刊本の干支は<ruby>丙子<rt>ひのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672\">底本672コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>景時<rt>かげとき</rt></ruby>が鎌倉から追われる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）十二月十八日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年十二月十八日",
+  "date_label": "正治元年（一一九九）十二月十八日",
+  "summary": "連署状をめぐる審議の末、景時は鎌倉を追われて相模の一宮へ下った。",
+  "source_start": 15243,
+  "source_end": 15246,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "672右94頁4〜7列、十八日丙子、連署状・連々、追出、奉行、一宮、破却と寄附を実見。",
+      "target_snapshot": "versions/1787-01-before.json",
+      "target": "71070894ba438312f4c173ba23333e048cddd0e14c822ab56b6e53df87712dbb",
+      "result_snapshot": "versions/1787-01-after.json",
+      "result_sha256": "71070894ba438312f4c173ba23333e048cddd0e14c822ab56b6e53df87712dbb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "審議、追放と奉行、下向と家屋に三分した。",
+      "target_snapshot": "versions/1787-02-before.json",
+      "target": "71070894ba438312f4c173ba23333e048cddd0e14c822ab56b6e53df87712dbb",
+      "result_snapshot": "versions/1787-02-after.json",
+      "result_sha256": "7524d2031f20daa0a433458ddb3101f7bcbf9b9460a816b0b3d432138d6544e1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "連署状の提出・前の帰参とこの日の追放を同日にしない。",
+      "target_snapshot": "versions/1787-03-before.json",
+      "target": "7524d2031f20daa0a433458ddb3101f7bcbf9b9460a816b0b3d432138d6544e1",
+      "result_snapshot": "versions/1787-03-after.json",
+      "result_sha256": "7524d2031f20daa0a433458ddb3101f7bcbf9b9460a816b0b3d432138d6544e1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二人の奉行の官名と諱を原順に保持。",
+      "target_snapshot": "versions/1787-04-before.json",
+      "target": "7524d2031f20daa0a433458ddb3101f7bcbf9b9460a816b0b3d432138d6544e1",
+      "result_snapshot": "versions/1787-04-after.json",
+      "result_sha256": "24bff38906e8aee275b71d15a50bf850327768efd8e96b8ddb28c2e433407778"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一宮へ向かった主体は景時。",
+      "target_snapshot": "versions/1787-05-before.json",
+      "target": "24bff38906e8aee275b71d15a50bf850327768efd8e96b8ddb28c2e433407778",
+      "result_snapshot": "versions/1787-05-after.json",
+      "result_sha256": "24bff38906e8aee275b71d15a50bf850327768efd8e96b8ddb28c2e433407778"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "壊したあと寄進された順にし、具体的な物品は足さない。",
+      "target_snapshot": "versions/1787-06-before.json",
+      "target": "24bff38906e8aee275b71d15a50bf850327768efd8e96b8ddb28c2e433407778",
+      "result_snapshot": "versions/1787-06-after.json",
+      "result_sha256": "48cf592b3485bccd5e33700cb923857c586386667c940b1f03e648ce63a34c92"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "永福僧坊の字面と比較本の寺の有無を区分。",
+      "target_snapshot": "versions/1787-07-before.json",
+      "target": "48cf592b3485bccd5e33700cb923857c586386667c940b1f03e648ce63a34c92",
+      "result_snapshot": "versions/1787-07-after.json",
+      "result_sha256": "fb7a3f64a66b4a59aa450f5710dc50c09330ede0ed904a8b6f9166efaebc1bc7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は追放の場所と当事者。",
+      "target_snapshot": "versions/1787-08-before.json",
+      "target": "fb7a3f64a66b4a59aa450f5710dc50c09330ede0ed904a8b6f9166efaebc1bc7",
+      "result_snapshot": "versions/1787-08-after.json",
+      "result_sha256": "dc4be19287ecf9eee4e74082424b344f13b8f0e2898466fb69684efc2115f0d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景時・永福の傍訓を照合。",
+      "target_snapshot": "versions/1787-09-before.json",
+      "target": "dc4be19287ecf9eee4e74082424b344f13b8f0e2898466fb69684efc2115f0d3",
+      "result_snapshot": "versions/1787-09-after.json",
+      "result_sha256": "c625720134d48b4585dbc575af5480a972082a832e13abb3a75685811521756c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列を見直し、二十九日条との境を確認。",
+      "target_snapshot": "versions/1787-10-before.json",
+      "target": "c625720134d48b4585dbc575af5480a972082a832e13abb3a75685811521756c",
+      "result_snapshot": "versions/1787-10-after.json",
+      "result_sha256": "c625720134d48b4585dbc575af5480a972082a832e13abb3a75685811521756c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source_id": 15243,
+      "canvas": 672,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672",
+      "source_snapshot": "references/672.jpg",
+      "source_sha256": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カゲトキ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "永福",
+      "reading": "ようふく",
+      "source_id": 15246,
+      "canvas": 672,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672",
+      "source_snapshot": "references/672.jpg",
+      "source_sha256": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヱウブク。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15243,
+      "canvas": 672,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙子",
+      "reading": "ひのえね",
+      "source_id": 15243,
+      "canvas": 672,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c625720134d48b4585dbc575af5480a972082a832e13abb3a75685811521756c",
+  "image": {
+    "file": "1787-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "景時が一宮へ下った後、もとの家屋は取り壊され、永福の僧坊に寄進された（家屋の記事に寄せた想像図）。",
+    "alt": "奥に木立があり、手前に何も置かれていない土の地面が見える。くらんぽ版『吾妻鏡』第1787話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      672
+    ],
+    "scan_sha256": {
+      "672": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d"
+    },
+    "evidence_file": "1787-facsimile-review.md",
+    "evidence_sha256": "2c50eff8996c2a6fec1e8f4abfebdc4bafd440934b71672c8daca2c5efd662d5",
+    "findings": "672右94頁4〜7列、十八日丙子、連署状・連々、追出、奉行、一宮、破却と寄附を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5e6dcf79e8b1ec0c5f00552792b1f5879e7b42f302fecd2a2339d53653bc00f1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

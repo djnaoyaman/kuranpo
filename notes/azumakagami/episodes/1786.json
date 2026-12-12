@@ -1,0 +1,248 @@
+{
+  "number": 1786,
+  "title": "景時が一宮から鎌倉に戻る",
+  "sections": [
+    {
+      "date": "十二月九日",
+      "heading": "十二月九日",
+      "weather": "丁卯",
+      "source_start": 15240,
+      "source_end": 15242,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "梶原平三<ruby>景時<rt>かげとき</rt></ruby>が、一宮の所領から<ruby>鎌倉<rt>かまくら</rt></ruby>へ戻った。",
+          "source_ids": [
+            15240,
+            15241,
+            15242
+          ],
+          "source_spans": [
+            {
+              "source_id": 15240,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "source_id": 15241,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15242,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「十二月小」は月見出し。一宮への下向は十一月十三日、そこからの帰参はこの十二月九日。",
+    "日付は十二月九日、刊本の干支は<ruby>丁卯<rt>ひのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672\">底本672コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>景時<rt>かげとき</rt></ruby>が一宮から<ruby>鎌倉<rt>かまくら</rt></ruby>に戻る",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）十二月九日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年十二月九日",
+  "date_label": "正治元年（一一九九）十二月九日",
+  "summary": "景時は一宮の所領を出て鎌倉に帰参した。",
+  "source_start": 15240,
+  "source_end": 15242,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "672右94頁1〜3列、十二月小、九日丁卯、一宮所領、鎌倉を実見。",
+      "target_snapshot": "versions/1786-01-before.json",
+      "target": "accf61ba0156f71cb95a1be35709c01871753743f93e479bf325680ca5195d87",
+      "result_snapshot": "versions/1786-01-after.json",
+      "result_sha256": "accf61ba0156f71cb95a1be35709c01871753743f93e479bf325680ca5195d87"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日付、出発地、到着地の順で本文を整理。",
+      "target_snapshot": "versions/1786-02-before.json",
+      "target": "accf61ba0156f71cb95a1be35709c01871753743f93e479bf325680ca5195d87",
+      "result_snapshot": "versions/1786-02-after.json",
+      "result_sha256": "31306d51826b7ed25e4c8ccacc9de839853a3a6de6558834eeb325beae537f35"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "下向と上戻りを取り違えない。",
+      "target_snapshot": "versions/1786-03-before.json",
+      "target": "31306d51826b7ed25e4c8ccacc9de839853a3a6de6558834eeb325beae537f35",
+      "result_snapshot": "versions/1786-03-after.json",
+      "result_sha256": "31306d51826b7ed25e4c8ccacc9de839853a3a6de6558834eeb325beae537f35"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "以前の下向時の人数を帰参の記事に補わない。",
+      "target_snapshot": "versions/1786-04-before.json",
+      "target": "31306d51826b7ed25e4c8ccacc9de839853a3a6de6558834eeb325beae537f35",
+      "result_snapshot": "versions/1786-04-after.json",
+      "result_sha256": "05162ca37bb54a237a7e0f7ecc9baf635c6b3b8dc8221b0972fa5b850ffba41f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一宮は景時の所領と読めるよう明示。",
+      "target_snapshot": "versions/1786-05-before.json",
+      "target": "05162ca37bb54a237a7e0f7ecc9baf635c6b3b8dc8221b0972fa5b850ffba41f",
+      "result_snapshot": "versions/1786-05-after.json",
+      "result_sha256": "05162ca37bb54a237a7e0f7ecc9baf635c6b3b8dc8221b0972fa5b850ffba41f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰参という連続を自然な口調で戻ったとする。",
+      "target_snapshot": "versions/1786-06-before.json",
+      "target": "05162ca37bb54a237a7e0f7ecc9baf635c6b3b8dc8221b0972fa5b850ffba41f",
+      "result_snapshot": "versions/1786-06-after.json",
+      "result_sha256": "a3f7b143cc879e21b6621d0eab127abbe5d82114bcc190c4bc4ee9319e206062"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大と小を確認し十二月小を付す。",
+      "target_snapshot": "versions/1786-07-before.json",
+      "target": "a3f7b143cc879e21b6621d0eab127abbe5d82114bcc190c4bc4ee9319e206062",
+      "result_snapshot": "versions/1786-07-after.json",
+      "result_sha256": "fb691d70b3185c5da296cf78e6c3f92053833c64ee7c07e290ec6d6d1069c7dc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で戻り先と出発地を両方示す。",
+      "target_snapshot": "versions/1786-08-before.json",
+      "target": "fb691d70b3185c5da296cf78e6c3f92053833c64ee7c07e290ec6d6d1069c7dc",
+      "result_snapshot": "versions/1786-08-after.json",
+      "result_sha256": "9c79335668e1c7e055be7f5acc7381363faa90ccbd425cbac51d13c4117c01b3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景時・鎌倉の傍訓を確認。",
+      "target_snapshot": "versions/1786-09-before.json",
+      "target": "9c79335668e1c7e055be7f5acc7381363faa90ccbd425cbac51d13c4117c01b3",
+      "result_snapshot": "versions/1786-09-after.json",
+      "result_sha256": "96a954de4fed877761cba06e76372e5c2c8212270973b5fb6849b33b3997ef9f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列、月見出し、十八日の処置との境を点検。",
+      "target_snapshot": "versions/1786-10-before.json",
+      "target": "96a954de4fed877761cba06e76372e5c2c8212270973b5fb6849b33b3997ef9f",
+      "result_snapshot": "versions/1786-10-after.json",
+      "result_sha256": "96a954de4fed877761cba06e76372e5c2c8212270973b5fb6849b33b3997ef9f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source_id": 15241,
+      "canvas": 672,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672",
+      "source_snapshot": "references/672.jpg",
+      "source_sha256": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カゲトキ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "鎌倉",
+      "reading": "かまくら",
+      "source_id": 15241,
+      "canvas": 672,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672",
+      "source_snapshot": "references/672.jpg",
+      "source_sha256": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カマクラ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15241,
+      "canvas": 672,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁卯",
+      "reading": "ひのとう",
+      "source_id": 15241,
+      "canvas": 672,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "96a954de4fed877761cba06e76372e5c2c8212270973b5fb6849b33b3997ef9f",
+  "image": {
+    "file": "1786-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "景時が一宮の所領から鎌倉へ戻った（帰着の記事に寄せた想像図）。",
+    "alt": "低い草に挟まれた土の道が、斜面のふもとで曲がっている。くらんぽ版『吾妻鏡』第1786話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      672
+    ],
+    "scan_sha256": {
+      "672": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d"
+    },
+    "evidence_file": "1786-facsimile-review.md",
+    "evidence_sha256": "6ca4e3d52cc4bb9a969d4b03c5edf3cb8201cc6c860d95ca418d9b0366cd9eb6",
+    "findings": "672右94頁1〜3列、十二月小、九日丁卯、一宮所領、鎌倉を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5e6dcf79e8b1ec0c5f00552792b1f5879e7b42f302fecd2a2339d53653bc00f1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

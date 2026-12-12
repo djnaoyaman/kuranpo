@@ -1,0 +1,229 @@
+{
+  "number": 1801,
+  "title": "山中で景時と息子二人の首が見つかる",
+  "sections": [
+    {
+      "date": "正月二十一日",
+      "heading": "正月二十一日",
+      "weather": "戊申",
+      "source_start": 15324,
+      "source_end": 15325,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "巳の刻、山の中で、<ruby>景時<rt>かげとき</rt></ruby>と息子二人の首が見つかった。一族や従者など、合わせて三十三人の首が道のほとりにさらされたという。",
+          "source_ids": [
+            15324,
+            15325
+          ],
+          "source_spans": [
+            {
+              "source_id": 15324,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15325,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日条は息子二人の名を記さない。「凡伴類三十三人」は本文が示す総数とし、見つかった三人を別に足さない。",
+    "日付は正月二十一日、刊本の干支は<ruby>戊申<rt>つちのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/675\">底本675コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "山中で<ruby>景時<rt>かげとき</rt></ruby>と息子二人の首が見つかる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）正月二十一日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年正月二十一日",
+  "date_label": "正治二年（一二〇〇）正月二十一日",
+  "summary": "前日の戦いを受けて捜索が行われ、記事は路上にさらされた首を総勢三十三人と記す。",
+  "source_start": 15324,
+  "source_end": 15325,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "675左101頁1〜2列、二十一日戊申、巳刻、景時と子息二人、伴類三十三人を実見。",
+      "target_snapshot": "versions/1801-01-before.json",
+      "target": "8ddb526bed32f50e972cbb97a55719ed0d7e0ca07a75111f17e41bbbf892b2b2",
+      "result_snapshot": "versions/1801-01-after.json",
+      "result_sha256": "8ddb526bed32f50e972cbb97a55719ed0d7e0ca07a75111f17e41bbbf892b2b2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "発見と総数を別文に保つ。",
+      "target_snapshot": "versions/1801-02-before.json",
+      "target": "8ddb526bed32f50e972cbb97a55719ed0d7e0ca07a75111f17e41bbbf892b2b2",
+      "result_snapshot": "versions/1801-02-after.json",
+      "result_sha256": "d52f072b22534fa4b8b6a7defc289946f6ff73cb3fa88fc2c184d095e3674aa6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前日夜と翌日巳の刻を区分する。",
+      "target_snapshot": "versions/1801-03-before.json",
+      "target": "d52f072b22534fa4b8b6a7defc289946f6ff73cb3fa88fc2c184d095e3674aa6",
+      "result_snapshot": "versions/1801-03-after.json",
+      "result_sha256": "d52f072b22534fa4b8b6a7defc289946f6ff73cb3fa88fc2c184d095e3674aa6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二人については姓と名の補入を行わない。",
+      "target_snapshot": "versions/1801-04-before.json",
+      "target": "d52f072b22534fa4b8b6a7defc289946f6ff73cb3fa88fc2c184d095e3674aa6",
+      "result_snapshot": "versions/1801-04-after.json",
+      "result_sha256": "29072d8d8cc14b3ebf0260d5f59606eef17f33b0f14f5a5f60cec4c4bac1afd8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伴類は一族や従者などとした。",
+      "target_snapshot": "versions/1801-05-before.json",
+      "target": "29072d8d8cc14b3ebf0260d5f59606eef17f33b0f14f5a5f60cec4c4bac1afd8",
+      "result_snapshot": "versions/1801-05-after.json",
+      "result_sha256": "29072d8d8cc14b3ebf0260d5f59606eef17f33b0f14f5a5f60cec4c4bac1afd8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三十三人を三十六人に増やさない。",
+      "target_snapshot": "versions/1801-06-before.json",
+      "target": "29072d8d8cc14b3ebf0260d5f59606eef17f33b0f14f5a5f60cec4c4bac1afd8",
+      "result_snapshot": "versions/1801-06-after.json",
+      "result_sha256": "a4da33eeeaf44c7019661c83376df4a16a3913716ef7beddea6e47d34f6f1be1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "路頭は道のほとりとし地点名を補わない。",
+      "target_snapshot": "versions/1801-07-before.json",
+      "target": "a4da33eeeaf44c7019661c83376df4a16a3913716ef7beddea6e47d34f6f1be1",
+      "result_snapshot": "versions/1801-07-after.json",
+      "result_sha256": "08aec81bf8d57b90276b924d52179a274ce86b1870c11a5c2b8ed25e47d12980"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に発見された者を置き、要約には数を示した。",
+      "target_snapshot": "versions/1801-08-before.json",
+      "target": "08aec81bf8d57b90276b924d52179a274ce86b1870c11a5c2b8ed25e47d12980",
+      "result_snapshot": "versions/1801-08-after.json",
+      "result_sha256": "bcaa7d67910aa691d1893cecd96ec9fe29bb3d85ca68506a763482a8d3be40d4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景時の名は、前条にも現れる同人の傍訓を確認。",
+      "target_snapshot": "versions/1801-09-before.json",
+      "target": "bcaa7d67910aa691d1893cecd96ec9fe29bb3d85ca68506a763482a8d3be40d4",
+      "result_snapshot": "versions/1801-09-after.json",
+      "result_sha256": "8931773c0de6ccfdc3dd8274515b301e48c694d62ef06938549bed2216dedc37"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列と次の二十三日条との境を照合。",
+      "target_snapshot": "versions/1801-10-before.json",
+      "target": "8931773c0de6ccfdc3dd8274515b301e48c694d62ef06938549bed2216dedc37",
+      "result_snapshot": "versions/1801-10-after.json",
+      "result_sha256": "8931773c0de6ccfdc3dd8274515b301e48c694d62ef06938549bed2216dedc37"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source_id": 15324,
+      "canvas": 675,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/675",
+      "source_snapshot": "references/675.jpg",
+      "source_sha256": "2aa72b5b5521983fb32490609c848af23a6981c7aa70d63c577fa04e707a7cfc",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同人の15321傍訓カゲトキ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15324,
+      "canvas": 675,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊申",
+      "reading": "つちのえさる",
+      "source_id": 15324,
+      "canvas": 675,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8931773c0de6ccfdc3dd8274515b301e48c694d62ef06938549bed2216dedc37",
+  "image": {
+    "file": "1801-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "山の中の道（想像図）",
+    "alt": "霞のかかった山の斜面を細い道が曲がり、枯れ草と枝が立つ。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      675
+    ],
+    "scan_sha256": {
+      "675": "2aa72b5b5521983fb32490609c848af23a6981c7aa70d63c577fa04e707a7cfc"
+    },
+    "evidence_file": "1801-facsimile-review.md",
+    "evidence_sha256": "5f1154c7bc136eeddea228ec8734d05fad4f27fd034212e0bbaa8bf52f79e3d7",
+    "findings": "675左101頁1〜2列、二十一日戊申、巳刻、景時と子息二人、伴類三十三人を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "dc53ae9f04fc09f32959b0298d3f95d61b69fe693b6fdfb41017c6107becd744",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,229 @@
+{
+  "number": 1785,
+  "title": "武蔵国の田文を整える",
+  "sections": [
+    {
+      "date": "十一月三十日",
+      "heading": "十一月三十日",
+      "weather": "戊午",
+      "source_start": 15238,
+      "source_end": 15239,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "武蔵国の<ruby>田文<rt>たぶみ</rt></ruby>が整えられた。亡き将軍の代に田地の全体を調べ終えて以来、田文についての手続きはまだ行われていなかったという。",
+          "source_ids": [
+            15238,
+            15239
+          ],
+          "source_spans": [
+            {
+              "source_id": 15238,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15239,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "田文は田地を書き記した文書。刊本の刻字「將軍」と公式本文欄の「將將軍」を区別した。調査と今回の文書の扱いは異なる段階。",
+    "日付は十一月三十日、刊本の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/671\">底本671コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "武蔵国の<ruby>田文<rt>たぶみ</rt></ruby>を整える",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）十一月三十日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年十一月三十日",
+  "date_label": "正治元年（一一九九）十一月三十日",
+  "summary": "亡き将軍の代に行った全体の調査を経て、武蔵の田文が整えられた。",
+  "source_start": 15238,
+  "source_end": 15239,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "671左93頁11〜12列、三十日戊午、武藏・田文、惣検、未及沙汰。将軍が一度だけ刻まれる形を実見。",
+      "target_snapshot": "versions/1785-01-before.json",
+      "target": "6de4ad8347d04ed8ab6314478ee3fb0851a4fa45e835f4d323d34bd2dba9fc37",
+      "result_snapshot": "versions/1785-01-after.json",
+      "result_sha256": "6de4ad8347d04ed8ab6314478ee3fb0851a4fa45e835f4d323d34bd2dba9fc37"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "文書の整備と先代の調査を二文に分けた。",
+      "target_snapshot": "versions/1785-02-before.json",
+      "target": "6de4ad8347d04ed8ab6314478ee3fb0851a4fa45e835f4d323d34bd2dba9fc37",
+      "result_snapshot": "versions/1785-02-after.json",
+      "result_sha256": "197538eebf8a66f46bdc5678afb99f4116888ad677f43cebd0a0fbecfc26cbad"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "田文を田地の記録と捉えた。",
+      "target_snapshot": "versions/1785-03-before.json",
+      "target": "197538eebf8a66f46bdc5678afb99f4116888ad677f43cebd0a0fbecfc26cbad",
+      "result_snapshot": "versions/1785-03-after.json",
+      "result_sha256": "197538eebf8a66f46bdc5678afb99f4116888ad677f43cebd0a0fbecfc26cbad"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全体の調査は先代、今回の作成はこの日。",
+      "target_snapshot": "versions/1785-04-before.json",
+      "target": "197538eebf8a66f46bdc5678afb99f4116888ad677f43cebd0a0fbecfc26cbad",
+      "result_snapshot": "versions/1785-04-after.json",
+      "result_sha256": "ef7966b79d9bcf005c7effe1ea8575d066db29c6ee1f7731f5a8137342ab24a6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "調査の年や役人を書き足さない。",
+      "target_snapshot": "versions/1785-05-before.json",
+      "target": "ef7966b79d9bcf005c7effe1ea8575d066db29c6ee1f7731f5a8137342ab24a6",
+      "result_snapshot": "versions/1785-05-after.json",
+      "result_sha256": "ef7966b79d9bcf005c7effe1ea8575d066db29c6ee1f7731f5a8137342ab24a6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "沙汰は田文の処理とした。",
+      "target_snapshot": "versions/1785-06-before.json",
+      "target": "ef7966b79d9bcf005c7effe1ea8575d066db29c6ee1f7731f5a8137342ab24a6",
+      "result_snapshot": "versions/1785-06-after.json",
+      "result_sha256": "48e7a549afa39bbeff07d52a39086c407e2ae6441b959df86ff4036e839792bf"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字と重複する公式翻刻の差を残す。",
+      "target_snapshot": "versions/1785-07-before.json",
+      "target": "48e7a549afa39bbeff07d52a39086c407e2ae6441b959df86ff4036e839792bf",
+      "result_snapshot": "versions/1785-07-after.json",
+      "result_sha256": "a023a800aa2ffc6d3eb937ed85362d324c3f9a265b94e3c4a67bedfd02c13c23"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を武蔵と田文に絞った。",
+      "target_snapshot": "versions/1785-08-before.json",
+      "target": "a023a800aa2ffc6d3eb937ed85362d324c3f9a265b94e3c4a67bedfd02c13c23",
+      "result_snapshot": "versions/1785-08-after.json",
+      "result_sha256": "8dbc9578d4acb69db5e0b6e97eea34e6ae82f031586fcf9b6939f56615152b1c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "田文の傍訓を照合。",
+      "target_snapshot": "versions/1785-09-before.json",
+      "target": "8dbc9578d4acb69db5e0b6e97eea34e6ae82f031586fcf9b6939f56615152b1c",
+      "result_snapshot": "versions/1785-09-after.json",
+      "result_sha256": "4b8af7afff36a8e030c8b08349dc44e36fcd1ae3ff76c51bc189df85b4d0bccb"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列と次の十二月小、故将軍の語を点検。",
+      "target_snapshot": "versions/1785-10-before.json",
+      "target": "4b8af7afff36a8e030c8b08349dc44e36fcd1ae3ff76c51bc189df85b4d0bccb",
+      "result_snapshot": "versions/1785-10-after.json",
+      "result_sha256": "4b8af7afff36a8e030c8b08349dc44e36fcd1ae3ff76c51bc189df85b4d0bccb"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "田文",
+      "reading": "たぶみ",
+      "source_id": 15238,
+      "canvas": 671,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/671",
+      "source_snapshot": "references/671.jpg",
+      "source_sha256": "fdc140f6f8ccace9d996c422d9afa8bb938f5172e351688b777b06772ab0c71d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓タブミ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15238,
+      "canvas": 671,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 15238,
+      "canvas": 671,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "4b8af7afff36a8e030c8b08349dc44e36fcd1ae3ff76c51bc189df85b4d0bccb",
+  "image": {
+    "file": "1785-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼朝の代の田地調査を踏まえ、武蔵国の田文が整えられた（田地の記事に寄せた想像図）。",
+    "alt": "浅く水のたまった低い耕地に、短い草の茎が残っている。くらんぽ版『吾妻鏡』第1785話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      671
+    ],
+    "scan_sha256": {
+      "671": "fdc140f6f8ccace9d996c422d9afa8bb938f5172e351688b777b06772ab0c71d"
+    },
+    "evidence_file": "1785-facsimile-review.md",
+    "evidence_sha256": "d8ab77971fdab5c38aa464f4994a61bf0e647fc68245e4e0358707295a3c438c",
+    "findings": "671左93頁11〜12列、三十日戊午、武藏・田文、惣検、未及沙汰。将軍が一度だけ刻まれる形を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5e6dcf79e8b1ec0c5f00552792b1f5879e7b42f302fecd2a2339d53653bc00f1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

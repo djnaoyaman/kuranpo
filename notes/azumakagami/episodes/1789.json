@@ -1,0 +1,229 @@
+{
+  "number": 1789,
+  "title": "元日に北条殿が垸飯を献じる",
+  "sections": [
+    {
+      "date": "正月一日",
+      "heading": "正月一日",
+      "weather": "戊子",
+      "source_start": 15253,
+      "source_end": 15254,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "正月の元日、北条殿が<ruby>垸飯<rt>おうばん</rt></ruby>を献じられた。",
+          "source_ids": [
+            15253,
+            15254
+          ],
+          "source_spans": [
+            {
+              "source_id": 15253,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 15254,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "垸飯はもてなしの膳。寛永三年刊本は「垸飯」、傍訓は「ワウバン」。公式電子翻刻の本文欄は「■飯」、標準欄は「椀飯」。直前の「正治二年庚申」は年記で、「正月小」は月見出し。元日の条は北条殿が献じたと記す。",
+    "日付は正月一日、刊本の干支は<ruby>戊子<rt>つちのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672\">底本672コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "元日に北条殿が<ruby>垸飯<rt>おうばん</rt></ruby>を献じる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）正月一日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年正月一日",
+  "date_label": "正治二年（一二〇〇）正月一日",
+  "summary": "正治二年の正月一日、北条殿が垸飯を献じたと記される。",
+  "source_start": 15253,
+  "source_end": 15254,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "672コマ左95頁3列の全字、土偏に完の「垸」とその傍訓ワウ、飯の横のバンを独立実見。",
+      "target_snapshot": "versions/1789-01-before.json",
+      "target": "85082f4f950b84dc18d1458037876d5eaeb8ced8ebd71a5c85993e4cbc172558",
+      "result_snapshot": "versions/1789-01-after.json",
+      "result_sha256": "85082f4f950b84dc18d1458037876d5eaeb8ced8ebd71a5c85993e4cbc172558"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "原年記、月見出し、当日の記事を区分。",
+      "target_snapshot": "versions/1789-02-before.json",
+      "target": "85082f4f950b84dc18d1458037876d5eaeb8ced8ebd71a5c85993e4cbc172558",
+      "result_snapshot": "versions/1789-02-after.json",
+      "result_sha256": "46015d320da04b6782750a84f288156d447163b2b68247d27f2424ef77682e0c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "元日は刊本の正月一日を示す。",
+      "target_snapshot": "versions/1789-03-before.json",
+      "target": "46015d320da04b6782750a84f288156d447163b2b68247d27f2424ef77682e0c",
+      "result_snapshot": "versions/1789-03-after.json",
+      "result_sha256": "46015d320da04b6782750a84f288156d447163b2b68247d27f2424ef77682e0c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "北条殿が献じたと明記する。",
+      "target_snapshot": "versions/1789-04-before.json",
+      "target": "46015d320da04b6782750a84f288156d447163b2b68247d27f2424ef77682e0c",
+      "result_snapshot": "versions/1789-04-after.json",
+      "result_sha256": "89c1bc402b66a8cf2646541d3ecb27a0effc4bfdabad0e08b95a491a5a5cc463"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "15254の公式電子翻刻本文■飯と標準欄椀飯を記録。刊本に従い本文・原文表示を垸飯に採用。",
+      "target_snapshot": "versions/1789-05-before.json",
+      "target": "89c1bc402b66a8cf2646541d3ecb27a0effc4bfdabad0e08b95a491a5a5cc463",
+      "result_snapshot": "versions/1789-05-after.json",
+      "result_sha256": "89c1bc402b66a8cf2646541d3ecb27a0effc4bfdabad0e08b95a491a5a5cc463"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "動詞「被献」を北条殿の献上として保ち、贈り先、献立、膳の詳しい形は補わない。",
+      "target_snapshot": "versions/1789-06-before.json",
+      "target": "89c1bc402b66a8cf2646541d3ecb27a0effc4bfdabad0e08b95a491a5a5cc463",
+      "result_snapshot": "versions/1789-06-after.json",
+      "result_sha256": "bf6ad49fa13362baf779aaea293e335d521c8d46d8d758c3966a67aa5151fed3"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "献ずる行為を後二日の担当だけの記述と区別。",
+      "target_snapshot": "versions/1789-07-before.json",
+      "target": "bf6ad49fa13362baf779aaea293e335d521c8d46d8d758c3966a67aa5151fed3",
+      "result_snapshot": "versions/1789-07-after.json",
+      "result_sha256": "a79414dbdf0d93ce95005ea39dd8a383a26ef408b2b449dc2efe3c285fe110a7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題と要約は刊本の垸飯に合わせ、本文と注で行為・役と二欄の版の差を説明する。",
+      "target_snapshot": "versions/1789-08-before.json",
+      "target": "a79414dbdf0d93ce95005ea39dd8a383a26ef408b2b449dc2efe3c285fe110a7",
+      "result_snapshot": "versions/1789-08-after.json",
+      "result_sha256": "b8da12465a105908ac4343a1695f413586f06ae4565656cd5c8c167eb94fdfa7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題と本文の垸飯に底本傍訓ワウバンから「おうばん」を付け、固有名と元号・干支の既存典拠を確認した。",
+      "target_snapshot": "versions/1789-09-before.json",
+      "target": "b8da12465a105908ac4343a1695f413586f06ae4565656cd5c8c167eb94fdfa7",
+      "result_snapshot": "versions/1789-09-after.json",
+      "result_sha256": "33eab03bdfa036488641abda16c043e2a54f57fe4b6942ccd20f4ca46edbc71d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "年記15252と正月小15253と最初の日条15254を区別。担当日の原文全字、読者注、ルビ、前後の日条を再確認。",
+      "target_snapshot": "versions/1789-10-before.json",
+      "target": "33eab03bdfa036488641abda16c043e2a54f57fe4b6942ccd20f4ca46edbc71d",
+      "result_snapshot": "versions/1789-10-after.json",
+      "result_sha256": "33eab03bdfa036488641abda16c043e2a54f57fe4b6942ccd20f4ca46edbc71d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "垸飯",
+      "reading": "おうばん",
+      "source_id": 15254,
+      "canvas": 672,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/672",
+      "source_snapshot": "references/672.jpg",
+      "source_sha256": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "672コマ左95頁3列。刻字「垸」。右傍のワウおよびバンを現代表記の「おうばん」とする。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15254,
+      "canvas": 672,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊子",
+      "reading": "つちのえね",
+      "source_id": 15254,
+      "canvas": 672,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "33eab03bdfa036488641abda16c043e2a54f57fe4b6942ccd20f4ca46edbc71d",
+  "image": {
+    "file": "1789-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "元日に垸飯を献じた日を思う。板敷の入口に差す光（想像図）",
+    "alt": "木の敷居と板敷の床に斜めの光が差し、奥は薄暗い。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      672
+    ],
+    "scan_sha256": {
+      "672": "b28139108d3bea4c9f833a7e5c5a4f4f735f236ebb3e3a916648b155c87aa02d"
+    },
+    "evidence_file": "1789-facsimile-review.md",
+    "evidence_sha256": "520f31e4da776abeed022a933249f250acb2a81f03c4dd6e1f373828ed57a204",
+    "findings": "672コマ左95頁3列の全字、土偏に完の「垸」とその傍訓ワウ、飯の横のバンを独立実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "59205fd46b96a89ee2626df169a184672b5e3edf9bb10f8a0e094873daca4a46",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

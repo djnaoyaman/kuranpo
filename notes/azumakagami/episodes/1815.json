@@ -1,0 +1,271 @@
+{
+  "number": 1815,
+  "title": "亀谷に伽藍の地を選ぶ",
+  "sections": [
+    {
+      "date": "閏二月十二日",
+      "heading": "閏二月十二日",
+      "weather": "戊戌",
+      "source_start": 15477,
+      "source_end": 15480,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "晴れ。尼御台所の願いによって伽藍を建てるため、土屋次郎<ruby>義清<rt>よしきよ</rt></ruby>の亀谷の地が選ばれた。",
+          "source_ids": [
+            15477,
+            15478
+          ],
+          "source_spans": [
+            {
+              "source_id": 15477,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15478,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ここは下野国司のかつての居所の跡である。岡崎義実はその恩に報いるため、以前からここに草堂を建てていた。",
+          "source_ids": [
+            15478,
+            15479
+          ],
+          "source_spans": [
+            {
+              "source_id": 15478,
+              "start": 13,
+              "end": 20
+            },
+            {
+              "source_id": 15479,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "この日、民部丞行光と大夫属入道善信が、この土地を見て回ったという。",
+          "source_ids": [
+            15479,
+            15480
+          ],
+          "source_spans": [
+            {
+              "source_id": 15479,
+              "start": 18,
+              "end": 23
+            },
+            {
+              "source_id": 15480,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "地の選定と巡検を記す。寄進と堂舎の造営始めは翌日条。",
+    "日付は閏二月十二日、刊本の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/681\">底本681コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/682\">底本682コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "亀谷に伽藍の地を選ぶ",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）閏二月十二日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年閏二月十二日",
+  "date_label": "正治二年（一二〇〇）閏二月十二日",
+  "summary": "尼御台所の願いで亀谷が選ばれ、行光と善信が現地を見て回った。",
+  "source_start": 15477,
+  "source_end": 15480,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "681左113頁11〜12列・682右114頁1〜2列。亀谷、下野国司旧跡、岡崎義実、二奉行を実見。 681コマ左113頁12列の傍訓「ヨシキヨ」を実見し、「よしきよ」を採用。",
+      "target_snapshot": "versions/1815-01-before.json",
+      "target": "5853e9070b41b87f30757431ceb02914e97ec05986e0c36fdd08935ec8c104d2",
+      "result_snapshot": "versions/1815-01-after.json",
+      "result_sha256": "5853e9070b41b87f30757431ceb02914e97ec05986e0c36fdd08935ec8c104d2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "選定・土地の来歴・巡検を三段に分けた。",
+      "target_snapshot": "versions/1815-02-before.json",
+      "target": "5853e9070b41b87f30757431ceb02914e97ec05986e0c36fdd08935ec8c104d2",
+      "result_snapshot": "versions/1815-02-after.json",
+      "result_sha256": "a3bbf832cc5f04c85bca99fd91a92df4081156a642be8b6f6d20fe96e932a50e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "土屋の地とその来歴の下野国司旧跡を両立。",
+      "target_snapshot": "versions/1815-03-before.json",
+      "target": "a3bbf832cc5f04c85bca99fd91a92df4081156a642be8b6f6d20fe96e932a50e",
+      "result_snapshot": "versions/1815-03-after.json",
+      "result_sha256": "a3bbf832cc5f04c85bca99fd91a92df4081156a642be8b6f6d20fe96e932a50e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "誰が恩を受けたかについて読み込み過ぎない。",
+      "target_snapshot": "versions/1815-04-before.json",
+      "target": "a3bbf832cc5f04c85bca99fd91a92df4081156a642be8b6f6d20fe96e932a50e",
+      "result_snapshot": "versions/1815-04-after.json",
+      "result_sha256": "ff757df1e4594d92aaa8947028961546d376f89ecc515c9b34a21e212218c1b4"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "選定を寄進日と一体化しない。",
+      "target_snapshot": "versions/1815-05-before.json",
+      "target": "ff757df1e4594d92aaa8947028961546d376f89ecc515c9b34a21e212218c1b4",
+      "result_snapshot": "versions/1815-05-after.json",
+      "result_sha256": "ff757df1e4594d92aaa8947028961546d376f89ecc515c9b34a21e212218c1b4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "岡崎義実による草堂と伽藍建設の計画を分ける。",
+      "target_snapshot": "versions/1815-06-before.json",
+      "target": "ff757df1e4594d92aaa8947028961546d376f89ecc515c9b34a21e212218c1b4",
+      "result_snapshot": "versions/1815-06-after.json",
+      "result_sha256": "c81ddd50f46d4e0aca908846a184b86d9355169f935b33e49267a8cc208360eb"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "翌日条との区分を注記。",
+      "target_snapshot": "versions/1815-07-before.json",
+      "target": "c81ddd50f46d4e0aca908846a184b86d9355169f935b33e49267a8cc208360eb",
+      "result_snapshot": "versions/1815-07-after.json",
+      "result_sha256": "ad900b1a3933db1890dc04fa9ad7cc45815d43f502e0868985c5504879bddd9b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は亀谷の選地に置いた。 p-01「義清」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1815-08-before.json",
+      "target": "ad900b1a3933db1890dc04fa9ad7cc45815d43f502e0868985c5504879bddd9b",
+      "result_snapshot": "versions/1815-08-after.json",
+      "result_sha256": "7bfd0279e2d5de9902c9f32033e047ef93bd1a8569cfb1bdafd40a53b0c8a4e9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "亀谷の傍訓を確認。 底本15478の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1815-09-before.json",
+      "target": "7bfd0279e2d5de9902c9f32033e047ef93bd1a8569cfb1bdafd40a53b0c8a4e9",
+      "result_snapshot": "versions/1815-09-after.json",
+      "result_sha256": "11bb7b64b1945bffa2728fa7fb83c7d2eeb66815373517a64363f7b5f3359684"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "四列、臺所、旧跡、巡検の担い手と後続の寄進を再照合。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1815-10-before.json",
+      "target": "11bb7b64b1945bffa2728fa7fb83c7d2eeb66815373517a64363f7b5f3359684",
+      "result_snapshot": "versions/1815-10-after.json",
+      "result_sha256": "11bb7b64b1945bffa2728fa7fb83c7d2eeb66815373517a64363f7b5f3359684"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義清",
+      "reading": "よしきよ",
+      "source_id": 15478,
+      "canvas": 681,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/681",
+      "source_snapshot": "references/681.jpg",
+      "source_sha256": "e37d31594221a4c250ab43cef6a1db99f3339833a109ab0aa4ff0d34c33e829b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "681コマ左113頁12列の傍訓「ヨシキヨ」を実見し、「よしきよ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15477,
+      "canvas": 681,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 15477,
+      "canvas": 681,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "11bb7b64b1945bffa2728fa7fb83c7d2eeb66815373517a64363f7b5f3359684",
+  "image": {
+    "file": "1815-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "亀谷の地を見て回った記事に添える、木々に囲まれた一画（想像図）",
+    "alt": "木々の斜面の間に平らな場所があり、斜めの光が地面に当たる。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      681,
+      682
+    ],
+    "scan_sha256": {
+      "681": "e37d31594221a4c250ab43cef6a1db99f3339833a109ab0aa4ff0d34c33e829b",
+      "682": "406658eab20a40dd4365df24c47211833e4b34fa9fafeac3a8bf866f1c02c8f0"
+    },
+    "evidence_file": "1815-facsimile-review.md",
+    "evidence_sha256": "54d8222783940b19dc89a2e1c25095519e07f7c7f062a6cd4c78d86e8a028f3f",
+    "findings": "681左113頁11〜12列・682右114頁1〜2列。亀谷、下野国司旧跡、岡崎義実、二奉行を実見。 681コマ左113頁12列の傍訓「ヨシキヨ」を実見し、「よしきよ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "10042ea3b2d36fee2dda3a815d1e3199aad431328b7429fa4e5db74b3c5eb9a7",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

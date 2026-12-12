@@ -1,0 +1,289 @@
+{
+  "number": 1808,
+  "title": "和田義盛が侍所の別当に復帰する",
+  "sections": [
+    {
+      "date": "二月五日",
+      "heading": "二月五日",
+      "weather": "辛酉",
+      "source_start": 15386,
+      "source_end": 15390,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "曇り。和田左衛門尉が、侍所の別当に復帰した。",
+          "source_ids": [
+            15386
+          ],
+          "source_spans": [
+            {
+              "source_id": 15386,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>義盛<rt>よしもり</rt></ruby>は治承四年、関東の幕府が始まった当初からこの役についていた。建久三年、景時が一日だけその肩書を借りたいと、しきりに願い出た。",
+          "source_ids": [
+            15386,
+            15387,
+            15388
+          ],
+          "source_spans": [
+            {
+              "source_id": 15386,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 15387,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15388,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そこで義盛が服喪の休みを取った際に、景時がいったん別当に任じられた。",
+          "source_ids": [
+            15388,
+            15389
+          ],
+          "source_spans": [
+            {
+              "source_id": 15388,
+              "start": 16,
+              "end": 24
+            },
+            {
+              "source_id": 15389,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "ところが景時は策をめぐらし、そのまま今日まで別当であったという。景時は、もとは所司であったと伝える。",
+          "source_ids": [
+            15389,
+            15390
+          ],
+          "source_spans": [
+            {
+              "source_id": 15389,
+              "start": 6,
+              "end": 24
+            },
+            {
+              "source_id": 15390,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「服暇」は服喪のための休み。治承四年の初任、建久三年の任命、この日の復帰を区別した。",
+    "日付は二月五日、刊本の干支は<ruby>辛酉<rt>かのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/678\">底本678コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "和田<ruby>義盛<rt>よしもり</rt></ruby>が侍所の別当に復帰する",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）二月五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年二月五日",
+  "date_label": "正治二年（一二〇〇）二月五日",
+  "summary": "治承のころに初任となった義盛が、景時の死後に侍所別当へ戻った。",
+  "source_start": 15386,
+  "source_end": 15390,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "678右106頁4〜8列。還補、治承四年、建久三年、服暇、白地、所司を実見。",
+      "target_snapshot": "versions/1808-01-before.json",
+      "target": "a5e21343296a90795c63569c94850784fe9d84e6c0cc46cb7c112184b0796b4d",
+      "result_snapshot": "versions/1808-01-after.json",
+      "result_sha256": "a5e21343296a90795c63569c94850784fe9d84e6c0cc46cb7c112184b0796b4d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "復帰、初任と請願、仮任、記事の評を分ける。",
+      "target_snapshot": "versions/1808-02-before.json",
+      "target": "a5e21343296a90795c63569c94850784fe9d84e6c0cc46cb7c112184b0796b4d",
+      "result_snapshot": "versions/1808-02-after.json",
+      "result_sha256": "15959642937849956a9e9eae03191e4ed0ef4ade42ac5a30f46030c814314166"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "還補を新任ではなく復帰と確認。",
+      "target_snapshot": "versions/1808-03-before.json",
+      "target": "15959642937849956a9e9eae03191e4ed0ef4ade42ac5a30f46030c814314166",
+      "result_snapshot": "versions/1808-03-after.json",
+      "result_sha256": "15959642937849956a9e9eae03191e4ed0ef4ade42ac5a30f46030c814314166"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一日だけの請願と実際の長い任期を区別。",
+      "target_snapshot": "versions/1808-04-before.json",
+      "target": "15959642937849956a9e9eae03191e4ed0ef4ade42ac5a30f46030c814314166",
+      "result_snapshot": "versions/1808-04-after.json",
+      "result_sha256": "579586b4e4b07d866ebe9afb081d610d6bc430b7a599daf5fc2d6095afb9c8f8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "服暇の主体は義盛、任じられたのは景時。",
+      "target_snapshot": "versions/1808-05-before.json",
+      "target": "579586b4e4b07d866ebe9afb081d610d6bc430b7a599daf5fc2d6095afb9c8f8",
+      "result_snapshot": "versions/1808-05-after.json",
+      "result_sha256": "579586b4e4b07d866ebe9afb081d610d6bc430b7a599daf5fc2d6095afb9c8f8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "白地は「ひとまず」の意に取り、欠字扱いにしない。",
+      "target_snapshot": "versions/1808-06-before.json",
+      "target": "579586b4e4b07d866ebe9afb081d610d6bc430b7a599daf5fc2d6095afb9c8f8",
+      "result_snapshot": "versions/1808-06-after.json",
+      "result_sha256": "08585271f2073d00429cb18baab28078c1914587fe809da9f5a345bad83e0b83"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "服暇と三つの時点を注記した。",
+      "target_snapshot": "versions/1808-07-before.json",
+      "target": "08585271f2073d00429cb18baab28078c1914587fe809da9f5a345bad83e0b83",
+      "result_snapshot": "versions/1808-07-after.json",
+      "result_sha256": "146c3289aefdc484c3487c7c4db9593f0923a3558cca9ac4c85ecec90558bca6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に和田義盛と役を明示。",
+      "target_snapshot": "versions/1808-08-before.json",
+      "target": "146c3289aefdc484c3487c7c4db9593f0923a3558cca9ac4c85ecec90558bca6",
+      "result_snapshot": "versions/1808-08-after.json",
+      "result_sha256": "284ea754462584936520a6e50cfd2ff87b9c0ced5a988ac6fd689779fbbdb841"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義盛と所司の傍訓を見直す。",
+      "target_snapshot": "versions/1808-09-before.json",
+      "target": "284ea754462584936520a6e50cfd2ff87b9c0ced5a988ac6fd689779fbbdb841",
+      "result_snapshot": "versions/1808-09-after.json",
+      "result_sha256": "af71446d4bc7731bde62bd0709ca3b363b7b4a33998b440d4e74e78123924522"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列、語り手の評と「云云」を保持して次条に接続。",
+      "target_snapshot": "versions/1808-10-before.json",
+      "target": "af71446d4bc7731bde62bd0709ca3b363b7b4a33998b440d4e74e78123924522",
+      "result_snapshot": "versions/1808-10-after.json",
+      "result_sha256": "af71446d4bc7731bde62bd0709ca3b363b7b4a33998b440d4e74e78123924522"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義盛",
+      "reading": "よしもり",
+      "source_id": 15387,
+      "canvas": 678,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/678",
+      "source_snapshot": "references/678.jpg",
+      "source_sha256": "25081d859fbe0118d5005d66a82bbe5c92b84d03423beb8eb3c18c9ee7930f38",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシモリ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15386,
+      "canvas": 678,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛酉",
+      "reading": "かのととり",
+      "source_id": 15386,
+      "canvas": 678,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "af71446d4bc7731bde62bd0709ca3b363b7b4a33998b440d4e74e78123924522",
+  "image": {
+    "file": "1808-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "侍所別当の復帰に添える、曇り空の塀と軒（想像図）",
+    "alt": "曇り空の下で、木の塀と軒が奥の建物を囲んでいる。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      678
+    ],
+    "scan_sha256": {
+      "678": "25081d859fbe0118d5005d66a82bbe5c92b84d03423beb8eb3c18c9ee7930f38"
+    },
+    "evidence_file": "1808-facsimile-review.md",
+    "evidence_sha256": "783ab7766887dbf9e25c01c82f0249a28c340422c3e63a46c9ab1ba13c14e3f7",
+    "findings": "678右106頁4〜8列。還補、治承四年、建久三年、服暇、白地、所司を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b259efb7765612f64fed99b038374b2c2d50d63157196995c55955b145ca6422",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

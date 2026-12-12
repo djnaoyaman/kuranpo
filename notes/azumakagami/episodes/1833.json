@@ -1,0 +1,251 @@
+{
+  "number": 1833,
+  "title": "頼家が相模川へ鵜船を見に行く",
+  "sections": [
+    {
+      "date": "七月一日",
+      "heading": "七月一日",
+      "weather": "乙卯",
+      "source_start": 15573,
+      "source_end": 15576,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "七月は小の月。一日、羽林の頼家は鵜飼いの舟を見るため、相模川のほとりへ出かけた。",
+          "source_ids": [
+            15573,
+            15574
+          ],
+          "source_spans": [
+            {
+              "source_id": 15573,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 15574,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "畠山次郎と<ruby>葛西<rt>かさい</rt></ruby>兵衛尉をはじめ、鵜飼いを好む人々が、特別の仰せを受けて供をしたという。",
+          "source_ids": [
+            15575,
+            15576
+          ],
+          "source_spans": [
+            {
+              "source_id": 15575,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15576,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「乙卯」。六月十五日己亥と六月大を起点とする暦順では甲寅。畠山次郎・葛西兵衛尉の個人名は補わない。",
+    "日付は七月一日。刊本の干支欄は「乙卯」、巻内の暦順に基づく干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685\">底本685コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/686\">底本686コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家が相模川へ鵜船を見に行く",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）七月一日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年七月一日",
+  "date_label": "正治二年（一二〇〇）七月一日",
+  "summary": "鵜飼いの舟を見に向かった頼家に、畠山次郎や葛西兵衛尉らが供をした。",
+  "source_start": 15573,
+  "source_end": 15576,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "685左121頁11〜12列・686右122頁1〜2列。七月小、一日乙卯、鵜舩、二つの呼称を実見。 686コマ右122頁1列。「葛西」の傍訓「カサイ」を実見し、「かさい」を採用。",
+      "target_snapshot": "versions/1833-01-before.json",
+      "target": "a547acd94a81ef8eb8881dcc7a34ab837e2b6689a62120690214ec528a47da28",
+      "result_snapshot": "versions/1833-01-after.json",
+      "result_sha256": "a547acd94a81ef8eb8881dcc7a34ab837e2b6689a62120690214ec528a47da28"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "行先と供奉を分けた。",
+      "target_snapshot": "versions/1833-02-before.json",
+      "target": "a547acd94a81ef8eb8881dcc7a34ab837e2b6689a62120690214ec528a47da28",
+      "result_snapshot": "versions/1833-02-after.json",
+      "result_sha256": "a33947989dd8ded085d553aa9b8ea1be10af3299f267b3ce145f6f91aa2de64a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鵜舩の目的は見ることで、頼家の実演を補わない。",
+      "target_snapshot": "versions/1833-03-before.json",
+      "target": "a33947989dd8ded085d553aa9b8ea1be10af3299f267b3ce145f6f91aa2de64a",
+      "result_snapshot": "versions/1833-03-after.json",
+      "result_sha256": "a33947989dd8ded085d553aa9b8ea1be10af3299f267b3ce145f6f91aa2de64a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "相模川の岸辺とし、河口と特定しない。",
+      "target_snapshot": "versions/1833-04-before.json",
+      "target": "a33947989dd8ded085d553aa9b8ea1be10af3299f267b3ce145f6f91aa2de64a",
+      "result_snapshot": "versions/1833-04-after.json",
+      "result_sha256": "91daacd84e18fb1bb4160195d7800ad430ca4f6ccf80efabe5c8736061094897"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "愛鵜は鵜飼いを好むと取り、仰せの対象に置く。",
+      "target_snapshot": "versions/1833-05-before.json",
+      "target": "91daacd84e18fb1bb4160195d7800ad430ca4f6ccf80efabe5c8736061094897",
+      "result_snapshot": "versions/1833-05-after.json",
+      "result_sha256": "91daacd84e18fb1bb4160195d7800ad430ca4f6ccf80efabe5c8736061094897"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二人以外の人びとを名寄せしない。",
+      "target_snapshot": "versions/1833-06-before.json",
+      "target": "91daacd84e18fb1bb4160195d7800ad430ca4f6ccf80efabe5c8736061094897",
+      "result_snapshot": "versions/1833-06-after.json",
+      "result_sha256": "e9c7a14f99a19ec8548eda4d921833dc1bfd8931abea5dcbb9725b0c13f744be"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "乙卯と甲寅は注で区分。",
+      "target_snapshot": "versions/1833-07-before.json",
+      "target": "e9c7a14f99a19ec8548eda4d921833dc1bfd8931abea5dcbb9725b0c13f744be",
+      "result_snapshot": "versions/1833-07-after.json",
+      "result_sha256": "0e414207cf42751042d4949f316ad5651554d5dd4577ffe69bafdc44247f8f5b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は鵜船を見に行く行為を置く。 p-02「葛西」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1833-08-before.json",
+      "target": "0e414207cf42751042d4949f316ad5651554d5dd4577ffe69bafdc44247f8f5b",
+      "result_snapshot": "versions/1833-08-after.json",
+      "result_sha256": "cbfdd6869ce0eba9c1a996ab121669e973f962391c9b2784bb3251e8407548af"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "相模の地名と甲寅の読みを再照合。 底本15575の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1833-09-before.json",
+      "target": "cbfdd6869ce0eba9c1a996ab121669e973f962391c9b2784bb3251e8407548af",
+      "result_snapshot": "versions/1833-09-after.json",
+      "result_sha256": "003649f2b0bc628740e1519dc23126c3e330df08ed541323ad2c85c054718da8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "四列、七月小と次の日条を確認。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1833-10-before.json",
+      "target": "003649f2b0bc628740e1519dc23126c3e330df08ed541323ad2c85c054718da8",
+      "result_snapshot": "versions/1833-10-after.json",
+      "result_sha256": "003649f2b0bc628740e1519dc23126c3e330df08ed541323ad2c85c054718da8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "葛西",
+      "reading": "かさい",
+      "source_id": 15575,
+      "canvas": 686,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/686",
+      "source_snapshot": "references/686.jpg",
+      "source_sha256": "e4d68ee8667b7d48ffb8309723d65db4c36c41dd333c07a41d027766c2b56eba",
+      "checked_at": "2026-12-12",
+      "reading_basis": "686コマ右122頁1列。「葛西」の傍訓「カサイ」を実見し、「かさい」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15574,
+      "canvas": 685,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 15574,
+      "canvas": 685,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刊本表記ではなく、巻内の暦順に基づく干支を国立国会図書館の表で照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "003649f2b0bc628740e1519dc23126c3e330df08ed541323ad2c85c054718da8",
+  "image": {
+    "file": "1833-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "相模川で鵜船を見た記事に添える、川を進む舟（想像図）",
+    "alt": "川辺の草の向こうに低い木舟が浮かび、対岸に緑の木々が並ぶ。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      685,
+      686
+    ],
+    "scan_sha256": {
+      "685": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6",
+      "686": "e4d68ee8667b7d48ffb8309723d65db4c36c41dd333c07a41d027766c2b56eba"
+    },
+    "evidence_file": "1833-facsimile-review.md",
+    "evidence_sha256": "bfe95896e7031a0af7fe37fe183bd7e6936ebe4e41b877880266376aea024e04",
+    "findings": "685左121頁11〜12列・686右122頁1〜2列。七月小、一日乙卯、鵜舩、二つの呼称を実見。 686コマ右122頁1列。「葛西」の傍訓「カサイ」を実見し、「かさい」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "87a9fdd645fffc3e240cd638dd7e3b76d5e3dc5df71f5248e3e2fc434702cffa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

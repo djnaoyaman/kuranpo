@@ -1,0 +1,269 @@
+{
+  "number": 1824,
+  "title": "鶴岡の臨時祭と馬場の争い",
+  "sections": [
+    {
+      "date": "五月五日",
+      "heading": "五月五日",
+      "weather": "己未",
+      "source_start": 15529,
+      "source_end": 15533,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五月は大の月。五日、小雨が降った。鶴岡の臨時祭があったが、羽林の頼家は参宮しなかった。",
+          "source_ids": [
+            15529,
+            15530
+          ],
+          "source_spans": [
+            {
+              "source_id": 15529,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 15530,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "大膳大夫の<ruby>広元<rt>ひろもと</rt></ruby>朝臣が、幣を奉る使いを務めた。",
+          "source_ids": [
+            15531
+          ],
+          "source_spans": [
+            {
+              "source_id": 15531,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "流鏑馬のとき、馬場で見物人同士のけんかが起こり、一人か二人が殺された。長江四郎明義の従者たちだったという。",
+          "source_ids": [
+            15531,
+            15532,
+            15533
+          ],
+          "source_spans": [
+            {
+              "source_id": 15531,
+              "start": 19,
+              "end": 25
+            },
+            {
+              "source_id": 15532,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15533,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "広元が束帯を着たことは小字。「一両人」は人数を一人か二人とし、どちらか一方を採らない。",
+    "日付は五月五日、刊本の干支は<ruby>己未<rt>つちのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/684\">底本684コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡の臨時祭と馬場の争い",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）五月五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年五月五日",
+  "date_label": "正治二年（一二〇〇）五月五日",
+  "summary": "広元が奉幣を務めた鶴岡の臨時祭で、流鏑馬の見物人同士の争いが起きた。",
+  "source_start": 15529,
+  "source_end": 15533,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "684右118頁3〜7列。五月大、己未、束帯の小字、見物輩、一両人、明義を実見。",
+      "target_snapshot": "versions/1824-01-before.json",
+      "target": "58bd315e0940faac59af26c111707280a2d1362ddc7b2d05f0cb156bc02cabb9",
+      "result_snapshot": "versions/1824-01-after.json",
+      "result_sha256": "58bd315e0940faac59af26c111707280a2d1362ddc7b2d05f0cb156bc02cabb9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "祭、奉幣使、馬場の争いに分けた。",
+      "target_snapshot": "versions/1824-02-before.json",
+      "target": "58bd315e0940faac59af26c111707280a2d1362ddc7b2d05f0cb156bc02cabb9",
+      "result_snapshot": "versions/1824-02-after.json",
+      "result_sha256": "e49e61bb4d218614f1cfdef559b118a8cbc202c045b78522e7ca6ac363592033"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "華やかな祭の創作描写を補わない。",
+      "target_snapshot": "versions/1824-03-before.json",
+      "target": "e49e61bb4d218614f1cfdef559b118a8cbc202c045b78522e7ca6ac363592033",
+      "result_snapshot": "versions/1824-03-after.json",
+      "result_sha256": "e49e61bb4d218614f1cfdef559b118a8cbc202c045b78522e7ca6ac363592033"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "頼家の不参宮と広元の奉幣を分ける。",
+      "target_snapshot": "versions/1824-04-before.json",
+      "target": "e49e61bb4d218614f1cfdef559b118a8cbc202c045b78522e7ca6ac363592033",
+      "result_snapshot": "versions/1824-04-after.json",
+      "result_sha256": "716dd8fe3852b59c831dbe8e7bc7a863d121ef32d7c3db9e5f60b822c6aa5b57"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "争ったのは見物人とし、射手としない。",
+      "target_snapshot": "versions/1824-05-before.json",
+      "target": "716dd8fe3852b59c831dbe8e7bc7a863d121ef32d7c3db9e5f60b822c6aa5b57",
+      "result_snapshot": "versions/1824-05-after.json",
+      "result_sha256": "716dd8fe3852b59c831dbe8e7bc7a863d121ef32d7c3db9e5f60b822c6aa5b57"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "長江の従者の件は云云を保持。",
+      "target_snapshot": "versions/1824-06-before.json",
+      "target": "716dd8fe3852b59c831dbe8e7bc7a863d121ef32d7c3db9e5f60b822c6aa5b57",
+      "result_snapshot": "versions/1824-06-after.json",
+      "result_sha256": "2041f2df2b1921767c84481915d84733360625addff25dc4bc23b4d05ce4c86e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "束帯と曖昧な人数を注記。",
+      "target_snapshot": "versions/1824-07-before.json",
+      "target": "2041f2df2b1921767c84481915d84733360625addff25dc4bc23b4d05ce4c86e",
+      "result_snapshot": "versions/1824-07-after.json",
+      "result_sha256": "6409e3304bd505a641242a5b5147099943c85735e8671218dd66c155fbddbaeb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は祭と争いを両方反映。",
+      "target_snapshot": "versions/1824-08-before.json",
+      "target": "6409e3304bd505a641242a5b5147099943c85735e8671218dd66c155fbddbaeb",
+      "result_snapshot": "versions/1824-08-after.json",
+      "result_sha256": "afefea3d136cc8bc2cedc2a87d4e7e6bdea82082d6a4a688b06a20f597b527fa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "広元の傍訓と長江四郎明義の字面を照合。",
+      "target_snapshot": "versions/1824-09-before.json",
+      "target": "afefea3d136cc8bc2cedc2a87d4e7e6bdea82082d6a4a688b06a20f597b527fa",
+      "result_snapshot": "versions/1824-09-after.json",
+      "result_sha256": "afc1bc27986d2cca89b73d4bf343937279cc858b8fa3fd6a05e7299a616edfdd"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列、月標と日条、十二日との境を照合。",
+      "target_snapshot": "versions/1824-10-before.json",
+      "target": "afc1bc27986d2cca89b73d4bf343937279cc858b8fa3fd6a05e7299a616edfdd",
+      "result_snapshot": "versions/1824-10-after.json",
+      "result_sha256": "afc1bc27986d2cca89b73d4bf343937279cc858b8fa3fd6a05e7299a616edfdd"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 15531,
+      "canvas": 684,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/684",
+      "source_snapshot": "references/684.jpg",
+      "source_sha256": "f7f2bec2bdb5a455c01f7dc34b06dd3cd7f76d007172e0a3428f81a2701eaf58",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヒロモト。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15530,
+      "canvas": 684,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 15530,
+      "canvas": 684,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "afc1bc27986d2cca89b73d4bf343937279cc858b8fa3fd6a05e7299a616edfdd",
+  "image": {
+    "file": "1824-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の臨時祭に添える、雨の馬場（想像図）",
+    "alt": "薄い雨の向こうにぬれた平地が延び、手前には低い木の柵が見える。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      684
+    ],
+    "scan_sha256": {
+      "684": "f7f2bec2bdb5a455c01f7dc34b06dd3cd7f76d007172e0a3428f81a2701eaf58"
+    },
+    "evidence_file": "1824-facsimile-review.md",
+    "evidence_sha256": "f8d36da0c1607a68edbfdf9eae0edac6f164199df4945cd17b31008f168841f7",
+    "findings": "684右118頁3〜7列。五月大、己未、束帯の小字、見物輩、一両人、明義を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2756e428b44118a4d889a5e12e3ba0a8a057529d032614ef0aed22f9e7598cc2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

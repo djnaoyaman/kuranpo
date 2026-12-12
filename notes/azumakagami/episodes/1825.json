@@ -1,0 +1,322 @@
+{
+  "number": 1825,
+  "title": "袈裟を焼く使者に称念が抗議する",
+  "sections": [
+    {
+      "date": "五月十二日",
+      "heading": "五月十二日",
+      "weather": "丙寅",
+      "source_start": 15534,
+      "source_end": 15541,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "羽林の頼家は、名のある念仏僧らに禁制を出した。僧たちは召しに応じさせられたという。",
+          "source_ids": [
+            15534,
+            15535
+          ],
+          "source_spans": [
+            {
+              "source_id": 15534,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15535,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "比企弥四郎は仰せを奉じて僧らを政所の橋の近くへ連れて行き、<ruby>袈裟<rt>けさ</rt></ruby>をはぎ取って焼いた。見物人は垣をなすほど集まり、驚き嘆かぬ者はいなかった。",
+          "source_ids": [
+            15535,
+            15536
+          ],
+          "source_spans": [
+            {
+              "source_id": 15535,
+              "start": 7,
+              "end": 26
+            },
+            {
+              "source_id": 15536,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "僧の一人、伊勢の称念は使者の前へ進んで申し上げた。「俗人の束帯も、僧の黒衣も、それぞれ同じ色を用いてきました。どうしてお禁じになるのでしょう。そもそも、今の世の政のありさまを考えれば、仏法も世の秩序も、ともに滅びる時が来たと言わざるをえません。私、称念の衣は決して焼いてはなりません」と。",
+          "source_ids": [
+            15536,
+            15537,
+            15538,
+            15539,
+            15540
+          ],
+          "source_spans": [
+            {
+              "source_id": 15536,
+              "start": 19,
+              "end": 23
+            },
+            {
+              "source_id": 15537,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15538,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15539,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15540,
+              "start": 0,
+              "end": 12
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-04",
+          "html": "称念の衣の番になると、火はひとりでに消えて、衣は焼けなかった。称念はすぐに衣を取り返し、元どおりに着て、姿をくらましたという。",
+          "source_ids": [
+            15540,
+            15541
+          ],
+          "source_spans": [
+            {
+              "source_id": 15540,
+              "start": 12,
+              "end": 26
+            },
+            {
+              "source_id": 15541,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「是令應恩喚」。比較本の黒衣嫌いの説明や十四人の数は採らない。「弾指」はここでは驚き・憤りの身ぶりと暫定的に解した。",
+    "日付は五月十二日、刊本の干支は<ruby>丙寅<rt>ひのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/684\">底本684コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "袈裟を焼く使者に称念が抗議する",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）五月十二日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年五月十二日",
+  "date_label": "正治二年（一二〇〇）五月十二日",
+  "summary": "念仏の僧の袈裟が焼かれ、僧の一人である称念が使者の前で抗議した。",
+  "source_start": 15534,
+  "source_end": 15541,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "684右118頁8〜12列・左119頁1〜3列。恩喚、袈裟、弾指、称念、黒衣、命題二つと火自消を実見。 684コマ右118頁10列。「袈裟」の傍訓「ケサ」を実見し、「けさ」を採用。",
+      "target_snapshot": "versions/1825-01-before.json",
+      "target": "5820c7190d39d4a88eb5c8ef519ffe4c9fa492e649f7b48f32a79bdef915dd66",
+      "result_snapshot": "versions/1825-01-after.json",
+      "result_sha256": "5820c7190d39d4a88eb5c8ef519ffe4c9fa492e649f7b48f32a79bdef915dd66"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "禁制、使いの処置、称念の発言、結末に分けた。",
+      "target_snapshot": "versions/1825-02-before.json",
+      "target": "5820c7190d39d4a88eb5c8ef519ffe4c9fa492e649f7b48f32a79bdef915dd66",
+      "result_snapshot": "versions/1825-02-after.json",
+      "result_sha256": "b8a135c557fcbb7fc772a6c3993a5b47bf17a1fba36f55290b76bbfb0d2d4f46"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "黒衣への論及は称念の発言の中に置く。",
+      "target_snapshot": "versions/1825-03-before.json",
+      "target": "b8a135c557fcbb7fc772a6c3993a5b47bf17a1fba36f55290b76bbfb0d2d4f46",
+      "result_snapshot": "versions/1825-03-after.json",
+      "result_sha256": "b8a135c557fcbb7fc772a6c3993a5b47bf17a1fba36f55290b76bbfb0d2d4f46"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "はぎ取った袈裟、焼くなと求めた衣の順序を保つ。",
+      "target_snapshot": "versions/1825-04-before.json",
+      "target": "b8a135c557fcbb7fc772a6c3993a5b47bf17a1fba36f55290b76bbfb0d2d4f46",
+      "result_snapshot": "versions/1825-04-after.json",
+      "result_sha256": "766377cbb47ce5c91a414fb62c763ca1eefc0869b9317c395d792bf7b12d5014"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法と世法を同義語として片方を削らない。",
+      "target_snapshot": "versions/1825-05-before.json",
+      "target": "766377cbb47ce5c91a414fb62c763ca1eefc0869b9317c395d792bf7b12d5014",
+      "result_snapshot": "versions/1825-05-after.json",
+      "result_sha256": "766377cbb47ce5c91a414fb62c763ca1eefc0869b9317c395d792bf7b12d5014"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "火自消と逐電は記された結末として伝聞の形を残す。",
+      "target_snapshot": "versions/1825-06-before.json",
+      "target": "766377cbb47ce5c91a414fb62c763ca1eefc0869b9317c395d792bf7b12d5014",
+      "result_snapshot": "versions/1825-06-after.json",
+      "result_sha256": "86899d3ee9e4cbad7bad006311f81f997e72253ff3dd019839a0a2a7c7db8841"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "恩喚・十四人・弾指の扱いを注記。",
+      "target_snapshot": "versions/1825-07-before.json",
+      "target": "86899d3ee9e4cbad7bad006311f81f997e72253ff3dd019839a0a2a7c7db8841",
+      "result_snapshot": "versions/1825-07-after.json",
+      "result_sha256": "5069ae5ac386452258edb7199e353f9c62f1c7a02c0eeaca45fdce4d71cd5f47"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は称念の言動と処置を示す。 p-02「袈裟」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1825-08-before.json",
+      "target": "5069ae5ac386452258edb7199e353f9c62f1c7a02c0eeaca45fdce4d71cd5f47",
+      "result_snapshot": "versions/1825-08-after.json",
+      "result_sha256": "207e743d06fdf808aaaf493dedc7605ea12019ee358d8cafe181c0e205589936"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "称念と弾指の読みは根拠が確かでない形を追加しない。 底本15536の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1825-09-before.json",
+      "target": "207e743d06fdf808aaaf493dedc7605ea12019ee358d8cafe181c0e205589936",
+      "result_snapshot": "versions/1825-09-after.json",
+      "result_sha256": "33779076715f57220a432cb54cb6722cff4bdde613eb991f51a36e26954a1b93"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "八列、引用の境、火が消えた後の衣の取り返しを照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1825-10-before.json",
+      "target": "33779076715f57220a432cb54cb6722cff4bdde613eb991f51a36e26954a1b93",
+      "result_snapshot": "versions/1825-10-after.json",
+      "result_sha256": "33779076715f57220a432cb54cb6722cff4bdde613eb991f51a36e26954a1b93"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "袈裟",
+      "reading": "けさ",
+      "source_id": 15536,
+      "canvas": 684,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/684",
+      "source_snapshot": "references/684.jpg",
+      "source_sha256": "f7f2bec2bdb5a455c01f7dc34b06dd3cd7f76d007172e0a3428f81a2701eaf58",
+      "checked_at": "2026-12-12",
+      "reading_basis": "684コマ右118頁10列。「袈裟」の傍訓「ケサ」を実見し、「けさ」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15534,
+      "canvas": 684,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙寅",
+      "reading": "ひのえとら",
+      "source_id": 15534,
+      "canvas": 684,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "弾指",
+      "reading": null,
+      "source_id": 15536,
+      "canvas": 684,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/684",
+      "source_snapshot": "references/684.jpg",
+      "source_sha256": "f7f2bec2bdb5a455c01f7dc34b06dd3cd7f76d007172e0a3428f81a2701eaf58",
+      "checked_at": "2026-12-12",
+      "reading_basis": "動作は文脈から暫訳。ここでの具体的な動作・読みは保留。",
+      "status": "held",
+      "locations": "p-02・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "33779076715f57220a432cb54cb6722cff4bdde613eb991f51a36e26954a1b93",
+  "image": {
+    "file": "1825-episode.webp",
+    "after_paragraph": "p-04",
+    "caption": "称念の袈裟をめぐる記事に添える、布と消えた火（想像図）",
+    "alt": "畳んだ暗い布の近くに灰が残り、細い煙が立ちのぼる。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      684
+    ],
+    "scan_sha256": {
+      "684": "f7f2bec2bdb5a455c01f7dc34b06dd3cd7f76d007172e0a3428f81a2701eaf58"
+    },
+    "evidence_file": "1825-facsimile-review.md",
+    "evidence_sha256": "d61552f8e6843b43ccc84fc97ef66f1069a563a5bbff9484201c3561918c7443",
+    "findings": "684右118頁8〜12列・左119頁1〜3列。恩喚、袈裟、弾指、称念、黒衣、命題二つと火自消を実見。 684コマ右118頁10列。「袈裟」の傍訓「ケサ」を実見し、「けさ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2756e428b44118a4d889a5e12e3ba0a8a057529d032614ef0aed22f9e7598cc2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

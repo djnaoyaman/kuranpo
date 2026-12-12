@@ -1,0 +1,283 @@
+{
+  "number": 1805,
+  "title": "有季が安房判官代隆重を差し出す",
+  "sections": [
+    {
+      "date": "正月二十六日",
+      "heading": "正月二十六日",
+      "weather": "癸丑",
+      "source_start": 15359,
+      "source_end": 15362,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "糟屋藤太兵衛尉<ruby>有季<rt>ありすえ</rt></ruby>が、安房判官代隆重を生け捕りにして差し出した。",
+          "source_ids": [
+            15359,
+            15360
+          ],
+          "source_spans": [
+            {
+              "source_id": 15359,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 15360,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "隆重は景時の友人で、かねて一宮の城郭に加わっていた。そのまま景時とともに駿河国に至り、合戦の際に軽い傷を負った。",
+          "source_ids": [
+            15360,
+            15361
+          ],
+          "source_spans": [
+            {
+              "source_id": 15360,
+              "start": 6,
+              "end": 20
+            },
+            {
+              "source_id": 15361,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "その夜は木の上に逃れた。翌日、兵たちが散ってから里の近くに出たところを、有季の郎従らに捕らえられたという。",
+          "source_ids": [
+            15361,
+            15362
+          ],
+          "source_spans": [
+            {
+              "source_id": 15361,
+              "start": 16,
+              "end": 24
+            },
+            {
+              "source_id": 15362,
+              "start": 0,
+              "end": 27
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本と公式翻刻は「隆重」。公式標準訓読の「高重」と区別した。",
+    "日付は正月二十六日、刊本の干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/677\">底本677コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>有季<rt>ありすえ</rt></ruby>が安房判官代隆重を差し出す",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）正月二十六日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年正月二十六日",
+  "date_label": "正治二年（一二〇〇）正月二十六日",
+  "summary": "駿河の合戦を逃れた景時の友、隆重が有季の郎従に捕らえられた。",
+  "source_start": 15359,
+  "source_end": 15362,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "677コマ右104頁1〜4列。二十六日癸丑、糟屋、隆重、一宮、樹上、郎従を実見。",
+      "target_snapshot": "versions/1805-01-before.json",
+      "target": "db013a09845fd678c6be9b83b8f914abfe260269d2df4a431ad8fe84ddf9384a",
+      "result_snapshot": "versions/1805-01-after.json",
+      "result_sha256": "db013a09845fd678c6be9b83b8f914abfe260269d2df4a431ad8fe84ddf9384a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "提出、合戦以前、夜から翌日の経緯に分けた。",
+      "target_snapshot": "versions/1805-02-before.json",
+      "target": "db013a09845fd678c6be9b83b8f914abfe260269d2df4a431ad8fe84ddf9384a",
+      "result_snapshot": "versions/1805-02-after.json",
+      "result_sha256": "1cb32a95f23b3cbec7e77829a7940d7200d02a8ebb07af1dc43c1eb001f56e5d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "有季が差し出し、郎従が捕らえたという主語を分ける。",
+      "target_snapshot": "versions/1805-03-before.json",
+      "target": "1cb32a95f23b3cbec7e77829a7940d7200d02a8ebb07af1dc43c1eb001f56e5d",
+      "result_snapshot": "versions/1805-03-after.json",
+      "result_sha256": "1cb32a95f23b3cbec7e77829a7940d7200d02a8ebb07af1dc43c1eb001f56e5d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景時との関係は友人とし、近親関係などを加えない。",
+      "target_snapshot": "versions/1805-04-before.json",
+      "target": "1cb32a95f23b3cbec7e77829a7940d7200d02a8ebb07af1dc43c1eb001f56e5d",
+      "result_snapshot": "versions/1805-04-after.json",
+      "result_sha256": "e088133f54e18bd66ecc9b44e93e91ce353b7c6af0915fb2b3001ddbdeeff6e8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「聊」を軽傷とし、重傷を示す説明を除いた。",
+      "target_snapshot": "versions/1805-05-before.json",
+      "target": "e088133f54e18bd66ecc9b44e93e91ce353b7c6af0915fb2b3001ddbdeeff6e8",
+      "result_snapshot": "versions/1805-05-after.json",
+      "result_sha256": "e088133f54e18bd66ecc9b44e93e91ce353b7c6af0915fb2b3001ddbdeeff6e8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "夜と翌日、兵の分散と捕縛の順序を明示。",
+      "target_snapshot": "versions/1805-06-before.json",
+      "target": "e088133f54e18bd66ecc9b44e93e91ce353b7c6af0915fb2b3001ddbdeeff6e8",
+      "result_snapshot": "versions/1805-06-after.json",
+      "result_sha256": "b2c4be34c3e06c6c5713c95e5f30d27a5bee4038a5a7331dfc4862b043e2d694"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "隆重と高重を読者注に区分。",
+      "target_snapshot": "versions/1805-07-before.json",
+      "target": "b2c4be34c3e06c6c5713c95e5f30d27a5bee4038a5a7331dfc4862b043e2d694",
+      "result_snapshot": "versions/1805-07-after.json",
+      "result_sha256": "3b7e641cc5e56e385ff46a22dd183777ee89abaac91bc5f5c3fe119d815dc1cf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は提出者と対象の役名を置いた。",
+      "target_snapshot": "versions/1805-08-before.json",
+      "target": "3b7e641cc5e56e385ff46a22dd183777ee89abaac91bc5f5c3fe119d815dc1cf",
+      "result_snapshot": "versions/1805-08-after.json",
+      "result_sha256": "f828332f208df9bee62312798df11858b57fe17bb65a45b33c0fa582484800a2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "有季・隆重の傍訓を見直し、名寄せに推定ルビを足さない。",
+      "target_snapshot": "versions/1805-09-before.json",
+      "target": "f828332f208df9bee62312798df11858b57fe17bb65a45b33c0fa582484800a2",
+      "result_snapshot": "versions/1805-09-after.json",
+      "result_sha256": "d32600b1065e8bffe6efd9e794015afce16459705ddd807eac0007662b9a9cea"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列、生虜と差し出しの順、記事末の伝聞を再照合。",
+      "target_snapshot": "versions/1805-10-before.json",
+      "target": "d32600b1065e8bffe6efd9e794015afce16459705ddd807eac0007662b9a9cea",
+      "result_snapshot": "versions/1805-10-after.json",
+      "result_sha256": "d32600b1065e8bffe6efd9e794015afce16459705ddd807eac0007662b9a9cea"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "有季",
+      "reading": "ありすえ",
+      "source_id": 15359,
+      "canvas": 677,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/677",
+      "source_snapshot": "references/677.jpg",
+      "source_sha256": "477f9705de980c5e810f3a3a17dd6472c2322edba0f24046db3bf9fec3f19a68",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓アリスヱ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15359,
+      "canvas": 677,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 15359,
+      "canvas": 677,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "隆重",
+      "reading": null,
+      "source_id": 15360,
+      "canvas": 677,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/677",
+      "source_snapshot": "references/677.jpg",
+      "source_sha256": "477f9705de980c5e810f3a3a17dd6472c2322edba0f24046db3bf9fec3f19a68",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本隆重と公式標準高重の一致関係を名寄せせず、表記を保持。",
+      "status": "held",
+      "locations": "題・p-01・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "d32600b1065e8bffe6efd9e794015afce16459705ddd807eac0007662b9a9cea",
+  "image": {
+    "file": "1805-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "夜、木の上に逃れた記事に添える枝（想像図）",
+    "alt": "暗い空に大きな木の幹と枝が広がっている。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      677
+    ],
+    "scan_sha256": {
+      "677": "477f9705de980c5e810f3a3a17dd6472c2322edba0f24046db3bf9fec3f19a68"
+    },
+    "evidence_file": "1805-facsimile-review.md",
+    "evidence_sha256": "a1e4d48d86b4c94dd06e06bb8db6cca4130f3a30ea89c1821697bc3d8d64b664",
+    "findings": "677コマ右104頁1〜4列。二十六日癸丑、糟屋、隆重、一宮、樹上、郎従を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b259efb7765612f64fed99b038374b2c2d50d63157196995c55955b145ca6422",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

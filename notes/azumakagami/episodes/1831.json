@@ -1,0 +1,237 @@
+{
+  "number": 1831,
+  "title": "岡崎義実の年齢と出自",
+  "sections": [
+    {
+      "date": "六月二十一日",
+      "heading": "六月二十一日",
+      "weather": "丙午",
+      "source_start": 15565,
+      "source_end": 15566,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "岡崎四郎平<ruby>義実<rt>よしざね</rt></ruby>法師。小字に、八十九歳とある。",
+          "source_ids": [
+            15565
+          ],
+          "source_spans": [
+            {
+              "source_id": 15565,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "三浦庄司義継の四男だったという。",
+          "source_ids": [
+            15566
+          ],
+          "source_spans": [
+            {
+              "source_id": 15566,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "採用底本の二列には比較本の「卒」がない。刻字の丙午と、六月十五日起算の乙巳を別記した。",
+    "日付は六月二十一日。刊本の干支欄は「丙午」、巻内の暦順に基づく干支は<ruby>乙巳<rt>きのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685\">底本685コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "岡崎<ruby>義実<rt>よしざね</rt></ruby>の年齢と出自",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）六月二十一日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年六月二十一日",
+  "date_label": "正治二年（一二〇〇）六月二十一日",
+  "summary": "岡崎四郎平義実法師は八十九歳で、三浦庄司義継の四男と記される。",
+  "source_start": 15565,
+  "source_end": 15566,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "685左121頁3〜4列。廿一日丙午、義実名、年八十九の小字、四男を実見。",
+      "target_snapshot": "versions/1831-01-before.json",
+      "target": "a02ead45f3d82e0487ed5b31472882cde3d10b43f5109f99a64a79e32851e8d3",
+      "result_snapshot": "versions/1831-01-after.json",
+      "result_sha256": "a02ead45f3d82e0487ed5b31472882cde3d10b43f5109f99a64a79e32851e8d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "人物と年齢、出自を分けた。",
+      "target_snapshot": "versions/1831-02-before.json",
+      "target": "a02ead45f3d82e0487ed5b31472882cde3d10b43f5109f99a64a79e32851e8d3",
+      "result_snapshot": "versions/1831-02-after.json",
+      "result_sha256": "fa3bb613892c86d2dd831dc5bd441d160098a87d573b880f9b6692df763feee8"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "年齢は小字と確認。",
+      "target_snapshot": "versions/1831-03-before.json",
+      "target": "fa3bb613892c86d2dd831dc5bd441d160098a87d573b880f9b6692df763feee8",
+      "result_snapshot": "versions/1831-03-after.json",
+      "result_sha256": "fa3bb613892c86d2dd831dc5bd441d160098a87d573b880f9b6692df763feee8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "姓の平・岡崎四郎の称・法師を保った。",
+      "target_snapshot": "versions/1831-04-before.json",
+      "target": "fa3bb613892c86d2dd831dc5bd441d160098a87d573b880f9b6692df763feee8",
+      "result_snapshot": "versions/1831-04-after.json",
+      "result_sha256": "51f37f1d1b47666dae9839266077111e35ee57e114188e4291ab444e61cb2c83"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "父の義継と義実自身を区分。",
+      "target_snapshot": "versions/1831-05-before.json",
+      "target": "51f37f1d1b47666dae9839266077111e35ee57e114188e4291ab444e61cb2c83",
+      "result_snapshot": "versions/1831-05-after.json",
+      "result_sha256": "51f37f1d1b47666dae9839266077111e35ee57e114188e4291ab444e61cb2c83"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本にない「卒」を本文に補わない。",
+      "target_snapshot": "versions/1831-06-before.json",
+      "target": "51f37f1d1b47666dae9839266077111e35ee57e114188e4291ab444e61cb2c83",
+      "result_snapshot": "versions/1831-06-after.json",
+      "result_sha256": "04b0ba5e34c0c669e640f13253612d5368997a620ab8dd5ced203a8ed674becf"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "比較本との差、丙午と乙巳を注記。",
+      "target_snapshot": "versions/1831-07-before.json",
+      "target": "04b0ba5e34c0c669e640f13253612d5368997a620ab8dd5ced203a8ed674becf",
+      "result_snapshot": "versions/1831-07-after.json",
+      "result_sha256": "27a5a44a758780a74b3ce670839bbe591f907ddcddad82637fbc7b5256ac2e52"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は年齢と出自に限定。",
+      "target_snapshot": "versions/1831-08-before.json",
+      "target": "27a5a44a758780a74b3ce670839bbe591f907ddcddad82637fbc7b5256ac2e52",
+      "result_snapshot": "versions/1831-08-after.json",
+      "result_sha256": "14688c483512a7aa813ba46ee95c19243b86e678874e14e7264b798ede0ce85e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義実の傍訓と乙巳の典拠を照合。",
+      "target_snapshot": "versions/1831-09-before.json",
+      "target": "14688c483512a7aa813ba46ee95c19243b86e678874e14e7264b798ede0ce85e",
+      "result_snapshot": "versions/1831-09-after.json",
+      "result_sha256": "0797eb8c159d33fbcd5fd17f466f581fe6eb6d3e1e6e63a8ae5057f508931aa3"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列、八十九と四男の数値を再確認。",
+      "target_snapshot": "versions/1831-10-before.json",
+      "target": "0797eb8c159d33fbcd5fd17f466f581fe6eb6d3e1e6e63a8ae5057f508931aa3",
+      "result_snapshot": "versions/1831-10-after.json",
+      "result_sha256": "0797eb8c159d33fbcd5fd17f466f581fe6eb6d3e1e6e63a8ae5057f508931aa3"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義実",
+      "reading": "よしざね",
+      "source_id": 15565,
+      "canvas": 685,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685",
+      "source_snapshot": "references/685.jpg",
+      "source_sha256": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシサネ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15565,
+      "canvas": 685,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙巳",
+      "reading": "きのとみ",
+      "source_id": 15565,
+      "canvas": 685,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本表記ではなく、巻内の暦順に基づく干支を国立国会図書館の表で照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0797eb8c159d33fbcd5fd17f466f581fe6eb6d3e1e6e63a8ae5057f508931aa3",
+  "image": {
+    "file": "1831-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "義実の年齢を記した一節に添える、老いた木（想像図）",
+    "alt": "太い木の幹に深い筋があり、その根元近くを水が流れている。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      685
+    ],
+    "scan_sha256": {
+      "685": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6"
+    },
+    "evidence_file": "1831-facsimile-review.md",
+    "evidence_sha256": "b7f32892ec06d4312a6912d1aff05e3f0d902ca6a2cc80dafae7bbd31cb95ad6",
+    "findings": "685左121頁3〜4列。廿一日丙午、義実名、年八十九の小字、四男を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c9a67c3198a9a973df1c27bedf36950b79a9c371b29ed09c1dbdfc76446aba6d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

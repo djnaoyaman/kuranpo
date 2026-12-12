@@ -1,0 +1,315 @@
+{
+  "number": 1372,
+  "title": "鶴岡の舞殿が建つ",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年二月二十七日",
+  "date_label": "建久四年（一一九三）二月二十七日",
+  "summary": "二月二十七日、鶴岡宮寺に新しい舞殿が建った。行政が奉行を務め、将軍家が立ち会われたという。",
+  "source_start": 12985,
+  "source_end": 12986,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "二月二十七日",
+      "heading": "二月二十七日",
+      "weather": "甲子",
+      "source_start": 12985,
+      "source_end": 12986,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "このところ造っていた<ruby>鶴岡<rt>つるがおか</rt></ruby><ruby>宮寺<rt>ぐうじ</rt></ruby>の新しい<ruby>舞殿<rt>まいどの</rt></ruby>が、この日、建った。<ruby>行政<rt>ゆきまさ</rt></ruby>が<ruby>奉行<rt>ぶぎょう</rt></ruby>を務め、<ruby>将軍家<rt>しょうぐんけ</rt></ruby>が立ち会われたという。",
+          "source_ids": [
+            12985,
+            12986
+          ],
+          "source_spans": [
+            {
+              "source_id": 12985,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "source_id": 12985,
+              "start": 7,
+              "end": 22
+            },
+            {
+              "source_id": 12986,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日は<ruby>甲子<rt>きのえね</rt></ruby>。刊本はこのところの新造と、この日の建立を分けて記す。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/573\">底本573コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>舞殿<rt>まいどの</rt></ruby>が建つ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）二月二十七日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7b1a16f365e0747b7063eb781cbd5f496735aaacf235eb97e9166401f3e2a9f9",
+      "target_snapshot": "versions/1372-01-before.json",
+      "result_sha256": "7b1a16f365e0747b7063eb781cbd5f496735aaacf235eb97e9166401f3e2a9f9",
+      "result_snapshot": "versions/1372-01-after.json",
+      "findings": "573左5頁9〜10列の41字。廿七日甲子、此間新造、今日被／立之、小字云云を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7b1a16f365e0747b7063eb781cbd5f496735aaacf235eb97e9166401f3e2a9f9",
+      "target_snapshot": "versions/1372-02-before.json",
+      "result_sha256": "3ab7646c39d59b45801eda354fb5be36dd0cae7fd0d61338bb659996576ff588",
+      "result_snapshot": "versions/1372-02-after.json",
+      "findings": "このところの造営と当日の建立の順を保ち、舞殿にかかる『新しい』を明確にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3ab7646c39d59b45801eda354fb5be36dd0cae7fd0d61338bb659996576ff588",
+      "target_snapshot": "versions/1372-03-before.json",
+      "result_sha256": "3ab7646c39d59b45801eda354fb5be36dd0cae7fd0d61338bb659996576ff588",
+      "result_snapshot": "versions/1372-03-after.json",
+      "findings": "行政にユキマサの傍訓。行政が奉行、監臨したのは将軍家。姓や監臨の具体的な動作は補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3ab7646c39d59b45801eda354fb5be36dd0cae7fd0d61338bb659996576ff588",
+      "target_snapshot": "versions/1372-04-before.json",
+      "result_sha256": "55c9ee08b6a2399ab7de0aac1e9facc5ee3748b32a59cb97b95c5041c4c39fa4",
+      "result_snapshot": "versions/1372-04-after.json",
+      "findings": "『今日』の指す日を本文から追いやすくし、奉行の名と臨席者を分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "55c9ee08b6a2399ab7de0aac1e9facc5ee3748b32a59cb97b95c5041c4c39fa4",
+      "target_snapshot": "versions/1372-05-before.json",
+      "result_sha256": "55c9ee08b6a2399ab7de0aac1e9facc5ee3748b32a59cb97b95c5041c4c39fa4",
+      "result_snapshot": "versions/1372-05-after.json",
+      "findings": "此間の造営と今日の建立を別の時点として照合。建立の具体的な工程は記事からは不明。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "55c9ee08b6a2399ab7de0aac1e9facc5ee3748b32a59cb97b95c5041c4c39fa4",
+      "target_snapshot": "versions/1372-06-before.json",
+      "result_sha256": "05af131bd3a1aeda84d4ac32323a4f83339cd01cf07e9f347d42132824d1ad5e",
+      "result_snapshot": "versions/1372-06-after.json",
+      "findings": "最初の一文で起きたことを示し、後の文で新造の経緯を短く添えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "05af131bd3a1aeda84d4ac32323a4f83339cd01cf07e9f347d42132824d1ad5e",
+      "target_snapshot": "versions/1372-07-before.json",
+      "result_sha256": "05af131bd3a1aeda84d4ac32323a4f83339cd01cf07e9f347d42132824d1ad5e",
+      "result_snapshot": "versions/1372-07-after.json",
+      "findings": "宮寺、舞殿、行政の当該列の傍訓を確認。奉行と将軍家の読みは典拠台帳に照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "05af131bd3a1aeda84d4ac32323a4f83339cd01cf07e9f347d42132824d1ad5e",
+      "target_snapshot": "versions/1372-08-before.json",
+      "result_sha256": "a76ad7191a923e44b7760ec0577ef9711f6f77a64470773248299dfd6cecdf90",
+      "result_snapshot": "versions/1372-08-after.json",
+      "findings": "刊本の傍訓を確かめ、舞殿、行政、宮寺と官名の初出ルビを整えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a76ad7191a923e44b7760ec0577ef9711f6f77a64470773248299dfd6cecdf90",
+      "target_snapshot": "versions/1372-09-before.json",
+      "result_sha256": "14bc864738e9b996e0d68a010b3e25b711ed3c78909ca5416036ef0e2ebec63b",
+      "result_snapshot": "versions/1372-09-after.json",
+      "findings": "原文の『此間』から『今日』へ進む順に戻し、結びに臨席の伝聞を置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "14bc864738e9b996e0d68a010b3e25b711ed3c78909ca5416036ef0e2ebec63b",
+      "target_snapshot": "versions/1372-10-before.json",
+      "result_sha256": "14bc864738e9b996e0d68a010b3e25b711ed3c78909ca5416036ef0e2ebec63b",
+      "result_snapshot": "versions/1372-10-after.json",
+      "findings": "二月二十七日の干支、本文41字の対応、故事の順、終わりの伝聞を最終版と再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "甲子",
+      "reading": "きのえね",
+      "source_id": 12985,
+      "canvas": 573,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "reading_basis": "干支を国立国会図書館の六十干支表で確認。",
+      "status": "confirmed",
+      "locations": "訳注1"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 12985,
+      "canvas": 573,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/556",
+      "source_snapshot": "references/1318-reading-ledger.json",
+      "source_sha256": "35b28588da6de4b04cf2dcaa0ed916db8f1e981a548bdc8f61b7005afd0793e8",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該列のガヲカ、同じ鶴岡の傍訓・読みの台帳と照合。",
+      "status": "confirmed",
+      "locations": "p-01、題"
+    },
+    {
+      "term": "宮寺",
+      "reading": "ぐうじ",
+      "source_id": 12985,
+      "canvas": 573,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/573",
+      "source_snapshot": "references/573.jpg",
+      "source_sha256": "bba6fa5adcad8f828f25c18e63d460bfee79e524a779acc6f3a7a2d754ab0140",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該列の傍訓グウジ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "舞殿",
+      "reading": "まいどの",
+      "source_id": 12985,
+      "canvas": 573,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/573",
+      "source_snapshot": "references/573.jpg",
+      "source_sha256": "bba6fa5adcad8f828f25c18e63d460bfee79e524a779acc6f3a7a2d754ab0140",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該列の傍訓マイドノ。",
+      "status": "confirmed",
+      "locations": "p-01、題"
+    },
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 12986,
+      "canvas": 573,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/573",
+      "source_snapshot": "references/573.jpg",
+      "source_sha256": "bba6fa5adcad8f828f25c18e63d460bfee79e524a779acc6f3a7a2d754ab0140",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該列の傍訓ユキマサ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "奉行",
+      "reading": "ぶぎょう",
+      "source_id": 12986,
+      "canvas": 573,
+      "source": "https://adumakagami.web.fc2.com/aduma12-08.htm",
+      "source_snapshot": "references/1323-reading-ledger.json",
+      "source_sha256": "bdae15db1a12039a11c5f52b165d7b3c4b170049718c93c52a0f4e197b55d6d0",
+      "checked_at": "2026-12-10",
+      "reading_basis": "同じ職名の読み下しを照合した第1323話の典拠台帳。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "将軍家",
+      "reading": "しょうぐんけ",
+      "source_id": 12986,
+      "canvas": 573,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/559",
+      "source_snapshot": "references/1333-reading-ledger.json",
+      "source_sha256": "c21355839bbaf50cfa505d8281caac786c4bf50f021c788683fcb37cf23d77a7",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該列の家の傍訓ケと、同じ呼称の底本照合記録。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12985,
+      "canvas": 573,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-10",
+      "reading_basis": "同じ元号の既刊ルビの典拠。",
+      "status": "confirmed",
+      "locations": "年記"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "14bc864738e9b996e0d68a010b3e25b711ed3c78909ca5416036ef0e2ebec63b",
+  "image": {
+    "file": "1372-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "新しい舞殿（想像図）",
+    "alt": "山並みを背に、陽が差す木の床と柱が立つ舞殿。手前に短い階段がある。",
+    "focus_y": 0.54,
+    "caption_html": "新しい舞殿（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      573
+    ],
+    "scan_sha256": {
+      "573": "bba6fa5adcad8f828f25c18e63d460bfee79e524a779acc6f3a7a2d754ab0140"
+    },
+    "evidence_file": "1372-facsimile-review.md",
+    "evidence_sha256": "760c64c0f0f90f114d54d1f6cd2a3d71e9e17d4c12535044ac482e4b86e3ced4",
+    "findings": "573左5頁9〜10列の41字。廿七日甲子、此間新造、今日被／立之、小字云云を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "52a68c8934aff197dfd8fce8eebc9e5b9ca70ace0ba2cc2fb57a3aca745c50c3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12985,
+    "source_excerpt": "鶴岡宮寺舞殿、此間新造",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/573",
+    "source_spans": [
+      {
+        "source_id": 12985,
+        "start": 7,
+        "end": 18
+      }
+    ],
+    "scene": "新たに造られた鶴岡宮寺の舞殿。舞殿を主景とし、この日の具体的な工法、式次第、将軍家の容貌は特定しない。",
+    "historical_scope": "当該列と訳の段落を根拠とする想像図。史料に記載のない人物の肖像や建物は未特定。",
+    "status": "illustration_not_started"
+  }
+}

@@ -1,0 +1,270 @@
+{
+  "number": 1582,
+  "title": "北条殿と江間殿らが三嶋から戻る",
+  "sections": [
+    {
+      "date": "十一月二十三日",
+      "heading": "十一月二十三日",
+      "weather": "辛亥",
+      "source_start": 14026,
+      "source_end": 14027,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "北条殿と<ruby>江間殿<rt>えまどの</rt></ruby>らが、<ruby>三嶋<rt>みしま</rt></ruby>からお戻りになった。",
+          "source_ids": [
+            14026
+          ],
+          "source_spans": [
+            {
+              "source_id": 14026,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>の修理は終わったという。",
+          "source_ids": [
+            14026,
+            14027
+          ],
+          "source_spans": [
+            {
+              "source_id": 14026,
+              "start": 21,
+              "end": 22
+            },
+            {
+              "source_id": 14027,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は二十三日「辛亥」。十一月一日「戊子」からの日数や、次月朔日「丁巳」へつながる日数で配当すると「庚戌」になる。",
+    "修理が終わったとはあるが、完了した日付を別に記してはいない。",
+    "十一月二十三日の刊本の干支は<ruby>辛亥<rt>かのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617\">底本617コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "北条殿と江間殿らが三嶋から戻る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十一月二十三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十一月二十三日",
+  "date_label": "建久五年（一一九四）十一月二十三日",
+  "summary": "北条殿と江間殿らが三嶋から帰参された。願成就院の修理は終わったという。",
+  "source_start": 14026,
+  "source_end": 14027,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "617左92頁9〜10列を実見。廿三日辛亥、北條殿、江間殿、自三嶋歸參。",
+      "target_snapshot": "versions/1582-01-before.json",
+      "target": "2dfde7a1f64b98f55da048dbec5c4acab297db3ae6b3226e1689794ac3d17811",
+      "result_snapshot": "versions/1582-01-after.json",
+      "result_sha256": "2dfde7a1f64b98f55da048dbec5c4acab297db3ae6b3226e1689794ac3d17811"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰参と願成就院修理の終わりを二段とした。",
+      "target_snapshot": "versions/1582-02-before.json",
+      "target": "2dfde7a1f64b98f55da048dbec5c4acab297db3ae6b3226e1689794ac3d17811",
+      "result_snapshot": "versions/1582-02-after.json",
+      "result_sha256": "79f2ed131307647f316b171eb9905baff2a60c2f19b97d6408803e7a3873238f"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "願／成就院の列の境と「修理事終」を確認した。",
+      "target_snapshot": "versions/1582-03-before.json",
+      "target": "79f2ed131307647f316b171eb9905baff2a60c2f19b97d6408803e7a3873238f",
+      "result_snapshot": "versions/1582-03-after.json",
+      "result_sha256": "79f2ed131307647f316b171eb9905baff2a60c2f19b97d6408803e7a3873238f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰参の着いた先を原文にない地名で補わなかった。",
+      "target_snapshot": "versions/1582-04-before.json",
+      "target": "79f2ed131307647f316b171eb9905baff2a60c2f19b97d6408803e7a3873238f",
+      "result_snapshot": "versions/1582-04-after.json",
+      "result_sha256": "acb923f9566024c5aa3a77d14f2984b58d49e400cd0fe351bf96fb354bc77a46"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本辛亥を十一月小の日期に照らすと庚戌であることを確認。",
+      "target_snapshot": "versions/1582-05-before.json",
+      "target": "acb923f9566024c5aa3a77d14f2984b58d49e400cd0fe351bf96fb354bc77a46",
+      "result_snapshot": "versions/1582-05-after.json",
+      "result_sha256": "acb923f9566024c5aa3a77d14f2984b58d49e400cd0fe351bf96fb354bc77a46"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "修理が終わったことと、帰参した日を別の記述にした。",
+      "target_snapshot": "versions/1582-06-before.json",
+      "target": "acb923f9566024c5aa3a77d14f2984b58d49e400cd0fe351bf96fb354bc77a46",
+      "result_snapshot": "versions/1582-06-after.json",
+      "result_sha256": "d120ce83bf4da79def3ab8f90d3ef4db53e5db93ac1399d0dd441eb7487fb1aa"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江間殿、三嶋、願成就院の傍訓を照合。",
+      "target_snapshot": "versions/1582-07-before.json",
+      "target": "d120ce83bf4da79def3ab8f90d3ef4db53e5db93ac1399d0dd441eb7487fb1aa",
+      "result_snapshot": "versions/1582-07-after.json",
+      "result_sha256": "6c627ec8acb0559ee770fd2e2faa2415bfb13cec6c6c47c18c0acd5efd356aee"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に帰参した二人を置き、等を「ら」で残した。",
+      "target_snapshot": "versions/1582-08-before.json",
+      "target": "6c627ec8acb0559ee770fd2e2faa2415bfb13cec6c6c47c18c0acd5efd356aee",
+      "result_snapshot": "versions/1582-08-after.json",
+      "result_sha256": "23ff5f8db2ee2524bf457b7786a4f4d3ead8fa1a6c74fbc8243a61d6fc24d7c0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神事当日の行為や修理のきっかけはここでは補わない。",
+      "target_snapshot": "versions/1582-09-before.json",
+      "target": "23ff5f8db2ee2524bf457b7786a4f4d3ead8fa1a6c74fbc8243a61d6fc24d7c0",
+      "result_snapshot": "versions/1582-09-after.json",
+      "result_sha256": "6afb3742af17f6fe51c42d65e8ddb79d324b641eccfe8170e58b4ba4cccfd9f8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全34字と次の廿六日を別の日条と確認した。",
+      "target_snapshot": "versions/1582-10-before.json",
+      "target": "6afb3742af17f6fe51c42d65e8ddb79d324b641eccfe8170e58b4ba4cccfd9f8",
+      "result_snapshot": "versions/1582-10-after.json",
+      "result_sha256": "6afb3742af17f6fe51c42d65e8ddb79d324b641eccfe8170e58b4ba4cccfd9f8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "江間殿",
+      "reading": "えまどの",
+      "source_id": 14026,
+      "canvas": 617,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617",
+      "source_snapshot": "references/617.jpg",
+      "source_sha256": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓エマドノ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "三嶋",
+      "reading": "みしま",
+      "source_id": 14026,
+      "canvas": 617,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617",
+      "source_snapshot": "references/617.jpg",
+      "source_sha256": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ミシマ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "願成就院",
+      "reading": "がんじょうじゅいん",
+      "source_id": 14026,
+      "canvas": 617,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617",
+      "source_snapshot": "references/617.jpg",
+      "source_sha256": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓グワンジヤウジユイン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14026,
+      "canvas": 617,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛亥",
+      "reading": "かのとい",
+      "source_id": 14026,
+      "canvas": 617,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "6afb3742af17f6fe51c42d65e8ddb79d324b641eccfe8170e58b4ba4cccfd9f8",
+  "image": {
+    "file": "1582-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "願成就院の修理は終わったと伝わる（建物の一角の想像図）。",
+    "alt": "木造の建物の角に木の庇があり、空の下に枝が見える。くらんぽ版『吾妻鏡』第1582話の挿絵",
+    "focus_y": 0.49
+  },
+  "scan_verification": {
+    "scans": [
+      617
+    ],
+    "scan_sha256": {
+      "617": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44"
+    },
+    "evidence_file": "1582-facsimile-review.md",
+    "evidence_sha256": "fda2701dd8ecbae2919d363d665c6026249917b59223fa65cd362f607d51b35f",
+    "findings": "617左92頁9〜10列を実見。廿三日辛亥、北條殿、江間殿、自三嶋歸參。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d44ecd08a861882f54ae4ebb8e2d9cd6cb4b979d26b46dac4dbee2f478c00eed",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

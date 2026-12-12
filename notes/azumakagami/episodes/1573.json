@@ -1,0 +1,263 @@
+{
+  "number": 1573,
+  "title": "海道の宿ごとに早馬と御用の荷の人手を割り当てる",
+  "sections": [
+    {
+      "date": "十一月八日",
+      "heading": "十一月八日",
+      "weather": "乙未",
+      "source_start": 13989,
+      "source_end": 13991,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>早馬<rt>はやうま</rt></ruby>が上り下りするときの役と御用の荷を引く役とを、海道の宿々に割り当てられた。大きい宿の分は八人、小さい宿の分は二人だったという。",
+          "source_ids": [
+            13989,
+            13990
+          ],
+          "source_spans": [
+            {
+              "source_id": 13989,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13990,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "このことは以前に定めてあったが、新しい宿が加わったため、改めてこの措置を取ったという。",
+          "source_ids": [
+            13990,
+            13991
+          ],
+          "source_spans": [
+            {
+              "source_id": 13990,
+              "start": 18,
+              "end": 24
+            },
+            {
+              "source_id": 13991,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本「御物疋者」と比較本「御物疋夫等」の差がある。「疋」の傍訓「ヒキ」と合わせ、御用の荷を引く役の意味に取った。八と二は人の数。",
+    "十一月八日の干支は<ruby>乙未<rt>きのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616\">底本616コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "海道の宿ごとに早馬と御用の荷の人手を割り当てる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十一月八日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十一月八日",
+  "date_label": "建久五年（一一九四）十一月八日",
+  "summary": "早馬や御用の荷のため、大きい宿には八人、小さい宿には二人の人手が割り当てられた。新しい宿が加わったためだった。",
+  "source_start": 13989,
+  "source_end": 13991,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "616右89頁8〜10列を実見。八日乙未、早馬上下向、御物疋者、海道驛々。 本文の該当段落と底本の列境界、本文の原文対応を確認した。",
+      "target_snapshot": "versions/1573-01-before.json",
+      "target": "26ccfb1b02682d51562c65f1de24b3468bbe6529f47004dd95b197dd4e573e73",
+      "result_snapshot": "versions/1573-01-after.json",
+      "result_sha256": "26ccfb1b02682d51562c65f1de24b3468bbe6529f47004dd95b197dd4e573e73"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "役と人数の割当、定め直した経緯の二段にした。 既存の段落分けと叙述順を保ち、ルビを付す本文の位置を確認した。",
+      "target_snapshot": "versions/1573-02-before.json",
+      "target": "26ccfb1b02682d51562c65f1de24b3468bbe6529f47004dd95b197dd4e573e73",
+      "result_snapshot": "versions/1573-02-after.json",
+      "result_sha256": "7b67f9dcd828ec3de67efd7a6849b77eda207992fbf7379c64cbdf5424034dbb"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大宿分八人、小宿分二人の数と単位を確認。 前段・後段の句読点と文字列を旧稿と照合した。",
+      "target_snapshot": "versions/1573-03-before.json",
+      "target": "7b67f9dcd828ec3de67efd7a6849b77eda207992fbf7379c64cbdf5424034dbb",
+      "result_snapshot": "versions/1573-03-after.json",
+      "result_sha256": "7b67f9dcd828ec3de67efd7a6849b77eda207992fbf7379c64cbdf5424034dbb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "御物疋は御用の荷を引く役の意味に取り、者／夫等は注に残した。 刊本の傍訓と、必要な箇所では現行辞書の見出しを別々に記録した。",
+      "target_snapshot": "versions/1573-04-before.json",
+      "target": "7b67f9dcd828ec3de67efd7a6849b77eda207992fbf7379c64cbdf5424034dbb",
+      "result_snapshot": "versions/1573-04-after.json",
+      "result_sha256": "f62ae23ef1a531a131dc085dae4bffad098cd7135889750c0db4b0ac5d3094ca"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日者の傍訓ヒゴロ、沙／汰、新宿加増、重の語を確認。 人数ならびに該当段と隣接段の固有名・数字を照合した。",
+      "target_snapshot": "versions/1573-05-before.json",
+      "target": "f62ae23ef1a531a131dc085dae4bffad098cd7135889750c0db4b0ac5d3094ca",
+      "result_snapshot": "versions/1573-05-after.json",
+      "result_sha256": "f62ae23ef1a531a131dc085dae4bffad098cd7135889750c0db4b0ac5d3094ca"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "従来の定めと新宿が加わったための措置を時系列で表した。 含意と時系列を変えず、ルビ追加で見失いやすい主語と修飾を確認した。",
+      "target_snapshot": "versions/1573-06-before.json",
+      "target": "f62ae23ef1a531a131dc085dae4bffad098cd7135889750c0db4b0ac5d3094ca",
+      "result_snapshot": "versions/1573-06-after.json",
+      "result_sha256": "dbd4f170d54f9d135f1751fdb4f55a3e523318b34484c65424df89f45e80628a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "乙未の干支を確認し、御物疋者全体のルビは付さない。 国文学研究資料館の国書データベース書誌200005040、616コマ右89頁8列の刻字「早馬」と傍訓「ハヤムマ」を影印で照合した。本文の現代仮名は小学館『デジタル大辞泉』「はや‐うま【早馬】」（https://kotobank.jp/word/%E6%97%A9%E9%A6%AC-604581）による。辞書確認票 1573-hayauma-digital-daijisen.txt SHA-256 bfb38857a7023a16d3bae4967dfb90dc1c4806faa6b5cf874068d0f23da09202。",
+      "target_snapshot": "versions/1573-07-before.json",
+      "target": "dbd4f170d54f9d135f1751fdb4f55a3e523318b34484c65424df89f45e80628a",
+      "result_snapshot": "versions/1573-07-after.json",
+      "result_sha256": "7d3af3f3fadb418ada9a36adf695c874bc797bb11fbda757cfde0be9bded0966"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題には人手の割当を置き、役の内容を必要な範囲に限った。 題と要約は旧稿と同文とし、読みの補助を該当する本文に置いた。",
+      "target_snapshot": "versions/1573-08-before.json",
+      "target": "7d3af3f3fadb418ada9a36adf695c874bc797bb11fbda757cfde0be9bded0966",
+      "result_snapshot": "versions/1573-08-after.json",
+      "result_sha256": "c0d92a823dd71b3106f0045864b0d473818b5ab56a5062ca3b71179b0502b7bb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大宿と小宿の規模や全宿数、馬の頭数を補わない。 本文p-01の「早馬」にだけ「はやうま」を付し、原文・隣接段・既存注を保った。",
+      "target_snapshot": "versions/1573-09-before.json",
+      "target": "c0d92a823dd71b3106f0045864b0d473818b5ab56a5062ca3b71179b0502b7bb",
+      "result_snapshot": "versions/1573-09-after.json",
+      "result_sha256": "7350bb8b1b16ee33cb7c4520d1e16fb123a33aa22047703471e9ce61ffc4b214"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "全65字と後日の姫君の病の記事の境を確認。 最終稿を冒頭から末尾まで旧稿および底本と照合し、追加のルビとその典拠の束縛を確認した。",
+      "target_snapshot": "versions/1573-10-before.json",
+      "target": "7350bb8b1b16ee33cb7c4520d1e16fb123a33aa22047703471e9ce61ffc4b214",
+      "result_snapshot": "versions/1573-10-after.json",
+      "result_sha256": "7350bb8b1b16ee33cb7c4520d1e16fb123a33aa22047703471e9ce61ffc4b214"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "早馬",
+      "reading": "はやうま",
+      "source_id": 13989,
+      "canvas": 616,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616",
+      "source_snapshot": "references/616.jpg",
+      "source_sha256": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "国文学研究資料館の国書データベース書誌200005040、616コマ右89頁8列の刻字「早馬」と傍訓「ハヤムマ」を影印で照合した。本文の現代仮名は小学館『デジタル大辞泉』「はや‐うま【早馬】」（https://kotobank.jp/word/%E6%97%A9%E9%A6%AC-604581）による。辞書確認票 1573-hayauma-digital-daijisen.txt SHA-256 bfb38857a7023a16d3bae4967dfb90dc1c4806faa6b5cf874068d0f23da09202。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13989,
+      "canvas": 616,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-12",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙未",
+      "reading": "きのとひつじ",
+      "source_id": 13989,
+      "canvas": 616,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "御物疋者",
+      "reading": null,
+      "source_id": 13989,
+      "canvas": 616,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616",
+      "source_snapshot": "references/616.jpg",
+      "source_sha256": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "者と比較本の夫等を区別し、役の実態と語全体の読みは断定しない。",
+      "status": "held",
+      "locations": "p-01・注記"
+    }
+  ],
+  "final_manuscript_sha256": "7350bb8b1b16ee33cb7c4520d1e16fb123a33aa22047703471e9ce61ffc4b214",
+  "image": {
+    "file": "1573-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "海道の宿ごとに早馬と御用の荷の人手が割り当てられた（海道の宿の想像図）。",
+    "alt": "土の街道の脇に、ひさしのある木造の家と馬が見える。くらんぽ版『吾妻鏡』第1573話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      616
+    ],
+    "scan_sha256": {
+      "616": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00"
+    },
+    "evidence_file": "1573-facsimile-review.md",
+    "evidence_sha256": "ce977090cd1ae36fc66a12739e4cf83aa43d210c9d314fd2fe32bef90d814f06",
+    "findings": "616右89頁8〜10列を実見。八日乙未、早馬上下向、御物疋者、海道驛々。 本文の該当段落と底本の列境界、本文の原文対応を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d4378cdf2af118bc90a22a9c7fd71c8888a7028dc51d69ec26d02a0c5ad97269",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

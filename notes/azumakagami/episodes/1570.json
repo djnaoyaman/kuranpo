@@ -1,0 +1,229 @@
+{
+  "number": 1570,
+  "title": "武蔵国大田荘の堤を来年三月以前に直すよう命じる",
+  "sections": [
+    {
+      "date": "十一月二日",
+      "heading": "十一月二日",
+      "weather": "己丑",
+      "source_start": 13982,
+      "source_end": 13983,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "武蔵国の<ruby>大田荘<rt>おおだのしょう</rt></ruby>の堤を修理し、来年三月以前に工事を終えるようにとの仰せが下されたという。",
+          "source_ids": [
+            13982,
+            13983
+          ],
+          "source_spans": [
+            {
+              "source_id": 13982,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13983,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は期限を「明年三月以前」と記す。詳しい日付や工事の方法、誰が担当するかは本文に出ない。",
+    "十一月二日の干支は<ruby>己丑<rt>つちのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616\">底本616コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "武蔵国大田荘の堤を来年三月以前に直すよう命じる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十一月二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十一月二日",
+  "date_label": "建久五年（一一九四）十一月二日",
+  "summary": "武蔵国大田荘の堤を修理し、来年三月以前に工事を終えるよう命じられたという。",
+  "source_start": 13982,
+  "source_end": 13983,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "616右89頁1〜2列を実見。二日己丑、武藏國大田庄、堤修固、明年三月以前。",
+      "target_snapshot": "versions/1570-01-before.json",
+      "target": "5531ac5674a5548badbe79f54e4f59f16a2d74f6f984a2279ae385d0d1b28742",
+      "result_snapshot": "versions/1570-01-after.json",
+      "result_sha256": "5531ac5674a5548badbe79f54e4f59f16a2d74f6f984a2279ae385d0d1b28742"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "場所、作業、期限を一文にした。",
+      "target_snapshot": "versions/1570-02-before.json",
+      "target": "5531ac5674a5548badbe79f54e4f59f16a2d74f6f984a2279ae385d0d1b28742",
+      "result_snapshot": "versions/1570-02-after.json",
+      "result_sha256": "d46061e9b82820f914a6fa94dd6fe10dd291508939f55402675d6e5c7b6b1c35"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "明年三月／以前の列境と、終功を確認。",
+      "target_snapshot": "versions/1570-03-before.json",
+      "target": "d46061e9b82820f914a6fa94dd6fe10dd291508939f55402675d6e5c7b6b1c35",
+      "result_snapshot": "versions/1570-03-after.json",
+      "result_sha256": "d46061e9b82820f914a6fa94dd6fe10dd291508939f55402675d6e5c7b6b1c35"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「修固」は堤の修理とした。",
+      "target_snapshot": "versions/1570-04-before.json",
+      "target": "d46061e9b82820f914a6fa94dd6fe10dd291508939f55402675d6e5c7b6b1c35",
+      "result_snapshot": "versions/1570-04-after.json",
+      "result_sha256": "f2bdc335123a2e2d3e65d4526a393d8c703d7cb9851c44a07bc6d4b6dc927023"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "以前の語を残し、日まで具体化しなかった。",
+      "target_snapshot": "versions/1570-05-before.json",
+      "target": "f2bdc335123a2e2d3e65d4526a393d8c703d7cb9851c44a07bc6d4b6dc927023",
+      "result_snapshot": "versions/1570-05-after.json",
+      "result_sha256": "f2bdc335123a2e2d3e65d4526a393d8c703d7cb9851c44a07bc6d4b6dc927023"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "終功を工事を終えるとした。",
+      "target_snapshot": "versions/1570-06-before.json",
+      "target": "f2bdc335123a2e2d3e65d4526a393d8c703d7cb9851c44a07bc6d4b6dc927023",
+      "result_snapshot": "versions/1570-06-after.json",
+      "result_sha256": "13f3af9a0ee044d78322de2df4dd810a75529396282e4ed4c17f98e007f2e718"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大田オホダ、庄シヤウの傍訓を再照合。",
+      "target_snapshot": "versions/1570-07-before.json",
+      "target": "13f3af9a0ee044d78322de2df4dd810a75529396282e4ed4c17f98e007f2e718",
+      "result_snapshot": "versions/1570-07-after.json",
+      "result_sha256": "0ac32c00dc64f6bc2b4908a52071a6dd5e61d1a1ae5d7d4ee182676bed034f24"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題の対象は堤の修理とし新築にはしなかった。",
+      "target_snapshot": "versions/1570-08-before.json",
+      "target": "0ac32c00dc64f6bc2b4908a52071a6dd5e61d1a1ae5d7d4ee182676bed034f24",
+      "result_snapshot": "versions/1570-08-after.json",
+      "result_sha256": "22833efa6dddc504ca7db6839fd563ac6421526ee824a8deec2887b3f8998da8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "工事の担当者や災害の事情は加えなかった。",
+      "target_snapshot": "versions/1570-09-before.json",
+      "target": "22833efa6dddc504ca7db6839fd563ac6421526ee824a8deec2887b3f8998da8",
+      "result_snapshot": "versions/1570-09-after.json",
+      "result_sha256": "7d0535a6aec853aaedc3bc7cc1c3c731f68dd8b049e736f3b94a392bd2e4018d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "38字、後続四日条との境を確認した。",
+      "target_snapshot": "versions/1570-10-before.json",
+      "target": "7d0535a6aec853aaedc3bc7cc1c3c731f68dd8b049e736f3b94a392bd2e4018d",
+      "result_snapshot": "versions/1570-10-after.json",
+      "result_sha256": "7d0535a6aec853aaedc3bc7cc1c3c731f68dd8b049e736f3b94a392bd2e4018d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大田荘",
+      "reading": "おおだのしょう",
+      "source_id": 13982,
+      "canvas": 616,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616",
+      "source_snapshot": "references/616.jpg",
+      "source_sha256": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓オホダ・シヤウ、公式標準の大田ノ庄。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13982,
+      "canvas": 616,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 13982,
+      "canvas": 616,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "7d0535a6aec853aaedc3bc7cc1c3c731f68dd8b049e736f3b94a392bd2e4018d",
+  "image": {
+    "file": "1570-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大田荘の堤を来年三月以前に直すよう命じられた（堤の想像図）。",
+    "alt": "小川の片側に土の堤がのび、流れに草が映っている。くらんぽ版『吾妻鏡』第1570話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      616
+    ],
+    "scan_sha256": {
+      "616": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00"
+    },
+    "evidence_file": "1570-facsimile-review.md",
+    "evidence_sha256": "0813029a141c141d6d6dcfec1f47f3a5c990a6f27322dade8be6a47cd26db036",
+    "findings": "616右89頁1〜2列を実見。二日己丑、武藏國大田庄、堤修固、明年三月以前。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "25c1bade84e988cbcc519589a608bc803dc160ae666a5b3ae87758138f29572a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

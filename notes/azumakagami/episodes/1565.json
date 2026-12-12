@@ -1,0 +1,282 @@
+{
+  "number": 1565,
+  "title": "清重が献じた白い大鷹を朝光が預かる",
+  "sections": [
+    {
+      "date": "十月二十二日",
+      "heading": "十月二十二日",
+      "weather": "己卯",
+      "source_start": 13960,
+      "source_end": 13961,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>葛西<rt>かさい</rt></ruby>兵衛尉の<ruby>清重<rt>きよしげ</rt></ruby>が、白い<ruby>大鷹<rt>おおたか</rt></ruby>を一羽献上した。並ぶもののない、すぐれた鷹だったという。",
+          "source_ids": [
+            13960,
+            13961
+          ],
+          "source_spans": [
+            {
+              "source_id": 13960,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13961,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "すぐに結城七郎<ruby>朝光<rt>ともみつ</rt></ruby>に預けられたという。",
+          "source_ids": [
+            13961
+          ],
+          "source_spans": [
+            {
+              "source_id": 13961,
+              "start": 10,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「白大鷹」は白い大鷹の一羽を指す。生まれや献上後の用途や飼い方は日条に出ない。",
+    "十月二十二日の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615\">底本615コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "清重が献じた白い大鷹を朝光が預かる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十月二十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十月二十二日",
+  "date_label": "建久五年（一一九四）十月二十二日",
+  "summary": "葛西兵衛尉清重がすぐれた白い大鷹を一羽献上し、すぐに結城七郎朝光に預けられた。",
+  "source_start": 13960,
+  "source_end": 13961,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "615右87頁3〜4列を実見。廿二日己卯、葛西兵衛尉清重、白大鷹一羽、無双之逸物。",
+      "target_snapshot": "versions/1565-01-before.json",
+      "target": "ec456788765b60d2255b343bbaf5f7950025e26191be78617388fa70b46b678a",
+      "result_snapshot": "versions/1565-01-after.json",
+      "result_sha256": "ec456788765b60d2255b343bbaf5f7950025e26191be78617388fa70b46b678a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "献上と評価、預かりを二段にした。",
+      "target_snapshot": "versions/1565-02-before.json",
+      "target": "ec456788765b60d2255b343bbaf5f7950025e26191be78617388fa70b46b678a",
+      "result_snapshot": "versions/1565-02-after.json",
+      "result_sha256": "215df7a4d9983b45c4ee3b99213f4e70708c3056c67ff6300888c5f9b7291469"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「則被預」に続く結城七郎朝光を確認し、献上者と取り違えない。",
+      "target_snapshot": "versions/1565-03-before.json",
+      "target": "215df7a4d9983b45c4ee3b99213f4e70708c3056c67ff6300888c5f9b7291469",
+      "result_snapshot": "versions/1565-03-after.json",
+      "result_sha256": "215df7a4d9983b45c4ee3b99213f4e70708c3056c67ff6300888c5f9b7291469"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「無双之逸物」を鷹の優秀さとし、現代の鷹の品評基準を入れない。",
+      "target_snapshot": "versions/1565-04-before.json",
+      "target": "215df7a4d9983b45c4ee3b99213f4e70708c3056c67ff6300888c5f9b7291469",
+      "result_snapshot": "versions/1565-04-after.json",
+      "result_sha256": "f7781baed9bd7679150e43d2f249b817e87040ce512cbe32c111d60d56428767"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "白、一羽と二つの小字云云を照合。",
+      "target_snapshot": "versions/1565-05-before.json",
+      "target": "f7781baed9bd7679150e43d2f249b817e87040ce512cbe32c111d60d56428767",
+      "result_snapshot": "versions/1565-05-after.json",
+      "result_sha256": "f7781baed9bd7679150e43d2f249b817e87040ce512cbe32c111d60d56428767"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "預かりは所有権の移転を意味させず、預けられたと訳した。",
+      "target_snapshot": "versions/1565-06-before.json",
+      "target": "f7781baed9bd7679150e43d2f249b817e87040ce512cbe32c111d60d56428767",
+      "result_snapshot": "versions/1565-06-after.json",
+      "result_sha256": "3271412c52884fc788ab229bce03a602162b544654a2aa646d6e99847387e428"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "葛西、清重、大鷹、朝光の傍訓を確認。",
+      "target_snapshot": "versions/1565-07-before.json",
+      "target": "3271412c52884fc788ab229bce03a602162b544654a2aa646d6e99847387e428",
+      "result_snapshot": "versions/1565-07-after.json",
+      "result_sha256": "0624c4ad845d3419df2627b2bc333818a3dbeb50579bb3775724a059fc66be58"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に献上と預かりの二人を置いた。",
+      "target_snapshot": "versions/1565-08-before.json",
+      "target": "0624c4ad845d3419df2627b2bc333818a3dbeb50579bb3775724a059fc66be58",
+      "result_snapshot": "versions/1565-08-after.json",
+      "result_sha256": "89fea72f0890ae15a0b94da63f21ffb1218e516837aed535f3f25fc4beb79200"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鷹の来歴、調教の役割を補わない。",
+      "target_snapshot": "versions/1565-09-before.json",
+      "target": "89fea72f0890ae15a0b94da63f21ffb1218e516837aed535f3f25fc4beb79200",
+      "result_snapshot": "versions/1565-09-after.json",
+      "result_sha256": "7402dd11910a8b5e5a2b99eaf8352657e761d64a4b1142bcf6db1d02b656160d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "45字を照合し次の廿五日壬午の記事と区切った。",
+      "target_snapshot": "versions/1565-10-before.json",
+      "target": "7402dd11910a8b5e5a2b99eaf8352657e761d64a4b1142bcf6db1d02b656160d",
+      "result_snapshot": "versions/1565-10-after.json",
+      "result_sha256": "7402dd11910a8b5e5a2b99eaf8352657e761d64a4b1142bcf6db1d02b656160d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "葛西",
+      "reading": "かさい",
+      "source_id": 13960,
+      "canvas": 615,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615",
+      "source_snapshot": "references/615.jpg",
+      "source_sha256": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カサイ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "清重",
+      "reading": "きよしげ",
+      "source_id": 13960,
+      "canvas": 615,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615",
+      "source_snapshot": "references/615.jpg",
+      "source_sha256": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓キヨシゲ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "大鷹",
+      "reading": "おおたか",
+      "source_id": 13960,
+      "canvas": 615,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615",
+      "source_snapshot": "references/615.jpg",
+      "source_sha256": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓オホタカ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "朝光",
+      "reading": "ともみつ",
+      "source_id": 13961,
+      "canvas": 615,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615",
+      "source_snapshot": "references/615.jpg",
+      "source_sha256": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トモミツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13960,
+      "canvas": 615,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 13960,
+      "canvas": 615,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "7402dd11910a8b5e5a2b99eaf8352657e761d64a4b1142bcf6db1d02b656160d",
+  "image": {
+    "file": "1565-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "清重が白い大鷹を一羽献じた（大鷹の想像図）。",
+    "alt": "白い羽の鷹が、木の枝に一羽とまっている。くらんぽ版『吾妻鏡』第1565話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      615
+    ],
+    "scan_sha256": {
+      "615": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d"
+    },
+    "evidence_file": "1565-facsimile-review.md",
+    "evidence_sha256": "5776059c1ed18e188ca321fce5bf0996c7b1438d019a5f19b70bd40d32b2815c",
+    "findings": "615右87頁3〜4列を実見。廿二日己卯、葛西兵衛尉清重、白大鷹一羽、無双之逸物。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3d723ed42f945c046b37d5fc2bc9da025e2b4a1b278079f0d84f1ebb9540a9c5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

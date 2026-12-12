@@ -1,0 +1,242 @@
+{
+  "number": 1593,
+  "title": "頼兼と重頼らが京都から到着する",
+  "sections": [
+    {
+      "date": "十二月二十日",
+      "heading": "十二月二十日",
+      "weather": "丙子",
+      "source_start": 14078,
+      "source_end": 14079,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "源蔵人大夫の<ruby>頼兼<rt>よりかね</rt></ruby>と、宮内大輔の<ruby>重頼<rt>しげより</rt></ruby>らが、京都から到着したという。",
+          "source_ids": [
+            14078,
+            14079
+          ],
+          "source_spans": [
+            {
+              "source_id": 14078,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14079,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では二人の官称と「等」を記す。京都から来た理由、他の人々の名、到着の時刻は本文には出ない。",
+    "十二月二十日の干支は<ruby>丙子<rt>ひのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620\">底本620コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼兼と重頼らが京都から到着する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十二月二十日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十二月二十日",
+  "date_label": "建久五年（一一九四）十二月二十日",
+  "summary": "源蔵人大夫頼兼と宮内大輔重頼らが京都から到着したという。",
+  "source_start": 14078,
+  "source_end": 14079,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "620右97頁1〜2列を実見。廿日丙子、源蔵人大夫頼兼、宮内大輔重頼、京都より参著。",
+      "target_snapshot": "versions/1593-01-before.json",
+      "target": "aeb8c483c64b7662bcac991fdee96ae16f21036d29eb361d092777b1a029819c",
+      "result_snapshot": "versions/1593-01-after.json",
+      "result_sha256": "aeb8c483c64b7662bcac991fdee96ae16f21036d29eb361d092777b1a029819c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二人の名と京都から着いたことを一文にした。",
+      "target_snapshot": "versions/1593-02-before.json",
+      "target": "aeb8c483c64b7662bcac991fdee96ae16f21036d29eb361d092777b1a029819c",
+      "result_snapshot": "versions/1593-02-after.json",
+      "result_sha256": "8d9fa135da0d476a42c9f463bfb676ba70968d1bc8667e0106a345e2cd633c41"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "官称がどちらの名に付くかを確認。",
+      "target_snapshot": "versions/1593-03-before.json",
+      "target": "8d9fa135da0d476a42c9f463bfb676ba70968d1bc8667e0106a345e2cd633c41",
+      "result_snapshot": "versions/1593-03-after.json",
+      "result_sha256": "8d9fa135da0d476a42c9f463bfb676ba70968d1bc8667e0106a345e2cd633c41"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「等」を「ら」で保った。",
+      "target_snapshot": "versions/1593-04-before.json",
+      "target": "8d9fa135da0d476a42c9f463bfb676ba70968d1bc8667e0106a345e2cd633c41",
+      "result_snapshot": "versions/1593-04-after.json",
+      "result_sha256": "70c61f57ca572910bdc0f984347c84c792acef15f5dc023b80a057ba04a50a72"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "自京都と参著を改列後に確認。",
+      "target_snapshot": "versions/1593-05-before.json",
+      "target": "70c61f57ca572910bdc0f984347c84c792acef15f5dc023b80a057ba04a50a72",
+      "result_snapshot": "versions/1593-05-after.json",
+      "result_sha256": "70c61f57ca572910bdc0f984347c84c792acef15f5dc023b80a057ba04a50a72"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "出発の経緯とかかった日数は加えなかった。",
+      "target_snapshot": "versions/1593-06-before.json",
+      "target": "70c61f57ca572910bdc0f984347c84c792acef15f5dc023b80a057ba04a50a72",
+      "result_snapshot": "versions/1593-06-after.json",
+      "result_sha256": "17b407bbe9276a43eca054cbe72b065719fae7a2a33d1d9aff5cf9b78779feea"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "頼兼と重頼の傍訓、丙子を照合。",
+      "target_snapshot": "versions/1593-07-before.json",
+      "target": "17b407bbe9276a43eca054cbe72b065719fae7a2a33d1d9aff5cf9b78779feea",
+      "result_snapshot": "versions/1593-07-after.json",
+      "result_sha256": "c6073cf96a162f50989bba70c9020690c71e87e0b8a8ca2f885c66cb4526e5c6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は二人の名と到着に絞った。",
+      "target_snapshot": "versions/1593-08-before.json",
+      "target": "c6073cf96a162f50989bba70c9020690c71e87e0b8a8ca2f885c66cb4526e5c6",
+      "result_snapshot": "versions/1593-08-after.json",
+      "result_sha256": "92ab269c0737dc7c1f47dbb705e20e6360a8330316daf955766661e329f54254"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前日到着の勝賢と同じ一団とはしなかった。",
+      "target_snapshot": "versions/1593-09-before.json",
+      "target": "92ab269c0737dc7c1f47dbb705e20e6360a8330316daf955766661e329f54254",
+      "result_snapshot": "versions/1593-09-after.json",
+      "result_sha256": "d06942d3a6a6e466a251c288bfb0a8919360df882e9cc9ce19fe62ebd355be5e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "31字と次の廿二日の記事を区分した。",
+      "target_snapshot": "versions/1593-10-before.json",
+      "target": "d06942d3a6a6e466a251c288bfb0a8919360df882e9cc9ce19fe62ebd355be5e",
+      "result_snapshot": "versions/1593-10-after.json",
+      "result_sha256": "d06942d3a6a6e466a251c288bfb0a8919360df882e9cc9ce19fe62ebd355be5e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "頼兼",
+      "reading": "よりかね",
+      "source_id": 14078,
+      "canvas": 620,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620",
+      "source_snapshot": "references/620.jpg",
+      "source_sha256": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨリカヌを現代の読みと照合。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "重頼",
+      "reading": "しげより",
+      "source_id": 14078,
+      "canvas": 620,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620",
+      "source_snapshot": "references/620.jpg",
+      "source_sha256": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シゲヨリ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14078,
+      "canvas": 620,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙子",
+      "reading": "ひのえね",
+      "source_id": 14078,
+      "canvas": 620,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "d06942d3a6a6e466a251c288bfb0a8919360df882e9cc9ce19fe62ebd355be5e",
+  "image": {
+    "file": "1593-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼兼と重頼らが京都から到着したという（街道に寄せた想像図）。",
+    "alt": "緩い坂道の遠くに、小さな人影がいくつか見える。くらんぽ版『吾妻鏡』第1593話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      620
+    ],
+    "scan_sha256": {
+      "620": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556"
+    },
+    "evidence_file": "1593-facsimile-review.md",
+    "evidence_sha256": "9db24b27b23f779ba0c687078aa181ea3290c7da77f87ac37cb20fbccdb42700",
+    "findings": "620右97頁1〜2列を実見。廿日丙子、源蔵人大夫頼兼、宮内大輔重頼、京都より参著。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "90ded9fe673e9f3108e3afefb04c542dffdb1fa6cbb0f216959b6a7e6000efcf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

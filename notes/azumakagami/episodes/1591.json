@@ -1,0 +1,270 @@
+{
+  "number": 1591,
+  "title": "翌春の上洛に付き従う東国の御家人を召す",
+  "sections": [
+    {
+      "date": "十二月十七日",
+      "heading": "十二月十七日",
+      "weather": "癸酉",
+      "source_start": 14071,
+      "source_end": 14075,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "来春には上洛されるので、お供に加わる東国の御家人らに招集がかかった。<ruby>親能<rt>ちかよし</rt></ruby>が総奉行を務め、<ruby>行政<rt>ゆきまさ</rt></ruby>が書下を出した。その文面は次のとおりである。",
+          "source_ids": [
+            14071,
+            14072
+          ],
+          "source_spans": [
+            {
+              "source_id": 14071,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14072,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その国の人々を手配して京に上らせるようにとの仰せである。上洛することが難しいなら、鎌倉殿のもとに参り、事情を詳しく申し上げよ。参上が遅れれば、きっとお咎めがあるだろう。",
+          "source_ids": [
+            14073,
+            14074,
+            14075
+          ],
+          "source_spans": [
+            {
+              "source_id": 14073,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14074,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14075,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "国史大系には、宿直のため上京させない人々にも催促したとの補文がある。刊本では「可被申子細也」から「及遅參者」へ続く。",
+    "「御勘発」はお咎め。末尾は「定可有御勘發者歟」とあり、遅れた場合について述べる。",
+    "十二月十七日の干支は<ruby>癸酉<rt>みずのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/619\">底本619コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "翌春の上洛に付き従う東国の御家人を召す",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十二月十七日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十二月十七日",
+  "date_label": "建久五年（一一九四）十二月十七日",
+  "summary": "翌春の上洛の供奉のため、東国の御家人に招集がかかった。親能は総奉行、行政は書下を出した。",
+  "source_start": 14071,
+  "source_end": 14075,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "619左96頁6〜10列を実見。十七日癸酉、翌春の上洛、親能惣奉行、行政の書下。",
+      "target_snapshot": "versions/1591-01-before.json",
+      "target": "d11eab7bc10bbe90e618a7f5abf36a2309d60e0cc6e6967d48474423e51bb62f",
+      "result_snapshot": "versions/1591-01-after.json",
+      "result_sha256": "d11eab7bc10bbe90e618a7f5abf36a2309d60e0cc6e6967d48474423e51bb62f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "地の文と書下の文面を二段・引用一段として分けた。",
+      "target_snapshot": "versions/1591-02-before.json",
+      "target": "d11eab7bc10bbe90e618a7f5abf36a2309d60e0cc6e6967d48474423e51bb62f",
+      "result_snapshot": "versions/1591-02-after.json",
+      "result_sha256": "58a6e7274c47a4772d76cab2140b1546316350e502a3d3f7fb3a02df83f824e9"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "14073〜14075の改列、其國人人、御勘發者歟と、也から及遅參者への直接の連続を照合。",
+      "target_snapshot": "versions/1591-03-before.json",
+      "target": "58a6e7274c47a4772d76cab2140b1546316350e502a3d3f7fb3a02df83f824e9",
+      "result_snapshot": "versions/1591-03-after.json",
+      "result_sha256": "58a6e7274c47a4772d76cab2140b1546316350e502a3d3f7fb3a02df83f824e9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "上洛に堪えない場合は鎌倉殿に申し出ると訳した。",
+      "target_snapshot": "versions/1591-04-before.json",
+      "target": "58a6e7274c47a4772d76cab2140b1546316350e502a3d3f7fb3a02df83f824e9",
+      "result_snapshot": "versions/1591-04-after.json",
+      "result_sha256": "30345c1992f3b776f875bab3cafad4d17846f3bede4d4c24353ec0b964fd08e7"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「宿直」を含む句は比較本の補文で、刊本にないと確認した。",
+      "target_snapshot": "versions/1591-05-before.json",
+      "target": "30345c1992f3b776f875bab3cafad4d17846f3bede4d4c24353ec0b964fd08e7",
+      "result_snapshot": "versions/1591-05-after.json",
+      "result_sha256": "30345c1992f3b776f875bab3cafad4d17846f3bede4d4c24353ec0b964fd08e7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「定」と「者歟」の強さを「きっとお咎めがあるだろう」にした。",
+      "target_snapshot": "versions/1591-06-before.json",
+      "target": "30345c1992f3b776f875bab3cafad4d17846f3bede4d4c24353ec0b964fd08e7",
+      "result_snapshot": "versions/1591-06-after.json",
+      "result_sha256": "164e18a600f8f76c8c2cce8db201554ed9d3ab10f1750c852911c5869d7c03bb"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "親能と行政の傍訓、癸酉を確認。",
+      "target_snapshot": "versions/1591-07-before.json",
+      "target": "164e18a600f8f76c8c2cce8db201554ed9d3ab10f1750c852911c5869d7c03bb",
+      "result_snapshot": "versions/1591-07-after.json",
+      "result_sha256": "1facc5849ffbbc4e54a1c1bf55c52010e7a99b331603198fbd269814d8e332f3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に翌春と供奉の人の招集を置いた。",
+      "target_snapshot": "versions/1591-08-before.json",
+      "target": "1facc5849ffbbc4e54a1c1bf55c52010e7a99b331603198fbd269814d8e332f3",
+      "result_snapshot": "versions/1591-08-after.json",
+      "result_sha256": "94c17d8daf2bf5f9a7b01fc23046dcab9ac2505c27c547cb6dc34202fe317132"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "別署の日付や宛名・署名を付けず、書下の抄録の形を守った。",
+      "target_snapshot": "versions/1591-09-before.json",
+      "target": "94c17d8daf2bf5f9a7b01fc23046dcab9ac2505c27c547cb6dc34202fe317132",
+      "result_snapshot": "versions/1591-09-after.json",
+      "result_sha256": "904055cc19752c77ac1a856d1981b41fde9c5187b1a76ae9e4d839227866b1c5"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "95字・引用一段、次の十九日乙亥の到着記事と分けた。",
+      "target_snapshot": "versions/1591-10-before.json",
+      "target": "904055cc19752c77ac1a856d1981b41fde9c5187b1a76ae9e4d839227866b1c5",
+      "result_snapshot": "versions/1591-10-after.json",
+      "result_sha256": "904055cc19752c77ac1a856d1981b41fde9c5187b1a76ae9e4d839227866b1c5"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "親能",
+      "reading": "ちかよし",
+      "source_id": 14072,
+      "canvas": 619,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/619",
+      "source_snapshot": "references/619.jpg",
+      "source_sha256": "978d7693e455f3ad977a8f18875bbb7335f2cd0f02af28c833ab99901788a5d0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓チカヨシ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 14072,
+      "canvas": 619,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/619",
+      "source_snapshot": "references/619.jpg",
+      "source_sha256": "978d7693e455f3ad977a8f18875bbb7335f2cd0f02af28c833ab99901788a5d0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "末部マサの傍訓と同巻14029のユキマサを照合。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14071,
+      "canvas": 619,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸酉",
+      "reading": "みずのととり",
+      "source_id": 14071,
+      "canvas": 619,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "904055cc19752c77ac1a856d1981b41fde9c5187b1a76ae9e4d839227866b1c5",
+  "image": {
+    "file": "1591-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "行政は東国の御家人らに翌春の上洛を促す書下を出した（書下に寄せた想像図）。",
+    "alt": "木の台の端に、細長い紙の巻と、その先に窓の明るい四角が見える。くらんぽ版『吾妻鏡』第1591話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      619
+    ],
+    "scan_sha256": {
+      "619": "978d7693e455f3ad977a8f18875bbb7335f2cd0f02af28c833ab99901788a5d0"
+    },
+    "evidence_file": "1591-facsimile-review.md",
+    "evidence_sha256": "07488d1b095fd2fc6ad1643fc672dc3201cbfdb383e8cabfe596a9a30df446d3",
+    "findings": "619左96頁6〜10列を実見。十七日癸酉、翌春の上洛、親能惣奉行、行政の書下。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "90ded9fe673e9f3108e3afefb04c542dffdb1fa6cbb0f216959b6a7e6000efcf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

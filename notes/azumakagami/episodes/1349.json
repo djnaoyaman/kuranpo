@@ -1,0 +1,340 @@
+{
+  "number": 1349,
+  "title": "公顕が京へ帰る",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年十二月二日",
+  "date_label": "建久三年（一一九二）十二月二日",
+  "summary": "本覚院の宰相僧正、公顕が京へ帰った。招きに二度応じたことを、深い縁にたとえる。",
+  "source_start": 12848,
+  "source_end": 12850,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "十二月二日",
+      "heading": "十二月大・二日",
+      "weather": "庚子",
+      "source_start": 12848,
+      "source_end": 12850,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十二月は大の月。三十日ある。",
+          "source_ids": [
+            12848
+          ],
+          "source_spans": [
+            {
+              "source_id": 12848,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>本覚院<rt>ほんがくいん</rt></ruby>の<ruby>宰相僧正<rt>さいしょうそうじょう</rt></ruby>、<ruby>公顕<rt>こうけん</rt></ruby>は京へ帰った。",
+          "source_ids": [
+            12849
+          ],
+          "source_spans": [
+            {
+              "source_id": 12849,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "すでに二度、招きに応じた。幾度もの生にわたるよい縁というべきだろうか、と伝える。",
+          "source_ids": [
+            12849,
+            12850
+          ],
+          "source_spans": [
+            {
+              "source_id": 12849,
+              "start": 17,
+              "end": 20
+            },
+            {
+              "source_id": 12850,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本では先に「十二月大」が独立して立ち、次の列に<ruby>庚子<rt>かのえね</rt></ruby>の二日条が始まる。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/565\">底本565コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>・<a href=\"https://adumakagami.web.fc2.com/aduma12-12.htm\">同日比較</a>",
+    "刊本は「本覺院」、比較本文は「本學院」とする。<ruby>公顕<rt>こうけん</rt></ruby>は既刊第479話と当日の比較読み下しの読みに従った。刊本のこの列には「クケン」の傍訓がある。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/565\">底本565コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>・<a href=\"https://adumakagami.web.fc2.com/aduma12-12.htm\">同日比較</a>",
+    "<ruby>屈請<rt>くっしょう</rt></ruby>は折り入って招くこと。<ruby>多生<rt>たしょう</rt></ruby>は幾度もの生まれ変わりをいう。「<ruby>芳契<rt>ほうけい</rt></ruby>」はよい縁。刊本の読みは「ハウケイ」、比較読み下しは「ほうきつ」。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/565\">底本565コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>・<a href=\"https://adumakagami.web.fc2.com/aduma12-12.htm\">同日比較</a>"
+  ],
+  "title_html": "<ruby>公顕<rt>こうけん</rt></ruby>が京へ帰る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）十二月二日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fd51b9e67853e03634a1afa1ae46dbc32cf3af9838ccf542d488047180de2dc2",
+      "target_snapshot": "versions/1349-01-before.json",
+      "result_sha256": "fd51b9e67853e03634a1afa1ae46dbc32cf3af9838ccf542d488047180de2dc2",
+      "result_snapshot": "versions/1349-01-after.json",
+      "findings": "565コマ右112頁1〜3列42字。十二月大12848、日条12849と次の五日条12851を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fd51b9e67853e03634a1afa1ae46dbc32cf3af9838ccf542d488047180de2dc2",
+      "target_snapshot": "versions/1349-02-before.json",
+      "result_sha256": "fa4596c82b23abc962eee3aae4963e274db1e5a87b9966f730b3e312f91f9ca0",
+      "result_snapshot": "versions/1349-02-after.json",
+      "findings": "十二月大を日条とは別の一行に置き、新月の記事と区切った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fa4596c82b23abc962eee3aae4963e274db1e5a87b9966f730b3e312f91f9ca0",
+      "target_snapshot": "versions/1349-03-before.json",
+      "result_sha256": "fa4596c82b23abc962eee3aae4963e274db1e5a87b9966f730b3e312f91f9ca0",
+      "result_snapshot": "versions/1349-03-after.json",
+      "findings": "刊本の本覺院・宰相僧正・公顯を直読し、比較本文の本學院と同人の読みを照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "fa4596c82b23abc962eee3aae4963e274db1e5a87b9966f730b3e312f91f9ca0",
+      "target_snapshot": "versions/1349-04-before.json",
+      "result_sha256": "c7a89f1c097ac236709fd65dc229aa1c0f5964187d38125413735c1f93ae2b9b",
+      "result_snapshot": "versions/1349-04-after.json",
+      "findings": "帰る人物とその呼称を一文の先頭に出し、招請を回顧する次段と分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c7a89f1c097ac236709fd65dc229aa1c0f5964187d38125413735c1f93ae2b9b",
+      "target_snapshot": "versions/1349-05-before.json",
+      "result_sha256": "c7a89f1c097ac236709fd65dc229aa1c0f5964187d38125413735c1f93ae2b9b",
+      "result_snapshot": "versions/1349-05-after.json",
+      "findings": "二日庚子、歸洛、既応じた二度の招請を照合。両度が列をまたぐことを確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c7a89f1c097ac236709fd65dc229aa1c0f5964187d38125413735c1f93ae2b9b",
+      "target_snapshot": "versions/1349-06-before.json",
+      "result_sha256": "df3a2c8917c2c5da48fd858adab82367780eaee50a00bb15a829c781698b67fe",
+      "result_snapshot": "versions/1349-06-after.json",
+      "findings": "両度の回顧を一文にし、多生の時間の幅を文の息で受けた。歟と云云の語尾を維持。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "df3a2c8917c2c5da48fd858adab82367780eaee50a00bb15a829c781698b67fe",
+      "target_snapshot": "versions/1349-07-before.json",
+      "result_sha256": "df3a2c8917c2c5da48fd858adab82367780eaee50a00bb15a829c781698b67fe",
+      "result_snapshot": "versions/1349-07-after.json",
+      "findings": "屈請と芳契の仮名、歟と云云、地の文に補わない招請者を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "df3a2c8917c2c5da48fd858adab82367780eaee50a00bb15a829c781698b67fe",
+      "target_snapshot": "versions/1349-08-before.json",
+      "result_sha256": "5548b38a6af2721dc35729f7652ddce499e2992c3d61425b0bec388d17baf62f",
+      "result_snapshot": "versions/1349-08-after.json",
+      "findings": "刊本の本覺院、当日の傍訓と同人既刊の読み、芳契の異なる訓と語義を照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5548b38a6af2721dc35729f7652ddce499e2992c3d61425b0bec388d17baf62f",
+      "target_snapshot": "versions/1349-09-before.json",
+      "result_sha256": "a06e5508a0a61b918bbde28d73ba471087ff25399962621921e02420cad8df8b",
+      "result_snapshot": "versions/1349-09-after.json",
+      "findings": "問いかけを結びに据え、題、歴史上の日付、両度之屈請・多生之芳契の訳注を整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a06e5508a0a61b918bbde28d73ba471087ff25399962621921e02420cad8df8b",
+      "target_snapshot": "versions/1349-10-before.json",
+      "result_sha256": "a06e5508a0a61b918bbde28d73ba471087ff25399962621921e02420cad8df8b",
+      "result_snapshot": "versions/1349-10-after.json",
+      "findings": "全三列、月見出し、原文欄、第四章、巻十二、次話12851、題のルビと読者注を再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "庚子",
+      "reading": "かのえね",
+      "source_id": 12849,
+      "canvas": 565,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該のカノヱと国立国会図書館の六十干支表。",
+      "status": "confirmed",
+      "locations": "訳注1"
+    },
+    {
+      "term": "本覚院",
+      "reading": "ほんがくいん",
+      "source_id": 12849,
+      "canvas": 565,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/565",
+      "source_snapshot": "references/565.jpg",
+      "source_sha256": "d36174f4a94bc0e6e9097fdc800e759af4b79a1caae29f56873149dd19286585",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本の本覺院と傍訓ホンガクイン。比較本文にも同読。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "宰相僧正",
+      "reading": "さいしょうそうじょう",
+      "source_id": 12849,
+      "canvas": 565,
+      "source": "https://adumakagami.web.fc2.com/aduma12-12.htm",
+      "source_snapshot": "references/1192-12.html",
+      "source_sha256": "b661e85841ba81ecb2bc89a19725461551f967cd452bf1a08f4bf7e3edf64660",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本サイシヤウ・ソウジヤウ、同日比較。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "公顕",
+      "reading": "こうけん",
+      "source_id": 12849,
+      "canvas": 565,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/479.html",
+      "source_snapshot": "references/479-reading-ledger.json",
+      "source_sha256": "30d666a70f9535e6434dd1ffba0e5e0facd8361f89e472d171740b7db58973cc",
+      "checked_at": "2026-12-10",
+      "reading_basis": "同人の既刊第479話と同日比較。刊本当該のクケンを異読として記す。",
+      "status": "confirmed",
+      "locations": "p-02、題、訳注2"
+    },
+    {
+      "term": "屈請",
+      "reading": "くっしょう",
+      "source_id": 12850,
+      "canvas": 565,
+      "source": "https://adumakagami.web.fc2.com/aduma12-12.htm",
+      "source_snapshot": "references/1192-12.html",
+      "source_sha256": "b661e85841ba81ecb2bc89a19725461551f967cd452bf1a08f4bf7e3edf64660",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本クツシヤウと同日比較の読み。",
+      "status": "confirmed",
+      "locations": "訳注3"
+    },
+    {
+      "term": "多生",
+      "reading": "たしょう",
+      "source_id": 12850,
+      "canvas": 565,
+      "source": "https://adumakagami.web.fc2.com/aduma12-12.htm",
+      "source_snapshot": "references/1192-12.html",
+      "source_sha256": "b661e85841ba81ecb2bc89a19725461551f967cd452bf1a08f4bf7e3edf64660",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本タシヤウと同日比較の読み。",
+      "status": "confirmed",
+      "locations": "訳注3"
+    },
+    {
+      "term": "芳契",
+      "reading": "ほうけい",
+      "source_id": 12850,
+      "canvas": 565,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/565",
+      "source_snapshot": "references/565.jpg",
+      "source_sha256": "d36174f4a94bc0e6e9097fdc800e759af4b79a1caae29f56873149dd19286585",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本傍訓ハウケイの現代仮名。比較読み下しのほうきつを別記。",
+      "status": "confirmed",
+      "locations": "訳注3"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12848,
+      "canvas": 565,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-10",
+      "reading_basis": "巻十二の既刊で採用した元号の典拠。",
+      "status": "confirmed",
+      "locations": "年記"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a06e5508a0a61b918bbde28d73ba471087ff25399962621921e02420cad8df8b",
+  "image": {
+    "file": "1349-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "京へ帰る公顕（想像図）",
+    "alt": "枯草の丘を曲がる道を、灰色の衣を着た僧が後ろ姿で歩く。",
+    "focus_y": 0.55,
+    "caption_html": "京へ帰る公顕（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      565
+    ],
+    "scan_sha256": {
+      "565": "d36174f4a94bc0e6e9097fdc800e759af4b79a1caae29f56873149dd19286585"
+    },
+    "evidence_file": "1349-facsimile-review.md",
+    "evidence_sha256": "fef5e1a5c0ed4eda8978767fb465a3d4e058fd014a984c1e5ccbb4581d764828",
+    "findings": "565コマ右112頁1〜3列42字。十二月大12848、日条12849と次の五日条12851を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "712c4dc0276164a3c172103c10b09ff33c0c9173c6425a32e57d170d3877f4f8",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-02",
+    "source_id": 12849,
+    "source_excerpt": "公顯歸洛",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/565",
+    "source_spans": [
+      {
+        "source_id": 12849,
+        "start": 13,
+        "end": 17
+      }
+    ],
+    "scene": "公顕が京へ帰る要素だけを採った想像図。道、乗物、従者や寺院の実景は史料に明記されない。",
+    "historical_scope": "当該列と訳の段落を根拠とする想像図。史料に記載のない人物の肖像や建物は未特定。",
+    "status": "illustration_not_started"
+  }
+}

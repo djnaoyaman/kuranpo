@@ -1,0 +1,322 @@
+{
+  "number": 1329,
+  "title": "二階堂の池に立石を据える",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年八月二十七日",
+  "date_label": "建久三年（一一九二）八月二十七日",
+  "summary": "頼朝は静玄を呼び、お堂の前の池に据える石について相談した。各地から大きな岩が運ばれ、積まれて小高い丘となった。",
+  "source_start": 12699,
+  "source_end": 12701,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "八月二十七日",
+      "heading": "八月二十七日",
+      "weather": "丁卯",
+      "source_start": 12699,
+      "source_end": 12701,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>頼朝<rt>よりとも</rt></ruby>は<ruby>二階堂<rt>にかいどう</rt></ruby>に出向いた。<ruby>阿波<rt>あわ</rt></ruby>の<ruby>阿闍梨<rt>あじゃり</rt></ruby><ruby>静空<rt>じょうくう</rt></ruby>の弟子、僧の<ruby>静玄<rt>じょうげん</rt></ruby>を呼び、お堂の前の池に据える<ruby>立石<rt>たていし</rt></ruby>について相談したという。",
+          "source_ids": [
+            12699,
+            12700
+          ],
+          "source_spans": [
+            {
+              "source_id": 12699,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 12700,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "各地から大きな岩を数十個取り寄せ、積み上げて小高い丘を築いたという。",
+          "source_ids": [
+            12700,
+            12701
+          ],
+          "source_spans": [
+            {
+              "source_id": 12700,
+              "start": 24,
+              "end": 26
+            },
+            {
+              "source_id": 12701,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "立石は池の景をつくるために据える石。刊本傍訓タテイシを採った。同日比較は「りっせき」。公式標準欄には静玄を「堂ノ前ニ召サレ」と読む本文と、「召シ、堂ノ前ノ」と切る案がある。ここでは二つ目の切り方を採った。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）八月二十七日",
+  "title_html": "<ruby>二階堂<rt>にかいどう</rt></ruby>の池に<ruby>立石<rt>たていし</rt></ruby>を据える",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "36d38c6c394fbbe9c4688eb925ebe0e5c71d6f727e7edb6882e3251ca07be556",
+      "target_snapshot": "versions/1329-01-before.json",
+      "result_sha256": "36d38c6c394fbbe9c4688eb925ebe0e5c71d6f727e7edb6882e3251ca07be556",
+      "result_snapshot": "versions/1329-01-after.json",
+      "findings": "558コマ左99頁8〜10列、12699〜12701の3列を影印と対照。「阿闍梨」と「巖石數十果」の列またぎを確認。九月大は後の話。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "36d38c6c394fbbe9c4688eb925ebe0e5c71d6f727e7edb6882e3251ca07be556",
+      "target_snapshot": "versions/1329-02-before.json",
+      "result_sha256": "794497389bd2ca1adc2119ce4a294757c38af835245233e8e7e538c3bc26b45b",
+      "result_snapshot": "versions/1329-02-after.json",
+      "findings": "渡御先と召された弟子を明示。静空は静玄の師として文中に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "794497389bd2ca1adc2119ce4a294757c38af835245233e8e7e538c3bc26b45b",
+      "target_snapshot": "versions/1329-03-before.json",
+      "result_sha256": "794497389bd2ca1adc2119ce4a294757c38af835245233e8e7e538c3bc26b45b",
+      "result_snapshot": "versions/1329-03-after.json",
+      "findings": "阿波阿闍梨静空は師、呼ばれたのは弟子の静玄。底本の二人の名と傍訓を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "794497389bd2ca1adc2119ce4a294757c38af835245233e8e7e538c3bc26b45b",
+      "target_snapshot": "versions/1329-04-before.json",
+      "result_sha256": "96902f55de157b16e32383c5b3eacf63bc80c564412337f6ff5343058336223f",
+      "result_snapshot": "versions/1329-04-after.json",
+      "findings": "数十果は岩を数える。高岡は固有地名と確定せず、景観として小高い丘とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "96902f55de157b16e32383c5b3eacf63bc80c564412337f6ff5343058336223f",
+      "target_snapshot": "versions/1329-05-before.json",
+      "result_sha256": "96902f55de157b16e32383c5b3eacf63bc80c564412337f6ff5343058336223f",
+      "result_snapshot": "versions/1329-05-after.json",
+      "findings": "立石の相談と、数十個の岩を各地から集め丘を築いた記述を分け、両方の末尾の云云を保った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "96902f55de157b16e32383c5b3eacf63bc80c564412337f6ff5343058336223f",
+      "target_snapshot": "versions/1329-06-before.json",
+      "result_sha256": "0949d1e2d2b85e937f5fadb1465a7eb17824563d5b79f565dac665a9801263d1",
+      "result_snapshot": "versions/1329-06-after.json",
+      "findings": "召は静玄にかかる。堂前は立石がある池に係る読みを採り、公式標準欄の括弧にある別の切り方を訳注に置く。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0949d1e2d2b85e937f5fadb1465a7eb17824563d5b79f565dac665a9801263d1",
+      "target_snapshot": "versions/1329-07-before.json",
+      "result_sha256": "0949d1e2d2b85e937f5fadb1465a7eb17824563d5b79f565dac665a9801263d1",
+      "result_snapshot": "versions/1329-07-after.json",
+      "findings": "刊本の「果」を原文欄に残す。公式標準欄の「堂ノ前ニ召サレ」と「召シ、堂ノ前ノ」の区切りの差を訳注に示した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0949d1e2d2b85e937f5fadb1465a7eb17824563d5b79f565dac665a9801263d1",
+      "target_snapshot": "versions/1329-08-before.json",
+      "result_sha256": "a75cafa6e81c3b8cdff9abc09f932f0ccdc9e6aa1a343340e4955e530d15db1d",
+      "result_snapshot": "versions/1329-08-after.json",
+      "findings": "人物・官位と建物名を典拠付きで表示。立石の読みは刊本のタテイシを採り、同日比較の別読を訳注に残した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a75cafa6e81c3b8cdff9abc09f932f0ccdc9e6aa1a343340e4955e530d15db1d",
+      "target_snapshot": "versions/1329-09-before.json",
+      "result_sha256": "b7586cc4f4a77becf106c955335156a354bf5479f6fc8db601b315101e08ae2e",
+      "result_snapshot": "versions/1329-09-after.json",
+      "findings": "音読して運搬と築造の順に並べ、主体を加えず、末尾の云云を残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b7586cc4f4a77becf106c955335156a354bf5479f6fc8db601b315101e08ae2e",
+      "target_snapshot": "versions/1329-10-before.json",
+      "result_sha256": "b7586cc4f4a77becf106c955335156a354bf5479f6fc8db601b315101e08ae2e",
+      "result_snapshot": "versions/1329-10-after.json",
+      "findings": "隔離出力で原文3列、八月二十七日、次話が九月大12702から始まり、日条本文が12703であること、章4を確認した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12699,
+      "canvas": 558,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "既刊の元号辞典と巻十二年記。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12699,
+      "canvas": 558,
+      "source": "https://adumakagami.web.fc2.com/aduma12-08.htm",
+      "source_snapshot": "references/kato-119208.html",
+      "source_sha256": "5adb443d9056027fb0748c9ca2e8ca14dd76fe982f9349dda3eb31c3cde0686f",
+      "reading_basis": "「將軍家」に当たり同日の対校と既刊で同定。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "二階堂",
+      "reading": "にかいどう",
+      "source_id": 12699,
+      "canvas": 558,
+      "source": "https://adumakagami.web.fc2.com/aduma12-08.htm",
+      "source_snapshot": "references/kato-119208.html",
+      "source_sha256": "5adb443d9056027fb0748c9ca2e8ca14dd76fe982f9349dda3eb31c3cde0686f",
+      "reading_basis": "当日の比較訓にかいどうと前話で照合した地。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "阿波",
+      "reading": "あわ",
+      "source_id": 12699,
+      "canvas": 558,
+      "source": "https://adumakagami.web.fc2.com/aduma12-08.htm",
+      "source_snapshot": "references/kato-119208.html",
+      "source_sha256": "5adb443d9056027fb0748c9ca2e8ca14dd76fe982f9349dda3eb31c3cde0686f",
+      "reading_basis": "刊本傍訓アハと当日の比較訓あわ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "阿闍梨",
+      "reading": "あじゃり",
+      "source_id": 12699,
+      "canvas": 558,
+      "source": "https://adumakagami.web.fc2.com/aduma12-08.htm",
+      "source_snapshot": "references/kato-119208.html",
+      "source_sha256": "5adb443d9056027fb0748c9ca2e8ca14dd76fe982f9349dda3eb31c3cde0686f",
+      "reading_basis": "刊本傍訓アジヤから次列梨へ続く。同日の比較訓あじゃり。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "静空",
+      "reading": "じょうくう",
+      "source_id": 12700,
+      "canvas": 558,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558",
+      "source_snapshot": "references/558.jpg",
+      "source_sha256": "665bfb7bc644e83b9d69d6639f29976478655913d5bb47d22510ef620e659e73",
+      "reading_basis": "刊本傍訓ジヤウクウと同日の比較訓じょうくう。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "静玄",
+      "reading": "じょうげん",
+      "source_id": 12700,
+      "canvas": 558,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558",
+      "source_snapshot": "references/558.jpg",
+      "source_sha256": "665bfb7bc644e83b9d69d6639f29976478655913d5bb47d22510ef620e659e73",
+      "reading_basis": "刊本傍訓ジヤウゲンと同日の比較訓じょうげん。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "立石",
+      "reading": "たていし",
+      "source_id": 12700,
+      "canvas": 558,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558",
+      "source_snapshot": "references/558.jpg",
+      "source_sha256": "665bfb7bc644e83b9d69d6639f29976478655913d5bb47d22510ef620e659e73",
+      "reading_basis": "刊本傍訓タテイシ。同日の比較訓りっせきは訳注。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "b7586cc4f4a77becf106c955335156a354bf5479f6fc8db601b315101e08ae2e",
+  "image": {
+    "file": "1329-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "池のほとりの岩（想像図）",
+    "alt": "木々に囲まれた池の岸に、灰色の大きな岩が重なって低い丘をなし、水面に映っている。",
+    "focus_y": 0.58,
+    "caption_html": "池のほとりの岩（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      558
+    ],
+    "scan_sha256": {
+      "558": "665bfb7bc644e83b9d69d6639f29976478655913d5bb47d22510ef620e659e73"
+    },
+    "evidence_file": "1329-facsimile-review.md",
+    "evidence_sha256": "fa8c872caef39408c602622f02b6bbf0da1f4a21cd95ab4e58c7d40bd92d59c8",
+    "findings": "558コマ左99頁8〜10列、12699〜12701の3列を影印と対照。「阿闍梨」と「巖石數十果」の列またぎを確認。九月大は後の話。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5dfd589afc2bb403ccd5c5cbab62c23d1f3a35adbbb71f091b99ac2ba1ec7c2f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-02",
+    "source_id": 12701,
+    "source_excerpt": "之積而成高岡",
+    "source_spans": [
+      {
+        "source_id": 12701,
+        "start": 10,
+        "end": 16
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558",
+    "scene": "二階堂のお堂前の池に据えられた岩と、岩の積み重なる小高い丘の想像図。岩の実数、寺の完成形、後世の石組みの具体を決めつけず、水面と石を主役にする。",
+    "historical_scope": "底本の日条に出る役目・物品・動作を根拠とし、建物・人物の肖像は未特定。",
+    "status": "illustration_not_started"
+  }
+}

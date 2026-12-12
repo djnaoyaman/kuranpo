@@ -1,0 +1,237 @@
+{
+  "number": 1325,
+  "title": "流鏑馬は例のとおり",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年八月十六日",
+  "date_label": "建久三年（一一九二）八月十六日",
+  "summary": "十六日、流鏑馬などが例のとおりに行われた。",
+  "source_start": 12685,
+  "source_end": 12685,
+  "translated": "2026-12-10",
+  "notes": [
+    "この日は<ruby>丙辰<rt>ひのえたつ</rt></ruby>。<ruby>流鏑馬<rt>やぶさめ</rt></ruby>は馬上で弓を射る儀礼。記事は「以下、如例」と記す。",
+    "<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>・<a href=\"https://adumakagami.web.fc2.com/aduma12-08.htm\">読み下しの比較</a>"
+  ],
+  "sections": [
+    {
+      "date": "八月十六日",
+      "heading": "八月十六日",
+      "weather": "丙辰",
+      "source_start": 12685,
+      "source_end": 12685,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>流鏑馬<rt>やぶさめ</rt></ruby>などは、例のとおりに行われた。",
+          "source_ids": [
+            12685
+          ],
+          "source_spans": [
+            {
+              "source_id": 12685,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "title_html": "<ruby>流鏑馬<rt>やぶさめ</rt></ruby>は例のとおり",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）八月十六日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "eb36a401050fb4615ea600e4309481c87d4f43c24e6b76a9664e2eebfcf00a40",
+      "target_snapshot": "versions/1325-01-before.json",
+      "result_sha256": "eb36a401050fb4615ea600e4309481c87d4f43c24e6b76a9664e2eebfcf00a40",
+      "result_snapshot": "versions/1325-01-after.json",
+      "findings": "558右98頁6列の全15字。前列の右舞童と次列の廿日の御産所との境界を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "eb36a401050fb4615ea600e4309481c87d4f43c24e6b76a9664e2eebfcf00a40",
+      "target_snapshot": "versions/1325-02-before.json",
+      "result_sha256": "da5e588be32a6f5016721651522c214d2c79e41a8e14a79224d6c4134e26d424",
+      "result_snapshot": "versions/1325-02-after.json",
+      "findings": "十六日丙辰を日付欄と訳注へ分け、本文を行事の一文とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "da5e588be32a6f5016721651522c214d2c79e41a8e14a79224d6c4134e26d424",
+      "target_snapshot": "versions/1325-03-before.json",
+      "result_sha256": "da5e588be32a6f5016721651522c214d2c79e41a8e14a79224d6c4134e26d424",
+      "result_snapshot": "versions/1325-03-after.json",
+      "findings": "流鏑馬と傍訓ヤブサメを照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "da5e588be32a6f5016721651522c214d2c79e41a8e14a79224d6c4134e26d424",
+      "target_snapshot": "versions/1325-04-before.json",
+      "result_sha256": "2acab3409ae3a18ec3b65d3e6dd3bc778a4df61622d6b599cd605d9ea80de613",
+      "result_snapshot": "versions/1325-04-after.json",
+      "findings": "以下を「など」として、他にも催しがあったことを残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2acab3409ae3a18ec3b65d3e6dd3bc778a4df61622d6b599cd605d9ea80de613",
+      "target_snapshot": "versions/1325-05-before.json",
+      "result_sha256": "2acab3409ae3a18ec3b65d3e6dd3bc778a4df61622d6b599cd605d9ea80de613",
+      "result_snapshot": "versions/1325-05-after.json",
+      "findings": "十六日丙辰と「以下」の指す範囲を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2acab3409ae3a18ec3b65d3e6dd3bc778a4df61622d6b599cd605d9ea80de613",
+      "target_snapshot": "versions/1325-06-before.json",
+      "result_sha256": "800ff5bbcf7f80faa9763ae80b240ca6227227a810f837c4eae9f1c2e333fdc0",
+      "result_snapshot": "versions/1325-06-after.json",
+      "findings": "既例への言及を行事の実施に掛かる文にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "800ff5bbcf7f80faa9763ae80b240ca6227227a810f837c4eae9f1c2e333fdc0",
+      "target_snapshot": "versions/1325-07-before.json",
+      "result_sha256": "800ff5bbcf7f80faa9763ae80b240ca6227227a810f837c4eae9f1c2e333fdc0",
+      "result_snapshot": "versions/1325-07-after.json",
+      "findings": "如例を既例への言及として対応づけた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "800ff5bbcf7f80faa9763ae80b240ca6227227a810f837c4eae9f1c2e333fdc0",
+      "target_snapshot": "versions/1325-08-before.json",
+      "result_sha256": "6e6376505a1698e194de3ec0f57b2d2d93986116cac8b24dc582cfb42d7ae24a",
+      "result_snapshot": "versions/1325-08-after.json",
+      "findings": "当該のヤブサメを確かめ、題と本文で同じ読みを用いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6e6376505a1698e194de3ec0f57b2d2d93986116cac8b24dc582cfb42d7ae24a",
+      "target_snapshot": "versions/1325-09-before.json",
+      "result_sha256": "06fa2bd5bf72b1a030fab6b62b7e86fa2cdd978563e122625fdab5621e123f70",
+      "result_snapshot": "versions/1325-09-after.json",
+      "findings": "音読して重なる説明を省き、一列の短い記録に合わせた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "06fa2bd5bf72b1a030fab6b62b7e86fa2cdd978563e122625fdab5621e123f70",
+      "target_snapshot": "versions/1325-10-before.json",
+      "result_sha256": "06fa2bd5bf72b1a030fab6b62b7e86fa2cdd978563e122625fdab5621e123f70",
+      "result_snapshot": "versions/1325-10-after.json",
+      "findings": "最終稿と原文一列、読み、前後リンクを検査。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12685,
+      "canvas": 558,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と既刊の元号辞典。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "丙辰",
+      "reading": "ひのえたつ",
+      "source_id": 12685,
+      "canvas": 558,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "当該のヒノヱと国立国会図書館の六十干支表。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 12685,
+      "canvas": 558,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558",
+      "source_snapshot": "references/558.jpg",
+      "source_sha256": "665bfb7bc644e83b9d69d6639f29976478655913d5bb47d22510ef620e659e73",
+      "reading_basis": "当該のヤブサメ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "06fa2bd5bf72b1a030fab6b62b7e86fa2cdd978563e122625fdab5621e123f70",
+  "image": {
+    "file": "1325-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "馬場に控える馬（想像図）",
+    "alt": "柵のある広い馬場で、鞍を置いた茶色の馬と手綱を取る人が、奥の方を向いて立つ。",
+    "focus_y": 0.57,
+    "caption_html": "馬場に控える馬（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      558
+    ],
+    "scan_sha256": {
+      "558": "665bfb7bc644e83b9d69d6639f29976478655913d5bb47d22510ef620e659e73"
+    },
+    "evidence_file": "1325-facsimile-review.md",
+    "evidence_sha256": "ded10487e8e584bcc501668ff714679983711f5b239ca87aa3c919c9515ff985",
+    "findings": "558右98頁6列の全15字。前列の右舞童と次列の廿日の御産所との境界を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d2ac7dabafaca8d30664def0e7b948a5f6a46cf9503169d55fd2d78abdbf4aa6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12685,
+    "source_excerpt": "流鏑馬以下、如例",
+    "source_spans": [
+      {
+        "source_id": 12685,
+        "start": 7,
+        "end": 15
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/558",
+    "scene": "放生会翌日の行事に待機する馬と、そのそばの人。馬場の空間が見える距離を取り、個人の肖像を特定しない。",
+    "historical_scope": "本文で確認した行事や場所の語を根拠とする。",
+    "status": "illustration_not_started"
+  }
+}

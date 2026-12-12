@@ -1,0 +1,261 @@
+{
+  "number": 1731,
+  "title": "甘縄の盛長の家に泊まる",
+  "sections": [
+    {
+      "date": "十二月二十二日",
+      "heading": "十二月二十二日",
+      "weather": "癸酉",
+      "source_start": 14889,
+      "source_end": 14890,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は、<ruby>甘縄<rt>あまなわ</rt></ruby>にある<ruby>藤九郎<rt>とうくろう</rt></ruby><ruby>盛長<rt>もりなが</rt></ruby>の家にお入りになった。この夜はそこにお泊まりになったという。",
+          "source_ids": [
+            14889,
+            14890
+          ],
+          "source_spans": [
+            {
+              "source_id": 14889,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14890,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "甘縄の採用訓「あまなわ」は先行の典拠付き確認に従い、刊本に見える傍訓タマナワとは区別した。",
+    "刊本と国書データベース翻刻は癸酉。暦日の順では壬申に当たる。公式データの和暦欄「第二部ノ一」と刊本日条の年記は区別する。",
+    "日付は十二月二十二日、刊本の干支は<ruby>癸酉<rt>みずのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/657\">底本657コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>甘縄<rt>あまなわ</rt></ruby>の<ruby>盛長<rt>もりなが</rt></ruby>の家に泊まる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十二月二十二日",
+  "volume_end": {
+    "source_id": 14891,
+    "translation": "新刊『吾妻鏡』巻第十五。",
+    "review_evidence": "/workspace/azumakagami-source-coverage/volume-sixteen-opening-verified-20261210/volume-sixteen-opening.json"
+  },
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十二月二十二日",
+  "date_label": "建久六年（一一九五）十二月二十二日",
+  "summary": "将軍家は甘縄にある藤九郎盛長の家を訪れ、そこで一夜を過ごした。",
+  "source_start": 14889,
+  "source_end": 14890,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "657右64頁3・4列の癸酉、盛長甘縄家、今夜御止宿と、二列の空白後に続く7列の巻十五末題を確認。",
+      "target_snapshot": "versions/1731-01-before.json",
+      "target": "4aada1b9e109f546f8d6ed91f26116878834dde51b956dacc0fa6fa588af58ff",
+      "result_snapshot": "versions/1731-01-after.json",
+      "result_sha256": "4aada1b9e109f546f8d6ed91f26116878834dde51b956dacc0fa6fa588af58ff"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "家に入る動作とその夜に泊まった報告を分ける。",
+      "target_snapshot": "versions/1731-02-before.json",
+      "target": "4aada1b9e109f546f8d6ed91f26116878834dde51b956dacc0fa6fa588af58ff",
+      "result_snapshot": "versions/1731-02-after.json",
+      "result_sha256": "f10f319a3b920993b8ccd2170571d769079b77885cebce0e4ce4cb2186551114"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "宿泊したのは将軍家。家の主は藤九郎盛長と確認。",
+      "target_snapshot": "versions/1731-03-before.json",
+      "target": "f10f319a3b920993b8ccd2170571d769079b77885cebce0e4ce4cb2186551114",
+      "result_snapshot": "versions/1731-03-after.json",
+      "result_sha256": "f10f319a3b920993b8ccd2170571d769079b77885cebce0e4ce4cb2186551114"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "甘縄を家の所在として早めに示し、家へ入る動作の敬語を保つ。",
+      "target_snapshot": "versions/1731-04-before.json",
+      "target": "f10f319a3b920993b8ccd2170571d769079b77885cebce0e4ce4cb2186551114",
+      "result_snapshot": "versions/1731-04-after.json",
+      "result_sha256": "cdc8c4555caed4dcc161218ccd3cbc7708f8250f0453f5d06049968d9ab50e4b"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "比較用の和暦欄と建久六年末日条を区別し、刊本癸酉・暦順壬申を照合。",
+      "target_snapshot": "versions/1731-05-before.json",
+      "target": "cdc8c4555caed4dcc161218ccd3cbc7708f8250f0453f5d06049968d9ab50e4b",
+      "result_snapshot": "versions/1731-05-after.json",
+      "result_sha256": "cdc8c4555caed4dcc161218ccd3cbc7708f8250f0453f5d06049968d9ab50e4b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "今夜をこの夜とし、云云の伝聞を口調に反映。",
+      "target_snapshot": "versions/1731-06-before.json",
+      "target": "cdc8c4555caed4dcc161218ccd3cbc7708f8250f0453f5d06049968d9ab50e4b",
+      "result_snapshot": "versions/1731-06-after.json",
+      "result_sha256": "aa58e8c6207dcc347f81ababde00f666cdcd831068b3603f79e6fea65eaf6d53"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "話数外の尾題を本文から分け、刻字の卷と公式翻刻の巻を保存。",
+      "target_snapshot": "versions/1731-07-before.json",
+      "target": "aa58e8c6207dcc347f81ababde00f666cdcd831068b3603f79e6fea65eaf6d53",
+      "result_snapshot": "versions/1731-07-after.json",
+      "result_sha256": "c547b9c3c222219b3927740ebe5c872ceb26ca240d9a05b012a6a82a6da3779d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で泊まる場所を示し、先行典拠との読みの差を訳注にまとめる。",
+      "target_snapshot": "versions/1731-08-before.json",
+      "target": "c547b9c3c222219b3927740ebe5c872ceb26ca240d9a05b012a6a82a6da3779d",
+      "result_snapshot": "versions/1731-08-after.json",
+      "result_sha256": "41ff0d51751c9f99d70345e0a9cc7e2bde5c4edee59403283029e958213d6063"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "藤九郎・盛長・甘縄の初出に典拠付きルビを実装した。",
+      "target_snapshot": "versions/1731-09-before.json",
+      "target": "41ff0d51751c9f99d70345e0a9cc7e2bde5c4edee59403283029e958213d6063",
+      "result_snapshot": "versions/1731-09-after.json",
+      "result_sha256": "1819f119dadb7d48f8e28d602e744741bd366af118a3334f7c7845c9866c2a74"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列全字、巻末への続き、巻十六巻題の開始と隔離での境界を確認。",
+      "target_snapshot": "versions/1731-10-before.json",
+      "target": "1819f119dadb7d48f8e28d602e744741bd366af118a3334f7c7845c9866c2a74",
+      "result_snapshot": "versions/1731-10-after.json",
+      "result_sha256": "1819f119dadb7d48f8e28d602e744741bd366af118a3334f7c7845c9866c2a74"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "甘縄",
+      "reading": "あまなわ",
+      "source_id": 14889,
+      "canvas": 657,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/1342-reading-ledger.json",
+      "source_sha256": "51a68f23e9a7ae5ddbe4ab62943bfd26706d197f922203d44292e929a584f209",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓タマナワと1342話の確認済み採用訓を区別。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "藤九郎",
+      "reading": "とうくろう",
+      "source_id": 14889,
+      "canvas": 657,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/1342-reading-ledger.json",
+      "source_sha256": "51a68f23e9a7ae5ddbe4ab62943bfd26706d197f922203d44292e929a584f209",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同人の通称を第1342話典拠で照合。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "盛長",
+      "reading": "もりなが",
+      "source_id": 14889,
+      "canvas": 657,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/1342-reading-ledger.json",
+      "source_sha256": "51a68f23e9a7ae5ddbe4ab62943bfd26706d197f922203d44292e929a584f209",
+      "checked_at": "2026-12-11",
+      "reading_basis": "長の傍訓ナガと第1342話の読みを照合。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14889,
+      "canvas": 657,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸酉",
+      "reading": "みずのととり",
+      "source_id": 14889,
+      "canvas": 657,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "1819f119dadb7d48f8e28d602e744741bd366af118a3334f7c7845c9866c2a74",
+  "image": {
+    "file": "1731-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家は甘縄の盛長の家に入り、その夜はそこに泊まったという（宿泊に寄せた想像図）。",
+    "alt": "薄暗い板の間の敷居に、外から淡い光が差している。くらんぽ版『吾妻鏡』第1731話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      657
+    ],
+    "scan_sha256": {
+      "657": "1916eae561936f2d6a74d9def31378ebc7ab79ed78932ed3a63333eeb4d60627"
+    },
+    "evidence_file": "1731-facsimile-review.md",
+    "evidence_sha256": "ca00720542d08ea0aeb429da4e5e5e5d9b7ac71b77036797e496e6899c5c704e",
+    "findings": "657右64頁3・4列の癸酉、盛長甘縄家、今夜御止宿と、二列の空白後に続く7列の巻十五末題を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2f69151212de563b7433db7ca30a3f4f16d28b7fe0720a6e8ad71d06acc6c539",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

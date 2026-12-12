@@ -1,0 +1,262 @@
+{
+  "number": 1734,
+  "title": "故将軍の四十九日",
+  "sections": [
+    {
+      "date": "三月二日",
+      "heading": "三月二日",
+      "weather": "甲午",
+      "source_start": 14943,
+      "source_end": 14945,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "この日、故将軍の四十九日の仏事が営まれた。<ruby>導師<rt>どうし</rt></ruby>は大学法眼の<ruby>行慈<rt>ぎょうじ</rt></ruby>だったという。",
+          "source_ids": [
+            14943,
+            14944,
+            14945
+          ],
+          "source_spans": [
+            {
+              "source_id": 14943,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 14944,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14945,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「三月小」は月見出し。日条は続く「二日」から始まる。行慈が仏事の導師で、会場や参列者は記されていない。",
+    "日付は三月二日、刊本の干支は<ruby>甲午<rt>きのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659\">底本659コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "故将軍の四十九日",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>十年（一一九九）三月二日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・建久十年三月二日",
+  "date_label": "建久十年（一一九九）三月二日",
+  "summary": "故将軍の四十九日の仏事を、大学法眼行慈が導師として務めた。",
+  "source_start": 14943,
+  "source_end": 14945,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "659左69頁4列は三月小、5列二日甲午以下、6列学法眼行慈で日条終わり。",
+      "target_snapshot": "versions/1734-01-before.json",
+      "target": "b7d3e713c69eccf16fc69b1986799f63005b5514a125c769399b8749d990ba9a",
+      "result_snapshot": "versions/1734-01-after.json",
+      "result_sha256": "b7d3e713c69eccf16fc69b1986799f63005b5514a125c769399b8749d990ba9a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しを日条導入として扱い、本文は四十九日と導師を二文に分けた。",
+      "target_snapshot": "versions/1734-02-before.json",
+      "target": "b7d3e713c69eccf16fc69b1986799f63005b5514a125c769399b8749d990ba9a",
+      "result_snapshot": "versions/1734-02-after.json",
+      "result_sha256": "6aa2f59d29396d13cebc96701da5eefe7d8911b3b781e46ee73318a1a878be3a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "故将軍が追善の対象、大学法眼行慈が導師であることを再確認。",
+      "target_snapshot": "versions/1734-03-before.json",
+      "target": "6aa2f59d29396d13cebc96701da5eefe7d8911b3b781e46ee73318a1a878be3a",
+      "result_snapshot": "versions/1734-03-after.json",
+      "result_sha256": "6aa2f59d29396d13cebc96701da5eefe7d8911b3b781e46ee73318a1a878be3a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「四十九日の仏事が行われた」として一日の記事を現代語に整えた。",
+      "target_snapshot": "versions/1734-04-before.json",
+      "target": "6aa2f59d29396d13cebc96701da5eefe7d8911b3b781e46ee73318a1a878be3a",
+      "result_snapshot": "versions/1734-04-after.json",
+      "result_sha256": "167820d65a3eb709e1fca40758a7f94e3078963f8354dd7d1d14c0e61b51fc56"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "列末の大を次列の學法眼につなぎ、次の五日条との境を照合。",
+      "target_snapshot": "versions/1734-05-before.json",
+      "target": "167820d65a3eb709e1fca40758a7f94e3078963f8354dd7d1d14c0e61b51fc56",
+      "result_snapshot": "versions/1734-05-after.json",
+      "result_sha256": "167820d65a3eb709e1fca40758a7f94e3078963f8354dd7d1d14c0e61b51fc56"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "能動受動の口調を見直し、末尾の云云を導師の伝聞として残した。",
+      "target_snapshot": "versions/1734-06-before.json",
+      "target": "167820d65a3eb709e1fca40758a7f94e3078963f8354dd7d1d14c0e61b51fc56",
+      "result_snapshot": "versions/1734-06-after.json",
+      "result_sha256": "0c4f523ab053cb4fd7fcccd593a27791daa7d089dfa6be4ff6cc5dea4b60dc97"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しを本文の出来事とせず、史料上の冒頭別掲にすることを確認。",
+      "target_snapshot": "versions/1734-07-before.json",
+      "target": "0c4f523ab053cb4fd7fcccd593a27791daa7d089dfa6be4ff6cc5dea4b60dc97",
+      "result_snapshot": "versions/1734-07-after.json",
+      "result_sha256": "1695a2340fc7ea7d4156115469bd4816f95ca2ef233987ed6ab81698db3207f0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を故将軍の四十九日とし、会場等は確定できないことを注にした。",
+      "target_snapshot": "versions/1734-08-before.json",
+      "target": "1695a2340fc7ea7d4156115469bd4816f95ca2ef233987ed6ab81698db3207f0",
+      "result_snapshot": "versions/1734-08-after.json",
+      "result_sha256": "6a2ad9db1ed018110c32c15d7a0c9dd97f96ea53aea7c98d0fd1ed6b9e3c5156"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "導師ダウシ、行慈ギヤウジの傍訓を現代化し、大学法眼の全読は保留。",
+      "target_snapshot": "versions/1734-09-before.json",
+      "target": "6a2ad9db1ed018110c32c15d7a0c9dd97f96ea53aea7c98d0fd1ed6b9e3c5156",
+      "result_snapshot": "versions/1734-09-after.json",
+      "result_sha256": "1327db2121efec99e6562abe8d46f314e53a685e5c7fc7a382f1c9f964a4d07c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出し一列と当日の二列、段落ID、原文欄と前後リンクを確認。",
+      "target_snapshot": "versions/1734-10-before.json",
+      "target": "1327db2121efec99e6562abe8d46f314e53a685e5c7fc7a382f1c9f964a4d07c",
+      "result_snapshot": "versions/1734-10-after.json",
+      "result_sha256": "1327db2121efec99e6562abe8d46f314e53a685e5c7fc7a382f1c9f964a4d07c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 14944,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ダウシ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "行慈",
+      "reading": "ぎょうじ",
+      "source_id": 14945,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ギヤウジ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14944,
+      "canvas": 659,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 14944,
+      "canvas": 659,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大学法眼",
+      "reading": null,
+      "source_id": 14944,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "學法眼は次列に継ぐ。法眼の傍訓はあるが呼称全体の判読は今回保留。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "1327db2121efec99e6562abe8d46f314e53a685e5c7fc7a382f1c9f964a4d07c",
+  "image": {
+    "file": "1734-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "故将軍の四十九日の仏事が営まれ、大学法眼の行慈が導師をつとめたという（仏事に寄せた想像図）。",
+    "alt": "静かな板の間の端に、低い木の台が一つ置かれている。くらんぽ版『吾妻鏡』第1734話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      659
+    ],
+    "scan_sha256": {
+      "659": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c"
+    },
+    "evidence_file": "1734-facsimile-review.md",
+    "evidence_sha256": "ee727593c621207abaac3e6b6315b409c6de947f79e013e8bfdbb3f9b5bb88d2",
+    "findings": "659左69頁4列は三月小、5列二日甲午以下、6列学法眼行慈で日条終わり。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fd40e7a5154713f4c2a3d9b74d23125cb5bdbe306b87589b5b18a25435f7c7db",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

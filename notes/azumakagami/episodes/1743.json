@@ -1,0 +1,295 @@
+{
+  "number": 1743,
+  "title": "従類との争いと御前への出入り",
+  "sections": [
+    {
+      "date": "四月二十日",
+      "heading": "四月二十日",
+      "weather": "辛巳",
+      "source_start": 14998,
+      "source_end": 15003,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "梶原平三<ruby>景時<rt>かげとき</rt></ruby>、右京進<ruby>仲業<rt>なかなり</rt></ruby>らを奉行として、<ruby>政所<rt>まんどころ</rt></ruby>に命が書き下された。小笠原弥太郎、比企三郎、同弥四郎、中野五郎らの従類が鎌倉の中で乱暴に及んでも、ほかの者がこれに対抗することは許さない。もし背いたと聞こえる者があれば罪とし、その者の名をよく調べて書き上げるよう、村里に触れ回ること。",
+          "source_ids": [
+            14998,
+            14999,
+            15000,
+            15001,
+            15002
+          ],
+          "source_spans": [
+            {
+              "source_id": 14998,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14999,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "source_id": 15000,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15001,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15002,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また、その五人のほかは、特に仰せがないかぎり、軽々しく御前に上がってはならない、ということであった。",
+          "source_ids": [
+            15002,
+            15003
+          ],
+          "source_spans": [
+            {
+              "source_id": 15002,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 15003,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「被狼藉」は比較本の「致」と文脈を参照し、従類が乱暴に及ぶ意に訳した。固有名の表示は四人と「等」、後段は「彼五人」と記す。五人目の名は補っていない。",
+    "日付は四月二十日、刊本の干支は<ruby>辛巳<rt>かのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/661\">底本661コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/662\">底本662コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "従類との争いと御前への出入り",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>十年（一一九九）四月二十日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・建久十年四月二十日",
+  "date_label": "建久十年（一一九九）四月二十日",
+  "summary": "特定の者の従類への対抗と、御前への無断の参上を制する命が政所に下った。",
+  "source_start": 14998,
+  "source_end": 15003,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "661左73頁11・12列から662右74頁1〜4列、奉行・書下・従類・交名・彼五人を照合。",
+      "target_snapshot": "versions/1743-01-before.json",
+      "target": "109d45bf23aab9b64ca0b6cc00b0272dce74d73f1dd73ca61d88898939ca7806",
+      "result_snapshot": "versions/1743-01-after.json",
+      "result_sha256": "109d45bf23aab9b64ca0b6cc00b0272dce74d73f1dd73ca61d88898939ca7806"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "村里への触れ回りと御前への参上の制限を且の前後で分けた。",
+      "target_snapshot": "versions/1743-02-before.json",
+      "target": "109d45bf23aab9b64ca0b6cc00b0272dce74d73f1dd73ca61d88898939ca7806",
+      "result_snapshot": "versions/1743-02-after.json",
+      "result_sha256": "d78f09bd9188fd093d1e6235b1165b1e10e5771d409364221f8542b9ed26b91b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "名が出るのは四人。後段の彼五人と別に保存した。",
+      "target_snapshot": "versions/1743-03-before.json",
+      "target": "d78f09bd9188fd093d1e6235b1165b1e10e5771d409364221f8542b9ed26b91b",
+      "result_snapshot": "versions/1743-03-after.json",
+      "result_sha256": "d78f09bd9188fd093d1e6235b1165b1e10e5771d409364221f8542b9ed26b91b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "狼藉に及ぶ側と対抗を禁じられる側を明確にした。",
+      "target_snapshot": "versions/1743-04-before.json",
+      "target": "d78f09bd9188fd093d1e6235b1165b1e10e5771d409364221f8542b9ed26b91b",
+      "result_snapshot": "versions/1743-04-after.json",
+      "result_sha256": "e7219f4cf26fafb402f4b8b7c9950fe6ec20e04b0781f3830e660e2072581041"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "違反者を捕らえよとは記さず、罪と交名を注進する命だから「名を書き上げる」とした。",
+      "target_snapshot": "versions/1743-05-before.json",
+      "target": "e7219f4cf26fafb402f4b8b7c9950fe6ec20e04b0781f3830e660e2072581041",
+      "result_snapshot": "versions/1743-05-after.json",
+      "result_sha256": "e7219f4cf26fafb402f4b8b7c9950fe6ec20e04b0781f3830e660e2072581041"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御前へ上がる例外条件は特別な仰せであることを本文の順に整えた。",
+      "target_snapshot": "versions/1743-06-before.json",
+      "target": "e7219f4cf26fafb402f4b8b7c9950fe6ec20e04b0781f3830e660e2072581041",
+      "result_snapshot": "versions/1743-06-after.json",
+      "result_sha256": "99e14f1fb75572ef1255bc17e116b4018f435f14b3bc580f71ec6bb30abcbee0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "被と比較本致の差や、右京進仲業、村里の語を再照合。",
+      "target_snapshot": "versions/1743-07-before.json",
+      "target": "99e14f1fb75572ef1255bc17e116b4018f435f14b3bc580f71ec6bb30abcbee0",
+      "result_snapshot": "versions/1743-07-after.json",
+      "result_sha256": "8737d658c423562fcfee15a8d943520c3eb3f8eea144c01523957f61b71606c7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題と注で二つの制限を示し、五人目の推測は加えない。",
+      "target_snapshot": "versions/1743-08-before.json",
+      "target": "8737d658c423562fcfee15a8d943520c3eb3f8eea144c01523957f61b71606c7",
+      "result_snapshot": "versions/1743-08-after.json",
+      "result_sha256": "f999ea406c702214feb03626da521197dc7fd1e4dc05742903870f9018fcfac4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景時・仲業・政所の傍訓と読みを対応させた。",
+      "target_snapshot": "versions/1743-09-before.json",
+      "target": "f999ea406c702214feb03626da521197dc7fd1e4dc05742903870f9018fcfac4",
+      "result_snapshot": "versions/1743-09-after.json",
+      "result_sha256": "d2c651bb4b43192b278846840380c35f5f7480aeac580d87c68471233f474099"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "左右コマに渡る六列全字、前条の十三人と本条の五人を区別して通読。",
+      "target_snapshot": "versions/1743-10-before.json",
+      "target": "d2c651bb4b43192b278846840380c35f5f7480aeac580d87c68471233f474099",
+      "result_snapshot": "versions/1743-10-after.json",
+      "result_sha256": "d2c651bb4b43192b278846840380c35f5f7480aeac580d87c68471233f474099"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source_id": 14998,
+      "canvas": 661,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/661",
+      "source_snapshot": "references/661.jpg",
+      "source_sha256": "0fff2d472bb1cd6e0318ea65964571ef89abee9c888780a5fd7f01792e829416",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カゲトキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "仲業",
+      "reading": "なかなり",
+      "source_id": 14998,
+      "canvas": 661,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/661",
+      "source_snapshot": "references/661.jpg",
+      "source_sha256": "0fff2d472bb1cd6e0318ea65964571ef89abee9c888780a5fd7f01792e829416",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ナカナリ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "政所",
+      "reading": "まんどころ",
+      "source_id": 14999,
+      "canvas": 661,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/661",
+      "source_snapshot": "references/661.jpg",
+      "source_sha256": "0fff2d472bb1cd6e0318ea65964571ef89abee9c888780a5fd7f01792e829416",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓マンドコロ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14998,
+      "canvas": 661,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛巳",
+      "reading": "かのとみ",
+      "source_id": 14998,
+      "canvas": 661,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "d2c651bb4b43192b278846840380c35f5f7480aeac580d87c68471233f474099",
+  "image": {
+    "file": "1743-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "指定の五人のほかは、特に仰せのない限り軽々しく御前に上がらぬよう命が下ったという（出入りの記事に寄せた想像図）。",
+    "alt": "低い木の敷居の先に、細い木の格子が見える。くらんぽ版『吾妻鏡』第1743話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      661,
+      662
+    ],
+    "scan_sha256": {
+      "661": "0fff2d472bb1cd6e0318ea65964571ef89abee9c888780a5fd7f01792e829416",
+      "662": "b5e5ebb9813f83ae3509811e02548160172d87c1ebbffb273fb8cb03ca4880e7"
+    },
+    "evidence_file": "1743-facsimile-review.md",
+    "evidence_sha256": "04da8380f5935317de1f240f6a38d95bca8a2f79696a7d3e5abfdc44b7d4cce2",
+    "findings": "661左73頁11・12列から662右74頁1〜4列、奉行・書下・従類・交名・彼五人を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0a98fec462520726f2b9f9cc834f2a0ef2bd3db216b32218c12aa6bf86c7cb84",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,263 @@
+{
+  "number": 1739,
+  "title": "佐々木盛綱が所領を訴える",
+  "sections": [
+    {
+      "date": "三月二十二日",
+      "heading": "三月二十二日",
+      "weather": "甲寅",
+      "source_start": 14963,
+      "source_end": 14965,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "佐々木三郎兵衛尉<ruby>盛綱<rt>もりつな</rt></ruby>法師が、申し立ての書状を差し出した。「款状」と記されている。",
+          "source_ids": [
+            14963,
+            14964
+          ],
+          "source_spans": [
+            {
+              "source_id": 14963,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14964,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "つたないわが身は落ちぶれ、今は故将軍の御代とは違う。恩の厚い薄いの話だけではない。治めていた所領などまで取り上げられた。天のめぐり合わせを恥じ、今なおこの地上でどうしたものかと思い迷う。そのように訴えたという。",
+          "source_ids": [
+            14964,
+            14965
+          ],
+          "source_spans": [
+            {
+              "source_id": 14964,
+              "start": 2,
+              "end": 21
+            },
+            {
+              "source_id": 14965,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「款状」は刊本の文字。千葉常胤の記事の「歎状」と違う表記を保った。天運と地慮の対照は訴えの言葉。その所領の名や処分の理由はこの条に書かれない。",
+    "日付は三月二十二日、刊本の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660\">底本660コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "佐々木<ruby>盛綱<rt>もりつな</rt></ruby>が所領を訴える",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>十年（一一九九）三月二十二日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・建久十年三月二十二日",
+  "date_label": "建久十年（一一九九）三月二十二日",
+  "summary": "所領を取り上げられた佐々木盛綱が、その心情を訴えた。",
+  "source_start": 14963,
+  "source_end": 14965,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "660右最後の十二列と左一・二列の甲寅・盛綱・款状・微質沈淪を再実見。",
+      "target_snapshot": "versions/1739-01-before.json",
+      "target": "460af8375f35a1f24a88ff5b983b72df3e54c6b917e5960f80bafea0b75a30ac",
+      "result_snapshot": "versions/1739-01-after.json",
+      "result_sha256": "460af8375f35a1f24a88ff5b983b72df3e54c6b917e5960f80bafea0b75a30ac"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "捧げた行為と書状の内容を款状の後で分けた。",
+      "target_snapshot": "versions/1739-02-before.json",
+      "target": "460af8375f35a1f24a88ff5b983b72df3e54c6b917e5960f80bafea0b75a30ac",
+      "result_snapshot": "versions/1739-02-after.json",
+      "result_sha256": "9f87c0cfdd05a86fd2ad3aba6b51a5c2b03facdc8e785258b85c24cdf6c76324"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "款状の款は巻十五常胤条の歎と置換しない。",
+      "target_snapshot": "versions/1739-03-before.json",
+      "target": "9f87c0cfdd05a86fd2ad3aba6b51a5c2b03facdc8e785258b85c24cdf6c76324",
+      "result_snapshot": "versions/1739-03-after.json",
+      "result_sha256": "9f87c0cfdd05a86fd2ad3aba6b51a5c2b03facdc8e785258b85c24cdf6c76324"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "恩澤厚薄と知行所領を分け、恩が薄かったという単純な訴えにしない。",
+      "target_snapshot": "versions/1739-04-before.json",
+      "target": "9f87c0cfdd05a86fd2ad3aba6b51a5c2b03facdc8e785258b85c24cdf6c76324",
+      "result_snapshot": "versions/1739-04-after.json",
+      "result_sha256": "585d380ebe41c26bc92bc61541659c69e17e0a214aa79f422225cbbc0bb42135"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "被召は召し上げられる方向。召し上げられた対象は知行所領等であることを確認。",
+      "target_snapshot": "versions/1739-05-before.json",
+      "target": "585d380ebe41c26bc92bc61541659c69e17e0a214aa79f422225cbbc0bb42135",
+      "result_snapshot": "versions/1739-05-after.json",
+      "result_sha256": "585d380ebe41c26bc92bc61541659c69e17e0a214aa79f422225cbbc0bb42135"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "天運と地慮の対照を天のめぐり合わせと地上での思案に分けた。",
+      "target_snapshot": "versions/1739-06-before.json",
+      "target": "585d380ebe41c26bc92bc61541659c69e17e0a214aa79f422225cbbc0bb42135",
+      "result_snapshot": "versions/1739-06-after.json",
+      "result_sha256": "8cf5dd8dd247a20670f348e2c1ff255d7c9743f743dbe77d1cc27b451040979f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文末の由云云が、書状の趣旨を記した報告であることを確認。",
+      "target_snapshot": "versions/1739-07-before.json",
+      "target": "8cf5dd8dd247a20670f348e2c1ff255d7c9743f743dbe77d1cc27b451040979f",
+      "result_snapshot": "versions/1739-07-after.json",
+      "result_sha256": "c744a6857b14211c9343192cfe3900cc501e7e13f550c59461b6de5b6cb60718"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "記事の正確な題にし、款状の表記の違いを注で残す。",
+      "target_snapshot": "versions/1739-08-before.json",
+      "target": "c744a6857b14211c9343192cfe3900cc501e7e13f550c59461b6de5b6cb60718",
+      "result_snapshot": "versions/1739-08-after.json",
+      "result_sha256": "4ca940483bb7b3b225c36314c4581d88827c713317ceb93ba3415a21be2afd08"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "盛綱の傍訓モリツナを採り、款状には全読を補わない。",
+      "target_snapshot": "versions/1739-09-before.json",
+      "target": "4ca940483bb7b3b225c36314c4581d88827c713317ceb93ba3415a21be2afd08",
+      "result_snapshot": "versions/1739-09-after.json",
+      "result_sha256": "72b5e9167d1febf8edde0f144ad62f5ce2deca5c35161c258bcbc9f28ebf7632"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "左右頁跨ぎ三列、諸語と次の二十三日乙卯への連続を再確認。",
+      "target_snapshot": "versions/1739-10-before.json",
+      "target": "72b5e9167d1febf8edde0f144ad62f5ce2deca5c35161c258bcbc9f28ebf7632",
+      "result_snapshot": "versions/1739-10-after.json",
+      "result_sha256": "72b5e9167d1febf8edde0f144ad62f5ce2deca5c35161c258bcbc9f28ebf7632"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "盛綱",
+      "reading": "もりつな",
+      "source_id": 14963,
+      "canvas": 660,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660",
+      "source_snapshot": "references/660.jpg",
+      "source_sha256": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓モリツナ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14963,
+      "canvas": 660,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 14963,
+      "canvas": 660,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "款状",
+      "reading": null,
+      "source_id": 14964,
+      "canvas": 660,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660",
+      "source_snapshot": "references/660.jpg",
+      "source_sha256": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "字形「款」を保持し、全読を保留。",
+      "status": "held",
+      "locations": "注・p-01"
+    }
+  ],
+  "final_manuscript_sha256": "72b5e9167d1febf8edde0f144ad62f5ce2deca5c35161c258bcbc9f28ebf7632",
+  "image": {
+    "file": "1739-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "佐々木盛綱は所領などを取り上げられたと、「款状」を差し出したという（書状に寄せた想像図）。",
+    "alt": "薄暗い板の台の上に、無地の紙が一枚置かれている。くらんぽ版『吾妻鏡』第1739話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      660
+    ],
+    "scan_sha256": {
+      "660": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e"
+    },
+    "evidence_file": "1739-facsimile-review.md",
+    "evidence_sha256": "765d151d9d82266d01397932cbb961222b188731a82edf3ec319c2b3f04b8cee",
+    "findings": "660右最後の十二列と左一・二列の甲寅・盛綱・款状・微質沈淪を再実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "722a6daaf822dc4028212b449e5b5832b905927a0ddc1843f3dbd3b1e23c8bc7",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,289 @@
+{
+  "number": 1733,
+  "title": "京から届いた石清水の火事の知らせ",
+  "sections": [
+    {
+      "date": "二月十五日",
+      "heading": "二月十五日",
+      "weather": "丁丑",
+      "source_start": 14940,
+      "source_end": 14942,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "京からの使いが着いた。さる一日の<ruby>丑<rt>うし</rt></ruby>の刻、<ruby>石清水<rt>いわしみず</rt></ruby>で火事があったが、神殿や堂塔に火は及ばなかったという。",
+          "source_ids": [
+            14940,
+            14941
+          ],
+          "source_spans": [
+            {
+              "source_id": 14940,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14941,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また、五日丁卯に予定されていた<ruby>大原野<rt>おおはらの</rt></ruby>の<ruby>釈奠<rt>しゃくでん</rt></ruby>なども、関東の喪に伴う穢れのため、延期になったという。",
+          "source_ids": [
+            14941,
+            14942
+          ],
+          "source_spans": [
+            {
+              "source_id": 14941,
+              "start": 12,
+              "end": 21
+            },
+            {
+              "source_id": 14942,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "使いが着いたのは十五日。石清水の出火は一日、大原野の行事の日付は五日丁卯と、日付を区別した。",
+    "釈奠は孔子や先学をまつる儀礼。関東御穢氣は、前後の記事に見える鎌倉方の喪に伴う穢れとして訳した。",
+    "日付は二月十五日、刊本の干支は<ruby>丁丑<rt>ひのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659\">底本659コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "京から届いた<ruby>石清水<rt>いわしみず</rt></ruby>の火事の知らせ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>十年（一一九九）二月十五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・建久十年二月十五日",
+  "date_label": "建久十年（一一九九）二月十五日",
+  "summary": "京の使いが着き、石清水の火事と、大原野の行事が延びたことを伝えた。",
+  "source_start": 14940,
+  "source_end": 14942,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "659左69頁1〜3列の十五日丁丑、使着、一日丑尅、五日丁卯、大原野と延引を照合。",
+      "target_snapshot": "versions/1733-01-before.json",
+      "target": "051bb5fcd3112c895b89711d8774d42cbeb859f97d26bb568f90de1392751a65",
+      "result_snapshot": "versions/1733-01-after.json",
+      "result_sha256": "051bb5fcd3112c895b89711d8774d42cbeb859f97d26bb568f90de1392751a65"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "石清水火災と大原野行事を又の前後で二段に分けた。",
+      "target_snapshot": "versions/1733-02-before.json",
+      "target": "051bb5fcd3112c895b89711d8774d42cbeb859f97d26bb568f90de1392751a65",
+      "result_snapshot": "versions/1733-02-after.json",
+      "result_sha256": "bfdbd62ee2e1d0915167451f7b64e561ea88a0e5d6d02d4790b134189100025c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使者が着いた十五日と一日丑刻と五日丁卯をそれぞれ確認。",
+      "target_snapshot": "versions/1733-03-before.json",
+      "target": "bfdbd62ee2e1d0915167451f7b64e561ea88a0e5d6d02d4790b134189100025c",
+      "result_snapshot": "versions/1733-03-after.json",
+      "result_sha256": "bfdbd62ee2e1d0915167451f7b64e561ea88a0e5d6d02d4790b134189100025c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "火の及ばない範囲に神殿と堂塔を含め、他の被害は決めつけない。",
+      "target_snapshot": "versions/1733-04-before.json",
+      "target": "bfdbd62ee2e1d0915167451f7b64e561ea88a0e5d6d02d4790b134189100025c",
+      "result_snapshot": "versions/1733-04-after.json",
+      "result_sha256": "d36edfb0bf0145fbaad204cc902d893f2b0b57fbcce01999b8cde871f00cca75"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大原野と釈奠の係りを改めて標準欄と確認。",
+      "target_snapshot": "versions/1733-05-before.json",
+      "target": "d36edfb0bf0145fbaad204cc902d893f2b0b57fbcce01999b8cde871f00cca75",
+      "result_snapshot": "versions/1733-05-after.json",
+      "result_sha256": "d36edfb0bf0145fbaad204cc902d893f2b0b57fbcce01999b8cde871f00cca75"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "予定日が実施日だと読めないよう「予定されていた」「延期」を明示。",
+      "target_snapshot": "versions/1733-06-before.json",
+      "target": "d36edfb0bf0145fbaad204cc902d893f2b0b57fbcce01999b8cde871f00cca75",
+      "result_snapshot": "versions/1733-06-after.json",
+      "result_sha256": "eda9a7bf7d8ae07b31902c05d6db566d7a97d3db0de65a087b50d64391de9d6d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前後の日条の故将軍の喪と関東御穢氣の解釈を照合。",
+      "target_snapshot": "versions/1733-07-before.json",
+      "target": "eda9a7bf7d8ae07b31902c05d6db566d7a97d3db0de65a087b50d64391de9d6d",
+      "result_snapshot": "versions/1733-07-after.json",
+      "result_sha256": "2f187685c8f96f2cb1ee6c5b6358f33d94a6e0511089e073f16f55a38c7f1d98"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "穢れを現代読者にも分かる形に注記し、記事の題を採った。",
+      "target_snapshot": "versions/1733-08-before.json",
+      "target": "2f187685c8f96f2cb1ee6c5b6358f33d94a6e0511089e073f16f55a38c7f1d98",
+      "result_snapshot": "versions/1733-08-after.json",
+      "result_sha256": "2e3f3f2e9b3a9560a0f0cfd2690b93bd13d55dd92f083dea3a5480e9c7137c8f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "石清水、大原野、釈奠の傍訓を元に読みを付ける。",
+      "target_snapshot": "versions/1733-09-before.json",
+      "target": "2e3f3f2e9b3a9560a0f0cfd2690b93bd13d55dd92f083dea3a5480e9c7137c8f",
+      "result_snapshot": "versions/1733-09-after.json",
+      "result_sha256": "c8c4598ed2f1532970bd861cfbffc50535ccabef4af3b92dc3e1c1c3a0f98058"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列全字を通読し、火事告知と延期記事の両方が脱落していないことを確認。",
+      "target_snapshot": "versions/1733-10-before.json",
+      "target": "c8c4598ed2f1532970bd861cfbffc50535ccabef4af3b92dc3e1c1c3a0f98058",
+      "result_snapshot": "versions/1733-10-after.json",
+      "result_sha256": "c8c4598ed2f1532970bd861cfbffc50535ccabef4af3b92dc3e1c1c3a0f98058"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "丑",
+      "reading": "うし",
+      "source_id": 14940,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "時刻を表す十二支で本文は丑尅。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "石清水",
+      "reading": "いわしみず",
+      "source_id": 14940,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓イハシミヅ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "大原野",
+      "reading": "おおはらの",
+      "source_id": 14941,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓オホハラノ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "釈奠",
+      "reading": "しゃくでん",
+      "source_id": 14942,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓シヤクデン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14940,
+      "canvas": 659,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁丑",
+      "reading": "ひのとうし",
+      "source_id": 14940,
+      "canvas": 659,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c8c4598ed2f1532970bd861cfbffc50535ccabef4af3b92dc3e1c1c3a0f98058",
+  "image": {
+    "file": "1733-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "京からの使いは、石清水で火事があったものの、神殿や堂塔には及ばなかったと伝えた（火事の知らせに寄せた想像図）。",
+    "alt": "暗い木立の向こうに、薄い煙を思わせる灰色がたなびいている。くらんぽ版『吾妻鏡』第1733話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      659
+    ],
+    "scan_sha256": {
+      "659": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c"
+    },
+    "evidence_file": "1733-facsimile-review.md",
+    "evidence_sha256": "93783b54d4d4027b0c169b7b24a99fea8843ef34401d2052cf35c3092ac0c186",
+    "findings": "659左69頁1〜3列の十五日丁丑、使着、一日丑尅、五日丁卯、大原野と延引を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fd40e7a5154713f4c2a3d9b74d23125cb5bdbe306b87589b5b18a25435f7c7db",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

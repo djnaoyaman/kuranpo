@@ -1,0 +1,283 @@
+{
+  "number": 1726,
+  "title": "富士郡の綿千両を京へ",
+  "sections": [
+    {
+      "date": "十二月二日",
+      "heading": "十二月二日",
+      "weather": "壬子",
+      "source_start": 14867,
+      "source_end": 14869,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十二月大（三十日ある月）。",
+          "source_ids": [
+            14867
+          ],
+          "source_spans": [
+            {
+              "source_id": 14867,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>駿河国<rt>するがのくに</rt></ruby>の<ruby>富士郡<rt>ふじのこおり</rt></ruby>から納められた綿千両が、京へ送られた。<ruby>常清<rt>つねきよ</rt></ruby>や時沢らが使いを務めたという。",
+          "source_ids": [
+            14868,
+            14869
+          ],
+          "source_spans": [
+            {
+              "source_id": 14868,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14869,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「両」は刊本にある綿の数量単位。時沢の読みは保留した。",
+    "日付は十二月二日、干支は<ruby>壬子<rt>みずのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656\">底本656コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>富士郡<rt>ふじのこおり</rt></ruby>の綿千両を京へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十二月二日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十二月二日",
+  "date_label": "建久六年（一一九五）十二月二日",
+  "summary": "富士郡から納められた綿千両が京へ送られ、常清と時沢らが使いを務めた。",
+  "source_start": 14867,
+  "source_end": 14869,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "656右62頁5〜7列の十二月大、壬子、綿千兩、京／都、常清、時澤を照合。",
+      "target_snapshot": "versions/1726-01-before.json",
+      "target": "9cb2b5a8e50ce3ef10948d6600a40e869b2135f0f06f7f7cf5962a333944bffb",
+      "result_snapshot": "versions/1726-01-after.json",
+      "result_sha256": "9cb2b5a8e50ce3ef10948d6600a40e869b2135f0f06f7f7cf5962a333944bffb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しと正文を分ける。",
+      "target_snapshot": "versions/1726-02-before.json",
+      "target": "9cb2b5a8e50ce3ef10948d6600a40e869b2135f0f06f7f7cf5962a333944bffb",
+      "result_snapshot": "versions/1726-02-after.json",
+      "result_sha256": "9daa3d359917465063a18816752253ecb65c53e8e113313f0a058d66b6d510e4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "千両は綿の単位を保つ。",
+      "target_snapshot": "versions/1726-03-before.json",
+      "target": "9daa3d359917465063a18816752253ecb65c53e8e113313f0a058d66b6d510e4",
+      "result_snapshot": "versions/1726-03-after.json",
+      "result_sha256": "9daa3d359917465063a18816752253ecb65c53e8e113313f0a058d66b6d510e4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "済物を納められたものとする。",
+      "target_snapshot": "versions/1726-04-before.json",
+      "target": "9daa3d359917465063a18816752253ecb65c53e8e113313f0a058d66b6d510e4",
+      "result_snapshot": "versions/1726-04-after.json",
+      "result_sha256": "f91eb228a0017c77db01469850d71472616f126bcbe7cb1bea0d1a02a823e811"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十二月大と十二月二日壬子を独立に確認。",
+      "target_snapshot": "versions/1726-05-before.json",
+      "target": "f91eb228a0017c77db01469850d71472616f126bcbe7cb1bea0d1a02a823e811",
+      "result_snapshot": "versions/1726-05-after.json",
+      "result_sha256": "f91eb228a0017c77db01469850d71472616f126bcbe7cb1bea0d1a02a823e811"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "常清、時沢の二名を原順に置く。",
+      "target_snapshot": "versions/1726-06-before.json",
+      "target": "f91eb228a0017c77db01469850d71472616f126bcbe7cb1bea0d1a02a823e811",
+      "result_snapshot": "versions/1726-06-after.json",
+      "result_sha256": "224980bd878297dbdb2fe1e64ab446c091887fedb069b2a3f56ce9585429dd7b"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "冨士、時澤の原字、フジ・ツネキヨの傍訓を確認。",
+      "target_snapshot": "versions/1726-07-before.json",
+      "target": "224980bd878297dbdb2fe1e64ab446c091887fedb069b2a3f56ce9585429dd7b",
+      "result_snapshot": "versions/1726-07-after.json",
+      "result_sha256": "2d3ba1c83ee5f5a0fde09190aea5205f0745cd56976a4651f3d8ac3576372ce9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "等を残し、数量を換算しない。",
+      "target_snapshot": "versions/1726-08-before.json",
+      "target": "2d3ba1c83ee5f5a0fde09190aea5205f0745cd56976a4651f3d8ac3576372ce9",
+      "result_snapshot": "versions/1726-08-after.json",
+      "result_sha256": "0361a9b64b4293a1a85ab9b20f83aca24a5f74a694016cbdcd577670466a83a4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二段・二文を通読して使いの役を確かめる。",
+      "target_snapshot": "versions/1726-09-before.json",
+      "target": "0361a9b64b4293a1a85ab9b20f83aca24a5f74a694016cbdcd577670466a83a4",
+      "result_snapshot": "versions/1726-09-after.json",
+      "result_sha256": "8c664bfdcd3fe369d82bca3498a757cf29a6c7dfab45a047f9e26640cec49595"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出し一列と正文二列、次の五日条を点検。",
+      "target_snapshot": "versions/1726-10-before.json",
+      "target": "8c664bfdcd3fe369d82bca3498a757cf29a6c7dfab45a047f9e26640cec49595",
+      "result_snapshot": "versions/1726-10-after.json",
+      "result_sha256": "8c664bfdcd3fe369d82bca3498a757cf29a6c7dfab45a047f9e26640cec49595"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "富士郡",
+      "reading": "ふじのこおり",
+      "source_id": 14868,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本冨士郡にフジ・コホリ。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "駿河国",
+      "reading": "するがのくに",
+      "source_id": 14868,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "既出の令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "常清",
+      "reading": "つねきよ",
+      "source_id": 14869,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ツネキヨ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14868,
+      "canvas": 656,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬子",
+      "reading": "みずのえね",
+      "source_id": 14868,
+      "canvas": 656,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "時沢",
+      "reading": null,
+      "source_id": 14869,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本時澤。全体の傍訓がなく別の記事からの同定を保留。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "8c664bfdcd3fe369d82bca3498a757cf29a6c7dfab45a047f9e26640cec49595",
+  "image": {
+    "file": "1726-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "駿河の富士郡から納めた綿千両が、常清や時沢らによって京へ送られたという（綿に寄せた想像図）。",
+    "alt": "板の上に、ふくらみのある淡い繊維のひとまとまりが見える。くらんぽ版『吾妻鏡』第1726話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      656
+    ],
+    "scan_sha256": {
+      "656": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23"
+    },
+    "evidence_file": "1726-facsimile-review.md",
+    "evidence_sha256": "4acac7cb5a214c406b127443227bd224e0f8205aee82d8aba720aeabee067103",
+    "findings": "656右62頁5〜7列の十二月大、壬子、綿千兩、京／都、常清、時澤を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c1ed4a4eafcd72c305f051cdf80dc27b6f842b73785208c80d00552b48c59820",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

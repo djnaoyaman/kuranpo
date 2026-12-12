@@ -1,0 +1,314 @@
+{
+  "number": 1720,
+  "title": "鶴岡の神楽、にわかに風雨",
+  "sections": [
+    {
+      "date": "十一月十日",
+      "heading": "十一月十日",
+      "weather": "辛卯",
+      "source_start": 14839,
+      "source_end": 14841,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>神楽<rt>かぐら</rt></ruby>で、頼朝は参宮した。お供の<ruby>江<rt>ごう</rt></ruby><ruby>左衛門尉<rt>さえもんのじょう</rt></ruby>景節が<ruby>秘曲<rt>ひきょく</rt></ruby>などを唱えたとき、にわかに風雨が起こった。神の<ruby>感応<rt>かんのう</rt></ruby>のしるしと見えるほどだったという。",
+          "source_ids": [
+            14839,
+            14840,
+            14841
+          ],
+          "source_spans": [
+            {
+              "source_id": 14839,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14840,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14841,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の人名は「景節」で、傍訓は景の「カゲ」まで。全体の読みを保留した。神の感応は風雨に対する記録者の見立てである。",
+    "日付は十一月十日、干支は<ruby>辛卯<rt>かのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655\">底本655コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>神楽<rt>かぐら</rt></ruby>、にわかに風雨",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十一月十日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十一月十日",
+  "date_label": "建久六年（一一九五）十一月十日",
+  "summary": "鶴岡の神楽で景節が秘曲などを唱えると、にわかに風雨が起こったという。",
+  "source_start": 14839,
+  "source_end": 14841,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "655右60頁1〜3列の辛卯、御神樂、景節、秘曲等、風雨・神感之瑞を確認。",
+      "target_snapshot": "versions/1720-01-before.json",
+      "target": "b7376e6b8292b1af49139d2b4491740504d24ca274470dbb7b0b23cdd9d3c9b3",
+      "result_snapshot": "versions/1720-01-after.json",
+      "result_sha256": "b7376e6b8292b1af49139d2b4491740504d24ca274470dbb7b0b23cdd9d3c9b3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神楽・参宮、唱曲と風雨、記録者の見立てを順に記す。",
+      "target_snapshot": "versions/1720-02-before.json",
+      "target": "b7376e6b8292b1af49139d2b4491740504d24ca274470dbb7b0b23cdd9d3c9b3",
+      "result_snapshot": "versions/1720-02-after.json",
+      "result_sha256": "4a3e4f7074d521ca739f630ee58cb273d307fe5ec73c96afe001a6ebb83dd38a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景節の刻字を残し別人に比定しない。",
+      "target_snapshot": "versions/1720-03-before.json",
+      "target": "4a3e4f7074d521ca739f630ee58cb273d307fe5ec73c96afe001a6ebb83dd38a",
+      "result_snapshot": "versions/1720-03-after.json",
+      "result_sha256": "4a3e4f7074d521ca739f630ee58cb273d307fe5ec73c96afe001a6ebb83dd38a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "秘曲は傍訓に従い、曲名・楽器は補わない。",
+      "target_snapshot": "versions/1720-04-before.json",
+      "target": "4a3e4f7074d521ca739f630ee58cb273d307fe5ec73c96afe001a6ebb83dd38a",
+      "result_snapshot": "versions/1720-04-after.json",
+      "result_sha256": "11b557fe722a630b8ff48ce3139882fef743972082feec8a0b3738eb4f9ed37f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十一月十日辛卯、次の十三日甲午と区分。",
+      "target_snapshot": "versions/1720-05-before.json",
+      "target": "11b557fe722a630b8ff48ce3139882fef743972082feec8a0b3738eb4f9ed37f",
+      "result_snapshot": "versions/1720-05-after.json",
+      "result_sha256": "11b557fe722a630b8ff48ce3139882fef743972082feec8a0b3738eb4f9ed37f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "にわかにで俄を表し、神の作用は事実の語りと分ける。",
+      "target_snapshot": "versions/1720-06-before.json",
+      "target": "11b557fe722a630b8ff48ce3139882fef743972082feec8a0b3738eb4f9ed37f",
+      "result_snapshot": "versions/1720-06-after.json",
+      "result_sha256": "d6e7cd7a5dd8182da3d1fec6db95b849d3258ebc52e22ddc57c5b57b78fa258c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "陪／従の列跨ぎと等の比較本での足し方を点検。",
+      "target_snapshot": "versions/1720-07-before.json",
+      "target": "d6e7cd7a5dd8182da3d1fec6db95b849d3258ebc52e22ddc57c5b57b78fa258c",
+      "result_snapshot": "versions/1720-07-after.json",
+      "result_sha256": "b94248a30ebf1e459ac9ec994f1a38c99b9c00ec28cd224aeea19c5533cc8c00"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "殆を見えるほどとし、感応の見立てを残す。",
+      "target_snapshot": "versions/1720-08-before.json",
+      "target": "b94248a30ebf1e459ac9ec994f1a38c99b9c00ec28cd224aeea19c5533cc8c00",
+      "result_snapshot": "versions/1720-08-after.json",
+      "result_sha256": "ae3461f3c239070c155245f623a10f85e1ef90b8f38bc81146b15973e272f774"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景節の部分傍訓・神名・三文を読み返す。",
+      "target_snapshot": "versions/1720-09-before.json",
+      "target": "ae3461f3c239070c155245f623a10f85e1ef90b8f38bc81146b15973e272f774",
+      "result_snapshot": "versions/1720-09-after.json",
+      "result_sha256": "49b1574304f2b2ed080db4cc4ce5e91e30adaaa8206322d36d32f43709bef0cf"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列全字、次の北条条と月日を再照合。",
+      "target_snapshot": "versions/1720-10-before.json",
+      "target": "49b1574304f2b2ed080db4cc4ce5e91e30adaaa8206322d36d32f43709bef0cf",
+      "result_snapshot": "versions/1720-10-after.json",
+      "result_sha256": "49b1574304f2b2ed080db4cc4ce5e91e30adaaa8206322d36d32f43709bef0cf"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 14839,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本岡にガヲカ、既出の同じ神社。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "神楽",
+      "reading": "かぐら",
+      "source_id": 14839,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本御神樂にミカクラ、御を除く現代の読み。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "江",
+      "reading": "ごう",
+      "source_id": 14840,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同巻14794の同氏名と大江流の略称。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "左衛門尉",
+      "reading": "さえもんのじょう",
+      "source_id": 14840,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "左衛門の尉の官称の標準読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "秘曲",
+      "reading": "ひきょく",
+      "source_id": 14840,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヒキヨク。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "感応",
+      "reading": "かんのう",
+      "source_id": 14841,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本神感を受けた訳語の仏教・神道用語の標準読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14839,
+      "canvas": 655,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛卯",
+      "reading": "かのとう",
+      "source_id": 14839,
+      "canvas": 655,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "景節",
+      "reading": null,
+      "source_id": 14840,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓カゲは景に付く。節の読み・人物照定は保留。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "49b1574304f2b2ed080db4cc4ce5e91e30adaaa8206322d36d32f43709bef0cf",
+  "image": {
+    "file": "1720-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の神楽で景節が秘曲を唱えたとき、にわかに風雨が起こったという（風雨に寄せた想像図）。",
+    "alt": "灰色の雲の下で木の枝が傾き、雨が細く斜めに降る。くらんぽ版『吾妻鏡』第1720話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      655
+    ],
+    "scan_sha256": {
+      "655": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e"
+    },
+    "evidence_file": "1720-facsimile-review.md",
+    "evidence_sha256": "0466ef803c572f5e53ecbe7ff402f7e06519e63145af2bf5ff4bc743699c2ff3",
+    "findings": "655右60頁1〜3列の辛卯、御神樂、景節、秘曲等、風雨・神感之瑞を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "aad8ba9bdeb64ade8b467dacdbaae0ecfe49cc7efc34676ab58508162e4b8afc",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

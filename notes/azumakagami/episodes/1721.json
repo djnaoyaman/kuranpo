@@ -1,0 +1,255 @@
+{
+  "number": 1721,
+  "title": "北条殿、三嶋社の神事へ",
+  "sections": [
+    {
+      "date": "十一月十三日",
+      "heading": "十一月十三日",
+      "weather": "甲午",
+      "source_start": 14842,
+      "source_end": 14843,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>北条<rt>ほうじょう</rt></ruby>殿は<ruby>伊豆国<rt>いずのくに</rt></ruby>へ下られた。<ruby>三嶋社<rt>みしまのやしろ</rt></ruby>の神事に参列するためであるという。",
+          "source_ids": [
+            14842,
+            14843
+          ],
+          "source_spans": [
+            {
+              "source_id": 14842,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14843,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この記事は伊豆への出発を伝える。伊豆から駆けつけた日のことは、十一月二十日の条に見える。",
+    "日付は十一月十三日、干支は<ruby>甲午<rt>きのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655\">底本655コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>北条<rt>ほうじょう</rt></ruby>殿、<ruby>三嶋社<rt>みしまのやしろ</rt></ruby>の神事へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十一月十三日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十一月十三日",
+  "date_label": "建久六年（一一九五）十一月十三日",
+  "summary": "北条殿は三嶋社の神事に参列するため、伊豆国へ向かった。",
+  "source_start": 14842,
+  "source_end": 14843,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "655右60頁4〜5列の甲午、北條殿、伊豆國、參會、三嶋社、神事を照合。",
+      "target_snapshot": "versions/1721-01-before.json",
+      "target": "3e0dd7c68f15d61e6ed0e665f81115a8e27838567d3751a0e2dabe47ef0131af",
+      "result_snapshot": "versions/1721-01-after.json",
+      "result_sha256": "3e0dd7c68f15d61e6ed0e665f81115a8e27838567d3751a0e2dabe47ef0131af"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "動きと目的を二文にする。",
+      "target_snapshot": "versions/1721-02-before.json",
+      "target": "3e0dd7c68f15d61e6ed0e665f81115a8e27838567d3751a0e2dabe47ef0131af",
+      "result_snapshot": "versions/1721-02-after.json",
+      "result_sha256": "affe781f3b3b7e0915f93fc549d97caaf0e40f5b6ffb981fce237063d3d33c94"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伊豆へ下向する目的は神事への参列。参加の実績とは区別。",
+      "target_snapshot": "versions/1721-03-before.json",
+      "target": "affe781f3b3b7e0915f93fc549d97caaf0e40f5b6ffb981fce237063d3d33c94",
+      "result_snapshot": "versions/1721-03-after.json",
+      "result_sha256": "affe781f3b3b7e0915f93fc549d97caaf0e40f5b6ffb981fce237063d3d33c94"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参会は参列と訳す。",
+      "target_snapshot": "versions/1721-04-before.json",
+      "target": "affe781f3b3b7e0915f93fc549d97caaf0e40f5b6ffb981fce237063d3d33c94",
+      "result_snapshot": "versions/1721-04-after.json",
+      "result_sha256": "e3d773b5f79c6583bae5763d1ef032d5d70b638c6c4f7b0e6be6895627f67dac"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十三日甲午と帰参の記事二十日辛丑を独立にする。",
+      "target_snapshot": "versions/1721-05-before.json",
+      "target": "e3d773b5f79c6583bae5763d1ef032d5d70b638c6c4f7b0e6be6895627f67dac",
+      "result_snapshot": "versions/1721-05-after.json",
+      "result_sha256": "e3d773b5f79c6583bae5763d1ef032d5d70b638c6c4f7b0e6be6895627f67dac"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時政など個人名を補わず北条殿とする。",
+      "target_snapshot": "versions/1721-06-before.json",
+      "target": "e3d773b5f79c6583bae5763d1ef032d5d70b638c6c4f7b0e6be6895627f67dac",
+      "result_snapshot": "versions/1721-06-after.json",
+      "result_sha256": "e3d773b5f79c6583bae5763d1ef032d5d70b638c6c4f7b0e6be6895627f67dac"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三／嶋社の列跨ぎ、ミシマとヤシロの傍訓を照合。",
+      "target_snapshot": "versions/1721-07-before.json",
+      "target": "e3d773b5f79c6583bae5763d1ef032d5d70b638c6c4f7b0e6be6895627f67dac",
+      "result_snapshot": "versions/1721-07-after.json",
+      "result_sha256": "fe01dee4e1d8569897fe8c4f333f8eeb17c1a0237b3a8363bca4def4174651e8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前項の神楽と今回の三嶋社の神事を混同しない。",
+      "target_snapshot": "versions/1721-08-before.json",
+      "target": "fe01dee4e1d8569897fe8c4f333f8eeb17c1a0237b3a8363bca4def4174651e8",
+      "result_snapshot": "versions/1721-08-after.json",
+      "result_sha256": "95647d3160a31cd148dde1d7acfa92aa439c414ca807ee65e8304bc633924ee2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "短文と日付注を通読し、云云を残す。",
+      "target_snapshot": "versions/1721-09-before.json",
+      "target": "95647d3160a31cd148dde1d7acfa92aa439c414ca807ee65e8304bc633924ee2",
+      "result_snapshot": "versions/1721-09-after.json",
+      "result_sha256": "acd4154f81dd872bc468bcf42bdd6bcfdfea51dc88437c15cf51afa7c78cb5de"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列全字、次の十九日大日堂条と境界を再照合。",
+      "target_snapshot": "versions/1721-10-before.json",
+      "target": "acd4154f81dd872bc468bcf42bdd6bcfdfea51dc88437c15cf51afa7c78cb5de",
+      "result_snapshot": "versions/1721-10-after.json",
+      "result_sha256": "acd4154f81dd872bc468bcf42bdd6bcfdfea51dc88437c15cf51afa7c78cb5de"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 14842,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "前出の北条に刊本傍訓ホウデウ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "伊豆国",
+      "reading": "いずのくに",
+      "source_id": 14842,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "既出の令制国名の読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "三嶋社",
+      "reading": "みしまのやしろ",
+      "source_id": 14842,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "三／嶋社の続き。刊本傍訓ミシマとヤシロ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14842,
+      "canvas": 655,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 14842,
+      "canvas": 655,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "acd4154f81dd872bc468bcf42bdd6bcfdfea51dc88437c15cf51afa7c78cb5de",
+  "image": {
+    "file": "1721-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "北条殿は三嶋社の神事に参列するため、伊豆へ下ったという（参列に寄せた想像図）。",
+    "alt": "土の道の傍らに、乾いた葉と低い木立が見える。くらんぽ版『吾妻鏡』第1721話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      655
+    ],
+    "scan_sha256": {
+      "655": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e"
+    },
+    "evidence_file": "1721-facsimile-review.md",
+    "evidence_sha256": "a6bd2d8c8b87d2da54b10e8072b9e9b3d080c2766af5b49fc84ac899379b1293",
+    "findings": "655右60頁4〜5列の甲午、北條殿、伊豆國、參會、三嶋社、神事を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "52e16882782c2f700bd6429d19c6de16e145d53516291def4cc639b5756bfca2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

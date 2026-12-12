@@ -1,0 +1,296 @@
+{
+  "number": 1727,
+  "title": "遠江の勝田成長が召し上げられる",
+  "sections": [
+    {
+      "date": "十二月五日",
+      "heading": "十二月五日",
+      "weather": "丙辰",
+      "source_start": 14870,
+      "source_end": 14871,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>遠江国<rt>とおとうみのくに</rt></ruby>の住人、勝田<ruby>玄番助<rt>げんばのすけ</rt></ruby>成長が召し上げられた。同じ国の府光堂で争いとなり、<ruby>刃傷<rt>じんじょう</rt></ruby>などに及んだためだという。",
+          "source_ids": [
+            14870,
+            14871
+          ],
+          "source_spans": [
+            {
+              "source_id": 14870,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14871,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「召上」の手続と府光堂の所在地・施設の同定は本文からは確定しない。",
+    "刊本と国書データベース翻刻は丙辰。二日の壬子からの暦日の順では乙卯に当たる。",
+    "日付は十二月五日、刊本の干支は<ruby>丙辰<rt>ひのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656\">底本656コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>遠江<rt>とおとうみ</rt></ruby>の勝田成長が召し上げられる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十二月五日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十二月五日",
+  "date_label": "建久六年（一一九五）十二月五日",
+  "summary": "遠江の勝田成長が、同国の府光堂での争いと刃傷のために召し上げられた。",
+  "source_start": 14870,
+  "source_end": 14871,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "656右62頁8〜9列、丙辰、勝田玄番助成長、府光堂、闘乱刃傷を影印と照合。",
+      "target_snapshot": "versions/1727-01-before.json",
+      "target": "bf69cad1db815ec07df881efe371b371897a154a32d605f54871a05e361d818f",
+      "result_snapshot": "versions/1727-01-after.json",
+      "result_sha256": "bf69cad1db815ec07df881efe371b371897a154a32d605f54871a05e361d818f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "召上から始め、同国での争いを理由として次の文にした。",
+      "target_snapshot": "versions/1727-02-before.json",
+      "target": "bf69cad1db815ec07df881efe371b371897a154a32d605f54871a05e361d818f",
+      "result_snapshot": "versions/1727-02-after.json",
+      "result_sha256": "3570c641b8975ad1aaf98f776a84540fb0545ad94bff1248b3d88309978302b2"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "手続や刃傷した側・された側は補わず、語順を維持。",
+      "target_snapshot": "versions/1727-03-before.json",
+      "target": "3570c641b8975ad1aaf98f776a84540fb0545ad94bff1248b3d88309978302b2",
+      "result_snapshot": "versions/1727-03-after.json",
+      "result_sha256": "3570c641b8975ad1aaf98f776a84540fb0545ad94bff1248b3d88309978302b2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "闘乱を争いとし、刃傷は傍訓付きで残した。",
+      "target_snapshot": "versions/1727-04-before.json",
+      "target": "3570c641b8975ad1aaf98f776a84540fb0545ad94bff1248b3d88309978302b2",
+      "result_snapshot": "versions/1727-04-after.json",
+      "result_sha256": "efb55a128745f8cf38dd4d7a768447f798fc6e1dfd9cd16ad3cc1095ae402e59"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本丙辰、暦順乙卯、次の七日を区別。",
+      "target_snapshot": "versions/1727-05-before.json",
+      "target": "efb55a128745f8cf38dd4d7a768447f798fc6e1dfd9cd16ad3cc1095ae402e59",
+      "result_snapshot": "versions/1727-05-after.json",
+      "result_sha256": "efb55a128745f8cf38dd4d7a768447f798fc6e1dfd9cd16ad3cc1095ae402e59"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "府光堂は場所として置き、所在地や固有寺院名は付け足さない。",
+      "target_snapshot": "versions/1727-06-before.json",
+      "target": "efb55a128745f8cf38dd4d7a768447f798fc6e1dfd9cd16ad3cc1095ae402e59",
+      "result_snapshot": "versions/1727-06-after.json",
+      "result_sha256": "4f808557095dbc40394d665a13009ed611a7df3e9ff0c3aaa226c6ad6569c534"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "召／上の跨ぎ、玄番と府光堂の小字を読む。",
+      "target_snapshot": "versions/1727-07-before.json",
+      "target": "4f808557095dbc40394d665a13009ed611a7df3e9ff0c3aaa226c6ad6569c534",
+      "result_snapshot": "versions/1727-07-after.json",
+      "result_sha256": "3b6d1fb59c0720425079d35a347ab45bfda16fccfd4db256ebc859072d064210"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "勝田成長の部分傍訓と全読保留を記録。",
+      "target_snapshot": "versions/1727-08-before.json",
+      "target": "3b6d1fb59c0720425079d35a347ab45bfda16fccfd4db256ebc859072d064210",
+      "result_snapshot": "versions/1727-08-after.json",
+      "result_sha256": "ea8a5932ac78c0256d4433bd86c0a67260f5f9773db9accb318b6a17797fb469"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二文を通読して云云を伝聞とし、等も保持。",
+      "target_snapshot": "versions/1727-09-before.json",
+      "target": "ea8a5932ac78c0256d4433bd86c0a67260f5f9773db9accb318b6a17797fb469",
+      "result_snapshot": "versions/1727-09-after.json",
+      "result_sha256": "ae6126e38a6658582ca2f2a59605aa9df13617bdaeb61362b34c2f0c68a9ab77"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列全字と次の糸・綿の条の境界を再照合。",
+      "target_snapshot": "versions/1727-10-before.json",
+      "target": "ae6126e38a6658582ca2f2a59605aa9df13617bdaeb61362b34c2f0c68a9ab77",
+      "result_snapshot": "versions/1727-10-after.json",
+      "result_sha256": "ae6126e38a6658582ca2f2a59605aa9df13617bdaeb61362b34c2f0c68a9ab77"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "遠江",
+      "reading": "とおとうみ",
+      "source_id": 14870,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "題"
+    },
+    {
+      "term": "遠江国",
+      "reading": "とおとうみのくに",
+      "source_id": 14870,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "玄番助",
+      "reading": "げんばのすけ",
+      "source_id": 14870,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本玄番にケンハン、助にスケ。玄蕃助の慣用読みを参照。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "刃傷",
+      "reading": "じんじょう",
+      "source_id": 14871,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ジンジヤウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14870,
+      "canvas": 656,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙辰",
+      "reading": "ひのえたつ",
+      "source_id": 14870,
+      "canvas": 656,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "勝田成長",
+      "reading": null,
+      "source_id": 14870,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "田にダ、長にナカとあるが、姓および実名の全読は保留。",
+      "status": "held",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "府光堂",
+      "reading": null,
+      "source_id": 14871,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "府にフ、光堂にヒカリダウ。全体の語の連なりは判断を保留し、訓読欄は府光堂と続ける。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "ae6126e38a6658582ca2f2a59605aa9df13617bdaeb61362b34c2f0c68a9ab77",
+  "image": {
+    "file": "1727-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "勝田成長は、遠江の府光堂で争いが起きて刃傷などに及んだため召し上げられたという（府光堂に寄せた想像図）。",
+    "alt": "木の軒の下に戸口があり、その手前に土の地面が広がる。くらんぽ版『吾妻鏡』第1727話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      656
+    ],
+    "scan_sha256": {
+      "656": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23"
+    },
+    "evidence_file": "1727-facsimile-review.md",
+    "evidence_sha256": "41bccaf0489d129fed26125e6797754fcd54166ef980343e05548ed8a9a8c436",
+    "findings": "656右62頁8〜9列、丙辰、勝田玄番助成長、府光堂、闘乱刃傷を影印と照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2ea7ae73a5987f2ed642e423556328b08479f8ce7a1e4679040215d64ee1aa3d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

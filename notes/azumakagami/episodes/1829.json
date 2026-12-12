@@ -1,0 +1,303 @@
+{
+  "number": 1829,
+  "title": "山すその新しい屋敷で夕涼みをする",
+  "sections": [
+    {
+      "date": "六月十六日",
+      "heading": "六月十六日",
+      "weather": "庚子",
+      "source_start": 15557,
+      "source_end": 15562,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "よく晴れた。大官令の屋敷の裏山のすそに、新しい建物が造られた。山水や立石があり、涼を取って散歩する場所である。",
+          "source_ids": [
+            15557,
+            15558
+          ],
+          "source_spans": [
+            {
+              "source_id": 15557,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15558,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、かの朝臣が京から<ruby>鞠<rt>まり</rt></ruby>を取り寄せたと申し上げた。羽林の頼家はその場を訪れ、まず杯を勧め、管弦の演奏があった。",
+          "source_ids": [
+            15558,
+            15559,
+            15560
+          ],
+          "source_spans": [
+            {
+              "source_id": 15558,
+              "start": 13,
+              "end": 22
+            },
+            {
+              "source_id": 15559,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "source_id": 15560,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "夕涼みのころに、鞠を松の枝につけて差し出した。そこで頼家は手直しを命じた。",
+          "source_ids": [
+            15560
+          ],
+          "source_spans": [
+            {
+              "source_id": 15560,
+              "start": 4,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "北条五郎、比企弥四郎、富部五郎、肥田八郎、加賀房らが参上した。頼家は今夜ここに泊まった。",
+          "source_ids": [
+            15561,
+            15562
+          ],
+          "source_spans": [
+            {
+              "source_id": 15561,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15562,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「大官令」は本文の呼称。「令直給」は刻字に従って「直させた」と取り、直した内容を補わない。比較本に「令立給」がある。",
+    "日付は六月十六日、刊本の干支は<ruby>庚子<rt>かのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685\">底本685コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "山すその新しい屋敷で夕涼みをする",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）六月十六日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年六月十六日",
+  "date_label": "正治二年（一二〇〇）六月十六日",
+  "summary": "頼家が大官令の新しい屋敷を訪れ、管弦と夕涼みの後、ここに泊まった。",
+  "source_start": 15557,
+  "source_end": 15562,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "685右120頁7〜12列。大官令亭、山水・立石、鞠と松枝、令直、五人と止宿を実見。 685コマ右120頁9列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。",
+      "target_snapshot": "versions/1829-01-before.json",
+      "target": "bd99adc6784c0e38f15a8b95bdf9d3f7578b6ce80a1248550ca123ece147767b",
+      "result_snapshot": "versions/1829-01-after.json",
+      "result_sha256": "bd99adc6784c0e38f15a8b95bdf9d3f7578b6ce80a1248550ca123ece147767b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "場所、鞠の取り寄せと杯、夕涼み、参会と止宿。",
+      "target_snapshot": "versions/1829-02-before.json",
+      "target": "bd99adc6784c0e38f15a8b95bdf9d3f7578b6ce80a1248550ca123ece147767b",
+      "result_snapshot": "versions/1829-02-after.json",
+      "result_sha256": "022ca113d966fd5ccb17c806f4cb49f8f73218e9ac9e00ceb4edac97fd129d04"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "山水・立石と散策の場所を残す。",
+      "target_snapshot": "versions/1829-03-before.json",
+      "target": "022ca113d966fd5ccb17c806f4cb49f8f73218e9ac9e00ceb4edac97fd129d04",
+      "result_snapshot": "versions/1829-03-after.json",
+      "result_sha256": "022ca113d966fd5ccb17c806f4cb49f8f73218e9ac9e00ceb4edac97fd129d04"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大官令からの申出と頼家の渡御を分ける。",
+      "target_snapshot": "versions/1829-04-before.json",
+      "target": "022ca113d966fd5ccb17c806f4cb49f8f73218e9ac9e00ceb4edac97fd129d04",
+      "result_snapshot": "versions/1829-04-after.json",
+      "result_sha256": "8e663be0b63efbdad9b9aba7199392fc154c1b9f18b10ae8757b026a1dc39441"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "管弦と夕涼みは順序を保持する。",
+      "target_snapshot": "versions/1829-05-before.json",
+      "target": "8e663be0b63efbdad9b9aba7199392fc154c1b9f18b10ae8757b026a1dc39441",
+      "result_snapshot": "versions/1829-05-after.json",
+      "result_sha256": "8e663be0b63efbdad9b9aba7199392fc154c1b9f18b10ae8757b026a1dc39441"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鞠は松枝につけて献ずる。「直」の対象を断定しない。",
+      "target_snapshot": "versions/1829-06-before.json",
+      "target": "8e663be0b63efbdad9b9aba7199392fc154c1b9f18b10ae8757b026a1dc39441",
+      "result_snapshot": "versions/1829-06-after.json",
+      "result_sha256": "93ce3869b6f16f7ff1a26eeca1420c0e110831de093a0491d3a7662361892fab"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大官令と令直の異同を注記。",
+      "target_snapshot": "versions/1829-07-before.json",
+      "target": "93ce3869b6f16f7ff1a26eeca1420c0e110831de093a0491d3a7662361892fab",
+      "result_snapshot": "versions/1829-07-after.json",
+      "result_sha256": "403c670571032e4bfcf4ecd8968c3cba185dfa90ae6cc4c87fc3294df72f65c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は屋敷の性格と夕涼みを置く。 p-02「鞠」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1829-08-before.json",
+      "target": "403c670571032e4bfcf4ecd8968c3cba185dfa90ae6cc4c87fc3294df72f65c5",
+      "result_snapshot": "versions/1829-08-after.json",
+      "result_sha256": "859b24af655a45400a22fc170e80a74f6dbf765ea1ec4beed09c1b7d96de250c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "五人の列記を照合。大官令に推測ルビなし。 底本15559の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1829-09-before.json",
+      "target": "859b24af655a45400a22fc170e80a74f6dbf765ea1ec4beed09c1b7d96de250c",
+      "result_snapshot": "versions/1829-09-after.json",
+      "result_sha256": "969d9cee61e14bb8f5d5787e0cbf2b886c8b606b0521e4e09d7e90167c19fbf4"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "六列、止宿時点と次の帰御の別日条を照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1829-10-before.json",
+      "target": "969d9cee61e14bb8f5d5787e0cbf2b886c8b606b0521e4e09d7e90167c19fbf4",
+      "result_snapshot": "versions/1829-10-after.json",
+      "result_sha256": "969d9cee61e14bb8f5d5787e0cbf2b886c8b606b0521e4e09d7e90167c19fbf4"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鞠",
+      "reading": "まり",
+      "source_id": 15559,
+      "canvas": 685,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685",
+      "source_snapshot": "references/685.jpg",
+      "source_sha256": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "685コマ右120頁9列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15557,
+      "canvas": 685,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚子",
+      "reading": "かのえね",
+      "source_id": 15557,
+      "canvas": 685,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大官令",
+      "reading": null,
+      "source_id": 15557,
+      "canvas": 685,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685",
+      "source_snapshot": "references/685.jpg",
+      "source_sha256": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "官名の表記を保持し、読み・個人比定を保留。",
+      "status": "held",
+      "locations": "p-01・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "969d9cee61e14bb8f5d5787e0cbf2b886c8b606b0521e4e09d7e90167c19fbf4",
+  "image": {
+    "file": "1829-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "松の枝につけて差し出した鞠（想像図）",
+    "alt": "伸びた松の枝に、淡い色の丸い鞠がぶら下がっている。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      685
+    ],
+    "scan_sha256": {
+      "685": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6"
+    },
+    "evidence_file": "1829-facsimile-review.md",
+    "evidence_sha256": "67be1f9c50b89b3089dea209dc8f51dbfda6290975557d88a3cb6909f952c5fc",
+    "findings": "685右120頁7〜12列。大官令亭、山水・立石、鞠と松枝、令直、五人と止宿を実見。 685コマ右120頁9列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6ff9c99df5a7f9032ea592aca27e1dd5e1c5840ae6af92635784cd22c5df2336",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

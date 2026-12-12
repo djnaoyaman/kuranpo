@@ -1,0 +1,257 @@
+{
+  "number": 1830,
+  "title": "頼家の帰御に馬などが贈られる",
+  "sections": [
+    {
+      "date": "六月十七日",
+      "heading": "六月十七日",
+      "weather": "壬寅",
+      "source_start": 15563,
+      "source_end": 15564,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>羽林<rt>うりん</rt></ruby>の頼家が御所に戻った。大官令は馬をはじめ、引出物を献じた。",
+          "source_ids": [
+            15563,
+            15564
+          ],
+          "source_spans": [
+            {
+              "source_id": 15563,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15564,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "お供をした人々にも、それぞれ贈り物があった。",
+          "source_ids": [
+            15564
+          ],
+          "source_spans": [
+            {
+              "source_id": 15564,
+              "start": 3,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刻字の干支は「壬寅」。六月十五日己亥、十六日庚子から数えた辛丑と別記した。大官令の呼称は前の日条と同じ。",
+    "日付は六月十七日。刊本の干支欄は「壬寅」、巻内の暦順に基づく干支は<ruby>辛丑<rt>かのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685\">底本685コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家の帰御に馬などが贈られる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）六月十七日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年六月十七日",
+  "date_label": "正治二年（一二〇〇）六月十七日",
+  "summary": "頼家が戻るとき、大官令は馬などを献じ、供の者にも贈り物があった。",
+  "source_start": 15563,
+  "source_end": 15564,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "685左121頁1〜2列。十七日、壬寅、御馬已下、皆を実見。 685コマ左121頁1列。「羽林」の傍訓「ウリン」を実見し、「うりん」を採用。",
+      "target_snapshot": "versions/1830-01-before.json",
+      "target": "147bc0cb20a7d3f8e62a9a1681407d48cb1fe9e59164dd8a9d72d16138bb22a2",
+      "result_snapshot": "versions/1830-01-after.json",
+      "result_sha256": "147bc0cb20a7d3f8e62a9a1681407d48cb1fe9e59164dd8a9d72d16138bb22a2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "帰御の贈り物と供奉者への贈り物を分けた。",
+      "target_snapshot": "versions/1830-02-before.json",
+      "target": "147bc0cb20a7d3f8e62a9a1681407d48cb1fe9e59164dd8a9d72d16138bb22a2",
+      "result_snapshot": "versions/1830-02-after.json",
+      "result_sha256": "0bc700f83cbe73f971663b73b8a610f5f1ca37fbda92966755904955f3038bea"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "献じたのは大官令。",
+      "target_snapshot": "versions/1830-03-before.json",
+      "target": "0bc700f83cbe73f971663b73b8a610f5f1ca37fbda92966755904955f3038bea",
+      "result_snapshot": "versions/1830-03-after.json",
+      "result_sha256": "0bc700f83cbe73f971663b73b8a610f5f1ca37fbda92966755904955f3038bea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "馬以下に具体的な追加品名を入れない。",
+      "target_snapshot": "versions/1830-04-before.json",
+      "target": "0bc700f83cbe73f971663b73b8a610f5f1ca37fbda92966755904955f3038bea",
+      "result_snapshot": "versions/1830-04-after.json",
+      "result_sha256": "82e7b0613f7b0161ba37f60023cddedb5434e895c3c28e3209dbfcaff4a234b1"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "供の人々はいずれも受領。",
+      "target_snapshot": "versions/1830-05-before.json",
+      "target": "82e7b0613f7b0161ba37f60023cddedb5434e895c3c28e3209dbfcaff4a234b1",
+      "result_snapshot": "versions/1830-05-after.json",
+      "result_sha256": "82e7b0613f7b0161ba37f60023cddedb5434e895c3c28e3209dbfcaff4a234b1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前話の止宿と帰御の順序を照合。",
+      "target_snapshot": "versions/1830-06-before.json",
+      "target": "82e7b0613f7b0161ba37f60023cddedb5434e895c3c28e3209dbfcaff4a234b1",
+      "result_snapshot": "versions/1830-06-after.json",
+      "result_sha256": "718b9d424304be0464514287104961656841dce569dd62a7635bcb63c20171b0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "壬寅と辛丑を区分する注。",
+      "target_snapshot": "versions/1830-07-before.json",
+      "target": "718b9d424304be0464514287104961656841dce569dd62a7635bcb63c20171b0",
+      "result_snapshot": "versions/1830-07-after.json",
+      "result_sha256": "0466d180555a236b90e341da5f082d4fa4ae0dd66be29de606276ea7b92da17a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題はまず帰御の贈り物。 p-01「羽林」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1830-08-before.json",
+      "target": "0466d180555a236b90e341da5f082d4fa4ae0dd66be29de606276ea7b92da17a",
+      "result_snapshot": "versions/1830-08-after.json",
+      "result_sha256": "c95328730cbb7166991f38f0e23d637ead63c4e71322b46eff2dea2b15fceffa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "辛丑の読みを典拠の六十干支表で確認。 底本15563の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1830-09-before.json",
+      "target": "c95328730cbb7166991f38f0e23d637ead63c4e71322b46eff2dea2b15fceffa",
+      "result_snapshot": "versions/1830-09-after.json",
+      "result_sha256": "2ebded3b6ccfd89e338ed3a2d7d8403f5f2672a0cafc5637a843c2f44114df42"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二列、二十一日条と境を照合。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1830-10-before.json",
+      "target": "2ebded3b6ccfd89e338ed3a2d7d8403f5f2672a0cafc5637a843c2f44114df42",
+      "result_snapshot": "versions/1830-10-after.json",
+      "result_sha256": "2ebded3b6ccfd89e338ed3a2d7d8403f5f2672a0cafc5637a843c2f44114df42"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "羽林",
+      "reading": "うりん",
+      "source_id": 15563,
+      "canvas": 685,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685",
+      "source_snapshot": "references/685.jpg",
+      "source_sha256": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "685コマ左121頁1列。「羽林」の傍訓「ウリン」を実見し、「うりん」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15563,
+      "canvas": 685,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛丑",
+      "reading": "かのとうし",
+      "source_id": 15563,
+      "canvas": 685,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刊本表記ではなく、巻内の暦順に基づく干支を国立国会図書館の表で照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大官令",
+      "reading": null,
+      "source_id": 15563,
+      "canvas": 685,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/685",
+      "source_snapshot": "references/685.jpg",
+      "source_sha256": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刊本呼称を取り人物・読みを固定しない。",
+      "status": "held",
+      "locations": "p-01・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "2ebded3b6ccfd89e338ed3a2d7d8403f5f2672a0cafc5637a843c2f44114df42",
+  "image": {
+    "file": "1830-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼家へ贈られた馬を思う（想像図）",
+    "alt": "草のそばに栗毛の馬が立ち、奥に簡素な木の柵がある。",
+    "focus_y": 0.16
+  },
+  "scan_verification": {
+    "scans": [
+      685
+    ],
+    "scan_sha256": {
+      "685": "02f91a55e8e426b16fcf5611a972f7fcbd46666e31545323c415399d33d464e6"
+    },
+    "evidence_file": "1830-facsimile-review.md",
+    "evidence_sha256": "f8074f634bf9cbaf9e2452717a73a6d0e7dc1b34e236c785d6cbb7ea531ec6b9",
+    "findings": "685左121頁1〜2列。十七日、壬寅、御馬已下、皆を実見。 685コマ左121頁1列。「羽林」の傍訓「ウリン」を実見し、「うりん」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c9a67c3198a9a973df1c27bedf36950b79a9c371b29ed09c1dbdfc76446aba6d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

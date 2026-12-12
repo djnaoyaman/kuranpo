@@ -1,0 +1,282 @@
+{
+  "number": 1810,
+  "title": "京から戻った親長が長保を連れてくる",
+  "sections": [
+    {
+      "date": "二月二十日",
+      "heading": "二月二十日",
+      "weather": "丙子",
+      "source_start": 15412,
+      "source_end": 15417,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "親長が京都から戻り、国人で播磨国の惣追補使の芝原太郎<ruby>長保<rt>ながやす</rt></ruby>を連れて来た。長保は景時の一味である。佐々木左衛門尉広綱が、郎従を付き添わせて送り届けた。",
+          "source_ids": [
+            15412,
+            15413,
+            15414
+          ],
+          "source_spans": [
+            {
+              "source_id": 15412,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15413,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 15414,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "親長は御所に出て報告した。「先の二日に京に入りました。同じ月の七日、広綱と基清はまず五条坊門に面した景時の屋敷を調べ、郎従を捕らえました。その郎従の白状によって、近江国の富山荘で長保を生け捕りにしました」と。",
+          "source_ids": [
+            15414,
+            15415,
+            15416,
+            15417
+          ],
+          "source_spans": [
+            {
+              "source_id": 15414,
+              "start": 14,
+              "end": 24
+            },
+            {
+              "source_id": 15415,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15416,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15417,
+              "start": 0,
+              "end": 6
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-03",
+          "html": "長保は義盛の屋敷へ送られた。",
+          "source_ids": [
+            15417
+          ],
+          "source_spans": [
+            {
+              "source_id": 15417,
+              "start": 6,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二日の入京、七日の屋敷捜索、二十日の帰参を区別した。長保を捕らえた日の別指定は本文にない。",
+    "日付は二月二十日、刊本の干支は<ruby>丙子<rt>ひのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/679\">底本679コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "京から戻った親長が<ruby>長保<rt>ながやす</rt></ruby>を連れてくる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）二月二十日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年二月二十日",
+  "date_label": "正治二年（一二〇〇）二月二十日",
+  "summary": "景時の一味とされた長保は、近江で捕らえられ、鎌倉で義盛の屋敷に送られた。",
+  "source_start": 15412,
+  "source_end": 15417,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "679右108頁6〜11列。親長、芝原太郎長保、二日、七日、五条坊門、富山荘、義盛を実見。",
+      "target_snapshot": "versions/1810-01-before.json",
+      "target": "38afb02fbbb679ef4eed59c837f59f5fbd854d9966f4344eb79374438115512b",
+      "result_snapshot": "versions/1810-01-after.json",
+      "result_sha256": "38afb02fbbb679ef4eed59c837f59f5fbd854d9966f4344eb79374438115512b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰参、報告、行き先の三段。",
+      "target_snapshot": "versions/1810-02-before.json",
+      "target": "38afb02fbbb679ef4eed59c837f59f5fbd854d9966f4344eb79374438115512b",
+      "result_snapshot": "versions/1810-02-after.json",
+      "result_sha256": "94162ef39c28147926013e23ce9662d53b669f58000d243e8b582f536ea79a8b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "惣追補使は長保の肩書とする。",
+      "target_snapshot": "versions/1810-03-before.json",
+      "target": "94162ef39c28147926013e23ce9662d53b669f58000d243e8b582f536ea79a8b",
+      "result_snapshot": "versions/1810-03-after.json",
+      "result_sha256": "94162ef39c28147926013e23ce9662d53b669f58000d243e8b582f536ea79a8b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "広綱の郎従と景時の郎従を混同しない。",
+      "target_snapshot": "versions/1810-04-before.json",
+      "target": "94162ef39c28147926013e23ce9662d53b669f58000d243e8b582f536ea79a8b",
+      "result_snapshot": "versions/1810-04-after.json",
+      "result_sha256": "63857dd00f9b50a3a52d285b34c0fb6013485fd0b824d143d5a19e5778b12d23"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "捕縛の契機は郎従の白状。",
+      "target_snapshot": "versions/1810-05-before.json",
+      "target": "63857dd00f9b50a3a52d285b34c0fb6013485fd0b824d143d5a19e5778b12d23",
+      "result_snapshot": "versions/1810-05-after.json",
+      "result_sha256": "63857dd00f9b50a3a52d285b34c0fb6013485fd0b824d143d5a19e5778b12d23"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五条坊門面宅から近江富山荘へ場所が移る。",
+      "target_snapshot": "versions/1810-06-before.json",
+      "target": "63857dd00f9b50a3a52d285b34c0fb6013485fd0b824d143d5a19e5778b12d23",
+      "result_snapshot": "versions/1810-06-after.json",
+      "result_sha256": "de7fd5d0a26ba91ab1f89db2662fc3101f2d08cceba0639252d83b10a46e3cf9"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日付の根拠を注記。",
+      "target_snapshot": "versions/1810-07-before.json",
+      "target": "de7fd5d0a26ba91ab1f89db2662fc3101f2d08cceba0639252d83b10a46e3cf9",
+      "result_snapshot": "versions/1810-07-after.json",
+      "result_sha256": "8604ed1398f741e9c3d0e6795e4226f301b38c2010f8f14f97dc337b9032eb27"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で帰京と帰参を取り違えない。",
+      "target_snapshot": "versions/1810-08-before.json",
+      "target": "8604ed1398f741e9c3d0e6795e4226f301b38c2010f8f14f97dc337b9032eb27",
+      "result_snapshot": "versions/1810-08-after.json",
+      "result_sha256": "d90866f42560c8f5526f1aded37e46d3f3550b754d0926345da5f97a5c720088"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "親長と長保、広綱と基清をそれぞれ照合。",
+      "target_snapshot": "versions/1810-09-before.json",
+      "target": "d90866f42560c8f5526f1aded37e46d3f3550b754d0926345da5f97a5c720088",
+      "result_snapshot": "versions/1810-09-after.json",
+      "result_sha256": "94d213e5c536f7c918057523f3aaf3c92c1df18adf00fc963d70e4aa3f0ec467"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "六列、話中の日付と広綱の二件、最終の義盛の邸を照合。",
+      "target_snapshot": "versions/1810-10-before.json",
+      "target": "94d213e5c536f7c918057523f3aaf3c92c1df18adf00fc963d70e4aa3f0ec467",
+      "result_snapshot": "versions/1810-10-after.json",
+      "result_sha256": "94d213e5c536f7c918057523f3aaf3c92c1df18adf00fc963d70e4aa3f0ec467"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "長保",
+      "reading": "ながやす",
+      "source_id": 15413,
+      "canvas": 679,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/679",
+      "source_snapshot": "references/679.jpg",
+      "source_sha256": "0410e6f414eb6ea2decc1e1acc22b24299802d97919e8e23fa9e4bb0b1534e18",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ナカヤス。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15412,
+      "canvas": 679,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙子",
+      "reading": "ひのえね",
+      "source_id": 15412,
+      "canvas": 679,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "94d213e5c536f7c918057523f3aaf3c92c1df18adf00fc963d70e4aa3f0ec467",
+  "image": {
+    "file": "1810-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "親長の帰参に添える、尾根へ細く続く道（想像図）",
+    "alt": "手前を曲がる土の道が、低い丘を横切って遠い尾根の奥へ続く。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      679
+    ],
+    "scan_sha256": {
+      "679": "0410e6f414eb6ea2decc1e1acc22b24299802d97919e8e23fa9e4bb0b1534e18"
+    },
+    "evidence_file": "1810-facsimile-review.md",
+    "evidence_sha256": "33cb6a292b4bda1dec8ffdad86dc14d4f034d856a15372a2575bffa4ef95a930",
+    "findings": "679右108頁6〜11列。親長、芝原太郎長保、二日、七日、五条坊門、富山荘、義盛を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "61c51dfe1ccf5c5dba7930b057fd710b4451b49700543300bda870dce00c44a6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

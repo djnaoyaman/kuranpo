@@ -1,0 +1,243 @@
+{
+  "number": 1826,
+  "title": "江間殿の妾が男の子を産む",
+  "sections": [
+    {
+      "date": "五月二十五日",
+      "heading": "五月二十五日",
+      "weather": "己卯",
+      "source_start": 15542,
+      "source_end": 15544,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "江間殿の妾が無事に男の子を産んだという。",
+          "source_ids": [
+            15542
+          ],
+          "source_spans": [
+            {
+              "source_id": 15542,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "加持のため、若宮別当は昨夜から、大倉にあるその屋敷にいた。今朝、羽林の頼家は馬を送り、<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>は産着を贈ったという。",
+          "source_ids": [
+            15543,
+            15544
+          ],
+          "source_spans": [
+            {
+              "source_id": 15543,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "source_id": 15544,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "母と子の名は本文にない。馬と産衣の贈り主はそれぞれ別に記されている。",
+    "日付は五月二十五日、刊本の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/684\">底本684コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "江間殿の妾が男の子を産む",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）五月二十五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年五月二十五日",
+  "date_label": "正治二年（一二〇〇）五月二十五日",
+  "summary": "男子が無事に生まれたと伝わり、頼家は馬を、尼御台所は産着を贈った。",
+  "source_start": 15542,
+  "source_end": 15544,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "684左119頁4〜6列。江間殿妾、男子平産、若宮別当、昨夜、馬と産衣の贈り主を実見。 684コマ左119頁6列。「尼御臺所」の傍訓「アマミダイドコロ」を実見し、「あまみだいどころ」を採用。",
+      "target_snapshot": "versions/1826-01-before.json",
+      "target": "e4673e97bf707cd8658d5bae72b776db3ccdec819dbe38dd0556fa8868f2bda9",
+      "result_snapshot": "versions/1826-01-after.json",
+      "result_sha256": "e4673e97bf707cd8658d5bae72b776db3ccdec819dbe38dd0556fa8868f2bda9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "平産と、加持・贈答に分けた。",
+      "target_snapshot": "versions/1826-02-before.json",
+      "target": "e4673e97bf707cd8658d5bae72b776db3ccdec819dbe38dd0556fa8868f2bda9",
+      "result_snapshot": "versions/1826-02-after.json",
+      "result_sha256": "4760e5dbe937e79e424ddd17388679670a6e5e5fcf64e9c2e403dd1a5c22418d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "妾の個人名を歴史知識で補わない。",
+      "target_snapshot": "versions/1826-03-before.json",
+      "target": "4760e5dbe937e79e424ddd17388679670a6e5e5fcf64e9c2e403dd1a5c22418d",
+      "result_snapshot": "versions/1826-03-after.json",
+      "result_sha256": "4760e5dbe937e79e424ddd17388679670a6e5e5fcf64e9c2e403dd1a5c22418d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "若宮別当には加持の役目がある。",
+      "target_snapshot": "versions/1826-04-before.json",
+      "target": "4760e5dbe937e79e424ddd17388679670a6e5e5fcf64e9c2e403dd1a5c22418d",
+      "result_snapshot": "versions/1826-04-after.json",
+      "result_sha256": "69f3618ccf2f369cf10e677d30b4e20f51ebbb39522bf399648fd0e1e54b64b6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「昨夜から」には場にいた事実を置く。",
+      "target_snapshot": "versions/1826-05-before.json",
+      "target": "69f3618ccf2f369cf10e677d30b4e20f51ebbb39522bf399648fd0e1e54b64b6",
+      "result_snapshot": "versions/1826-05-after.json",
+      "result_sha256": "69f3618ccf2f369cf10e677d30b4e20f51ebbb39522bf399648fd0e1e54b64b6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "馬は頼家、衣は尼御台所に戻す。",
+      "target_snapshot": "versions/1826-06-before.json",
+      "target": "69f3618ccf2f369cf10e677d30b4e20f51ebbb39522bf399648fd0e1e54b64b6",
+      "result_snapshot": "versions/1826-06-after.json",
+      "result_sha256": "1de52e393547be0e745641f49545856b96d1b635f4550cc36755b2d451e9a14d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "無名二人と贈答の区別を注記。",
+      "target_snapshot": "versions/1826-07-before.json",
+      "target": "1de52e393547be0e745641f49545856b96d1b635f4550cc36755b2d451e9a14d",
+      "result_snapshot": "versions/1826-07-after.json",
+      "result_sha256": "b18db02d2846662dc9d2a6e1eb338d432807fa81f7d420959ea73d028dc3228f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は出産の知らせを平明に。 p-02「尼御台所」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1826-08-before.json",
+      "target": "b18db02d2846662dc9d2a6e1eb338d432807fa81f7d420959ea73d028dc3228f",
+      "result_snapshot": "versions/1826-08-after.json",
+      "result_sha256": "1653010a747465131eb38ef6e019a0a3326cb6a0641d2f61dd6dbeef1bcb40a5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "江間殿の表記を保つ。 底本15544の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1826-09-before.json",
+      "target": "1653010a747465131eb38ef6e019a0a3326cb6a0641d2f61dd6dbeef1bcb40a5",
+      "result_snapshot": "versions/1826-09-after.json",
+      "result_sha256": "ef785030580874f0e8b5abf7e3738fe7c27c03d99796710055b4040e99a1ec59"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三列、昨夜・今朝の時系列と次条を照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1826-10-before.json",
+      "target": "ef785030580874f0e8b5abf7e3738fe7c27c03d99796710055b4040e99a1ec59",
+      "result_snapshot": "versions/1826-10-after.json",
+      "result_sha256": "ef785030580874f0e8b5abf7e3738fe7c27c03d99796710055b4040e99a1ec59"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "尼御台所",
+      "reading": "あまみだいどころ",
+      "source_id": 15544,
+      "canvas": 684,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/684",
+      "source_snapshot": "references/684.jpg",
+      "source_sha256": "f7f2bec2bdb5a455c01f7dc34b06dd3cd7f76d007172e0a3428f81a2701eaf58",
+      "checked_at": "2026-12-12",
+      "reading_basis": "684コマ左119頁6列。「尼御臺所」の傍訓「アマミダイドコロ」を実見し、「あまみだいどころ」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15542,
+      "canvas": 684,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 15542,
+      "canvas": 684,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ef785030580874f0e8b5abf7e3738fe7c27c03d99796710055b4040e99a1ec59",
+  "image": {
+    "file": "1826-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "産着を贈った記事に添える、折り畳まれた布（想像図）",
+    "alt": "木の面に淡い布が重なり、柔らかな光が折り目を照らす。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      684
+    ],
+    "scan_sha256": {
+      "684": "f7f2bec2bdb5a455c01f7dc34b06dd3cd7f76d007172e0a3428f81a2701eaf58"
+    },
+    "evidence_file": "1826-facsimile-review.md",
+    "evidence_sha256": "9876fcef524d27f9cca4318f3b50c8ff754eb20b3c7b4ae5f077e851dc435824",
+    "findings": "684左119頁4〜6列。江間殿妾、男子平産、若宮別当、昨夜、馬と産衣の贈り主を実見。 684コマ左119頁6列。「尼御臺所」の傍訓「アマミダイドコロ」を実見し、「あまみだいどころ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2756e428b44118a4d889a5e12e3ba0a8a057529d032614ef0aed22f9e7598cc2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

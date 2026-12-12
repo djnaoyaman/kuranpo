@@ -1,0 +1,255 @@
+{
+  "number": 1819,
+  "title": "風雨のため頼家が鶴岡参詣を取りやめる",
+  "sections": [
+    {
+      "date": "三月三日",
+      "heading": "三月三日",
+      "weather": "戊午",
+      "source_start": 15493,
+      "source_end": 15496,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三月は大の月。三日、大雨となり、木を根こそぎ抜くかと思うほどの強い風が一日中吹き交わした。",
+          "source_ids": [
+            15493,
+            15494
+          ],
+          "source_spans": [
+            {
+              "source_id": 15493,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 15494,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日は鶴岡の<ruby>法会<rt>ほうえ</rt></ruby>であった。羽林の頼家は参詣するつもりだったが、風雨のためおやめになった。江馬四郎殿が、幣を奉る使いを務めた。",
+          "source_ids": [
+            15494,
+            15495,
+            15496
+          ],
+          "source_spans": [
+            {
+              "source_id": 15494,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "source_id": 15495,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15496,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「江馬四郎主」の呼称を保持し、本文の外から個人名を補わない。「木を抜くかと思うほど」は原文の「如」に基づく比喩。",
+    "日付は三月三日、刊本の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/682\">底本682コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "風雨のため頼家が鶴岡参詣を取りやめる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）三月三日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年三月三日",
+  "date_label": "正治二年（一二〇〇）三月三日",
+  "summary": "鶴岡の法会の日、強い風雨で頼家は参詣を見送り、奉幣は江馬四郎殿が務めた。",
+  "source_start": 15493,
+  "source_end": 15496,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "682左115頁3〜6列。三月大、三日戊午、「如抜樹」、法会、江馬四郎主を実見。 682コマ左115頁5列の傍訓「ホフヱ」を実見し、「ほうえ」を採用。",
+      "target_snapshot": "versions/1819-01-before.json",
+      "target": "66c2f8ac7048137a18e3a0e9b7621b923cef73c79eb9d90f8374e79b157a25fe",
+      "result_snapshot": "versions/1819-01-after.json",
+      "result_sha256": "66c2f8ac7048137a18e3a0e9b7621b923cef73c79eb9d90f8374e79b157a25fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月標と風雨、法会と奉幣を分けた。",
+      "target_snapshot": "versions/1819-02-before.json",
+      "target": "66c2f8ac7048137a18e3a0e9b7621b923cef73c79eb9d90f8374e79b157a25fe",
+      "result_snapshot": "versions/1819-02-after.json",
+      "result_sha256": "a8aabe0ed7a4ebdc40f03e70a5a9d7cc01d18db0b8f085d4a751ea8d971594e6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "甚雨・終日は風雨の一続き。",
+      "target_snapshot": "versions/1819-03-before.json",
+      "target": "a8aabe0ed7a4ebdc40f03e70a5a9d7cc01d18db0b8f085d4a751ea8d971594e6",
+      "result_snapshot": "versions/1819-03-after.json",
+      "result_sha256": "a8aabe0ed7a4ebdc40f03e70a5a9d7cc01d18db0b8f085d4a751ea8d971594e6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "如の比喩を保ち、倒木が起きた事実にしない。",
+      "target_snapshot": "versions/1819-04-before.json",
+      "target": "a8aabe0ed7a4ebdc40f03e70a5a9d7cc01d18db0b8f085d4a751ea8d971594e6",
+      "result_snapshot": "versions/1819-04-after.json",
+      "result_sha256": "d0ccd3bd41e32f0d825d3cdc3fc3abe755cef5b606c350258e0e89f5498baf66"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "頼家の参詣見合わせと法会の中止を混同しない。",
+      "target_snapshot": "versions/1819-05-before.json",
+      "target": "d0ccd3bd41e32f0d825d3cdc3fc3abe755cef5b606c350258e0e89f5498baf66",
+      "result_snapshot": "versions/1819-05-after.json",
+      "result_sha256": "d0ccd3bd41e32f0d825d3cdc3fc3abe755cef5b606c350258e0e89f5498baf66"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "使者の任務は奉幣。",
+      "target_snapshot": "versions/1819-06-before.json",
+      "target": "d0ccd3bd41e32f0d825d3cdc3fc3abe755cef5b606c350258e0e89f5498baf66",
+      "result_snapshot": "versions/1819-06-after.json",
+      "result_sha256": "673cf35fea2186c4360e103360654bbe2d8300a0b1121f441df6298526f7fa92"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "江馬四郎主を個人比定せず注記。",
+      "target_snapshot": "versions/1819-07-before.json",
+      "target": "673cf35fea2186c4360e103360654bbe2d8300a0b1121f441df6298526f7fa92",
+      "result_snapshot": "versions/1819-07-after.json",
+      "result_sha256": "318b39e4d97c6b507e873f124f6284835319aa3fed6e52e7584f142f11cffb5a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は取りやめの対象を参詣とした。 p-02「法会」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1819-08-before.json",
+      "target": "318b39e4d97c6b507e873f124f6284835319aa3fed6e52e7584f142f11cffb5a",
+      "result_snapshot": "versions/1819-08-after.json",
+      "result_sha256": "44582ea025190b0ed61fef175c715b92140ba0bdc3f7e092f9299cbb3455866a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "江馬の表記と日次の干支を点検。 底本15495の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1819-09-before.json",
+      "target": "44582ea025190b0ed61fef175c715b92140ba0bdc3f7e092f9299cbb3455866a",
+      "result_snapshot": "versions/1819-09-after.json",
+      "result_sha256": "f0ca61e324dbe2a7dd46cfd8a6f87e9e2b36888e8a8cd6daf6baa6aecf53565a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "四列、月標の先頭と次の十四日条を再確認。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1819-10-before.json",
+      "target": "f0ca61e324dbe2a7dd46cfd8a6f87e9e2b36888e8a8cd6daf6baa6aecf53565a",
+      "result_snapshot": "versions/1819-10-after.json",
+      "result_sha256": "f0ca61e324dbe2a7dd46cfd8a6f87e9e2b36888e8a8cd6daf6baa6aecf53565a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "法会",
+      "reading": "ほうえ",
+      "source_id": 15495,
+      "canvas": 682,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/682",
+      "source_snapshot": "references/682.jpg",
+      "source_sha256": "406658eab20a40dd4365df24c47211833e4b34fa9fafeac3a8bf866f1c02c8f0",
+      "checked_at": "2026-12-12",
+      "reading_basis": "682コマ左115頁5列の傍訓「ホフヱ」を実見し、「ほうえ」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15494,
+      "canvas": 682,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 15494,
+      "canvas": 682,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "f0ca61e324dbe2a7dd46cfd8a6f87e9e2b36888e8a8cd6daf6baa6aecf53565a",
+  "image": {
+    "file": "1819-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼家が参詣を見合わせた日の風雨（想像図）",
+    "alt": "木々の枝が横にしなり、激しい雨が斜めに降る。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      682
+    ],
+    "scan_sha256": {
+      "682": "406658eab20a40dd4365df24c47211833e4b34fa9fafeac3a8bf866f1c02c8f0"
+    },
+    "evidence_file": "1819-facsimile-review.md",
+    "evidence_sha256": "d09fac7d35ea99eaf0b1b917cc070706c1e257960072d6369743a55f521924de",
+    "findings": "682左115頁3〜6列。三月大、三日戊午、「如抜樹」、法会、江馬四郎主を実見。 682コマ左115頁5列の傍訓「ホフヱ」を実見し、「ほうえ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "832985bc38c8fe37916b523856a11211153bf1a867de15857667730db4f7be78",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

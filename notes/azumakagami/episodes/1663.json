@@ -1,0 +1,309 @@
+{
+  "number": 1663,
+  "title": "頼朝、尾張の萱津宿に着く",
+  "sections": [
+    {
+      "date": "六月二十九日",
+      "heading": "六月二十九日",
+      "weather": "壬午",
+      "source_start": 14629,
+      "source_end": 14630,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は<ruby>尾張<rt>おわり</rt></ruby>の<ruby>萱津<rt>かやづ</rt></ruby>宿に着いた。",
+          "source_ids": [
+            14629
+          ],
+          "source_spans": [
+            {
+              "source_id": 14629,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この国の<ruby>守護<rt>しゅご</rt></ruby>人、野三<ruby>刑部丞<rt>ぎょうぶのじょう</rt></ruby><ruby>成綱<rt>なりつな</rt></ruby>が、品々を差し出したという。",
+          "source_ids": [
+            14629,
+            14630
+          ],
+          "source_spans": [
+            {
+              "source_id": 14629,
+              "start": 15,
+              "end": 21
+            },
+            {
+              "source_id": 14630,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「野三」は刊本の表記を残した。「雜事」の品目は記されていない。",
+    "日付は六月二十九日、干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646\">底本646コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝、<ruby>尾張<rt>おわり</rt></ruby>の<ruby>萱津<rt>かやづ</rt></ruby>宿に着く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）六月二十九日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年六月二十九日",
+  "date_label": "建久六年（一一九五）六月二十九日",
+  "summary": "頼朝が尾張の萱津に着くと、この国の守護人成綱が諸品を差し出したという。",
+  "source_start": 14629,
+  "source_end": 14630,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "646右42頁7・8列。廿九日壬午、萱津宿、守護人と雜事・云云を照合。",
+      "target_snapshot": "versions/1663-01-before.json",
+      "target": "abd3ab7faadb7270cb7a26ec783ebcd26371c7085818d78a2a08cfec6c2cdbd2",
+      "result_snapshot": "versions/1663-01-after.json",
+      "result_sha256": "abd3ab7faadb7270cb7a26ec783ebcd26371c7085818d78a2a08cfec6c2cdbd2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着を最初の段、品々を出した者を次の段に置く。",
+      "target_snapshot": "versions/1663-02-before.json",
+      "target": "abd3ab7faadb7270cb7a26ec783ebcd26371c7085818d78a2a08cfec6c2cdbd2",
+      "result_snapshot": "versions/1663-02-after.json",
+      "result_sha256": "709ba417e0dccf3aa837bbda64d5240f387dbd23ed4e10cc5e2eae19a9307f82"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "守護人は野三刑部丞成綱一人。野三を別の人物にしない。",
+      "target_snapshot": "versions/1663-03-before.json",
+      "target": "709ba417e0dccf3aa837bbda64d5240f387dbd23ed4e10cc5e2eae19a9307f82",
+      "result_snapshot": "versions/1663-03-after.json",
+      "result_sha256": "709ba417e0dccf3aa837bbda64d5240f387dbd23ed4e10cc5e2eae19a9307f82"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "尾張の宿へ着いた人は前日条の頼朝。主語が分かる形にする。",
+      "target_snapshot": "versions/1663-04-before.json",
+      "target": "709ba417e0dccf3aa837bbda64d5240f387dbd23ed4e10cc5e2eae19a9307f82",
+      "result_snapshot": "versions/1663-04-after.json",
+      "result_sha256": "cc42c0b9edd9fccaaedd2bc3164d638193ae31c7aaaea8c5a3205304abb91e74"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "六月二十九日と次の七月大の非日条見出しを分ける。",
+      "target_snapshot": "versions/1663-05-before.json",
+      "target": "cc42c0b9edd9fccaaedd2bc3164d638193ae31c7aaaea8c5a3205304abb91e74",
+      "result_snapshot": "versions/1663-05-after.json",
+      "result_sha256": "cc42c0b9edd9fccaaedd2bc3164d638193ae31c7aaaea8c5a3205304abb91e74"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "尾張・萱津のルビを添え、進雜事を品々の献上と言い換えた。",
+      "target_snapshot": "versions/1663-06-before.json",
+      "target": "cc42c0b9edd9fccaaedd2bc3164d638193ae31c7aaaea8c5a3205304abb91e74",
+      "result_snapshot": "versions/1663-06-after.json",
+      "result_sha256": "fdd2274f8037c60b3d02a43d4d3e301c44d6baa175175af23810410370f81e50"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雜事の中身は記されず、所務処理の動作には取らない。",
+      "target_snapshot": "versions/1663-07-before.json",
+      "target": "fdd2274f8037c60b3d02a43d4d3e301c44d6baa175175af23810410370f81e50",
+      "result_snapshot": "versions/1663-07-after.json",
+      "result_sha256": "29dac7d48806873c15a1434e9addfcf5b7d6cf6264d15fd1acca41a8cd1d2251"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "成綱の名乗りと官称を分かち、読み不明の野三は根拠ある文字だけ保存。",
+      "target_snapshot": "versions/1663-08-before.json",
+      "target": "29dac7d48806873c15a1434e9addfcf5b7d6cf6264d15fd1acca41a8cd1d2251",
+      "result_snapshot": "versions/1663-08-after.json",
+      "result_sha256": "d62d6f462692e0d353fcaa4174d1c40d891b7bc04839660109983a3775009416"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列36字の到着と献上を通読し、ルビは典拠のある範囲に限定。",
+      "target_snapshot": "versions/1663-09-before.json",
+      "target": "d62d6f462692e0d353fcaa4174d1c40d891b7bc04839660109983a3775009416",
+      "result_snapshot": "versions/1663-09-after.json",
+      "result_sha256": "c61eaf6f71cc9e80206c88df6a8eb936248aef636d8a032858be4471a14e5cee"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日付・宿・守護人・伝聞を刻字へ戻し七月見出しと混入しないことを確認。",
+      "target_snapshot": "versions/1663-10-before.json",
+      "target": "c61eaf6f71cc9e80206c88df6a8eb936248aef636d8a032858be4471a14e5cee",
+      "result_snapshot": "versions/1663-10-after.json",
+      "result_sha256": "c61eaf6f71cc9e80206c88df6a8eb936248aef636d8a032858be4471a14e5cee"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "尾張",
+      "reading": "おわり",
+      "source_id": 14629,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "尾張国の固有地名。既刊同宿の記事の国名と再照合。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "萱津",
+      "reading": "かやづ",
+      "source_id": 14629,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓カヤヅ。第579話の同宿の採録とも一致。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "守護",
+      "reading": "しゅご",
+      "source_id": 14629,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同コマ前日条のシユゴと制度語の読み。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "刑部丞",
+      "reading": "ぎょうぶのじょう",
+      "source_id": 14630,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本ギヤウブ・ゼウ。官職の用法として「の」でつなぐ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "成綱",
+      "reading": "なりつな",
+      "source_id": 14630,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の傍訓ナリツナ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14629,
+      "canvas": 646,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 14629,
+      "canvas": 646,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "野三",
+      "reading": null,
+      "source_id": 14630,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本「野三」。名乗りの全読が確定する典拠を確認できないため保留。",
+      "status": "held",
+      "locations": "p-02・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "c61eaf6f71cc9e80206c88df6a8eb936248aef636d8a032858be4471a14e5cee",
+  "image": {
+    "file": "1663-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼朝は尾張の萱津宿に着いたという（宿に寄せた想像図）。",
+    "alt": "土の道が木の建物の前で広がり、軒が見えている。くらんぽ版『吾妻鏡』第1663話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      646
+    ],
+    "scan_sha256": {
+      "646": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d"
+    },
+    "evidence_file": "1663-facsimile-review.md",
+    "evidence_sha256": "49a56bd29424e467f8dce59170cea2906199442270c0071cdd21f9001e698864",
+    "findings": "646右42頁7・8列。廿九日壬午、萱津宿、守護人と雜事・云云を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8aa85e62aef415c3c3e37fa81103ca60f35042762e15cb56731f1e330200fa91",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

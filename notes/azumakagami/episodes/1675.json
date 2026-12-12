@@ -1,0 +1,282 @@
+{
+  "number": 1675,
+  "title": "斎藤基貞、大山寺へ向け明け方に発つ",
+  "sections": [
+    {
+      "date": "七月十七日",
+      "heading": "七月十七日",
+      "weather": "己亥",
+      "source_start": 14658,
+      "source_end": 14659,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>斎藤<rt>さいとう</rt></ruby><ruby>左衛門尉<rt>さえもんのじょう</rt></ruby><ruby>基貞<rt>もとさだ</rt></ruby>が、<ruby>御代官<rt>ごだいかん</rt></ruby>として相模の大山寺に参るため、明け方に発ったという。",
+          "source_ids": [
+            14658,
+            14659
+          ],
+          "source_spans": [
+            {
+              "source_id": 14658,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14659,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「基貞」と刻み、モトサダの傍訓がある。公式標準欄は「基員」。比較欄には「寺」を欠く本文と、「暁」の前に「今」を置く本文が挙げられる。",
+    "日付は七月十七日、干支は<ruby>己亥<rt>つちのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647\">底本647コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>斎藤<rt>さいとう</rt></ruby><ruby>基貞<rt>もとさだ</rt></ruby>、大山寺へ向け明け方に発つ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）七月十七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年七月十七日",
+  "date_label": "建久六年（一一九五）七月十七日",
+  "summary": "御代官の斎藤基貞が相模国の大山寺へ参るため、明け方に出立したという。",
+  "source_start": 14658,
+  "source_end": 14659,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "647右44頁12列と左45頁1列を通し、十七日己亥、基貞、相摸國大山寺、暁を照合。",
+      "target_snapshot": "versions/1675-01-before.json",
+      "target": "6ba3928eca1dc144cedc6edadcb170cc0eb07dbc194bed8cdbe3d133de42631c",
+      "result_snapshot": "versions/1675-01-after.json",
+      "result_sha256": "6ba3928eca1dc144cedc6edadcb170cc0eb07dbc194bed8cdbe3d133de42631c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "代官・目的地を出発の動作に続く一文へまとめる。",
+      "target_snapshot": "versions/1675-02-before.json",
+      "target": "6ba3928eca1dc144cedc6edadcb170cc0eb07dbc194bed8cdbe3d133de42631c",
+      "result_snapshot": "versions/1675-02-after.json",
+      "result_sha256": "4ae42c824ad368d40e36e489b8348e31daf3070c5183051969470bcaa3e23359"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "官名と名は斎藤左衛門尉基貞一人。標準欄の「基員」を人名の底本文字に入れない。",
+      "target_snapshot": "versions/1675-03-before.json",
+      "target": "4ae42c824ad368d40e36e489b8348e31daf3070c5183051969470bcaa3e23359",
+      "result_snapshot": "versions/1675-03-after.json",
+      "result_sha256": "4ae42c824ad368d40e36e489b8348e31daf3070c5183051969470bcaa3e23359"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参るのは基貞。参詣の目的と明け方の出発を一文の中で分かる語順にする。",
+      "target_snapshot": "versions/1675-04-before.json",
+      "target": "4ae42c824ad368d40e36e489b8348e31daf3070c5183051969470bcaa3e23359",
+      "result_snapshot": "versions/1675-04-after.json",
+      "result_sha256": "ecfd611de59cbb2b94be6cd6b35140275b6f8172f74c6f1a78443791896ddfa9"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日付・己亥と「暁」を確認。比較本文の「今」は刻字に見えない。",
+      "target_snapshot": "versions/1675-05-before.json",
+      "target": "ecfd611de59cbb2b94be6cd6b35140275b6f8172f74c6f1a78443791896ddfa9",
+      "result_snapshot": "versions/1675-05-after.json",
+      "result_sha256": "ecfd611de59cbb2b94be6cd6b35140275b6f8172f74c6f1a78443791896ddfa9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "読む順に参るため発ったとし、寺に着いた描写や所要時間を加えない。",
+      "target_snapshot": "versions/1675-06-before.json",
+      "target": "ecfd611de59cbb2b94be6cd6b35140275b6f8172f74c6f1a78443791896ddfa9",
+      "result_snapshot": "versions/1675-06-after.json",
+      "result_sha256": "6f745bb268698703b2027d4d8f2cd79c039afaa40432350c816507722ed09e4c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "寺の有無の異文を注記。確かな基貞の傍訓と未確定の寺名全読を分けた。",
+      "target_snapshot": "versions/1675-07-before.json",
+      "target": "6f745bb268698703b2027d4d8f2cd79c039afaa40432350c816507722ed09e4c",
+      "result_snapshot": "versions/1675-07-after.json",
+      "result_sha256": "8e51e29c2ddcfb4958312677ff573d8579841e85fc12a3080ca2d213bb0eb928"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「云云」を伝聞の文末に戻した。",
+      "target_snapshot": "versions/1675-08-before.json",
+      "target": "8e51e29c2ddcfb4958312677ff573d8579841e85fc12a3080ca2d213bb0eb928",
+      "result_snapshot": "versions/1675-08-after.json",
+      "result_sha256": "2f83edbab8d0d71c855a7881cc305ec608a06e69a0a7ae9ff75e10bd6b4e9b5a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列35字を通読し、固有名の根拠を確認。",
+      "target_snapshot": "versions/1675-09-before.json",
+      "target": "2f83edbab8d0d71c855a7881cc305ec608a06e69a0a7ae9ff75e10bd6b4e9b5a",
+      "result_snapshot": "versions/1675-09-after.json",
+      "result_sha256": "1646ca027e97ff1af3f30539afd97b19ad71b9171da3ef45436697012c8fcc34"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字と採録字の対照、次の十九日条と独立していることを確認。",
+      "target_snapshot": "versions/1675-10-before.json",
+      "target": "1646ca027e97ff1af3f30539afd97b19ad71b9171da3ef45436697012c8fcc34",
+      "result_snapshot": "versions/1675-10-after.json",
+      "result_sha256": "1646ca027e97ff1af3f30539afd97b19ad71b9171da3ef45436697012c8fcc34"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "斎藤",
+      "reading": "さいとう",
+      "source_id": 14658,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓サイトウ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "左衛門尉",
+      "reading": "さえもんのじょう",
+      "source_id": 14658,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "本文の官職名と、既刊の同じ官職の採録。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "基貞",
+      "reading": "もとさだ",
+      "source_id": 14658,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の貞字と傍訓モトサダ。標準「基員」と分ける。",
+      "status": "confirmed",
+      "locations": "題・p-01・訳注"
+    },
+    {
+      "term": "御代官",
+      "reading": "ごだいかん",
+      "source_id": 14658,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本に代官の傍訓ダイクワン、御の敬称を付して現代仮名で示す。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14658,
+      "canvas": 647,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己亥",
+      "reading": "つちのとい",
+      "source_id": 14658,
+      "canvas": 647,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大山寺",
+      "reading": null,
+      "source_id": 14659,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "相模国と寺字を底本で確認した。当地の寺名の当該時代の全読は、底本傍訓・近接日条と比較欄で確定しない。",
+      "status": "held",
+      "locations": "題・p-01"
+    }
+  ],
+  "final_manuscript_sha256": "1646ca027e97ff1af3f30539afd97b19ad71b9171da3ef45436697012c8fcc34",
+  "image": {
+    "file": "1675-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "斎藤基貞は相模の大山寺へ参るため、明け方に発ったという（出発に寄せた想像図）。",
+    "alt": "低い木立の間に道が続き、明け方の淡い光が道の奥を照らしている。くらんぽ版『吾妻鏡』第1675話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      647
+    ],
+    "scan_sha256": {
+      "647": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d"
+    },
+    "evidence_file": "1675-facsimile-review.md",
+    "evidence_sha256": "69fc26c58776c6025e497c75392496d91f6dcd9ffbdffad2d20643d600059709",
+    "findings": "647右44頁12列と左45頁1列を通し、十七日己亥、基貞、相摸國大山寺、暁を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "83983bae25fbd66492ee6e6d086b0b1e9cf270469d88fd38e09e14a17c9c0d83",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

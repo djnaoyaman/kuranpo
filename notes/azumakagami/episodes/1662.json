@@ -1,0 +1,393 @@
+{
+  "number": 1662,
+  "title": "青波賀で妻の危篤を聞いた重成に、黒い馬を授ける",
+  "sections": [
+    {
+      "date": "六月二十八日",
+      "heading": "六月二十八日",
+      "weather": "辛巳",
+      "source_start": 14625,
+      "source_end": 14628,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は<ruby>美濃<rt>みの</rt></ruby>の<ruby>青波賀<rt>あおはか</rt></ruby>の宿に着いた。<ruby>相模守<rt>さがみのかみ</rt></ruby><ruby>惟義<rt>これよし</rt></ruby>が食事を差し出した。惟義が美濃の<ruby>守護<rt>しゅご</rt></ruby>だったためである。",
+          "source_ids": [
+            14625,
+            14626
+          ],
+          "source_spans": [
+            {
+              "source_id": 14625,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 14626,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そこへ<ruby>飛脚<rt>ひきゃく</rt></ruby>が到着した。<ruby>稲毛<rt>いなげ</rt></ruby>三郎<ruby>重成<rt>しげなり</rt></ruby>の妻（<ruby>北条殿<rt>ほうじょうどの</rt></ruby>の娘）が、<ruby>武蔵<rt>むさし</rt></ruby>で危篤との知らせだった。",
+          "source_ids": [
+            14626,
+            14627
+          ],
+          "source_spans": [
+            {
+              "source_id": 14626,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "source_id": 14627,
+              "start": 0,
+              "end": 26
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "重成は急いで下ろうとした。頼朝が黒い<ruby>駿馬<rt>しゅんめ</rt></ruby>を一頭授けると、重成はすぐにまたがって鞭を上げたという。",
+          "source_ids": [
+            14628
+          ],
+          "source_spans": [
+            {
+              "source_id": 14628,
+              "start": 0,
+              "end": 28
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「餉」はここでは食事とした。比較欄には「駄餉」とある。刊本の「北條殿息女」と馬の「黒」は別の小字。",
+    "日付は六月二十八日、干支は<ruby>辛巳<rt>かのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646\">底本646コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>青波賀<rt>あおはか</rt></ruby>で妻の危篤を聞いた<ruby>重成<rt>しげなり</rt></ruby>に、黒い馬を授ける",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）六月二十八日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年六月二十八日",
+  "date_label": "建久六年（一一九五）六月二十八日",
+  "summary": "青波賀の宿で妻の病の知らせを受けた稲毛重成に、頼朝は黒い駿馬を一頭授けた。",
+  "source_start": 14625,
+  "source_end": 14628,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "646右42頁3〜6列。廿八日辛巳、青波賀、献餉、妻の危急、駿馬一疋と鞭の記述を照合。",
+      "target_snapshot": "versions/1662-01-before.json",
+      "target": "0d3be43104f0440987350d905e9e27b69c8b03f2833d26bbc41d2ab38d07f7e7",
+      "result_snapshot": "versions/1662-01-after.json",
+      "result_sha256": "0d3be43104f0440987350d905e9e27b69c8b03f2833d26bbc41d2ab38d07f7e7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着と食事、使いの知らせ、馬の授受と出発時の動作を三段で分けた。",
+      "target_snapshot": "versions/1662-02-before.json",
+      "target": "0d3be43104f0440987350d905e9e27b69c8b03f2833d26bbc41d2ab38d07f7e7",
+      "result_snapshot": "versions/1662-02-after.json",
+      "result_sha256": "7adafe7efd98a9abdca2c8f926f1a17df6816f4b927adff857327cf676386714"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "惟義は相模守と記され、ここでは美濃国の守護。稲毛の妻の小字を惟義の説明に付けない。",
+      "target_snapshot": "versions/1662-03-before.json",
+      "target": "7adafe7efd98a9abdca2c8f926f1a17df6816f4b927adff857327cf676386714",
+      "result_snapshot": "versions/1662-03-after.json",
+      "result_sha256": "7adafe7efd98a9abdca2c8f926f1a17df6816f4b927adff857327cf676386714"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "宿に着いたのは頼朝、病気の知らせを受けたのは重成。動作の主語を順に置く。",
+      "target_snapshot": "versions/1662-04-before.json",
+      "target": "7adafe7efd98a9abdca2c8f926f1a17df6816f4b927adff857327cf676386714",
+      "result_snapshot": "versions/1662-04-after.json",
+      "result_sha256": "081befa3cc9b7174c357995165ed6175e575df85ca40573b1aabe873d7a327f2"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廿八日の日付と馬一疋、妻の病の地は武蔵、知らせの到着地は美濃と区別。",
+      "target_snapshot": "versions/1662-05-before.json",
+      "target": "081befa3cc9b7174c357995165ed6175e575df85ca40573b1aabe873d7a327f2",
+      "result_snapshot": "versions/1662-05-after.json",
+      "result_sha256": "081befa3cc9b7174c357995165ed6175e575df85ca40573b1aabe873d7a327f2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「太危急」は危篤とし、飛脚が着いてから知らせの中身へと文を分ける。",
+      "target_snapshot": "versions/1662-06-before.json",
+      "target": "081befa3cc9b7174c357995165ed6175e575df85ca40573b1aabe873d7a327f2",
+      "result_snapshot": "versions/1662-06-after.json",
+      "result_sha256": "773482b7e1aa52856c7a039f570094991290bfe7378680f38a7bcfd938c1c0c2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "餉と比較の駄餉を区分。日条本文の馬の色は黒の小字で、翌月の三日黒の名を前倒ししない。",
+      "target_snapshot": "versions/1662-07-before.json",
+      "target": "773482b7e1aa52856c7a039f570094991290bfe7378680f38a7bcfd938c1c0c2",
+      "result_snapshot": "versions/1662-07-after.json",
+      "result_sha256": "d864bef25c0b276c2c961d949204a1054bca70b94779013acd5ee72bcf53ffc5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「揚鞭」を最後に置き、駆け下った先や速度をこの日条で描写しない。",
+      "target_snapshot": "versions/1662-08-before.json",
+      "target": "d864bef25c0b276c2c961d949204a1054bca70b94779013acd5ee72bcf53ffc5",
+      "result_snapshot": "versions/1662-08-after.json",
+      "result_sha256": "4d67deca2371afaadbf78707d77602f1e76c378d06acfa1cac89cd5d006712ec"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "青波賀の歴史的傍訓と既出ルビを照合。四列97字の話の結びを保つ。",
+      "target_snapshot": "versions/1662-09-before.json",
+      "target": "4d67deca2371afaadbf78707d77602f1e76c378d06acfa1cac89cd5d006712ec",
+      "result_snapshot": "versions/1662-09-after.json",
+      "result_sha256": "310c0bcae66dbe5e9fb3af95fa32dbb1c7220ffe5539a17eb6d8d418698c153d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "妻の小字・馬の小字・云云を別々に確認し、翌日の尾張到着記事を混ぜていない。",
+      "target_snapshot": "versions/1662-10-before.json",
+      "target": "310c0bcae66dbe5e9fb3af95fa32dbb1c7220ffe5539a17eb6d8d418698c153d",
+      "result_snapshot": "versions/1662-10-after.json",
+      "result_sha256": "310c0bcae66dbe5e9fb3af95fa32dbb1c7220ffe5539a17eb6d8d418698c153d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "美濃",
+      "reading": "みの",
+      "source_id": 14625,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の国名と国内の地理文脈。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "青波賀",
+      "reading": "あおはか",
+      "source_id": 14625,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本傍訓アフハカと既出第1121・1156話の表記を照合。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "相模守",
+      "reading": "さがみのかみ",
+      "source_id": 14625,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "相模の国名と、次列冒頭の守の傍訓カミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "惟義",
+      "reading": "これよし",
+      "source_id": 14626,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の傍訓コレヨシ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "守護",
+      "reading": "しゅご",
+      "source_id": 14626,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓シユゴ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 14627,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の脇のヒ・ヒキャク相当の付訓と慣用の歴史語。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "稲毛",
+      "reading": "いなげ",
+      "source_id": 14626,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本の傍訓イナゲ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "重成",
+      "reading": "しげなり",
+      "source_id": 14628,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本の傍訓シゲナリを二か所で確認。",
+      "status": "confirmed",
+      "locations": "題・p-02・p-03"
+    },
+    {
+      "term": "北条殿",
+      "reading": "ほうじょうどの",
+      "source_id": 14627,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "北條殿息女の小字、殿の傍訓ドノ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "武蔵",
+      "reading": "むさし",
+      "source_id": 14627,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "国名「武藏國」と既出同国の採録表記。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "駿馬",
+      "reading": "しゅんめ",
+      "source_id": 14628,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本の傍訓シユンと漢語の慣用読み。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14625,
+      "canvas": 646,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛巳",
+      "reading": "かのとみ",
+      "source_id": 14625,
+      "canvas": 646,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "310c0bcae66dbe5e9fb3af95fa32dbb1c7220ffe5539a17eb6d8d418698c153d",
+  "image": {
+    "file": "1662-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "妻の危篤を聞いて急ぎ下ろうとした重成に、頼朝は黒い駿馬を一頭授けたという（黒馬に寄せた想像図）。",
+    "alt": "木の柱のそばに、黒馬一頭の横顔とたてがみが見える。くらんぽ版『吾妻鏡』第1662話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      646
+    ],
+    "scan_sha256": {
+      "646": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d"
+    },
+    "evidence_file": "1662-facsimile-review.md",
+    "evidence_sha256": "5f790ee209d659aa86de5520a2e4bbe1512d98a564a1eef2bd2ad24efbca2d20",
+    "findings": "646右42頁3〜6列。廿八日辛巳、青波賀、献餉、妻の危急、駿馬一疋と鞭の記述を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "babad8e2018c4827573797591a9f2d0ba12e02be2fcd1cbe353ee3c5945a169d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

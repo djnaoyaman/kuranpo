@@ -1,0 +1,314 @@
+{
+  "number": 1394,
+  "title": "北条殿、駿河へ先に発つ",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年五月二日",
+  "date_label": "建久四年（一一九三）五月二日",
+  "summary": "北条殿が駿河へ先に出立。狩場を訪れるための宿などは、二国の御家人と狩野介が手配することになった。",
+  "source_start": 13111,
+  "source_end": 13114,
+  "translated": "2026-12-11",
+  "sections": [
+    {
+      "date": "五月二日",
+      "heading": "五月二日",
+      "weather": "丁卯",
+      "source_start": 13111,
+      "source_end": 13114,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>北条<rt>ほうじょう</rt></ruby>殿が<ruby>駿河<rt>するが</rt></ruby>国へ下られた。その国の狩場を見に行かれる予定があり、お泊まりになる宿などの工事は、<ruby>伊豆<rt>いず</rt></ruby>・<ruby>駿河<rt>するが</rt></ruby>の<ruby>御家人<rt>ごけにん</rt></ruby>たちと<ruby>狩野<rt>かの</rt></ruby>介が一緒に手配するようにとのことだった。そのご意向を受け、<ruby>北条<rt>ほうじょう</rt></ruby>殿は先に出立されたという。",
+          "source_ids": [
+            13111,
+            13112,
+            13113,
+            13114
+          ],
+          "source_spans": [
+            {
+              "source_id": 13111,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "source_id": 13111,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "source_id": 13112,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13113,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 13114,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日は<ruby>丁卯<rt>ひのとう</rt></ruby>。刊本は宿などの「作事」とし、公式翻刻の校異には「作」の字を欠く本文が記録される。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/579\">底本579コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>北条<rt>ほうじょう</rt></ruby>殿、<ruby>駿河<rt>するが</rt></ruby>へ先に発つ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）五月二日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "d64e63f4a67c2582300f641f0b22c8cc6704220dfdc6b206c5aa292528b5932f",
+      "target_snapshot": "versions/1394-01-before.json",
+      "result_sha256": "d64e63f4a67c2582300f641f0b22c8cc6704220dfdc6b206c5aa292528b5932f",
+      "result_snapshot": "versions/1394-01-after.json",
+      "findings": "579右16頁3〜6列。二日丁卯、御／家人の列境、先以首途、云云まで原順を照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "d64e63f4a67c2582300f641f0b22c8cc6704220dfdc6b206c5aa292528b5932f",
+      "target_snapshot": "versions/1394-02-before.json",
+      "result_sha256": "daa93e5db5bfad7b65a21c204bf82f4ddf7fdd1c810153a9bd7dd1eb1b173986",
+      "result_snapshot": "versions/1394-02-after.json",
+      "findings": "順序を保ち、狩場訪問の予定を出立から区別する。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "daa93e5db5bfad7b65a21c204bf82f4ddf7fdd1c810153a9bd7dd1eb1b173986",
+      "target_snapshot": "versions/1394-03-before.json",
+      "result_sha256": "daa93e5db5bfad7b65a21c204bf82f4ddf7fdd1c810153a9bd7dd1eb1b173986",
+      "result_snapshot": "versions/1394-03-after.json",
+      "findings": "狩倉を狩場とした。実施の記述は翌日以降の記事と区別する。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "daa93e5db5bfad7b65a21c204bf82f4ddf7fdd1c810153a9bd7dd1eb1b173986",
+      "target_snapshot": "versions/1394-04-before.json",
+      "result_sha256": "fcd410067030b992254cea239903a6ba87382341095097c113c10f4d5bf6c1ea",
+      "result_snapshot": "versions/1394-04-after.json",
+      "findings": "旅館以下の作事を宿などの造作とし、手配役を同じ文に置く。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "fcd410067030b992254cea239903a6ba87382341095097c113c10f4d5bf6c1ea",
+      "target_snapshot": "versions/1394-05-before.json",
+      "result_sha256": "fcd410067030b992254cea239903a6ba87382341095097c113c10f4d5bf6c1ea",
+      "result_snapshot": "versions/1394-05-after.json",
+      "findings": "御旅舘已下作事、伊豆・駿河の御家人等と狩野介、相共を手配の約束として読み取る。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "fcd410067030b992254cea239903a6ba87382341095097c113c10f4d5bf6c1ea",
+      "target_snapshot": "versions/1394-06-before.json",
+      "result_sha256": "d875829a84beb3a1ba12411e3f0a7fc15561b6c8f2074f4d9b142f6e4e17f43a",
+      "result_snapshot": "versions/1394-06-after.json",
+      "findings": "旅の目的と準備の指示を切って読みやすくする。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "d875829a84beb3a1ba12411e3f0a7fc15561b6c8f2074f4d9b142f6e4e17f43a",
+      "target_snapshot": "versions/1394-07-before.json",
+      "result_sha256": "d875829a84beb3a1ba12411e3f0a7fc15561b6c8f2074f4d9b142f6e4e17f43a",
+      "result_snapshot": "versions/1394-07-after.json",
+      "findings": "公式校異『作：ナシ』と刊本の『作事』を照合。先発した人物は北条殿。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "d875829a84beb3a1ba12411e3f0a7fc15561b6c8f2074f4d9b142f6e4e17f43a",
+      "target_snapshot": "versions/1394-08-before.json",
+      "result_sha256": "42e082a3ae15372e40034520a71c9446e76fb971aad41ef706ffd6d44e719d0c",
+      "result_snapshot": "versions/1394-08-after.json",
+      "findings": "北条・駿河・伊豆・御家人の既刊ルビと狩野の傍訓を付す。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "42e082a3ae15372e40034520a71c9446e76fb971aad41ef706ffd6d44e719d0c",
+      "target_snapshot": "versions/1394-09-before.json",
+      "result_sha256": "a2cafe8ac03afdaf84fb05c2b9781d0870e5c440daf45b4c03fb43d27432b4ba",
+      "result_snapshot": "versions/1394-09-after.json",
+      "findings": "重複する出発地の説明を整理し、旅の予定と先発、伝聞を残す。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "target": "a2cafe8ac03afdaf84fb05c2b9781d0870e5c440daf45b4c03fb43d27432b4ba",
+      "target_snapshot": "versions/1394-10-before.json",
+      "result_sha256": "a2cafe8ac03afdaf84fb05c2b9781d0870e5c440daf45b4c03fb43d27432b4ba",
+      "result_snapshot": "versions/1394-10-after.json",
+      "findings": "狩場を見る予定、共同手配、先発、伝聞の四点を区分し、干支と名の読みを検算。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "丁卯",
+      "reading": "ひのとう",
+      "source_id": 13111,
+      "canvas": 579,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "国立国会図書館の六十干支表と傍訓ヒノトを照合。",
+      "status": "confirmed",
+      "locations": "訳注1"
+    },
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 13111,
+      "canvas": 579,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1226.html",
+      "source_snapshot": "references/1226-reading-ledger.json",
+      "source_sha256": "7e0d9844c501c5acc8187251539e5b2a98e5eb58fa866c3caf61bc714d2b2037",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1226話の確定ルビ。",
+      "status": "confirmed",
+      "locations": "p-01、題"
+    },
+    {
+      "term": "駿河",
+      "reading": "するが",
+      "source_id": 13111,
+      "canvas": 579,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1000.html",
+      "source_snapshot": "references/1000-reading-ledger.json",
+      "source_sha256": "96ec0db05293e9cb51fb4d8cf420bfcf8fd970b4d7cfa09e1e30931f76d77e7c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1000話の確定ルビ。",
+      "status": "confirmed",
+      "locations": "p-01、題"
+    },
+    {
+      "term": "伊豆",
+      "reading": "いず",
+      "source_id": 13112,
+      "canvas": 579,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1011.html",
+      "source_snapshot": "references/1011-reading-ledger.json",
+      "source_sha256": "c8787ca9e740c952388cb3ac93945ac0cd674c192748f543e22ca085a6fa7197",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1011話の確定ルビ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 13113,
+      "canvas": 579,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1005.html",
+      "source_snapshot": "references/1005-reading-ledger.json",
+      "source_sha256": "68660cce585e2fc32e4693c948d35366ce6f64638059a6460e64bf080ce17afa",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1005話の確定ルビ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "狩野",
+      "reading": "かの",
+      "source_id": 13113,
+      "canvas": 579,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/579",
+      "source_snapshot": "references/579.jpg",
+      "source_sha256": "2f1bb560b559dc9a1b5efb3bba80d34f30334e078da2d599c77edd8137aa6729",
+      "checked_at": "2026-12-11",
+      "reading_basis": "狩野介に対応する刊本の傍訓カノ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13111,
+      "canvas": 579,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同じ元号の既刊ルビの典拠。",
+      "status": "confirmed",
+      "locations": "年記"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a2cafe8ac03afdaf84fb05c2b9781d0870e5c440daf45b4c03fb43d27432b4ba",
+  "image": {
+    "file": "1394-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "駿河へ先立つ出立",
+    "alt": "曲がり道を、一人を乗せた馬と手綱を引く人が青い山並みに向かって進む。",
+    "focus_y": 0.52,
+    "caption_html": "駿河へ先立つ出立"
+  },
+  "scan_verification": {
+    "scans": [
+      579
+    ],
+    "scan_sha256": {
+      "579": "2f1bb560b559dc9a1b5efb3bba80d34f30334e078da2d599c77edd8137aa6729"
+    },
+    "evidence_file": "1394-facsimile-review.md",
+    "evidence_sha256": "409fb7ee6034769890c7bc8bd4180e75e015eb522651821f9b96519f25350f72",
+    "findings": "579右16頁3〜6列。二日丁卯、御／家人の列境、先以首途、云云まで原順を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "52afc8dc89aa4feefa80430b66c99d0d88f6ea35eb97afef2db5fb16b93d217d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 13114,
+    "source_excerpt": "首途給",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/579",
+    "source_spans": [
+      {
+        "source_id": 13114,
+        "start": 0,
+        "end": 3
+      }
+    ],
+    "scene": "北条殿の先立つ出立。実際の狩りや御宿の完成は画面に置かない。",
+    "historical_scope": "当該列と訳の段落を根拠とする想像図。史料に記載のない人物の肖像や建物は未特定。",
+    "status": "illustration_not_started"
+  }
+}

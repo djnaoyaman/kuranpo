@@ -1,0 +1,316 @@
+{
+  "number": 1411,
+  "title": "三か所で雨を祈る",
+  "sections": [
+    {
+      "date": "六月二十日",
+      "heading": "六月二十日",
+      "weather": "乙卯",
+      "source_start": 13279,
+      "source_end": 13281,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "厳しい日照りが十日ほど続き、人々は雨を待ちわびた。",
+          "source_ids": [
+            13279
+          ],
+          "source_spans": [
+            {
+              "source_id": 13279,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そこで<ruby>鶴岡<rt>つるがおか</rt></ruby>、<ruby>勝長寿院<rt>しょうちょうじゅいん</rt></ruby>、<ruby>永福寺<rt>ようふくじ</rt></ruby>の供僧が、雨を祈る法要を営んだ。",
+          "source_ids": [
+            13279,
+            13280
+          ],
+          "source_spans": [
+            {
+              "source_id": 13279,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "source_id": 13280,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>善信<rt>ぜんしん</rt></ruby>を奉行とし、三か所それぞれに奉書が送られたという。",
+          "source_ids": [
+            13280,
+            13281
+          ],
+          "source_spans": [
+            {
+              "source_id": 13280,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "source_id": 13281,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「旬」は十日を指す。「各」は直前の三か所に照応すると読んだ。供僧は社寺に仕える僧。奉書は上位者の意向を受けて出す文書をいう。善信の役目は「奉行」とある。",
+    "六月二十日の干支は<ruby>乙卯<rt>きのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/586\">底本586コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "三か所で雨を祈る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）六月二十日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年六月二十日",
+  "date_label": "建久四年（一一九三）六月二十日",
+  "summary": "日照りが続き、鶴岡、勝長寿院、永福寺の供僧が雨を祈った。善信を奉行とし、それぞれに奉書が送られたという。",
+  "source_start": 13279,
+  "source_end": 13281,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "586右30頁3〜5列の全3列50字を実見。日付、日照りと旬、雨を求める民、三所の祈雨、奉行、奉書、小字云云を連続確認した。",
+      "target_snapshot": "versions/1411-01-before.json",
+      "target": "300f6aa84562bc20c25287f8a74575a16299196368e647be92eecc50733b0e3a",
+      "result_snapshot": "versions/1411-01-after.json",
+      "result_sha256": "300f6aa84562bc20c25287f8a74575a16299196368e647be92eecc50733b0e3a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雨を待つ人々、祈る供僧、奉書の順に区切り、三段の構成にした。",
+      "target_snapshot": "versions/1411-02-before.json",
+      "target": "300f6aa84562bc20c25287f8a74575a16299196368e647be92eecc50733b0e3a",
+      "result_snapshot": "versions/1411-02-after.json",
+      "result_sha256": "7834223ec7436b141fb640f4b5965ec69000ed9f25eb96ca7cd2150977d44963"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鶴岡、勝長寿院、永福寺の切れ目と、勝長／壽院の行またぎを原本で確認した。善信は奉行として記される。",
+      "target_snapshot": "versions/1411-03-before.json",
+      "target": "7834223ec7436b141fb640f4b5965ec69000ed9f25eb96ca7cd2150977d44963",
+      "result_snapshot": "versions/1411-03-after.json",
+      "result_sha256": "7834223ec7436b141fb640f4b5965ec69000ed9f25eb96ca7cd2150977d44963"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供僧と奉行を別段落に置いた。祈る者と職掌を担当する者を読者が区別できる順に整えた。",
+      "target_snapshot": "versions/1411-04-before.json",
+      "target": "7834223ec7436b141fb640f4b5965ec69000ed9f25eb96ca7cd2150977d44963",
+      "result_snapshot": "versions/1411-04-after.json",
+      "result_sha256": "6515491b1b3a3357962e38768cda0ba568452c127bba66873af0be5326fc436d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "六月二十日乙卯と「渉旬」を確認。十日ほどとし、日照りの期間と奉書を送った日条を混ぜない。",
+      "target_snapshot": "versions/1411-05-before.json",
+      "target": "6515491b1b3a3357962e38768cda0ba568452c127bba66873af0be5326fc436d",
+      "result_snapshot": "versions/1411-05-after.json",
+      "result_sha256": "6515491b1b3a3357962e38768cda0ba568452c127bba66873af0be5326fc436d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「厳しい日照りが十日ほど続き」と息継ぎを短くし、三社寺名が続く文には行為の目的を先に示した。",
+      "target_snapshot": "versions/1411-06-before.json",
+      "target": "6515491b1b3a3357962e38768cda0ba568452c127bba66873af0be5326fc436d",
+      "result_snapshot": "versions/1411-06-after.json",
+      "result_sha256": "9a917a4251a01a6e83c27f4d6e57e31c782768756ebd9839f5c761b37022013f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「各遣奉書」は直前の三所を受けると読み、小字云云の伝聞を奉書の末尾に保持。供僧の字の意味と傍訓の扱いを記録した。",
+      "target_snapshot": "versions/1411-07-before.json",
+      "target": "9a917a4251a01a6e83c27f4d6e57e31c782768756ebd9839f5c761b37022013f",
+      "result_snapshot": "versions/1411-07-after.json",
+      "result_sha256": "7e55e432c86065bbfa65c2496cf9df9becc3142edaecbd0b71d3e8b6d281f48c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「善信を奉行とし」として原文の役を残し、三か所への奉書で結んだ。雨が降ったという結果は加えていない。",
+      "target_snapshot": "versions/1411-08-before.json",
+      "target": "7e55e432c86065bbfa65c2496cf9df9becc3142edaecbd0b71d3e8b6d281f48c",
+      "result_snapshot": "versions/1411-08-after.json",
+      "result_sha256": "9c3affc68bb63c05b56f7ca67a447a58af1f67266e0047f864296e512a698644"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "工事や人の来歴を挿まず第1・7・10話の導入の長さ・伝聞の置き方と見比べた。前の日条末は13278、次の記事始まりは13282。",
+      "target_snapshot": "versions/1411-09-before.json",
+      "target": "9c3affc68bb63c05b56f7ca67a447a58af1f67266e0047f864296e512a698644",
+      "result_snapshot": "versions/1411-09-after.json",
+      "result_sha256": "2f1869d09d9bdde5fffba791c9d15dc5906a3f4064443fb874bbf0fc2cafeabe"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "推敲後の最終稿と3原文列を再照合。日付、三所の名称、祈った主体、奉行、受取先の解釈と小字を照合し、字と出典・ルビを確定した。",
+      "target_snapshot": "versions/1411-10-before.json",
+      "target": "2f1869d09d9bdde5fffba791c9d15dc5906a3f4064443fb874bbf0fc2cafeabe",
+      "result_snapshot": "versions/1411-10-after.json",
+      "result_sha256": "2f1869d09d9bdde5fffba791c9d15dc5906a3f4064443fb874bbf0fc2cafeabe"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13279,
+      "canvas": 586,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/586",
+      "source_snapshot": "references/586.jpg",
+      "source_sha256": "a565864b068690fece5a15c37c4200ff114240e1ba76b82d327bb842420fb16f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓「ツルガヲカ」を現代仮名遣いに整えた。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "勝長寿院",
+      "reading": "しょうちょうじゅいん",
+      "source_id": 13279,
+      "canvas": 586,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/586",
+      "source_snapshot": "references/586.jpg",
+      "source_sha256": "a565864b068690fece5a15c37c4200ff114240e1ba76b82d327bb842420fb16f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "13279から13280の連続列にある傍訓「セウチヤウジユイン」。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "永福寺",
+      "reading": "ようふくじ",
+      "source_id": 13280,
+      "canvas": 586,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1014.html",
+      "source_snapshot": "references/1377-reading-ledger.json",
+      "source_sha256": "f812ca4ed5ee2301fb03dcae7480cb18ae7c4992e193f0c59c7648d6d290d1f8",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本のエウ系の傍訓と既刊第1014話・第1377話の同寺名を照合。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "善信",
+      "reading": "ぜんしん",
+      "source_id": 13280,
+      "canvas": 586,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1380.html",
+      "source_snapshot": "references/1380-reading-ledger.json",
+      "source_sha256": "89c3a2a27cf61f89e92a801ea707e5f8437e6020e260c1148d705aae26dd1f3d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の善信の傍訓と同じ人物を扱う第1380話の典拠付き読みによる。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13279,
+      "canvas": 586,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 13279,
+      "canvas": 586,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "供僧",
+      "reading": null,
+      "source_id": 13280,
+      "canvas": 586,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/586",
+      "source_snapshot": "references/586.jpg",
+      "source_sha256": "a565864b068690fece5a15c37c4200ff114240e1ba76b82d327bb842420fb16f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓は「クゾウ」と記録され、濁点の表記に揺れがある。役割を訳注に添え、本文の一読みは確定しない。",
+      "status": "held",
+      "locations": "p-02、訳注"
+    }
+  ],
+  "final_manuscript_sha256": "2f1869d09d9bdde5fffba791c9d15dc5906a3f4064443fb874bbf0fc2cafeabe",
+  "image": {
+    "file": "1411-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "日照りが十日ほど続き、人々は雨を待ちわびた（想像図）。",
+    "alt": "ひび割れた水路の土。その向こうに苗が並ぶ田と、霞む山が見える。くらんぽ版『吾妻鏡』第1411話の創作挿絵。",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      586
+    ],
+    "scan_sha256": {
+      "586": "a565864b068690fece5a15c37c4200ff114240e1ba76b82d327bb842420fb16f"
+    },
+    "evidence_file": "1411-facsimile-review.md",
+    "evidence_sha256": "1e67424eba9685d96a54c19ca92087d2f12330ce1f8f7a1c5406ee00d4852bbe",
+    "findings": "586右30頁3〜5列の全3列50字を実見。日付、日照りと旬、雨を求める民、三所の祈雨、奉行、奉書、小字云云を連続確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2ecc33a799a9403a9999f75001ac3381a221fea797ca96f87e0d61ab4ba4545f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

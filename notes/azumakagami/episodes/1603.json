@@ -1,0 +1,262 @@
+{
+  "number": 1603,
+  "title": "昌寛が将軍家の上洛に備え、使いとして京都へ向かう",
+  "sections": [
+    {
+      "date": "正月十五日",
+      "heading": "正月十五日",
+      "weather": "辛丑",
+      "source_start": 14155,
+      "source_end": 14157,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>法橋<rt>ほっきょう</rt></ruby>の<ruby>昌寛<rt>しょうかん</rt></ruby>が、使いとして上洛した。",
+          "source_ids": [
+            14155
+          ],
+          "source_spans": [
+            {
+              "source_id": 14155,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍家は、南都東大寺の供養で仏との縁を結ぶため、都に上られることになっていた。そのため、六波羅の御邸を修理する必要があったのである。",
+          "source_ids": [
+            14155,
+            14156,
+            14157
+          ],
+          "source_spans": [
+            {
+              "source_id": 14155,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 14156,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14157,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "ここでは昌寛が上洛したことと、将軍家の京上の予定を別々に記す。昌寛が修理の現場を直接指揮したかは記されない。",
+    "正月十五日の干支は<ruby>辛丑<rt>かのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626\">底本626コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "昌寛が将軍家の上洛に備え、使いとして京都へ向かう",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）正月十五日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年正月十五日",
+  "date_label": "建久六年（一一九五）正月十五日",
+  "summary": "将軍家が東大寺供養に参列するため上洛する予定があり、六波羅の邸の修理に先立ち昌寛が使いとして京都へ向かった。",
+  "source_start": 14155,
+  "source_end": 14157,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "626左3頁1〜3列を実見。十五日辛丑、法橋昌寛、使節上洛、東大寺供養、六波羅御亭。",
+      "target_snapshot": "versions/1603-01-before.json",
+      "target": "f6491873c2a3e28b4b1f4e4e0ab2b82e65a7474d244d11de1b69d10c8a8e4b99",
+      "result_snapshot": "versions/1603-01-after.json",
+      "result_sha256": "f6491873c2a3e28b4b1f4e4e0ab2b82e65a7474d244d11de1b69d10c8a8e4b99"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "昌寛の上洛と使いが出た背景を二段にした。",
+      "target_snapshot": "versions/1603-02-before.json",
+      "target": "f6491873c2a3e28b4b1f4e4e0ab2b82e65a7474d244d11de1b69d10c8a8e4b99",
+      "result_snapshot": "versions/1603-02-after.json",
+      "result_sha256": "9c20ec5ab93970264328d799c3be72f21789f4588a6da9e4b112dd7c520764c0"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「是將軍家」から上洛予定の説明が始まることを確認。",
+      "target_snapshot": "versions/1603-03-before.json",
+      "target": "9c20ec5ab93970264328d799c3be72f21789f4588a6da9e4b112dd7c520764c0",
+      "result_snapshot": "versions/1603-03-after.json",
+      "result_sha256": "9c20ec5ab93970264328d799c3be72f21789f4588a6da9e4b112dd7c520764c0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御京上は将軍家の予定とし、当日の上洛と混ぜなかった。",
+      "target_snapshot": "versions/1603-04-before.json",
+      "target": "9c20ec5ab93970264328d799c3be72f21789f4588a6da9e4b112dd7c520764c0",
+      "result_snapshot": "versions/1603-04-after.json",
+      "result_sha256": "a84d3e9cf8a596616696f64eb8b758d6615ae0a49364d344b4d4d382b7ff2cde"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "南都東大寺の御結縁と六波羅御亭の修理を照合。",
+      "target_snapshot": "versions/1603-05-before.json",
+      "target": "a84d3e9cf8a596616696f64eb8b758d6615ae0a49364d344b4d4d382b7ff2cde",
+      "result_snapshot": "versions/1603-05-after.json",
+      "result_sha256": "a84d3e9cf8a596616696f64eb8b758d6615ae0a49364d344b4d4d382b7ff2cde"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "修理を加える必要の表現にし、完成は補わなかった。",
+      "target_snapshot": "versions/1603-06-before.json",
+      "target": "a84d3e9cf8a596616696f64eb8b758d6615ae0a49364d344b4d4d382b7ff2cde",
+      "result_snapshot": "versions/1603-06-after.json",
+      "result_sha256": "af84eda57e66d4aa30de7276b851aee0fd918119f63da77d82b72ea26e015a89"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "昌寛と法橋の傍訓、辛丑を確認。",
+      "target_snapshot": "versions/1603-07-before.json",
+      "target": "af84eda57e66d4aa30de7276b851aee0fd918119f63da77d82b72ea26e015a89",
+      "result_snapshot": "versions/1603-07-after.json",
+      "result_sha256": "1fb79d0e7481e4af36e6aaed2b49e92534d4ab7fa0956734f08042dbbddf1fb4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に将軍家の上洛準備と使いの行為を置いた。",
+      "target_snapshot": "versions/1603-08-before.json",
+      "target": "1fb79d0e7481e4af36e6aaed2b49e92534d4ab7fa0956734f08042dbbddf1fb4",
+      "result_snapshot": "versions/1603-08-after.json",
+      "result_sha256": "142c397552479178d6a6608c12edac0f8117394108586c24438b60f7c30dbd7d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "修理の仕様や供養の月日を補わない。",
+      "target_snapshot": "versions/1603-09-before.json",
+      "target": "142c397552479178d6a6608c12edac0f8117394108586c24438b60f7c30dbd7d",
+      "result_snapshot": "versions/1603-09-after.json",
+      "result_sha256": "99dadd2a906bc57c9811216992a90ccdae15771504825dbf24908d52ea09dfd8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "54字と次の十六日の帰洛を区切った。 年表示を底本と再照合し、建久六年（一一九五）を見出しに確認。",
+      "target_snapshot": "versions/1603-10-before.json",
+      "target": "99dadd2a906bc57c9811216992a90ccdae15771504825dbf24908d52ea09dfd8",
+      "result_snapshot": "versions/1603-10-after.json",
+      "result_sha256": "99dadd2a906bc57c9811216992a90ccdae15771504825dbf24908d52ea09dfd8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 14155,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ホツケウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "昌寛",
+      "reading": "しょうかん",
+      "source_id": 14155,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シヤウクワン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14155,
+      "canvas": 626,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛丑",
+      "reading": "かのとうし",
+      "source_id": 14155,
+      "canvas": 626,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "99dadd2a906bc57c9811216992a90ccdae15771504825dbf24908d52ea09dfd8",
+  "image": {
+    "file": "1603-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "昌寛が上洛したのは、将軍家を迎える六波羅の邸の修理が必要だったためという（修理に寄せた想像図）。",
+    "alt": "屋根の下、木組みの手前に板材が重ねられている。くらんぽ版『吾妻鏡』第1603話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      626
+    ],
+    "scan_sha256": {
+      "626": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0"
+    },
+    "evidence_file": "1603-facsimile-review.md",
+    "evidence_sha256": "5544e72a6e4c36a9b52a78329a277b7945811b53f1834ff5108e792b74b50723",
+    "findings": "626左3頁1〜3列を実見。十五日辛丑、法橋昌寛、使節上洛、東大寺供養、六波羅御亭。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ea7a703d847c8b57155bc40c2e02138613dae0b1e651f8a184961e339754b75a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,314 @@
+{
+  "number": 1604,
+  "title": "真円が京都へ戻り、道中の伝馬と送夫を手配する",
+  "sections": [
+    {
+      "date": "正月十六日",
+      "heading": "正月十六日",
+      "weather": "壬寅",
+      "source_start": 14158,
+      "source_end": 14160,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>真如院<rt>しんにょいん</rt></ruby>の僧正<ruby>真円<rt>しんえん</rt></ruby>が、京都へお戻りになった。",
+          "source_ids": [
+            14158
+          ],
+          "source_spans": [
+            {
+              "source_id": 14158,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "途中の宿々で用意する<ruby>伝馬<rt>てんま</rt></ruby>や<ruby>送夫<rt>おくりぶ</rt></ruby>などは、三浦介<ruby>義澄<rt>よしずみ</rt></ruby>と民部烝<ruby>盛時<rt>もりとき</rt></ruby>らが奉行を務め、割り当てたという。",
+          "source_ids": [
+            14158,
+            14159,
+            14160
+          ],
+          "source_spans": [
+            {
+              "source_id": 14158,
+              "start": 18,
+              "end": 22
+            },
+            {
+              "source_id": 14159,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14160,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "送夫は運送やつきそいを担う人夫。刊本の官称「民部烝」は標準欄で「民部丞」。各宿で何頭、何人が手配されたかは見えない。",
+    "正月十六日の干支は<ruby>壬寅<rt>みずのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626\">底本626コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "真円が京都へ戻り、道中の伝馬と送夫を手配する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）正月十六日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年正月十六日",
+  "date_label": "建久六年（一一九五）正月十六日",
+  "summary": "真如院の僧正真円が帰洛した。道中に必要な伝馬や送夫などは三浦介義澄、民部烝盛時らが奉行として割り当てた。",
+  "source_start": 14158,
+  "source_end": 14160,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "626左3頁4〜6列を実見。十六日壬寅、真如院僧正眞圓、帰洛、宿次と送夫。",
+      "target_snapshot": "versions/1604-01-before.json",
+      "target": "46e93b9be9129e66a1e53ddc3c743b9cc042e03f6cf87b9701642e265d7a83d2",
+      "result_snapshot": "versions/1604-01-after.json",
+      "result_sha256": "46e93b9be9129e66a1e53ddc3c743b9cc042e03f6cf87b9701642e265d7a83d2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰洛と道中の馬・人の手配を二段とした。",
+      "target_snapshot": "versions/1604-02-before.json",
+      "target": "46e93b9be9129e66a1e53ddc3c743b9cc042e03f6cf87b9701642e265d7a83d2",
+      "result_snapshot": "versions/1604-02-after.json",
+      "result_sha256": "177138125d0a1911927d438a49afeab47562d2163d2af0e0b2509a6ab5b27a54"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「傳／馬」「支／配」をそれぞれ改列して読むことを確認。",
+      "target_snapshot": "versions/1604-03-before.json",
+      "target": "177138125d0a1911927d438a49afeab47562d2163d2af0e0b2509a6ab5b27a54",
+      "result_snapshot": "versions/1604-03-after.json",
+      "result_sha256": "177138125d0a1911927d438a49afeab47562d2163d2af0e0b2509a6ab5b27a54"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "送夫を馬の数と扱わず、運送などを担う人夫と注記。",
+      "target_snapshot": "versions/1604-04-before.json",
+      "target": "177138125d0a1911927d438a49afeab47562d2163d2af0e0b2509a6ab5b27a54",
+      "result_snapshot": "versions/1604-04-after.json",
+      "result_sha256": "81e397a1c051aeaa51a02a6c791be7c19432a5b331087194397380ccebe2744a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三浦介義澄、民部烝盛時と二人の奉行の記名を再照合。",
+      "target_snapshot": "versions/1604-05-before.json",
+      "target": "81e397a1c051aeaa51a02a6c791be7c19432a5b331087194397380ccebe2744a",
+      "result_snapshot": "versions/1604-05-after.json",
+      "result_sha256": "81e397a1c051aeaa51a02a6c791be7c19432a5b331087194397380ccebe2744a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "支配を人馬の割当てと訳した。",
+      "target_snapshot": "versions/1604-06-before.json",
+      "target": "81e397a1c051aeaa51a02a6c791be7c19432a5b331087194397380ccebe2744a",
+      "result_snapshot": "versions/1604-06-after.json",
+      "result_sha256": "97a1cc582cfdd8e825b0945ed0ed02edecffe96462378184d0cb34779849d7dc"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "真円、伝馬、送夫、義澄、盛時の傍訓を確認。",
+      "target_snapshot": "versions/1604-07-before.json",
+      "target": "97a1cc582cfdd8e825b0945ed0ed02edecffe96462378184d0cb34779849d7dc",
+      "result_snapshot": "versions/1604-07-after.json",
+      "result_sha256": "1699650ba4e360d2a2fa16bde34ab9b0e0eba497b98adfbec710f7bbf12fb6e4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で帰洛と馬・送夫の手配を示した。",
+      "target_snapshot": "versions/1604-08-before.json",
+      "target": "1699650ba4e360d2a2fa16bde34ab9b0e0eba497b98adfbec710f7bbf12fb6e4",
+      "result_snapshot": "versions/1604-08-after.json",
+      "result_sha256": "baf2f16d2150292f92cec0ca8866fa2ef18173cde6eaf6e0cb30351df8f0ddf1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "宿の名前と人数、頭数を推定しない。",
+      "target_snapshot": "versions/1604-09-before.json",
+      "target": "baf2f16d2150292f92cec0ca8866fa2ef18173cde6eaf6e0cb30351df8f0ddf1",
+      "result_snapshot": "versions/1604-09-after.json",
+      "result_sha256": "de52f3f9983b8edbd620a5513e97db87721169b203bcbb895a667ce2983a7b7f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "50字と二十日記事への境を確認。 年表示を底本と再照合し、建久六年（一一九五）を見出しに確認。",
+      "target_snapshot": "versions/1604-10-before.json",
+      "target": "de52f3f9983b8edbd620a5513e97db87721169b203bcbb895a667ce2983a7b7f",
+      "result_snapshot": "versions/1604-10-after.json",
+      "result_sha256": "de52f3f9983b8edbd620a5513e97db87721169b203bcbb895a667ce2983a7b7f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "真如院",
+      "reading": "しんにょいん",
+      "source_id": 14158,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シンニヨイン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "真円",
+      "reading": "しんえん",
+      "source_id": 14158,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シンヱン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "伝馬",
+      "reading": "てんま",
+      "source_id": 14158,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓テンムマ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "送夫",
+      "reading": "おくりぶ",
+      "source_id": 14159,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヲクリブ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "義澄",
+      "reading": "よしずみ",
+      "source_id": 14159,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシズミ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "盛時",
+      "reading": "もりとき",
+      "source_id": 14159,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓モリトキ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14158,
+      "canvas": 626,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬寅",
+      "reading": "みずのえとら",
+      "source_id": 14158,
+      "canvas": 626,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "de52f3f9983b8edbd620a5513e97db87721169b203bcbb895a667ce2983a7b7f",
+  "image": {
+    "file": "1604-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "真円の帰洛に向け、道中の宿々に伝馬や送夫を割り当てたと伝わる（伝馬に寄せた想像図）。",
+    "alt": "道沿いの低い木造建物の前に、栗色の馬が立っている。くらんぽ版『吾妻鏡』第1604話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      626
+    ],
+    "scan_sha256": {
+      "626": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0"
+    },
+    "evidence_file": "1604-facsimile-review.md",
+    "evidence_sha256": "5cba80900f23909cdbcc4e3d9588544e8231506237b9f1607702f92389fd9a5c",
+    "findings": "626左3頁4〜6列を実見。十六日壬寅、真如院僧正眞圓、帰洛、宿次と送夫。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ea7a703d847c8b57155bc40c2e02138613dae0b1e651f8a184961e339754b75a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,243 @@
+{
+  "number": 1605,
+  "title": "北条殿が願成就院の年中仏事のため伊豆へ向かう",
+  "sections": [
+    {
+      "date": "正月二十日",
+      "heading": "正月二十日",
+      "weather": "丙午",
+      "source_start": 14161,
+      "source_end": 14162,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "北条殿が伊豆国へ下向された。",
+          "source_ids": [
+            14161
+          ],
+          "source_spans": [
+            {
+              "source_id": 14161,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>の修正をはじめ、年中の仏事の取り決めが下されたので、それらを執り行わせるためである。",
+          "source_ids": [
+            14161,
+            14162
+          ],
+          "source_spans": [
+            {
+              "source_id": 14161,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "source_id": 14162,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「修正」は正月に行う仏事の名。刊本の傍訓は「シユジヤウ」。ここでは年中の仏事の中に列挙され、以前の願成就院の建物の修理とは別に記される。",
+    "正月二十日の干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626\">底本626コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "北条殿が願成就院の年中仏事のため伊豆へ向かう",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）正月二十日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年正月二十日",
+  "date_label": "建久六年（一一九五）正月二十日",
+  "summary": "願成就院の修正をはじめ年中の仏事が定められ、北条殿はこれを行わせるために伊豆国へ向かわれた。",
+  "source_start": 14161,
+  "source_end": 14162,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "626左3頁7〜8列を実見。廿日丙午、北條殿、下向伊豆國、願成就院修正以下。",
+      "target_snapshot": "versions/1605-01-before.json",
+      "target": "c18c8441670c0f6ca4eb87a481c7a89967db14053fa2ebc8d48dab1901180139",
+      "result_snapshot": "versions/1605-01-after.json",
+      "result_sha256": "c18c8441670c0f6ca4eb87a481c7a89967db14053fa2ebc8d48dab1901180139"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "移動と、定められた仏事を行わせる目的を二段にした。",
+      "target_snapshot": "versions/1605-02-before.json",
+      "target": "c18c8441670c0f6ca4eb87a481c7a89967db14053fa2ebc8d48dab1901180139",
+      "result_snapshot": "versions/1605-02-after.json",
+      "result_sha256": "4b7d1abec9b442e30d794606a8fc9546500b8ea002dbc8c635f41173fb4b87f6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「依被定下之」「爲令執行」をつなぎ、取り決めと実行の区別を確認。",
+      "target_snapshot": "versions/1605-03-before.json",
+      "target": "4b7d1abec9b442e30d794606a8fc9546500b8ea002dbc8c635f41173fb4b87f6",
+      "result_snapshot": "versions/1605-03-after.json",
+      "result_sha256": "4b7d1abec9b442e30d794606a8fc9546500b8ea002dbc8c635f41173fb4b87f6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "修正は仏事として訳注し、建物の修理とは区別した。",
+      "target_snapshot": "versions/1605-04-before.json",
+      "target": "4b7d1abec9b442e30d794606a8fc9546500b8ea002dbc8c635f41173fb4b87f6",
+      "result_snapshot": "versions/1605-04-after.json",
+      "result_sha256": "62a63cd098c4948f9e72431ec5e5ee66aa60c0fd6861fa83fcdca9fd7bc2b868"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "年中仏事条々と、修正以下の範囲を再照合。",
+      "target_snapshot": "versions/1605-05-before.json",
+      "target": "62a63cd098c4948f9e72431ec5e5ee66aa60c0fd6861fa83fcdca9fd7bc2b868",
+      "result_snapshot": "versions/1605-05-after.json",
+      "result_sha256": "62a63cd098c4948f9e72431ec5e5ee66aa60c0fd6861fa83fcdca9fd7bc2b868"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "北条殿が執り行わせる目的だと表現し、日程や本人の役は補わなかった。",
+      "target_snapshot": "versions/1605-06-before.json",
+      "target": "62a63cd098c4948f9e72431ec5e5ee66aa60c0fd6861fa83fcdca9fd7bc2b868",
+      "result_snapshot": "versions/1605-06-after.json",
+      "result_sha256": "37439b8112855481d674c0fb41e1f8b2c0bfc4148e809d1fca48b43cc48419b0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "願成就院の傍訓と丙午を照合。",
+      "target_snapshot": "versions/1605-07-before.json",
+      "target": "37439b8112855481d674c0fb41e1f8b2c0bfc4148e809d1fca48b43cc48419b0",
+      "result_snapshot": "versions/1605-07-after.json",
+      "result_sha256": "86bf8d90ef267eb3d5b6bcdf66308bd0f68736a04e61bd5c4b36a801b7d6aff5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に寺院・年中仏事・伊豆への移動を置いた。",
+      "target_snapshot": "versions/1605-08-before.json",
+      "target": "86bf8d90ef267eb3d5b6bcdf66308bd0f68736a04e61bd5c4b36a801b7d6aff5",
+      "result_snapshot": "versions/1605-08-after.json",
+      "result_sha256": "926b0568c1f231a6df3e02066722fe9049b41870779a053936a00d03cba244e1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "施行条件や条々の本文は推定しない。",
+      "target_snapshot": "versions/1605-09-before.json",
+      "target": "926b0568c1f231a6df3e02066722fe9049b41870779a053936a00d03cba244e1",
+      "result_snapshot": "versions/1605-09-after.json",
+      "result_sha256": "8a794b0ef5203f1f529bc3942a103747ed78fad17a551474cc336c2803831623"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "45字と廿五日辛亥の三崎の記事の境を確認。 年表示を底本と再照合し、建久六年（一一九五）を見出しに確認。",
+      "target_snapshot": "versions/1605-10-before.json",
+      "target": "8a794b0ef5203f1f529bc3942a103747ed78fad17a551474cc336c2803831623",
+      "result_snapshot": "versions/1605-10-after.json",
+      "result_sha256": "8a794b0ef5203f1f529bc3942a103747ed78fad17a551474cc336c2803831623"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "願成就院",
+      "reading": "がんじょうじゅいん",
+      "source_id": 14161,
+      "canvas": 626,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626",
+      "source_snapshot": "references/626.jpg",
+      "source_sha256": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓グワンジヤウジユイン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14161,
+      "canvas": 626,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 14161,
+      "canvas": 626,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8a794b0ef5203f1f529bc3942a103747ed78fad17a551474cc336c2803831623",
+  "image": {
+    "file": "1605-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "北条殿が伊豆へ向かったのは、願成就院の年中の仏事を執り行わせるためという（仏事によせた想像図）。",
+    "alt": "木の柱が並ぶ暗い板間に、光が細く落ちている。くらんぽ版『吾妻鏡』第1605話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      626
+    ],
+    "scan_sha256": {
+      "626": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0"
+    },
+    "evidence_file": "1605-facsimile-review.md",
+    "evidence_sha256": "584d6187cb8447d05b57b25205cf5ffc11ded61c61ab8323e24f121067ddb789",
+    "findings": "626左3頁7〜8列を実見。廿日丙午、北條殿、下向伊豆國、願成就院修正以下。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ea7a703d847c8b57155bc40c2e02138613dae0b1e651f8a184961e339754b75a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

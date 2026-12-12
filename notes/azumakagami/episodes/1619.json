@@ -1,0 +1,308 @@
+{
+  "number": 1619,
+  "title": "相模の守惟義が六条若宮へ神馬を奉る",
+  "sections": [
+    {
+      "date": "三月六日",
+      "heading": "三月六日",
+      "weather": "辛卯",
+      "source_start": 14215,
+      "source_end": 14216,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>相模<rt>さがみ</rt></ruby>の<ruby>守<rt>かみ</rt></ruby><ruby>惟義<rt>これよし</rt></ruby>は、将軍家の<ruby>幣帛<rt>へいはく</rt></ruby>を奉る使いとして、<ruby>六条若宮<rt>ろくじょうわかみや</rt></ruby>へ参った。",
+          "source_ids": [
+            14215,
+            14216
+          ],
+          "source_spans": [
+            {
+              "source_id": 14215,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14216,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "黒毛の<ruby>神馬<rt>じんめ</rt></ruby>一頭を奉ったという。",
+          "source_ids": [
+            14216
+          ],
+          "source_spans": [
+            {
+              "source_id": 14216,
+              "start": 5,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「黒」は神馬の脇の小字で、「一疋」はその馬の数。刊本では「相摸守」「奉幤」と刻む。「幣帛」は神にささげる供え物。",
+    "三月六日の干支は<ruby>辛卯<rt>かのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629\">底本629コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>相模<rt>さがみ</rt></ruby>の<ruby>守<rt>かみ</rt></ruby><ruby>惟義<rt>これよし</rt></ruby>が<ruby>六条若宮<rt>ろくじょうわかみや</rt></ruby>へ<ruby>神馬<rt>じんめ</rt></ruby>を奉る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）三月六日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年三月六日",
+  "date_label": "建久六年（一一九五）三月六日",
+  "summary": "相模守惟義は、将軍家の幣帛の使いとして六条若宮に参り、黒い神馬一頭を奉った。",
+  "source_start": 14215,
+  "source_end": 14216,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "629右8頁1〜2列を実見し、相摸守惟義、奉幤、六條若宮、神馬の小字黒、一疋を確認。",
+      "target_snapshot": "versions/1619-01-before.json",
+      "target": "b46111ece60ed5d186f7541a1751b2e683a8ba2c94f2b00eba08cd9480b07f78",
+      "result_snapshot": "versions/1619-01-after.json",
+      "result_sha256": "b46111ece60ed5d186f7541a1751b2e683a8ba2c94f2b00eba08cd9480b07f78"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使いで参ったことと黒毛の神馬一頭を奉ったことを二段で運ぶ。",
+      "target_snapshot": "versions/1619-02-before.json",
+      "target": "b46111ece60ed5d186f7541a1751b2e683a8ba2c94f2b00eba08cd9480b07f78",
+      "result_snapshot": "versions/1619-02-after.json",
+      "result_sha256": "0788a34244e138f8f32e5a31d7a22d513c91b8174a92401712fa38294d33a512"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "惟義は奉幣の使いで、将軍家自身の参詣に置き換えない。",
+      "target_snapshot": "versions/1619-03-before.json",
+      "target": "0788a34244e138f8f32e5a31d7a22d513c91b8174a92401712fa38294d33a512",
+      "result_snapshot": "versions/1619-03-after.json",
+      "result_sha256": "0788a34244e138f8f32e5a31d7a22d513c91b8174a92401712fa38294d33a512"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一疋を一頭とし、小字黒を神馬の毛色に結びつけた。",
+      "target_snapshot": "versions/1619-04-before.json",
+      "target": "0788a34244e138f8f32e5a31d7a22d513c91b8174a92401712fa38294d33a512",
+      "result_snapshot": "versions/1619-04-after.json",
+      "result_sha256": "46c1dab7aab227478b90ed7ab01ea81e6df70874ee0568131d98c3fedf9e43cc"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "奉幣使・参詣・神馬一頭の関係を照合し、他の品を補わない。",
+      "target_snapshot": "versions/1619-05-before.json",
+      "target": "46c1dab7aab227478b90ed7ab01ea81e6df70874ee0568131d98c3fedf9e43cc",
+      "result_snapshot": "versions/1619-05-after.json",
+      "result_sha256": "46c1dab7aab227478b90ed7ab01ea81e6df70874ee0568131d98c3fedf9e43cc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小字の情報を行を分けずに短く本文へまとめた。",
+      "target_snapshot": "versions/1619-06-before.json",
+      "target": "46c1dab7aab227478b90ed7ab01ea81e6df70874ee0568131d98c3fedf9e43cc",
+      "result_snapshot": "versions/1619-06-after.json",
+      "result_sha256": "18df3dcc9342f8cf7c0496bcdbfab86bd4def0e38aec0d5f6de3252012dd8ce3"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "相摸・奉幤、惟義コレヨシ、神馬ジンメの字と傍訓を確認。",
+      "target_snapshot": "versions/1619-07-before.json",
+      "target": "18df3dcc9342f8cf7c0496bcdbfab86bd4def0e38aec0d5f6de3252012dd8ce3",
+      "result_snapshot": "versions/1619-07-after.json",
+      "result_sha256": "63f5995651443040aec5d285f3f48899598958d47167e9c4b554d92495e863db"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一頭を奉ったという記録で閉じた。",
+      "target_snapshot": "versions/1619-08-before.json",
+      "target": "63f5995651443040aec5d285f3f48899598958d47167e9c4b554d92495e863db",
+      "result_snapshot": "versions/1619-08-after.json",
+      "result_sha256": "f715f5a75625176d5043601da777526dd24bd625d53196018bca668be9a1166a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読し、幣帛と神馬の説明が重ならないよう見直した。",
+      "target_snapshot": "versions/1619-09-before.json",
+      "target": "f715f5a75625176d5043601da777526dd24bd625d53196018bca668be9a1166a",
+      "result_snapshot": "versions/1619-09-after.json",
+      "result_sha256": "9269389006be9554d11aa61e01993769d6f7ef9e1afefd7ce65c70b333b62902"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "2列40字と辛卯、建久六年1195、次の七日を確認。",
+      "target_snapshot": "versions/1619-10-before.json",
+      "target": "9269389006be9554d11aa61e01993769d6f7ef9e1afefd7ce65c70b333b62902",
+      "result_snapshot": "versions/1619-10-after.json",
+      "result_sha256": "9269389006be9554d11aa61e01993769d6f7ef9e1afefd7ce65c70b333b62902"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "相模",
+      "reading": "さがみ",
+      "source_id": 14215,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本相摸と公式標準相模に対応する旧国名。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "守",
+      "reading": "かみ",
+      "source_id": 14215,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カミ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "惟義",
+      "reading": "これよし",
+      "source_id": 14215,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓コレヨシ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "幣帛",
+      "reading": "へいはく",
+      "source_id": 14215,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "奉幤の幣。神祭の幣帛。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "六条若宮",
+      "reading": "ろくじょうわかみや",
+      "source_id": 14216,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の條にデウ、若宮にワカミヤの傍訓。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "source_id": 14216,
+      "canvas": 629,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/629",
+      "source_snapshot": "references/629.jpg",
+      "source_sha256": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ジンメ。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14215,
+      "canvas": 629,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛卯",
+      "reading": "かのとう",
+      "source_id": 14215,
+      "canvas": 629,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "89c621d7210459ae5bae32d63c48fc15d280664ad46cec9c991f3917370696db",
+  "image": {
+    "file": "1619-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "惟義は将軍家の幣帛を奉る使いとして六条若宮へ参り、黒毛の神馬一頭を奉ったという（神馬の想像図）。",
+    "alt": "土の庭に黒毛の馬が一頭立ち、向こうに木の柵が見える。くらんぽ版『吾妻鏡』第1619話の挿絵",
+    "focus_y": 0.0
+  },
+  "scan_verification": {
+    "scans": [
+      629
+    ],
+    "scan_sha256": {
+      "629": "2934e6c074f5448ffc8a3029a5a96af136b55142f4142becb7249eca8468f094"
+    },
+    "evidence_file": "1619-facsimile-review.md",
+    "evidence_sha256": "dbe591841befec328a27486468f2f6208d0a8027394bd7b52ad4c01cf106ab00",
+    "findings": "629右8頁1〜2列を実見し、相摸守惟義、奉幤、六條若宮、神馬の小字黒、一疋を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "209fdca7daf9c0a5c4b786ed425784dd52ca05570484b54d0628fcd9af7d3543",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

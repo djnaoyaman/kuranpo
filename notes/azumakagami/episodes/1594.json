@@ -1,0 +1,290 @@
+{
+  "number": 1594,
+  "title": "御堂の供養を前に、囚人が赦免される",
+  "sections": [
+    {
+      "date": "十二月二十二日",
+      "heading": "十二月二十二日",
+      "weather": "戊寅",
+      "source_start": 14080,
+      "source_end": 14082,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "刊本に「囚人男良藤二男」とある者が、寛大に赦免された。御堂の供養が予定されているためである。",
+          "source_ids": [
+            14080,
+            14081
+          ],
+          "source_spans": [
+            {
+              "source_id": 14080,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14081,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この者は伊豆国の<ruby>梶取<rt>かんどり</rt></ruby>で、去年、<ruby>雑色<rt>ざっしき</rt></ruby>の<ruby>時沢<rt>ときざわ</rt></ruby>を打ち据えたという。",
+          "source_ids": [
+            14081,
+            14082
+          ],
+          "source_spans": [
+            {
+              "source_id": 14081,
+              "start": 8,
+              "end": 21
+            },
+            {
+              "source_id": 14082,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本では「囚人男良藤二男」と刻む。公式標準欄は人名索引に従って「囚人ノ妻良藤二ガ男」とする。この人物の特定や刊本文字の分け方は保留した。",
+    "梶取は舟の舵を取る役。ここに出る時沢は姓だけで、同姓の前出の人物への比定はしない。",
+    "十二月二十二日の干支は<ruby>戊寅<rt>つちのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620\">底本620コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御堂の供養を前に、囚人が赦免される",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十二月二十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十二月二十二日",
+  "date_label": "建久五年（一一九四）十二月二十二日",
+  "summary": "御堂の供養があるため、伊豆国の梶取が赦免された。前年に雑色の時沢を打ち据えたという。",
+  "source_start": 14080,
+  "source_end": 14082,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "620右97頁3〜5列を実見。廿二日戊寅、囚人男良藤二男、厚免、御堂供養。",
+      "target_snapshot": "versions/1594-01-before.json",
+      "target": "2ea11c7d7846767d46ddad4cd0f1f135c9dd69d45046b8b29190c2b2c63f137f",
+      "result_snapshot": "versions/1594-01-after.json",
+      "result_sha256": "2ea11c7d7846767d46ddad4cd0f1f135c9dd69d45046b8b29190c2b2c63f137f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "赦免の趣旨と伊豆の梶取・前年の行為を二段とした。",
+      "target_snapshot": "versions/1594-02-before.json",
+      "target": "2ea11c7d7846767d46ddad4cd0f1f135c9dd69d45046b8b29190c2b2c63f137f",
+      "result_snapshot": "versions/1594-02-after.json",
+      "result_sha256": "77fb66e0e89168f62891dc059a08dd33ee02390662812bf747b34f716a6cc62b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「男」の刻字と、公式標準の「妻良藤二ガ男」への訂正を確認。",
+      "target_snapshot": "versions/1594-03-before.json",
+      "target": "77fb66e0e89168f62891dc059a08dd33ee02390662812bf747b34f716a6cc62b",
+      "result_snapshot": "versions/1594-03-after.json",
+      "result_sha256": "77fb66e0e89168f62891dc059a08dd33ee02390662812bf747b34f716a6cc62b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "厚免を寛大な赦免とし、個別の贖いや刑期は補わなかった。",
+      "target_snapshot": "versions/1594-04-before.json",
+      "target": "77fb66e0e89168f62891dc059a08dd33ee02390662812bf747b34f716a6cc62b",
+      "result_snapshot": "versions/1594-04-after.json",
+      "result_sha256": "cb5510d3c268f3238e946590c2782aaf527034bc32c0df0d118eae0ccd21e599"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「依可有／御堂供養」および「去年打擲／時澤」を列をまたいで照合。",
+      "target_snapshot": "versions/1594-05-before.json",
+      "target": "cb5510d3c268f3238e946590c2782aaf527034bc32c0df0d118eae0ccd21e599",
+      "result_snapshot": "versions/1594-05-after.json",
+      "result_sha256": "cb5510d3c268f3238e946590c2782aaf527034bc32c0df0d118eae0ccd21e599"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "打擲を打ち据えたと訳し、暴行の理由や細部は足さなかった。",
+      "target_snapshot": "versions/1594-06-before.json",
+      "target": "cb5510d3c268f3238e946590c2782aaf527034bc32c0df0d118eae0ccd21e599",
+      "result_snapshot": "versions/1594-06-after.json",
+      "result_sha256": "72d403a43633abe8afe2fa7ca353f726e893e132fd2c41c1d616dd5aa9fc6130"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "梶取、雑色、時沢の傍訓を照合し、囚人の名は未確定で保留。",
+      "target_snapshot": "versions/1594-07-before.json",
+      "target": "72d403a43633abe8afe2fa7ca353f726e893e132fd2c41c1d616dd5aa9fc6130",
+      "result_snapshot": "versions/1594-07-after.json",
+      "result_sha256": "2c994982cde8dfaa6e3da4f19e1cc48be50e0eeb4eb27c534654cce63a3c43c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は供養を前にした赦免とし、人物比定を採らなかった。",
+      "target_snapshot": "versions/1594-08-before.json",
+      "target": "2c994982cde8dfaa6e3da4f19e1cc48be50e0eeb4eb27c534654cce63a3c43c5",
+      "result_snapshot": "versions/1594-08-after.json",
+      "result_sha256": "f270197d56eaa0e5328efe435eecee446f1694b4c0a40bfaf71c5e7562c08e0a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "他の時沢との同一性を決めず、前年とこの日の時間を分けた。",
+      "target_snapshot": "versions/1594-09-before.json",
+      "target": "f270197d56eaa0e5328efe435eecee446f1694b4c0a40bfaf71c5e7562c08e0a",
+      "result_snapshot": "versions/1594-09-after.json",
+      "result_sha256": "444d183c0d16887df27c23e06cb1d97d67f2156385848b7efa0699fd0f1b64f3"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "48字と、次の廿六日の薬師堂供養との境を確認。",
+      "target_snapshot": "versions/1594-10-before.json",
+      "target": "444d183c0d16887df27c23e06cb1d97d67f2156385848b7efa0699fd0f1b64f3",
+      "result_snapshot": "versions/1594-10-after.json",
+      "result_sha256": "444d183c0d16887df27c23e06cb1d97d67f2156385848b7efa0699fd0f1b64f3"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "梶取",
+      "reading": "かんどり",
+      "source_id": 14081,
+      "canvas": 620,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620",
+      "source_snapshot": "references/620.jpg",
+      "source_sha256": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カンドリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "雑色",
+      "reading": "ざっしき",
+      "source_id": 14081,
+      "canvas": 620,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620",
+      "source_snapshot": "references/620.jpg",
+      "source_sha256": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ザツシキ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "時沢",
+      "reading": "ときざわ",
+      "source_id": 14082,
+      "canvas": 620,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620",
+      "source_snapshot": "references/620.jpg",
+      "source_sha256": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキザワ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14080,
+      "canvas": 620,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊寅",
+      "reading": "つちのえとら",
+      "source_id": 14080,
+      "canvas": 620,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "囚人男良藤二男",
+      "reading": null,
+      "source_id": 14080,
+      "canvas": 620,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/620",
+      "source_snapshot": "references/620.jpg",
+      "source_sha256": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556",
+      "checked_at": "2026-12-11",
+      "reading_basis": "「男」と標準欄の「妻」、句の切り方が異なるため、刊本表記に一続きのルビを補わない。",
+      "status": "held",
+      "locations": "p-01・注記"
+    }
+  ],
+  "final_manuscript_sha256": "444d183c0d16887df27c23e06cb1d97d67f2156385848b7efa0699fd0f1b64f3",
+  "image": {
+    "file": "1594-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御堂の供養を前に、囚人が赦免された（赦免に寄せた想像図）。",
+    "alt": "開いた柱の間から、明るい土の庭が見える。くらんぽ版『吾妻鏡』第1594話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      620
+    ],
+    "scan_sha256": {
+      "620": "b105a75d71d4112f3e8ad2761bd2a08f323b2f55ca9b155644dc5944e7ab5556"
+    },
+    "evidence_file": "1594-facsimile-review.md",
+    "evidence_sha256": "0878b727393d3b26cfda39765290aec8b3601ad6eb48cdcd51b58766e56a3148",
+    "findings": "620右97頁3〜5列を実見。廿二日戊寅、囚人男良藤二男、厚免、御堂供養。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "aa0115482f4681653e1dfc2154d2f07301724d918b2df201b74372bdbce432d8",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

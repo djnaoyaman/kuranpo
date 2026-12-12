@@ -1,0 +1,237 @@
+{
+  "number": 1608,
+  "title": "将軍家の上洛を控え、供奉と道中のことを決める",
+  "sections": [
+    {
+      "date": "二月二日",
+      "heading": "二月二日",
+      "weather": "戊午",
+      "source_start": 14166,
+      "source_end": 14168,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二月小。将軍家の上洛が予定されていたので、お供の人々をはじめ、道中に関わる事柄についてお<ruby>沙汰<rt>さた</rt></ruby>があったという。",
+          "source_ids": [
+            14166,
+            14167,
+            14168
+          ],
+          "source_spans": [
+            {
+              "source_id": 14166,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 14167,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14168,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月小は月の見出し。本文の二日は次コマで始まる。「供奉人以下、路次条条」とあり、人の名や旅の経路は書かれない。",
+    "二月二日の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/626\">底本626コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/627\">底本627コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家の上洛を控え、供奉と道中のことを決める",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）二月二日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年二月二日",
+  "date_label": "建久六年（一一九五）二月二日",
+  "summary": "上洛の予定に備えて、供奉する人々をはじめ道中のことが沙汰された。",
+  "source_start": 14166,
+  "source_end": 14168,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "626左3頁12列と627右4頁1〜2列を実見。二月小、二日戊午、上洛と道中の御沙汰。",
+      "target_snapshot": "versions/1608-01-before.json",
+      "target": "a8a9a202583fcb0bef43e3ccff984a772f5fcfe91991c275299f47c2ce2fffb1",
+      "result_snapshot": "versions/1608-01-after.json",
+      "result_sha256": "a8a9a202583fcb0bef43e3ccff984a772f5fcfe91991c275299f47c2ce2fffb1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しを一語として示し、日条本文を一文でまとめた。",
+      "target_snapshot": "versions/1608-02-before.json",
+      "target": "a8a9a202583fcb0bef43e3ccff984a772f5fcfe91991c275299f47c2ce2fffb1",
+      "result_snapshot": "versions/1608-02-after.json",
+      "result_sha256": "e166c12ba39fd6aff2659d56d4f220dfa1cc4ac685744431e5121149dd50acdc"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「路次條／条」を列跨ぎで照合。",
+      "target_snapshot": "versions/1608-03-before.json",
+      "target": "e166c12ba39fd6aff2659d56d4f220dfa1cc4ac685744431e5121149dd50acdc",
+      "result_snapshot": "versions/1608-03-after.json",
+      "result_sha256": "e166c12ba39fd6aff2659d56d4f220dfa1cc4ac685744431e5121149dd50acdc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "上洛は予定とし、実際の出発とはしなかった。",
+      "target_snapshot": "versions/1608-04-before.json",
+      "target": "e166c12ba39fd6aff2659d56d4f220dfa1cc4ac685744431e5121149dd50acdc",
+      "result_snapshot": "versions/1608-04-after.json",
+      "result_sha256": "5272480fdbc5431e7e934525c3e824cd9e0c190c03a64060748fd988a6345cb3"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供奉人以下と御沙汰の文字を確認。",
+      "target_snapshot": "versions/1608-05-before.json",
+      "target": "5272480fdbc5431e7e934525c3e824cd9e0c190c03a64060748fd988a6345cb3",
+      "result_snapshot": "versions/1608-05-after.json",
+      "result_sha256": "5272480fdbc5431e7e934525c3e824cd9e0c190c03a64060748fd988a6345cb3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "以下を供の人以外の道中の事柄へつなげた。",
+      "target_snapshot": "versions/1608-06-before.json",
+      "target": "5272480fdbc5431e7e934525c3e824cd9e0c190c03a64060748fd988a6345cb3",
+      "result_snapshot": "versions/1608-06-after.json",
+      "result_sha256": "85c7988d05609da263300a8c7d30d4f679951f9c552a6d63abd2f27ed78817c4"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "戊午の読みと月見出しを照合。",
+      "target_snapshot": "versions/1608-07-before.json",
+      "target": "85c7988d05609da263300a8c7d30d4f679951f9c552a6d63abd2f27ed78817c4",
+      "result_snapshot": "versions/1608-07-after.json",
+      "result_sha256": "f074d71aa33605906c84391077ef31e7418a18b255955574011d46b4423254f3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に将軍家の上洛準備と具体の対象を置いた。",
+      "target_snapshot": "versions/1608-08-before.json",
+      "target": "f074d71aa33605906c84391077ef31e7418a18b255955574011d46b4423254f3",
+      "result_snapshot": "versions/1608-08-after.json",
+      "result_sha256": "5090be3c1a5961bef29e164fd7fd6aafcafbdec7b73c335e6f7390826418d703"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "行先の経路や供奉の名簿を補わなかった。",
+      "target_snapshot": "versions/1608-09-before.json",
+      "target": "5090be3c1a5961bef29e164fd7fd6aafcafbdec7b73c335e6f7390826418d703",
+      "result_snapshot": "versions/1608-09-after.json",
+      "result_sha256": "ac63708e2eb3729e2c50bef1fa6ff82185f876682af5c70eee45971af47636b1"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "36字と四日庚申への境を確認した。 年表示を底本と再照合し、建久六年（一一九五）を見出しに確認。 627コマ右4頁2列と公式翻刻14168の（５）サタに従い、本文に沙汰のルビのみ補訂。語句・段落・原文範囲は同じ。",
+      "target_snapshot": "versions/1608-10-before.json",
+      "target": "ac63708e2eb3729e2c50bef1fa6ff82185f876682af5c70eee45971af47636b1",
+      "result_snapshot": "versions/1608-10-after.json",
+      "result_sha256": "3bdefe9c3e8ad4b98d5f6f3c2d33edc584814795a6d566e5250f04fa3995f373"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14167,
+      "canvas": 627,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 14167,
+      "canvas": 627,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    },
+    {
+      "term": "沙汰",
+      "reading": "さた",
+      "source_id": 14168,
+      "canvas": 627,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/627",
+      "source_snapshot": "references/627.jpg",
+      "source_sha256": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本627コマ右4頁2列「及御沙汰」の傍訓および公式翻刻14168の（５）サタを照合。",
+      "status": "confirmed",
+      "locations": "本文p-01"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "3bdefe9c3e8ad4b98d5f6f3c2d33edc584814795a6d566e5250f04fa3995f373",
+  "image": {
+    "file": "1608-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家の上洛に備え、お供や道中のことについてお沙汰があったという（旅の準備に寄せた想像図）。",
+    "alt": "簡素な板の間の隅に布の包みが置かれている。くらんぽ版『吾妻鏡』第1608話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      626,
+      627
+    ],
+    "scan_sha256": {
+      "626": "448d16194f11ac00647f176ffe432e0567221ce262c10962a07a11dc1e8c85e0",
+      "627": "c715c0fb4ba350bd33c03e33c7bf43d11c370f89086189a863d688746a4256bb"
+    },
+    "evidence_file": "1608-facsimile-review.md",
+    "evidence_sha256": "9c76b10bb5f613412a454955e7b679919c7cb5b840f6171d8701e94488d6bd1d",
+    "findings": "626左3頁12列と627右4頁1〜2列を実見。二月小、二日戊午、上洛と道中の御沙汰。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "80730c9a76f9485da1df7bdf05c151c87dbb141549b2ebfe61ea6bae14516e17",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

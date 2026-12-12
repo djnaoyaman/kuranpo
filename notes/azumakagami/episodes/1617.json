@@ -1,0 +1,394 @@
+{
+  "number": 1617,
+  "title": "将軍家が鎌倉を発ち、上洛の途につく",
+  "sections": [
+    {
+      "date": "二月十四日",
+      "heading": "二月十四日",
+      "weather": "庚午",
+      "source_start": 14199,
+      "source_end": 14201,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>巳<rt>み</rt></ruby>の刻、将軍家は<ruby>上洛<rt>じょうらく</rt></ruby>のため、<ruby>鎌倉<rt>かまくら</rt></ruby>をお発ちになった。",
+          "source_ids": [
+            14199
+          ],
+          "source_spans": [
+            {
+              "source_id": 14199,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>御台所<rt>みだいどころ</rt></ruby>とご子息、ご息女たちもお発ちになった。",
+          "source_ids": [
+            14199,
+            14200
+          ],
+          "source_spans": [
+            {
+              "source_id": 14199,
+              "start": 20,
+              "end": 22
+            },
+            {
+              "source_id": 14200,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>奈良<rt>なら</rt></ruby>の<ruby>東大寺<rt>とうだいじ</rt></ruby>で<ruby>供養<rt>くよう</rt></ruby>がある。その場に加わり、仏と縁を結ぶためである。",
+          "source_ids": [
+            14200,
+            14201
+          ],
+          "source_spans": [
+            {
+              "source_id": 14200,
+              "start": 12,
+              "end": 23
+            },
+            {
+              "source_id": 14201,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "<ruby>畠山<rt>はたけやま</rt></ruby>二郎<ruby>重忠<rt>しげただ</rt></ruby>が<ruby>前陣<rt>せんじん</rt></ruby>を務めたという。",
+          "source_ids": [
+            14201
+          ],
+          "source_spans": [
+            {
+              "source_id": 14201,
+              "start": 7,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「南都」は奈良を指す。「結縁」は仏との縁を結ぶこと。御台所と子どもたちも出立したが、比較本にある「同以」は刊本に見えず、全員が同じ時刻だったとは定めていない。",
+    "二月十四日の干支は<ruby>庚午<rt>かのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628\">底本628コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が<ruby>鎌倉<rt>かまくら</rt></ruby>を発ち、<ruby>上洛<rt>じょうらく</rt></ruby>の途につく",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）二月十四日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年二月十四日",
+  "date_label": "建久六年（一一九五）二月十四日",
+  "summary": "巳の刻、将軍家は上洛のため鎌倉を出た。御台所と子どもたちも出立し、畠山重忠が前陣を務めたという。",
+  "source_start": 14199,
+  "source_end": 14201,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "628右6頁9〜11列を実見し、巳尅、御臺／所、御結縁、重忠と前陣を確認。",
+      "target_snapshot": "versions/1617-01-before.json",
+      "target": "3f7a14f40c23c6b312dfe40e57deb9d7f0593affcf9701f72fb8d0f1988df9ab",
+      "result_snapshot": "versions/1617-01-after.json",
+      "result_sha256": "3f7a14f40c23c6b312dfe40e57deb9d7f0593affcf9701f72fb8d0f1988df9ab"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家の出立、御台所らの進発、旅の目的、前陣を分けた。",
+      "target_snapshot": "versions/1617-02-before.json",
+      "target": "3f7a14f40c23c6b312dfe40e57deb9d7f0593affcf9701f72fb8d0f1988df9ab",
+      "result_snapshot": "versions/1617-02-after.json",
+      "result_sha256": "6cd8ef150270b4c4607ff7faa485ce5a77d8b267c8e2450bb03ab5e4ffefc8c5"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御台所・男女御息・畠山二郎重忠を区別し、比較本の同以を補わなかった。",
+      "target_snapshot": "versions/1617-03-before.json",
+      "target": "6cd8ef150270b4c4607ff7faa485ce5a77d8b267c8e2450bb03ab5e4ffefc8c5",
+      "result_snapshot": "versions/1617-03-after.json",
+      "result_sha256": "6cd8ef150270b4c4607ff7faa485ce5a77d8b267c8e2450bb03ab5e4ffefc8c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "南都を奈良とし、具体的な道順はこの三列にないため加えなかった。",
+      "target_snapshot": "versions/1617-04-before.json",
+      "target": "6cd8ef150270b4c4607ff7faa485ce5a77d8b267c8e2450bb03ab5e4ffefc8c5",
+      "result_snapshot": "versions/1617-04-after.json",
+      "result_sha256": "6be7dc792c6b994ec9cf485d8070e2b743b34d276f88a78b055b4136af1e1792"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巳の刻を将軍家の出発に付け、子どもらの同時刻や人数を定めなかった。",
+      "target_snapshot": "versions/1617-05-before.json",
+      "target": "6be7dc792c6b994ec9cf485d8070e2b743b34d276f88a78b055b4136af1e1792",
+      "result_snapshot": "versions/1617-05-after.json",
+      "result_sha256": "6be7dc792c6b994ec9cf485d8070e2b743b34d276f88a78b055b4136af1e1792"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「仏と縁を結ぶ」と開き、出立の目的を読みやすくした。",
+      "target_snapshot": "versions/1617-06-before.json",
+      "target": "6be7dc792c6b994ec9cf485d8070e2b743b34d276f88a78b055b4136af1e1792",
+      "result_snapshot": "versions/1617-06-after.json",
+      "result_sha256": "606abffdf8546d95981db8a7128611f2709e380e8aa5fd0e122778e1893f1fec"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本前陣と傍訓センヂン、固有語の傍訓、供養と結縁の関係を確認。",
+      "target_snapshot": "versions/1617-07-before.json",
+      "target": "606abffdf8546d95981db8a7128611f2709e380e8aa5fd0e122778e1893f1fec",
+      "result_snapshot": "versions/1617-07-after.json",
+      "result_sha256": "38b26f3c4447d08dcfda66e92dc64fd227c1fc982fa9d37616c147400b4d4c5f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前陣を務めたという重忠を結びに据えた。",
+      "target_snapshot": "versions/1617-08-before.json",
+      "target": "38b26f3c4447d08dcfda66e92dc64fd227c1fc982fa9d37616c147400b4d4c5f",
+      "result_snapshot": "versions/1617-08-after.json",
+      "result_sha256": "f0e65e24dee877716f80f8873ebb5a7dfee1348c250298a6f5e65e133cbb9e95"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通読し、東大寺到着を告げる語が残らないよう刊本と確認。",
+      "target_snapshot": "versions/1617-09-before.json",
+      "target": "f0e65e24dee877716f80f8873ebb5a7dfee1348c250298a6f5e65e133cbb9e95",
+      "result_snapshot": "versions/1617-09-after.json",
+      "result_sha256": "192da88ad1516fd16c552e9331f01d0e46b3c1e5b1d5cd8e7be92239a63eb1f2"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "3列66字、庚午、建久六年1195、三月大の境を再照合。",
+      "target_snapshot": "versions/1617-10-before.json",
+      "target": "192da88ad1516fd16c552e9331f01d0e46b3c1e5b1d5cd8e7be92239a63eb1f2",
+      "result_snapshot": "versions/1617-10-after.json",
+      "result_sha256": "192da88ad1516fd16c552e9331f01d0e46b3c1e5b1d5cd8e7be92239a63eb1f2"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "巳",
+      "reading": "み",
+      "source_id": 14199,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "巳尅の傍訓ミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "鎌倉",
+      "reading": "かまくら",
+      "source_id": 14199,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カマクラ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "上洛",
+      "reading": "じょうらく",
+      "source_id": 14199,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "14169同語の傍訓。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 14199,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "御臺／所にわたる傍訓ミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "奈良",
+      "reading": "なら",
+      "source_id": 14200,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本南都が指す奈良。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "東大寺",
+      "reading": "とうだいじ",
+      "source_id": 14200,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "奈良東大寺の寺名。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "供養",
+      "reading": "くよう",
+      "source_id": 14200,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓クヤフ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "畠山",
+      "reading": "はたけやま",
+      "source_id": 14201,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ハタケヤマ。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "重忠",
+      "reading": "しげただ",
+      "source_id": 14201,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓シゲタヾ。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "前陣",
+      "reading": "せんじん",
+      "source_id": 14201,
+      "canvas": 628,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/628",
+      "source_snapshot": "references/628.jpg",
+      "source_sha256": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本前陣の傍訓センヂン。先陣と書き換えない。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14199,
+      "canvas": 628,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚午",
+      "reading": "かのえうま",
+      "source_id": 14199,
+      "canvas": 628,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "192da88ad1516fd16c552e9331f01d0e46b3c1e5b1d5cd8e7be92239a63eb1f2",
+  "image": {
+    "file": "1617-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "将軍家らが上洛の途についたのは、東大寺の供養に加わって仏と縁を結ぶためだったという（供養に寄せた想像図）。",
+    "alt": "静かな木の軒の下に並ぶ柱へ、淡い光が差し込んでいる。くらんぽ版『吾妻鏡』第1617話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      628
+    ],
+    "scan_sha256": {
+      "628": "f077150166114ce2ed765043066ada145026f0b0a1acb68fe1d6adeaac7a8c77"
+    },
+    "evidence_file": "1617-facsimile-review.md",
+    "evidence_sha256": "6b950fcc829808ab70a8b9f9f3b865b0d172747bf3593d70ecf50edee15f77c8",
+    "findings": "628右6頁9〜11列を実見し、巳尅、御臺／所、御結縁、重忠と前陣を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "18d9c3099986fd6422f0adc91aedab2f70baf1cff5962aa4dcfb6d21fc62e091",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

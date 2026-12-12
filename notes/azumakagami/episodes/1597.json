@@ -1,0 +1,294 @@
+{
+  "number": 1597,
+  "title": "義兼らが年始の献上を行い、将軍家が内輪で宴を催す",
+  "sections": [
+    {
+      "date": "正月一日",
+      "heading": "正月一日",
+      "weather": "丁亥",
+      "source_start": 14133,
+      "source_end": 14136,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "正月大。上総前司の義兼が<ruby>椀飯<rt>おうばん</rt></ruby>を献じた。相模守の<ruby>惟義<rt>これよし</rt></ruby>は御剣を持参した。",
+          "source_ids": [
+            14133,
+            14134,
+            14135
+          ],
+          "source_spans": [
+            {
+              "source_id": 14133,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 14134,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14135,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ほかに御弓矢などの献上があり、その儀が済むと、将軍家は改めて西の障子の上手へお出ましになった。",
+          "source_ids": [
+            14135,
+            14136
+          ],
+          "source_spans": [
+            {
+              "source_id": 14135,
+              "start": 4,
+              "end": 22
+            },
+            {
+              "source_id": 14136,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "杯が何度かめぐり、内輪で宴を楽しんだという。",
+          "source_ids": [
+            14136
+          ],
+          "source_spans": [
+            {
+              "source_id": 14136,
+              "start": 7,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では椀飯の頭が「垸」に見え、脇に「ワウバン」とある。公式翻刻本文は「■飯」、標準欄は「椀飯」。訳では椀飯を用いた。",
+    "刊本は「西障子之上」。比較本では「西侍ノ障子」とある。この日条から具体的な部屋の位置までは特定できない。",
+    "建久六年乙卯は巻頭の年記、「正月大」は月の見出し。正月一日の干支は<ruby>丁亥<rt>ひのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/625\">底本625コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "義兼らが年始の献上を行い、将軍家が内輪で宴を催す",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）正月一日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年正月一日",
+  "date_label": "建久六年（一一九五）正月一日",
+  "summary": "上総前司義兼が椀飯を献じ、相模守惟義が御剣を持参した。献上の儀が済むと将軍家がお出ましになり、内輪の宴があった。",
+  "source_start": 14133,
+  "source_end": 14136,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "625左1頁1〜6列を実見。巻十五巻題・建久六年乙卯・正月大・一日丁亥を区分し、義兼・惟義・御剣・弓箭・西障子・酒杯を確認。",
+      "target_snapshot": "versions/1597-01-before.json",
+      "target": "1e69913f55d0a6ff9adc30a96167c572a9a7238fed1ade9dde54eb775d2b1def",
+      "result_snapshot": "versions/1597-01-after.json",
+      "result_sha256": "1e69913f55d0a6ff9adc30a96167c572a9a7238fed1ade9dde54eb775d2b1def"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月と献上の二人、弓矢までの献上と出御、杯の宴を三段にした。",
+      "target_snapshot": "versions/1597-02-before.json",
+      "target": "1e69913f55d0a6ff9adc30a96167c572a9a7238fed1ade9dde54eb775d2b1def",
+      "result_snapshot": "versions/1597-02-after.json",
+      "result_sha256": "06c2ad71978d64e7c80ef7e11c742bb8170d6276d98e4063c76b57d94d80634c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "垸に見える刻字、脇のワウバン、公式翻刻本文の■、標準の椀を区別。",
+      "target_snapshot": "versions/1597-03-before.json",
+      "target": "06c2ad71978d64e7c80ef7e11c742bb8170d6276d98e4063c76b57d94d80634c",
+      "result_snapshot": "versions/1597-03-after.json",
+      "result_sha256": "06c2ad71978d64e7c80ef7e11c742bb8170d6276d98e4063c76b57d94d80634c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "相模守惟義は剣を持参し、ほかの弓矢を誰が差し出したかは補わなかった。",
+      "target_snapshot": "versions/1597-04-before.json",
+      "target": "06c2ad71978d64e7c80ef7e11c742bb8170d6276d98e4063c76b57d94d80634c",
+      "result_snapshot": "versions/1597-04-after.json",
+      "result_sha256": "44044496bd9adba735a97b9038d02a2f5ff925f5dfc7c669a17d669f0eda9fb4"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「西障子之上」と比較本の「西侍」を照合し、補いの侍を本文に入れなかった。",
+      "target_snapshot": "versions/1597-05-before.json",
+      "target": "44044496bd9adba735a97b9038d02a2f5ff925f5dfc7c669a17d669f0eda9fb4",
+      "result_snapshot": "versions/1597-05-after.json",
+      "result_sha256": "44044496bd9adba735a97b9038d02a2f5ff925f5dfc7c669a17d669f0eda9fb4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「盃酒及數巡、私催群遊」は何度か杯がめぐる内輪の宴とした。",
+      "target_snapshot": "versions/1597-06-before.json",
+      "target": "44044496bd9adba735a97b9038d02a2f5ff925f5dfc7c669a17d669f0eda9fb4",
+      "result_snapshot": "versions/1597-06-after.json",
+      "result_sha256": "b977d7a0ac61f5ae39f5ed89471656948be55a658c4afcf844b6f4220fd6e6af"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "椀飯の脇書ワウバンと惟義コレヨシ、丁亥を照合。",
+      "target_snapshot": "versions/1597-07-before.json",
+      "target": "b977d7a0ac61f5ae39f5ed89471656948be55a658c4afcf844b6f4220fd6e6af",
+      "result_snapshot": "versions/1597-07-after.json",
+      "result_sha256": "50d4632b74bcf4c8e1deadd7e35fff32e2e2a5ddb78acf9c8d96f1f1c80914b4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題では献上の儀のあとに内輪の宴があったことを示した。",
+      "target_snapshot": "versions/1597-08-before.json",
+      "target": "50d4632b74bcf4c8e1deadd7e35fff32e2e2a5ddb78acf9c8d96f1f1c80914b4",
+      "result_snapshot": "versions/1597-08-after.json",
+      "result_sha256": "e87f41f9569cbb1d4bc2ab86704d85cb7cdf63f28966d07f9535b14e785f2fc4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻頭の題と年記は本文に入れず、月初の正月大と日条の刻字を見分けた。",
+      "target_snapshot": "versions/1597-09-before.json",
+      "target": "e87f41f9569cbb1d4bc2ab86704d85cb7cdf63f28966d07f9535b14e785f2fc4",
+      "result_snapshot": "versions/1597-09-after.json",
+      "result_sha256": "a6ce811355336258e4e27f8ab30438e7e4b65a087e16bb239962c59437d4bdca"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "4列69字、次の二日戊子の千葉介の椀飯を境と確認。 年表示を底本と再照合し、建久六年（一一九五）を見出しに確認。",
+      "target_snapshot": "versions/1597-10-before.json",
+      "target": "a6ce811355336258e4e27f8ab30438e7e4b65a087e16bb239962c59437d4bdca",
+      "result_snapshot": "versions/1597-10-after.json",
+      "result_sha256": "a6ce811355336258e4e27f8ab30438e7e4b65a087e16bb239962c59437d4bdca"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "椀飯",
+      "reading": "おうばん",
+      "source_id": 14134,
+      "canvas": 625,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/625",
+      "source_snapshot": "references/625.jpg",
+      "source_sha256": "d0a420d4890d3f7d28774ac3ad287e426b1628586c580abddda767386e5c23ca",
+      "checked_at": "2026-12-11",
+      "reading_basis": "脇書ワウバンを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "惟義",
+      "reading": "これよし",
+      "source_id": 14134,
+      "canvas": 625,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/625",
+      "source_snapshot": "references/625.jpg",
+      "source_sha256": "d0a420d4890d3f7d28774ac3ad287e426b1628586c580abddda767386e5c23ca",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓コレヨシ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14134,
+      "canvas": 625,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁亥",
+      "reading": "ひのとい",
+      "source_id": 14134,
+      "canvas": 625,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "60142505e0b35e88821ea291beecfc24fb77c9c8c6859b1ed6b86c3310ec9d8d",
+  "image": {
+    "file": "1597-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "将軍家は杯が何度かめぐる内輪の宴を楽しんだという（杯に寄せた想像図）。",
+    "alt": "木の低い台の上に、素朴な杯が置かれている。くらんぽ版『吾妻鏡』第1597話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      625
+    ],
+    "scan_sha256": {
+      "625": "d0a420d4890d3f7d28774ac3ad287e426b1628586c580abddda767386e5c23ca"
+    },
+    "evidence_file": "1597-facsimile-review.md",
+    "evidence_sha256": "50e123891ad0e36131caf400947db31dfeb846981e8decc2aee4c83802755354",
+    "findings": "625左1頁1〜6列を実見。巻十五巻題・建久六年乙卯・正月大・一日丁亥を区分し、義兼・惟義・御剣・弓箭・西障子・酒杯を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2ee52b1b406de30f5cc2d9803af436ac3d043aab47730377b349e71317433030",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review",
+  "volume_front": {
+    "source_ids": [
+      14131,
+      14132
+    ],
+    "translation": "新刊『吾妻鏡』巻第十五。建久六年、乙卯（1195年）。",
+    "caption": "建久六年、冬の空と山並み",
+    "alt": "葉の落ちた枝の向こうに、低い山並みと淡い空が見える。巻十五の扉絵。想像図。",
+    "approved_sha256": "1fb2d65014e055915058a67572dd015094f3ed992f95c0a07df07cf105f9d9ac",
+    "review_evidence": "独立巻境審査の証跡 SHA-256 431d2cdb5725f85d7325066a477247b00dd4bc399c5a9b5b5b1cbfa150c3f714。"
+  }
+}

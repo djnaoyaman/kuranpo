@@ -1,0 +1,373 @@
+{
+  "number": 1704,
+  "title": "年貢の催促と損失の訴え",
+  "sections": [
+    {
+      "date": "十月一日",
+      "heading": "十月一日",
+      "weather": "壬子",
+      "source_start": 14786,
+      "source_end": 14790,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十月大（三十日ある月）。",
+          "source_ids": [
+            14786
+          ],
+          "source_spans": [
+            {
+              "source_id": 14786,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>武蔵国<rt>むさしのくに</rt></ruby>をはじめとする将軍家の<ruby>御分国<rt>ごぶんこく</rt></ruby>に課される負担と、<ruby>本所<rt>ほんじょ</rt></ruby>への<ruby>年貢<rt>ねんぐ</rt></ruby>を、すぐに取り計らうよう厳しい仰せがあった。",
+          "source_ids": [
+            14787,
+            14788
+          ],
+          "source_spans": [
+            {
+              "source_id": 14787,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14788,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "ところが今年は、領内の人々が損失などを訴えているため、定めた日までに納めるのは難しいのではないかと、<ruby>奉行人<rt>ぶぎょうにん</rt></ruby>の<ruby>右衛門尉<rt>うえもんのじょう</rt></ruby><ruby>能員<rt>よしかず</rt></ruby>や<ruby>散位<rt>さんい</rt></ruby>の<ruby>行政<rt>ゆきまさ</rt></ruby>らが申し上げたという。",
+          "source_ids": [
+            14788,
+            14789,
+            14790
+          ],
+          "source_spans": [
+            {
+              "source_id": 14788,
+              "start": 15,
+              "end": 23
+            },
+            {
+              "source_id": 14789,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14790,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "本所はここでは荘園の領主側を指す。散位は位階があって官職に就いていない者。建久六年の記事では、義務の期限に間に合うかを奉行人が懸念している。",
+    "日付は十月一日、干支は<ruby>壬子<rt>みずのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652\">底本652コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>年貢<rt>ねんぐ</rt></ruby>の催促と損失の訴え",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月一日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月一日",
+  "date_label": "建久六年（一一九五）十月一日",
+  "summary": "御分国の負担と本所への年貢を急がせる命令があった。奉行人は損失の訴えを受け、期限までの納付は難しいと見通した。",
+  "source_start": 14786,
+  "source_end": 14790,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "652左55頁8〜12列で十月大、壬子、武蔵以下御分国所課、本所乃貢、損亡、合期進済を照合。",
+      "target_snapshot": "versions/1704-01-before.json",
+      "target": "b8bf1bf16dd909685420f753525f323c45c7acd994c7c32f78193d0cf9fab6ae",
+      "result_snapshot": "versions/1704-01-after.json",
+      "result_sha256": "b8bf1bf16dd909685420f753525f323c45c7acd994c7c32f78193d0cf9fab6ae"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月、催促、奉行人の見通しを三段に分ける。",
+      "target_snapshot": "versions/1704-02-before.json",
+      "target": "b8bf1bf16dd909685420f753525f323c45c7acd994c7c32f78193d0cf9fab6ae",
+      "result_snapshot": "versions/1704-02-after.json",
+      "result_sha256": "0135616ea588119d133ba0b7fde816e1784b49f934fa827222508fbcfad96110"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "所課が御分国側、乃貢が本所への年貢と読めるよう二種類を区別。",
+      "target_snapshot": "versions/1704-03-before.json",
+      "target": "0135616ea588119d133ba0b7fde816e1784b49f934fa827222508fbcfad96110",
+      "result_snapshot": "versions/1704-03-after.json",
+      "result_sha256": "0135616ea588119d133ba0b7fde816e1784b49f934fa827222508fbcfad96110"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "不日沙汰をすぐに取り計らうとし、納付期限の具体日を補わない。",
+      "target_snapshot": "versions/1704-04-before.json",
+      "target": "0135616ea588119d133ba0b7fde816e1784b49f934fa827222508fbcfad96110",
+      "result_snapshot": "versions/1704-04-after.json",
+      "result_sha256": "95d404767f6ef5e72be2b09b8ed91c37f18750d699a84492511ada6fac1a5e36"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "見出しの十月大の一列と、日条の十月一日壬子、次の十月三日を確認。",
+      "target_snapshot": "versions/1704-05-before.json",
+      "target": "95d404767f6ef5e72be2b09b8ed91c37f18750d699a84492511ada6fac1a5e36",
+      "result_snapshot": "versions/1704-05-after.json",
+      "result_sha256": "95d404767f6ef5e72be2b09b8ed91c37f18750d699a84492511ada6fac1a5e36"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "而以降をところがで受け、領内人々の訴えと奉行人の見通しの発話を示す。",
+      "target_snapshot": "versions/1704-06-before.json",
+      "target": "95d404767f6ef5e72be2b09b8ed91c37f18750d699a84492511ada6fac1a5e36",
+      "result_snapshot": "versions/1704-06-after.json",
+      "result_sha256": "0fae907cc30ad15d0ba52c2d6c3a3b1107473fd291511f2bc8805f87558022f1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "合期進済を期限までに納めることと訳し、納め損ねたとは言い換えない。",
+      "target_snapshot": "versions/1704-07-before.json",
+      "target": "0fae907cc30ad15d0ba52c2d6c3a3b1107473fd291511f2bc8805f87558022f1",
+      "result_snapshot": "versions/1704-07-after.json",
+      "result_sha256": "edb34844ab3a0b4b2f636d99643422acd8075c2eadf3936a2dfa69397550427a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "右／衛門尉と散位、右衛門尉能員と行政を別人として接続。",
+      "target_snapshot": "versions/1704-08-before.json",
+      "target": "edb34844ab3a0b4b2f636d99643422acd8075c2eadf3936a2dfa69397550427a",
+      "result_snapshot": "versions/1704-08-after.json",
+      "result_sha256": "076c535eb5b9e7542a1127a00c9689fe66539e06a9e22def3bdcfa2fd89cc267"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全文を通読して訴えの内容を不作だけに狭めず、奉行人の判断として終える。",
+      "target_snapshot": "versions/1704-09-before.json",
+      "target": "076c535eb5b9e7542a1127a00c9689fe66539e06a9e22def3bdcfa2fd89cc267",
+      "result_snapshot": "versions/1704-09-after.json",
+      "result_sha256": "a1538932270929cd7c629b17cf88d29c30789aee49e49c6947de40be3215b2e4"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出し・四正文列の全字、比較音ナフグ、本文と日付注、次の条境を再照合。",
+      "target_snapshot": "versions/1704-10-before.json",
+      "target": "a1538932270929cd7c629b17cf88d29c30789aee49e49c6947de40be3215b2e4",
+      "result_snapshot": "versions/1704-10-after.json",
+      "result_sha256": "a1538932270929cd7c629b17cf88d29c30789aee49e49c6947de40be3215b2e4"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "武蔵国",
+      "reading": "むさしのくに",
+      "source_id": 14787,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "既刊の武蔵の国名。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御分国",
+      "reading": "ごぶんこく",
+      "source_id": 14787,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本分にブン、直前の御分国記事にも同語。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "本所",
+      "reading": "ほんじょ",
+      "source_id": 14787,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ホンジヨ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "年貢",
+      "reading": "ねんぐ",
+      "source_id": 14787,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本乃貢の傍訓ナフグ、訳語は歴史語の年貢の標準表記と読み。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "奉行人",
+      "reading": "ぶぎょうにん",
+      "source_id": 14789,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "奉行を担当する者の史料語。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "右衛門尉",
+      "reading": "うえもんのじょう",
+      "source_id": 14789,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "右／衛門尉の続き、右衛門の尉の官職。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "能員",
+      "reading": "よしかず",
+      "source_id": 14790,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨシカズ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "散位",
+      "reading": "さんい",
+      "source_id": 14790,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本散にサン、位階のみを持つ人の標準読み。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 14790,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ユキマサ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14787,
+      "canvas": 652,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬子",
+      "reading": "みずのえね",
+      "source_id": 14787,
+      "canvas": 652,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a1538932270929cd7c629b17cf88d29c30789aee49e49c6947de40be3215b2e4",
+  "image": {
+    "file": "1704-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "領内の人々が損失などを訴え、年貢の期日までの納入は難しいとの申し出があったという（年貢の記事に寄せた想像図）。",
+    "alt": "木の棚に浅い編み籠が一つ置かれている。くらんぽ版『吾妻鏡』第1704話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      652
+    ],
+    "scan_sha256": {
+      "652": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104"
+    },
+    "evidence_file": "1704-facsimile-review.md",
+    "evidence_sha256": "b6cd25d7f9283767bb6f37b2378b4e086f91dd75c868d13947742f334ce16957",
+    "findings": "652左55頁8〜12列で十月大、壬子、武蔵以下御分国所課、本所乃貢、損亡、合期進済を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3fdc0a4f7874f08c9d1c31d2e583e48c100149d11973c3e904dd481eccc517f1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

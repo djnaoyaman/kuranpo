@@ -1,0 +1,424 @@
+{
+  "number": 1706,
+  "title": "鶴岡の臨時祭と経の供養",
+  "sections": [
+    {
+      "date": "十月七日",
+      "heading": "十月七日",
+      "weather": "戊午",
+      "source_start": 14793,
+      "source_end": 14796,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の臨時祭である。頼朝は<ruby>参宮<rt>さんぐう</rt></ruby>した。<ruby>江間<rt>えま</rt></ruby>太郎、<ruby>北条<rt>ほうじょう</rt></ruby>五郎、<ruby>伊豆守<rt>いずのかみ</rt></ruby><ruby>義範<rt>よしのり</rt></ruby>、<ruby>豊後守<rt>ぶんごのかみ</rt></ruby><ruby>季光<rt>すえみつ</rt></ruby>、<ruby>江<rt>ごう</rt></ruby><ruby>左衛門大夫<rt>さえもんのたいふ</rt></ruby><ruby>成季<rt>なりすえ</rt></ruby>らがお供をしたという。",
+          "source_ids": [
+            14793,
+            14794,
+            14795
+          ],
+          "source_spans": [
+            {
+              "source_id": 14793,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14794,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 14795,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "経の供養があり、<ruby>導師<rt>どうし</rt></ruby>は<ruby>大学法眼<rt>だいがくほうげん</rt></ruby>の<ruby>行慈<rt>ぎょうじ</rt></ruby>だったという。",
+          "source_ids": [
+            14795,
+            14796
+          ],
+          "source_spans": [
+            {
+              "source_id": 14795,
+              "start": 13,
+              "end": 25
+            },
+            {
+              "source_id": 14796,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の名簿は五人を挙げて「以下」と続ける。供養の導師は、その次の文に記される。",
+    "日付は十月七日、干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653\">底本653コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の臨時祭と経の供養",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月七日",
+  "date_label": "建久六年（一一九五）十月七日",
+  "summary": "鶴岡の臨時祭に頼朝が参宮した。供奉した五人の名と、経の供養の導師が記される。",
+  "source_start": 14793,
+  "source_end": 14796,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "653右56頁3〜6列、戊午、鶴岡臨時祭、五名、経供養と道師を影印確認。",
+      "target_snapshot": "versions/1706-01-before.json",
+      "target": "ccf16eda5e9b62451fd570b75352dbe41f708659de87ad128ca681e9e1d92a97",
+      "result_snapshot": "versions/1706-01-after.json",
+      "result_sha256": "ccf16eda5e9b62451fd570b75352dbe41f708659de87ad128ca681e9e1d92a97"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "祭と供奉、経の供養を二段に分けた。",
+      "target_snapshot": "versions/1706-02-before.json",
+      "target": "ccf16eda5e9b62451fd570b75352dbe41f708659de87ad128ca681e9e1d92a97",
+      "result_snapshot": "versions/1706-02-after.json",
+      "result_sha256": "ff718d5d2a196e3b4f3b0252bb888773dd65f775dd7dd7204da4b3fdecacc0e3"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供奉の五人を原順で維持し、以下を「ら」に対応。",
+      "target_snapshot": "versions/1706-03-before.json",
+      "target": "ff718d5d2a196e3b4f3b0252bb888773dd65f775dd7dd7204da4b3fdecacc0e3",
+      "result_snapshot": "versions/1706-03-after.json",
+      "result_sha256": "ff718d5d2a196e3b4f3b0252bb888773dd65f775dd7dd7204da4b3fdecacc0e3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "頼朝の参宮を先に置いて、供奉者と導師の役を混ぜない。",
+      "target_snapshot": "versions/1706-04-before.json",
+      "target": "ff718d5d2a196e3b4f3b0252bb888773dd65f775dd7dd7204da4b3fdecacc0e3",
+      "result_snapshot": "versions/1706-04-after.json",
+      "result_sha256": "23de27926d5fc119fef893f9caf91b4da55ed31047656205bb84f890dd465441"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十月七日戊午と前後の三日・八日を区別。",
+      "target_snapshot": "versions/1706-05-before.json",
+      "target": "23de27926d5fc119fef893f9caf91b4da55ed31047656205bb84f890dd465441",
+      "result_snapshot": "versions/1706-05-after.json",
+      "result_sha256": "23de27926d5fc119fef893f9caf91b4da55ed31047656205bb84f890dd465441"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江間の江と江左衛門の江の読みを別扱いにした。",
+      "target_snapshot": "versions/1706-06-before.json",
+      "target": "23de27926d5fc119fef893f9caf91b4da55ed31047656205bb84f890dd465441",
+      "result_snapshot": "versions/1706-06-after.json",
+      "result_sha256": "23de27926d5fc119fef893f9caf91b4da55ed31047656205bb84f890dd465441"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江左衛門／大夫成季の列跨ぎ・全文の区切りを照合。",
+      "target_snapshot": "versions/1706-07-before.json",
+      "target": "23de27926d5fc119fef893f9caf91b4da55ed31047656205bb84f890dd465441",
+      "result_snapshot": "versions/1706-07-after.json",
+      "result_sha256": "cfb611e5bf0b57ecefae8379eeb20a3b065cef6897ec2cab1077f9cced7dfb4a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御経はここでは経、道師は導師の表記にした。",
+      "target_snapshot": "versions/1706-08-before.json",
+      "target": "cfb611e5bf0b57ecefae8379eeb20a3b065cef6897ec2cab1077f9cced7dfb4a",
+      "result_snapshot": "versions/1706-08-after.json",
+      "result_sha256": "9c2f5761b52bd3df6e61ae53c9342633fbd7fa6686e5473ece042a0f934edacd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "名簿・経の導師・二箇所の云云の位置を通読確認。",
+      "target_snapshot": "versions/1706-09-before.json",
+      "target": "9c2f5761b52bd3df6e61ae53c9342633fbd7fa6686e5473ece042a0f934edacd",
+      "result_snapshot": "versions/1706-09-after.json",
+      "result_sha256": "9dcdf070e3b498051da3c708604b68a911fc999c05521d376e50ea9b55f0c5a8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列全字と五人＋導師一人、および次八日条の境界を点検。",
+      "target_snapshot": "versions/1706-10-before.json",
+      "target": "9dcdf070e3b498051da3c708604b68a911fc999c05521d376e50ea9b55f0c5a8",
+      "result_snapshot": "versions/1706-10-after.json",
+      "result_sha256": "9dcdf070e3b498051da3c708604b68a911fc999c05521d376e50ea9b55f0c5a8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 14793,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該行の傍訓ツルガヲカ、同神社名。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "参宮",
+      "reading": "さんぐう",
+      "source_id": 14793,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ゴサングウ、御を省く。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "江間",
+      "reading": "えま",
+      "source_id": 14793,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓エマ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 14794,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ホウデウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "伊豆守",
+      "reading": "いずのかみ",
+      "source_id": 14794,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の守にカミと既出国名。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義範",
+      "reading": "よしのり",
+      "source_id": 14794,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨシノリ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "豊後守",
+      "reading": "ぶんごのかみ",
+      "source_id": 14794,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "前出の同官称、刊本守にカミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "季光",
+      "reading": "すえみつ",
+      "source_id": 14794,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓スヱミツ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "江",
+      "reading": "ごう",
+      "source_id": 14794,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "大江一族を指す史料語の慣用読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "左衛門大夫",
+      "reading": "さえもんのたいふ",
+      "source_id": 14795,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "直前列の左衛門と次列の大夫、官職・位階の通称。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "成季",
+      "reading": "なりすえ",
+      "source_id": 14795,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "末字の傍訓スヱと既出の大江成季。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 14795,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本道師の傍訓ダウシ、儀礼の役名を現代表記。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "大学法眼",
+      "reading": "だいがくほうげん",
+      "source_id": 14795,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ダイガク・ホウゲン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "行慈",
+      "reading": "ぎょうじ",
+      "source_id": 14796,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ギヤウジ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14793,
+      "canvas": 653,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 14793,
+      "canvas": 653,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9dcdf070e3b498051da3c708604b68a911fc999c05521d376e50ea9b55f0c5a8",
+  "image": {
+    "file": "1706-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の臨時祭で経の供養があり、行慈が導師をつとめたという（経の供養に寄せた想像図）。",
+    "alt": "古い木の板に、無地の巻子が横たわっている。くらんぽ版『吾妻鏡』第1706話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      653
+    ],
+    "scan_sha256": {
+      "653": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2"
+    },
+    "evidence_file": "1706-facsimile-review.md",
+    "evidence_sha256": "0ec417d102fe33b8685ea164bd5ade480cf94c4dfd96f72ae3355ad4c17ef473",
+    "findings": "653右56頁3〜6列、戊午、鶴岡臨時祭、五名、経供養と道師を影印確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "34cfcb3e0305f299d0d8da9b2a0fa9fdac4761b1212445572e322077a5cc7245",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

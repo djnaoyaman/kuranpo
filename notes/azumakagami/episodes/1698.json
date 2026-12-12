@@ -1,0 +1,268 @@
+{
+  "number": 1698,
+  "title": "鶴岡の神事、流鏑馬・競馬・相撲",
+  "sections": [
+    {
+      "date": "九月九日",
+      "heading": "九月九日",
+      "weather": "庚寅",
+      "source_start": 14768,
+      "source_end": 14769,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の神事で、頼朝は参宮した。<ruby>流鏑馬<rt>やぶさめ</rt></ruby>が七騎、<ruby>競馬<rt>けいば</rt></ruby>が三番、<ruby>相撲<rt>すもう</rt></ruby>が十番などあったという。",
+          "source_ids": [
+            14768,
+            14769
+          ],
+          "source_spans": [
+            {
+              "source_id": 14768,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14769,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「相摸」にはスモウを示す傍訓「スマフ」がある。本文では「相撲」と表記した。競馬は馬を競走させる競技。",
+    "日付は九月九日、干支は<ruby>庚寅<rt>かのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652\">底本652コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の神事、<ruby>流鏑馬<rt>やぶさめ</rt></ruby>・<ruby>競馬<rt>けいば</rt></ruby>・<ruby>相撲<rt>すもう</rt></ruby>",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）九月九日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年九月九日",
+  "date_label": "建久六年（一一九五）九月九日",
+  "summary": "頼朝が鶴岡の神事に参り、流鏑馬七騎、競馬三番、相撲十番などがあったという。",
+  "source_start": 14768,
+  "source_end": 14769,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "652右54頁2〜3列を影印見て、九日庚寅、御参、七騎・三番・十番を確認。",
+      "target_snapshot": "versions/1698-01-before.json",
+      "target": "e61941e3d8670685c0a0fcf9324c7c66e6f35a389e0089bc65224328c69f49eb",
+      "result_snapshot": "versions/1698-01-after.json",
+      "result_sha256": "e61941e3d8670685c0a0fcf9324c7c66e6f35a389e0089bc65224328c69f49eb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参宮と競技の順に二文とする。",
+      "target_snapshot": "versions/1698-02-before.json",
+      "target": "e61941e3d8670685c0a0fcf9324c7c66e6f35a389e0089bc65224328c69f49eb",
+      "result_snapshot": "versions/1698-02-after.json",
+      "result_sha256": "75e641564e357fc37322962bb405160f5871bcec9ea3d994e39fd0253b53b6b3"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "同じ三件でも流鏑馬は騎、競馬と相撲は番で数える。",
+      "target_snapshot": "versions/1698-03-before.json",
+      "target": "75e641564e357fc37322962bb405160f5871bcec9ea3d994e39fd0253b53b6b3",
+      "result_snapshot": "versions/1698-03-after.json",
+      "result_sha256": "75e641564e357fc37322962bb405160f5871bcec9ea3d994e39fd0253b53b6b3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "競技順を底本どおりにし、初見の競馬には短い注を置く。",
+      "target_snapshot": "versions/1698-04-before.json",
+      "target": "75e641564e357fc37322962bb405160f5871bcec9ea3d994e39fd0253b53b6b3",
+      "result_snapshot": "versions/1698-04-after.json",
+      "result_sha256": "654aa42636556aee240dad893fce4096b37ed704b7c8adfa9d7477f2972db187"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の相摸と別本の相撲、刊本に見えない仍を別記。",
+      "target_snapshot": "versions/1698-05-before.json",
+      "target": "654aa42636556aee240dad893fce4096b37ed704b7c8adfa9d7477f2972db187",
+      "result_snapshot": "versions/1698-05-after.json",
+      "result_sha256": "654aa42636556aee240dad893fce4096b37ed704b7c8adfa9d7477f2972db187"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家の参宮を簡潔にし、参加者の名や勝敗を補わない。",
+      "target_snapshot": "versions/1698-06-before.json",
+      "target": "654aa42636556aee240dad893fce4096b37ed704b7c8adfa9d7477f2972db187",
+      "result_snapshot": "versions/1698-06-after.json",
+      "result_sha256": "22a8efcdfe59d1dc50e479329c1fb9d96b4568b5fd342ce2722488632487cc63"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "傍訓ヤブサメ、ケイバ、スマフの該当字とルビを確認。",
+      "target_snapshot": "versions/1698-07-before.json",
+      "target": "22a8efcdfe59d1dc50e479329c1fb9d96b4568b5fd342ce2722488632487cc63",
+      "result_snapshot": "versions/1698-07-after.json",
+      "result_sha256": "4dc0053f394dbac471e034f77a6b4761814983772ad1e887270a4d8630ad3f23"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "末尾の等と云云をなどとというに対応させる。",
+      "target_snapshot": "versions/1698-08-before.json",
+      "target": "4dc0053f394dbac471e034f77a6b4761814983772ad1e887270a4d8630ad3f23",
+      "result_snapshot": "versions/1698-08-after.json",
+      "result_sha256": "7736fc56a2d6fa3bed2c14ed32c77f98a9262557e8a96bf1958ca723cb8eb176"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三つの競技の数え方と参宮を読み返し、日付注の干支を確認。",
+      "target_snapshot": "versions/1698-09-before.json",
+      "target": "7736fc56a2d6fa3bed2c14ed32c77f98a9262557e8a96bf1958ca723cb8eb176",
+      "result_snapshot": "versions/1698-09-after.json",
+      "result_sha256": "b3574eeabb5392d7da3392c4df05cec2e3debbe0624ad68a646150836a6a5cdf"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列、七／騎の列跨ぎ、相摸の字形と次の十八日条を照合。",
+      "target_snapshot": "versions/1698-10-before.json",
+      "target": "b3574eeabb5392d7da3392c4df05cec2e3debbe0624ad68a646150836a6a5cdf",
+      "result_snapshot": "versions/1698-10-after.json",
+      "result_sha256": "b3574eeabb5392d7da3392c4df05cec2e3debbe0624ad68a646150836a6a5cdf"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 14768,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本鶴岳の傍訓ツルカヲカ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 14768,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヤブサメ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "競馬",
+      "reading": "けいば",
+      "source_id": 14769,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ケイバ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "相撲",
+      "reading": "すもう",
+      "source_id": 14769,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本相摸の傍訓スマフ、現代表記と読み。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14768,
+      "canvas": 652,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚寅",
+      "reading": "かのえとら",
+      "source_id": 14768,
+      "canvas": 652,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "b3574eeabb5392d7da3392c4df05cec2e3debbe0624ad68a646150836a6a5cdf",
+  "image": {
+    "file": "1698-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の神事では流鏑馬、競馬、相撲などがあったという（神事に寄せた想像図）。",
+    "alt": "日が当たる土の広場の奥に、木立と山が見える。くらんぽ版『吾妻鏡』第1698話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      652
+    ],
+    "scan_sha256": {
+      "652": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104"
+    },
+    "evidence_file": "1698-facsimile-review.md",
+    "evidence_sha256": "bf2797eb760e51c715a47b1271900ee3df91531a3b977e63e2d4fe270c372d37",
+    "findings": "652右54頁2〜3列を影印見て、九日庚寅、御参、七騎・三番・十番を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2b5e7bfcf73cf5d18ff13a619834dd1d1ec8576a6e6b84f8cc2294497bfbdcbb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

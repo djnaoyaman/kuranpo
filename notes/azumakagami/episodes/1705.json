@@ -1,0 +1,268 @@
+{
+  "number": 1705,
+  "title": "金星の異変を伝える書状",
+  "sections": [
+    {
+      "date": "十月三日",
+      "heading": "十月三日",
+      "weather": "甲寅",
+      "source_start": 14791,
+      "source_end": 14792,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>天文博士<rt>てんもんはかせ</rt></ruby>の<ruby>資元<rt>すけもと</rt></ruby><ruby>朝臣<rt>あそん</rt></ruby>から、先月十七日付の書状が届いた。金星の異変についての<ruby>勘文<rt>かんもん</rt></ruby>一巻が添えられていた。",
+          "source_ids": [
+            14791,
+            14792
+          ],
+          "source_spans": [
+            {
+              "source_id": 14791,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14792,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「太白」は金星。勘文は専門の知識にもとづく意見書。異変の観測内容は記されない。",
+    "日付は十月三日、干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653\">底本653コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "金星の異変を伝える書状",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月三日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月三日",
+  "date_label": "建久六年（一一九五）十月三日",
+  "summary": "資元朝臣から先月十七日付の書状が届いた。金星の異変の勘文一巻が添えられていた。",
+  "source_start": 14791,
+  "source_end": 14792,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "653右56頁1〜2列、甲寅・資元朝臣・去月十七日・書状参著・太白変・一巻勘文を確認。",
+      "target_snapshot": "versions/1705-01-before.json",
+      "target": "54500ee9aa34f3f23d266c31ebc46987ea09e28eef55e659f7e3a63e6e654cd3",
+      "result_snapshot": "versions/1705-01-after.json",
+      "result_sha256": "54500ee9aa34f3f23d266c31ebc46987ea09e28eef55e659f7e3a63e6e654cd3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着と添付の二文とし、書状の差出人を前文に置く。",
+      "target_snapshot": "versions/1705-02-before.json",
+      "target": "54500ee9aa34f3f23d266c31ebc46987ea09e28eef55e659f7e3a63e6e654cd3",
+      "result_snapshot": "versions/1705-02-after.json",
+      "result_sha256": "2791087a0e1790eaba1ae96b3ad17542cebe2cadab7ed3d1eef0771e64da9ee9"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "去月十七日を九月十七日相当の書状の日付とし到着の十月三日と区別。",
+      "target_snapshot": "versions/1705-03-before.json",
+      "target": "2791087a0e1790eaba1ae96b3ad17542cebe2cadab7ed3d1eef0771e64da9ee9",
+      "result_snapshot": "versions/1705-03-after.json",
+      "result_sha256": "2791087a0e1790eaba1ae96b3ad17542cebe2cadab7ed3d1eef0771e64da9ee9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "太白を金星と訳し、異変の意味と勘文の書式を簡潔な語で添える。",
+      "target_snapshot": "versions/1705-04-before.json",
+      "target": "2791087a0e1790eaba1ae96b3ad17542cebe2cadab7ed3d1eef0771e64da9ee9",
+      "result_snapshot": "versions/1705-04-after.json",
+      "result_sha256": "22c6cbe2c104f3c7606b960c841798d3ad00b9abb21772f8bfcc008ce3ee1ad5"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "異変の観測日を両日付のどちらかに比定せず、正式な日条は三日甲寅と確認。",
+      "target_snapshot": "versions/1705-05-before.json",
+      "target": "22c6cbe2c104f3c7606b960c841798d3ad00b9abb21772f8bfcc008ce3ee1ad5",
+      "result_snapshot": "versions/1705-05-after.json",
+      "result_sha256": "22c6cbe2c104f3c7606b960c841798d3ad00b9abb21772f8bfcc008ce3ee1ad5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "文中の一巻は書状の量ではなく付属の勘文にかける。",
+      "target_snapshot": "versions/1705-06-before.json",
+      "target": "22c6cbe2c104f3c7606b960c841798d3ad00b9abb21772f8bfcc008ce3ee1ad5",
+      "result_snapshot": "versions/1705-06-after.json",
+      "result_sha256": "22c6cbe2c104f3c7606b960c841798d3ad00b9abb21772f8bfcc008ce3ee1ad5"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "書／状の二列の継ぎと添付語「副進」の位置を照合。",
+      "target_snapshot": "versions/1705-07-before.json",
+      "target": "22c6cbe2c104f3c7606b960c841798d3ad00b9abb21772f8bfcc008ce3ee1ad5",
+      "result_snapshot": "versions/1705-07-after.json",
+      "result_sha256": "d87caa424263d202ac570967c855dc01fe7fd03d089db400a625c28c904e22c7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "博士の傍訓・朝臣のアソンと資元の表記を典拠に記録。",
+      "target_snapshot": "versions/1705-08-before.json",
+      "target": "d87caa424263d202ac570967c855dc01fe7fd03d089db400a625c28c904e22c7",
+      "result_snapshot": "versions/1705-08-after.json",
+      "result_sha256": "136b1f30ce2273bbf01d8aec563d93491b485463f7c355c03acfd62bbef9d707"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文を通読し、観測された実際の現象や勘文の内容を補わない。",
+      "target_snapshot": "versions/1705-09-before.json",
+      "target": "136b1f30ce2273bbf01d8aec563d93491b485463f7c355c03acfd62bbef9d707",
+      "result_snapshot": "versions/1705-09-after.json",
+      "result_sha256": "9d918e157377edc4fbd57e3dbfcee32962fed0967c11820e354e69a55ffb9e4b"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列の全字と次の七日戊午、ルビ、書状と添付の数を再確認。",
+      "target_snapshot": "versions/1705-10-before.json",
+      "target": "9d918e157377edc4fbd57e3dbfcee32962fed0967c11820e354e69a55ffb9e4b",
+      "result_snapshot": "versions/1705-10-after.json",
+      "result_sha256": "9d918e157377edc4fbd57e3dbfcee32962fed0967c11820e354e69a55ffb9e4b"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "天文博士",
+      "reading": "てんもんはかせ",
+      "source_id": 14791,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓テンモンバカセ、古代中世の官職名の現代慣用読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "資元",
+      "reading": "すけもと",
+      "source_id": 14791,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓スケモト。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "朝臣",
+      "reading": "あそん",
+      "source_id": 14791,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓アソン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "勘文",
+      "reading": "かんもん",
+      "source_id": 14792,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の勘にカ、文にモン。中世文書語の標準読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14791,
+      "canvas": 653,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 14791,
+      "canvas": 653,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9d918e157377edc4fbd57e3dbfcee32962fed0967c11820e354e69a55ffb9e4b",
+  "image": {
+    "file": "1705-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "天文博士の資元から、金星の異変を記した勘文一巻を添えた書状が届いたという（天文の記事に寄せた想像図）。",
+    "alt": "山影の上の淡い青灰色の空に、一つの明るい星が見える。くらんぽ版『吾妻鏡』第1705話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      653
+    ],
+    "scan_sha256": {
+      "653": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2"
+    },
+    "evidence_file": "1705-facsimile-review.md",
+    "evidence_sha256": "af716235a541ed4c3a6a14e0ddb9b5ee320499d0f0e51a6df63a2401bc90b3c0",
+    "findings": "653右56頁1〜2列、甲寅・資元朝臣・去月十七日・書状参著・太白変・一巻勘文を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3fdc0a4f7874f08c9d1c31d2e583e48c100149d11973c3e904dd481eccc517f1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

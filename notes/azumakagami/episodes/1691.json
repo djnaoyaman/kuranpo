@@ -1,0 +1,242 @@
+{
+  "number": 1691,
+  "title": "御台所、御所へ戻る",
+  "sections": [
+    {
+      "date": "八月十七日",
+      "heading": "八月十七日",
+      "weather": "己巳",
+      "source_start": 14746,
+      "source_end": 14747,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>御台所<rt>みだいどころ</rt></ruby>は御所に戻られた。<ruby>軽服<rt>けいふく</rt></ruby>のため、神事のあいだは別の所にいらしたという。",
+          "source_ids": [
+            14746,
+            14747
+          ],
+          "source_spans": [
+            {
+              "source_id": 14746,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14747,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "軽服は服喪の区分。営中を御所と訳した。滞在先の地名は底本に記されない。",
+    "日付は八月十七日、干支は<ruby>己巳<rt>つちのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/651\">底本651コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>御台所<rt>みだいどころ</rt></ruby>、御所へ戻る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）八月十七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年八月十七日",
+  "date_label": "建久六年（一一九五）八月十七日",
+  "summary": "御台所が御所に戻った。服喪中のため、神事のあいだは別の所に滞在していた。",
+  "source_start": 14746,
+  "source_end": 14747,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "651右52頁4〜5列の己巳、御臺所、營中、御輕服、神事之間、他所を影印と照合。",
+      "target_snapshot": "versions/1691-01-before.json",
+      "target": "59f53c25c1a677fe8dd573465e0f1bbe83421785d996a03fb5a667dc02d6f43c",
+      "result_snapshot": "versions/1691-01-after.json",
+      "result_sha256": "59f53c25c1a677fe8dd573465e0f1bbe83421785d996a03fb5a667dc02d6f43c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰所を先に言い、服喪と別所にいた理由を次の文に置く。",
+      "target_snapshot": "versions/1691-02-before.json",
+      "target": "59f53c25c1a677fe8dd573465e0f1bbe83421785d996a03fb5a667dc02d6f43c",
+      "result_snapshot": "versions/1691-02-after.json",
+      "result_sha256": "1cfb832ce19e46e72a504c63a276b3664622ac9cd3cd0eacb4fc2a803fec56be"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "輕服は服喪区分。喪の相手や滞在期間を具体的な日数に補わない。",
+      "target_snapshot": "versions/1691-03-before.json",
+      "target": "1cfb832ce19e46e72a504c63a276b3664622ac9cd3cd0eacb4fc2a803fec56be",
+      "result_snapshot": "versions/1691-03-after.json",
+      "result_sha256": "1cfb832ce19e46e72a504c63a276b3664622ac9cd3cd0eacb4fc2a803fec56be"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "營中は御所と文中で読みやすく訳し、同定は注の範囲に収めた。",
+      "target_snapshot": "versions/1691-04-before.json",
+      "target": "1cfb832ce19e46e72a504c63a276b3664622ac9cd3cd0eacb4fc2a803fec56be",
+      "result_snapshot": "versions/1691-04-after.json",
+      "result_sha256": "38c401f6d2fb7a5879e09dfbb79f0edea2c4f3ee547e155bdad83b46a934825f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十七日己巳と、十六日戊辰・十九日辛未の区別を確認。",
+      "target_snapshot": "versions/1691-05-before.json",
+      "target": "38c401f6d2fb7a5879e09dfbb79f0edea2c4f3ee547e155bdad83b46a934825f",
+      "result_snapshot": "versions/1691-05-after.json",
+      "result_sha256": "38c401f6d2fb7a5879e09dfbb79f0edea2c4f3ee547e155bdad83b46a934825f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰営中の敬語を戻られたに残し、滞在の敬語も保つ。",
+      "target_snapshot": "versions/1691-06-before.json",
+      "target": "38c401f6d2fb7a5879e09dfbb79f0edea2c4f3ee547e155bdad83b46a934825f",
+      "result_snapshot": "versions/1691-06-after.json",
+      "result_sha256": "4db3e07c38eec18591956bc0768b3740cd7a422c5ed14feca8b48b591bad484d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神／事の列跨ぎを確かめ、神事を軽服に対応する期間として訳した。",
+      "target_snapshot": "versions/1691-07-before.json",
+      "target": "4db3e07c38eec18591956bc0768b3740cd7a422c5ed14feca8b48b591bad484d",
+      "result_snapshot": "versions/1691-07-after.json",
+      "result_sha256": "45dcf4c02a7776afc01fc6b456c6238ceb859b0bc321774333af47df78154c72"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日來と云云を、神事のあいだと伝聞の文末に反映。",
+      "target_snapshot": "versions/1691-08-before.json",
+      "target": "45dcf4c02a7776afc01fc6b456c6238ceb859b0bc321774333af47df78154c72",
+      "result_snapshot": "versions/1691-08-after.json",
+      "result_sha256": "d36760e132615c60d222509f9f5d4dcc7398d5e78fa24694070ff6c90fcc54dc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文の二文、用語注、日付注の情報を通読し、他所を別の所で統一。",
+      "target_snapshot": "versions/1691-09-before.json",
+      "target": "d36760e132615c60d222509f9f5d4dcc7398d5e78fa24694070ff6c90fcc54dc",
+      "result_snapshot": "versions/1691-09-after.json",
+      "result_sha256": "171063bad35bab94bd4c0c4359d63a553b9c93eb1a89728c3fad0191acc6e439"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "底本二列、帰所とその前の滞在の向き、己巳と二件のルビを確認。",
+      "target_snapshot": "versions/1691-10-before.json",
+      "target": "171063bad35bab94bd4c0c4359d63a553b9c93eb1a89728c3fad0191acc6e439",
+      "result_snapshot": "versions/1691-10-after.json",
+      "result_sha256": "171063bad35bab94bd4c0c4359d63a553b9c93eb1a89728c3fad0191acc6e439"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 14746,
+      "canvas": 651,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/651",
+      "source_snapshot": "references/651.jpg",
+      "source_sha256": "3261537cc912b72a4cbdc65f98bb7b4d948da6749dca11d7d054a5a35d045deb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ミダイトコロ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "軽服",
+      "reading": "けいふく",
+      "source_id": 14746,
+      "canvas": 651,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/651",
+      "source_snapshot": "references/651.jpg",
+      "source_sha256": "3261537cc912b72a4cbdc65f98bb7b4d948da6749dca11d7d054a5a35d045deb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ゴケイフクより敬語を除いた語形。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14746,
+      "canvas": 651,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己巳",
+      "reading": "つちのとみ",
+      "source_id": 14746,
+      "canvas": 651,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "171063bad35bab94bd4c0c4359d63a553b9c93eb1a89728c3fad0191acc6e439",
+  "image": {
+    "file": "1691-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "神事のあいだ別の所にいた御台所は、御所に戻られたという（帰参に寄せた想像図）。",
+    "alt": "木の渡り廊下の手前に淡い日が差している。くらんぽ版『吾妻鏡』第1691話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      651
+    ],
+    "scan_sha256": {
+      "651": "3261537cc912b72a4cbdc65f98bb7b4d948da6749dca11d7d054a5a35d045deb"
+    },
+    "evidence_file": "1691-facsimile-review.md",
+    "evidence_sha256": "01e3e2a356d747bf01219e9c83ccd111d4a36e9e728415464fa540f486584b90",
+    "findings": "651右52頁4〜5列の己巳、御臺所、營中、御輕服、神事之間、他所を影印と照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3403389ccf38cd5d1c39b6f38f5d42302bf11f4c0a34e3923d8daee095544f0d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

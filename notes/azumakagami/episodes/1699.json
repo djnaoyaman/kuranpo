@@ -1,0 +1,346 @@
+{
+  "number": 1699,
+  "title": "大和の藤井庄、地頭をめぐる訴えに返書",
+  "sections": [
+    {
+      "date": "九月十八日",
+      "heading": "九月十八日",
+      "weather": "己亥",
+      "source_start": 14770,
+      "source_end": 14773,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>蓮華王院<rt>れんげおういん</rt></ruby>領、<ruby>大和国<rt>やまとのくに</rt></ruby>の<ruby>藤井庄<rt>ふじいのしょう</rt></ruby>のことである。<ruby>岡冠者<rt>おかのかんじゃ</rt></ruby><ruby>頼基<rt>よりもと</rt></ruby>が関東の一族の威勢を頼みに勝手に<ruby>地頭<rt>じとう</rt></ruby>を名乗り、荘園の運営を妨げていると、<ruby>領家<rt>りょうけ</rt></ruby>から訴えがあった。",
+          "source_ids": [
+            14770,
+            14771,
+            14772
+          ],
+          "source_spans": [
+            {
+              "source_id": 14770,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14771,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14772,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この件では、さきの文治年間に<ruby>院宣<rt>いんぜん</rt></ruby>によって頼基の職はすでに停止されている。いま改めて取り上げる事情はないとの趣旨で、この日、返事が出されたという。",
+          "source_ids": [
+            14772,
+            14773
+          ],
+          "source_spans": [
+            {
+              "source_id": 14772,
+              "start": 6,
+              "end": 23
+            },
+            {
+              "source_id": 14773,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「蓮華王院」、比較本には「蓮花王院」とある。院宣は上皇・法皇の命を伝える文書。領家の訴えと返事の趣旨がともに記される。",
+    "日付は九月十八日、干支は<ruby>己亥<rt>つちのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652\">底本652コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "大和の<ruby>藤井庄<rt>ふじいのしょう</rt></ruby>、<ruby>地頭<rt>じとう</rt></ruby>をめぐる訴えに返書",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）九月十八日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年九月十八日",
+  "date_label": "建久六年（一一九五）九月十八日",
+  "summary": "蓮華王院領の藤井庄をめぐる訴えが届いた。文治年間の院宣で職を停止した件だとして返事が出された。",
+  "source_start": 14770,
+  "source_end": 14773,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "652右54頁4〜7列を照合。己亥、蓮華王院領、藤井庄と岡冠者頼基の字形を確認。",
+      "target_snapshot": "versions/1699-01-before.json",
+      "target": "f9ea726aff9aa4a369e5f12d586a2436db0e22a12ab3775abd0cfba25d5f8676",
+      "result_snapshot": "versions/1699-01-after.json",
+      "result_sha256": "f9ea726aff9aa4a369e5f12d586a2436db0e22a12ab3775abd0cfba25d5f8676"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "領家の訴えと、文治年間の院宣を理由とする返事を二段で区別。",
+      "target_snapshot": "versions/1699-02-before.json",
+      "target": "f9ea726aff9aa4a369e5f12d586a2436db0e22a12ab3775abd0cfba25d5f8676",
+      "result_snapshot": "versions/1699-02-after.json",
+      "result_sha256": "27551998bc794b0f47d73b6aa8733710b7712ae5553f9734dbee023c4ff2b71f"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "関東の一族は訴えの表現として示し、地頭を自称する事実までを訴えに帰属させる。",
+      "target_snapshot": "versions/1699-03-before.json",
+      "target": "27551998bc794b0f47d73b6aa8733710b7712ae5553f9734dbee023c4ff2b71f",
+      "result_snapshot": "versions/1699-03-after.json",
+      "result_sha256": "27551998bc794b0f47d73b6aa8733710b7712ae5553f9734dbee023c4ff2b71f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "違乱所務を荘園の運営を妨げとし、地理関係は大和国の藤井庄と書く。",
+      "target_snapshot": "versions/1699-04-before.json",
+      "target": "27551998bc794b0f47d73b6aa8733710b7712ae5553f9734dbee023c4ff2b71f",
+      "result_snapshot": "versions/1699-04-after.json",
+      "result_sha256": "d916b47fe39bb594a32610cf1a61cbf4081d65474faf782b89a2ed3f11be8c9f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "干支の読み、華と花、文治年中・今日の時点を対照。",
+      "target_snapshot": "versions/1699-05-before.json",
+      "target": "d916b47fe39bb594a32610cf1a61cbf4081d65474faf782b89a2ed3f11be8c9f",
+      "result_snapshot": "versions/1699-05-after.json",
+      "result_sha256": "d916b47fe39bb594a32610cf1a61cbf4081d65474faf782b89a2ed3f11be8c9f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "停止されていたのは頼基の職と代名詞を補い、旧処置と当日の返書を明確にする。",
+      "target_snapshot": "versions/1699-06-before.json",
+      "target": "d916b47fe39bb594a32610cf1a61cbf4081d65474faf782b89a2ed3f11be8c9f",
+      "result_snapshot": "versions/1699-06-after.json",
+      "result_sha256": "8ecdc62994df23a7de837d824e38e95df6c6baee96b7e5a1a6e88cec29c1c2d1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "領家訴までを第一段とし、此事以下に残りを集める。",
+      "target_snapshot": "versions/1699-07-before.json",
+      "target": "8ecdc62994df23a7de837d824e38e95df6c6baee96b7e5a1a6e88cec29c1c2d1",
+      "result_snapshot": "versions/1699-07-after.json",
+      "result_sha256": "16613d3487e403b69aab34a11399c8771c4241e65e9a11808227c269a91248e4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "子細は事情。返事に具体の処罰を加えない。",
+      "target_snapshot": "versions/1699-08-before.json",
+      "target": "16613d3487e403b69aab34a11399c8771c4241e65e9a11808227c269a91248e4",
+      "result_snapshot": "versions/1699-08-after.json",
+      "result_sha256": "90753ad1c4f6c5da8df06abe3c05c6ff1191247abab31be56c453ade63cc0a37"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "訴えと返事の両者を通読し、両文書の文面が直接引用されていないことを確認。",
+      "target_snapshot": "versions/1699-09-before.json",
+      "target": "90753ad1c4f6c5da8df06abe3c05c6ff1191247abab31be56c453ade63cc0a37",
+      "result_snapshot": "versions/1699-09-after.json",
+      "result_sha256": "2b90523cad6b70a965223636f87b3a0adcc88404fcbc085c58a4d84d23b8ba4a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列の字長・前後日条、固有名と地名の典拠を再照合。",
+      "target_snapshot": "versions/1699-10-before.json",
+      "target": "2b90523cad6b70a965223636f87b3a0adcc88404fcbc085c58a4d84d23b8ba4a",
+      "result_snapshot": "versions/1699-10-after.json",
+      "result_sha256": "2b90523cad6b70a965223636f87b3a0adcc88404fcbc085c58a4d84d23b8ba4a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "蓮華王院",
+      "reading": "れんげおういん",
+      "source_id": 14770,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓レンゲ、寺院名の慣用読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "大和国",
+      "reading": "やまとのくに",
+      "source_id": 14770,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "藤井庄",
+      "reading": "ふじいのしょう",
+      "source_id": 14770,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓フジイ、シヤウに荘園名の接続助詞を補う。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "岡冠者",
+      "reading": "おかのかんじゃ",
+      "source_id": 14770,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヲカ、次列クワンジヤ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "頼基",
+      "reading": "よりもと",
+      "source_id": 14771,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨリモト。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "地頭",
+      "reading": "じとう",
+      "source_id": 14771,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本頭にトウと中世の役職の慣用読み。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "領家",
+      "reading": "りょうけ",
+      "source_id": 14772,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓リヤウケ、同音慣用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "院宣",
+      "reading": "いんぜん",
+      "source_id": 14772,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓インゼン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14770,
+      "canvas": 652,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己亥",
+      "reading": "つちのとい",
+      "source_id": 14770,
+      "canvas": 652,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "2b90523cad6b70a965223636f87b3a0adcc88404fcbc085c58a4d84d23b8ba4a",
+  "image": {
+    "file": "1699-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大和の藤井庄で地頭をめぐる訴えがあったという（荘園に寄せた想像図）。",
+    "alt": "遠くの丘を背に、低い草地の境に木の列が続いている。くらんぽ版『吾妻鏡』第1699話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      652
+    ],
+    "scan_sha256": {
+      "652": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104"
+    },
+    "evidence_file": "1699-facsimile-review.md",
+    "evidence_sha256": "932192fc70d16cdb055d50c2e6a3a5cbb5d6aacd0c80c698f960636801a573dd",
+    "findings": "652右54頁4〜7列を照合。己亥、蓮華王院領、藤井庄と岡冠者頼基の字形を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "60a7f64d007adababf548bb1508a84ddb82c4e8d35a3b629f46d999e4d4eb948",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

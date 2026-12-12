@@ -1,0 +1,224 @@
+{
+  "number": 1712,
+  "title": "貢馬三頭、明け方に出立",
+  "sections": [
+    {
+      "date": "十月二十日",
+      "heading": "十月二十日",
+      "weather": "壬申",
+      "source_start": 14820,
+      "source_end": 14820,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "重ねて<ruby>貢馬<rt>くめ</rt></ruby>三頭が京へ送られた。この日の明け方に出立したという。",
+          "source_ids": [
+            14820
+          ],
+          "source_spans": [
+            {
+              "source_id": 14820,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "貢馬は献上する馬。十月八日に記された八頭に続き、この日には三頭が送られた。",
+    "刊本と国書データベース翻刻は壬申。十一日の壬戌からの暦日の順では辛未に当たる。",
+    "日付は十月二十日、刊本の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654\">底本654コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>貢馬<rt>くめ</rt></ruby>三頭、明け方に出立",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月二十日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月二十日",
+  "date_label": "建久六年（一一九五）十月二十日",
+  "summary": "貢馬三頭が重ねて京に送られ、この日の明け方に出立したという。",
+  "source_start": 14820,
+  "source_end": 14820,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "654右58頁6列の廿日、壬申、貢馬三疋、重、京都、今暁、進發を照合。",
+      "target_snapshot": "versions/1712-01-before.json",
+      "target": "51b14247c7b1f04c57eb4026ce187faf0f9697cdb6eecd056c76362fdd07b208",
+      "result_snapshot": "versions/1712-01-after.json",
+      "result_sha256": "51b14247c7b1f04c57eb4026ce187faf0f9697cdb6eecd056c76362fdd07b208"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "発送の内容と出発時刻を二文に分ける。",
+      "target_snapshot": "versions/1712-02-before.json",
+      "target": "51b14247c7b1f04c57eb4026ce187faf0f9697cdb6eecd056c76362fdd07b208",
+      "result_snapshot": "versions/1712-02-after.json",
+      "result_sha256": "09fd335c9bd3a3df649133ffcac3d77b70b3eb9f94732be603154f6c2d1b6d77"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "重を残し、十月八日の八頭と今回三頭を区別。",
+      "target_snapshot": "versions/1712-03-before.json",
+      "target": "09fd335c9bd3a3df649133ffcac3d77b70b3eb9f94732be603154f6c2d1b6d77",
+      "result_snapshot": "versions/1712-03-after.json",
+      "result_sha256": "09fd335c9bd3a3df649133ffcac3d77b70b3eb9f94732be603154f6c2d1b6d77"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "進発を出立とし、今暁をこの日の明け方とした。",
+      "target_snapshot": "versions/1712-04-before.json",
+      "target": "09fd335c9bd3a3df649133ffcac3d77b70b3eb9f94732be603154f6c2d1b6d77",
+      "result_snapshot": "versions/1712-04-after.json",
+      "result_sha256": "f58bdb730447a8cd97141abc68f13cd44605ab896dd9dcf333b3381a65cd7f9d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本壬申と暦順辛未の異同を注記。",
+      "target_snapshot": "versions/1712-05-before.json",
+      "target": "f58bdb730447a8cd97141abc68f13cd44605ab896dd9dcf333b3381a65cd7f9d",
+      "result_snapshot": "versions/1712-05-after.json",
+      "result_sha256": "f58bdb730447a8cd97141abc68f13cd44605ab896dd9dcf333b3381a65cd7f9d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "京へ向かうことと出立を示し、到着までを訳し込まない。",
+      "target_snapshot": "versions/1712-06-before.json",
+      "target": "f58bdb730447a8cd97141abc68f13cd44605ab896dd9dcf333b3381a65cd7f9d",
+      "result_snapshot": "versions/1712-06-after.json",
+      "result_sha256": "ffb9f59a51fdde5ff8b0cdce313fca7ded8a1fa3040cc151043815da6665713f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字疋と現代の単位頭、貢馬の傍訓を照合。",
+      "target_snapshot": "versions/1712-07-before.json",
+      "target": "ffb9f59a51fdde5ff8b0cdce313fca7ded8a1fa3040cc151043815da6665713f",
+      "result_snapshot": "versions/1712-07-after.json",
+      "result_sha256": "f1c478757b070d7aced0d17866291ea5fb93aff64e640ccaeaf274905d287298"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "派遣の者の名や馬の色は本文に加えない。",
+      "target_snapshot": "versions/1712-08-before.json",
+      "target": "f1c478757b070d7aced0d17866291ea5fb93aff64e640ccaeaf274905d287298",
+      "result_snapshot": "versions/1712-08-after.json",
+      "result_sha256": "360475fefbd530258e7ec0923eaed4b779e87b6991d52d567bf922fd9a1fcae0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二文と日付注を通読し、今暁を執筆日不詳の時刻にしない。",
+      "target_snapshot": "versions/1712-09-before.json",
+      "target": "360475fefbd530258e7ec0923eaed4b779e87b6991d52d567bf922fd9a1fcae0",
+      "result_snapshot": "versions/1712-09-after.json",
+      "result_sha256": "1128bc6741371e31a0b7f9189d3c3c88eb3e607b733add7af9ebbb476873bcb2"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一列全字と次の持仏堂造営の日条を再確認。",
+      "target_snapshot": "versions/1712-10-before.json",
+      "target": "1128bc6741371e31a0b7f9189d3c3c88eb3e607b733add7af9ebbb476873bcb2",
+      "result_snapshot": "versions/1712-10-after.json",
+      "result_sha256": "1128bc6741371e31a0b7f9189d3c3c88eb3e607b733add7af9ebbb476873bcb2"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "貢馬",
+      "reading": "くめ",
+      "source_id": 14820,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓クメ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14820,
+      "canvas": 654,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 14820,
+      "canvas": 654,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "1128bc6741371e31a0b7f9189d3c3c88eb3e607b733add7af9ebbb476873bcb2",
+  "image": {
+    "file": "1712-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "三頭の貢馬が京へ送られ、この日の明け方に出立したという（出立に寄せた想像図）。",
+    "alt": "低い軒から明け方の光が差し、土の道に斜めの影が伸びる。くらんぽ版『吾妻鏡』第1712話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      654
+    ],
+    "scan_sha256": {
+      "654": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a"
+    },
+    "evidence_file": "1712-facsimile-review.md",
+    "evidence_sha256": "ea2fda5dd0d40669be32139a52209a39b035450ec9d6b53741ec30686078d34b",
+    "findings": "654右58頁6列の廿日、壬申、貢馬三疋、重、京都、今暁、進發を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9c718625345c8f662ee3389e2c4a76a64a1298945ac1e13eab673965e3b599b7",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

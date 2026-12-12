@@ -1,0 +1,431 @@
+{
+  "number": 1703,
+  "title": "鷹狩の禁令、秀衡の後家へのいたわり",
+  "sections": [
+    {
+      "date": "九月二十九日",
+      "heading": "九月二十九日",
+      "weather": "庚戌",
+      "source_start": 14781,
+      "source_end": 14785,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鷹狩<rt>たかがり</rt></ruby>をやめるよう、諸国の<ruby>御家人<rt>ごけにん</rt></ruby>に仰せがあった。この厳しい定めに背いた者には罰を科す。ただし、神社の<ruby>供税<rt>くぜい</rt></ruby>と<ruby>贄鷹<rt>にえたか</rt></ruby>は、禁止の及ぶところではない。",
+          "source_ids": [
+            14781,
+            14782,
+            14783
+          ],
+          "source_spans": [
+            {
+              "source_id": 14781,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14782,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14783,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また、亡くなった<ruby>秀衡<rt>ひでひら</rt></ruby><ruby>入道<rt>にゅうどう</rt></ruby>の<ruby>後家<rt>ごけ</rt></ruby>はいまも存命なので、特にいたわるよう、<ruby>葛西<rt>かさい</rt></ruby><ruby>兵衛尉<rt>ひょうえのじょう</rt></ruby><ruby>清重<rt>きよしげ</rt></ruby>と<ruby>伊沢<rt>いざわ</rt></ruby><ruby>左近将監<rt>さこんのしょうげん</rt></ruby>らに仰せつけられたという。この二人が<ruby>奥州<rt>おうしゅう</rt></ruby>の<ruby>惣奉行<rt>そうぶぎょう</rt></ruby>を務めていたためである。",
+          "source_ids": [
+            14783,
+            14784,
+            14785
+          ],
+          "source_spans": [
+            {
+              "source_id": 14783,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "source_id": 14784,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14785,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「供税」は神社に供える費用・物資を指す。「贄鷹」は傍訓を現代仮名にして残した。",
+    "来歴の項は刊本の「又」から始まる。伊沢左近将監についてこの条は実名を書かず、葛西清重と二人の奥州惣奉行として記す。",
+    "日付は九月二十九日、干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652\">底本652コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鷹狩<rt>たかがり</rt></ruby>の禁令、<ruby>秀衡<rt>ひでひら</rt></ruby>の<ruby>後家<rt>ごけ</rt></ruby>へのいたわり",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）九月二十九日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年九月二十九日",
+  "date_label": "建久六年（一一九五）九月二十九日",
+  "summary": "諸国の御家人に鷹狩が禁じられた。神社の供税・贄鷹を除く規定と、秀衡の後家をいたわる別件が記される。",
+  "source_start": 14781,
+  "source_end": 14785,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "652左55頁3〜7列、庚戌・停止鷹狩・供税と贄鷹・又・両人惣奉行を影印に照合。",
+      "target_snapshot": "versions/1703-01-before.json",
+      "target": "c77574d15604321fa153d6163209e09d730fd84ec2ef8fcfa3e959829366e92e",
+      "result_snapshot": "versions/1703-01-after.json",
+      "result_sha256": "c77574d15604321fa153d6163209e09d730fd84ec2ef8fcfa3e959829366e92e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鷹狩の禁令・例外と、後家への配慮の二段を分ける。",
+      "target_snapshot": "versions/1703-02-before.json",
+      "target": "c77574d15604321fa153d6163209e09d730fd84ec2ef8fcfa3e959829366e92e",
+      "result_snapshot": "versions/1703-02-after.json",
+      "result_sha256": "b3656db1d2f9ad21614a18eebcce1ff3982b667c13e9c0ea1f387bd4298db913"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "罰の具体的な内容を付け足さず、供税・贄鷹を並列する例外として保持。",
+      "target_snapshot": "versions/1703-03-before.json",
+      "target": "b3656db1d2f9ad21614a18eebcce1ff3982b667c13e9c0ea1f387bd4298db913",
+      "result_snapshot": "versions/1703-03-after.json",
+      "result_sha256": "b3656db1d2f9ad21614a18eebcce1ff3982b667c13e9c0ea1f387bd4298db913"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "又から別件に移り、後家が存命なのでいたわるように、という命とした。",
+      "target_snapshot": "versions/1703-04-before.json",
+      "target": "b3656db1d2f9ad21614a18eebcce1ff3982b667c13e9c0ea1f387bd4298db913",
+      "result_snapshot": "versions/1703-04-after.json",
+      "result_sha256": "f29c6b7fc930081de18517ca35e18cd3241b91d46db07f2bc3ca234f395ad03f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "九月二十九日の庚戌を確認し、次の十月大を独立させる。",
+      "target_snapshot": "versions/1703-05-before.json",
+      "target": "f29c6b7fc930081de18517ca35e18cd3241b91d46db07f2bc3ca234f395ad03f",
+      "result_snapshot": "versions/1703-05-after.json",
+      "result_sha256": "f29c6b7fc930081de18517ca35e18cd3241b91d46db07f2bc3ca234f395ad03f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "後家の固有名、贄鷹の扱いの細部、鷹狩の時期や細則の説明を加えない。",
+      "target_snapshot": "versions/1703-06-before.json",
+      "target": "f29c6b7fc930081de18517ca35e18cd3241b91d46db07f2bc3ca234f395ad03f",
+      "result_snapshot": "versions/1703-06-after.json",
+      "result_sha256": "a867096cb8336129f64b88000a68c3e818d0802a21177778d05357464fe20cfe"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の「于今」と比較本の返り点の差を確認し、二件の係りを整理。",
+      "target_snapshot": "versions/1703-07-before.json",
+      "target": "a867096cb8336129f64b88000a68c3e818d0802a21177778d05357464fe20cfe",
+      "result_snapshot": "versions/1703-07-after.json",
+      "result_sha256": "ae778384c07700a002156dda5628129862111dbc630b361196995fba7779b362"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "葛西兵衛尉清重と伊沢左近将監、末尾の両人者を照合し、伊沢の実名を補わない。",
+      "target_snapshot": "versions/1703-08-before.json",
+      "target": "ae778384c07700a002156dda5628129862111dbc630b361196995fba7779b362",
+      "result_snapshot": "versions/1703-08-after.json",
+      "result_sha256": "0286d82f827edce73339c68c8649b9e7fdf3ca213755d1c017082e410e3ad094"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供税・贄鷹のルビと前日との記事の違いを通読した。",
+      "target_snapshot": "versions/1703-09-before.json",
+      "target": "0286d82f827edce73339c68c8649b9e7fdf3ca213755d1c017082e410e3ad094",
+      "result_snapshot": "versions/1703-09-after.json",
+      "result_sha256": "5001857ec56e6fdff87af591e510563d53ea08cb9cde6dbafd09a28c2fc83aad"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列の両案件、又の位置、次の月見出しとすべての字を再照合。",
+      "target_snapshot": "versions/1703-10-before.json",
+      "target": "5001857ec56e6fdff87af591e510563d53ea08cb9cde6dbafd09a28c2fc83aad",
+      "result_snapshot": "versions/1703-10-after.json",
+      "result_sha256": "5001857ec56e6fdff87af591e510563d53ea08cb9cde6dbafd09a28c2fc83aad"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鷹狩",
+      "reading": "たかがり",
+      "source_id": 14781,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓タカガリ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 14781,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本のケ、既刊の武家身分称。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "供税",
+      "reading": "くぜい",
+      "source_id": 14782,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓は税にゼイ、供物にあてる税の歴史語の慣用読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "贄鷹",
+      "reading": "にえたか",
+      "source_id": 14782,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ニヱタカの現代仮名。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "秀衡",
+      "reading": "ひでひら",
+      "source_id": 14783,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヒデヒラ。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "入道",
+      "reading": "にゅうどう",
+      "source_id": 14783,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "既出の出家後の称。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "後家",
+      "reading": "ごけ",
+      "source_id": 14783,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ゴケ。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "葛西",
+      "reading": "かさい",
+      "source_id": 14784,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓カサイ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "兵衛尉",
+      "reading": "ひょうえのじょう",
+      "source_id": 14784,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "前出の官称と刊本傍訓を照合。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "清重",
+      "reading": "きよしげ",
+      "source_id": 14784,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓キヨシゲ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "伊沢",
+      "reading": "いざわ",
+      "source_id": 14784,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓イザワ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "左近将監",
+      "reading": "さこんのしょうげん",
+      "source_id": 14785,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "左／近将監の続きと刊本シヤウゲン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "奥州",
+      "reading": "おうしゅう",
+      "source_id": 14785,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "奥州の国・地方名としての定着読み。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "惣奉行",
+      "reading": "そうぶぎょう",
+      "source_id": 14785,
+      "canvas": 652,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/652",
+      "source_snapshot": "references/652.jpg",
+      "source_sha256": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本惣にソウ、奉にブ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14781,
+      "canvas": 652,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 14781,
+      "canvas": 652,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5001857ec56e6fdff87af591e510563d53ea08cb9cde6dbafd09a28c2fc83aad",
+  "image": {
+    "file": "1703-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "諸国の御家人に鷹狩をやめるよう仰せがあったという（鷹狩の禁令に寄せた想像図）。",
+    "alt": "木から伸びる枝に、翼をたたんだ一羽の鷹がとまっている。くらんぽ版『吾妻鏡』第1703話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      652
+    ],
+    "scan_sha256": {
+      "652": "8912b63a790aab0a44bab96790315922a8cf9b10b70ceaf8a86c47fa7d366104"
+    },
+    "evidence_file": "1703-facsimile-review.md",
+    "evidence_sha256": "035a1a9fbb13beff6ba6eeac10427d356ceba5948df8ce94b91512eb20597893",
+    "findings": "652左55頁3〜7列、庚戌・停止鷹狩・供税と贄鷹・又・両人惣奉行を影印に照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3fdc0a4f7874f08c9d1c31d2e583e48c100149d11973c3e904dd481eccc517f1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

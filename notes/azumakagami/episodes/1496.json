@@ -1,0 +1,291 @@
+{
+  "number": 1496,
+  "title": "由比の浦で氏家五郎の笠懸を見る",
+  "sections": [
+    {
+      "date": "四月十六日",
+      "heading": "四月十六日",
+      "weather": "丁未",
+      "source_start": 13669,
+      "source_end": 13671,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>由比<rt>ゆい</rt></ruby>の浦にお出ましになり、<ruby>笠懸<rt>かさがけ</rt></ruby>の勝負が行われた。",
+          "source_ids": [
+            13669
+          ],
+          "source_spans": [
+            {
+              "source_id": 13669,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>氏家<rt>うじえ</rt></ruby>五郎は長く国もとにいたが、このところ参上していた。そこで五郎を呼び加えて、並外れた弓の技をご覧になろうというのだった。",
+          "source_ids": [
+            13669,
+            13670,
+            13671
+          ],
+          "source_spans": [
+            {
+              "source_id": 13669,
+              "start": 19,
+              "end": 20
+            },
+            {
+              "source_id": 13670,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13671,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "ほかの人々もその場に参じた。",
+          "source_ids": [
+            13671
+          ],
+          "source_spans": [
+            {
+              "source_id": 13671,
+              "start": 5,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は氏家五郎が久しく「在國」していたと記す。国もとの地名と、同じ場に参じた人々の役は記されない。",
+    "四月十六日の干支は<ruby>丁未<rt>ひのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602\">底本602コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603\">底本603コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>由比<rt>ゆい</rt></ruby>の浦で<ruby>氏家<rt>うじえ</rt></ruby>五郎の<ruby>笠懸<rt>かさがけ</rt></ruby>を見る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）四月十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年四月十六日",
+  "date_label": "建久五年（一一九四）四月十六日",
+  "summary": "由比の浦で笠懸の勝負が行われ、並外れた弓の技を見ようと氏家五郎が呼び加えられた。",
+  "source_start": 13669,
+  "source_end": 13671,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "602左62頁12列と603右63頁1〜2列を実見。十六日丁未、由比浦、笠懸、氏家五郎、抜群射芸を確認。",
+      "target_snapshot": "versions/1496-01-before.json",
+      "target": "a3239f27ed67e9a41b8a6f9591eafc2fc196379f9e216bba56bfd237a2cb5dd9",
+      "result_snapshot": "versions/1496-01-after.json",
+      "result_sha256": "a3239f27ed67e9a41b8a6f9591eafc2fc196379f9e216bba56bfd237a2cb5dd9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "笠懸の場、氏家五郎が招かれた理由、人々の列席を三段にした。",
+      "target_snapshot": "versions/1496-02-before.json",
+      "target": "a3239f27ed67e9a41b8a6f9591eafc2fc196379f9e216bba56bfd237a2cb5dd9",
+      "result_snapshot": "versions/1496-02-after.json",
+      "result_sha256": "8b25e0eaa9098981211a2ba371e2679f16b1c49bacc9a43554a1d58183badf78"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "602末の是から603頭の氏家に続き、頁境界で日条を切らないことを確認した。",
+      "target_snapshot": "versions/1496-03-before.json",
+      "target": "8b25e0eaa9098981211a2ba371e2679f16b1c49bacc9a43554a1d58183badf78",
+      "result_snapshot": "versions/1496-03-after.json",
+      "result_sha256": "8b25e0eaa9098981211a2ba371e2679f16b1c49bacc9a43554a1d58183badf78"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "在國は国もとにいたと訳し、所領の所在地と競技で実際に射た順を推定しない。",
+      "target_snapshot": "versions/1496-04-before.json",
+      "target": "8b25e0eaa9098981211a2ba371e2679f16b1c49bacc9a43554a1d58183badf78",
+      "result_snapshot": "versions/1496-04-after.json",
+      "result_sha256": "2744b555bba905b27589e92acb15d1d502007bf7a4d30ecc71ff7145a39f9300"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "抜群射藝をご覧になるための召し加えと、諸人同參の二種類の参加を区別した。",
+      "target_snapshot": "versions/1496-05-before.json",
+      "target": "2744b555bba905b27589e92acb15d1d502007bf7a4d30ecc71ff7145a39f9300",
+      "result_snapshot": "versions/1496-05-after.json",
+      "result_sha256": "2744b555bba905b27589e92acb15d1d502007bf7a4d30ecc71ff7145a39f9300"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "後半は「そこで五郎を呼び加えて」として、期間・参上・召された理由を自然につないだ。",
+      "target_snapshot": "versions/1496-06-before.json",
+      "target": "2744b555bba905b27589e92acb15d1d502007bf7a4d30ecc71ff7145a39f9300",
+      "result_snapshot": "versions/1496-06-after.json",
+      "result_sha256": "ee9bf1df83852ad32a70eaf61bdbd1a4b416d1f31df926ef3c251029b9f68f37"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "由比ユイ、笠懸カサガケ、氏家ウジエと六十干支表の丁未を照合した。",
+      "target_snapshot": "versions/1496-07-before.json",
+      "target": "ee9bf1df83852ad32a70eaf61bdbd1a4b416d1f31df926ef3c251029b9f68f37",
+      "result_snapshot": "versions/1496-07-after.json",
+      "result_sha256": "c2e2cd6d7cb949a1803171ca7439d14023e0f023b2c346032c9157380a08a68f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に浦と氏家五郎を示し、そのほかの出席者の役が分からないことを注で示した。",
+      "target_snapshot": "versions/1496-08-before.json",
+      "target": "c2e2cd6d7cb949a1803171ca7439d14023e0f023b2c346032c9157380a08a68f",
+      "result_snapshot": "versions/1496-08-after.json",
+      "result_sha256": "21d151f3c694a90ae6f8de986a82b329ad184d583099ed0675a660887c49f848"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "視察した個人名、競技の勝者や列席者全員が射手だったという断定を避けた。",
+      "target_snapshot": "versions/1496-09-before.json",
+      "target": "21d151f3c694a90ae6f8de986a82b329ad184d583099ed0675a660887c49f848",
+      "result_snapshot": "versions/1496-09-after.json",
+      "result_sha256": "abf647ae7ae0fc0cd6eedff1a317a00c0338243033dfc4ca77bf9e9086689fdb"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列52字を最終稿と照合し、頁またぎと諸人同參の始まりを確かめた。",
+      "target_snapshot": "versions/1496-10-before.json",
+      "target": "abf647ae7ae0fc0cd6eedff1a317a00c0338243033dfc4ca77bf9e9086689fdb",
+      "result_snapshot": "versions/1496-10-after.json",
+      "result_sha256": "abf647ae7ae0fc0cd6eedff1a317a00c0338243033dfc4ca77bf9e9086689fdb"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "由比",
+      "reading": "ゆい",
+      "source_id": 13669,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ユイを確かめた。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "笠懸",
+      "reading": "かさがけ",
+      "source_id": 13669,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カサガケを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "氏家",
+      "reading": "うじえ",
+      "source_id": 13670,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ウジエを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13669,
+      "canvas": 602,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁未",
+      "reading": "ひのとひつじ",
+      "source_id": 13669,
+      "canvas": 602,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "abf647ae7ae0fc0cd6eedff1a317a00c0338243033dfc4ca77bf9e9086689fdb",
+  "image": {
+    "file": "1496-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "由比の浦で笠懸が行われた（浜辺の想像図）。",
+    "alt": "波打ち際に長い弓を持つ馬上の人がいて、浜の端に小さな人影が見える。くらんぽ版『吾妻鏡』第1496話の挿絵",
+    "focus_y": 0.61
+  },
+  "scan_verification": {
+    "scans": [
+      602,
+      603
+    ],
+    "scan_sha256": {
+      "602": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "603": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9"
+    },
+    "evidence_file": "1496-facsimile-review.md",
+    "evidence_sha256": "32bfd7ffb7b46aafe264d75c7a7f3ec1ce0a346a763afaa12efd810429a5b766",
+    "findings": "602左62頁12列と603右63頁1〜2列を実見。十六日丁未、由比浦、笠懸、氏家五郎、抜群射芸を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d4ed48718a9dcd9f85d22ae667395716f584a3c3c41f5fd6c18a3a3c60e66e02",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

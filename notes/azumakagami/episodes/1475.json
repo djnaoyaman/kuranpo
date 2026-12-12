@@ -1,0 +1,223 @@
+{
+  "number": 1475,
+  "title": "御台所、二所から戻る",
+  "sections": [
+    {
+      "date": "二月三日",
+      "heading": "二月三日",
+      "weather": "乙未",
+      "source_start": 13621,
+      "source_end": 13621,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>御台所<rt>みだいどころ</rt></ruby>は、二所からお戻りになった。",
+          "source_ids": [
+            13621
+          ],
+          "source_spans": [
+            {
+              "source_id": 13621,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "前の正月二十九日条では、御台所が伊豆と箱根の両権現に幣を奉るために出発したとある。この二月三日条には「二所」とある。",
+    "二月三日の干支は<ruby>乙未<rt>きのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/600\">底本600コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>御台所<rt>みだいどころ</rt></ruby>、二所から戻る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）二月三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年二月三日",
+  "date_label": "建久五年（一一九四）二月三日",
+  "summary": "御台所が、二所からお戻りになった。",
+  "source_start": 13621,
+  "source_end": 13621,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "600左58頁12列で三日乙未、御臺所、自二所、令還著給を実見し、前列の云云と分けた。",
+      "target_snapshot": "versions/1475-01-before.json",
+      "target": "14d9183b4c7f6781b5d3dfdea8d800334168a36d3559bfc961004115de1c2fd2",
+      "result_snapshot": "versions/1475-01-after.json",
+      "result_sha256": "14d9183b4c7f6781b5d3dfdea8d800334168a36d3559bfc961004115de1c2fd2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰着を一文・一段にして、出発の記述や奉幣の経緯を本文の外に置いた。",
+      "target_snapshot": "versions/1475-02-before.json",
+      "target": "14d9183b4c7f6781b5d3dfdea8d800334168a36d3559bfc961004115de1c2fd2",
+      "result_snapshot": "versions/1475-02-after.json",
+      "result_sha256": "f69518236bab6f02b9d2a3c2858241c8d04cf79c88d5b5e94bb0dedb362c4022"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "自二所の起点と、令還著給の主語が御台所であることを翻刻と刻字の双方で確認した。",
+      "target_snapshot": "versions/1475-03-before.json",
+      "target": "f69518236bab6f02b9d2a3c2858241c8d04cf79c88d5b5e94bb0dedb362c4022",
+      "result_snapshot": "versions/1475-03-after.json",
+      "result_sha256": "f69518236bab6f02b9d2a3c2858241c8d04cf79c88d5b5e94bb0dedb362c4022"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "還著給を「お戻りになった」とし、到着した場所や同行者を補わなかった。",
+      "target_snapshot": "versions/1475-04-before.json",
+      "target": "f69518236bab6f02b9d2a3c2858241c8d04cf79c88d5b5e94bb0dedb362c4022",
+      "result_snapshot": "versions/1475-04-after.json",
+      "result_sha256": "a3f2f71ec65d56ddcd354520f8aee8e0eeb609ef5bbd7ca9bbf88ef7f2e29439"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "正月二十九日の伊豆・箱根の記事と二月三日の本文は別の箇所。ここには所在地名の再掲がない。",
+      "target_snapshot": "versions/1475-05-before.json",
+      "target": "a3f2f71ec65d56ddcd354520f8aee8e0eeb609ef5bbd7ca9bbf88ef7f2e29439",
+      "result_snapshot": "versions/1475-05-after.json",
+      "result_sha256": "a3f2f71ec65d56ddcd354520f8aee8e0eeb609ef5bbd7ca9bbf88ef7f2e29439"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「二所から」のあとに地名の挿入を置かず、起点から行動へ短くつないだ。",
+      "target_snapshot": "versions/1475-06-before.json",
+      "target": "a3f2f71ec65d56ddcd354520f8aee8e0eeb609ef5bbd7ca9bbf88ef7f2e29439",
+      "result_snapshot": "versions/1475-06-after.json",
+      "result_sha256": "bee0a197f3356517bf3b77ab491d42ba132689bb81dde69da0b92334eef621fa"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字のミダイドコロと乙未の国立国会図書館表を確認し、本文の御台所と訳注の干支に反映した。",
+      "target_snapshot": "versions/1475-07-before.json",
+      "target": "bee0a197f3356517bf3b77ab491d42ba132689bb81dde69da0b92334eef621fa",
+      "result_snapshot": "versions/1475-07-after.json",
+      "result_sha256": "620569185ed2990f88b4d3f86abec30880a93c46e691b2e71502d403767cfd66"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で御台所と帰着を伝え、前の旅との接点は注にまとめた。",
+      "target_snapshot": "versions/1475-08-before.json",
+      "target": "620569185ed2990f88b4d3f86abec30880a93c46e691b2e71502d403767cfd66",
+      "result_snapshot": "versions/1475-08-after.json",
+      "result_sha256": "9f76843c937d8986aa98d9d5f5d9061b6c16a4a5f25a832ade58a8337216898c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二所を前条への案内にとどめ、個々の奉幣が完了したかは書き足さなかった。",
+      "target_snapshot": "versions/1475-09-before.json",
+      "target": "9f76843c937d8986aa98d9d5f5d9061b6c16a4a5f25a832ade58a8337216898c",
+      "result_snapshot": "versions/1475-09-after.json",
+      "result_sha256": "dc3013ea29b45083e559eca79a959885f8badda506448d8da04f1505e93192ef"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "対象列を原本と読み合わせ、前の元服と次の江間殿邸の記事をこの日条に混ぜていない。",
+      "target_snapshot": "versions/1475-10-before.json",
+      "target": "dc3013ea29b45083e559eca79a959885f8badda506448d8da04f1505e93192ef",
+      "result_snapshot": "versions/1475-10-after.json",
+      "result_sha256": "dc3013ea29b45083e559eca79a959885f8badda506448d8da04f1505e93192ef"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 13621,
+      "canvas": 600,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/600",
+      "source_snapshot": "references/600.jpg",
+      "source_sha256": "aa5a0d9d82fe3a4d7f3b0643f48eefa4f17efba659a2d60dfe90d90f88720c36",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の御臺所に添えたミダイドコロを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13621,
+      "canvas": 600,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙未",
+      "reading": "きのとひつじ",
+      "source_id": 13621,
+      "canvas": 600,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "dc3013ea29b45083e559eca79a959885f8badda506448d8da04f1505e93192ef",
+  "image": {
+    "file": "1475-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御台所は二所から戻った（帰着の想像図）。",
+    "alt": "木の庇から見た庭で、旅装の人たちが板塀の内へ歩いていく。くらんぽ版『吾妻鏡』第1475話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      600
+    ],
+    "scan_sha256": {
+      "600": "aa5a0d9d82fe3a4d7f3b0643f48eefa4f17efba659a2d60dfe90d90f88720c36"
+    },
+    "evidence_file": "1475-facsimile-review.md",
+    "evidence_sha256": "71cabade66552b9f5aea4093b88cf93aab8dfd0c44c9e2c97ec31ce63006a92d",
+    "findings": "600左58頁12列で三日乙未、御臺所、自二所、令還著給を実見し、前列の云云と分けた。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "89f1d3c4a1ba3ce97d0179c64b34950b6fc3d6556824558e1fecdb370b6f0550",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,223 @@
+{
+  "number": 1477,
+  "title": "将軍家、鶴岡の臨時祭に参る",
+  "sections": [
+    {
+      "date": "二月十一日",
+      "heading": "二月十一日",
+      "weather": "癸卯",
+      "source_start": 13623,
+      "source_end": 13623,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の臨時祭があり、将軍家がお参りになった。",
+          "source_ids": [
+            13623
+          ],
+          "source_spans": [
+            {
+              "source_id": 13623,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本にあるのは臨時祭と将軍家の参詣。この日条には祭の次第や供奉の名はない。",
+    "二月十一日の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家、<ruby>鶴岡<rt>つるがおか</rt></ruby>の臨時祭に参る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）二月十一日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年二月十一日",
+  "date_label": "建久五年（一一九四）二月十一日",
+  "summary": "鶴岡の臨時祭に、将軍家がお参りになった。",
+  "source_start": 13623,
+  "source_end": 13623,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601右59頁2列の十一日癸卯、鶴岡臨時祭、將軍家有御參を実見。前列の江間殿亭と分けた。",
+      "target_snapshot": "versions/1477-01-before.json",
+      "target": "4b53961f6c45b84a0c766dae3db0576aa7d7f9f6d9db00bd3b5a8e01d79d9ab4",
+      "result_snapshot": "versions/1477-01-after.json",
+      "result_sha256": "4b53961f6c45b84a0c766dae3db0576aa7d7f9f6d9db00bd3b5a8e01d79d9ab4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "祭と参詣は一文の中で続け、祭の次第を独立して語る段は作らなかった。",
+      "target_snapshot": "versions/1477-02-before.json",
+      "target": "4b53961f6c45b84a0c766dae3db0576aa7d7f9f6d9db00bd3b5a8e01d79d9ab4",
+      "result_snapshot": "versions/1477-02-after.json",
+      "result_sha256": "f28fb798ee831b7b4ad789a52252634952dc192786dcd246ab39f20c3b87dc41"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鶴岡・臨時祭・将軍家の参詣を公式の当該列で再照合。動作は御參だけである。",
+      "target_snapshot": "versions/1477-03-before.json",
+      "target": "f28fb798ee831b7b4ad789a52252634952dc192786dcd246ab39f20c3b87dc41",
+      "result_snapshot": "versions/1477-03-after.json",
+      "result_sha256": "f28fb798ee831b7b4ad789a52252634952dc192786dcd246ab39f20c3b87dc41"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御參を「お参りになった」とし、供奉や装束を補わず簡潔にした。",
+      "target_snapshot": "versions/1477-04-before.json",
+      "target": "f28fb798ee831b7b4ad789a52252634952dc192786dcd246ab39f20c3b87dc41",
+      "result_snapshot": "versions/1477-04-after.json",
+      "result_sha256": "1fe7659db0004c7bf88c3753e0772556adb8821a0ef7caabcc5f72c9da00ed28"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "癸卯の刻字と底本の鶴岡の傍訓を照合し、次の生鮭の記事と区別した。",
+      "target_snapshot": "versions/1477-05-before.json",
+      "target": "1fe7659db0004c7bf88c3753e0772556adb8821a0ef7caabcc5f72c9da00ed28",
+      "result_snapshot": "versions/1477-05-after.json",
+      "result_sha256": "1fe7659db0004c7bf88c3753e0772556adb8821a0ef7caabcc5f72c9da00ed28"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "場所を先に示して鶴岡での祭と分かるようにした。",
+      "target_snapshot": "versions/1477-06-before.json",
+      "target": "1fe7659db0004c7bf88c3753e0772556adb8821a0ef7caabcc5f72c9da00ed28",
+      "result_snapshot": "versions/1477-06-after.json",
+      "result_sha256": "307a217f57acfdf59790b9abcebd211eb2e118e6758f50bb56a671a885fc0e84"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "ツルガヲカと国立国会図書館の癸卯を照合し、題・本文・訳注の読みを確定した。",
+      "target_snapshot": "versions/1477-07-before.json",
+      "target": "307a217f57acfdf59790b9abcebd211eb2e118e6758f50bb56a671a885fc0e84",
+      "result_snapshot": "versions/1477-07-after.json",
+      "result_sha256": "eb12eeeb0ef964f8d7633fe06cd3a61f6291c70ff6f5b20ac932c7dc1e20bdde"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を参詣で終え、祭の詳細がないことは本文を長くせず訳注に置いた。",
+      "target_snapshot": "versions/1477-08-before.json",
+      "target": "eb12eeeb0ef964f8d7633fe06cd3a61f6291c70ff6f5b20ac932c7dc1e20bdde",
+      "result_snapshot": "versions/1477-08-after.json",
+      "result_sha256": "637819f301ed575c5ce0b6745cc227218fd83bc98e0ca79e970214d43246b7d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前の御台所の訪問と、次の盛綱の献上をこの参詣に結び付けていない。",
+      "target_snapshot": "versions/1477-09-before.json",
+      "target": "637819f301ed575c5ce0b6745cc227218fd83bc98e0ca79e970214d43246b7d3",
+      "result_snapshot": "versions/1477-09-after.json",
+      "result_sha256": "f6859d75272fd6ab6d90081ee60ebd403772bcdeb46373e1a9f958e223df1089"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一列20字を原本と項目ごとに合わせ、巻十四の独立した日条として確定した。",
+      "target_snapshot": "versions/1477-10-before.json",
+      "target": "f6859d75272fd6ab6d90081ee60ebd403772bcdeb46373e1a9f958e223df1089",
+      "result_snapshot": "versions/1477-10-after.json",
+      "result_sha256": "f6859d75272fd6ab6d90081ee60ebd403772bcdeb46373e1a9f958e223df1089"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13623,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ツルガヲカを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13623,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 13623,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "f6859d75272fd6ab6d90081ee60ebd403772bcdeb46373e1a9f958e223df1089",
+  "image": {
+    "file": "1477-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の臨時祭に将軍家が参った（参詣の想像図）。",
+    "alt": "松の幹と枝の向こうを、三人が木造の回廊へ歩いていく。くらんぽ版『吾妻鏡』第1477話の挿絵",
+    "focus_y": 0.57
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1477-facsimile-review.md",
+    "evidence_sha256": "9831cdceaf4c644976af199c95fc0b8d9afb75a14aa632df167c616a0eb5321a",
+    "findings": "601右59頁2列の十一日癸卯、鶴岡臨時祭、將軍家有御參を実見。前列の江間殿亭と分けた。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c2c281eb6f74a1d585ae5eae8763805c668c9f9c7041a5a06db39c57ba4f647e",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

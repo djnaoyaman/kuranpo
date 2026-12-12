@@ -1,0 +1,275 @@
+{
+  "number": 1481,
+  "title": "南御堂の裏山のふもとに竹を植える",
+  "sections": [
+    {
+      "date": "二月二十二日",
+      "heading": "二月二十二日",
+      "weather": "甲寅",
+      "source_start": 13631,
+      "source_end": 13633,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>三浦<rt>みうら</rt></ruby>や<ruby>渋谷<rt>しぶや</rt></ruby>などから竹を数十本取り寄せ、きょう、南<ruby>御堂<rt>みどう</rt></ruby>の裏山のふもとに植えた。",
+          "source_ids": [
+            13631,
+            13632
+          ],
+          "source_spans": [
+            {
+              "source_id": 13631,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13632,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍家がその場でご覧になり、三浦介が取り仕切ったという。",
+          "source_ids": [
+            13632,
+            13633
+          ],
+          "source_spans": [
+            {
+              "source_id": 13632,
+              "start": 12,
+              "end": 21
+            },
+            {
+              "source_id": 13633,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「今日」は竹を植えた日にかかる。竹を取り寄せた日付は記されない。",
+    "二月二十二日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "南<ruby>御堂<rt>みどう</rt></ruby>の裏山のふもとに竹を植える",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）二月二十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年二月二十二日",
+  "date_label": "建久五年（一一九四）二月二十二日",
+  "summary": "三浦や渋谷などから取り寄せられた竹を、南御堂の裏山のふもとに植えた。三浦介が取り仕切ったという。",
+  "source_start": 13631,
+  "source_end": 13633,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601右59頁10〜12列を実見。廿二日甲寅、三浦澁谷等、竹數十本、今日被栽、監臨、奉行を照合した。",
+      "target_snapshot": "versions/1481-01-before.json",
+      "target": "8d35130328419d027e2d9ca2701b111952cffba71411c28b9ceb8bbe8e6198bc",
+      "result_snapshot": "versions/1481-01-after.json",
+      "result_sha256": "8d35130328419d027e2d9ca2701b111952cffba71411c28b9ceb8bbe8e6198bc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "竹の取り寄せと植え込みを先に書き、将軍家と三浦介の記載を二段目に分けた。",
+      "target_snapshot": "versions/1481-02-before.json",
+      "target": "8d35130328419d027e2d9ca2701b111952cffba71411c28b9ceb8bbe8e6198bc",
+      "result_snapshot": "versions/1481-02-after.json",
+      "result_sha256": "2b9001e73191505fb5a478dfc947068beaafe27f98ed06611eda3a3b3a7dc062"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「三浦」の二字が13632末から13633頭にまたがることを確認し、職の人と取り寄せ先の地名を分けた。",
+      "target_snapshot": "versions/1481-03-before.json",
+      "target": "2b9001e73191505fb5a478dfc947068beaafe27f98ed06611eda3a3b3a7dc062",
+      "result_snapshot": "versions/1481-03-after.json",
+      "result_sha256": "2b9001e73191505fb5a478dfc947068beaafe27f98ed06611eda3a3b3a7dc062"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "後山麓を「裏山のふもと」とし、植え方・竹種・将軍家が自分で植えたという描写を補わない。",
+      "target_snapshot": "versions/1481-04-before.json",
+      "target": "2b9001e73191505fb5a478dfc947068beaafe27f98ed06611eda3a3b3a7dc062",
+      "result_snapshot": "versions/1481-04-after.json",
+      "result_sha256": "66114709d79c79e0674ee621d815f2ff47fcdcf2790ec9be309163ebe9bef04c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「今日」が栽える動作に先立つことを読み直し、取り寄せの日付にはかけなかった。",
+      "target_snapshot": "versions/1481-05-before.json",
+      "target": "66114709d79c79e0674ee621d815f2ff47fcdcf2790ec9be309163ebe9bef04c",
+      "result_snapshot": "versions/1481-05-after.json",
+      "result_sha256": "66114709d79c79e0674ee621d815f2ff47fcdcf2790ec9be309163ebe9bef04c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "監臨を「その場でご覧になり」、奉行を「取り仕切った」とし、異なる役割を保った。",
+      "target_snapshot": "versions/1481-06-before.json",
+      "target": "66114709d79c79e0674ee621d815f2ff47fcdcf2790ec9be309163ebe9bef04c",
+      "result_snapshot": "versions/1481-06-after.json",
+      "result_sha256": "1fc86a1aeab1139c247a764400639155a5e00d8ba1c1e07940c83c6b7d4c5e18"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三浦ミウラ、澁谷シブヤ、御堂ミダウと甲寅の典拠を確認した。",
+      "target_snapshot": "versions/1481-07-before.json",
+      "target": "1fc86a1aeab1139c247a764400639155a5e00d8ba1c1e07940c83c6b7d4c5e18",
+      "result_snapshot": "versions/1481-07-after.json",
+      "result_sha256": "4c56504d15d31f7bcda6884d5cc6ba39356dd16d9997bd1ea98126c6c2ec2a41"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を場所と作業に絞り、取り寄せの日付の範囲は訳注で示した。",
+      "target_snapshot": "versions/1481-08-before.json",
+      "target": "4c56504d15d31f7bcda6884d5cc6ba39356dd16d9997bd1ea98126c6c2ec2a41",
+      "result_snapshot": "versions/1481-08-after.json",
+      "result_sha256": "963771d383fbb611cfe60b0ae7c2501fd506c341d329b34fd0e60d7667605e69"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「等」と「数十」を訳し、二つの地名だけ・確定した本数・南御堂の比定を本文に補わなかった。",
+      "target_snapshot": "versions/1481-09-before.json",
+      "target": "963771d383fbb611cfe60b0ae7c2501fd506c341d329b34fd0e60d7667605e69",
+      "result_snapshot": "versions/1481-09-after.json",
+      "result_sha256": "4b5a6c39f2ba5c9384953165ded92e4e46c37813858595ef56d72efaefdfda65"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列53字を原順に照合し、三浦介の奉行と末尾の云云を確認。次の日条は左頁頭の廿五日。",
+      "target_snapshot": "versions/1481-10-before.json",
+      "target": "4b5a6c39f2ba5c9384953165ded92e4e46c37813858595ef56d72efaefdfda65",
+      "result_snapshot": "versions/1481-10-after.json",
+      "result_sha256": "4b5a6c39f2ba5c9384953165ded92e4e46c37813858595ef56d72efaefdfda65"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三浦",
+      "reading": "みうら",
+      "source_id": 13631,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ミウラを照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "渋谷",
+      "reading": "しぶや",
+      "source_id": 13631,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の澁谷の傍訓シブヤを照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "御堂",
+      "reading": "みどう",
+      "source_id": 13632,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ミダウを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13631,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 13631,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "4b5a6c39f2ba5c9384953165ded92e4e46c37813858595ef56d72efaefdfda65",
+  "image": {
+    "file": "1481-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "南御堂の裏山のふもとに、取り寄せた竹を植える（植栽の想像図）。",
+    "alt": "土の斜面で二人が若竹を支え、根元に土を寄せる。くらんぽ版『吾妻鏡』第1481話の挿絵",
+    "focus_y": 0.77
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1481-facsimile-review.md",
+    "evidence_sha256": "90ced62dd4580913567417ddf0fd53b7849ab0c179f429de0eb6643ae309d7a1",
+    "findings": "601右59頁10〜12列を実見。廿二日甲寅、三浦澁谷等、竹數十本、今日被栽、監臨、奉行を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "29159ae35c7e5895700e31402427533aa7ad5f5ef42a5331d9dbfe7e5c15aa13",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

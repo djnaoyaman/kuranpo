@@ -1,0 +1,314 @@
+{
+  "number": 1503,
+  "title": "御所の菖蒲の係を定め、鶴岡で神事",
+  "sections": [
+    {
+      "date": "五月五日",
+      "heading": "五月五日",
+      "weather": "乙丑",
+      "source_start": 13690,
+      "source_end": 13692,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "御所の<ruby>櫓<rt>やぐら</rt></ruby>に<ruby>菖蒲<rt>しょうぶ</rt></ruby>を葺くのは、<ruby>檜皮葺き<rt>ひわだぶき</rt></ruby>の役目とするよう仰せがあった。毎年、<ruby>政所<rt>まんどころ</rt></ruby>の<ruby>下部<rt>しもべ</rt></ruby>らに割り振って取り計らうという。",
+          "source_ids": [
+            13690,
+            13691
+          ],
+          "source_spans": [
+            {
+              "source_id": 13690,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13691,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "きょうは<ruby>鶴岡<rt>つるがおか</rt></ruby>八幡宮の神事の日で、将軍家がお参りになったという。",
+          "source_ids": [
+            13691,
+            13692
+          ],
+          "source_spans": [
+            {
+              "source_id": 13691,
+              "start": 23,
+              "end": 25
+            },
+            {
+              "source_id": 13692,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「屋倉」で傍訓ヤグラ。比較本は倉を舎とし、「桧皮葺」に「師」、「被仰」に「下」を添える。",
+    "五月五日の干支は<ruby>乙丑<rt>きのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603\">底本603コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御所の<ruby>菖蒲<rt>しょうぶ</rt></ruby>の係を定め、<ruby>鶴岡<rt>つるがおか</rt></ruby>で神事",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）五月五日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年五月五日",
+  "date_label": "建久五年（一一九四）五月五日",
+  "summary": "御所で菖蒲を葺く役目を定めた。この日は鶴岡八幡宮の神事で、将軍家がお参りになったという。",
+  "source_start": 13690,
+  "source_end": 13692,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "603左64頁9〜11列を実見。五日乙丑、屋倉葺菖蒲、桧皮葺所役、年々政所下部等、鶴岡八幡宮神事を確認。",
+      "target_snapshot": "versions/1503-01-before.json",
+      "target": "c52eecfd73225bb728c6badcb467d651a18df828dce9327cfeedecd2cade6432",
+      "result_snapshot": "versions/1503-01-after.json",
+      "result_sha256": "c52eecfd73225bb728c6badcb467d651a18df828dce9327cfeedecd2cade6432"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御所の仕事の取り決めと当日の鶴岡の神事を二段にし、後段を13691末の今日から始めた。",
+      "target_snapshot": "versions/1503-02-before.json",
+      "target": "c52eecfd73225bb728c6badcb467d651a18df828dce9327cfeedecd2cade6432",
+      "result_snapshot": "versions/1503-02-after.json",
+      "result_sha256": "d705d2f772cc934939dd40f1c474040324ad8aae30297a075d0b0e0482786ffe"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "屋倉の倉とヤグラ、比較本の舎を照合し、訳は櫓、引用は屋倉を使った。",
+      "target_snapshot": "versions/1503-03-before.json",
+      "target": "d705d2f772cc934939dd40f1c474040324ad8aae30297a075d0b0e0482786ffe",
+      "result_snapshot": "versions/1503-03-after.json",
+      "result_sha256": "d705d2f772cc934939dd40f1c474040324ad8aae30297a075d0b0e0482786ffe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「可爲桧皮葺所役」は役の指示とし、神事により仕事が定まったとは訳さなかった。",
+      "target_snapshot": "versions/1503-04-before.json",
+      "target": "d705d2f772cc934939dd40f1c474040324ad8aae30297a075d0b0e0482786ffe",
+      "result_snapshot": "versions/1503-04-after.json",
+      "result_sha256": "c1114e7bc35da927ebda091fc814825dc8d63362a33a4754f10285952aad4594"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "比較本の師・下を刊本の訳に上書きせず、印字と公式欄の差を注に置いた。",
+      "target_snapshot": "versions/1503-05-before.json",
+      "target": "c1114e7bc35da927ebda091fc814825dc8d63362a33a4754f10285952aad4594",
+      "result_snapshot": "versions/1503-05-after.json",
+      "result_sha256": "c1114e7bc35da927ebda091fc814825dc8d63362a33a4754f10285952aad4594"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "年々を毎年とし、政所の下部らに割り振る扱いと、この日の神事を別にした。",
+      "target_snapshot": "versions/1503-06-before.json",
+      "target": "c1114e7bc35da927ebda091fc814825dc8d63362a33a4754f10285952aad4594",
+      "result_snapshot": "versions/1503-06-after.json",
+      "result_sha256": "925bc9dec17abb971eeb73dcb6831ffbc118c4cadee1a884ab5cc79464c4c0b0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "ヤグラ、シヤウブ、ヒワダブキ、マンドコロ、シモベ、鶴岡の読み、乙丑の干支を再照合した。",
+      "target_snapshot": "versions/1503-07-before.json",
+      "target": "925bc9dec17abb971eeb73dcb6831ffbc118c4cadee1a884ab5cc79464c4c0b0",
+      "result_snapshot": "versions/1503-07-after.json",
+      "result_sha256": "acad211d231bda592b3ed17ab29f53d2234e180a55bf807283a715260f7f07f2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は二つの場を示し、御所の佇まいや祭の具体の進行を足さなかった。",
+      "target_snapshot": "versions/1503-08-before.json",
+      "target": "acad211d231bda592b3ed17ab29f53d2234e180a55bf807283a715260f7f07f2",
+      "result_snapshot": "versions/1503-08-after.json",
+      "result_sha256": "6966d3dc9f2eb0399893854f6f518bf02fc07ea6fd61f7dbbfc789ed60b6ba74"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二か所の云云がそれぞれ二つの段の末に収まることを原文で確認した。",
+      "target_snapshot": "versions/1503-09-before.json",
+      "target": "6966d3dc9f2eb0399893854f6f518bf02fc07ea6fd61f7dbbfc789ed60b6ba74",
+      "result_snapshot": "versions/1503-09-after.json",
+      "result_sha256": "5a26154ba1d9cb2672b781b743e8a1daee01660777e24750fbc5b43f09245fda"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "65字を二段の対応で見直し、今日の範囲、鶴岡八幡宮と次の十日の砂金を区分した。",
+      "target_snapshot": "versions/1503-10-before.json",
+      "target": "5a26154ba1d9cb2672b781b743e8a1daee01660777e24750fbc5b43f09245fda",
+      "result_snapshot": "versions/1503-10-after.json",
+      "result_sha256": "5a26154ba1d9cb2672b781b743e8a1daee01660777e24750fbc5b43f09245fda"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "櫓",
+      "reading": "やぐら",
+      "source_id": 13690,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の屋倉に付くヤグラの傍訓を確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "菖蒲",
+      "reading": "しょうぶ",
+      "source_id": 13690,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓シヤウブを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "檜皮葺き",
+      "reading": "ひわだぶき",
+      "source_id": 13690,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の桧皮葺の傍訓ヒワダブキを照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "政所",
+      "reading": "まんどころ",
+      "source_id": 13691,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓マンドコロを照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "下部",
+      "reading": "しもべ",
+      "source_id": 13691,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓シモベを照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13692,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/1483-reading-ledger.json",
+      "source_sha256": "0e88d463344c83e81799155584ff5db58f13407b46f86a2160a34be7767d884c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "この日のガヲカと、同巻三月三日条につくツルガヲカを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13690,
+      "canvas": 603,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙丑",
+      "reading": "きのとうし",
+      "source_id": 13690,
+      "canvas": 603,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5a26154ba1d9cb2672b781b743e8a1daee01660777e24750fbc5b43f09245fda",
+  "image": {
+    "file": "1503-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御所の櫓に菖蒲を葺く係を定める（軒先の想像図）。",
+    "alt": "木造の櫓の屋根の縁に、作業をする人が細長い緑の葉を置いている。くらんぽ版『吾妻鏡』第1503話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      603
+    ],
+    "scan_sha256": {
+      "603": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9"
+    },
+    "evidence_file": "1503-facsimile-review.md",
+    "evidence_sha256": "580b2c9c87f2083505a4e7512076a47d66ca35c0ab98de54f94a5d89cb4b356b",
+    "findings": "603左64頁9〜11列を実見。五日乙丑、屋倉葺菖蒲、桧皮葺所役、年々政所下部等、鶴岡八幡宮神事を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "20198d629b313432b7b2123d30efc5112f25ade9be0c220b9d48c1bdbc8d43c1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

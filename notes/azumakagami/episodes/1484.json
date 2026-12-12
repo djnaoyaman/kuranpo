@@ -1,0 +1,257 @@
+{
+  "number": 1484,
+  "title": "上野局、三嶋社への千度詣でに遣わされる",
+  "sections": [
+    {
+      "date": "三月五日",
+      "heading": "三月五日",
+      "weather": "丙寅",
+      "source_start": 13637,
+      "source_end": 13638,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>三嶋<rt>みしま</rt></ruby>社へ千度詣でをするため、女房の上野局が遣わされた。",
+          "source_ids": [
+            13637,
+            13638
+          ],
+          "source_spans": [
+            {
+              "source_id": 13637,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13638,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "格別の御願だったという。",
+          "source_ids": [
+            13638
+          ],
+          "source_spans": [
+            {
+              "source_id": 13638,
+              "start": 1,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「上野」の二字を13637の末、「局」を13638の頭に刻む。上野局は本文の表記を保った。願いの内容と実際の参拝回数は記されない。",
+    "三月五日の干支は<ruby>丙寅<rt>ひのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "上野局、<ruby>三嶋<rt>みしま</rt></ruby>社への千度詣でに遣わされる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）三月五日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年三月五日",
+  "date_label": "建久五年（一一九四）三月五日",
+  "summary": "三嶋社への千度詣でのため、女房の上野局が遣わされた。格別の御願だったという。",
+  "source_start": 13637,
+  "source_end": 13638,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601左60頁4〜5列を実見。五日丙寅、三嶋社千度詣、女房上野／局、殊御願を確認した。",
+      "target_snapshot": "versions/1484-01-before.json",
+      "target": "0bf28df92040a60dffc636a04627803184b7760d80beb4086a677a1a53654e17",
+      "result_snapshot": "versions/1484-01-after.json",
+      "result_sha256": "0bf28df92040a60dffc636a04627803184b7760d80beb4086a677a1a53654e17"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "社への遣わしと格別の願いを二段にし、列頭の「局」までを最初の段に付けた。",
+      "target_snapshot": "versions/1484-02-before.json",
+      "target": "0bf28df92040a60dffc636a04627803184b7760d80beb4086a677a1a53654e17",
+      "result_snapshot": "versions/1484-02-after.json",
+      "result_sha256": "b9e9fe7d3d3520818bdc8da3358716e5439de8b8e7c1807d3b6c72ac8fe3c178"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三嶋社と上野局は刊本表記を取り、御願の主や派遣した個人を補っていない。",
+      "target_snapshot": "versions/1484-03-before.json",
+      "target": "b9e9fe7d3d3520818bdc8da3358716e5439de8b8e7c1807d3b6c72ac8fe3c178",
+      "result_snapshot": "versions/1484-03-after.json",
+      "result_sha256": "b9e9fe7d3d3520818bdc8da3358716e5439de8b8e7c1807d3b6c72ac8fe3c178"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "千度詣でを行うための使いと訳し、この日までに行われた回数と混同しない。",
+      "target_snapshot": "versions/1484-04-before.json",
+      "target": "b9e9fe7d3d3520818bdc8da3358716e5439de8b8e7c1807d3b6c72ac8fe3c178",
+      "result_snapshot": "versions/1484-04-after.json",
+      "result_sha256": "1b2d90f3122738b86c9184121b9ae2483652656fbeafa2f87282cb89fca3c7ac"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "公式翻刻も列をまたいで女房上野局と続く。「殊御願」は別の文として扱った。",
+      "target_snapshot": "versions/1484-05-before.json",
+      "target": "1b2d90f3122738b86c9184121b9ae2483652656fbeafa2f87282cb89fca3c7ac",
+      "result_snapshot": "versions/1484-05-after.json",
+      "result_sha256": "1b2d90f3122738b86c9184121b9ae2483652656fbeafa2f87282cb89fca3c7ac"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「殊に御願である」を「格別の御願だった」に整え、文末の伝聞を保った。",
+      "target_snapshot": "versions/1484-06-before.json",
+      "target": "1b2d90f3122738b86c9184121b9ae2483652656fbeafa2f87282cb89fca3c7ac",
+      "result_snapshot": "versions/1484-06-after.json",
+      "result_sha256": "f2f6c09282c01a65afe7c7811963d862f4b7ba47e7e4de5be2ddf53fe020a9ba"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三嶋のミシマ、丙寅の六十干支を確認。上野局には全読を付けず、読みの台帳に記録した。",
+      "target_snapshot": "versions/1484-07-before.json",
+      "target": "f2f6c09282c01a65afe7c7811963d862f4b7ba47e7e4de5be2ddf53fe020a9ba",
+      "result_snapshot": "versions/1484-07-after.json",
+      "result_sha256": "444c10008fcdc1869b632f87be743a4f53f2426212bf7e0cde0e2502a972d933"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は上野局の出向く先を示し、誰の願いかを書き足さず訳注で記載の範囲を示した。",
+      "target_snapshot": "versions/1484-08-before.json",
+      "target": "444c10008fcdc1869b632f87be743a4f53f2426212bf7e0cde0e2502a972d933",
+      "result_snapshot": "versions/1484-08-after.json",
+      "result_sha256": "f2d7da34b3eb7f09f6e4566a1a399afc00d4b4cb9c8191973ab83c5feadd2859"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三嶋社への信仰一般や祈願のきっかけを地の文に加えなかった。",
+      "target_snapshot": "versions/1484-09-before.json",
+      "target": "f2d7da34b3eb7f09f6e4566a1a399afc00d4b4cb9c8191973ab83c5feadd2859",
+      "result_snapshot": "versions/1484-09-after.json",
+      "result_sha256": "cf6a192202a8082efbb8f130830d5c07b73e4f924030a16e9a4806f99050a409"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "30字を最終稿と再照合し、二列にまたがる称と同じ列の御願の文を取り違えないことを確認した。",
+      "target_snapshot": "versions/1484-10-before.json",
+      "target": "cf6a192202a8082efbb8f130830d5c07b73e4f924030a16e9a4806f99050a409",
+      "result_snapshot": "versions/1484-10-after.json",
+      "result_sha256": "cf6a192202a8082efbb8f130830d5c07b73e4f924030a16e9a4806f99050a409"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三嶋",
+      "reading": "みしま",
+      "source_id": 13637,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ミシマを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13637,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙寅",
+      "reading": "ひのえとら",
+      "source_id": 13637,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "上野局",
+      "reading": null,
+      "source_id": 13637,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "上野にこの列で全体の傍訓がなく、次の列のツボネは局の読み。上野局の全読を補わない。",
+      "status": "held",
+      "locations": "題、p-01"
+    }
+  ],
+  "final_manuscript_sha256": "cf6a192202a8082efbb8f130830d5c07b73e4f924030a16e9a4806f99050a409",
+  "image": {
+    "file": "1484-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "上野局が三嶋社の千度詣でに遣わされた（参詣の想像図）。",
+    "alt": "長い髪の人物が、木の社の石段の前で立ち止まる。木立の脇にもう一人がいる。くらんぽ版『吾妻鏡』第1484話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1484-facsimile-review.md",
+    "evidence_sha256": "73dd915ac3977aa7da7d974d42461a77c0cedb56f51288c0bd5af1032bca7b99",
+    "findings": "601左60頁4〜5列を実見。五日丙寅、三嶋社千度詣、女房上野／局、殊御願を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "513c392ba230542e8ec7c05358bf504a4670bd2be1017d65620befdd6fbd7305",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

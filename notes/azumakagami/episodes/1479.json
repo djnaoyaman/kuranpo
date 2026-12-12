@@ -1,0 +1,256 @@
+{
+  "number": 1479,
+  "title": "河越庄の未納に雑色を遣わす",
+  "sections": [
+    {
+      "date": "二月十六日",
+      "heading": "二月十六日",
+      "weather": "戊申",
+      "source_start": 13627,
+      "source_end": 13628,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "武蔵国の<ruby>河越<rt>かわごえ</rt></ruby>庄で、本所に納める年貢に未納があるとのお達しがあった。",
+          "source_ids": [
+            13627,
+            13628
+          ],
+          "source_spans": [
+            {
+              "source_id": 13627,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13628,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この件を取り計らうため、きょう、<ruby>雑色<rt>ざっしき</rt></ruby>らが特に遣わされたという。",
+          "source_ids": [
+            13628
+          ],
+          "source_spans": [
+            {
+              "source_id": 13628,
+              "start": 8,
+              "end": 26
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「本所乃貢」は、本所に納める年貢と解した。この日条には額や未納になった年、派遣後の処置は記されない。",
+    "二月十六日の干支は<ruby>戊申<rt>つちのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>河越<rt>かわごえ</rt></ruby>庄の未納に<ruby>雑色<rt>ざっしき</rt></ruby>を遣わす",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）二月十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年二月十六日",
+  "date_label": "建久五年（一一九四）二月十六日",
+  "summary": "武蔵国の河越庄で本所への年貢に未納があり、この件を取り計らうため雑色らが遣わされたという。",
+  "source_start": 13627,
+  "source_end": 13628,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601右59頁6〜7列を実見。十六日戊申、武藏國河越庄、本所乃貢、有未濟、被遣雜色等を照合。",
+      "target_snapshot": "versions/1479-01-before.json",
+      "target": "29c5b747fccfa291360ed6e73c18e3c92d8de22eae04f06ddf60ebd00b3c2d29",
+      "result_snapshot": "versions/1479-01-after.json",
+      "result_sha256": "29c5b747fccfa291360ed6e73c18e3c92d8de22eae04f06ddf60ebd00b3c2d29"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "未納のお達しと人の派遣を二段にし、原文の「被仰下」後を境目とした。",
+      "target_snapshot": "versions/1479-02-before.json",
+      "target": "29c5b747fccfa291360ed6e73c18e3c92d8de22eae04f06ddf60ebd00b3c2d29",
+      "result_snapshot": "versions/1479-02-after.json",
+      "result_sha256": "d2c70438a0b9e64ecbb8cc7dae16f52437cf75d23ab4b786d55481db0e9264d8"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "乃貢を公式標準の本所ノ乃貢、底本の傍訓グ、文脈に照らして本所に納める年貢と読んだ。",
+      "target_snapshot": "versions/1479-03-before.json",
+      "target": "d2c70438a0b9e64ecbb8cc7dae16f52437cf75d23ab4b786d55481db0e9264d8",
+      "result_snapshot": "versions/1479-03-after.json",
+      "result_sha256": "d2c70438a0b9e64ecbb8cc7dae16f52437cf75d23ab4b786d55481db0e9264d8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "末尾の云云は派遣を含む日条の伝聞として保った。派遣先での処置は記さない。",
+      "target_snapshot": "versions/1479-04-before.json",
+      "target": "d2c70438a0b9e64ecbb8cc7dae16f52437cf75d23ab4b786d55481db0e9264d8",
+      "result_snapshot": "versions/1479-04-after.json",
+      "result_sha256": "ee09a701609c2d4f084505664f6adce6d214b764a9ad1d1343fd2b3247692c6a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雑色等の「等」を「ら」とし、派遣の人数・未納年度・額を補わないことを再確認した。",
+      "target_snapshot": "versions/1479-05-before.json",
+      "target": "ee09a701609c2d4f084505664f6adce6d214b764a9ad1d1343fd2b3247692c6a",
+      "result_snapshot": "versions/1479-05-after.json",
+      "result_sha256": "ee09a701609c2d4f084505664f6adce6d214b764a9ad1d1343fd2b3247692c6a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "沙汰を具体の処分と確定せず、「この件を取り計らうため」と整えた。",
+      "target_snapshot": "versions/1479-06-before.json",
+      "target": "ee09a701609c2d4f084505664f6adce6d214b764a9ad1d1343fd2b3247692c6a",
+      "result_snapshot": "versions/1479-06-after.json",
+      "result_sha256": "249f44e84facb88ca08c5cdb8f88191e76bb87b10efd9ac82acb298f9dc4a560"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "河越カハゴヱ、雑色ザツシキと、六十干支表の戊申を再照合した。",
+      "target_snapshot": "versions/1479-07-before.json",
+      "target": "249f44e84facb88ca08c5cdb8f88191e76bb87b10efd9ac82acb298f9dc4a560",
+      "result_snapshot": "versions/1479-07-after.json",
+      "result_sha256": "c204c73dfea4e73ea75a776a71d7e0e91fb66e0c08bfb331058827f8623771d2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題と本文に河越庄を保持し、原語の本所乃貢は訳注に示した。",
+      "target_snapshot": "versions/1479-08-before.json",
+      "target": "c204c73dfea4e73ea75a776a71d7e0e91fb66e0c08bfb331058827f8623771d2",
+      "result_snapshot": "versions/1479-08-after.json",
+      "result_sha256": "b2707bb15622a57035834ef17329df70834b0294e08a1531f93544cddf7df68b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「殊」は派遣の特別さに残し、未納の原因や使者の名を入れなかった。",
+      "target_snapshot": "versions/1479-09-before.json",
+      "target": "b2707bb15622a57035834ef17329df70834b0294e08a1531f93544cddf7df68b",
+      "result_snapshot": "versions/1479-09-after.json",
+      "result_sha256": "c9e4466f8afdf6449925ba755c2752a9f02ab8a75c4cd6213308caa285d79828"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全48字を二段の順と再照合し、次の十八日条の大倉観音堂とは頁内で分かれることを確認した。",
+      "target_snapshot": "versions/1479-10-before.json",
+      "target": "c9e4466f8afdf6449925ba755c2752a9f02ab8a75c4cd6213308caa285d79828",
+      "result_snapshot": "versions/1479-10-after.json",
+      "result_sha256": "c9e4466f8afdf6449925ba755c2752a9f02ab8a75c4cd6213308caa285d79828"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "河越",
+      "reading": "かわごえ",
+      "source_id": 13627,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓カハゴヱを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "雑色",
+      "reading": "ざっしき",
+      "source_id": 13628,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ザツシキを現代の仮名表記にした。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13627,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊申",
+      "reading": "つちのえさる",
+      "source_id": 13627,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c9e4466f8afdf6449925ba755c2752a9f02ab8a75c4cd6213308caa285d79828",
+  "image": {
+    "file": "1479-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "河越庄の年貢の件で、雑色らが遣わされた（派遣の想像図）。",
+    "alt": "小さな包みを背負った一人と、その隣の一人が、低い畦の間の道を遠ざかる。くらんぽ版『吾妻鏡』第1479話の挿絵",
+    "focus_y": 0.59
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1479-facsimile-review.md",
+    "evidence_sha256": "bcbca967b65206c1c721a8978f6f65e24c571d20b00ddfffc11de14c5ae836e6",
+    "findings": "601右59頁6〜7列を実見。十六日戊申、武藏國河越庄、本所乃貢、有未濟、被遣雜色等を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c2c281eb6f74a1d585ae5eae8763805c668c9f9c7041a5a06db39c57ba4f647e",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

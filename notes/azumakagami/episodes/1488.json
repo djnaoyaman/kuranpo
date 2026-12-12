@@ -1,0 +1,277 @@
+{
+  "number": 1488,
+  "title": "朝日の光がなく、国領を煩わす行為に停止の仰せ",
+  "sections": [
+    {
+      "date": "三月十六日",
+      "heading": "三月十六日",
+      "weather": "丁丑",
+      "source_start": 13648,
+      "source_end": 13650,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>巳<rt>み</rt></ruby>の刻に、<ruby>若宮<rt>わかみや</rt></ruby>からお戻りになった。",
+          "source_ids": [
+            13648
+          ],
+          "source_spans": [
+            {
+              "source_id": 13648,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ところが、朝日は光がなく、まるで日食のようだった。煙や霞に覆われたためではない。",
+          "source_ids": [
+            13648,
+            13649
+          ],
+          "source_spans": [
+            {
+              "source_id": 13648,
+              "start": 16,
+              "end": 22
+            },
+            {
+              "source_id": 13649,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "また、国領が煩わされているとお聞きになり、そのような行為をやめさせるよう仰せ下されたという。",
+          "source_ids": [
+            13649,
+            13650
+          ],
+          "source_spans": [
+            {
+              "source_id": 13649,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "source_id": 13650,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「偏如蝕」と記す。日食のような見え方を伝える言葉。",
+    "国史大系による公式標準欄の補文は「難称春天之景色。人々成奇異之思。十七日戊寅。諸国守護人」。刊本の当該列は「又煩國領之由」と続くため、ここでは刊本の日付と文を用いた。",
+    "三月十六日の干支は<ruby>丁丑<rt>ひのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602\">底本602コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "朝日の光がなく、国領を煩わす行為に停止の仰せ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）三月十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年三月十六日",
+  "date_label": "建久五年（一一九四）三月十六日",
+  "summary": "若宮からお戻りになると、朝日は日食のように光がなかったという。国領を煩わす行為に、停止の仰せが下った。",
+  "source_start": 13648,
+  "source_end": 13650,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "602右61頁3〜5列を実見。十六日丁丑、巳尅、朝日無光、偏如蝕、又煩國領之由を再確認した。",
+      "target_snapshot": "versions/1488-01-before.json",
+      "target": "8f2450ba0ac6ff751ad028b47b2dfbe7b9a3fb4ecdd6c08b343ead9de5a7e787",
+      "result_snapshot": "versions/1488-01-after.json",
+      "result_sha256": "8f2450ba0ac6ff751ad028b47b2dfbe7b9a3fb4ecdd6c08b343ead9de5a7e787"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "還御、朝日の様子、国領についての仰せを三段とし、13649の又から第三段に分けた。",
+      "target_snapshot": "versions/1488-02-before.json",
+      "target": "8f2450ba0ac6ff751ad028b47b2dfbe7b9a3fb4ecdd6c08b343ead9de5a7e787",
+      "result_snapshot": "versions/1488-02-after.json",
+      "result_sha256": "02ee2b66f7b031ad06e25e51cc6d71940f644921ff4d9c2c02e980ab10abe173"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "国史大系の補文は公式標準欄と注記にあり、刊本の又と煩の間には刻まれていないと画像で確認した。",
+      "target_snapshot": "versions/1488-03-before.json",
+      "target": "02ee2b66f7b031ad06e25e51cc6d71940f644921ff4d9c2c02e980ab10abe173",
+      "result_snapshot": "versions/1488-03-after.json",
+      "result_sha256": "02ee2b66f7b031ad06e25e51cc6d71940f644921ff4d9c2c02e980ab10abe173"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "如蝕を日食にたとえた表現として移し、実際の天文現象や原因を確定しない。",
+      "target_snapshot": "versions/1488-04-before.json",
+      "target": "02ee2b66f7b031ad06e25e51cc6d71940f644921ff4d9c2c02e980ab10abe173",
+      "result_snapshot": "versions/1488-04-after.json",
+      "result_sha256": "db416a8c87f088fef9651b7e8b030f582e8b03aa8d8c39a03ea6a31ba8435d8b"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "比較本の十七日戊寅・諸国守護人を引用注に保った。刊本には次の廿二日まで日付が増えない。",
+      "target_snapshot": "versions/1488-05-before.json",
+      "target": "db416a8c87f088fef9651b7e8b030f582e8b03aa8d8c39a03ea6a31ba8435d8b",
+      "result_snapshot": "versions/1488-05-after.json",
+      "result_sha256": "db416a8c87f088fef9651b7e8b030f582e8b03aa8d8c39a03ea6a31ba8435d8b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「ところが」「また」をそれぞれの段の始めに置き、異変と命令が関係するという書き方を避けた。",
+      "target_snapshot": "versions/1488-06-before.json",
+      "target": "db416a8c87f088fef9651b7e8b030f582e8b03aa8d8c39a03ea6a31ba8435d8b",
+      "result_snapshot": "versions/1488-06-after.json",
+      "result_sha256": "86feb2161ee0261b76ab65ec6ccd9800c5f7f1f2b0500c06f29a800ba86fe324"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巳のミ、若宮のワカミヤ、丁丑を傍訓と典拠で確認した。",
+      "target_snapshot": "versions/1488-07-before.json",
+      "target": "86feb2161ee0261b76ab65ec6ccd9800c5f7f1f2b0500c06f29a800ba86fe324",
+      "result_snapshot": "versions/1488-07-after.json",
+      "result_sha256": "48b673a0c7ff3daf6e8e8650e61114b5ed6f78341105b92ff3ebef72433f9805"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で朝日の異変と仰せを示し、補文の差は注を独立させて見えるようにした。",
+      "target_snapshot": "versions/1488-08-before.json",
+      "target": "48b673a0c7ff3daf6e8e8650e61114b5ed6f78341105b92ff3ebef72433f9805",
+      "result_snapshot": "versions/1488-08-after.json",
+      "result_sha256": "508168667f0d35c53ef4aeb857c19384014cd066e3f70753592db4984bae5f30"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本から主語・具体の守護人名・命令の履行を推測せず、日付と最後の伝聞を保つ。",
+      "target_snapshot": "versions/1488-09-before.json",
+      "target": "508168667f0d35c53ef4aeb857c19384014cd066e3f70753592db4984bae5f30",
+      "result_snapshot": "versions/1488-09-after.json",
+      "result_sha256": "baee87258e4468c1f5f1fbf06e9447055d97d6d2d7e1490b5ee39f7af35a9723"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全58字を三段と照合。補文が本文や新しい日条として入っていないことを再確認した。",
+      "target_snapshot": "versions/1488-10-before.json",
+      "target": "baee87258e4468c1f5f1fbf06e9447055d97d6d2d7e1490b5ee39f7af35a9723",
+      "result_snapshot": "versions/1488-10-after.json",
+      "result_sha256": "baee87258e4468c1f5f1fbf06e9447055d97d6d2d7e1490b5ee39f7af35a9723"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "巳",
+      "reading": "み",
+      "source_id": 13648,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ミと、時間を示す次字尅を照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "若宮",
+      "reading": "わかみや",
+      "source_id": 13648,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ワカミヤを再照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13648,
+      "canvas": 602,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁丑",
+      "reading": "ひのとうし",
+      "source_id": 13648,
+      "canvas": 602,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "baee87258e4468c1f5f1fbf06e9447055d97d6d2d7e1490b5ee39f7af35a9723",
+  "image": {
+    "file": "1488-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "若宮からの帰路（想像図）。",
+    "alt": "緑の木立と庇の下を、三人が奥へ続く道を歩く。くらんぽ版『吾妻鏡』第1488話の挿絵",
+    "focus_y": 0.59
+  },
+  "scan_verification": {
+    "scans": [
+      602
+    ],
+    "scan_sha256": {
+      "602": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe"
+    },
+    "evidence_file": "1488-facsimile-review.md",
+    "evidence_sha256": "e05284413e1795a9b41f89f26397a8f63d3aa54718de02996a51d86d62343c1b",
+    "findings": "602右61頁3〜5列を実見。十六日丁丑、巳尅、朝日無光、偏如蝕、又煩國領之由を再確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "de75c452f67f66b984ab789399b7164192034a4de11a48d0cd11256de97dfbcf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

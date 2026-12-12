@@ -1,0 +1,243 @@
+{
+  "number": 1480,
+  "title": "大倉の観音堂から江間殿の邸へ",
+  "sections": [
+    {
+      "date": "二月十八日",
+      "heading": "二月十八日",
+      "weather": "庚戌",
+      "source_start": 13629,
+      "source_end": 13630,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>大倉<rt>おおくら</rt></ruby>の観音堂にお参りになった。",
+          "source_ids": [
+            13629
+          ],
+          "source_spans": [
+            {
+              "source_id": 13629,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "お帰りの途中で、江間殿の邸へお渡りになったという。",
+          "source_ids": [
+            13629,
+            13630
+          ],
+          "source_spans": [
+            {
+              "source_id": 13629,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "source_id": 13630,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "本文は「御参」「渡御」と記し、参詣した方の名を挙げていない。",
+    "二月十八日の干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>大倉<rt>おおくら</rt></ruby>の観音堂から江間殿の邸へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）二月十八日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年二月十八日",
+  "date_label": "建久五年（一一九四）二月十八日",
+  "summary": "大倉の観音堂への参詣の帰り道に、江間殿の邸にお渡りになったという。",
+  "source_start": 13629,
+  "source_end": 13630,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601右59頁8〜9列の十八日庚戌、御參大倉觀音堂、御還路渡御江／間殿亭を実見した。",
+      "target_snapshot": "versions/1480-01-before.json",
+      "target": "b6cf497021ccf80ecb0b78f9009056f35f22b865a4b7ca4b0b7bdd6dae12c6fd",
+      "result_snapshot": "versions/1480-01-after.json",
+      "result_sha256": "b6cf497021ccf80ecb0b78f9009056f35f22b865a4b7ca4b0b7bdd6dae12c6fd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣と帰路で二段に分け、原文14字後の御還路を第二段の始めとした。",
+      "target_snapshot": "versions/1480-02-before.json",
+      "target": "b6cf497021ccf80ecb0b78f9009056f35f22b865a4b7ca4b0b7bdd6dae12c6fd",
+      "result_snapshot": "versions/1480-02-after.json",
+      "result_sha256": "9e1fe28a97c9881162f2262f91a42ad041c9dc7c0540c4fb65a4c9cf238b7086"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江が13629末、間が13630頭にあることを確認し、江間殿の邸という一つの行き先にした。",
+      "target_snapshot": "versions/1480-03-before.json",
+      "target": "9e1fe28a97c9881162f2262f91a42ad041c9dc7c0540c4fb65a4c9cf238b7086",
+      "result_snapshot": "versions/1480-03-after.json",
+      "result_sha256": "9e1fe28a97c9881162f2262f91a42ad041c9dc7c0540c4fb65a4c9cf238b7086"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "行った人物の名は補わず、御參と渡御の敬意をそれぞれ残した。",
+      "target_snapshot": "versions/1480-04-before.json",
+      "target": "9e1fe28a97c9881162f2262f91a42ad041c9dc7c0540c4fb65a4c9cf238b7086",
+      "result_snapshot": "versions/1480-04-after.json",
+      "result_sha256": "5c1b275fbd38fa4b7b08f4c0d37db77876ca7ec6fc81b30f6f46efcc49f73ca5"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前日の使者派遣とこの参詣は異なる日条。庚戌と原文の列頭を再照合した。",
+      "target_snapshot": "versions/1480-05-before.json",
+      "target": "5c1b275fbd38fa4b7b08f4c0d37db77876ca7ec6fc81b30f6f46efcc49f73ca5",
+      "result_snapshot": "versions/1480-05-after.json",
+      "result_sha256": "5c1b275fbd38fa4b7b08f4c0d37db77876ca7ec6fc81b30f6f46efcc49f73ca5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御還路を「お帰りの途中で」にし、観音堂から先の具体の道順を足さない。",
+      "target_snapshot": "versions/1480-06-before.json",
+      "target": "5c1b275fbd38fa4b7b08f4c0d37db77876ca7ec6fc81b30f6f46efcc49f73ca5",
+      "result_snapshot": "versions/1480-06-after.json",
+      "result_sha256": "bc7ef2cc9ef7a4bb98975e9b8ba2ee5e69510012a19ac405ec3d0730615ccc9c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "オホクラをおおくらとし、庚戌の読みを国立国会図書館の六十干支表と照合した。",
+      "target_snapshot": "versions/1480-07-before.json",
+      "target": "bc7ef2cc9ef7a4bb98975e9b8ba2ee5e69510012a19ac405ec3d0730615ccc9c",
+      "result_snapshot": "versions/1480-07-after.json",
+      "result_sha256": "f0ad298964331ea59e625111eee7dc91845cc100338589aa713c3b0ffbe59a4f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は二つの場所を示し、行った方を原文が名指ししないことを訳注に置いた。",
+      "target_snapshot": "versions/1480-08-before.json",
+      "target": "f0ad298964331ea59e625111eee7dc91845cc100338589aa713c3b0ffbe59a4f",
+      "result_snapshot": "versions/1480-08-after.json",
+      "result_sha256": "9952e5058e950ccac7e072ff9d34e6a41e9108f30c8fe94b6e82039f9b8e1dbf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "邸へお渡りになったとした。語りの末尾の云云を保持し、滞在や用向きを訳さなかった。",
+      "target_snapshot": "versions/1480-09-before.json",
+      "target": "9952e5058e950ccac7e072ff9d34e6a41e9108f30c8fe94b6e82039f9b8e1dbf",
+      "result_snapshot": "versions/1480-09-after.json",
+      "result_sha256": "e0cbcc73a1d3272ce91c17e4cd8f221b20f86b365cc69211ddbb6a48ea664bdf"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "27字を二段の順に再照合し、次の廿二日の竹の条とは分かれることを確認した。",
+      "target_snapshot": "versions/1480-10-before.json",
+      "target": "e0cbcc73a1d3272ce91c17e4cd8f221b20f86b365cc69211ddbb6a48ea664bdf",
+      "result_snapshot": "versions/1480-10-after.json",
+      "result_sha256": "e0cbcc73a1d3272ce91c17e4cd8f221b20f86b365cc69211ddbb6a48ea664bdf"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大倉",
+      "reading": "おおくら",
+      "source_id": 13629,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓オホクラを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13629,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 13629,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "e0cbcc73a1d3272ce91c17e4cd8f221b20f86b365cc69211ddbb6a48ea664bdf",
+  "image": {
+    "file": "1480-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "大倉の観音堂からの帰り道に、江間殿の邸へ向かう（帰路の想像図）。",
+    "alt": "木の塀と柱の間の道を、二人が板張りの家に沿って奥へ歩く。くらんぽ版『吾妻鏡』第1480話の挿絵",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1480-facsimile-review.md",
+    "evidence_sha256": "e68fb00c690eb16bcea183649ef33db3d428ec11f96d88242fd55b0290fb57cb",
+    "findings": "601右59頁8〜9列の十八日庚戌、御參大倉觀音堂、御還路渡御江／間殿亭を実見した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "29159ae35c7e5895700e31402427533aa7ad5f5ef42a5331d9dbfe7e5c15aa13",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

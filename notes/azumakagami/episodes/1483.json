@@ -1,0 +1,229 @@
+{
+  "number": 1483,
+  "title": "鶴岡の法会に将軍家がお出ましになる",
+  "sections": [
+    {
+      "date": "三月三日",
+      "heading": "三月三日",
+      "weather": "甲子",
+      "source_start": 13635,
+      "source_end": 13636,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三月大。<ruby>鶴岡<rt>つるがおか</rt></ruby>の法会は例のとおり行われた。将軍家がお出ましになったという。",
+          "source_ids": [
+            13635,
+            13636
+          ],
+          "source_spans": [
+            {
+              "source_id": 13635,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 13636,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では「三月大」の月見出しと三日の日条が別の列にある。「大」は三十日の月。",
+    "三月三日の干支は<ruby>甲子<rt>きのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の法会に将軍家がお出ましになる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）三月三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年三月三日",
+  "date_label": "建久五年（一一九四）三月三日",
+  "summary": "鶴岡の法会が例のとおり行われ、将軍家がお出ましになったという。",
+  "source_start": 13635,
+  "source_end": 13636,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601左60頁2〜3列を実見。三月大の月見出しと、三日甲子の法會の本文を分けた。",
+      "target_snapshot": "versions/1483-01-before.json",
+      "target": "31a6c430e88c661746a0ca11073b1954519b2979514c510acd09c38b79476ba4",
+      "result_snapshot": "versions/1483-01-after.json",
+      "result_sha256": "31a6c430e88c661746a0ca11073b1954519b2979514c510acd09c38b79476ba4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月の長さ表示を短く先に置き、法会と将軍家の御出を同じ日条の二文にした。",
+      "target_snapshot": "versions/1483-02-before.json",
+      "target": "31a6c430e88c661746a0ca11073b1954519b2979514c510acd09c38b79476ba4",
+      "result_snapshot": "versions/1483-02-after.json",
+      "result_sha256": "b30664b2f63dfecc6b16eeb05db3bc126e3da269ad1b74e1d36223fc7fc74b7a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鶴岡法會如恒と將軍家御出の二項を原列で照合。具体の法会名はない。",
+      "target_snapshot": "versions/1483-03-before.json",
+      "target": "b30664b2f63dfecc6b16eeb05db3bc126e3da269ad1b74e1d36223fc7fc74b7a",
+      "result_snapshot": "versions/1483-03-after.json",
+      "result_sha256": "b30664b2f63dfecc6b16eeb05db3bc126e3da269ad1b74e1d36223fc7fc74b7a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "如恒は「例のとおり」、御出は「お出ましになった」とし、法会での振る舞いを補わない。",
+      "target_snapshot": "versions/1483-04-before.json",
+      "target": "b30664b2f63dfecc6b16eeb05db3bc126e3da269ad1b74e1d36223fc7fc74b7a",
+      "result_snapshot": "versions/1483-04-after.json",
+      "result_sha256": "57441a923791d7a457ee34ca4b157c1994f5d5fbfb21bf0c673f8f73dad83af4"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "底本と公式で甲子、三日を照合。次の丙寅の千度詣と区別した。",
+      "target_snapshot": "versions/1483-05-before.json",
+      "target": "57441a923791d7a457ee34ca4b157c1994f5d5fbfb21bf0c673f8f73dad83af4",
+      "result_snapshot": "versions/1483-05-after.json",
+      "result_sha256": "57441a923791d7a457ee34ca4b157c1994f5d5fbfb21bf0c673f8f73dad83af4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二文にして例どおりの法会から将軍家へ移り、末尾の伝聞を保った。",
+      "target_snapshot": "versions/1483-06-before.json",
+      "target": "57441a923791d7a457ee34ca4b157c1994f5d5fbfb21bf0c673f8f73dad83af4",
+      "result_snapshot": "versions/1483-06-after.json",
+      "result_sha256": "c5b717314b8e05bb996c9f35e5b870ac3f5bb8ec4487fc1477a5b7ebc109aa1d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本のツルガヲカと、国立国会図書館の甲子の読みを確認した。",
+      "target_snapshot": "versions/1483-07-before.json",
+      "target": "c5b717314b8e05bb996c9f35e5b870ac3f5bb8ec4487fc1477a5b7ebc109aa1d",
+      "result_snapshot": "versions/1483-07-after.json",
+      "result_sha256": "e2dc174cb8d257db0d6ab49c1126eac41e4ca1e5ac587abbca56c8995e36d446"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は鶴岡の法会と御出を示し、月見出しの説明は注に置いた。",
+      "target_snapshot": "versions/1483-08-before.json",
+      "target": "e2dc174cb8d257db0d6ab49c1126eac41e4ca1e5ac587abbca56c8995e36d446",
+      "result_snapshot": "versions/1483-08-after.json",
+      "result_sha256": "ee4083b822a4ecc4d5175c03d98f431fa8a2bf3fa17865d0adb0d371e1b064e2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二月十一日の臨時祭とこの三月の法会を同じ祭として説明しない。",
+      "target_snapshot": "versions/1483-09-before.json",
+      "target": "ee4083b822a4ecc4d5175c03d98f431fa8a2bf3fa17865d0adb0d371e1b064e2",
+      "result_snapshot": "versions/1483-09-after.json",
+      "result_sha256": "a2e67745a1d51e885924e5507e191f9ea73ee31de5f67676fdd5c03b275dfb3d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "27字を底本と再照合し、三月大13635、日条13636、次の日条13637の境界を確かめた。",
+      "target_snapshot": "versions/1483-10-before.json",
+      "target": "a2e67745a1d51e885924e5507e191f9ea73ee31de5f67676fdd5c03b275dfb3d",
+      "result_snapshot": "versions/1483-10-after.json",
+      "result_sha256": "a2e67745a1d51e885924e5507e191f9ea73ee31de5f67676fdd5c03b275dfb3d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13636,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ツルガヲカを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13636,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲子",
+      "reading": "きのえね",
+      "source_id": 13636,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a2e67745a1d51e885924e5507e191f9ea73ee31de5f67676fdd5c03b275dfb3d",
+  "image": {
+    "file": "1483-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の法会が例のとおり行われた（法会の想像図）。",
+    "alt": "板敷きの堂で、二人が簾の下の奥に向かって座る。くらんぽ版『吾妻鏡』第1483話の挿絵",
+    "focus_y": 0.57
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1483-facsimile-review.md",
+    "evidence_sha256": "d68e408dbc09df60397ecb9644e766e512d83f11241c54ee79b218ed20afa43f",
+    "findings": "601左60頁2〜3列を実見。三月大の月見出しと、三日甲子の法會の本文を分けた。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "513c392ba230542e8ec7c05358bf504a4670bd2be1017d65620befdd6fbd7305",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

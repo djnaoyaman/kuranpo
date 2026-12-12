@@ -1,0 +1,256 @@
+{
+  "number": 1486,
+  "title": "武河の御牧から馬が八頭届く",
+  "sections": [
+    {
+      "date": "三月十三日",
+      "heading": "三月十三日",
+      "weather": "甲戌",
+      "source_start": 13640,
+      "source_end": 13641,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "甲斐国の<ruby>武河<rt>たけかわ</rt></ruby>の<ruby>御牧<rt>みまき</rt></ruby>から、馬が八頭届いた。",
+          "source_ids": [
+            13640
+          ],
+          "source_spans": [
+            {
+              "source_id": 13640,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ご覧になったうえで、京都へ献上することになっていたという。",
+          "source_ids": [
+            13640,
+            13641
+          ],
+          "source_spans": [
+            {
+              "source_id": 13640,
+              "start": 20,
+              "end": 21
+            },
+            {
+              "source_id": 13641,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「武河御牧」と記す。「可被進」は京都への献上の予定。京都へ届いた日や、受け取った相手は記されない。",
+    "三月十三日の干支は<ruby>甲戌<rt>きのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>武河<rt>たけかわ</rt></ruby>の<ruby>御牧<rt>みまき</rt></ruby>から馬が八頭届く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）三月十三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年三月十三日",
+  "date_label": "建久五年（一一九四）三月十三日",
+  "summary": "甲斐国の武河の御牧から馬が八頭到着した。ご覧になったあと京都へ献上することになっていたという。",
+  "source_start": 13640,
+  "source_end": 13641,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601左60頁7〜8列を実見し、十三日甲戌、甲斐國武河御牧駒八疋參著被、經御覽可被進京都を照合。",
+      "target_snapshot": "versions/1486-01-before.json",
+      "target": "88c8f49eeaa5bcb2b49f44615adcdc87266d787836db346575a4ba34cf8e48a3",
+      "result_snapshot": "versions/1486-01-after.json",
+      "result_sha256": "88c8f49eeaa5bcb2b49f44615adcdc87266d787836db346575a4ba34cf8e48a3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着と後からの献上予定を二段にした。13640尾の被は御覧の文へ送った。",
+      "target_snapshot": "versions/1486-02-before.json",
+      "target": "88c8f49eeaa5bcb2b49f44615adcdc87266d787836db346575a4ba34cf8e48a3",
+      "result_snapshot": "versions/1486-02-after.json",
+      "result_sha256": "86fac38ea929079391d596b901c56a276c1929a5cff89a9b0fb5232ac7c899fb"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原文の八疋を馬八頭とし、八という数と起点の甲斐国・武河御牧を原列で確かめた。",
+      "target_snapshot": "versions/1486-03-before.json",
+      "target": "86fac38ea929079391d596b901c56a276c1929a5cff89a9b0fb5232ac7c899fb",
+      "result_snapshot": "versions/1486-03-after.json",
+      "result_sha256": "86fac38ea929079391d596b901c56a276c1929a5cff89a9b0fb5232ac7c899fb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「京都へ進められる」を京都への献上と訳し、相手の実名や完了は書かない。",
+      "target_snapshot": "versions/1486-04-before.json",
+      "target": "86fac38ea929079391d596b901c56a276c1929a5cff89a9b0fb5232ac7c899fb",
+      "result_snapshot": "versions/1486-04-after.json",
+      "result_sha256": "4104f3843eca510ca65f8484d826e84934cb622463454c87f750ae9358c99803"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御覧と献上の二動作の順、末尾云云・次の十五日条の境界を照合した。",
+      "target_snapshot": "versions/1486-05-before.json",
+      "target": "4104f3843eca510ca65f8484d826e84934cb622463454c87f750ae9358c99803",
+      "result_snapshot": "versions/1486-05-after.json",
+      "result_sha256": "4104f3843eca510ca65f8484d826e84934cb622463454c87f750ae9358c99803"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「馬八頭が到着した」を「馬が八頭届いた」とし、日条の短さを保った。",
+      "target_snapshot": "versions/1486-06-before.json",
+      "target": "4104f3843eca510ca65f8484d826e84934cb622463454c87f750ae9358c99803",
+      "result_snapshot": "versions/1486-06-after.json",
+      "result_sha256": "85b5c6987a8d523135a11ee4a6849cf69672b1c16a2c7fd49bce82048076ce16"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "タケカハ、ミマキ、甲戌を刻字と典拠で再照合した。",
+      "target_snapshot": "versions/1486-07-before.json",
+      "target": "85b5c6987a8d523135a11ee4a6849cf69672b1c16a2c7fd49bce82048076ce16",
+      "result_snapshot": "versions/1486-07-after.json",
+      "result_sha256": "056323db7ec9636b4e8935218b29531273695bc07b6fdf4a0a77a61639297e63"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に武河と八頭を残し、献上が予定の語法であることは訳注に明記した。",
+      "target_snapshot": "versions/1486-08-before.json",
+      "target": "056323db7ec9636b4e8935218b29531273695bc07b6fdf4a0a77a61639297e63",
+      "result_snapshot": "versions/1486-08-after.json",
+      "result_sha256": "568f5cd0bcb37d952b45bb6117b94530b765464be90142684d5b5289e32fa646"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "京都へ向かう経路、献上の相手・日時は推測で補わなかった。",
+      "target_snapshot": "versions/1486-09-before.json",
+      "target": "568f5cd0bcb37d952b45bb6117b94530b765464be90142684d5b5289e32fa646",
+      "result_snapshot": "versions/1486-09-after.json",
+      "result_sha256": "0ec47f56d769ace3bfa5991e39552a6a839107c3b35dda8e496c4dd48dbcb28f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "33字を二段の境で再照合し、被經御覽が列をまたいでいることを確認した。",
+      "target_snapshot": "versions/1486-10-before.json",
+      "target": "0ec47f56d769ace3bfa5991e39552a6a839107c3b35dda8e496c4dd48dbcb28f",
+      "result_snapshot": "versions/1486-10-after.json",
+      "result_sha256": "0ec47f56d769ace3bfa5991e39552a6a839107c3b35dda8e496c4dd48dbcb28f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "武河",
+      "reading": "たけかわ",
+      "source_id": 13640,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本のタケカハを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "御牧",
+      "reading": "みまき",
+      "source_id": 13640,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本のミマキを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13640,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲戌",
+      "reading": "きのえいぬ",
+      "source_id": 13640,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0ec47f56d769ace3bfa5991e39552a6a839107c3b35dda8e496c4dd48dbcb28f",
+  "image": {
+    "file": "1486-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "武河の御牧から届いた馬の一部（到着の想像図）。",
+    "alt": "毛色の違う二頭の馬が手前に並び、右の人物が手綱を持つ。くらんぽ版『吾妻鏡』第1486話の挿絵",
+    "focus_y": 0.08
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1486-facsimile-review.md",
+    "evidence_sha256": "991355a03ba00063c8317b8b2bad484aa508ab7ecbe1bdd0e4bed4b59ea3881e",
+    "findings": "601左60頁7〜8列を実見し、十三日甲戌、甲斐國武河御牧駒八疋參著被、經御覽可被進京都を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "de75c452f67f66b984ab789399b7164192034a4de11a48d0cd11256de97dfbcf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

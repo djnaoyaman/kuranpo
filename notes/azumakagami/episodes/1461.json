@@ -1,0 +1,316 @@
+{
+  "number": 1461,
+  "title": "黒栗毛の神馬を熱田社に奉る",
+  "sections": [
+    {
+      "date": "十二月一日",
+      "heading": "十二月一日",
+      "weather": "甲午",
+      "source_start": 13547,
+      "source_end": 13550,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十二月小",
+          "source_ids": [
+            13547
+          ],
+          "source_spans": [
+            {
+              "source_id": 13547,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "相模守<ruby>惟義<rt>これよし</rt></ruby>が<ruby>奉幣<rt>ほうへい</rt></ruby>の使いを務め、尾張国の<ruby>熱田<rt>あつた</rt></ruby>社へ赴いた。",
+          "source_ids": [
+            13548,
+            13549
+          ],
+          "source_spans": [
+            {
+              "source_id": 13548,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13549,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "黒栗毛の神馬が奉られた。別に、大宮司<ruby>範経<rt>のりつね</rt></ruby>にも禄が贈られた。",
+          "source_ids": [
+            13549,
+            13550
+          ],
+          "source_spans": [
+            {
+              "source_id": 13549,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 13550,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "格別な御祈祷が行われるためである。",
+          "source_ids": [
+            13550
+          ],
+          "source_spans": [
+            {
+              "source_id": 13550,
+              "start": 2,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「十二月小」は十二月が二十九日ある小の月であることを示す。底本の「相摸」は公式標準欄に従い相模とした。「黒栗毛」は小字。末尾の祈祷の句は、底本と国史大系で返り点の位置が異なる。",
+    "十二月一日の干支は<ruby>甲午<rt>きのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597\">底本597コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "黒栗毛の神馬を<ruby>熱田<rt>あつた</rt></ruby>社に奉る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十二月一日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十二月一日",
+  "date_label": "建久四年（一一九三）十二月一日",
+  "summary": "相模守惟義が尾張の熱田社へ赴いた。黒栗毛の神馬が奉られ、大宮司範経には別に禄が送られた。",
+  "source_start": 13547,
+  "source_end": 13550,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "597右52頁7〜10列を照合。十二月小と一日甲午、奉幣、熱田社、黒栗毛の小字、別禄と範經、末尾祈祷を確認した。",
+      "target_snapshot": "versions/1461-01-before.json",
+      "target": "ef4c9073db2cb822b2283b32570e7cea796356c1de1ffea48706127db7b696aa",
+      "result_snapshot": "versions/1461-01-after.json",
+      "result_sha256": "ef4c9073db2cb822b2283b32570e7cea796356c1de1ffea48706127db7b696aa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出し、使いの来訪、献馬と別禄、それらに続く祈祷の説明を分けた。",
+      "target_snapshot": "versions/1461-02-before.json",
+      "target": "ef4c9073db2cb822b2283b32570e7cea796356c1de1ffea48706127db7b696aa",
+      "result_snapshot": "versions/1461-02-after.json",
+      "result_sha256": "764a8efe251d705e2473ebbeb033f0f0141f4bca38771823e3a109faf2e3b164"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "奉幣の使いは相模守惟義、別禄の受け手は大宮司範経とし、馬の奉納とは区別した。",
+      "target_snapshot": "versions/1461-03-before.json",
+      "target": "764a8efe251d705e2473ebbeb033f0f0141f4bca38771823e3a109faf2e3b164",
+      "result_snapshot": "versions/1461-03-after.json",
+      "result_sha256": "764a8efe251d705e2473ebbeb033f0f0141f4bca38771823e3a109faf2e3b164"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神馬は黒栗毛の馬一件として述べ、別禄が馬の別称や俸給の内容と読めない語順に直した。",
+      "target_snapshot": "versions/1461-04-before.json",
+      "target": "764a8efe251d705e2473ebbeb033f0f0141f4bca38771823e3a109faf2e3b164",
+      "result_snapshot": "versions/1461-04-after.json",
+      "result_sha256": "da9c5fb8173fcb4240329317f2a9e6e25c09af47b9800f8d6ae3aa61b073596e"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十二月小と一日甲午を区別し、十一月三十日と十二月五日を前後の別記事として照合した。",
+      "target_snapshot": "versions/1461-05-before.json",
+      "target": "da9c5fb8173fcb4240329317f2a9e6e25c09af47b9800f8d6ae3aa61b073596e",
+      "result_snapshot": "versions/1461-05-after.json",
+      "result_sha256": "da9c5fb8173fcb4240329317f2a9e6e25c09af47b9800f8d6ae3aa61b073596e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "相模守から赴いた先へと文を導き、二つの献上は二文で示した。",
+      "target_snapshot": "versions/1461-06-before.json",
+      "target": "da9c5fb8173fcb4240329317f2a9e6e25c09af47b9800f8d6ae3aa61b073596e",
+      "result_snapshot": "versions/1461-06-after.json",
+      "result_sha256": "80cb9531c50b158a9f82396feec2eeae6cc5cbb352e33ffbc5911d0d28b0ac16"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "相摸と相模、黒栗毛の小字、祈祷の返り点の位置が異なる旨を公式注記と対照した。",
+      "target_snapshot": "versions/1461-07-before.json",
+      "target": "80cb9531c50b158a9f82396feec2eeae6cc5cbb352e33ffbc5911d0d28b0ac16",
+      "result_snapshot": "versions/1461-07-after.json",
+      "result_sha256": "3dab7afeead9658a63c7a154c66e32b22abeafdfc1913f982499e0c86299f4f6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に馬、毛色と奉納先を置き、実施の理由となる祈祷は別段を保った。",
+      "target_snapshot": "versions/1461-08-before.json",
+      "target": "3dab7afeead9658a63c7a154c66e32b22abeafdfc1913f982499e0c86299f4f6",
+      "result_snapshot": "versions/1461-08-after.json",
+      "result_sha256": "045e1558cc4ae44dbe11499c8d3e34c9dcb3958984e0f1d54d358e99528cf54c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "奉幣・献馬・別禄・祈祷を読み合わせ、実施を裏づけない細目や別禄の品は足さなかった。",
+      "target_snapshot": "versions/1461-09-before.json",
+      "target": "045e1558cc4ae44dbe11499c8d3e34c9dcb3958984e0f1d54d358e99528cf54c",
+      "result_snapshot": "versions/1461-09-after.json",
+      "result_sha256": "aba6fb6b2ebfe772f22c6d190e2833c55e1c7b7e56dcc4bbfc4a97370022cf21"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13547〜13550の四列61字を最終稿に突き合わせ、月見出し、別禄の相手と次の日条の境を確認した。",
+      "target_snapshot": "versions/1461-10-before.json",
+      "target": "aba6fb6b2ebfe772f22c6d190e2833c55e1c7b7e56dcc4bbfc4a97370022cf21",
+      "result_snapshot": "versions/1461-10-after.json",
+      "result_sha256": "aba6fb6b2ebfe772f22c6d190e2833c55e1c7b7e56dcc4bbfc4a97370022cf21"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "惟義",
+      "reading": "これよし",
+      "source_id": 13548,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本惟義の傍訓コレヨシを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "source_id": 13548,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本奉幣の傍訓ホウヘイを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "熱田",
+      "reading": "あつた",
+      "source_id": 13549,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本熱田に付く傍訓アツタを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "範経",
+      "reading": "のりつね",
+      "source_id": 13550,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本範經の傍訓ノリツネを確認した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13548,
+      "canvas": 597,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 13548,
+      "canvas": 597,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "aba6fb6b2ebfe772f22c6d190e2833c55e1c7b7e56dcc4bbfc4a97370022cf21",
+  "image": {
+    "file": "1461-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "熱田社へ黒栗毛の神馬が奉られた（奉納の想像図）。",
+    "alt": "木立のあいだの道を、赤みのある黒褐色の馬が手綱を引かれて歩く。くらんぽ版『吾妻鏡』第1461話の挿絵",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      597
+    ],
+    "scan_sha256": {
+      "597": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172"
+    },
+    "evidence_file": "1461-facsimile-review.md",
+    "evidence_sha256": "3af93db3621cc758cc8cac3074ec56b4da5ec7894da492397e4f7cf5d6cbd905",
+    "findings": "597右52頁7〜10列を照合。十二月小と一日甲午、奉幣、熱田社、黒栗毛の小字、別禄と範經、末尾祈祷を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "57936be4147d4b7f45dc92db543c74f8b3758788597188b45e188ac738a73104",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

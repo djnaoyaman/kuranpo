@@ -1,0 +1,302 @@
+{
+  "number": 1463,
+  "title": "下妻四郎弘幹の恨みが露見する",
+  "sections": [
+    {
+      "date": "十二月十三日",
+      "heading": "十二月十三日",
+      "weather": "丙午",
+      "source_start": 13554,
+      "source_end": 13556,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "前右衛門尉<ruby>知家<rt>ともいえ</rt></ruby>に仰せがあり、常陸国に住む<ruby>下妻<rt>しもつま</rt></ruby>四郎<ruby>弘幹<rt>ひろもと</rt></ruby>が<ruby>梟首<rt>きょうしゅ</rt></ruby>にされた。",
+          "source_ids": [
+            13554,
+            13555
+          ],
+          "source_spans": [
+            {
+              "source_id": 13554,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13555,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "弘幹は北条殿にかねて恨みを抱き、いつも笑みのうちに刀を研ぐように、心のうちを巧みな言葉で包んでいた。このごろ、それがおのずと露見したためだという。",
+          "source_ids": [
+            13555,
+            13556
+          ],
+          "source_spans": [
+            {
+              "source_id": 13555,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "source_id": 13556,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "梟首は首をさらす刑。底本の「咲中鋭刀」「心端以簧」は、表向きの笑顔や巧みな言葉と、内に抱えた恨みを対にした表現として訳した。「心端」の詳しい語義にはなお検討の余地がある。",
+    "十二月十三日の干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597\">底本597コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>下妻<rt>しもつま</rt></ruby>四郎<ruby>弘幹<rt>ひろもと</rt></ruby>の恨みが露見する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十二月十三日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十二月十三日",
+  "date_label": "建久四年（一一九三）十二月十三日",
+  "summary": "前右衛門尉知家に仰せがあり、下妻四郎弘幹が梟首にされた。記録は北条殿への恨みが露見したためと伝える。",
+  "source_start": 13554,
+  "source_end": 13556,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "597左53頁2〜4列を実見。十三日丙午、仰前右衛門尉知家、弘幹梟首、常咲中鋭刀、心端以簧と云云を追った。",
+      "target_snapshot": "versions/1463-01-before.json",
+      "target": "b77a1f82508c98b63a9876cff8fc9a24004fd56a47e461ae3cba2b27152a0312",
+      "result_snapshot": "versions/1463-01-after.json",
+      "result_sha256": "b77a1f82508c98b63a9876cff8fc9a24004fd56a47e461ae3cba2b27152a0312"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "処分の叙述と、記録が語る処分の理由を二段に分けた。",
+      "target_snapshot": "versions/1463-02-before.json",
+      "target": "b77a1f82508c98b63a9876cff8fc9a24004fd56a47e461ae3cba2b27152a0312",
+      "result_snapshot": "versions/1463-02-after.json",
+      "result_sha256": "1a741f9071048d9f319e9b88d7ced87f28f45587c8022d9a66de9c399d059f05"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "仰せを受ける前右衛門尉知家、梟首となった弘幹、恨みを向けられた北条殿を区別した。",
+      "target_snapshot": "versions/1463-03-before.json",
+      "target": "1a741f9071048d9f319e9b88d7ced87f28f45587c8022d9a66de9c399d059f05",
+      "result_snapshot": "versions/1463-03-after.json",
+      "result_sha256": "1a741f9071048d9f319e9b88d7ced87f28f45587c8022d9a66de9c399d059f05"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "宿意をかねての恨み、笑いと刀の対照を比喩として取り、実際の襲撃があったとは書かなかった。",
+      "target_snapshot": "versions/1463-04-before.json",
+      "target": "1a741f9071048d9f319e9b88d7ced87f28f45587c8022d9a66de9c399d059f05",
+      "result_snapshot": "versions/1463-04-after.json",
+      "result_sha256": "08aadabae4938a3ef8c6335a4d90ddc02dd1ea6ee907e194af061a04d835927f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十三日丙午と近日の露顕を分け、露見の具体的な日時・手段は補わなかった。",
+      "target_snapshot": "versions/1463-05-before.json",
+      "target": "08aadabae4938a3ef8c6335a4d90ddc02dd1ea6ee907e194af061a04d835927f",
+      "result_snapshot": "versions/1463-05-after.json",
+      "result_sha256": "08aadabae4938a3ef8c6335a4d90ddc02dd1ea6ee907e194af061a04d835927f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「心端以簧」を、巧みな言葉で心を包むと表して起結が読めるようにした。",
+      "target_snapshot": "versions/1463-06-before.json",
+      "target": "08aadabae4938a3ef8c6335a4d90ddc02dd1ea6ee907e194af061a04d835927f",
+      "result_snapshot": "versions/1463-06-after.json",
+      "result_sha256": "394583c1d8166df99e3e0c84f23009e95f74467b0e078cf74737413e86a510bd"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "咲の傍訓エミと心端のココロバシ、簧のクワウを確認。句の具体的な典故と心端の詳しい語義は確定しない。",
+      "target_snapshot": "versions/1463-07-before.json",
+      "target": "394583c1d8166df99e3e0c84f23009e95f74467b0e078cf74737413e86a510bd",
+      "result_snapshot": "versions/1463-07-after.json",
+      "result_sha256": "ce1ab15688f2c0cc12346b65bd75a01f0c4ba94108dd2bf0ef46e7a01957b138"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "梟首の説明と比喩の読みは注に置き、処分の手順や事情を補わなかった。",
+      "target_snapshot": "versions/1463-08-before.json",
+      "target": "ce1ab15688f2c0cc12346b65bd75a01f0c4ba94108dd2bf0ef46e7a01957b138",
+      "result_snapshot": "versions/1463-08-after.json",
+      "result_sha256": "8c990f0ff69cc11b4b071cd3b878513e60574fcb2ab50fa599dcc6d1731cfcec"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "北条殿への宿意を記事が記す理由として通読し、後世の推測と底本の叙述を混ぜないようにした。",
+      "target_snapshot": "versions/1463-09-before.json",
+      "target": "8c990f0ff69cc11b4b071cd3b878513e60574fcb2ab50fa599dcc6d1731cfcec",
+      "result_snapshot": "versions/1463-09-after.json",
+      "result_sha256": "4041f8f369e01943b60f3bb0e33a2bf7afe062e42aa546f059631c49deafcaec"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列66字と最終稿を再照合し、前右衛門尉、笑み・刀・簧、近ごろの露見と云云を確かめた。",
+      "target_snapshot": "versions/1463-10-before.json",
+      "target": "4041f8f369e01943b60f3bb0e33a2bf7afe062e42aa546f059631c49deafcaec",
+      "result_snapshot": "versions/1463-10-after.json",
+      "result_sha256": "4041f8f369e01943b60f3bb0e33a2bf7afe062e42aa546f059631c49deafcaec"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "知家",
+      "reading": "ともいえ",
+      "source_id": 13554,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "知家の傍訓「トモイヱ」を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "下妻",
+      "reading": "しもつま",
+      "source_id": 13555,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "下妻の傍訓「シモツマ」を確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "弘幹",
+      "reading": "ひろもと",
+      "source_id": 13555,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "弘幹の傍訓「ヒロモト」を確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "梟首",
+      "reading": "きょうしゅ",
+      "source_id": 13555,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "梟首の傍訓「ケウシユ」を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13554,
+      "canvas": 597,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 13554,
+      "canvas": 597,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "心端",
+      "reading": null,
+      "source_id": 13556,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "ココロバシの傍訓は確認できる。厳密な語義を固定せず、比喩の文脈を訳した。",
+      "status": "held",
+      "locations": "訳注"
+    }
+  ],
+  "final_manuscript_sha256": "4041f8f369e01943b60f3bb0e33a2bf7afe062e42aa546f059631c49deafcaec",
+  "image": {
+    "file": "1463-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "弘幹が北条殿に抱いていた恨みが、後に知れたという（心事の想像図）。",
+    "alt": "薄暗い木造の座敷で一人が座り、下げた簾の向こうに別の人影が見える。くらんぽ版『吾妻鏡』第1463話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      597
+    ],
+    "scan_sha256": {
+      "597": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172"
+    },
+    "evidence_file": "1463-facsimile-review.md",
+    "evidence_sha256": "49acc52cd4c93e11657df26d940d5d55e5ff4132698946a866a20cb14cdd2fef",
+    "findings": "597左53頁2〜4列を実見。十三日丙午、仰前右衛門尉知家、弘幹梟首、常咲中鋭刀、心端以簧と云云を追った。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2458ff821066b0e710286b1315e8c0b319da8e207b1aa63fcdc5b93275149daf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

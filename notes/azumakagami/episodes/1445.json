@@ -1,0 +1,262 @@
+{
+  "number": 1445,
+  "title": "基員の子が元服を迎える",
+  "sections": [
+    {
+      "date": "十月十日",
+      "heading": "十月十日",
+      "weather": "癸卯",
+      "source_start": 13459,
+      "source_end": 13461,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>野本<rt>のもと</rt></ruby>斎藤左衛門大夫<ruby>基員<rt>もとかず</rt></ruby>の子である少年が、幕府で元服し、鎧などを献上した。",
+          "source_ids": [
+            13459,
+            13460
+          ],
+          "source_spans": [
+            {
+              "source_id": 13459,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13460,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍からも、貴重な品々を賜ったという。",
+          "source_ids": [
+            13460,
+            13461
+          ],
+          "source_spans": [
+            {
+              "source_id": 13460,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "source_id": 13461,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「首服」は元服を指す。小童が献じた鎧と、将軍から賜った重宝は、贈り手と受け手が異なる。",
+    "十月十日の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593\">底本593コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>基員<rt>もとかず</rt></ruby>の子が元服を迎える",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十月十日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十月十日",
+  "date_label": "建久四年（一一九三）十月十日",
+  "summary": "野本斎藤左衛門大夫基員の子が幕府で元服した。鎧などを献じ、将軍から宝物を賜った。",
+  "source_start": 13459,
+  "source_end": 13461,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "593左45頁3〜5列を照合。十日癸卯、基員子息、小と童の列またぎ、首服、御鎧、重寳と云云を確認した。",
+      "target_snapshot": "versions/1445-01-before.json",
+      "target": "57c8fbccf3c10ea2b4227964528104bbda282711cea1a6dd6d48a11285638ce2",
+      "result_snapshot": "versions/1445-01-after.json",
+      "result_sha256": "57c8fbccf3c10ea2b4227964528104bbda282711cea1a6dd6d48a11285638ce2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "元服と鎧の献上、将軍が品を賜ることを二段に分けた。",
+      "target_snapshot": "versions/1445-02-before.json",
+      "target": "57c8fbccf3c10ea2b4227964528104bbda282711cea1a6dd6d48a11285638ce2",
+      "result_snapshot": "versions/1445-02-after.json",
+      "result_sha256": "eecdc6b4572c758561bf9c8e8563420f5960b577e52c21259ebbf8870326a97a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "基員は父、少年が元服した本人と分け、元服後の名前は加えなかった。",
+      "target_snapshot": "versions/1445-03-before.json",
+      "target": "eecdc6b4572c758561bf9c8e8563420f5960b577e52c21259ebbf8870326a97a",
+      "result_snapshot": "versions/1445-03-after.json",
+      "result_sha256": "eecdc6b4572c758561bf9c8e8563420f5960b577e52c21259ebbf8870326a97a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "進御鎧以下と自将軍家又賜重宝等を別の動きとして読み、品物の方向を確かめた。",
+      "target_snapshot": "versions/1445-04-before.json",
+      "target": "eecdc6b4572c758561bf9c8e8563420f5960b577e52c21259ebbf8870326a97a",
+      "result_snapshot": "versions/1445-04-after.json",
+      "result_sha256": "53d79ed588e01a1d89d1d22a70ff9228a9fb556d85ef083f63010efd5fe6ad4d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十日癸卯を干支表に照合し、十月七日の神楽の準備・二十一日の政所と日条を分けた。",
+      "target_snapshot": "versions/1445-05-before.json",
+      "target": "53d79ed588e01a1d89d1d22a70ff9228a9fb556d85ef083f63010efd5fe6ad4d",
+      "result_snapshot": "versions/1445-05-after.json",
+      "result_sha256": "53d79ed588e01a1d89d1d22a70ff9228a9fb556d85ef083f63010efd5fe6ad4d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小童を少年、首服を元服とし、将軍からの賜与を短い別文で読み取れるようにした。",
+      "target_snapshot": "versions/1445-06-before.json",
+      "target": "53d79ed588e01a1d89d1d22a70ff9228a9fb556d85ef083f63010efd5fe6ad4d",
+      "result_snapshot": "versions/1445-06-after.json",
+      "result_sha256": "59e46352dc89ab889cca4bf9b823f1f4bf848749e0cf300a28272df23780fc56"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "齊藤、首服、重寳の刊本の字と現代字を照合し、野本と基員の傍訓を確認した。",
+      "target_snapshot": "versions/1445-07-before.json",
+      "target": "59e46352dc89ab889cca4bf9b823f1f4bf848749e0cf300a28272df23780fc56",
+      "result_snapshot": "versions/1445-07-after.json",
+      "result_sha256": "9cdaa75cb89d6e3d5740ed683960a995f16c5d50dd20865b1a6ce35913f12927"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で元服を迎える人を基員の子とし、本文と注では鎧とそれ以外の品を具体化しなかった。",
+      "target_snapshot": "versions/1445-08-before.json",
+      "target": "9cdaa75cb89d6e3d5740ed683960a995f16c5d50dd20865b1a6ce35913f12927",
+      "result_snapshot": "versions/1445-08-after.json",
+      "result_sha256": "24e32d57df824cf2994043dbaa24cddf027fe3d019586d1199b0e53bb16956c0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前後の条と読み合わせ、献上がどちらからどちらへの動きか、賜与と混同しないことを再確認した。",
+      "target_snapshot": "versions/1445-09-before.json",
+      "target": "24e32d57df824cf2994043dbaa24cddf027fe3d019586d1199b0e53bb16956c0",
+      "result_snapshot": "versions/1445-09-after.json",
+      "result_sha256": "228fb1518f6134074c472afd2ec199963fd05f703919184e2e42df9b4d88c497"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列49字を最終稿と照合。小童の列またぎ、以下と等、末尾伝聞を残した。",
+      "target_snapshot": "versions/1445-10-before.json",
+      "target": "228fb1518f6134074c472afd2ec199963fd05f703919184e2e42df9b4d88c497",
+      "result_snapshot": "versions/1445-10-after.json",
+      "result_sha256": "228fb1518f6134074c472afd2ec199963fd05f703919184e2e42df9b4d88c497"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "野本",
+      "reading": "のもと",
+      "source_id": 13459,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本野本の傍訓ノモトを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "基員",
+      "reading": "もとかず",
+      "source_id": 13459,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本基員の傍訓モトカズを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13459,
+      "canvas": 593,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 13459,
+      "canvas": 593,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "228fb1518f6134074c472afd2ec199963fd05f703919184e2e42df9b4d88c497",
+  "image": {
+    "file": "1445-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "幕府で元服した基員の子は、鎧などを献上した（儀式の想像図）。",
+    "alt": "木造の広間で烏帽子をつけた少年が頭を下げ、そばの台に黒い鎧と兜が置かれている。くらんぽ版『吾妻鏡』第1445話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      593
+    ],
+    "scan_sha256": {
+      "593": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741"
+    },
+    "evidence_file": "1445-facsimile-review.md",
+    "evidence_sha256": "23abffed7f40942c264270256b72939fdf1f4dc2eef0b710d6fe1a498e90e804",
+    "findings": "593左45頁3〜5列を照合。十日癸卯、基員子息、小と童の列またぎ、首服、御鎧、重寳と云云を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c9ecd19628995e2cdbdd10e2752d22a5a0d651bc296234fccf32b550f3d3853f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

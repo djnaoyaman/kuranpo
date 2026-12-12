@@ -1,0 +1,276 @@
+{
+  "number": 1455,
+  "title": "鷲宮の御宝前で血が流れたとの報せ",
+  "sections": [
+    {
+      "date": "十一月十八日",
+      "heading": "十一月十八日",
+      "weather": "辛巳",
+      "source_start": 13493,
+      "source_end": 13495,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "武蔵国から飛脚が参上し、こう申し上げた。",
+          "source_ids": [
+            13493
+          ],
+          "source_spans": [
+            {
+              "source_id": 13493,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "「昨夕、武蔵国の<ruby>太田庄<rt>おおたのしょう</rt></ruby>の<ruby>鷲宮<rt>わしのみや</rt></ruby>で、御宝前に血が流れました。不吉な異変です」とのことだった。",
+          "source_ids": [
+            13493,
+            13494
+          ],
+          "source_spans": [
+            {
+              "source_id": 13493,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 13494,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そこで占ったところ、戦の兆しと出たという。",
+          "source_ids": [
+            13494,
+            13495
+          ],
+          "source_spans": [
+            {
+              "source_id": 13494,
+              "start": 18,
+              "end": 24
+            },
+            {
+              "source_id": 13495,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「太田庄」「鷲宮」は底本の呼称。「卜噬」は占い。武蔵国の飛脚が伝えた異変を受けて占ったという順に記される。",
+    "十一月十八日の干支は<ruby>辛巳<rt>かのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/595\">底本595コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鷲宮<rt>わしのみや</rt></ruby>の御宝前で血が流れたとの報せ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十一月十八日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十一月十八日",
+  "date_label": "建久四年（一一九三）十一月十八日",
+  "summary": "飛脚が鷲宮の御宝前に血が流れたと報告した。占ったところ、戦の兆しと出たという。",
+  "source_start": 13493,
+  "source_end": 13495,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "595右48頁1〜3列を照合。十八日辛巳、飛脚、昨夕、太田庄鷲宮、御寳前の血流、卜噬、兵革兆を確認した。",
+      "target_snapshot": "versions/1455-01-before.json",
+      "target": "d787b63cb6ed16029d5e04d92ab261801b60051e83bf82ac0cc8c7b7593e97f4",
+      "result_snapshot": "versions/1455-01-after.json",
+      "result_sha256": "d787b63cb6ed16029d5e04d92ab261801b60051e83bf82ac0cc8c7b7593e97f4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "飛脚の到着、報告された事柄、報告を受けた占いを三段に分けた。",
+      "target_snapshot": "versions/1455-02-before.json",
+      "target": "d787b63cb6ed16029d5e04d92ab261801b60051e83bf82ac0cc8c7b7593e97f4",
+      "result_snapshot": "versions/1455-02-after.json",
+      "result_sha256": "878d3210e853f5e0ed8fdd1a2ac542ed67d8100d0258139c213432b6ff86030d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "飛脚が伝えたことと記録の地の文を別にし、誰が流血したかや占った人物は推定しなかった。",
+      "target_snapshot": "versions/1455-03-before.json",
+      "target": "878d3210e853f5e0ed8fdd1a2ac542ed67d8100d0258139c213432b6ff86030d",
+      "result_snapshot": "versions/1455-03-after.json",
+      "result_sha256": "878d3210e853f5e0ed8fdd1a2ac542ed67d8100d0258139c213432b6ff86030d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "凶恠を不吉な異変、兵革兆を戦の兆しとし、占いの判断を現実の戦とは扱わなかった。",
+      "target_snapshot": "versions/1455-04-before.json",
+      "target": "878d3210e853f5e0ed8fdd1a2ac542ed67d8100d0258139c213432b6ff86030d",
+      "result_snapshot": "versions/1455-04-after.json",
+      "result_sha256": "12857dd6b7fdafc7696988614a05cccd53667685a0dd0156b088891c06217080"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十八日辛巳と飛脚のいう昨夕、翌十九日壬午を別の日時として照合した。",
+      "target_snapshot": "versions/1455-05-before.json",
+      "target": "12857dd6b7fdafc7696988614a05cccd53667685a0dd0156b088891c06217080",
+      "result_snapshot": "versions/1455-05-after.json",
+      "result_sha256": "12857dd6b7fdafc7696988614a05cccd53667685a0dd0156b088891c06217080"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「当国」の指す武蔵国を報告にも置き、前半の発話と後半の占いを読み分けられるようにした。",
+      "target_snapshot": "versions/1455-06-before.json",
+      "target": "12857dd6b7fdafc7696988614a05cccd53667685a0dd0156b088891c06217080",
+      "result_snapshot": "versions/1455-06-after.json",
+      "result_sha256": "6db1935d0dd329c03f9889999a1f2905384b0d3fab59dc4d55c6431620270952"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "太田庄の傍訓と鷲宮、御寳前、凶恠の刻字を照合。鷲宮の現在地や血が流れた原因は補わなかった。",
+      "target_snapshot": "versions/1455-07-before.json",
+      "target": "6db1935d0dd329c03f9889999a1f2905384b0d3fab59dc4d55c6431620270952",
+      "result_snapshot": "versions/1455-07-after.json",
+      "result_sha256": "f5a6bfc45464aa1b158fc7101fe27a93d7b22deae2f0af041e9cdb8a1a32219e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題では報せと示し、本文の引用は「申云」から最初の云云までに対応させた。",
+      "target_snapshot": "versions/1455-08-before.json",
+      "target": "f5a6bfc45464aa1b158fc7101fe27a93d7b22deae2f0af041e9cdb8a1a32219e",
+      "result_snapshot": "versions/1455-08-after.json",
+      "result_sha256": "33a8d423ab283b86da5b306633b7ccff29a83999282913a042bec662c86afa48"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "次話の鷲宮への進奉記事と混ぜずに通読し、飛脚の報告と占いから成る日条であることを確かめた。",
+      "target_snapshot": "versions/1455-09-before.json",
+      "target": "33a8d423ab283b86da5b306633b7ccff29a83999282913a042bec662c86afa48",
+      "result_snapshot": "versions/1455-09-after.json",
+      "result_sha256": "0fbd5b2a41bf743d3b9a09f96f7eafb3bb3806bf8102bad784d76f9c8099c7a3"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列53字を最終稿と照合し、飛脚の発話、二つの云云、卜噬と十九日の境を確認した。",
+      "target_snapshot": "versions/1455-10-before.json",
+      "target": "0fbd5b2a41bf743d3b9a09f96f7eafb3bb3806bf8102bad784d76f9c8099c7a3",
+      "result_snapshot": "versions/1455-10-after.json",
+      "result_sha256": "0fbd5b2a41bf743d3b9a09f96f7eafb3bb3806bf8102bad784d76f9c8099c7a3"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "太田庄",
+      "reading": "おおたのしょう",
+      "source_id": 13493,
+      "canvas": 595,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/595",
+      "source_snapshot": "references/595.jpg",
+      "source_sha256": "54c998907c7e60ac8ba297b6a42cadada3c2dafa2e744228a53de2a57c0c43bf",
+      "checked_at": "2026-12-11",
+      "reading_basis": "太から次列田庄へまたがる傍訓オホタノシヤウを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "鷲宮",
+      "reading": "わしのみや",
+      "source_id": 13494,
+      "canvas": 595,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/595",
+      "source_snapshot": "references/595.jpg",
+      "source_sha256": "54c998907c7e60ac8ba297b6a42cadada3c2dafa2e744228a53de2a57c0c43bf",
+      "checked_at": "2026-12-11",
+      "reading_basis": "鷲宮の傍訓ワシノミヤを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13493,
+      "canvas": 595,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛巳",
+      "reading": "かのとみ",
+      "source_id": 13493,
+      "canvas": 595,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0fbd5b2a41bf743d3b9a09f96f7eafb3bb3806bf8102bad784d76f9c8099c7a3",
+  "image": {
+    "file": "1455-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "武蔵国から飛脚が鎌倉へ来て報告した（到着の想像図）。",
+    "alt": "木造の建物の敷居で飛脚が頭を下げ、奥に薄雪の庭と遠い山が見える。くらんぽ版『吾妻鏡』第1455話の挿絵",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      595
+    ],
+    "scan_sha256": {
+      "595": "54c998907c7e60ac8ba297b6a42cadada3c2dafa2e744228a53de2a57c0c43bf"
+    },
+    "evidence_file": "1455-facsimile-review.md",
+    "evidence_sha256": "18c66d4648a2a417431a44682f9b4fde917f77057c17a7e0e24c1ba3a9b3e6da",
+    "findings": "595右48頁1〜3列を照合。十八日辛巳、飛脚、昨夕、太田庄鷲宮、御寳前の血流、卜噬、兵革兆を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b3294b6347508f680c78682a3afd7be5af1865680f77e65b49e5000eb1e0b2e5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

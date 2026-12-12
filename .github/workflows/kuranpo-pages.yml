@@ -96,6 +96,11 @@ jobs:
           VOLUME16_GENERATOR_AFTER = '5be48dce938aab5370f5408332e42c92ff4f8ca8'
           VOLUME16_COVER_BLOB = 'f162999266d9e4f3d698901d5ff26534af834770'
 
+          VOLUME16_YEAR_RANGE = (1774, 1803)
+          VOLUME16_YEAR_GENERATOR = 'scripts/azuma_publish_batch.py'
+          VOLUME16_YEAR_GENERATOR_BEFORE = '5be48dce938aab5370f5408332e42c92ff4f8ca8'
+          VOLUME16_YEAR_GENERATOR_AFTER = 'e15494a7dc2f2900b61df397c87d64b42a364121'
+
           HEX = re.compile(r"[0-9a-f]+")
 
 
@@ -150,6 +155,9 @@ jobs:
               if (first, last) == VOLUME16_RANGE:
                   need(volume_covers == {VOLUME16_COVER}, "This release requires exactly the volume XVI cover")
                   changed.add(VOLUME16_GENERATOR)
+              if (first, last) == VOLUME16_YEAR_RANGE:
+                  need(not volume_covers, "The volume XVI year heading adds no cover")
+                  changed.add(VOLUME16_YEAR_GENERATOR)
               need(set(paths) == added | changed | volume_covers, "Outside the numbered publication path scope")
               return request, added | volume_covers, changed
 
@@ -350,6 +358,13 @@ jobs:
                        and (prior_generator["sha"], approved_generator["sha"], approved_cover["sha"])
                        == (VOLUME16_GENERATOR_BEFORE, VOLUME16_GENERATOR_AFTER, VOLUME16_COVER_BLOB),
                        "Unreviewed volume XV/XVI generator or cover bytes")
+              if (request["first"], request["last"]) == VOLUME16_YEAR_RANGE:
+                  prior_generator = api(f"contents/{VOLUME16_YEAR_GENERATOR}?ref={previous}")
+                  approved_generator = api(f"contents/{VOLUME16_YEAR_GENERATOR}?ref={approved}")
+                  need(prior_generator["type"] == approved_generator["type"] == "file"
+                       and (prior_generator["sha"], approved_generator["sha"])
+                       == (VOLUME16_YEAR_GENERATOR_BEFORE, VOLUME16_YEAR_GENERATOR_AFTER),
+                       "Unreviewed volume XVI year-heading generator bytes")
               main = api("branches/main")
               need(main["protected"] and main["commit"]["commit"]["verification"]["verified"], "Main is not signed and protected")
               if deploying:

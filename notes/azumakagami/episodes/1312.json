@@ -1,0 +1,281 @@
+{
+  "number": 1312,
+  "title": "頼朝、名越殿へ",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年七月二十四日",
+  "date_label": "建久三年（一一九二）七月二十四日",
+  "summary": "頼朝が名越殿へ赴き、三浦介がもてなしを用意したという。",
+  "source_start": 12569,
+  "source_end": 12570,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "七月二十四日",
+      "heading": "七月二十四日",
+      "weather": "甲午",
+      "source_start": 12569,
+      "source_end": 12570,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>頼朝<rt>よりとも</rt></ruby>は<ruby>名越殿<rt>なごやどの</rt></ruby>へ赴いた。",
+          "source_ids": [
+            12569
+          ],
+          "source_spans": [
+            {
+              "source_id": 12569,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>三浦介<rt>みうらのすけ</rt></ruby>は、もてなしを用意したという。",
+          "source_ids": [
+            12569,
+            12570
+          ],
+          "source_spans": [
+            {
+              "source_id": 12569,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "source_id": 12570,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "七月二十四日の干支は<ruby>甲午<rt>きのえうま</rt></ruby>。「<ruby>名越殿<rt>なごやどの</rt></ruby>」の傍訓は「ナゴヤドノ」。七月十八日条には「名越御舘」と記される。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>",
+    "「經營」は、もてなしの支度をすること。刊本の「三浦介、儲經營」に従い、<ruby>三浦介<rt>みうらのすけ</rt></ruby>が用意したと訳した。校異に挙がる「令」の字は、この版面には見えない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）七月二十四日",
+  "title_html": "<ruby>頼朝<rt>よりとも</rt></ruby>、<ruby>名越殿<rt>なごやどの</rt></ruby>へ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f1962626900a83a68535905e31ec22869c5a90b441ccaf096b7c07d1ae6a0d57",
+      "target_snapshot": "versions/1312-01-before.json",
+      "result_sha256": "f1962626900a83a68535905e31ec22869c5a90b441ccaf096b7c07d1ae6a0d57",
+      "result_snapshot": "versions/1312-01-after.json",
+      "findings": "底本553コマ右88頁10〜11列の全2列26字と両隣を実見。日付は廿四日甲午、次列の小字云云をこの話に含めた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f1962626900a83a68535905e31ec22869c5a90b441ccaf096b7c07d1ae6a0d57",
+      "target_snapshot": "versions/1312-02-before.json",
+      "result_sha256": "7bdec37fff7bd9e0fc556d1194b680bf33d8d46527bb7b9ec8200e1c3f6b4114",
+      "result_snapshot": "versions/1312-02-after.json",
+      "findings": "記事の日付と干支を見出し・訳注へ移す。幕下と呼ばれる人を頼朝とし、移動先を続けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7bdec37fff7bd9e0fc556d1194b680bf33d8d46527bb7b9ec8200e1c3f6b4114",
+      "target_snapshot": "versions/1312-03-before.json",
+      "result_sha256": "7bdec37fff7bd9e0fc556d1194b680bf33d8d46527bb7b9ec8200e1c3f6b4114",
+      "result_snapshot": "versions/1312-03-after.json",
+      "findings": "幕下が訪れた場所は名越殿。前の日条にある御台所の移動と混ぜず、これを頼朝の移動として訳した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7bdec37fff7bd9e0fc556d1194b680bf33d8d46527bb7b9ec8200e1c3f6b4114",
+      "target_snapshot": "versions/1312-04-before.json",
+      "result_sha256": "7ccc984d30d79da064f3c1354d2d3b76ecc9e854fbade29b12e1eb5d91846612",
+      "result_snapshot": "versions/1312-04-after.json",
+      "findings": "経営をこの場のもてなしの準備とした。末尾の独立列の云云は二段落目の伝聞に対応させた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7ccc984d30d79da064f3c1354d2d3b76ecc9e854fbade29b12e1eb5d91846612",
+      "target_snapshot": "versions/1312-05-before.json",
+      "result_sha256": "7ccc984d30d79da064f3c1354d2d3b76ecc9e854fbade29b12e1eb5d91846612",
+      "result_snapshot": "versions/1312-05-after.json",
+      "findings": "『三浦介、儲經營』の支度をした主体は三浦介。刊本で『介』の次に『令』が見えないことを翻刻の校異と照合した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "7ccc984d30d79da064f3c1354d2d3b76ecc9e854fbade29b12e1eb5d91846612",
+      "target_snapshot": "versions/1312-06-before.json",
+      "result_sha256": "0d5ffafe40d9f819d87d3817e5345cba39e8c0256a56b9c70cb84edf23cdbb5c",
+      "result_snapshot": "versions/1312-06-after.json",
+      "findings": "渡御を落ち着いた語り口とし、準備の主体を示した。刻字のない使役を補って頼朝からの命令にする必要はないと確認した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0d5ffafe40d9f819d87d3817e5345cba39e8c0256a56b9c70cb84edf23cdbb5c",
+      "target_snapshot": "versions/1312-07-before.json",
+      "result_sha256": "0d5ffafe40d9f819d87d3817e5345cba39e8c0256a56b9c70cb84edf23cdbb5c",
+      "result_snapshot": "versions/1312-07-after.json",
+      "findings": "名越殿のナゴヤドノと三浦介への傍訓を拡大して見比べた。介を含む呼称を原文から採り、実名は本文に補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "0d5ffafe40d9f819d87d3817e5345cba39e8c0256a56b9c70cb84edf23cdbb5c",
+      "target_snapshot": "versions/1312-08-before.json",
+      "result_sha256": "48b8076179635217b936ab573d2d35b12cecdac319e2c5cd69390c68e847d74d",
+      "result_snapshot": "versions/1312-08-after.json",
+      "findings": "頼朝は先行話、名越殿と三浦介は傍訓・公式標準欄を照合し、確認した範囲にルビを振った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "48b8076179635217b936ab573d2d35b12cecdac319e2c5cd69390c68e847d74d",
+      "target_snapshot": "versions/1312-09-before.json",
+      "result_sha256": "143f7755d2e26add3b14448a3ddb6a48914762fbe0ca9a9ebe8d4d1da21aa765",
+      "result_snapshot": "versions/1312-09-after.json",
+      "findings": "二つの主体が自然に移ることを通読。名越殿の傍訓と、刊本の三浦介・儲經營に対応する訳注を確定した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "143f7755d2e26add3b14448a3ddb6a48914762fbe0ca9a9ebe8d4d1da21aa765",
+      "target_snapshot": "versions/1312-10-before.json",
+      "result_sha256": "143f7755d2e26add3b14448a3ddb6a48914762fbe0ca9a9ebe8d4d1da21aa765",
+      "result_snapshot": "versions/1312-10-after.json",
+      "findings": "全2列と訳段落の配当、日付・典拠付きルビ、締めくくりの伝聞、巻十二・第四章、前後リンクを検査した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12569,
+      "canvas": 553,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と元号辞典を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 12569,
+      "canvas": 553,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "刊本の傍訓キノヱと、国立国会図書館『六十干支表』の甲午の読みを照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12569,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/551",
+      "source_snapshot": "references/1303-reading-ledger.json",
+      "source_sha256": "fec56a38f47a33bd19dfd809cb553deaab22f445596dabcf1fc800a79ca492bb",
+      "reading_basis": "原文の幕下は頼朝。第1303話の幕下を頼朝とした読み台帳と第1313話12594の大將軍源頼朝を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "名越殿",
+      "reading": "なごやどの",
+      "source_id": 12569,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+      "source_snapshot": "references/553.jpg",
+      "source_sha256": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44",
+      "reading_basis": "版面傍訓ナゴヤドノを現代の仮名で記す。本日条の呼称全体の読み。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "三浦介",
+      "reading": "みうらのすけ",
+      "source_id": 12569,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+      "source_snapshot": "references/553.jpg",
+      "source_sha256": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44",
+      "reading_basis": "当該列のミウラ、スケの傍訓と公式標準欄の三浦ノ介を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "143f7755d2e26add3b14448a3ddb6a48914762fbe0ca9a9ebe8d4d1da21aa765",
+  "image": {
+    "file": "1312-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "名越殿での支度（想像図）",
+    "alt": "庭に面した板敷きの縁で、藍色の装束を着た人が両手で敷物を整えている。",
+    "focus_y": 0.56,
+    "caption_html": "<ruby>名越殿<rt>なごやどの</rt></ruby>での支度（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      553
+    ],
+    "scan_sha256": {
+      "553": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44"
+    },
+    "evidence_file": "1312-facsimile-review.md",
+    "evidence_sha256": "385170490c270191366579626c7b7a4fde974c1f6e02c50ff8abcc09d7334fc6",
+    "findings": "底本553コマ右88頁10〜11列の全2列26字と両隣を実見。日付は廿四日甲午、次列の小字云云をこの話に含めた。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a6050e139f89433fd81744acaa65b1c65337785120bced4fd8fa1c037fddac4c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-02",
+    "source_id": 12569,
+    "source_excerpt": "三浦介、儲經營",
+    "source_spans": [
+      {
+        "source_id": 12569,
+        "start": 15,
+        "end": 22
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+    "scene": "名越殿で客を迎える支度をする場を描く創作挿絵。柱と板敷きの縁が見える場所で、準備の動きに焦点を置く。来訪者以外の人数、支度の内容、飲食物、建物の外観や人物の肖像は本文で分からない。",
+    "historical_scope": "底本の日条に出る役目・物品・動作を根拠とし、建物・人物の肖像は未特定。",
+    "status": "illustration_not_started"
+  }
+}

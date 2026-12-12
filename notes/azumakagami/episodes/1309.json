@@ -1,0 +1,281 @@
+{
+  "number": 1309,
+  "title": "御台所、浜の御所へ",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年七月十八日",
+  "date_label": "建久三年（一一九二）七月十八日",
+  "summary": "晴れて風の静かな日、御台所は名越の御館へ移った。浜の御所と呼ばれるこの館が、出産の場所に定められたという。",
+  "source_start": 12562,
+  "source_end": 12563,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "七月十八日",
+      "heading": "七月十八日",
+      "weather": "戊子",
+      "source_start": 12562,
+      "source_end": 12563,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "晴れて、風は静かだった。",
+          "source_ids": [
+            12562
+          ],
+          "source_spans": [
+            {
+              "source_id": 12562,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>御台所<rt>みだいどころ</rt></ruby>は名越の<ruby>御館<rt>みたち</rt></ruby>へ移った。〔浜の御所と呼ばれる。〕ここが出産の場所に定められたという。",
+          "source_ids": [
+            12562,
+            12563
+          ],
+          "source_spans": [
+            {
+              "source_id": 12562,
+              "start": 12,
+              "end": 21
+            },
+            {
+              "source_id": 12563,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "七月十八日の干支は<ruby>戊子<rt>つちのえね</rt></ruby>。刊本で「濱御所と号す」は小字で記される。ここでいう御産所は出産の場所。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>",
+    "この行の「名越」の傍訓は「ナ」。同じ頁の七月二十四日条では「名越殿」に「ナゴヤドノ」と傍訓がある。訳では、この日の地名を刊本の表記で示した。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）七月十八日",
+  "title_html": "<ruby>御台所<rt>みだいどころ</rt></ruby>、浜の御所へ",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "61113a4fa019091f931c513d00e6944cae11d88d19f71885e6d5da8532a2c864",
+      "target_snapshot": "versions/1309-01-before.json",
+      "result_sha256": "61113a4fa019091f931c513d00e6944cae11d88d19f71885e6d5da8532a2c864",
+      "result_snapshot": "versions/1309-01-after.json",
+      "findings": "底本553コマ右88頁3〜4列、七月十八日戊子条の2列39字を実見。前の八日条末と後の二十日条冒頭を照合し、御・舘の改列と浜御所の割注を保持した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "61113a4fa019091f931c513d00e6944cae11d88d19f71885e6d5da8532a2c864",
+      "target_snapshot": "versions/1309-02-before.json",
+      "result_sha256": "25b5b814812dbb9010557f042b7c6221e1a35d67b0e59c4add147a9b972dda15",
+      "result_snapshot": "versions/1309-02-after.json",
+      "findings": "記事の日付と干支を見出し・注へ移し、天気の短い叙述を第一段落に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "25b5b814812dbb9010557f042b7c6221e1a35d67b0e59c4add147a9b972dda15",
+      "target_snapshot": "versions/1309-03-before.json",
+      "result_sha256": "25b5b814812dbb9010557f042b7c6221e1a35d67b0e59c4add147a9b972dda15",
+      "result_snapshot": "versions/1309-03-after.json",
+      "findings": "天晴と風靜は二つの天候表現。渡御した人物は御臺所、行き先は前列下から次列頭にまたがる名越の御館。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "25b5b814812dbb9010557f042b7c6221e1a35d67b0e59c4add147a9b972dda15",
+      "target_snapshot": "versions/1309-04-before.json",
+      "result_sha256": "1f5aabfdc8cdce93afd20a7e82f0883d1f70d94493e475a0d8cea4a7bd5cc2dc",
+      "result_snapshot": "versions/1309-04-after.json",
+      "findings": "渡御と産所を現代語にして、御台所が移る動作と館の指定を別の文にした。小字の呼び名を割注の位置に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1f5aabfdc8cdce93afd20a7e82f0883d1f70d94493e475a0d8cea4a7bd5cc2dc",
+      "target_snapshot": "versions/1309-05-before.json",
+      "result_sha256": "1f5aabfdc8cdce93afd20a7e82f0883d1f70d94493e475a0d8cea4a7bd5cc2dc",
+      "result_snapshot": "versions/1309-05-after.json",
+      "findings": "浜御所は『号』が指す同じ館の呼称。御産所が別の建物という語を加えず、記事末の云云を訳した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1f5aabfdc8cdce93afd20a7e82f0883d1f70d94493e475a0d8cea4a7bd5cc2dc",
+      "target_snapshot": "versions/1309-06-before.json",
+      "result_sha256": "ab07009ed12eaa2036a73994314a79e19ff0f1c4c9b3c7628c4216613527eda0",
+      "result_snapshot": "versions/1309-06-after.json",
+      "findings": "場面を短い文でつなぎ、御館から出産の場所へ指示対象が移らないように整えた。定めた人は本文から指名できない。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ab07009ed12eaa2036a73994314a79e19ff0f1c4c9b3c7628c4216613527eda0",
+      "target_snapshot": "versions/1309-07-before.json",
+      "result_sha256": "ab07009ed12eaa2036a73994314a79e19ff0f1c4c9b3c7628c4216613527eda0",
+      "result_snapshot": "versions/1309-07-after.json",
+      "findings": "御台所と御館は同じ列と次列の傍訓から確認。名越はこの位置の傍訓が途中までで、後の『名越殿』の全形と区別した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "ab07009ed12eaa2036a73994314a79e19ff0f1c4c9b3c7628c4216613527eda0",
+      "target_snapshot": "versions/1309-08-before.json",
+      "result_sha256": "71b3c35ba5415f9f1f455e1f4b256c03b29f672a9acce46fced98de2978e9fae",
+      "result_snapshot": "versions/1309-08-after.json",
+      "findings": "御台所と御館に全体が確認できる傍訓を付けた。名越の当該傍訓は一部なので、同じ頁の資料も照合して保留した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "71b3c35ba5415f9f1f455e1f4b256c03b29f672a9acce46fced98de2978e9fae",
+      "target_snapshot": "versions/1309-09-before.json",
+      "result_sha256": "1a9e01f5cd3004174311327b9ac920c026e0f281650f9818f9e63f6862fbe18a",
+      "result_snapshot": "versions/1309-09-after.json",
+      "findings": "冒頭の天候を短く整え、次に御台所の移動が続く流れを通読した。図像に関連する建物の同定を本文に加えなかった。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "1a9e01f5cd3004174311327b9ac920c026e0f281650f9818f9e63f6862fbe18a",
+      "target_snapshot": "versions/1309-10-before.json",
+      "result_sha256": "1a9e01f5cd3004174311327b9ac920c026e0f281650f9818f9e63f6862fbe18a",
+      "result_snapshot": "versions/1309-10-after.json",
+      "findings": "最終稿と全2列の文字配当、七月十八日戊子、四章の範囲、前話・次話へのリンクを照合し、開催地や建物の現代の所在などを補わなかった。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12562,
+      "canvas": 553,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と元号辞典を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "戊子",
+      "reading": "つちのえね",
+      "source_id": 12562,
+      "canvas": 553,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "刊本の傍訓ツチノヱと、国立国会図書館六十干支表の戊子を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 12562,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/552",
+      "source_snapshot": "references/1306-reading-ledger.json",
+      "source_sha256": "33fd1b1ddbdd15d07c38020e7b552dccc02c24751d58f87b2bf1420dcfad424a",
+      "reading_basis": "刊本の御臺所に付くミダイドコロと第1306話の確定台帳。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御館",
+      "reading": "みたち",
+      "source_id": 12562,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+      "source_snapshot": "references/553.jpg",
+      "source_sha256": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44",
+      "reading_basis": "12562末の御にミ、続く12563頭の舘にタチの傍訓。翻刻の傍訓欄は12562の御にまとめてミタチと収録。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "名越",
+      "source_id": 12562,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+      "source_snapshot": "references/553.jpg",
+      "source_sha256": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44",
+      "reading_basis": "当該箇所の傍訓はナだけ。七月二十四日12569の名越殿にはナゴヤドノの傍訓があるが、この行で名越の全体が読めるわけではないため、表記を保つ。",
+      "checked_at": "2026-12-10",
+      "status": "held"
+    }
+  ],
+  "final_manuscript_sha256": "1a9e01f5cd3004174311327b9ac920c026e0f281650f9818f9e63f6862fbe18a",
+  "image": {
+    "file": "1309-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "浜の御所に入る御台所（想像図）",
+    "alt": "晴れた館の縁側では、簾の奥に衣を重ねた人影が見える。庭と板敷きには長い髪の人が控えている。",
+    "focus_y": 0.56,
+    "caption_html": "浜の<ruby>御所<rt>ごしょ</rt></ruby>に入る<ruby>御台所<rt>みだいどころ</rt></ruby>（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      553
+    ],
+    "scan_sha256": {
+      "553": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44"
+    },
+    "evidence_file": "1309-facsimile-review.md",
+    "evidence_sha256": "5ea928df2d586d842a3854c351708972ad64137d419f5282e9adeedf777c7c63",
+    "findings": "底本553コマ右88頁3〜4列、七月十八日戊子条の2列39字を実見。前の八日条末と後の二十日条冒頭を照合し、御・舘の改列と浜御所の割注を保持した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "60b1335dc41cd746cb0c32a6a96b14d6cea016e486e0dbb15b4ec52f13fe1eac",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-02",
+    "source_id": 12563,
+    "source_excerpt": "〈号濱御所〉被點御産所",
+    "source_spans": [
+      {
+        "source_id": 12563,
+        "start": 2,
+        "end": 13
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+    "scene": "晴れた静かな日に御台所の一行が、産所となる名越の館に入る場面の想像図。浜の御所は記事中の館の呼称。建物の敷地、海との距離、移動の乗り物、顔や随行者の人数は定めない。",
+    "historical_scope": "底本の日条に出る役目・物品・動作を根拠とし、建物・人物の肖像は未特定。",
+    "status": "illustration_not_started"
+  }
+}

@@ -1,0 +1,281 @@
+{
+  "number": 1310,
+  "title": "頼朝の征夷大将軍任官を伝える飛脚",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年七月二十日",
+  "date_label": "建久三年（一一九二）七月二十日",
+  "summary": "七月二十日、飛脚が着いた。頼朝は十二日に征夷大将軍に任じられ、任命書は勅使に託して届ける予定だと伝えられた。",
+  "source_start": 12564,
+  "source_end": 12565,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "七月二十日",
+      "heading": "七月二十日",
+      "weather": "庚寅",
+      "source_start": 12564,
+      "source_end": 12565,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>大理<rt>だいり</rt></ruby>の<ruby>飛脚<rt>ひきゃく</rt></ruby>が到着した。",
+          "source_ids": [
+            12564
+          ],
+          "source_spans": [
+            {
+              "source_id": 12564,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "頼朝が先の十二日に征夷大将軍に任じられ、任命書は<ruby>勅使<rt>ちょくし</rt></ruby>に託して届ける予定だと、申し送ってきたという。",
+          "source_ids": [
+            12564,
+            12565
+          ],
+          "source_spans": [
+            {
+              "source_id": 12564,
+              "start": 12,
+              "end": 21
+            },
+            {
+              "source_id": 12565,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>庚寅<rt>かのえとら</rt></ruby>。<ruby>大理<rt>だいり</rt></ruby>は検非違使別当の唐名。底本の「除書」は、この文脈では官職への任命書を指す。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>",
+    "飛脚が着いたのは二十日。記事は、先の十二日に頼朝が任じられたことと、任命書を<ruby>勅使<rt>ちょくし</rt></ruby>で届ける意向を伝える。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）七月二十日",
+  "title_html": "頼朝の征夷大将軍任官を伝える<ruby>飛脚<rt>ひきゃく</rt></ruby>",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d92888c6a52eb99cc9421b1ba278f226c67475fea588390ca00f7c9f12eacf58",
+      "target_snapshot": "versions/1310-01-before.json",
+      "result_sha256": "d92888c6a52eb99cc9421b1ba278f226c67475fea588390ca00f7c9f12eacf58",
+      "result_snapshot": "versions/1310-01-after.json",
+      "findings": "553コマ右88頁5〜6列の全2列45字を影印・公式翻刻で照合。七月二十日庚寅条。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d92888c6a52eb99cc9421b1ba278f226c67475fea588390ca00f7c9f12eacf58",
+      "target_snapshot": "versions/1310-02-before.json",
+      "result_sha256": "51fd7a83ef74bfcce0ea039590a73f0ac0d9b750e0eb99b33dc3463953f055f9",
+      "result_snapshot": "versions/1310-02-after.json",
+      "findings": "日付・干支を見出しと訳注へ置いた。飛脚を遣わした役職は当該日条の呼称で残す。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "51fd7a83ef74bfcce0ea039590a73f0ac0d9b750e0eb99b33dc3463953f055f9",
+      "target_snapshot": "versions/1310-03-before.json",
+      "result_sha256": "51fd7a83ef74bfcce0ea039590a73f0ac0d9b750e0eb99b33dc3463953f055f9",
+      "result_snapshot": "versions/1310-03-after.json",
+      "findings": "大理の飛脚が到着。連続する官名は12564末と12565冒頭をつないで征夷大将軍。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "51fd7a83ef74bfcce0ea039590a73f0ac0d9b750e0eb99b33dc3463953f055f9",
+      "target_snapshot": "versions/1310-04-before.json",
+      "result_sha256": "44c8e5f9bcd217ab9d016ec3674c16165d3e5a24b796c25fe723a6190326d630",
+      "result_snapshot": "versions/1310-04-after.json",
+      "findings": "十二日は任官の日であり、飛脚が到着した記事の日付から分けた。除書を任命書とした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "44c8e5f9bcd217ab9d016ec3674c16165d3e5a24b796c25fe723a6190326d630",
+      "target_snapshot": "versions/1310-05-before.json",
+      "result_sha256": "44c8e5f9bcd217ab9d016ec3674c16165d3e5a24b796c25fe723a6190326d630",
+      "result_snapshot": "versions/1310-05-after.json",
+      "findings": "本文の『去十二日』は任官、日条の二十日は飛脚到着。二日付を混同しない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "44c8e5f9bcd217ab9d016ec3674c16165d3e5a24b796c25fe723a6190326d630",
+      "target_snapshot": "versions/1310-06-before.json",
+      "result_sha256": "80980bea887522677020e33ad91c725b9c0a468dc75bc1c6d43a18f387984cd5",
+      "result_snapshot": "versions/1310-06-after.json",
+      "findings": "書の到着を伝える記事ではない。任命書の届け方を通達の予定として保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "80980bea887522677020e33ad91c725b9c0a468dc75bc1c6d43a18f387984cd5",
+      "target_snapshot": "versions/1310-07-before.json",
+      "result_sha256": "80980bea887522677020e33ad91c725b9c0a468dc75bc1c6d43a18f387984cd5",
+      "result_snapshot": "versions/1310-07-after.json",
+      "findings": "刊本『差　勅使』の空間と公式原文欄の△を照合。除書を勅使で届けようという意向と末の云云を確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "80980bea887522677020e33ad91c725b9c0a468dc75bc1c6d43a18f387984cd5",
+      "target_snapshot": "versions/1310-08-before.json",
+      "result_sha256": "c5eb24333bce31df47b45ffd2b547091f46c668af65d7ef840a68e528ca17702",
+      "result_snapshot": "versions/1310-08-after.json",
+      "findings": "傍訓で大理・飛脚・勅使を確かめた。職名と任命書の意味は訳注へまとめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c5eb24333bce31df47b45ffd2b547091f46c668af65d7ef840a68e528ca17702",
+      "target_snapshot": "versions/1310-09-before.json",
+      "result_sha256": "9c18e40c62b1c6fa9d51d077feb4fca68611fcae6620303507c563ad12148625",
+      "result_snapshot": "versions/1310-09-after.json",
+      "findings": "音読し、見出しと重なる当日の指示句を省いた。使者・任官・任命書の三つを順に伝える流れを確認。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9c18e40c62b1c6fa9d51d077feb4fca68611fcae6620303507c563ad12148625",
+      "target_snapshot": "versions/1310-10-before.json",
+      "result_sha256": "9c18e40c62b1c6fa9d51d077feb4fca68611fcae6620303507c563ad12148625",
+      "result_snapshot": "versions/1310-10-after.json",
+      "findings": "第四章、二段落、原文全2列、前後の話のリンクと主要な役職の典拠を正式生成器で照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12564,
+      "canvas": 553,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と既刊の元号辞典",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "庚寅",
+      "reading": "かのえとら",
+      "source_id": 12564,
+      "canvas": 553,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "傍訓カノエと国会図書館の六十干支表",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "大理",
+      "reading": "だいり",
+      "source_id": 12564,
+      "canvas": 553,
+      "source": "https://kotobank.jp/word/%E5%A4%A7%E7%90%86",
+      "source_snapshot": "references/658-reading-ledger.json",
+      "source_sha256": "32dd3b19d37b74941980e469ba7242cfb0d77a8e5cafd3a787f74d8b5c05f0ac",
+      "reading_basis": "当該傍訓タイリと既刊第658・1254話で照合した国語辞典の官職名",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 12564,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+      "source_snapshot": "references/553.jpg",
+      "source_sha256": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44",
+      "reading_basis": "当該傍訓ヒキヤク",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "勅使",
+      "reading": "ちょくし",
+      "source_id": 12565,
+      "canvas": 553,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+      "source_snapshot": "references/553.jpg",
+      "source_sha256": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44",
+      "reading_basis": "当該傍訓チヨクシ",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9c18e40c62b1c6fa9d51d077feb4fca68611fcae6620303507c563ad12148625",
+  "image": {
+    "file": "1310-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "門に着く飛脚",
+    "alt": "小さな袋を肩に掛けた人が土の道を歩いて板の門に着く。門の外には草地と山並みが広がる。",
+    "focus_y": 0.56,
+    "caption_html": "門に着く飛脚"
+  },
+  "scan_verification": {
+    "scans": [
+      553
+    ],
+    "scan_sha256": {
+      "553": "0303d325cc69c6546245e9e3ad0e139533d488df9ccb4b4637808ef525a45d44"
+    },
+    "evidence_file": "1310-facsimile-review.md",
+    "evidence_sha256": "e99ace54a054862720da3a5a4cb3cb6fa40ecf157073f68c4965e4e40ef89681",
+    "findings": "553コマ右88頁5〜6列の全2列45字を影印・公式翻刻で照合。七月二十日庚寅条。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3d123885c0c538a0d988ae77869d08f560b5bb2917da70366e52dde3b9f31de3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12564,
+    "source_excerpt": "大理飛脚參著",
+    "source_spans": [
+      {
+        "source_id": 12564,
+        "start": 6,
+        "end": 12
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/553",
+    "scene": "大理の飛脚が着く場面を、旅装の使者が鎌倉の建物の入り口につく想像図とする。記事では任命書を勅使に託す意向の報告なので、使者が任命書を授ける描写や任官式は描かない。",
+    "historical_scope": "底本の日条に出る役目・物品・動作を根拠とし、建物・人物の肖像は未特定。",
+    "status": "illustration_not_started"
+  }
+}

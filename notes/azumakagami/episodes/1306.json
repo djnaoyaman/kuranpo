@@ -1,0 +1,313 @@
+{
+  "number": 1306,
+  "title": "御台所のもとへ人々が駆けつける",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年七月三日",
+  "date_label": "建久三年（一一九二）七月三日",
+  "summary": "明け方から御台所の具合が悪く、人々が駆けつけた。若宮の別当を務める法眼も控えたという。",
+  "source_start": 12554,
+  "source_end": 12556,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "七月三日",
+      "heading": "七月三日",
+      "weather": "癸酉",
+      "source_start": 12554,
+      "source_end": 12556,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "七月は大の月。",
+          "source_ids": [
+            12554
+          ],
+          "source_spans": [
+            {
+              "source_id": 12554,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "明け方から<ruby>御台所<rt>みだいどころ</rt></ruby>の具合が少し悪くなり、人々が駆けつけた。",
+          "source_ids": [
+            12555
+          ],
+          "source_spans": [
+            {
+              "source_id": 12555,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>若宮<rt>わかみや</rt></ruby>の<ruby>別当<rt>べっとう</rt></ruby>を務める<ruby>法眼<rt>ほうげん</rt></ruby>は、御台所の身を守る祈りのために控えたという。",
+          "source_ids": [
+            12556
+          ],
+          "source_spans": [
+            {
+              "source_id": 12556,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "旧暦の大の月は三十日まである。刊本には「七月大」と見出しがあり、三日の干支は<ruby>癸酉<rt>みずのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/552\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>",
+    "<ruby>別当<rt>べっとう</rt></ruby>は寺社の務めを司る役。<ruby>法眼<rt>ほうげん</rt></ruby>は僧の位で、この日条には名が記されていない。<ruby>護身<rt>ごしん</rt></ruby>は身を守るための祈り。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/552\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）七月三日",
+  "title_html": "<ruby>御台所<rt>みだいどころ</rt></ruby>のもとへ人々が駆けつける",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c4c22dc5d205e088d61874fde9cdd272e8e21aa4f62764e15f6ee1075036883a",
+      "target_snapshot": "versions/1306-01-before.json",
+      "result_sha256": "c4c22dc5d205e088d61874fde9cdd272e8e21aa4f62764e15f6ee1075036883a",
+      "result_snapshot": "versions/1306-01-after.json",
+      "findings": "底本552コマ左87頁7〜9列の全3列40字。独立する七月大と三日癸酉を同じ話に所属させ、六月二十八日条末と翌四日条の境を確かめた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c4c22dc5d205e088d61874fde9cdd272e8e21aa4f62764e15f6ee1075036883a",
+      "target_snapshot": "versions/1306-02-before.json",
+      "result_sha256": "36f690af6c4ded5228413c6562a5b698c8101ec5f0339deabbdb99b6934bc185",
+      "result_snapshot": "versions/1306-02-after.json",
+      "findings": "月の見出しを独立させて現代語で示した。日付と干支は見出しと訳注へ移し、不調と人々の動作を一文につないだ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "36f690af6c4ded5228413c6562a5b698c8101ec5f0339deabbdb99b6934bc185",
+      "target_snapshot": "versions/1306-03-before.json",
+      "result_sha256": "36f690af6c4ded5228413c6562a5b698c8101ec5f0339deabbdb99b6934bc185",
+      "result_snapshot": "versions/1306-03-after.json",
+      "findings": "御臺所の御不例、諸人の走參、若宮別當法眼の護身を区別。法眼に実名を補う根拠はない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "36f690af6c4ded5228413c6562a5b698c8101ec5f0339deabbdb99b6934bc185",
+      "target_snapshot": "versions/1306-04-before.json",
+      "result_sha256": "a8a8d7eb5dd5ec4d4619a486a0a0a500a414188abcb064cd12cc595b8ca03fe5",
+      "result_snapshot": "versions/1306-04-after.json",
+      "findings": "法眼と別当を僧の位と役目に分け、護身は身の守りを祈ることとした。原文末尾の伝聞を残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a8a8d7eb5dd5ec4d4619a486a0a0a500a414188abcb064cd12cc595b8ca03fe5",
+      "target_snapshot": "versions/1306-05-before.json",
+      "result_sha256": "a8a8d7eb5dd5ec4d4619a486a0a0a500a414188abcb064cd12cc595b8ca03fe5",
+      "result_snapshot": "versions/1306-05-after.json",
+      "findings": "『自今暁』は当日の明け方、『聊』は程度が少しという意味。本文には妊娠や診断の理由を先取りして補わない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a8a8d7eb5dd5ec4d4619a486a0a0a500a414188abcb064cd12cc595b8ca03fe5",
+      "target_snapshot": "versions/1306-06-before.json",
+      "result_sha256": "f823977902ce49bf28307ed1f0264147af2a1e7cc4face13945743d4c1ef521b",
+      "result_snapshot": "versions/1306-06-after.json",
+      "findings": "聊と走参に対応する語を残し、現代の読者が病状と文脈を追える文に整えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f823977902ce49bf28307ed1f0264147af2a1e7cc4face13945743d4c1ef521b",
+      "target_snapshot": "versions/1306-07-before.json",
+      "result_sha256": "f823977902ce49bf28307ed1f0264147af2a1e7cc4face13945743d4c1ef521b",
+      "result_snapshot": "versions/1306-07-after.json",
+      "findings": "護身への傍訓ゴシンと、候したことの伝聞を照合した。何を用いて祈ったかは記事に指示がない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "f823977902ce49bf28307ed1f0264147af2a1e7cc4face13945743d4c1ef521b",
+      "target_snapshot": "versions/1306-08-before.json",
+      "result_sha256": "b2fd069152e1cd5fca8ff3d44449e3de24750b26bda59e383ddd85adabd90248",
+      "result_snapshot": "versions/1306-08-after.json",
+      "findings": "刊本傍訓と既刊で確認した語にルビを付け、二段落目の同じ御台所には繰り返しを避けてルビを省いた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b2fd069152e1cd5fca8ff3d44449e3de24750b26bda59e383ddd85adabd90248",
+      "target_snapshot": "versions/1306-09-before.json",
+      "result_sha256": "b5fba45c1522d24518244a27cd4301e30c6b128bd509dcdd78e4fea65c3aeca4",
+      "result_snapshot": "versions/1306-09-after.json",
+      "findings": "失調が明け方から始まった時間関係を読み直し、短い叙述から別当の動きへつないだ。月見出しと語の説明を訳注に置いた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "b5fba45c1522d24518244a27cd4301e30c6b128bd509dcdd78e4fea65c3aeca4",
+      "target_snapshot": "versions/1306-10-before.json",
+      "result_sha256": "b5fba45c1522d24518244a27cd4301e30c6b128bd509dcdd78e4fea65c3aeca4",
+      "result_snapshot": "versions/1306-10-after.json",
+      "findings": "各段落と全3列を通読し、七月大・癸酉、御台所・若宮・別当・法眼・護身、前話と次話への境、巻十二・第四章を照合した。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12555,
+      "canvas": 552,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と元号辞典を照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "癸酉",
+      "reading": "みずのととり",
+      "source_id": 12555,
+      "canvas": 552,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "刊本傍訓のミヅノトと、国立国会図書館の六十干支表の癸酉の読みを照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 12555,
+      "canvas": 552,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/548",
+      "source_snapshot": "references/1289-reading-ledger.json",
+      "source_sha256": "5d1529012855a98b7e282fe78e6d06852c920ab086018f77302b9c5d0c680f47",
+      "reading_basis": "刊本の御臺所に付くミダイドコロと第1289話の確定台帳。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "若宮",
+      "reading": "わかみや",
+      "source_id": 12556,
+      "canvas": 552,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/552",
+      "source_snapshot": "references/552.jpg",
+      "source_sha256": "98cbca8a1f05cee688dce01b64e744a9ad7215704cabdb3266e2b4b1bb535da3",
+      "reading_basis": "当該列の刊本傍訓ワカミヤ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "別当",
+      "reading": "べっとう",
+      "source_id": 12556,
+      "canvas": 552,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/552",
+      "source_snapshot": "references/552.jpg",
+      "source_sha256": "98cbca8a1f05cee688dce01b64e744a9ad7215704cabdb3266e2b4b1bb535da3",
+      "reading_basis": "刊本傍訓ベツタウを現代仮名遣いにした読み。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "法眼",
+      "reading": "ほうげん",
+      "source_id": 12556,
+      "canvas": 552,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/551",
+      "source_snapshot": "references/1303-reading-ledger.json",
+      "source_sha256": "fec56a38f47a33bd19dfd809cb553deaab22f445596dabcf1fc800a79ca492bb",
+      "reading_basis": "第1303話の同じ僧位への刊本傍訓ホウゲンと確定台帳。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "護身",
+      "reading": "ごしん",
+      "source_id": 12556,
+      "canvas": 552,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/552",
+      "source_snapshot": "references/552.jpg",
+      "source_sha256": "98cbca8a1f05cee688dce01b64e744a9ad7215704cabdb3266e2b4b1bb535da3",
+      "reading_basis": "当該列の刊本傍訓ゴシン。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "b5fba45c1522d24518244a27cd4301e30c6b128bd509dcdd78e4fea65c3aeca4",
+  "image": {
+    "file": "1306-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "御簾の前で控える僧",
+    "alt": "夜明けの板敷きで、黄土色の衣をまとった僧が御簾の前に座る。柱の向こうに人影と木立が見える。",
+    "focus_y": 0.56,
+    "caption_html": "御簾の前で控える僧"
+  },
+  "scan_verification": {
+    "scans": [
+      552
+    ],
+    "scan_sha256": {
+      "552": "98cbca8a1f05cee688dce01b64e744a9ad7215704cabdb3266e2b4b1bb535da3"
+    },
+    "evidence_file": "1306-facsimile-review.md",
+    "evidence_sha256": "d99819863077757303104d3723555c7493dcb1147ad62b477d9fe0e7a4a6f003",
+    "findings": "底本552コマ左87頁7〜9列の全3列40字。独立する七月大と三日癸酉を同じ話に所属させ、六月二十八日条末と翌四日条の境を確かめた。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1eeffaf0ff8ff8996685eaa14cc52c13e7e9092e38a1231edc694ce8adc24727",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-03",
+    "source_id": 12556,
+    "source_excerpt": "若宮別當法眼、被候護身",
+    "source_spans": [
+      {
+        "source_id": 12556,
+        "start": 0,
+        "end": 11
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/552",
+    "scene": "御台所の身の守りのために若宮の別当が控える想像図。寝所の奥を見せず、室の控えにいる法眼と、御台所のもとに集まる人々を描く。法眼の顔や名、祈りの道具、当日の室内構成は底本に記されない。",
+    "historical_scope": "底本の日条に出る役目・物品・動作を根拠とし、建物・人物の肖像は未特定。",
+    "status": "illustration_not_started"
+  }
+}

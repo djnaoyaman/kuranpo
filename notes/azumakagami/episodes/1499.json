@@ -1,0 +1,256 @@
+{
+  "number": 1499,
+  "title": "伊豆山から大般若経転読の報告が届く",
+  "sections": [
+    {
+      "date": "四月二十三日",
+      "heading": "四月二十三日",
+      "weather": "甲寅",
+      "source_start": 13678,
+      "source_end": 13679,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "伊豆山から、<ruby>巻数<rt>かんじゅ</rt></ruby>が届けられた。",
+          "source_ids": [
+            13678
+          ],
+          "source_spans": [
+            {
+              "source_id": 13678,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "大般若経を<ruby>転読<rt>てんどく</rt></ruby>したとの報告だったという。",
+          "source_ids": [
+            13678,
+            13679
+          ],
+          "source_spans": [
+            {
+              "source_id": 13678,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "source_id": 13679,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「巻数」はここでは読経について知らせる文書をいう。四月十二日条には伊豆権現で転読するよう仰せがあったと見える。",
+    "四月二十三日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603\">底本603コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "伊豆山から大般若経<ruby>転読<rt>てんどく</rt></ruby>の報告が届く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）四月二十三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年四月二十三日",
+  "date_label": "建久五年（一一九四）四月二十三日",
+  "summary": "伊豆山から巻数が届けられ、大般若経を転読したことが報告されたという。",
+  "source_start": 13678,
+  "source_end": 13679,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "603右63頁9〜10列の廿三日甲寅、伊豆山献卷數、大般若經轉讀之／由を実見。",
+      "target_snapshot": "versions/1499-01-before.json",
+      "target": "e6e926cdea46ffe9a0167deacdd9ecd80597233badeedd383a79948a942f3938",
+      "result_snapshot": "versions/1499-01-after.json",
+      "result_sha256": "e6e926cdea46ffe9a0167deacdd9ecd80597233badeedd383a79948a942f3938"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻数の到着と、そこに記された転読の内容を二段に分けた。",
+      "target_snapshot": "versions/1499-02-before.json",
+      "target": "e6e926cdea46ffe9a0167deacdd9ecd80597233badeedd383a79948a942f3938",
+      "result_snapshot": "versions/1499-02-after.json",
+      "result_sha256": "d9181b94e06f38bbe1ed4ef5d5930bfadd3a8730410ba958641f794dfebb0b09"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "卷數にクワンジユと傍訓がある。献じた物として巻数を文書と扱い、経を数えた量とは分けた。",
+      "target_snapshot": "versions/1499-03-before.json",
+      "target": "d9181b94e06f38bbe1ed4ef5d5930bfadd3a8730410ba958641f794dfebb0b09",
+      "result_snapshot": "versions/1499-03-after.json",
+      "result_sha256": "d9181b94e06f38bbe1ed4ef5d5930bfadd3a8730410ba958641f794dfebb0b09"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大般若経は転読したと届けられた内容。日条には具体の転読日と巻ごとの数はない。",
+      "target_snapshot": "versions/1499-04-before.json",
+      "target": "d9181b94e06f38bbe1ed4ef5d5930bfadd3a8730410ba958641f794dfebb0b09",
+      "result_snapshot": "versions/1499-04-after.json",
+      "result_sha256": "66b324cdc3a107156d289ae2a8c2cbd1cb506d2110f1c73c6855df556bd0e23a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "先の四月十二日条の伊豆権現への仰せとこの伊豆山の献巻数を、別の呼称と日付で保った。",
+      "target_snapshot": "versions/1499-05-before.json",
+      "target": "66b324cdc3a107156d289ae2a8c2cbd1cb506d2110f1c73c6855df556bd0e23a",
+      "result_snapshot": "versions/1499-05-after.json",
+      "result_sha256": "66b324cdc3a107156d289ae2a8c2cbd1cb506d2110f1c73c6855df556bd0e23a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「伊豆山が巻数を献じた」を「伊豆山から、巻数が届けられた」に整え、受領者を補わない。",
+      "target_snapshot": "versions/1499-06-before.json",
+      "target": "66b324cdc3a107156d289ae2a8c2cbd1cb506d2110f1c73c6855df556bd0e23a",
+      "result_snapshot": "versions/1499-06-after.json",
+      "result_sha256": "13858a6712e1527a18f1d86e2e307fedb98f62e13d5a00724853e10e800041eb"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "クワンジユ、テンドクの傍訓と、甲寅の六十干支表を再照合した。",
+      "target_snapshot": "versions/1499-07-before.json",
+      "target": "13858a6712e1527a18f1d86e2e307fedb98f62e13d5a00724853e10e800041eb",
+      "result_snapshot": "versions/1499-07-after.json",
+      "result_sha256": "1ab35bafe900b4d7703832ee0aaa73e48c2cb00a5b810b35784795d352b908b0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に転読の報告と伊豆山を置き、用語「巻数」は本文に残して意味を注に移した。",
+      "target_snapshot": "versions/1499-08-before.json",
+      "target": "1ab35bafe900b4d7703832ee0aaa73e48c2cb00a5b810b35784795d352b908b0",
+      "result_snapshot": "versions/1499-08-after.json",
+      "result_sha256": "8b542649126a5d6c057de56ca766b10f22f481ac32d2e379678fe2fbedad7885"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "献巻数の記載と転読の報告を一つの数値の報告に混ぜず、末尾の「という」を残した。",
+      "target_snapshot": "versions/1499-09-before.json",
+      "target": "8b542649126a5d6c057de56ca766b10f22f481ac32d2e379678fe2fbedad7885",
+      "result_snapshot": "versions/1499-09-after.json",
+      "result_sha256": "a357311b80019cf4b6cef1db36e4a9bd8b5f83db65ca5ce02b4ae3f5f9e687c0"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "26字を再照合。轉讀之／由の続きと次の廿七日の境界を確かめた。",
+      "target_snapshot": "versions/1499-10-before.json",
+      "target": "a357311b80019cf4b6cef1db36e4a9bd8b5f83db65ca5ce02b4ae3f5f9e687c0",
+      "result_snapshot": "versions/1499-10-after.json",
+      "result_sha256": "a357311b80019cf4b6cef1db36e4a9bd8b5f83db65ca5ce02b4ae3f5f9e687c0"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "巻数",
+      "reading": "かんじゅ",
+      "source_id": 13678,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の卷數に添うクワンジユを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "転読",
+      "reading": "てんどく",
+      "source_id": 13678,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の轉讀に添うテンドクを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13678,
+      "canvas": 603,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 13678,
+      "canvas": 603,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a357311b80019cf4b6cef1db36e4a9bd8b5f83db65ca5ce02b4ae3f5f9e687c0",
+  "image": {
+    "file": "1499-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "伊豆山から大般若経の転読の報告が届く（届いた書面の想像図）。",
+    "alt": "木の台に広げた紙と紐で留めた巻紙があり、格子越しに光が差す。くらんぽ版『吾妻鏡』第1499話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      603
+    ],
+    "scan_sha256": {
+      "603": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9"
+    },
+    "evidence_file": "1499-facsimile-review.md",
+    "evidence_sha256": "6f31b92be071f3de3101a221adaf2b8dd87561225fed24dbbbc560f353e0ddd0",
+    "findings": "603右63頁9〜10列の廿三日甲寅、伊豆山献卷數、大般若經轉讀之／由を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "278ce0bb3708695e212e1ebb0e27e776c5b96ef5664168a71166adcae9aeef64",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

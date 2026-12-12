@@ -1,0 +1,282 @@
+{
+  "number": 1490,
+  "title": "願成就院で祐親・景親らを弔う",
+  "sections": [
+    {
+      "date": "三月二十五日",
+      "heading": "三月二十五日",
+      "weather": "癸酉",
+      "source_start": 13654,
+      "source_end": 13655,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "伊豆国の<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>で、<ruby>如法経<rt>にょほうぎょう</rt></ruby>の十種供養が行われた。",
+          "source_ids": [
+            13654,
+            13655
+          ],
+          "source_spans": [
+            {
+              "source_id": 13654,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13655,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>祐親<rt>すけちか</rt></ruby>法師や<ruby>景親<rt>かげちか</rt></ruby>ら、亡くなった人々を弔うためだった。",
+          "source_ids": [
+            13655
+          ],
+          "source_spans": [
+            {
+              "source_id": 13655,
+              "start": 4,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "如法経の「十種供養」と記す。この日条には供養の次第や十種の内訳は示されない。",
+    "三月二十五日の刊本の干支は<ruby>癸酉<rt>みずのととり</rt></ruby>。公式校異が挙げる国史大系の「丙戌」は、三月二十二日の癸未から三日後、四月三日の甲午との日差にも合う。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602\">底本602コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>で<ruby>祐親<rt>すけちか</rt></ruby>・<ruby>景親<rt>かげちか</rt></ruby>らを弔う",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）三月二十五日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年三月二十五日",
+  "date_label": "建久五年（一一九四）三月二十五日",
+  "summary": "伊豆国の願成就院で、祐親法師や景親らを弔うため、如法経の十種供養が行われた。",
+  "source_start": 13654,
+  "source_end": 13655,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "602右61頁9〜10列を実見。廿五日癸酉、伊豆國、願成就院、如法經十種供養、祐親法師・景親已下を確認。",
+      "target_snapshot": "versions/1490-01-before.json",
+      "target": "6c3ad599ff6045c65cab2233580d36ef19b5fe2f18a76eaf20a248e389fe9e42",
+      "result_snapshot": "versions/1490-01-after.json",
+      "result_sha256": "6c3ad599ff6045c65cab2233580d36ef19b5fe2f18a76eaf20a248e389fe9e42"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "供養を行った場所と内容、弔う対象の理由を、13655の「是」から二段に分けた。",
+      "target_snapshot": "versions/1490-02-before.json",
+      "target": "6c3ad599ff6045c65cab2233580d36ef19b5fe2f18a76eaf20a248e389fe9e42",
+      "result_snapshot": "versions/1490-02-after.json",
+      "result_sha256": "6f14056f630dde0939f440bf93997fb4195f6c142e3c76f58ee0516d80c32700"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "如法經と十種供養は列をまたぐ。同じ儀礼の記載として一段に残した。",
+      "target_snapshot": "versions/1490-03-before.json",
+      "target": "6f14056f630dde0939f440bf93997fb4195f6c142e3c76f58ee0516d80c32700",
+      "result_snapshot": "versions/1490-03-after.json",
+      "result_sha256": "6f14056f630dde0939f440bf93997fb4195f6c142e3c76f58ee0516d80c32700"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "法師は祐親に付け、已下は景親に続く「ら」とし、他の具体名を入れなかった。",
+      "target_snapshot": "versions/1490-04-before.json",
+      "target": "6f14056f630dde0939f440bf93997fb4195f6c142e3c76f58ee0516d80c32700",
+      "result_snapshot": "versions/1490-04-after.json",
+      "result_sha256": "bea19c4f056f4d479932eeb736b27d30bd9c5874e37ddadb091f4bbcac68a21f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本癸酉と国史大系の比較丙戌を公式校異と原本で分け、前後の干支の順のみに基づき暦差を記した。",
+      "target_snapshot": "versions/1490-05-before.json",
+      "target": "bea19c4f056f4d479932eeb736b27d30bd9c5874e37ddadb091f4bbcac68a21f",
+      "result_snapshot": "versions/1490-05-after.json",
+      "result_sha256": "bea19c4f056f4d479932eeb736b27d30bd9c5874e37ddadb091f4bbcac68a21f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "没後を弔うという目的を、「亡くなった人々を弔うため」と整えた。",
+      "target_snapshot": "versions/1490-06-before.json",
+      "target": "bea19c4f056f4d479932eeb736b27d30bd9c5874e37ddadb091f4bbcac68a21f",
+      "result_snapshot": "versions/1490-06-after.json",
+      "result_sha256": "4be2ee3a06a62a5be29a4566a0881d6d793531d1e4e034e4f93fd7c600567a5a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "願成就院、如法経、祐親、景親の日本語の読みを傍訓に、癸酉を六十干支表に照合した。",
+      "target_snapshot": "versions/1490-07-before.json",
+      "target": "4be2ee3a06a62a5be29a4566a0881d6d793531d1e4e034e4f93fd7c600567a5a",
+      "result_snapshot": "versions/1490-07-after.json",
+      "result_sha256": "a1f43aa4b680b1a214283c899075300512328046d4da9eb7126671f430dec098"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題の願成就院と祐親・景親の典拠を明示し、供養における個々の行事を補わなかった。",
+      "target_snapshot": "versions/1490-08-before.json",
+      "target": "a1f43aa4b680b1a214283c899075300512328046d4da9eb7126671f430dec098",
+      "result_snapshot": "versions/1490-08-after.json",
+      "result_sha256": "a89b4fb137e10598a221342e595c660ab27c21b1e60848565d5d0d6feb561664"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十種供養の内訳はないという注を付け、後ろの四月小と別日を一緒にしなかった。",
+      "target_snapshot": "versions/1490-09-before.json",
+      "target": "a89b4fb137e10598a221342e595c660ab27c21b1e60848565d5d0d6feb561664",
+      "result_snapshot": "versions/1490-09-after.json",
+      "result_sha256": "231345a976b32a715122bf5d76932a085df347822b1f3fd6b83f183315b70560"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列42字を最終稿に照合し、刻字癸酉、校異丙戌、三月二十五日を個別に保持した。",
+      "target_snapshot": "versions/1490-10-before.json",
+      "target": "231345a976b32a715122bf5d76932a085df347822b1f3fd6b83f183315b70560",
+      "result_snapshot": "versions/1490-10-after.json",
+      "result_sha256": "231345a976b32a715122bf5d76932a085df347822b1f3fd6b83f183315b70560"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "願成就院",
+      "reading": "がんじょうじゅいん",
+      "source_id": 13654,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓グワンジヤウジユインを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "如法経",
+      "reading": "にょほうぎょう",
+      "source_id": 13654,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ニヨホウギヤウを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "祐親",
+      "reading": "すけちか",
+      "source_id": 13655,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓スケチカを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "景親",
+      "reading": "かげちか",
+      "source_id": 13655,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓カゲチカを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13654,
+      "canvas": 602,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸酉",
+      "reading": "みずのととり",
+      "source_id": 13654,
+      "canvas": 602,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "231345a976b32a715122bf5d76932a085df347822b1f3fd6b83f183315b70560",
+  "image": {
+    "file": "1490-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "願成就院で如法経を供養した（供養をしのぶ想像図）。",
+    "alt": "板敷きの手前の布に巻いた紙が置かれ、奥の右に茶色い僧衣の人の一部が見える。くらんぽ版『吾妻鏡』第1490話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      602
+    ],
+    "scan_sha256": {
+      "602": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe"
+    },
+    "evidence_file": "1490-facsimile-review.md",
+    "evidence_sha256": "916d68129cee79aa54ed11975a6bc0315e91f17ede24dc477f4258c86c93a51b",
+    "findings": "602右61頁9〜10列を実見。廿五日癸酉、伊豆國、願成就院、如法經十種供養、祐親法師・景親已下を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "52ce9593e5074dc2c009314c459a7ce77f55110c291fe2fe2d988482d1e67fa3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

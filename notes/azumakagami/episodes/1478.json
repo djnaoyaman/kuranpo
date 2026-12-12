@@ -1,0 +1,276 @@
+{
+  "number": 1478,
+  "title": "佐々木盛綱、生鮭二尾を献上する",
+  "sections": [
+    {
+      "date": "二月十四日",
+      "heading": "二月十四日",
+      "weather": "丙午",
+      "source_start": 13624,
+      "source_end": 13626,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "佐々木三郎<ruby>盛綱<rt>もりつな</rt></ruby>が、<ruby>生鮭<rt>なまざけ</rt></ruby>を二尾献上した。越後国の所領からの土産だという。",
+          "source_ids": [
+            13624,
+            13625
+          ],
+          "source_spans": [
+            {
+              "source_id": 13624,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13625,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍家は、たいそうお気に召したという。",
+          "source_ids": [
+            13625
+          ],
+          "source_spans": [
+            {
+              "source_id": 13625,
+              "start": 9,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "一尾は、ちょうどその場に控えていた人々に分け与えられたという。",
+          "source_ids": [
+            13625,
+            13626
+          ],
+          "source_spans": [
+            {
+              "source_id": 13625,
+              "start": 17,
+              "end": 27
+            },
+            {
+              "source_id": 13626,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では「生鮭」の脇に小字の「二」がある。分けられたのはうち一尾で、もう一尾の行方は記されない。",
+    "二月十四日の干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "佐々木<ruby>盛綱<rt>もりつな</rt></ruby>、<ruby>生鮭<rt>なまざけ</rt></ruby>二尾を献上する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）二月十四日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年二月十四日",
+  "date_label": "建久五年（一一九四）二月十四日",
+  "summary": "佐々木三郎盛綱が越後の所領からの土産という生鮭を二尾献上した。一尾はその場の人々に分けられた。",
+  "source_start": 13624,
+  "source_end": 13626,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601右59頁3〜5列を実見。十四日丙午、盛綱、生鮭の小字二、越後国、一者、および三か所の云云を確認。",
+      "target_snapshot": "versions/1478-01-before.json",
+      "target": "b1148dc0144dc6ca5509a0eb7bc8969b469d31e40ba84d90da868150a6e3128b",
+      "result_snapshot": "versions/1478-01-after.json",
+      "result_sha256": "b1148dc0144dc6ca5509a0eb7bc8969b469d31e40ba84d90da868150a6e3128b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "献上と土産の由来、自愛、分与の三段に分け、13625のうち九字と十七字の境界を位置付けた。",
+      "target_snapshot": "versions/1478-02-before.json",
+      "target": "b1148dc0144dc6ca5509a0eb7bc8969b469d31e40ba84d90da868150a6e3128b",
+      "result_snapshot": "versions/1478-02-after.json",
+      "result_sha256": "775fcfec84d15189b5bf79c81b3e885cb0780d79b0eee43fa86314e698becc1f"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "生鮭が二尾、施された鮭が一尾であることを表記と後続文で確認した。",
+      "target_snapshot": "versions/1478-03-before.json",
+      "target": "775fcfec84d15189b5bf79c81b3e885cb0780d79b0eee43fa86314e698becc1f",
+      "result_snapshot": "versions/1478-03-after.json",
+      "result_sha256": "775fcfec84d15189b5bf79c81b3e885cb0780d79b0eee43fa86314e698becc1f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御自愛を「たいそうお気に召した」にし、食べたことや二尾目の行方は補わなかった。",
+      "target_snapshot": "versions/1478-04-before.json",
+      "target": "775fcfec84d15189b5bf79c81b3e885cb0780d79b0eee43fa86314e698becc1f",
+      "result_snapshot": "versions/1478-04-after.json",
+      "result_sha256": "e484bd67febdcf2e52fe5b760f5fc0289d27df8894a72c9e15ad55ba3aeb13a0"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "越後での所領名は訳に加えず、土産、自愛、分与ごとの云云を各段末に残した。",
+      "target_snapshot": "versions/1478-05-before.json",
+      "target": "e484bd67febdcf2e52fe5b760f5fc0289d27df8894a72c9e15ad55ba3aeb13a0",
+      "result_snapshot": "versions/1478-05-after.json",
+      "result_sha256": "e484bd67febdcf2e52fe5b760f5fc0289d27df8894a72c9e15ad55ba3aeb13a0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "只今祗候は「ちょうどその場に控えていた」とし、人々の名や役を推測しない。",
+      "target_snapshot": "versions/1478-06-before.json",
+      "target": "e484bd67febdcf2e52fe5b760f5fc0289d27df8894a72c9e15ad55ba3aeb13a0",
+      "result_snapshot": "versions/1478-06-after.json",
+      "result_sha256": "6e36c91c4e30f98f45c6558c3a06ba3fc46ff7e23949a91849f92c267eed2db1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "盛綱のモリツナ、生鮭のナマザケと、丙午の読みを典拠で再確認した。",
+      "target_snapshot": "versions/1478-07-before.json",
+      "target": "6e36c91c4e30f98f45c6558c3a06ba3fc46ff7e23949a91849f92c267eed2db1",
+      "result_snapshot": "versions/1478-07-after.json",
+      "result_sha256": "12bed8d9f62a2139e7cb5ce6f4b464d16cea9731352a21befdcbed7540282573"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に盛綱と生鮭二尾を示し、小字ともう一尾の記載事情を注に置いた。",
+      "target_snapshot": "versions/1478-08-before.json",
+      "target": "12bed8d9f62a2139e7cb5ce6f4b464d16cea9731352a21befdcbed7540282573",
+      "result_snapshot": "versions/1478-08-after.json",
+      "result_sha256": "2706f30c93ede2c191efa1237413af204c6913891f2a208db927733603ee1569"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "盛綱が献上することと、一尾が分け与えられたことの主語・態を分けた。",
+      "target_snapshot": "versions/1478-09-before.json",
+      "target": "2706f30c93ede2c191efa1237413af204c6913891f2a208db927733603ee1569",
+      "result_snapshot": "versions/1478-09-after.json",
+      "result_sha256": "07cd930aceec8486ee02008db1f8de7ce333e623553703d94ede6ba40f951c04"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "55字と三つの伝聞を原順に再照合し、次の武蔵国河越庄と混同していない。",
+      "target_snapshot": "versions/1478-10-before.json",
+      "target": "07cd930aceec8486ee02008db1f8de7ce333e623553703d94ede6ba40f951c04",
+      "result_snapshot": "versions/1478-10-after.json",
+      "result_sha256": "07cd930aceec8486ee02008db1f8de7ce333e623553703d94ede6ba40f951c04"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "盛綱",
+      "reading": "もりつな",
+      "source_id": 13624,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字の傍訓モリツナを読んだ。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "生鮭",
+      "reading": "なまざけ",
+      "source_id": 13624,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字の傍訓ナマザケを読んだ。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13624,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 13624,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "07cd930aceec8486ee02008db1f8de7ce333e623553703d94ede6ba40f951c04",
+  "image": {
+    "file": "1478-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "佐々木盛綱は越後の所領からの生鮭を二尾献上した（献上の想像図）。",
+    "alt": "木の台に丸ごとの生鮭が二尾並び、どちらも頭から尾まで見える。くらんぽ版『吾妻鏡』第1478話の挿絵",
+    "focus_y": 0.62
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1478-facsimile-review.md",
+    "evidence_sha256": "8e0d64dfdc57c15d36450159cb4005923d0c95a021900041e72bd969b1841583",
+    "findings": "601右59頁3〜5列を実見。十四日丙午、盛綱、生鮭の小字二、越後国、一者、および三か所の云云を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c2c281eb6f74a1d585ae5eae8763805c668c9f9c7041a5a06db39c57ba4f647e",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

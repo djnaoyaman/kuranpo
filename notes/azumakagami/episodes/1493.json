@@ -1,0 +1,317 @@
+{
+  "number": 1493,
+  "title": "京都から頼兼の書状が届く",
+  "sections": [
+    {
+      "date": "四月七日",
+      "heading": "四月七日",
+      "weather": "戊戌",
+      "source_start": 13661,
+      "source_end": 13665,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "源<ruby>蔵人<rt>くろうど</rt></ruby>大夫頼兼の使者が京都から到着し、書状を差し出した。",
+          "source_ids": [
+            13661,
+            13662
+          ],
+          "source_spans": [
+            {
+              "source_id": 13661,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13662,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "書状によると、内裏を警護していた先月二十八日、<ruby>仁寿殿<rt>じじゅうでん</rt></ruby>の前で犯人を捕らえた。取り調べると、内裏を焼くつもりだったという。",
+          "source_ids": [
+            13662,
+            13663
+          ],
+          "source_spans": [
+            {
+              "source_id": 13662,
+              "start": 3,
+              "end": 23
+            },
+            {
+              "source_id": 13663,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そこで、それ以上の詮議に及ばず、ただちにさらし首にしたと書状にあったという。",
+          "source_ids": [
+            13663,
+            13664
+          ],
+          "source_spans": [
+            {
+              "source_id": 13663,
+              "start": 17,
+              "end": 26
+            },
+            {
+              "source_id": 13664,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "頼兼がたびたび手柄を立て、武勇で父祖に恥じない働きを見せていることに、将軍家はひときわ感心されたという。",
+          "source_ids": [
+            13664,
+            13665
+          ],
+          "source_spans": [
+            {
+              "source_id": 13664,
+              "start": 10,
+              "end": 25
+            },
+            {
+              "source_id": 13665,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "書状の到着は四月七日。仁寿殿の前で犯人を捕らえたと書状が伝える日付は、先月二十八日である。",
+    "「大内」は内裏と訳した。この記事は書状の内容を伝える形で、書状そのものの全文は載せていない。",
+    "四月七日の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602\">底本602コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "京都から頼兼の書状が届く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）四月七日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年四月七日",
+  "date_label": "建久五年（一一九四）四月七日",
+  "summary": "京都から頼兼の使者が来て、内裏を警護していた折の出来事を記した書状を届けた。将軍家は頼兼の働きにひときわ感心されたという。",
+  "source_start": 13661,
+  "source_end": 13665,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "602左62頁4〜8列を実見。七日戊戌、献書状、去月廿八日、仁壽殿前、欲焼大内、梟首、將軍家殊感を照合した。",
+      "target_snapshot": "versions/1493-01-before.json",
+      "target": "60aeeac87c22d4d78fede2673b19e51313ad389ec803b6b4662dfd6879dff8c5",
+      "result_snapshot": "versions/1493-01-after.json",
+      "result_sha256": "60aeeac87c22d4d78fede2673b19e51313ad389ec803b6b4662dfd6879dff8c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使者の到着、前月の捕縛・取調べ、その後の処置、将軍家の受け止めを四段に分けた。",
+      "target_snapshot": "versions/1493-02-before.json",
+      "target": "60aeeac87c22d4d78fede2673b19e51313ad389ec803b6b4662dfd6879dff8c5",
+      "result_snapshot": "versions/1493-02-after.json",
+      "result_sha256": "a776c71443d3fea20d314f2f345fa2923c7c8255c0b0f721e568a02dec4b0f56"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13662の搦と13663の獲、13663の梟と13664の首を読み合わせ、二語が列をまたぐことを確認した。",
+      "target_snapshot": "versions/1493-03-before.json",
+      "target": "a776c71443d3fea20d314f2f345fa2923c7c8255c0b0f721e568a02dec4b0f56",
+      "result_snapshot": "versions/1493-03-after.json",
+      "result_sha256": "a776c71443d3fea20d314f2f345fa2923c7c8255c0b0f721e568a02dec4b0f56"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "内裏を焼くつもりだったという供述と、内裏が焼けたことの違いを訳文の語で明確にした。",
+      "target_snapshot": "versions/1493-04-before.json",
+      "target": "a776c71443d3fea20d314f2f345fa2923c7c8255c0b0f721e568a02dec4b0f56",
+      "result_snapshot": "versions/1493-04-after.json",
+      "result_sha256": "361a5bb18439ea445c5c6739033860812da96378f2b23df45696f11da12ba544"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着日と書状中の前月日付を確認し、三か所の云云と、載之の帰属を保持した。",
+      "target_snapshot": "versions/1493-05-before.json",
+      "target": "361a5bb18439ea445c5c6739033860812da96378f2b23df45696f11da12ba544",
+      "result_snapshot": "versions/1493-05-after.json",
+      "result_sha256": "361a5bb18439ea445c5c6739033860812da96378f2b23df45696f11da12ba544"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「推問」を「取り調べ」、「此上不及子細」をそれ以上の詮議に及ばずと整えた。",
+      "target_snapshot": "versions/1493-06-before.json",
+      "target": "361a5bb18439ea445c5c6739033860812da96378f2b23df45696f11da12ba544",
+      "result_snapshot": "versions/1493-06-after.json",
+      "result_sha256": "46aebc24910342528643248a9be7c639f8dcc0424657dc2d395b218b10a39aa2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "傍訓・標準欄・官職と殿名・国立国会図書館表を参照。頼兼の傍訓と通用読の関係は台帳で保留した。",
+      "target_snapshot": "versions/1493-07-before.json",
+      "target": "46aebc24910342528643248a9be7c639f8dcc0424657dc2d395b218b10a39aa2",
+      "result_snapshot": "versions/1493-07-after.json",
+      "result_sha256": "060943aee8d29719664620a1b45d5d4f794f1a634cb6db5d0254fae3faf51def"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題と導入を使者の到着に置き、書状の内容は伝聞として書いて、逐語引用としなかった。",
+      "target_snapshot": "versions/1493-08-before.json",
+      "target": "060943aee8d29719664620a1b45d5d4f794f1a634cb6db5d0254fae3faf51def",
+      "result_snapshot": "versions/1493-08-after.json",
+      "result_sha256": "f0bc398459da4c9e8eef6a3bcb07dd125bb9b9481a5a5e0d007f2321ae4d06ca"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "父祖に恥じないという評価を将軍家の感心と照合し、実績を記事以上に補わなかった。",
+      "target_snapshot": "versions/1493-09-before.json",
+      "target": "f0bc398459da4c9e8eef6a3bcb07dd125bb9b9481a5a5e0d007f2321ae4d06ca",
+      "result_snapshot": "versions/1493-09-after.json",
+      "result_sha256": "0161bd62e14b8807a23b948ab3899880bf5d7183327d01632e2cb4d4244ae759"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列109字を再照合し、前月の事件・書状による処置の報告・同日の評価が混ざっていないことを確認した。",
+      "target_snapshot": "versions/1493-10-before.json",
+      "target": "0161bd62e14b8807a23b948ab3899880bf5d7183327d01632e2cb4d4244ae759",
+      "result_snapshot": "versions/1493-10-after.json",
+      "result_sha256": "0161bd62e14b8807a23b948ab3899880bf5d7183327d01632e2cb4d4244ae759"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "蔵人",
+      "reading": "くろうど",
+      "source_id": 13661,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓クラフドを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "仁寿殿",
+      "reading": "じじゅうでん",
+      "source_id": 13662,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ジジユテンと大内裏の殿名の通用読に照合して現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13661,
+      "canvas": 602,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 13661,
+      "canvas": 602,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "頼兼",
+      "reading": null,
+      "source_id": 13661,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字の頼兼と傍訓ヨリカヌを保全。通用の読みとの関係はここでは確定せず、底本表記で出す。",
+      "status": "held",
+      "locations": "題、p-01"
+    }
+  ],
+  "final_manuscript_sha256": "0161bd62e14b8807a23b948ab3899880bf5d7183327d01632e2cb4d4244ae759",
+  "image": {
+    "file": "1493-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "京都から来た頼兼の使いが書状を差し出す（到着の想像図）。",
+    "alt": "板の間で、左の人が折った書状を差し出し、右の人が手のひらを向けて受け取ろうとしている。くらんぽ版『吾妻鏡』第1493話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      602
+    ],
+    "scan_sha256": {
+      "602": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe"
+    },
+    "evidence_file": "1493-facsimile-review.md",
+    "evidence_sha256": "052214a5f320ef70169a643afd960bb5cb95e378c40e9785823e105b4469affe",
+    "findings": "602左62頁4〜8列を実見。七日戊戌、献書状、去月廿八日、仁壽殿前、欲焼大内、梟首、將軍家殊感を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "bb88af4cef1b65cf4aa29df0054ff52971f30978fd5cd9c9a994c39bb3f6f3c1",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

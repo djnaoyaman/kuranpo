@@ -1,0 +1,309 @@
+{
+  "number": 1497,
+  "title": "六代禅師、文覚の書状を携えて来る",
+  "sections": [
+    {
+      "date": "四月二十一日",
+      "heading": "四月二十一日",
+      "weather": "壬子",
+      "source_start": 13672,
+      "source_end": 13675,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "亡き小松内府の孫で、<ruby>維盛<rt>これもり</rt></ruby>卿の子である<ruby>六代<rt>ろくだい</rt></ruby>禅師が、京都から参上した。携えていたのは、高雄上人の<ruby>文覚<rt>もんがく</rt></ruby>の書状である。",
+          "source_ids": [
+            13672,
+            13673
+          ],
+          "source_spans": [
+            {
+              "source_id": 13672,
+              "start": 0,
+              "end": 27
+            },
+            {
+              "source_id": 13673,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "六代禅師は、ひとえにお慈悲のおかげで命をつないだのだから、関東に悪意はないと申し出た。まして、すでに出家して世を離れた身なのだという。",
+          "source_ids": [
+            13673,
+            13674,
+            13675
+          ],
+          "source_spans": [
+            {
+              "source_id": 13673,
+              "start": 17,
+              "end": 21
+            },
+            {
+              "source_id": 13674,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13675,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "その旨を、因幡前司の<ruby>広元<rt>ひろもと</rt></ruby>に託して申し上げたという。",
+          "source_ids": [
+            13675
+          ],
+          "source_spans": [
+            {
+              "source_id": 13675,
+              "start": 4,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「維盛卿男」は刊本の割書。刊本の「文學」は傍訓モンガクに従って、訳文では「文覚」とした。",
+    "13674の刊本は「且」、比較本は「亦」。文覚の書状を携えていたことと、広元に託した六代禅師の申し出を別に伝える。",
+    "四月二十一日の干支は<ruby>壬子<rt>みずのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603\">底本603コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>六代<rt>ろくだい</rt></ruby>禅師、<ruby>文覚<rt>もんがく</rt></ruby>の書状を携えて来る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）四月二十一日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年四月二十一日",
+  "date_label": "建久五年（一一九四）四月二十一日",
+  "summary": "京都から来た六代禅師は高雄上人文覚の書状を携え、関東に悪意を抱かず出家して世を離れたと、因幡前司の広元に託して申し出たという。",
+  "source_start": 13672,
+  "source_end": 13675,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "603右63頁3〜6列を実見。廿一日壬子、小松内府の孫、維盛卿男の割書、文學の傍訓、因幡前司廣元を確認。",
+      "target_snapshot": "versions/1497-01-before.json",
+      "target": "896211581c7c12e4a1e8edd0b1572d26d70c647c6e7019e4e97927e1562db158",
+      "result_snapshot": "versions/1497-01-after.json",
+      "result_sha256": "896211581c7c12e4a1e8edd0b1572d26d70c647c6e7019e4e97927e1562db158"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "六代禅師の到着と書状、申し出の内容、広元を介した伝達を三段にし、書状也の後に段を置いた。",
+      "target_snapshot": "versions/1497-02-before.json",
+      "target": "896211581c7c12e4a1e8edd0b1572d26d70c647c6e7019e4e97927e1562db158",
+      "result_snapshot": "versions/1497-02-after.json",
+      "result_sha256": "1e2f18d15b587c250b216efb88cba40346329b8f477d062ce778c80b7b6c68f4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "孫である先は小松内府、子である先は維盛卿。二行の割書を主たる親族関係と照合した。",
+      "target_snapshot": "versions/1497-03-before.json",
+      "target": "1e2f18d15b587c250b216efb88cba40346329b8f477d062ce778c80b7b6c68f4",
+      "result_snapshot": "versions/1497-03-after.json",
+      "result_sha256": "1e2f18d15b587c250b216efb88cba40346329b8f477d062ce778c80b7b6c68f4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "恩化をお慈悲と訳し、施した者を本文外の知識から特定しなかった。申し出と他者の評価を区別した。",
+      "target_snapshot": "versions/1497-04-before.json",
+      "target": "1e2f18d15b587c250b216efb88cba40346329b8f477d062ce778c80b7b6c68f4",
+      "result_snapshot": "versions/1497-04-after.json",
+      "result_sha256": "64bf460e75ab7e27460202436d13d57783a5cd3f347f102ec69f141236752d7c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "文學と傍訓モンガク、13674の且と比較亦を確認し、原文表示と訳注で保全した。",
+      "target_snapshot": "versions/1497-05-before.json",
+      "target": "64bf460e75ab7e27460202436d13d57783a5cd3f347f102ec69f141236752d7c",
+      "result_snapshot": "versions/1497-05-after.json",
+      "result_sha256": "64bf460e75ab7e27460202436d13d57783a5cd3f347f102ec69f141236752d7c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "六代禅師の発言の趣旨は地の文で伝え、携えた書状の言葉を逐語的に引用したかのような表現を避けた。",
+      "target_snapshot": "versions/1497-06-before.json",
+      "target": "64bf460e75ab7e27460202436d13d57783a5cd3f347f102ec69f141236752d7c",
+      "result_snapshot": "versions/1497-06-after.json",
+      "result_sha256": "3c90bf38d2b2fc6f2e6a9984348ee5122b9559df07a79ce69652037815c91603"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "コレモリ、ロクダイ、モンガク、ヒロモトと、壬子の六十干支の読みを確認した。",
+      "target_snapshot": "versions/1497-07-before.json",
+      "target": "3c90bf38d2b2fc6f2e6a9984348ee5122b9559df07a79ce69652037815c91603",
+      "result_snapshot": "versions/1497-07-after.json",
+      "result_sha256": "11593185a921eafd1b793b3110f96f46ca97018b2a894b6e1da9ce9e04c40f77"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に六代禅師の来訪と携帯書状を示し、使いを通した申し出の由は最終段に残した。",
+      "target_snapshot": "versions/1497-08-before.json",
+      "target": "11593185a921eafd1b793b3110f96f46ca97018b2a894b6e1da9ce9e04c40f77",
+      "result_snapshot": "versions/1497-08-after.json",
+      "result_sha256": "02a60ccb0ae9fca7796ecc91978ca56ecd29a2f4656c24809fc9ddd0f490b09e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "出家遁世は六代禅師の申し出として置き、申し出を受けて起きたことを補っていない。",
+      "target_snapshot": "versions/1497-09-before.json",
+      "target": "02a60ccb0ae9fca7796ecc91978ca56ecd29a2f4656c24809fc9ddd0f490b09e",
+      "result_snapshot": "versions/1497-09-after.json",
+      "result_sha256": "c76932419124a827477ef7f17f60dbf4ff5f00e685ae77e0ec68884adb52c5b4"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列88字と三段を再照合し、二つの関係・広元への伝言・末尾の云云を残した。",
+      "target_snapshot": "versions/1497-10-before.json",
+      "target": "c76932419124a827477ef7f17f60dbf4ff5f00e685ae77e0ec68884adb52c5b4",
+      "result_snapshot": "versions/1497-10-after.json",
+      "result_sha256": "c76932419124a827477ef7f17f60dbf4ff5f00e685ae77e0ec68884adb52c5b4"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "維盛",
+      "reading": "これもり",
+      "source_id": 13672,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本割書の傍訓コレモリを照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "六代",
+      "reading": "ろくだい",
+      "source_id": 13672,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ロクダイを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "文覚",
+      "reading": "もんがく",
+      "source_id": 13673,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の刻字文學に付くモンガクを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 13675,
+      "canvas": 603,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603",
+      "source_snapshot": "references/603.jpg",
+      "source_sha256": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の廣元の傍訓ヒロモトを照合した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13672,
+      "canvas": 603,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬子",
+      "reading": "みずのえね",
+      "source_id": 13672,
+      "canvas": 603,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c76932419124a827477ef7f17f60dbf4ff5f00e685ae77e0ec68884adb52c5b4",
+  "image": {
+    "file": "1497-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "六代禅師が文覚の書状を携えて参上した（到着の想像図）。",
+    "alt": "灰色の衣の僧が手に折った紙を持ち、板敷きの縁へ向かう。くらんぽ版『吾妻鏡』第1497話の挿絵",
+    "focus_y": 0.18
+  },
+  "scan_verification": {
+    "scans": [
+      603
+    ],
+    "scan_sha256": {
+      "603": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9"
+    },
+    "evidence_file": "1497-facsimile-review.md",
+    "evidence_sha256": "41f8723943bb7838538307d6d1e967035697793e5e9d45f525ad7ddc6805a276",
+    "findings": "603右63頁3〜6列を実見。廿一日壬子、小松内府の孫、維盛卿男の割書、文學の傍訓、因幡前司廣元を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d4ed48718a9dcd9f85d22ae667395716f584a3c3c41f5fd6c18a3a3c60e66e02",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

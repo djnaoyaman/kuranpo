@@ -1,0 +1,256 @@
+{
+  "number": 1495,
+  "title": "伊豆権現に大般若経の転読を命じ、神馬を奉る",
+  "sections": [
+    {
+      "date": "四月十二日",
+      "heading": "四月十二日",
+      "weather": "癸卯",
+      "source_start": 13667,
+      "source_end": 13668,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "かねての願いがあり、伊豆権現の御前で大般若経を<ruby>転読<rt>てんどく</rt></ruby>するよう、仰せが伝えられた。",
+          "source_ids": [
+            13667,
+            13668
+          ],
+          "source_spans": [
+            {
+              "source_id": 13667,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13668,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そのうえで、<ruby>神馬<rt>じんめ</rt></ruby>を奉ったという。",
+          "source_ids": [
+            13668
+          ],
+          "source_spans": [
+            {
+              "source_id": 13668,
+              "start": 16,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「御宿願」と記す。願いの内容や、大般若経の転読を行った日はこの日条にはない。",
+    "四月十二日の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602\">底本602コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "伊豆権現に大般若経の<ruby>転読<rt>てんどく</rt></ruby>を命じ、<ruby>神馬<rt>じんめ</rt></ruby>を奉る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）四月十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年四月十二日",
+  "date_label": "建久五年（一一九四）四月十二日",
+  "summary": "かねての願いがあり、伊豆権現の御前で大般若経を転読するよう命じ、神馬を奉ったという。",
+  "source_start": 13667,
+  "source_end": 13668,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "602左62頁10〜11列を実見。十二日癸卯、御宿願、伊豆權現寶前、轉讀大般若經、進神馬を照合。",
+      "target_snapshot": "versions/1495-01-before.json",
+      "target": "cdf7946582e359d8443a5210e23ab2e0ca1441d41c7b2669989b018d22111468",
+      "result_snapshot": "versions/1495-01-after.json",
+      "result_sha256": "cdf7946582e359d8443a5210e23ab2e0ca1441d41c7b2669989b018d22111468"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大般若経の転読の仰せと、神馬の奉納を二段にした。被進から後を二段目に置いた。",
+      "target_snapshot": "versions/1495-02-before.json",
+      "target": "cdf7946582e359d8443a5210e23ab2e0ca1441d41c7b2669989b018d22111468",
+      "result_snapshot": "versions/1495-02-after.json",
+      "result_sha256": "cc296103a546e81517aa6f995bf2d5625c0d463ac9af23dec680b5f72a91c927"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "可令轉讀の可令は13667末から13668頭にまたがる。転読を実施した当日とは特定できない。",
+      "target_snapshot": "versions/1495-03-before.json",
+      "target": "cc296103a546e81517aa6f995bf2d5625c0d463ac9af23dec680b5f72a91c927",
+      "result_snapshot": "versions/1495-03-after.json",
+      "result_sha256": "cc296103a546e81517aa6f995bf2d5625c0d463ac9af23dec680b5f72a91c927"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "寶前を「御前」、御宿願を「かねての願い」とした。願いの主や内容は本文で限定しなかった。",
+      "target_snapshot": "versions/1495-04-before.json",
+      "target": "cc296103a546e81517aa6f995bf2d5625c0d463ac9af23dec680b5f72a91c927",
+      "result_snapshot": "versions/1495-04-after.json",
+      "result_sha256": "f2bd43dff10bdc16e424b364ffffce3fc64533315b7c6b238007f6dc49354eed"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前の鎌倉道路とこの奉納、および次の笠懸は同じ頁でも別の日条と確認。",
+      "target_snapshot": "versions/1495-05-before.json",
+      "target": "f2bd43dff10bdc16e424b364ffffce3fc64533315b7c6b238007f6dc49354eed",
+      "result_snapshot": "versions/1495-05-after.json",
+      "result_sha256": "f2bd43dff10bdc16e424b364ffffce3fc64533315b7c6b238007f6dc49354eed"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "仰遣の敬意と命令の意味を「仰せが伝えられた」に移した。",
+      "target_snapshot": "versions/1495-06-before.json",
+      "target": "f2bd43dff10bdc16e424b364ffffce3fc64533315b7c6b238007f6dc49354eed",
+      "result_snapshot": "versions/1495-06-after.json",
+      "result_sha256": "75344b1d6923ddfc07c8193bc699d6b7e226133c3a694b463a64fa1601306805"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "轉讀テンドクと神馬ジンメ、癸卯を傍訓と六十干支表で再照合した。",
+      "target_snapshot": "versions/1495-07-before.json",
+      "target": "75344b1d6923ddfc07c8193bc699d6b7e226133c3a694b463a64fa1601306805",
+      "result_snapshot": "versions/1495-07-after.json",
+      "result_sha256": "edaf3243f35ca376e395c55a220354595afc3918e3460d2c357f8314841d43fa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に命令と奉納を示し、転読日の未記載を注に置いた。",
+      "target_snapshot": "versions/1495-08-before.json",
+      "target": "edaf3243f35ca376e395c55a220354595afc3918e3460d2c357f8314841d43fa",
+      "result_snapshot": "versions/1495-08-after.json",
+      "result_sha256": "b470e60b2dbf72ba8e208d843d9c158c6fb5c888502fc36d12422c8a96478d91"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「之上」の順を「そのうえで」に移し、奉納と転読の時間的な関係を推量しなかった。",
+      "target_snapshot": "versions/1495-09-before.json",
+      "target": "b470e60b2dbf72ba8e208d843d9c158c6fb5c888502fc36d12422c8a96478d91",
+      "result_snapshot": "versions/1495-09-after.json",
+      "result_sha256": "2a1d8493d0cedf21d9d9010b404da23bf0cee7a85789289ece6196429cdce9e9"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "46字を二段の原順に合わせ、被進の奉納の伝聞、末尾の云云を確かめた。",
+      "target_snapshot": "versions/1495-10-before.json",
+      "target": "2a1d8493d0cedf21d9d9010b404da23bf0cee7a85789289ece6196429cdce9e9",
+      "result_snapshot": "versions/1495-10-after.json",
+      "result_sha256": "2a1d8493d0cedf21d9d9010b404da23bf0cee7a85789289ece6196429cdce9e9"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "転読",
+      "reading": "てんどく",
+      "source_id": 13668,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓テンドクを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "source_id": 13668,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ジンメを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13667,
+      "canvas": 602,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 13667,
+      "canvas": 602,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "2a1d8493d0cedf21d9d9010b404da23bf0cee7a85789289ece6196429cdce9e9",
+  "image": {
+    "file": "1495-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "伊豆権現へ神馬を奉った（奉納の想像図）。",
+    "alt": "木の堂の前に淡い茶色の馬が立ち、そばに一人いる。くらんぽ版『吾妻鏡』第1495話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      602
+    ],
+    "scan_sha256": {
+      "602": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe"
+    },
+    "evidence_file": "1495-facsimile-review.md",
+    "evidence_sha256": "bbfd8fd4ce29db16fb00c04d19fb9c437c32e815532d99b4240efee642f04522",
+    "findings": "602左62頁10〜11列を実見。十二日癸卯、御宿願、伊豆權現寶前、轉讀大般若經、進神馬を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d4ed48718a9dcd9f85d22ae667395716f584a3c3c41f5fd6c18a3a3c60e66e02",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

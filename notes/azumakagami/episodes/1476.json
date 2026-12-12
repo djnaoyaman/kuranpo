@@ -1,0 +1,223 @@
+{
+  "number": 1476,
+  "title": "御台所、江間殿の邸に入る",
+  "sections": [
+    {
+      "date": "二月六日",
+      "heading": "二月六日",
+      "weather": "戊戌",
+      "source_start": 13622,
+      "source_end": 13622,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>御台所<rt>みだいどころ</rt></ruby>は、江間殿の邸にお入りになった。",
+          "source_ids": [
+            13622
+          ],
+          "source_spans": [
+            {
+              "source_id": 13622,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は訪問先を「江間殿亭」と記す。この日条に訪ねた用向きは記されない。",
+    "二月六日の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601\">底本601コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>御台所<rt>みだいどころ</rt></ruby>、江間殿の邸に入る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）二月六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年二月六日",
+  "date_label": "建久五年（一一九四）二月六日",
+  "summary": "御台所が江間殿の邸にお入りになった。",
+  "source_start": 13622,
+  "source_end": 13622,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "601右59頁1列の六日戊戌、御臺所、入御江間殿亭を実見し、隣の十一日条から分けた。",
+      "target_snapshot": "versions/1476-01-before.json",
+      "target": "0bd35351344d28eeaabc956d5b367cf9884c2ce0a74d02ae306c9c68f6cd6209",
+      "result_snapshot": "versions/1476-01-after.json",
+      "result_sha256": "0bd35351344d28eeaabc956d5b367cf9884c2ce0a74d02ae306c9c68f6cd6209"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "主語と行き先を一文にして、江間殿が迎えたかは本文の流れに入れなかった。",
+      "target_snapshot": "versions/1476-02-before.json",
+      "target": "0bd35351344d28eeaabc956d5b367cf9884c2ce0a74d02ae306c9c68f6cd6209",
+      "result_snapshot": "versions/1476-02-after.json",
+      "result_sha256": "2024a74d984755aae80cd99191086dc2c1324b71411f4358872896cebc154153"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原文の江間殿亭のうち亭が場所を表すため、「江間殿の邸」とした。",
+      "target_snapshot": "versions/1476-03-before.json",
+      "target": "2024a74d984755aae80cd99191086dc2c1324b71411f4358872896cebc154153",
+      "result_snapshot": "versions/1476-03-after.json",
+      "result_sha256": "2024a74d984755aae80cd99191086dc2c1324b71411f4358872896cebc154153"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "入御の敬意を「お入りになった」に移し、招待や滞在期間は訳に補わなかった。",
+      "target_snapshot": "versions/1476-04-before.json",
+      "target": "2024a74d984755aae80cd99191086dc2c1324b71411f4358872896cebc154153",
+      "result_snapshot": "versions/1476-04-after.json",
+      "result_sha256": "f1c9475414f71216760b196ccaa23b15537a1ffdb2c3ce5152e4215e608a2263"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の戊戌、六日と公式の当該和暦を照合し、三日の帰着と日付を混同していない。",
+      "target_snapshot": "versions/1476-05-before.json",
+      "target": "f1c9475414f71216760b196ccaa23b15537a1ffdb2c3ce5152e4215e608a2263",
+      "result_snapshot": "versions/1476-05-after.json",
+      "result_sha256": "f1c9475414f71216760b196ccaa23b15537a1ffdb2c3ce5152e4215e608a2263"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「屋敷へ入御された」を「邸にお入りになった」に移し、訓読の硬さをほどいた。",
+      "target_snapshot": "versions/1476-06-before.json",
+      "target": "f1c9475414f71216760b196ccaa23b15537a1ffdb2c3ce5152e4215e608a2263",
+      "result_snapshot": "versions/1476-06-after.json",
+      "result_sha256": "3947c91fbe0747dbe12700f029aa93d237b8df35f8d5ffa452aa03a581048979"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御臺所の傍訓はミダイドコロ。六十干支表で戊戌の読みを照合した。",
+      "target_snapshot": "versions/1476-07-before.json",
+      "target": "3947c91fbe0747dbe12700f029aa93d237b8df35f8d5ffa452aa03a581048979",
+      "result_snapshot": "versions/1476-07-after.json",
+      "result_sha256": "a8c1cc2072bf45eb2bfe8fb146972671e0b21ec48f472f25e67668400677a66f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題と本文に行き先を記し、原語の「江間殿亭」は注に移した。",
+      "target_snapshot": "versions/1476-08-before.json",
+      "target": "a8c1cc2072bf45eb2bfe8fb146972671e0b21ec48f472f25e67668400677a66f",
+      "result_snapshot": "versions/1476-08-after.json",
+      "result_sha256": "638303480bba94837c6d7ea79df5b3d5c18c9b5e767838aa75e24c8a96ba28d1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "江間殿と御台所の実名を足さず、前日の行動との因果も記さなかった。",
+      "target_snapshot": "versions/1476-09-before.json",
+      "target": "638303480bba94837c6d7ea79df5b3d5c18c9b5e767838aa75e24c8a96ba28d1",
+      "result_snapshot": "versions/1476-09-after.json",
+      "result_sha256": "51413ad6547195e8cf340d0935b9d2d8df5da73deb676f9ecfa5d24f0ca617ec"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全文を刊本と照合し、戊戌と右頁一列での独立性、次が鶴岡の臨時祭であることを確かめた。",
+      "target_snapshot": "versions/1476-10-before.json",
+      "target": "51413ad6547195e8cf340d0935b9d2d8df5da73deb676f9ecfa5d24f0ca617ec",
+      "result_snapshot": "versions/1476-10-after.json",
+      "result_sha256": "51413ad6547195e8cf340d0935b9d2d8df5da73deb676f9ecfa5d24f0ca617ec"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御台所",
+      "reading": "みだいどころ",
+      "source_id": 13622,
+      "canvas": 601,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/601",
+      "source_snapshot": "references/601.jpg",
+      "source_sha256": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の御臺所に添えたミダイドコロを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13622,
+      "canvas": 601,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 13622,
+      "canvas": 601,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "51413ad6547195e8cf340d0935b9d2d8df5da73deb676f9ecfa5d24f0ca617ec",
+  "image": {
+    "file": "1476-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御台所は江間殿の邸に入った（訪問の想像図）。",
+    "alt": "竹の簾と木の柱が並ぶ縁で、長い髪の人が奥の部屋に入っていく。少し離れてもう一人いる。くらんぽ版『吾妻鏡』第1476話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      601
+    ],
+    "scan_sha256": {
+      "601": "55151288995c56180cf4af54a2091417aa6f65425cd512728ce218b3c2be175c"
+    },
+    "evidence_file": "1476-facsimile-review.md",
+    "evidence_sha256": "aafe5a7ff780cc52b0b56350ae2427196cbbf558b59a071692904c62adca784d",
+    "findings": "601右59頁1列の六日戊戌、御臺所、入御江間殿亭を実見し、隣の十一日条から分けた。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "89f1d3c4a1ba3ce97d0179c64b34950b6fc3d6556824558e1fecdb370b6f0550",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

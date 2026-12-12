@@ -1,0 +1,262 @@
+{
+  "number": 1489,
+  "title": "東大寺の大仏の光背に砂金を奉納する",
+  "sections": [
+    {
+      "date": "三月二十二日",
+      "heading": "三月二十二日",
+      "weather": "癸未",
+      "source_start": 13651,
+      "source_end": 13653,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "京都に砂金が奉納された。東大寺の大仏の光背に充てる費用である。",
+          "source_ids": [
+            13651,
+            13652
+          ],
+          "source_spans": [
+            {
+              "source_id": 13651,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13652,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "仏師の<ruby>院尊<rt>いんぞん</rt></ruby>に渡す支度の費用として、二百両を献上するよう記した<ruby>御教書<rt>みぎょうしょ</rt></ruby>があったという。",
+          "source_ids": [
+            13652,
+            13653
+          ],
+          "source_spans": [
+            {
+              "source_id": 13652,
+              "start": 4,
+              "end": 22
+            },
+            {
+              "source_id": 13653,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では「御光料」と記す。「被下佛師院尊支度」の返り点は国史大系本と異なる。御教書は二百両を進める旨を記し、同額の別の支払いを伝えるものではない。",
+    "三月二十二日の干支は<ruby>癸未<rt>みずのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602\">底本602コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "東大寺の大仏の光背に砂金を奉納する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）三月二十二日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年三月二十二日",
+  "date_label": "建久五年（一一九四）三月二十二日",
+  "summary": "東大寺の大仏の光背に充てる砂金が京都に奉納され、仏師院尊の支度と二百両の献上をめぐる指示が記された。",
+  "source_start": 13651,
+  "source_end": 13653,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "602右61頁6〜8列で廿二日癸未、砂金、東大寺大佛御光料、院尊、二百兩、御教書を実見。",
+      "target_snapshot": "versions/1489-01-before.json",
+      "target": "4be8fdfef575b53d8f8fb2e4a084c98c6c159a8520dfb3f4e48f93953876564d",
+      "result_snapshot": "versions/1489-01-after.json",
+      "result_sha256": "4be8fdfef575b53d8f8fb2e4a084c98c6c159a8520dfb3f4e48f93953876564d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "砂金の奉納と光背への用途を第一段、院尊の支度と御教書を第二段とした。",
+      "target_snapshot": "versions/1489-02-before.json",
+      "target": "4be8fdfef575b53d8f8fb2e4a084c98c6c159a8520dfb3f4e48f93953876564d",
+      "result_snapshot": "versions/1489-02-after.json",
+      "result_sha256": "59ea91cf4cdbd7b57435abecc172a54992529c33df5136bcbd941ed645569aed"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大佛と御光料也は二列にまたがる。光背に充てる費用の説明までを一段につないだ。",
+      "target_snapshot": "versions/1489-03-before.json",
+      "target": "59ea91cf4cdbd7b57435abecc172a54992529c33df5136bcbd941ed645569aed",
+      "result_snapshot": "versions/1489-03-after.json",
+      "result_sha256": "59ea91cf4cdbd7b57435abecc172a54992529c33df5136bcbd941ed645569aed"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御教書の「可被進二百兩」を数量を伴う指示として移した。別の支払い・完了日を補わなかった。",
+      "target_snapshot": "versions/1489-04-before.json",
+      "target": "59ea91cf4cdbd7b57435abecc172a54992529c33df5136bcbd941ed645569aed",
+      "result_snapshot": "versions/1489-04-after.json",
+      "result_sha256": "fa3d76f15d2f56211ab0df242dd6a02ca64aaad37845feb7de4d1cef0726e2fa"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13652の「被下佛師院尊支度」の刊本と比較本の返り点の差を原本と公式注で区別した。",
+      "target_snapshot": "versions/1489-05-before.json",
+      "target": "fa3d76f15d2f56211ab0df242dd6a02ca64aaad37845feb7de4d1cef0726e2fa",
+      "result_snapshot": "versions/1489-05-after.json",
+      "result_sha256": "fa3d76f15d2f56211ab0df242dd6a02ca64aaad37845feb7de4d1cef0726e2fa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「御光料」を読みやすい光背の費用と訳し、原語を注に置いた。",
+      "target_snapshot": "versions/1489-06-before.json",
+      "target": "fa3d76f15d2f56211ab0df242dd6a02ca64aaad37845feb7de4d1cef0726e2fa",
+      "result_snapshot": "versions/1489-06-after.json",
+      "result_sha256": "13b75b435decf410372b9af429dfb24b167641611ea183e1743e662e0ef98eba"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "院尊のインゾン、御教書のミゲウシヨ、癸未をそれぞれ傍訓と典拠で照合した。",
+      "target_snapshot": "versions/1489-07-before.json",
+      "target": "13b75b435decf410372b9af429dfb24b167641611ea183e1743e662e0ef98eba",
+      "result_snapshot": "versions/1489-07-after.json",
+      "result_sha256": "f17d24b882f2651cef70efa2546628997efda1b901b0b5475697b3c8bc305f7c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で砂金と用途を示し、御教書を出した者や実際の運搬を記事から補わなかった。",
+      "target_snapshot": "versions/1489-08-before.json",
+      "target": "f17d24b882f2651cef70efa2546628997efda1b901b0b5475697b3c8bc305f7c",
+      "result_snapshot": "versions/1489-08-after.json",
+      "result_sha256": "cd0324f613c6d1ef61ac6516b1ce769c2ad763d25e4eccfab47790d5cae1b907"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二百両と御教書の伝聞を二段目に置き、奉納された事実から分けた。",
+      "target_snapshot": "versions/1489-09-before.json",
+      "target": "cd0324f613c6d1ef61ac6516b1ce769c2ad763d25e4eccfab47790d5cae1b907",
+      "result_snapshot": "versions/1489-09-after.json",
+      "result_sha256": "8d55be0ff05c4b38230fa786bf51f9574a414451790e6d7a483d80e741d3d941"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列50字と二段の合流点を再照合し、末尾の云云と次の廿五日を区別した。",
+      "target_snapshot": "versions/1489-10-before.json",
+      "target": "8d55be0ff05c4b38230fa786bf51f9574a414451790e6d7a483d80e741d3d941",
+      "result_snapshot": "versions/1489-10-after.json",
+      "result_sha256": "8d55be0ff05c4b38230fa786bf51f9574a414451790e6d7a483d80e741d3d941"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "院尊",
+      "reading": "いんぞん",
+      "source_id": 13652,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の傍訓インゾンを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御教書",
+      "reading": "みぎょうしょ",
+      "source_id": 13653,
+      "canvas": 602,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/602",
+      "source_snapshot": "references/602.jpg",
+      "source_sha256": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本傍訓ミゲウシヨを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13651,
+      "canvas": 602,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸未",
+      "reading": "みずのとひつじ",
+      "source_id": 13651,
+      "canvas": 602,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8d55be0ff05c4b38230fa786bf51f9574a414451790e6d7a483d80e741d3d941",
+  "image": {
+    "file": "1489-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大仏の光背に充てるため京都に奉納された砂金（奉納品の想像図）。",
+    "alt": "板の上に広げた紙に細かな金色の粒があり、奥に折り畳んだ布が置かれている。くらんぽ版『吾妻鏡』第1489話の挿絵",
+    "focus_y": 0.62
+  },
+  "scan_verification": {
+    "scans": [
+      602
+    ],
+    "scan_sha256": {
+      "602": "5b99ab164cc10ec4f0ab8f0891fb4b5c22357d5f7546c46129a91192e75a45fe"
+    },
+    "evidence_file": "1489-facsimile-review.md",
+    "evidence_sha256": "c9c179d3bd8207fd2837c01ddad7806b26b52a129052cd476a9b6eb3728d3737",
+    "findings": "602右61頁6〜8列で廿二日癸未、砂金、東大寺大佛御光料、院尊、二百兩、御教書を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "52ce9593e5074dc2c009314c459a7ce77f55110c291fe2fe2d988482d1e67fa3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -133,7 +133,33 @@ jobs:
           assert not losses, losses
           authorized = {name for name in set(new_tree)|set(old_tree) if old_tree.get(name)!=new_tree.get(name)}
           unexpected = (set(additions)|set(changes))-authorized
-          assert not unexpected, sorted(unexpected)
+          metadata_only = []
+          unresolved = []
+          for name in sorted(unexpected):
+              path = Path(name)
+              sources = (path.with_suffix('.md').as_posix(), path.with_suffix('.markdown').as_posix())
+              same_markdown = any(old_tree.get(src) and old_tree.get(src)==new_tree.get(src) for src in sources)
+              if name not in changes or path.suffix != '.html' or not same_markdown:
+                  unresolved.append(name)
+                  continue
+              old = (Path('previous-site')/path).read_text()
+              new = (Path('site')/path).read_text()
+              def normalized(text, revision):
+                  quoted_query = r'([?&](?:v|version)=)' + revision + r'(?=["&\x27])'
+                  text = re.sub(quoted_query, r'\g<1>BUILD_REVISION', text)
+                  return re.sub(r'(github\.com/djnaoyaman/kuranpo/(?:edit|blob|tree)/)' + revision + r'(?=/)',
+                                r'\g<1>BUILD_REVISION', text)
+              fixed = (normalized(old, os.environ['PREVIOUS_CONTENT']), normalized(new, os.environ['APPROVED_CONTENT']))
+              if fixed[0]==fixed[1]:
+                  metadata_only.append(name)
+              else:
+                  unresolved.append(name)
+                  if len(unresolved) <= 3:
+                      import difflib
+                      from itertools import islice
+                      diagnostic = difflib.unified_diff(*(side.splitlines() for side in fixed), fromfile=name, tofile=name)
+                      print('Unresolved generated-page comparison', *(line[:300] for line in islice(diagnostic, 20)), sep='\n')
+          assert not unresolved, unresolved
           assert not [name for name in changes if Path(name).suffix.lower() in {'.png','.jpg','.jpeg','.webp','.svg','.gif'}], changes
           new_articles = [f'azumakagami/{n}.html' for n in range(1264,1294)]
           assert set(new_articles) <= set(additions), additions
@@ -152,7 +178,8 @@ jobs:
               'previous_content': os.environ['PREVIOUS_CONTENT'], 'approved_tree': os.environ['APPROVED_TREE'],
               'github_run_id': os.environ['GITHUB_RUN_ID'], 'file_bytes': total, 'tar_bytes': tar_bytes,
               'file_count': len(candidate), 'retained_path_count': len(baseline),
-              'new_files': additions, 'changed_approved_files': changes,
+              'new_files': additions, 'changed_approved_files': sorted(set(changes)-set(metadata_only)),
+              'generated_markdown_build_revision_only': metadata_only,
               'existing_image_files_byte_identical': sum(Path(path).suffix.lower() in {'.webp','.png','.jpg','.jpeg','.svg','.gif'} for path in baseline),
               'new_numbered_articles': new_articles,
           }

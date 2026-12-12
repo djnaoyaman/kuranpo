@@ -1,0 +1,461 @@
+{
+  "number": 1469,
+  "title": "弓始、三番に分かれた六人の射手",
+  "sections": [
+    {
+      "date": "正月九日",
+      "heading": "正月九日",
+      "weather": "辛未",
+      "source_start": 13575,
+      "source_end": 13583,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "御<ruby>弓始<rt>ゆみはじめ</rt></ruby>があった。射手の名は次のとおり。",
+          "source_ids": [
+            13575,
+            13576
+          ],
+          "source_spans": [
+            {
+              "source_id": 13575,
+              "start": 0,
+              "end": 10
+            },
+            {
+              "source_id": 13576,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一番　<ruby>下河辺<rt>しもこうべ</rt></ruby>庄司<ruby>行平<rt>ゆきひら</rt></ruby>、和田左衛門尉<ruby>義盛<rt>よしもり</rt></ruby>",
+          "source_ids": [
+            13577,
+            13578
+          ],
+          "source_spans": [
+            {
+              "source_id": 13577,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 13578,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "二番　<ruby>結城<rt>ゆうき</rt></ruby>七郎<ruby>朝光<rt>ともみつ</rt></ruby>、榛谷四郎<ruby>重朝<rt>しげとも</rt></ruby>",
+          "source_ids": [
+            13579,
+            13580
+          ],
+          "source_spans": [
+            {
+              "source_id": 13579,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 13580,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "三番　<ruby>海野<rt>うんの</rt></ruby>小太郎幸氏、<ruby>藤沢<rt>ふじさわ</rt></ruby>次郎<ruby>清近<rt>きよちか</rt></ruby>",
+          "source_ids": [
+            13581,
+            13582
+          ],
+          "source_spans": [
+            {
+              "source_id": 13581,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 13582,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-05",
+          "html": "射を終えると、めいめい褒美をいただいた。褒美は前もって、将軍の御前の<ruby>簀子<rt>すのこ</rt></ruby>に置いてあった。",
+          "source_ids": [
+            13583
+          ],
+          "source_spans": [
+            {
+              "source_id": 13583,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は一番から三番まで、各番の二名を同じ列の上段・下段に記す。二番の「結城七郎朝光」はこの日条に従った。三番の末は刊本「藤澤次郎清近」、公式標準欄「藤沢ノ次郎清親」。刊本の傍訓はキヨチカ。",
+    "簀子は板などをすき間を空けて並べた床。褒美は前もってそこに置かれていた。品目や勝敗は記されない。",
+    "正月九日の干支は<ruby>辛未<rt>かのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599\">底本599コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>弓始<rt>ゆみはじめ</rt></ruby>、三番に分かれた六人の射手",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）正月九日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年正月九日",
+  "date_label": "建久五年（一一九四）正月九日",
+  "summary": "御弓始があり、六人の射手が三番に分かれた。射を終えた者には、あらかじめ将軍の御前に置いてあった褒美が渡された。",
+  "source_start": 13575,
+  "source_end": 13583,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "599右55頁2〜10列を見直し、九日辛未、御弓始、射手の見出し、番名と上下の名、射訖と禄、簀子を確認した。",
+      "target_snapshot": "versions/1469-01-before.json",
+      "target": "eaebdead01c82b0d52e2a2784886b39322a56d94a1c7bc5c2c97ef0748e0f98f",
+      "result_snapshot": "versions/1469-01-after.json",
+      "result_sha256": "eaebdead01c82b0d52e2a2784886b39322a56d94a1c7bc5c2c97ef0748e0f98f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "導入、三番の名簿、射後の褒美の五段とし、一番ごとの見出し列と二名の列をまとめて対応させた。",
+      "target_snapshot": "versions/1469-02-before.json",
+      "target": "eaebdead01c82b0d52e2a2784886b39322a56d94a1c7bc5c2c97ef0748e0f98f",
+      "result_snapshot": "versions/1469-02-after.json",
+      "result_sha256": "2578958b6ee4062c6d627cf66cf07399498d4daebebec7377b71b40ac4d70419"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一番二名、二番二名、三番二名を上段・下段の順で拾い、肩書と通称を省かなかった。",
+      "target_snapshot": "versions/1469-03-before.json",
+      "target": "2578958b6ee4062c6d627cf66cf07399498d4daebebec7377b71b40ac4d70419",
+      "result_snapshot": "versions/1469-03-after.json",
+      "result_sha256": "2578958b6ee4062c6d627cf66cf07399498d4daebebec7377b71b40ac4d70419"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "各有禄を一人ずつの褒美とし、番の勝敗による褒賞や競技規則には話を広げなかった。",
+      "target_snapshot": "versions/1469-04-before.json",
+      "target": "2578958b6ee4062c6d627cf66cf07399498d4daebebec7377b71b40ac4d70419",
+      "result_snapshot": "versions/1469-04-after.json",
+      "result_sha256": "aba925812901e31da17e9e60d9a37cc4b5ea9c4300da96e19f1e9b7b7c33f048"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "正月九日辛未を六十干支表に照合し、前の日の甘縄への入御、次の十五日の渡御から分けた。",
+      "target_snapshot": "versions/1469-05-before.json",
+      "target": "aba925812901e31da17e9e60d9a37cc4b5ea9c4300da96e19f1e9b7b7c33f048",
+      "result_snapshot": "versions/1469-05-after.json",
+      "result_sha256": "aba925812901e31da17e9e60d9a37cc4b5ea9c4300da96e19f1e9b7b7c33f048"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "番の番号を行頭にそろえ、終段を射が終わった時点と褒美の用意に分けた。",
+      "target_snapshot": "versions/1469-06-before.json",
+      "target": "aba925812901e31da17e9e60d9a37cc4b5ea9c4300da96e19f1e9b7b7c33f048",
+      "result_snapshot": "versions/1469-06-after.json",
+      "result_sha256": "ac1de9a947b58038a7123ab81d449303d768e450529d784bbf1f5ac12f23f406"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "藤澤次郎清近と標準欄清親、結城七郎朝光と先の記事の表記を照合し、当日の表記を保持した。",
+      "target_snapshot": "versions/1469-07-before.json",
+      "target": "ac1de9a947b58038a7123ab81d449303d768e450529d784bbf1f5ac12f23f406",
+      "result_snapshot": "versions/1469-07-after.json",
+      "result_sha256": "a2e5848f6d845ae5ba57a37dba0f2cc1e9ff44e6f07d2b9dacd0d02d4640656d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で三番と六人を示した。簀子の読みは本文、語義と原本の名簿形式は注に置いた。",
+      "target_snapshot": "versions/1469-08-before.json",
+      "target": "a2e5848f6d845ae5ba57a37dba0f2cc1e9ff44e6f07d2b9dacd0d02d4640656d",
+      "result_snapshot": "versions/1469-08-after.json",
+      "result_sha256": "3b1eceb340e5c46da175d40a138d9fc61a50ea93ef7dbb5c89e94e16a4b9029c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三組を通読して二名ずつの順を確認した。末段の簀子は将軍の御前とし、前に置いた品を褒美としてつないだ。",
+      "target_snapshot": "versions/1469-09-before.json",
+      "target": "3b1eceb340e5c46da175d40a138d9fc61a50ea93ef7dbb5c89e94e16a4b9029c",
+      "result_snapshot": "versions/1469-09-after.json",
+      "result_sha256": "73a6fcdd1ca81c71116a537500c5009fde55dcf0ec838902203f6fa0a75d504e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13575〜13583の九列91字を最終稿と再照合。見出しと名簿の一・二・三番、六名、兼と射訖を確認した。",
+      "target_snapshot": "versions/1469-10-before.json",
+      "target": "73a6fcdd1ca81c71116a537500c5009fde55dcf0ec838902203f6fa0a75d504e",
+      "result_snapshot": "versions/1469-10-after.json",
+      "result_sha256": "73a6fcdd1ca81c71116a537500c5009fde55dcf0ec838902203f6fa0a75d504e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "弓始",
+      "reading": "ゆみはじめ",
+      "source_id": 13575,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "御弓始の傍訓ユミハジメを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "下河辺",
+      "reading": "しもこうべ",
+      "source_id": 13578,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本下河邊の傍訓シモカウベを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "行平",
+      "reading": "ゆきひら",
+      "source_id": 13578,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本行平の傍訓ユキヒラを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "義盛",
+      "reading": "よしもり",
+      "source_id": 13578,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本義盛に付く傍訓ヨシモリを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "結城",
+      "reading": "ゆうき",
+      "source_id": 13580,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本結城の傍訓ユフキを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "朝光",
+      "reading": "ともみつ",
+      "source_id": 13580,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "結城七郎朝光の名に付く傍訓トモミツを確認した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "重朝",
+      "reading": "しげとも",
+      "source_id": 13580,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本重朝の傍訓シゲトモを確認した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "海野",
+      "reading": "うんの",
+      "source_id": 13582,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本海野の傍訓ウンノを確認した。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "藤沢",
+      "reading": "ふじさわ",
+      "source_id": 13582,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本藤澤の傍訓フヂサワを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "清近",
+      "reading": "きよちか",
+      "source_id": 13582,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本清近の傍訓キヨチカを確認し、標準欄の清親と区別した。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "簀子",
+      "reading": "すのこ",
+      "source_id": 13583,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本簀子の傍訓スノコを確認した。",
+      "status": "confirmed",
+      "locations": "p-05"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13575,
+      "canvas": 599,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛未",
+      "reading": "かのとひつじ",
+      "source_id": 13575,
+      "canvas": 599,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "榛谷",
+      "reading": null,
+      "source_id": 13580,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ハンガヘを確認。第1426話と同様に現代の全読を一つに定めず表記を残す。",
+      "status": "held",
+      "locations": "p-03"
+    },
+    {
+      "term": "幸氏",
+      "reading": null,
+      "source_id": 13582,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "幸の傍訓ユキは確認。名全体の読みは補わない。",
+      "status": "held",
+      "locations": "p-04"
+    }
+  ],
+  "final_manuscript_sha256": "73a6fcdd1ca81c71116a537500c5009fde55dcf0ec838902203f6fa0a75d504e",
+  "image": {
+    "file": "1469-episode.webp",
+    "after_paragraph": "p-05",
+    "caption": "御弓始の褒美は、射の前から御前の簀子に置かれていた（褒美の想像図）。",
+    "alt": "細い板を並べた縁に三つの布包みがあり、庭の奥に長い弓を持つ人がいる。くらんぽ版『吾妻鏡』第1469話の挿絵",
+    "focus_y": 0.66
+  },
+  "scan_verification": {
+    "scans": [
+      599
+    ],
+    "scan_sha256": {
+      "599": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318"
+    },
+    "evidence_file": "1469-facsimile-review.md",
+    "evidence_sha256": "779634ae4f883ea317043bbea9952b3870250fb06ac65a5b9cd287060850c8cf",
+    "findings": "599右55頁2〜10列を見直し、九日辛未、御弓始、射手の見出し、番名と上下の名、射訖と禄、簀子を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "442f32fe8b6a9a8af3f1aee3e9f9d9f82dd5d2916dc0cd21fdac77c6ae2b9547",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

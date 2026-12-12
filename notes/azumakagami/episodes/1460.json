@@ -1,0 +1,281 @@
+{
+  "number": 1460,
+  "title": "人々が恩沢にあずかる",
+  "sections": [
+    {
+      "date": "十一月三十日",
+      "heading": "十一月三十日",
+      "weather": "癸巳",
+      "source_start": 13545,
+      "source_end": 13546,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "人々が<ruby>恩沢<rt>おんたく</rt></ruby>にあずかった。因幡前司<ruby>広元<rt>ひろもと</rt></ruby>、民部大夫<ruby>行政<rt>ゆきまさ</rt></ruby>、大蔵<ruby>烝<rt>じょう</rt></ruby><ruby>頼平<rt>よりひら</rt></ruby>らが奉行を務めたという。",
+          "source_ids": [
+            13545,
+            13546
+          ],
+          "source_spans": [
+            {
+              "source_id": 13545,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13546,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "恩沢は恩恵のこと。この日条にその内容は記されない。底本の肩書は「大藏烝」、公式標準欄は「大蔵ノ丞」とする。",
+    "十一月三十日の干支は<ruby>癸巳<rt>みずのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597\">底本597コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "人々が<ruby>恩沢<rt>おんたく</rt></ruby>にあずかる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十一月三十日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十一月三十日",
+  "date_label": "建久四年（一一九三）十一月三十日",
+  "summary": "人々が恩沢にあずかった。広元、行政、頼平らが奉行を務めたという。",
+  "source_start": 13545,
+  "source_end": 13546,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "597右52頁5〜6列を照合。卅日癸巳、恩澤、因幡前司廣元、民部大夫行政、大藏烝頼平、末尾云云を確認した。",
+      "target_snapshot": "versions/1460-01-before.json",
+      "target": "630bdc2816e25dcdd008f3bc66f2ff70d1e300b6e1f47867c679c352154b2dd4",
+      "result_snapshot": "versions/1460-01-after.json",
+      "result_sha256": "630bdc2816e25dcdd008f3bc66f2ff70d1e300b6e1f47867c679c352154b2dd4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "恩沢にあずかる人々と奉行役の三名を同じ段落の別の文にした。",
+      "target_snapshot": "versions/1460-02-before.json",
+      "target": "630bdc2816e25dcdd008f3bc66f2ff70d1e300b6e1f47867c679c352154b2dd4",
+      "result_snapshot": "versions/1460-02-after.json",
+      "result_sha256": "5ed8778f6b50c73f594310aaa6bd213c0f894a4116bb09c79957ca8fcc38d240"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "因幡前司、民部大夫、大藏烝をそれぞれの名に対応させ、民部大夫の列またぎを見直した。",
+      "target_snapshot": "versions/1460-03-before.json",
+      "target": "5ed8778f6b50c73f594310aaa6bd213c0f894a4116bb09c79957ca8fcc38d240",
+      "result_snapshot": "versions/1460-03-after.json",
+      "result_sha256": "5ed8778f6b50c73f594310aaa6bd213c0f894a4116bb09c79957ca8fcc38d240"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "浴恩沢を恩沢にあずかるとし、赦免や具体的な恩賞を補わなかった。",
+      "target_snapshot": "versions/1460-04-before.json",
+      "target": "5ed8778f6b50c73f594310aaa6bd213c0f894a4116bb09c79957ca8fcc38d240",
+      "result_snapshot": "versions/1460-04-after.json",
+      "result_sha256": "296e96df50efe8b878a8540a24a0d6fd8681f9b96f19eb3157fefea89f654912"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十一月三十日癸巳と次の十二月小、十二月一日甲午の区分を確認した。",
+      "target_snapshot": "versions/1460-05-before.json",
+      "target": "296e96df50efe8b878a8540a24a0d6fd8681f9b96f19eb3157fefea89f654912",
+      "result_snapshot": "versions/1460-05-after.json",
+      "result_sha256": "296e96df50efe8b878a8540a24a0d6fd8681f9b96f19eb3157fefea89f654912"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "受け手の記述を短く整え、その後に奉行を原順で掲げて云云で結んだ。",
+      "target_snapshot": "versions/1460-06-before.json",
+      "target": "296e96df50efe8b878a8540a24a0d6fd8681f9b96f19eb3157fefea89f654912",
+      "result_snapshot": "versions/1460-06-after.json",
+      "result_sha256": "296e96df50efe8b878a8540a24a0d6fd8681f9b96f19eb3157fefea89f654912"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "底本大藏烝と標準欄の大蔵丞を区別。ゼウを当該の烝に付く傍訓として確認した。",
+      "target_snapshot": "versions/1460-07-before.json",
+      "target": "296e96df50efe8b878a8540a24a0d6fd8681f9b96f19eb3157fefea89f654912",
+      "result_snapshot": "versions/1460-07-after.json",
+      "result_sha256": "9c1dce30a965ed4f6b2fe9e72f51e68ae730001cfc1895065117926356d0bfdb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に原文の恩沢を残し、語の意味と当該の肩書の表記差を注に記した。",
+      "target_snapshot": "versions/1460-08-before.json",
+      "target": "9c1dce30a965ed4f6b2fe9e72f51e68ae730001cfc1895065117926356d0bfdb",
+      "result_snapshot": "versions/1460-08-after.json",
+      "result_sha256": "cc70082b2218b430b16e162f101be000cb5c12c325d4135ea02c2602413f44da"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前話の義資への処置と次話の奉幣の間で通読し、この日条の恩沢の対象も内容も推定を加えなかった。",
+      "target_snapshot": "versions/1460-09-before.json",
+      "target": "cc70082b2218b430b16e162f101be000cb5c12c325d4135ea02c2602413f44da",
+      "result_snapshot": "versions/1460-09-after.json",
+      "result_sha256": "f0876325e46bf7f9f63f2db5fa81902dce230401768f451a9d1798bc2d1c9de2"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全二列39字を最終稿と確認。三名の順、等、云云および十二月の境界を保持した。",
+      "target_snapshot": "versions/1460-10-before.json",
+      "target": "f0876325e46bf7f9f63f2db5fa81902dce230401768f451a9d1798bc2d1c9de2",
+      "result_snapshot": "versions/1460-10-after.json",
+      "result_sha256": "f0876325e46bf7f9f63f2db5fa81902dce230401768f451a9d1798bc2d1c9de2"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "恩沢",
+      "reading": "おんたく",
+      "source_id": 13545,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本恩澤の傍訓ヲンタクを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 13545,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "廣元の傍訓ヒロモトを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 13546,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "行政に付く公式注記ユキマサを同日の版面と照合した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "烝",
+      "reading": "じょう",
+      "source_id": 13546,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の烝に付く傍訓ゼウを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "頼平",
+      "reading": "よりひら",
+      "source_id": 13546,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本頼平の傍訓ヨリヒラを確認した。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13545,
+      "canvas": 597,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸巳",
+      "reading": "みずのとみ",
+      "source_id": 13545,
+      "canvas": 597,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "f0876325e46bf7f9f63f2db5fa81902dce230401768f451a9d1798bc2d1c9de2",
+  "image": {
+    "file": "1460-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "人々が恩沢にあずかり、奉行が取り計らった（集まる人々の想像図）。",
+    "alt": "木造の建物の階段を前に数人が立ち、階段の上に一人が待っている。くらんぽ版『吾妻鏡』第1460話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      597
+    ],
+    "scan_sha256": {
+      "597": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172"
+    },
+    "evidence_file": "1460-facsimile-review.md",
+    "evidence_sha256": "c664c5bf4d9bc740cd426b6181a211fbcef0dc4635c431a77421ed81afe6fe60",
+    "findings": "597右52頁5〜6列を照合。卅日癸巳、恩澤、因幡前司廣元、民部大夫行政、大藏烝頼平、末尾云云を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "57936be4147d4b7f45dc92db543c74f8b3758788597188b45e188ac738a73104",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

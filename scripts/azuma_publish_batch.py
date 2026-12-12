@@ -45,7 +45,7 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久[元二三四]年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久[元二三四五]年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
@@ -65,6 +65,8 @@ def volume_info(e):
         year = "1192"
     elif era == "建久四年":
         year = "1193"
+    elif era == "建久五年":
+        year = "1194"
     elif era.startswith("文治"):
         year = str(1185 + "元二三四五六".index(era[2]))
     else:
@@ -147,7 +149,12 @@ VOLUME_TWELVE_START = 12334
 VOLUME_THIRTEEN_TRANSITION_SCANS = (568, 571, 571, 571)
 VOLUME_TWELVE_END = 12928
 VOLUME_THIRTEEN_START = 12931
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END}
+# 書誌200005040。巻十三末題13561は597コマ左53頁12列。
+# 巻十四の巻題・年記13562–13563と正月大13564・日条本文13565は598コマ左54頁。
+VOLUME_FOURTEEN_TRANSITION_SCANS = (597, 598, 598, 598)
+VOLUME_THIRTEEN_END = 13561
+VOLUME_FOURTEEN_START = 13564
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END, 13: VOLUME_THIRTEEN_END}
 VOLUME_STARTS = {
     5: (VOLUME_FIVE_START, "文治元年"),
     6: (VOLUME_SIX_START, "文治二年"),
@@ -158,6 +165,7 @@ VOLUME_STARTS = {
     11: (VOLUME_ELEVEN_START, "建久二年"),
     12: (VOLUME_TWELVE_START, "建久三年"),
     13: (VOLUME_THIRTEEN_START, "建久四年"),
+    14: (VOLUME_FOURTEEN_START, "建久五年"),
 }
 
 
@@ -173,6 +181,7 @@ def transition_scans(volume):
         11: VOLUME_ELEVEN_TRANSITION_SCANS,
         12: VOLUME_TWELVE_TRANSITION_SCANS,
         13: VOLUME_THIRTEEN_TRANSITION_SCANS,
+        14: VOLUME_FOURTEEN_TRANSITION_SCANS,
     }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
@@ -211,6 +220,8 @@ def volume_end_spec(episode):
                 need(era == "建久二年", "巻十一最終日条は建久二年閏十二月")
             if source_id == VOLUME_TWELVE_END:
                 need(era == "建久三年", "巻十二最終日条は建久三年十二月")
+            if source_id == VOLUME_THIRTEEN_END:
+                need(era == "建久四年", "巻十三最終日条は建久四年十二月")
             return source_id, label, transition_scans(ending_volume + 1)[0]
     return None
 
@@ -252,6 +263,16 @@ def paratext_original(line):
              "巻十二末題・巻十三巻題の底本字形が未照合")
     if line.get("id") == VOLUME_THIRTEEN_START - 1:
         need(source == "△建久四年癸丑", "巻十三の年記が未照合")
+    volume_fourteen_titles = {
+        VOLUME_THIRTEEN_END: "新刊吾妻鏡卷第十三",
+        VOLUME_FOURTEEN_START - 2: "新刊吾妻鏡卷第十四",
+    }
+    title = volume_fourteen_titles.get(line.get("id"))
+    if title is not None:
+        need(source == title and line.get("printed_reading", source) == title,
+             "巻十三末題・巻十四巻題の底本字形が未照合")
+    if line.get("id") == VOLUME_FOURTEEN_START - 1:
+        need(source == "△建久五年甲寅", "巻十四の年記が未照合")
     return source.replace("△", "　")
 
 

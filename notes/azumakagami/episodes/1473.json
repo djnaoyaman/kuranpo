@@ -1,0 +1,243 @@
+{
+  "number": 1473,
+  "title": "伊豆の海苔を京都へ送る",
+  "sections": [
+    {
+      "date": "正月三十日",
+      "heading": "正月三十日",
+      "weather": "壬辰",
+      "source_start": 13588,
+      "source_end": 13589,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "伊豆国の海苔が、京都へ差し出された。",
+          "source_ids": [
+            13588
+          ],
+          "source_spans": [
+            {
+              "source_id": 13588,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "雑色の<ruby>吉野<rt>よしの</rt></ruby>三郎が、使いを務めたという。",
+          "source_ids": [
+            13588,
+            13589
+          ],
+          "source_spans": [
+            {
+              "source_id": 13588,
+              "start": 16,
+              "end": 21
+            },
+            {
+              "source_id": 13589,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の正文は「海苔」、傍訓はアマノリ。公式標準欄は比較の「甘海苔」も示す。海苔の受け手の名は日条に記されない。",
+    "正月三十日の干支は<ruby>壬辰<rt>みずのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599\">底本599コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "伊豆の海苔を京都へ送る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）正月三十日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年正月三十日",
+  "date_label": "建久五年（一一九四）正月三十日",
+  "summary": "伊豆国の海苔が京都へ差し出された。雑色の吉野三郎が使いを務めた。",
+  "source_start": 13588,
+  "source_end": 13589,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "599左56頁3〜4列を実見し、卅日壬辰、伊豆國海苔、被進京都、雑色吉野三郎、御使と云云を照合した。",
+      "target_snapshot": "versions/1473-01-before.json",
+      "target": "51877e89f481678a4c279c29475f2bf89bd57056a8bf3810ca718b3ad22f58d3",
+      "result_snapshot": "versions/1473-01-after.json",
+      "result_sha256": "51877e89f481678a4c279c29475f2bf89bd57056a8bf3810ca718b3ad22f58d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "海苔の進上と使いを別段にし、吉野三と次列の郎を一人の名にまとめた。",
+      "target_snapshot": "versions/1473-02-before.json",
+      "target": "51877e89f481678a4c279c29475f2bf89bd57056a8bf3810ca718b3ad22f58d3",
+      "result_snapshot": "versions/1473-02-after.json",
+      "result_sha256": "9ed5dae7289e6af1a22555dc15d7452dd20a2e4b399171f85ee880de3b692479"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "贈り物は伊豆国の海苔、行き先は京都、使いは吉野三郎。贈り手と受け手の名は加えなかった。",
+      "target_snapshot": "versions/1473-03-before.json",
+      "target": "9ed5dae7289e6af1a22555dc15d7452dd20a2e4b399171f85ee880de3b692479",
+      "result_snapshot": "versions/1473-03-after.json",
+      "result_sha256": "9ed5dae7289e6af1a22555dc15d7452dd20a2e4b399171f85ee880de3b692479"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "被進を受身で示し、京都への到着日や手渡しの場面を設定しなかった。",
+      "target_snapshot": "versions/1473-04-before.json",
+      "target": "9ed5dae7289e6af1a22555dc15d7452dd20a2e4b399171f85ee880de3b692479",
+      "result_snapshot": "versions/1473-04-after.json",
+      "result_sha256": "1f1848ee9ccfd282e7b4b4100c4fca227938cdb66faeaf626d651d0f261c354f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三十日壬辰と次の二月小、二月二日甲午を区分した。三十日の刻字と標準欄を確認した。",
+      "target_snapshot": "versions/1473-05-before.json",
+      "target": "1f1848ee9ccfd282e7b4b4100c4fca227938cdb66faeaf626d651d0f261c354f",
+      "result_snapshot": "versions/1473-05-after.json",
+      "result_sha256": "1f1848ee9ccfd282e7b4b4100c4fca227938cdb66faeaf626d651d0f261c354f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一文目に物と行き先、二文目に使いの役を置き、海苔と人名を切り離した。",
+      "target_snapshot": "versions/1473-06-before.json",
+      "target": "1f1848ee9ccfd282e7b4b4100c4fca227938cdb66faeaf626d651d0f261c354f",
+      "result_snapshot": "versions/1473-06-after.json",
+      "result_sha256": "eba5ae0dd460a0358435405654ac0439eaa11d4a78a8fe7f5be22f7617a85c2d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "底本の海苔と脇のアマノリ、公式標準欄が比較の甘を補う箇所を確認。正文と異文を区別した。",
+      "target_snapshot": "versions/1473-07-before.json",
+      "target": "eba5ae0dd460a0358435405654ac0439eaa11d4a78a8fe7f5be22f7617a85c2d",
+      "result_snapshot": "versions/1473-07-after.json",
+      "result_sha256": "e7b9ef839de0e17d47aaf51683421817e333dc3e25438e2e098ff818e5129dc5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は伊豆の海苔と京都でまとめ、読みと異文を注に置いた。送り先の個人名は加えなかった。",
+      "target_snapshot": "versions/1473-08-before.json",
+      "target": "e7b9ef839de0e17d47aaf51683421817e333dc3e25438e2e098ff818e5129dc5",
+      "result_snapshot": "versions/1473-08-after.json",
+      "result_sha256": "4a51e09c44e2f0d615fe7769bc0edb5c5907a3058a50c7f61dcead8e5c404af8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前の伊豆・箱根への奉幣と読み合わせ、同じ伊豆でも海苔の進上の条と別にした。",
+      "target_snapshot": "versions/1473-09-before.json",
+      "target": "4a51e09c44e2f0d615fe7769bc0edb5c5907a3058a50c7f61dcead8e5c404af8",
+      "result_snapshot": "versions/1473-09-after.json",
+      "result_sha256": "99fb88d37ed6da49660792c49612693c1caebac9af4df5374cebc87554e8044e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列30字を最終稿と再照合。海苔、京都、吉野三郎、御使、次の月見出しへの境界を保持した。",
+      "target_snapshot": "versions/1473-10-before.json",
+      "target": "99fb88d37ed6da49660792c49612693c1caebac9af4df5374cebc87554e8044e",
+      "result_snapshot": "versions/1473-10-after.json",
+      "result_sha256": "99fb88d37ed6da49660792c49612693c1caebac9af4df5374cebc87554e8044e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "吉野",
+      "reading": "よしの",
+      "source_id": 13588,
+      "canvas": 599,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/599",
+      "source_snapshot": "references/599.jpg",
+      "source_sha256": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の吉野に付く傍訓ヨシノを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13588,
+      "canvas": 599,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬辰",
+      "reading": "みずのえたつ",
+      "source_id": 13588,
+      "canvas": 599,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "99fb88d37ed6da49660792c49612693c1caebac9af4df5374cebc87554e8044e",
+  "image": {
+    "file": "1473-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "伊豆国の海苔が京都へ差し出された（支度の想像図）。",
+    "alt": "竹のざるに不ぞろいな黒緑の海苔を盛り、傍らの手が包み布をつまんでいる。くらんぽ版『吾妻鏡』第1473話の挿絵",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      599
+    ],
+    "scan_sha256": {
+      "599": "7fe01a8a65618261b25acbecf171927612f36b76944fe2ca0f20f610c04f8318"
+    },
+    "evidence_file": "1473-facsimile-review.md",
+    "evidence_sha256": "e683485f5fb05d5bb727bba150c3902ff7ea1b0cf0019bd72f82dcc775070b11",
+    "findings": "599左56頁3〜4列を実見し、卅日壬辰、伊豆國海苔、被進京都、雑色吉野三郎、御使と云云を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "60605e6c4d4638f9f01572fc2d890c0952f6ff8034b81cf182501e2526e07056",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

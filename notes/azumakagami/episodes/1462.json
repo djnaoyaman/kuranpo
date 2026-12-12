@@ -1,0 +1,328 @@
+{
+  "number": 1462,
+  "title": "義定の所領を取り上げ、浅羽荘は景廉に",
+  "sections": [
+    {
+      "date": "十二月五日",
+      "heading": "十二月五日",
+      "weather": "戊戌",
+      "source_start": 13551,
+      "source_end": 13553,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "遠江守<ruby>義定<rt>よしさだ</rt></ruby>の所領が召し上げられた。",
+          "source_ids": [
+            13551
+          ],
+          "source_spans": [
+            {
+              "source_id": 13551,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "遠江の<ruby>浅羽<rt>あさば</rt></ruby>荘の<ruby>地頭職<rt>じとうしょく</rt></ruby>には、代わって<ruby>景廉<rt>かげかど</rt></ruby>が任じられた。この日、御下文が渡された。",
+          "source_ids": [
+            13551,
+            13552
+          ],
+          "source_spans": [
+            {
+              "source_id": 13551,
+              "start": 17,
+              "end": 21
+            },
+            {
+              "source_id": 13552,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "大蔵<ruby>烝<rt>じょう</rt></ruby><ruby>頼平<rt>よりひら</rt></ruby>が奉行を務めたという。",
+          "source_ids": [
+            13552,
+            13553
+          ],
+          "source_spans": [
+            {
+              "source_id": 13552,
+              "start": 19,
+              "end": 22
+            },
+            {
+              "source_id": 13553,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "御下文は命令を伝える文書。底本は「大藏烝」と刻み、烝に「ゼウ」と傍訓を付す。公式標準欄は「大蔵ノ丞」。",
+    "十二月五日の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597\">底本597コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>義定<rt>よしさだ</rt></ruby>の所領を取り上げ、<ruby>浅羽<rt>あさば</rt></ruby>荘は<ruby>景廉<rt>かげかど</rt></ruby>に",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十二月五日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十二月五日",
+  "date_label": "建久四年（一一九三）十二月五日",
+  "summary": "遠江守義定の所領は召し上げられた。浅羽荘の地頭職には景廉が任じられ、その日のうちに御下文が渡された。",
+  "source_start": 13551,
+  "source_end": 13553,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "597右52頁11〜12列と左53頁1列を実見。十二月五日、義定、浅羽、景廉、御下文、大藏烝頼平と云云を照合した。",
+      "target_snapshot": "versions/1462-01-before.json",
+      "target": "154bed572c4dc551ba792fcfc593f937e61014ebc05d0b63eb9a577b888c259a",
+      "result_snapshot": "versions/1462-01-after.json",
+      "result_sha256": "154bed572c4dc551ba792fcfc593f937e61014ebc05d0b63eb9a577b888c259a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "所領の収公、浅羽荘の地頭職と御下文、奉行の三段に区切った。",
+      "target_snapshot": "versions/1462-02-before.json",
+      "target": "154bed572c4dc551ba792fcfc593f937e61014ebc05d0b63eb9a577b888c259a",
+      "result_snapshot": "versions/1462-02-after.json",
+      "result_sha256": "3a3446f34effbf8c210012944977bd085db076fd8bce228aba3f9f60ce56f404"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "収公されたのは義定の所領、景廉は浅羽荘の後任、奉行は頼平と確認した。景廉の姓は補わなかった。",
+      "target_snapshot": "versions/1462-03-before.json",
+      "target": "3a3446f34effbf8c210012944977bd085db076fd8bce228aba3f9f60ce56f404",
+      "result_snapshot": "versions/1462-03-after.json",
+      "result_sha256": "3a3446f34effbf8c210012944977bd085db076fd8bce228aba3f9f60ce56f404"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "当国は遠江を承けるので、二段目に遠江を示し、他所領の地頭職まで与えられたとはしなかった。",
+      "target_snapshot": "versions/1462-04-before.json",
+      "target": "3a3446f34effbf8c210012944977bd085db076fd8bce228aba3f9f60ce56f404",
+      "result_snapshot": "versions/1462-04-after.json",
+      "result_sha256": "6749436a3c00901258aeca138c9690df846e8a00dfd0a441881b6776884aa66a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "当日の御下文と前条の御祈祷、次の十三日条を区別した。",
+      "target_snapshot": "versions/1462-05-before.json",
+      "target": "6749436a3c00901258aeca138c9690df846e8a00dfd0a441881b6776884aa66a",
+      "result_snapshot": "versions/1462-05-after.json",
+      "result_sha256": "6749436a3c00901258aeca138c9690df846e8a00dfd0a441881b6776884aa66a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「補任」「交付」をその日の動作が平明に読める言い方に変えた。",
+      "target_snapshot": "versions/1462-06-before.json",
+      "target": "6749436a3c00901258aeca138c9690df846e8a00dfd0a441881b6776884aa66a",
+      "result_snapshot": "versions/1462-06-after.json",
+      "result_sha256": "04279e068a270a6fed3f731625d07ff093d9a76d837e1f2a7bfb6107cf002eb3"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "大藏烝の刻字と標準欄丞を照合し、役名の人名とのページ境界も確認した。",
+      "target_snapshot": "versions/1462-07-before.json",
+      "target": "04279e068a270a6fed3f731625d07ff093d9a76d837e1f2a7bfb6107cf002eb3",
+      "result_snapshot": "versions/1462-07-after.json",
+      "result_sha256": "9b3190ebee40e11b6df690a74bc1c6ff727a5d2a737d1e4bf1986dbb4d24aed2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "見出しを旧領の処分と浅羽荘の後任に寄せ、下文の説明を注に収めた。",
+      "target_snapshot": "versions/1462-08-before.json",
+      "target": "9b3190ebee40e11b6df690a74bc1c6ff727a5d2a737d1e4bf1986dbb4d24aed2",
+      "result_snapshot": "versions/1462-08-after.json",
+      "result_sha256": "c3ad95f9d299c9336ee59ac289335b2b51fc5e484454e13a106eb6022fa6b22e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三段を通読し、御下文そのものが本文に引用されているような表現がないことを確かめた。",
+      "target_snapshot": "versions/1462-09-before.json",
+      "target": "c3ad95f9d299c9336ee59ac289335b2b51fc5e484454e13a106eb6022fa6b22e",
+      "result_snapshot": "versions/1462-09-after.json",
+      "result_sha256": "e03aa5104919d81e9a6d8b919e9c005035e203e53388efd3529896a836f007ab"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "3列53字と最終稿を再照合し、頁をまたぐ頼平、御下文の当日性、末尾伝聞を保った。",
+      "target_snapshot": "versions/1462-10-before.json",
+      "target": "e03aa5104919d81e9a6d8b919e9c005035e203e53388efd3529896a836f007ab",
+      "result_snapshot": "versions/1462-10-after.json",
+      "result_sha256": "e03aa5104919d81e9a6d8b919e9c005035e203e53388efd3529896a836f007ab"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義定",
+      "reading": "よしさだ",
+      "source_id": 13551,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "義定の傍訓「ヨシサダ」を確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "浅羽",
+      "reading": "あさば",
+      "source_id": 13551,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "淺羽の傍訓「アサバ」を確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "地頭職",
+      "reading": "じとうしょく",
+      "source_id": 13552,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "地頭職の傍訓「ヂトウシヨク」を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "景廉",
+      "reading": "かげかど",
+      "source_id": 13552,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "景廉の傍訓「カゲカド」を確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "烝",
+      "reading": "じょう",
+      "source_id": 13552,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刻字烝と傍訓ゼウ、公式標準欄丞を照合した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "頼平",
+      "reading": "よりひら",
+      "source_id": 13553,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "頼平の傍訓「ヨリヒラ」を確認した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13551,
+      "canvas": 597,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 13551,
+      "canvas": 597,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "e03aa5104919d81e9a6d8b919e9c005035e203e53388efd3529896a836f007ab",
+  "image": {
+    "file": "1462-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "景廉には遠江の浅羽荘の地頭職を与える御下文が渡された（授与の想像図）。",
+    "alt": "斜め上から見た木の机のそばで、一人が文書を差し出し、もう一人が手を伸ばす。くらんぽ版『吾妻鏡』第1462話の挿絵",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      597
+    ],
+    "scan_sha256": {
+      "597": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172"
+    },
+    "evidence_file": "1462-facsimile-review.md",
+    "evidence_sha256": "f5012aeee1ee10aa4e1896d0e85adea1fe7ce08b66128faf8119749ca3aa29c8",
+    "findings": "597右52頁11〜12列と左53頁1列を実見。十二月五日、義定、浅羽、景廉、御下文、大藏烝頼平と云云を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2458ff821066b0e710286b1315e8c0b319da8e207b1aa63fcdc5b93275149daf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

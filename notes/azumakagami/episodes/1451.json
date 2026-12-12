@@ -1,0 +1,407 @@
+{
+  "number": 1451,
+  "title": "供養の導師、真円が到着する",
+  "sections": [
+    {
+      "date": "十一月八日",
+      "heading": "十一月八日",
+      "weather": "辛未",
+      "source_start": 13479,
+      "source_end": 13483,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "前権僧正の<ruby>真円<rt>しんえん</rt></ruby>が京都から到着した。号は亮。",
+          "source_ids": [
+            13479
+          ],
+          "source_spans": [
+            {
+              "source_id": 13479,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>永福寺<rt>ようふくじ</rt></ruby>のそばに仏堂を建て、<ruby>薬師如来<rt>やくしにょらい</rt></ruby>の像を安置するにあたり、供養の導師として招かれたためである。",
+          "source_ids": [
+            13479,
+            13480,
+            13481
+          ],
+          "source_spans": [
+            {
+              "source_id": 13479,
+              "start": 22,
+              "end": 24
+            },
+            {
+              "source_id": 13480,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 13481,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>比企<rt>ひき</rt></ruby>右衛門尉<ruby>能員<rt>よしかず</rt></ruby>の屋敷が宿に定められ、そこへ招き入れられたという。",
+          "source_ids": [
+            13481,
+            13482
+          ],
+          "source_spans": [
+            {
+              "source_id": 13481,
+              "start": 7,
+              "end": 22
+            },
+            {
+              "source_id": 13482,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "また、<ruby>願文<rt>がんもん</rt></ruby>が届いた。草案は式部大輔<ruby>光範<rt>みつのり</rt></ruby>卿、清書は<ruby>按察使<rt>あぜち</rt></ruby><ruby>朝方<rt>ともかた</rt></ruby>卿が手がけたという。",
+          "source_ids": [
+            13482,
+            13483
+          ],
+          "source_spans": [
+            {
+              "source_id": 13482,
+              "start": 5,
+              "end": 27
+            },
+            {
+              "source_id": 13483,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本では「號亮」を小字で添える。「願文」は供養に際して願いを述べる文で、この日条にはその草案と清書の担当が記されている。",
+    "十一月八日の干支は<ruby>辛未<rt>かのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594\">底本594コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "供養の導師、<ruby>真円<rt>しんえん</rt></ruby>が到着する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十一月八日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十一月八日",
+  "date_label": "建久四年（一一九三）十一月八日",
+  "summary": "永福寺のそばに建てた仏堂の供養に招かれ、真円が京都から到着した。宿が定められ、供養の願文も届いた。",
+  "source_start": 13479,
+  "source_end": 13483,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "594右46頁11〜12列から左47頁1〜3列まで照合。刊本の號亮、永福寺、導師の列またぎ、宿、願文と二人の役を確認した。",
+      "target_snapshot": "versions/1451-01-before.json",
+      "target": "0a6ae3c4f101184cc2eeabd9da5e3fae10374a2f531b9faea91674f5d8d9d5e6",
+      "result_snapshot": "versions/1451-01-after.json",
+      "result_sha256": "0a6ae3c4f101184cc2eeabd9da5e3fae10374a2f531b9faea91674f5d8d9d5e6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "京都から参着、招請の理由、宿の手配、願文の到着と担当の順に四段に分けた。",
+      "target_snapshot": "versions/1451-02-before.json",
+      "target": "0a6ae3c4f101184cc2eeabd9da5e3fae10374a2f531b9faea91674f5d8d9d5e6",
+      "result_snapshot": "versions/1451-02-after.json",
+      "result_sha256": "5da1247d1ba6649f3ab4151c1032449765d366397003deaa42e55feb7825c670"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "真円とその号の亮を別人にせず、能員を宿を出す屋敷の主として分けた。",
+      "target_snapshot": "versions/1451-03-before.json",
+      "target": "5da1247d1ba6649f3ab4151c1032449765d366397003deaa42e55feb7825c670",
+      "result_snapshot": "versions/1451-03-after.json",
+      "result_sha256": "5da1247d1ba6649f3ab4151c1032449765d366397003deaa42e55feb7825c670"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「梵宇」を仏堂とし、薬師如来像の安置と供養の招請を結びつけ、仏堂の固有名を加えなかった。",
+      "target_snapshot": "versions/1451-04-before.json",
+      "target": "5da1247d1ba6649f3ab4151c1032449765d366397003deaa42e55feb7825c670",
+      "result_snapshot": "versions/1451-04-after.json",
+      "result_sha256": "1218387e3f55b146c8e66318dd50e0bb73efc705ab679feba24001cf1af66e78"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八日辛未を干支表と照合。前の五日と後の十一日、願文の到着を同じ段に混ぜなかった。",
+      "target_snapshot": "versions/1451-05-before.json",
+      "target": "1218387e3f55b146c8e66318dd50e0bb73efc705ab679feba24001cf1af66e78",
+      "result_snapshot": "versions/1451-05-after.json",
+      "result_sha256": "1218387e3f55b146c8e66318dd50e0bb73efc705ab679feba24001cf1af66e78"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "到着を先に述べ、次段で招かれた事情を説明した。宿を定めたことは別の短文にした。",
+      "target_snapshot": "versions/1451-06-before.json",
+      "target": "1218387e3f55b146c8e66318dd50e0bb73efc705ab679feba24001cf1af66e78",
+      "result_snapshot": "versions/1451-06-after.json",
+      "result_sha256": "cebb694e0b529760b9b47a0d738bc7c3cb2d4224c061a0b59d5514b3ba627fd6"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "永福寺の前例、真円の傍訓と号、光範の草案と朝方の清書を字ごとに確認した。",
+      "target_snapshot": "versions/1451-07-before.json",
+      "target": "cebb694e0b529760b9b47a0d738bc7c3cb2d4224c061a0b59d5514b3ba627fd6",
+      "result_snapshot": "versions/1451-07-after.json",
+      "result_sha256": "1aa2a230f9ddab081f59dc185ddc0636f2b3556517a5f8187425a7d07a88e7ca"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に真円と導師を示し、願文の末段に二人の役割を残した。内容の引用は補わなかった。",
+      "target_snapshot": "versions/1451-08-before.json",
+      "target": "1aa2a230f9ddab081f59dc185ddc0636f2b3556517a5f8187425a7d07a88e7ca",
+      "result_snapshot": "versions/1451-08-after.json",
+      "result_sha256": "6fca8bd45e87e493aacf8190f17179ac5564ff9cf7f6ced53e7e90f230eb90d4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "宿の云云と願文の云云をそれぞれの段で確認して全体を読み、供養が既に済んだ形に読めないようにした。",
+      "target_snapshot": "versions/1451-09-before.json",
+      "target": "6fca8bd45e87e493aacf8190f17179ac5564ff9cf7f6ced53e7e90f230eb90d4",
+      "result_snapshot": "versions/1451-09-after.json",
+      "result_sha256": "2f7b691d8cf4ef498f5bb773f3db03132f3d43060c95969a2babb8d79cfa4ec2"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列103字を最終稿と再照合。役、号、寺、像、宿、草案、清書と次の十一日条の境界を確認した。",
+      "target_snapshot": "versions/1451-10-before.json",
+      "target": "2f7b691d8cf4ef498f5bb773f3db03132f3d43060c95969a2babb8d79cfa4ec2",
+      "result_snapshot": "versions/1451-10-after.json",
+      "result_sha256": "2f7b691d8cf4ef498f5bb773f3db03132f3d43060c95969a2babb8d79cfa4ec2"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "真円",
+      "reading": "しんえん",
+      "source_id": 13479,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本眞圓の傍訓シムエンを現代の表記にした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "永福寺",
+      "reading": "ようふくじ",
+      "source_id": 13479,
+      "canvas": 594,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/1347-reading-ledger.json",
+      "source_sha256": "1da27ab3bad5864f8f842bb1bb64afbd79f7e221b31eb0c8883b4d972a45f96a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "列をまたぐ永福寺の傍訓エウブクと第1347話の典拠を照合した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "薬師如来",
+      "reading": "やくしにょらい",
+      "source_id": 13480,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本藥師如來像に付く傍訓ヤクシニヨライザウのうち像までの手前を採った。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "比企",
+      "reading": "ひき",
+      "source_id": 13481,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "比企の傍訓ヒキを確認した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "能員",
+      "reading": "よしかず",
+      "source_id": 13481,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "能員宅に沿う傍訓ヨシカズガイヱの人名部分。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "願文",
+      "reading": "がんもん",
+      "source_id": 13482,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本願文の傍訓グワンモンを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "光範",
+      "reading": "みつのり",
+      "source_id": 13482,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本光範の傍訓ミツノリを確認した。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "按察使",
+      "reading": "あぜち",
+      "source_id": 13482,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "肩書の傍訓アゼチを確認した。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "朝方",
+      "reading": "ともかた",
+      "source_id": 13483,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "列をまたぐ朝方の傍訓トモカタを確認した。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13479,
+      "canvas": 594,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛未",
+      "reading": "かのとひつじ",
+      "source_id": 13479,
+      "canvas": 594,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "亮",
+      "reading": null,
+      "source_id": 13479,
+      "canvas": 594,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/594",
+      "source_snapshot": "references/594.jpg",
+      "source_sha256": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6",
+      "checked_at": "2026-12-11",
+      "reading_basis": "眞圓にはシムエンの傍訓があるが、小字「號亮」には号の読みがないため保留した。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "2f7b691d8cf4ef498f5bb773f3db03132f3d43060c95969a2babb8d79cfa4ec2",
+  "image": {
+    "file": "1451-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "薬師如来像を安置する堂の供養に、京都から導師の真円が招かれた（仏堂の想像図）。",
+    "alt": "木立と石段の向こうに木造の仏堂があり、開いた扉の奥に仏像の影が見える。くらんぽ版『吾妻鏡』第1451話の挿絵",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      594
+    ],
+    "scan_sha256": {
+      "594": "45c838f3fdb411db4f1be528530be80f078ab0ec4bda2ff9ac49accfc2dfacc6"
+    },
+    "evidence_file": "1451-facsimile-review.md",
+    "evidence_sha256": "c61a5f3ccad337d7a7bf264fc3008f08e0c78436773d2c6dd06c01c297b4435f",
+    "findings": "594右46頁11〜12列から左47頁1〜3列まで照合。刊本の號亮、永福寺、導師の列またぎ、宿、願文と二人の役を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f2dbe47cc9427b4e537e4d047b40454bf63f97a2707a5028fe0064d3e4176374",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

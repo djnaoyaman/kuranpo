@@ -1,0 +1,263 @@
+{
+  "number": 1446,
+  "title": "年貢の勘定は政所で",
+  "sections": [
+    {
+      "date": "十月二十一日",
+      "heading": "十月二十一日",
+      "weather": "甲寅",
+      "source_start": 13462,
+      "source_end": 13464,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "各地の御領の年貢を精算するにあたり、奉行人らが私宅で手続きを済ませているとの風聞があった。",
+          "source_ids": [
+            13462,
+            13463
+          ],
+          "source_spans": [
+            {
+              "source_id": 13462,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13463,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "まことに不都合であるとして、この日からは<ruby>政所<rt>まんどころ</rt></ruby>で取り扱うよう仰せがあったという。",
+          "source_ids": [
+            13463,
+            13464
+          ],
+          "source_spans": [
+            {
+              "source_id": 13463,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "source_id": 13464,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本で「乃貢」と書かれた年貢の「結解勘定」とは、収支を照合して決算すること。この日条には風聞と指示が記されている。",
+    "十月二十一日の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593\">底本593コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "年貢の勘定は<ruby>政所<rt>まんどころ</rt></ruby>で",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十月二十一日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十月二十一日",
+  "date_label": "建久四年（一一九三）十月二十一日",
+  "summary": "年貢の決算を奉行人らが私宅で済ませているとの風聞があった。以後は政所で取り扱うよう仰せがあったという。",
+  "source_start": 13462,
+  "source_end": 13464,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "593左45頁6〜8列を影印で見直し、廿一日甲寅、乃貢、結解勘定、奉行人、私宅と風聞、以後の政所、末尾云云を照合した。",
+      "target_snapshot": "versions/1446-01-before.json",
+      "target": "3c010ab72f7d593141eb00c4757f1f3c006d26be6092604a1bd4bf33259a64f7",
+      "result_snapshot": "versions/1446-01-after.json",
+      "result_sha256": "3c010ab72f7d593141eb00c4757f1f3c006d26be6092604a1bd4bf33259a64f7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "精算と私宅をめぐる風聞を一段、これを問題とした以後の指示を次段とした。",
+      "target_snapshot": "versions/1446-02-before.json",
+      "target": "3c010ab72f7d593141eb00c4757f1f3c006d26be6092604a1bd4bf33259a64f7",
+      "result_snapshot": "versions/1446-02-after.json",
+      "result_sha256": "de70e17e2bc56646d5f65f639fd5c91a9bb21505521a37ed3de33891d14ea1ee"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "私宅の処理は風聞として表し、奉行人の個々の実行や処分を決めつけなかった。",
+      "target_snapshot": "versions/1446-03-before.json",
+      "target": "de70e17e2bc56646d5f65f639fd5c91a9bb21505521a37ed3de33891d14ea1ee",
+      "result_snapshot": "versions/1446-03-after.json",
+      "result_sha256": "de70e17e2bc56646d5f65f639fd5c91a9bb21505521a37ed3de33891d14ea1ee"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "乃貢は年貢、結解勘定は決算・精算とした。政所への指示は勘定を扱う場所の指定として保った。",
+      "target_snapshot": "versions/1446-04-before.json",
+      "target": "de70e17e2bc56646d5f65f639fd5c91a9bb21505521a37ed3de33891d14ea1ee",
+      "result_snapshot": "versions/1446-04-after.json",
+      "result_sha256": "8c12182a2d6fba9e60b7fdfab244319d0622b6a86aa12d05a098ec530424de56"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "廿一日甲寅を干支表と照合。「今日以後」を当日以降とし、次の日条と明確に分けた。",
+      "target_snapshot": "versions/1446-05-before.json",
+      "target": "8c12182a2d6fba9e60b7fdfab244319d0622b6a86aa12d05a098ec530424de56",
+      "result_snapshot": "versions/1446-05-after.json",
+      "result_sha256": "8c12182a2d6fba9e60b7fdfab244319d0622b6a86aa12d05a098ec530424de56"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前段では年貢の精算を先に示し、後段は問題とされた理由から政所での取り扱いへつないだ。",
+      "target_snapshot": "versions/1446-06-before.json",
+      "target": "8c12182a2d6fba9e60b7fdfab244319d0622b6a86aa12d05a098ec530424de56",
+      "result_snapshot": "versions/1446-06-after.json",
+      "result_sha256": "be483bd1f635636ea4b99417fd36ce7fab1db28c4942c6f0ee756aa6df8770c7"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "乃貢の刻字、結解勘定の語、政所の小字マンドコロを比較して、用語の説明を注に置いた。",
+      "target_snapshot": "versions/1446-07-before.json",
+      "target": "be483bd1f635636ea4b99417fd36ce7fab1db28c4942c6f0ee756aa6df8770c7",
+      "result_snapshot": "versions/1446-07-after.json",
+      "result_sha256": "a4e73603666584c3c6fc5079ef3550ed6275ef5c573c51217ab1fa9ef64ab7f5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は政所で扱う年貢の勘定に絞り、本文は風聞を発端としている形のまま整えた。",
+      "target_snapshot": "versions/1446-08-before.json",
+      "target": "a4e73603666584c3c6fc5079ef3550ed6275ef5c573c51217ab1fa9ef64ab7f5",
+      "result_snapshot": "versions/1446-08-after.json",
+      "result_sha256": "e3f93e4913596bb09f50e8e9856ba07497a7fc223c5e4aee229bbef07399e276"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前後条を通読し、「不可然」をこの記事の判断、以後の扱いを仰せとして区別した。",
+      "target_snapshot": "versions/1446-09-before.json",
+      "target": "e3f93e4913596bb09f50e8e9856ba07497a7fc223c5e4aee229bbef07399e276",
+      "result_snapshot": "versions/1446-09-after.json",
+      "result_sha256": "a4501401f1f2e6039e4994923ff3c8f5dc172c663522594b21802000e785e9e5"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "13462〜13464の三列67字を最終稿と照合。風聞、以後の政所、仰せ、云云を確認した。",
+      "target_snapshot": "versions/1446-10-before.json",
+      "target": "a4501401f1f2e6039e4994923ff3c8f5dc172c663522594b21802000e785e9e5",
+      "result_snapshot": "versions/1446-10-after.json",
+      "result_sha256": "a4501401f1f2e6039e4994923ff3c8f5dc172c663522594b21802000e785e9e5"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "政所",
+      "reading": "まんどころ",
+      "source_id": 13464,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本政所の傍訓マンドコロを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13462,
+      "canvas": 593,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 13462,
+      "canvas": 593,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "結解",
+      "reading": null,
+      "source_id": 13462,
+      "canvas": 593,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/593",
+      "source_snapshot": "references/593.jpg",
+      "source_sha256": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同じ列に結の小字ケツがあるが、語全体の読みをこの刊本だけで確定しない。",
+      "status": "held",
+      "locations": "訳注"
+    }
+  ],
+  "final_manuscript_sha256": "a4501401f1f2e6039e4994923ff3c8f5dc172c663522594b21802000e785e9e5",
+  "image": {
+    "file": "1446-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "年貢の勘定は政所で取り扱うよう命じられた（取り扱いの想像図）。",
+    "alt": "木造の部屋で烏帽子をかぶった二人が低い机を囲み、その上に巻物と硯がある。くらんぽ版『吾妻鏡』第1446話の挿絵",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      593
+    ],
+    "scan_sha256": {
+      "593": "efb7a35b780ae70b371e066b05f604bbbfa9a2c40cdb8af851fa6ac00f09e741"
+    },
+    "evidence_file": "1446-facsimile-review.md",
+    "evidence_sha256": "690ec028cc29dffde2d10bbe0559422d046f6067e468920283bd1a531024c2d7",
+    "findings": "593左45頁6〜8列を影印で見直し、廿一日甲寅、乃貢、結解勘定、奉行人、私宅と風聞、以後の政所、末尾云云を照合した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c9ecd19628995e2cdbdd10e2752d22a5a0d651bc296234fccf32b550f3d3853f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

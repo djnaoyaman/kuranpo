@@ -1,0 +1,336 @@
+{
+  "number": 1465,
+  "title": "元日の鶴岡参宮と垸飯",
+  "sections": [
+    {
+      "date": "正月一日",
+      "heading": "正月一日",
+      "weather": "癸亥",
+      "source_start": 13564,
+      "source_end": 13567,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "正月大",
+          "source_ids": [
+            13564
+          ],
+          "source_spans": [
+            {
+              "source_id": 13564,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "前右大将の将軍は<ruby>鶴岡<rt>つるがおか</rt></ruby>八幡宮へ参詣なさった。お戻りになったあと、<ruby>垸飯<rt>おうばん</rt></ruby>があった。",
+          "source_ids": [
+            13565,
+            13566
+          ],
+          "source_spans": [
+            {
+              "source_id": 13565,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13566,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "上総介義兼は御<ruby>征箭<rt>そや</rt></ruby>、弓や馬などを受け持った。",
+          "source_ids": [
+            13566
+          ],
+          "source_spans": [
+            {
+              "source_id": 13566,
+              "start": 10,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "御剣を持ったのは、里見冠者<ruby>義成<rt>よしなり</rt></ruby>だったという。",
+          "source_ids": [
+            13567
+          ],
+          "source_spans": [
+            {
+              "source_id": 13567,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「正月大」は正月が三十日の大の月であることを示す。写真では「垸」の土偏と完、脇の傍訓ワウバンを確認できる。公式翻刻の本文欄は「■飯」、標準欄は「椀飯」。",
+    "義兼については、底本に御征箭・弓馬以下とあり、これらを扱ったと訳した。献上したか、持って供をしたかを示す動詞は書かれていない。",
+    "正月一日の干支は<ruby>癸亥<rt>みずのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/598\">底本598コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "元日の<ruby>鶴岡<rt>つるがおか</rt></ruby>参宮と<ruby>垸飯<rt>おうばん</rt></ruby>",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）正月一日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年正月一日",
+  "date_label": "建久五年（一一九四）正月一日",
+  "summary": "前右大将の将軍が鶴岡八幡宮へ参詣した。還御の後は垸飯があり、里見冠者義成が御剣を持った。",
+  "source_start": 13564,
+  "source_end": 13567,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "598左54頁3〜6列を照合。正月大、一日癸亥、前右大将家、鶴岡八幡宮、垸飯、義兼と義成の段取り、末尾云云を確認した。",
+      "target_snapshot": "versions/1465-01-before.json",
+      "target": "9c7127a9893e89d71dee079ecea40278c5d1f39d54dc7e95c33556e3fb72b4f3",
+      "result_snapshot": "versions/1465-01-after.json",
+      "result_sha256": "9c7127a9893e89d71dee079ecea40278c5d1f39d54dc7e95c33556e3fb72b4f3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しを独立し、参宮と帰着後の垸飯、義兼の担当、義成の剣に段落を分けた。",
+      "target_snapshot": "versions/1465-02-before.json",
+      "target": "9c7127a9893e89d71dee079ecea40278c5d1f39d54dc7e95c33556e3fb72b4f3",
+      "result_snapshot": "versions/1465-02-after.json",
+      "result_sha256": "c34f6a8231330722bed0606eb0a7d08b1e54814d7768a17537b13d6ab0383592"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍、上総介義兼、里見冠者義成の役を区別。弓馬と御剣をそれぞれの名に対応させた。",
+      "target_snapshot": "versions/1465-03-before.json",
+      "target": "c34f6a8231330722bed0606eb0a7d08b1e54814d7768a17537b13d6ab0383592",
+      "result_snapshot": "versions/1465-03-after.json",
+      "result_sha256": "c34f6a8231330722bed0606eb0a7d08b1e54814d7768a17537b13d6ab0383592"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義兼の後には物品名だけが続くため、動作を献上や所持と定めず「受け持った」とした。",
+      "target_snapshot": "versions/1465-04-before.json",
+      "target": "c34f6a8231330722bed0606eb0a7d08b1e54814d7768a17537b13d6ab0383592",
+      "result_snapshot": "versions/1465-04-after.json",
+      "result_sha256": "55c3b52a1e2cf9dd331ab61110aed4fd20b5ac399a52b49fdb84ae158b718ee2"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻十四の年記13563、正月大13564、初日13565を照合。巻題・年記と前巻の末題は日条に混ぜなかった。",
+      "target_snapshot": "versions/1465-05-before.json",
+      "target": "55c3b52a1e2cf9dd331ab61110aed4fd20b5ac399a52b49fdb84ae158b718ee2",
+      "result_snapshot": "versions/1465-05-after.json",
+      "result_sha256": "55c3b52a1e2cf9dd331ab61110aed4fd20b5ac399a52b49fdb84ae158b718ee2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰着を参詣と別の文で示し、物品を扱った人について一人ずつ短く記した。",
+      "target_snapshot": "versions/1465-06-before.json",
+      "target": "55c3b52a1e2cf9dd331ab61110aed4fd20b5ac399a52b49fdb84ae158b718ee2",
+      "result_snapshot": "versions/1465-06-after.json",
+      "result_sha256": "ea13cb1f2f0679d4469cd62966f0d4b10eb9d1f04e3a87718176eb99b56d5b06"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "垸飯の垸・ワウバン、公式本文■と標準欄椀飯を照合。原文欄と読者の訳文にそれぞれの表記を残す。",
+      "target_snapshot": "versions/1465-07-before.json",
+      "target": "ea13cb1f2f0679d4469cd62966f0d4b10eb9d1f04e3a87718176eb99b56d5b06",
+      "result_snapshot": "versions/1465-07-after.json",
+      "result_sha256": "304140f00f2dca293f0c38e2af6d33f79515967656909d8c5f11bf0b04466412"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題で元日と垸飯を示し、義兼の箇所の省略は注に置いた。御剣を持つ義成には動作を保った。",
+      "target_snapshot": "versions/1465-08-before.json",
+      "target": "304140f00f2dca293f0c38e2af6d33f79515967656909d8c5f11bf0b04466412",
+      "result_snapshot": "versions/1465-08-after.json",
+      "result_sha256": "aac8ac5e5134d7d8e7fb3cdb6762bb16fc0d632cb414bbb6198b62cd3a34470a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "初日と次の四日の奉幣を通読し、巻題・年記・月見出し、参宮、帰着、垸飯の順を確認した。",
+      "target_snapshot": "versions/1465-09-before.json",
+      "target": "aac8ac5e5134d7d8e7fb3cdb6762bb16fc0d632cb414bbb6198b62cd3a34470a",
+      "result_snapshot": "versions/1465-09-after.json",
+      "result_sha256": "6c757aa48fd9ab114c6f9386541053a512eb1a71ae2d4a110ae944f4e63ef243"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全四列66字を最終稿と再照合。義兼・義成、物品の三種類と御剣、云云の境界を確認した。",
+      "target_snapshot": "versions/1465-10-before.json",
+      "target": "6c757aa48fd9ab114c6f9386541053a512eb1a71ae2d4a110ae944f4e63ef243",
+      "result_snapshot": "versions/1465-10-after.json",
+      "result_sha256": "6c757aa48fd9ab114c6f9386541053a512eb1a71ae2d4a110ae944f4e63ef243"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13565,
+      "canvas": 598,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/598",
+      "source_snapshot": "references/598.jpg",
+      "source_sha256": "6915aad0d5cb8e239bc52779720c1b9d8e55534580ce47a8af0b56468e341104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本鶴岡の傍訓ガヲカと、前巻第1450話の校閲で確認した読みを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "垸飯",
+      "reading": "おうばん",
+      "source_id": 13566,
+      "canvas": 598,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/598",
+      "source_snapshot": "references/598.jpg",
+      "source_sha256": "6915aad0d5cb8e239bc52779720c1b9d8e55534580ce47a8af0b56468e341104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "土偏と完の刻字垸、底本垸飯に付く傍訓ワウバンを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-02"
+    },
+    {
+      "term": "征箭",
+      "reading": "そや",
+      "source_id": 13566,
+      "canvas": 598,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/598",
+      "source_snapshot": "references/598.jpg",
+      "source_sha256": "6915aad0d5cb8e239bc52779720c1b9d8e55534580ce47a8af0b56468e341104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "御征箭に付く底本の傍訓ソヤを確認した。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "義成",
+      "reading": "よしなり",
+      "source_id": 13567,
+      "canvas": 598,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/598",
+      "source_snapshot": "references/598.jpg",
+      "source_sha256": "6915aad0d5cb8e239bc52779720c1b9d8e55534580ce47a8af0b56468e341104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本義成の傍訓ヨシナリを確認した。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13565,
+      "canvas": 598,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸亥",
+      "reading": "みずのとい",
+      "source_id": 13565,
+      "canvas": 598,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "義兼",
+      "reading": null,
+      "source_id": 13566,
+      "canvas": 598,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/598",
+      "source_snapshot": "references/598.jpg",
+      "source_sha256": "6915aad0d5cb8e239bc52779720c1b9d8e55534580ce47a8af0b56468e341104",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシカヌを確認した。名の現代の読みを当該版面だけで定めず、表記を保った。",
+      "status": "held",
+      "locations": "p-03"
+    }
+  ],
+  "final_manuscript_sha256": "d67e2ace3cc39c0f967d0df8346073487d1ece9aab1c66e532ac7fea76e72716",
+  "image": {
+    "file": "1465-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "元日、将軍は鶴岡八幡宮に参詣した（参詣の想像図）。",
+    "alt": "松に囲まれた朱の木造の門へ、衣をまとった人々が後ろ姿を見せて歩く。くらんぽ版『吾妻鏡』第1465話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      598
+    ],
+    "scan_sha256": {
+      "598": "6915aad0d5cb8e239bc52779720c1b9d8e55534580ce47a8af0b56468e341104"
+    },
+    "evidence_file": "1465-facsimile-review.md",
+    "evidence_sha256": "56a5f78cf18db87342f0c48ae31175ffc2b842663ab8e99dc56caf7acb78705b",
+    "findings": "598左54頁3〜6列を照合。正月大、一日癸亥、前右大将家、鶴岡八幡宮、垸飯、義兼と義成の段取り、末尾云云を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9117c9ede4fff5475a9e4ef82a9f0427328ed5c2f2ca662ae3dfa68660d6a0a6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review",
+  "volume_front": {
+    "source_ids": [
+      13562,
+      13563
+    ],
+    "translation": "新刊『吾妻鏡』巻第十四。建久五年、甲寅（1194年）。",
+    "caption": "建久五年、年のはじめの山道",
+    "alt": "松や杉の間を土の道が曲がり、その先にかすむ山並みが重なる。巻十四の扉絵（想像図）。",
+    "approved_sha256": "2c9516e66484d8fbb77eb060670533badb6ee1b8499995173f4a8a815f8b0db1",
+    "review_evidence": "扉・底本区分の独立審査 SHA-256 460b2129691ffc86dde550da5c41ce044eba009fb6d9ab02315d4017cb260cc1。"
+  }
+}

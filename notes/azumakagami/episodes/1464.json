@@ -1,0 +1,301 @@
+{
+  "number": 1464,
+  "title": "定綱に旧領が戻り、三国の職に就く",
+  "sections": [
+    {
+      "date": "十二月二十日",
+      "heading": "十二月二十日",
+      "weather": "癸丑",
+      "source_start": 13557,
+      "source_end": 13560,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "佐々木左衛門尉<ruby>定綱<rt>さだつな</rt></ruby>には、もとから治めていた土地がすべて返された。そのうえ七か国で、一か所ずつ所領を加えられた。",
+          "source_ids": [
+            13557,
+            13558
+          ],
+          "source_spans": [
+            {
+              "source_id": 13557,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13558,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "隠岐国では、ほかの者の沙汰を交えず、一国を通じて<ruby>地頭職<rt>じとうしょく</rt></ruby>を拝領した。",
+          "source_ids": [
+            13558,
+            13559
+          ],
+          "source_spans": [
+            {
+              "source_id": 13558,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 13559,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "長門・石見の二か国では、<ruby>守護職<rt>しゅごしょく</rt></ruby>に任じられた。",
+          "source_ids": [
+            13559,
+            13560
+          ],
+          "source_spans": [
+            {
+              "source_id": 13559,
+              "start": 14,
+              "end": 22
+            },
+            {
+              "source_id": 13560,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "隠岐の「一円」は、直前の「他人之沙汰」を交えないという文に沿い、一国を通じた地頭職と訳した。",
+    "この日条は刊本巻十三の末尾にあり、建久四年十二月二十日とした。公式翻刻の和暦欄はこの日条から建久五年に切り替わる。刊本の年記「建久五年甲寅」は次の巻十四の巻題に続く独立列。",
+    "十二月二十日の干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597\">底本597コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>定綱<rt>さだつな</rt></ruby>に旧領が戻り、三国の職に就く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）十二月二十日",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年十二月二十日",
+  "date_label": "建久四年（一一九三）十二月二十日",
+  "summary": "佐々木左衛門尉定綱に旧領が返され、七か国で一か所ずつ加えられた。隠岐では地頭職、長門・石見では守護職に就いた。巻十三の本文はこの日条で結ばれる。",
+  "source_start": 13557,
+  "source_end": 13560,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "597左53頁5〜8列を実見し、廿日癸丑、本知行、七か国各一所、隠岐、長門と石見、守護職の結びを追った。",
+      "target_snapshot": "versions/1464-01-before.json",
+      "target": "b5a47ee3b4a75621e746e82defeb005d23e00790a400d805a9d5a3df6cf9ac7a",
+      "result_snapshot": "versions/1464-01-after.json",
+      "result_sha256": "b5a47ee3b4a75621e746e82defeb005d23e00790a400d805a9d5a3df6cf9ac7a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "旧領の返還と加増、隠岐の地頭職、二か国の守護職を三段に分けた。",
+      "target_snapshot": "versions/1464-02-before.json",
+      "target": "b5a47ee3b4a75621e746e82defeb005d23e00790a400d805a9d5a3df6cf9ac7a",
+      "result_snapshot": "versions/1464-02-after.json",
+      "result_sha256": "263e00ab0dec7d58f6ed5544dce4f9cb415348cb19acccdb30da0a1d1c7ca553"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "佐々木左衛門尉定綱、隠岐、長門、石見を照合し、地頭職と守護職を同じ職として訳さなかった。",
+      "target_snapshot": "versions/1464-03-before.json",
+      "target": "263e00ab0dec7d58f6ed5544dce4f9cb415348cb19acccdb30da0a1d1c7ca553",
+      "result_snapshot": "versions/1464-03-after.json",
+      "result_sha256": "263e00ab0dec7d58f6ed5544dce4f9cb415348cb19acccdb30da0a1d1c7ca553"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "七か国の一か所ずつは各被加一所に対応させ、国名や総面積は補わなかった。",
+      "target_snapshot": "versions/1464-04-before.json",
+      "target": "263e00ab0dec7d58f6ed5544dce4f9cb415348cb19acccdb30da0a1d1c7ca553",
+      "result_snapshot": "versions/1464-04-after.json",
+      "result_sha256": "69eb390340777aa3ea0133de45ec3186be94094455318eb4c2d40fd9a9f3eaab"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "巻十三の十二月二十日を建久四年とし、公式CSVの13557からの建久五年表示と区別した。",
+      "target_snapshot": "versions/1464-05-before.json",
+      "target": "69eb390340777aa3ea0133de45ec3186be94094455318eb4c2d40fd9a9f3eaab",
+      "result_snapshot": "versions/1464-05-after.json",
+      "result_sha256": "69eb390340777aa3ea0133de45ec3186be94094455318eb4c2d40fd9a9f3eaab"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "旧領全体の返還と追加の所領を二つの文にし、隠岐以降の説明と呼吸を分けた。",
+      "target_snapshot": "versions/1464-06-before.json",
+      "target": "69eb390340777aa3ea0133de45ec3186be94094455318eb4c2d40fd9a9f3eaab",
+      "result_snapshot": "versions/1464-06-after.json",
+      "result_sha256": "b5632866c96e9fb3c6eb16ea6013b76b30f1c543b3a0dc1c9a509c8bc2f9bd3d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "不交他人之沙汰・一圓を隠岐一国でほかの者の沙汰を交えない地頭職として読み、独立した所領とは数えなかった。",
+      "target_snapshot": "versions/1464-07-before.json",
+      "target": "b5632866c96e9fb3c6eb16ea6013b76b30f1c543b3a0dc1c9a509c8bc2f9bd3d",
+      "result_snapshot": "versions/1464-07-after.json",
+      "result_sha256": "8066baa47e052ae3ae9b321b02102a50cce29cdbc2fd814c0025faa6d7f07e97"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "見出しに旧領と三国での役目を置き、年記の食い違いを訳注に示した。",
+      "target_snapshot": "versions/1464-08-before.json",
+      "target": "8066baa47e052ae3ae9b321b02102a50cce29cdbc2fd814c0025faa6d7f07e97",
+      "result_snapshot": "versions/1464-08-after.json",
+      "result_sha256": "9273bba77626112d4a5d451ba4740a4365909c668c19bc16596e6d28893d61a2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "597左末題と598左巻題・年記を別の証跡に置き、話の出来事にも本文の列にも含めていないことを確認した。",
+      "target_snapshot": "versions/1464-09-before.json",
+      "target": "9273bba77626112d4a5d451ba4740a4365909c668c19bc16596e6d28893d61a2",
+      "result_snapshot": "versions/1464-09-after.json",
+      "result_sha256": "543eb83bb3af4daf0f6eeb2111096f0269cc1204c9b361a5a52b8a9ea9efcd89"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "4列76字を最終稿と再照合し、13560の本文末、末題13561、巻題13562、年記13563、次の月見出し13564と日条13565を区別した。",
+      "target_snapshot": "versions/1464-10-before.json",
+      "target": "543eb83bb3af4daf0f6eeb2111096f0269cc1204c9b361a5a52b8a9ea9efcd89",
+      "result_snapshot": "versions/1464-10-after.json",
+      "result_sha256": "543eb83bb3af4daf0f6eeb2111096f0269cc1204c9b361a5a52b8a9ea9efcd89"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "定綱",
+      "reading": "さだつな",
+      "source_id": 13557,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "定綱の傍訓「サダツナ」を確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "地頭職",
+      "reading": "じとうしょく",
+      "source_id": 13559,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "地頭職の傍訓「トウ」「シヨク」と前条の字句を照合した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "守護職",
+      "reading": "しゅごしょく",
+      "source_id": 13560,
+      "canvas": 597,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/597",
+      "source_snapshot": "references/597.jpg",
+      "source_sha256": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172",
+      "checked_at": "2026-12-11",
+      "reading_basis": "守護職の傍訓「シユゴシヨク」を現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13557,
+      "canvas": 597,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 13557,
+      "canvas": 597,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "163d3b8b0631ce7581858dceadbd521be5053c14f5c86e92550b33ae3564eba0",
+  "image": {
+    "file": "1464-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "佐々木定綱には旧領が返され、七か国でも所領が加えられた（里の想像図）。",
+    "alt": "冬枯れの草の向こうに、田畑と道、遠い山並みが広がる。くらんぽ版『吾妻鏡』第1464話の挿絵",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      597
+    ],
+    "scan_sha256": {
+      "597": "aa64e58dc3438ba5bb244047d68434a31d6feeeb6d5a14940d32d0d405d5e172"
+    },
+    "evidence_file": "1464-facsimile-review.md",
+    "evidence_sha256": "517ba697b037ae7fa70330f7094e7d1d3c573b840905daeb80013ff4a800c98a",
+    "findings": "597左53頁5〜8列を実見し、廿日癸丑、本知行、七か国各一所、隠岐、長門と石見、守護職の結びを追った。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2458ff821066b0e710286b1315e8c0b319da8e207b1aa63fcdc5b93275149daf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review",
+  "volume_end": {
+    "source_id": 13561,
+    "translation": "新刊『吾妻鏡』巻第十三。",
+    "review_evidence": "独立した巻十三末題照合 SHA-256 460b2129691ffc86dde550da5c41ce044eba009fb6d9ab02315d4017cb260cc1。"
+  }
+}

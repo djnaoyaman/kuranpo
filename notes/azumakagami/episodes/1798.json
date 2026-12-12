@@ -1,0 +1,322 @@
+{
+  "number": 1798,
+  "title": "頼家の叙位と禁色の許可が伝わる",
+  "sections": [
+    {
+      "date": "正月十五日",
+      "heading": "正月十五日",
+      "weather": "壬寅",
+      "source_start": 15294,
+      "source_end": 15297,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "佐々木左衛門尉<ruby>定綱<rt>さだつな</rt></ruby>（京にいる）が、<ruby>垸飯<rt>おうばん</rt></ruby>を献じた。",
+          "source_ids": [
+            15294,
+            15295
+          ],
+          "source_spans": [
+            {
+              "source_id": 15294,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15295,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、御家人たちに京都の大番を勤めるよう命じられた。左衛門尉の<ruby>義盛<rt>よしもり</rt></ruby>がその手配をした。",
+          "source_ids": [
+            15295,
+            15296
+          ],
+          "source_spans": [
+            {
+              "source_id": 15295,
+              "start": 3,
+              "end": 23
+            },
+            {
+              "source_id": 15296,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "また、先の五日付の<ruby>除書<rt>じしょ</rt></ruby>がこの日到着した。羽林の頼家は、その五日に従四位上に叙せられ、同じ月の八日に<ruby>禁色<rt>きんじき</rt></ruby>を許されたという。",
+          "source_ids": [
+            15296,
+            15297
+          ],
+          "source_spans": [
+            {
+              "source_id": 15296,
+              "start": 9,
+              "end": 23
+            },
+            {
+              "source_id": 15297,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「在京」は定綱に添う小字。定綱が鎌倉に来たとは記さない。五日が叙位、八日が禁色（通常は使用が制限される衣の色）の許可、十五日が除書の到着。",
+    "垸飯はもてなしの膳。寛永三年刊本には「垸飯」とあり、傍訓は「ワウバン」。国書データベースの電子翻刻では本文欄が「■飯」、標準欄が「椀飯」。",
+    "日付は正月十五日、刊本の干支は<ruby>壬寅<rt>みずのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/674\">底本674コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家の叙位と<ruby>禁色<rt>きんじき</rt></ruby>の許可が伝わる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）正月十五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年正月十五日",
+  "date_label": "正治二年（一二〇〇）正月十五日",
+  "summary": "除書が到着し、頼家が五日に従四位上となり八日に禁色を許されたことが伝わった。",
+  "source_start": 15294,
+  "source_end": 15297,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "674右98頁7〜10列を再照合。十五日壬寅、在京小字、進垸飯、京都大番、五日と八日の記載を確認。",
+      "target_snapshot": "versions/1798-01-before.json",
+      "target": "8b21d2617fd99310bea1ca87297fc7be3ef95f78b47f7f25514a8a4000fa020d",
+      "result_snapshot": "versions/1798-01-after.json",
+      "result_sha256": "8b21d2617fd99310bea1ca87297fc7be3ef95f78b47f7f25514a8a4000fa020d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "定綱の進物、義盛の京都大番手配、頼家の叙位と禁色を三段で保つ。",
+      "target_snapshot": "versions/1798-02-before.json",
+      "target": "8b21d2617fd99310bea1ca87297fc7be3ef95f78b47f7f25514a8a4000fa020d",
+      "result_snapshot": "versions/1798-02-after.json",
+      "result_sha256": "9fb0289d7efa6a68bdf292cdd0ba9f62e3ac0d35725567e5a7fe2c328e21dd18"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "定綱の官名と在京の状態を保持。刊本で「進」と次列「垸飯」が続く。",
+      "target_snapshot": "versions/1798-03-before.json",
+      "target": "9fb0289d7efa6a68bdf292cdd0ba9f62e3ac0d35725567e5a7fe2c328e21dd18",
+      "result_snapshot": "versions/1798-03-after.json",
+      "result_sha256": "9fb0289d7efa6a68bdf292cdd0ba9f62e3ac0d35725567e5a7fe2c328e21dd18"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "京都大番奉行は義盛。京の定綱と役を取り違えない。",
+      "target_snapshot": "versions/1798-04-before.json",
+      "target": "9fb0289d7efa6a68bdf292cdd0ba9f62e3ac0d35725567e5a7fe2c328e21dd18",
+      "result_snapshot": "versions/1798-04-after.json",
+      "result_sha256": "f877f760c2c39a6c1b3b962dc2cdb6efaa832fe537bee281880b854563b1b0b9"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "刻字は垸、電子本文は■、標準は椀。欠字位置と列頭以外の字の照合を完了。",
+      "target_snapshot": "versions/1798-05-before.json",
+      "target": "f877f760c2c39a6c1b3b962dc2cdb6efaa832fe537bee281880b854563b1b0b9",
+      "result_snapshot": "versions/1798-05-after.json",
+      "result_sha256": "f877f760c2c39a6c1b3b962dc2cdb6efaa832fe537bee281880b854563b1b0b9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "五日の従四位上、八日の禁色許可、十五日の除書到着を区別し、具体的な衣の色は補わない。",
+      "target_snapshot": "versions/1798-06-before.json",
+      "target": "f877f760c2c39a6c1b3b962dc2cdb6efaa832fe537bee281880b854563b1b0b9",
+      "result_snapshot": "versions/1798-06-after.json",
+      "result_sha256": "743b583f20db1df350d7b76f9f75f85b90cec758d4bbb9918a6642f6ab6db799"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "原文小字「在京」と記事末の伝聞を保ち、挿絵は第三段の後ろと照合。",
+      "target_snapshot": "versions/1798-07-before.json",
+      "target": "743b583f20db1df350d7b76f9f75f85b90cec758d4bbb9918a6642f6ab6db799",
+      "result_snapshot": "versions/1798-07-after.json",
+      "result_sha256": "25e2b6c44e5388fde6769386e4142d1b774c6cf154b380123efe1f66faea54bf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題と要約の叙位・禁色を保持し、読者注に垸飯の意味と二欄の版の差を加えた。",
+      "target_snapshot": "versions/1798-08-before.json",
+      "target": "25e2b6c44e5388fde6769386e4142d1b774c6cf154b380123efe1f66faea54bf",
+      "result_snapshot": "versions/1798-08-after.json",
+      "result_sha256": "991e1a473d30487fc743df78bc94312f05eee2c3a05b801987391da4b14abe1a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "右傍「ワウバン」から「おうばん」を第一段に添え、定綱、義盛、除書、禁色の既存典拠を再読。",
+      "target_snapshot": "versions/1798-09-before.json",
+      "target": "991e1a473d30487fc743df78bc94312f05eee2c3a05b801987391da4b14abe1a",
+      "result_snapshot": "versions/1798-09-after.json",
+      "result_sha256": "e03f813c802d00b4861992333328250e69582d122a1d88aba18a9d679c2d3faf"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "四列、三日付、前十三日条最終15293、次十八日冒頭15298、注記と原文開閉を点検。",
+      "target_snapshot": "versions/1798-10-before.json",
+      "target": "e03f813c802d00b4861992333328250e69582d122a1d88aba18a9d679c2d3faf",
+      "result_snapshot": "versions/1798-10-after.json",
+      "result_sha256": "e03f813c802d00b4861992333328250e69582d122a1d88aba18a9d679c2d3faf"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "定綱",
+      "reading": "さだつな",
+      "source_id": 15294,
+      "canvas": 674,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/674",
+      "source_snapshot": "references/674.jpg",
+      "source_sha256": "4400b936438f377a6831fd158edbd26f12781340017f07312b5bbd71607c3941",
+      "checked_at": "2026-12-12",
+      "reading_basis": "傍訓サダツナ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義盛",
+      "reading": "よしもり",
+      "source_id": 15296,
+      "canvas": 674,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/674",
+      "source_snapshot": "references/674.jpg",
+      "source_sha256": "4400b936438f377a6831fd158edbd26f12781340017f07312b5bbd71607c3941",
+      "checked_at": "2026-12-12",
+      "reading_basis": "傍訓ヨシモリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "除書",
+      "reading": "じしょ",
+      "source_id": 15296,
+      "canvas": 674,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/674",
+      "source_snapshot": "references/674.jpg",
+      "source_sha256": "4400b936438f377a6831fd158edbd26f12781340017f07312b5bbd71607c3941",
+      "checked_at": "2026-12-12",
+      "reading_basis": "傍訓ヂシヨ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "禁色",
+      "reading": "きんじき",
+      "source_id": 15297,
+      "canvas": 674,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/674",
+      "source_snapshot": "references/674.jpg",
+      "source_sha256": "4400b936438f377a6831fd158edbd26f12781340017f07312b5bbd71607c3941",
+      "checked_at": "2026-12-12",
+      "reading_basis": "傍訓キンシヨクを保ち、語の通用読み。",
+      "status": "confirmed",
+      "locations": "p-03・題"
+    },
+    {
+      "term": "垸飯",
+      "reading": "おうばん",
+      "source_id": 15295,
+      "canvas": 674,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/674",
+      "source_snapshot": "references/674.jpg",
+      "source_sha256": "4400b936438f377a6831fd158edbd26f12781340017f07312b5bbd71607c3941",
+      "checked_at": "2026-12-12",
+      "reading_basis": "674コマ右98頁8列の刻字は「垸飯」、右傍はワウ・バン。現代表記の「おうばん」とする。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15294,
+      "canvas": 674,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬寅",
+      "reading": "みずのえとら",
+      "source_id": 15294,
+      "canvas": 674,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "e03f813c802d00b4861992333328250e69582d122a1d88aba18a9d679c2d3faf",
+  "image": {
+    "file": "1798-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "除書の到着に添える、木の上の折り紙（想像図）",
+    "alt": "濃い色の木の縁に、薄く折った生成りの紙が載っている。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      674
+    ],
+    "scan_sha256": {
+      "674": "4400b936438f377a6831fd158edbd26f12781340017f07312b5bbd71607c3941"
+    },
+    "evidence_file": "1798-facsimile-review.md",
+    "evidence_sha256": "3fc9cece7b73b0327a7de287237d3acfe3d8999d0526d5f992610cb715dad83a",
+    "findings": "674右98頁7〜10列を再照合。十五日壬寅、在京小字、進垸飯、京都大番、五日と八日の記載を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1a3fadd28958347223d8eda9ef62772a31acb699b062af147613922e3357442a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

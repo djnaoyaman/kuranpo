@@ -1,0 +1,282 @@
+{
+  "number": 1796,
+  "title": "朝光の垸飯と幕府の心経会",
+  "sections": [
+    {
+      "date": "正月八日",
+      "heading": "正月八日",
+      "weather": "乙未",
+      "source_start": 15267,
+      "source_end": 15269,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "結城七郎<ruby>朝光<rt>ともみつ</rt></ruby>が、<ruby>垸飯<rt>おうばん</rt></ruby>を取り仕切った。",
+          "source_ids": [
+            15267
+          ],
+          "source_spans": [
+            {
+              "source_id": 15267,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、幕府の殿中で<ruby>心経会<rt>しんぎょうえ</rt></ruby>が営まれた。鶴岡の供僧らが参勤し、法眼<ruby>行慈<rt>ぎょうじ</rt></ruby>が導師を務めた。",
+          "source_ids": [
+            15268,
+            15269
+          ],
+          "source_spans": [
+            {
+              "source_id": 15268,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15269,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "垸飯はもてなしの膳。寛永三年刊本には「垸飯」とあり、傍訓は「ワウバン」。国書データベースの電子翻刻では本文欄が「■飯」、標準欄が「椀飯」。電子翻刻のルビ欄には「ワウハン」とある。",
+    "日付は正月八日、刊本の干支は<ruby>乙未<rt>きのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/673\">底本673コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>朝光<rt>ともみつ</rt></ruby>の<ruby>垸飯<rt>おうばん</rt></ruby>と幕府の<ruby>心経会<rt>しんぎょうえ</rt></ruby>",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）正月八日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年正月八日",
+  "date_label": "正治二年（一二〇〇）正月八日",
+  "summary": "朝光が垸飯を取り仕切り、幕府の心経会では行慈が導師を務めた。",
+  "source_start": 15267,
+  "source_end": 15269,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "673右96頁4〜6列を全字再照合。八日乙未の結城七郎朝光、殿中の心経会、鶴岡供僧と行慈を確認。",
+      "target_snapshot": "versions/1796-01-before.json",
+      "target": "e5993d927bd0f94f759454e36842ffac6ca3cf77555d117fcedfb232def91bf0",
+      "result_snapshot": "versions/1796-01-after.json",
+      "result_sha256": "e5993d927bd0f94f759454e36842ffac6ca3cf77555d117fcedfb232def91bf0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "結城七郎朝光の垸飯と、この日の心経会を二段で保つ。",
+      "target_snapshot": "versions/1796-02-before.json",
+      "target": "e5993d927bd0f94f759454e36842ffac6ca3cf77555d117fcedfb232def91bf0",
+      "result_snapshot": "versions/1796-02-after.json",
+      "result_sha256": "0723fa657c469b8cf66146480e418b23ae84a401bf9d45e180c1ccd46c7e63f4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「沙汰之」の主体は朝光。心経会を取り仕切った主体と混ぜない。",
+      "target_snapshot": "versions/1796-03-before.json",
+      "target": "0723fa657c469b8cf66146480e418b23ae84a401bf9d45e180c1ccd46c7e63f4",
+      "result_snapshot": "versions/1796-03-after.json",
+      "result_sha256": "0723fa657c469b8cf66146480e418b23ae84a401bf9d45e180c1ccd46c7e63f4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鶴岡供僧の参勤と法眼行慈の導師を、それぞれの動作のまま保つ。",
+      "target_snapshot": "versions/1796-04-before.json",
+      "target": "0723fa657c469b8cf66146480e418b23ae84a401bf9d45e180c1ccd46c7e63f4",
+      "result_snapshot": "versions/1796-04-after.json",
+      "result_sha256": "06114ec6ee2ad06695902a54909c92e46717163f051cf48cd6118f888bf023f6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "刻字は垸、電子本文は■、電子標準は椀。原文表示の当該一字だけ刻字に合わせた。",
+      "target_snapshot": "versions/1796-05-before.json",
+      "target": "06114ec6ee2ad06695902a54909c92e46717163f051cf48cd6118f888bf023f6",
+      "result_snapshot": "versions/1796-05-after.json",
+      "result_sha256": "06114ec6ee2ad06695902a54909c92e46717163f051cf48cd6118f888bf023f6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "取り仕切ったと訳し、献上者や献立を補わない。前後の文章の語調をそろえた。",
+      "target_snapshot": "versions/1796-06-before.json",
+      "target": "06114ec6ee2ad06695902a54909c92e46717163f051cf48cd6118f888bf023f6",
+      "result_snapshot": "versions/1796-06-after.json",
+      "result_sha256": "5377899a4d6ffddd810791945b2a4f265a7ef3e085c0987e1ed1dae04e3193f0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "本文二段と典拠付きの四語を突き合わせ、挿絵は従来の第二段の後ろと確認。",
+      "target_snapshot": "versions/1796-07-before.json",
+      "target": "5377899a4d6ffddd810791945b2a4f265a7ef3e085c0987e1ed1dae04e3193f0",
+      "result_snapshot": "versions/1796-07-after.json",
+      "result_sha256": "17f01b1b3d5d1710c09c6dd2f0093d00fb801349fa8eff2a362e8f5bdb699c4d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題と要約で垸飯を採り、垸飯と心経会の二件を区別。注に電子二欄との字の差を記録。",
+      "target_snapshot": "versions/1796-08-before.json",
+      "target": "17f01b1b3d5d1710c09c6dd2f0093d00fb801349fa8eff2a362e8f5bdb699c4d",
+      "result_snapshot": "versions/1796-08-after.json",
+      "result_sha256": "68d7d3da1ea3b979e4328052ec2d5a5857e67a0cbd8fd1c731ad11ca8d0b7ce2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "垸右のワウと飯右の二画の濁点を実見。電子傍訓「ワウハン」と刊本「ワウバン」を併記し、ルビ「おうばん」を確認。",
+      "target_snapshot": "versions/1796-09-before.json",
+      "target": "68d7d3da1ea3b979e4328052ec2d5a5857e67a0cbd8fd1c731ad11ca8d0b7ce2",
+      "result_snapshot": "versions/1796-09-after.json",
+      "result_sha256": "3e018270d1416f0c09112c9a84334e81088596501201e3ad9c15c93370423290"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前七日の末15266、八日冒頭15267、十三日冒頭15270との境を校合し、原文・本文・題・注を再読。",
+      "target_snapshot": "versions/1796-10-before.json",
+      "target": "3e018270d1416f0c09112c9a84334e81088596501201e3ad9c15c93370423290",
+      "result_snapshot": "versions/1796-10-after.json",
+      "result_sha256": "3e018270d1416f0c09112c9a84334e81088596501201e3ad9c15c93370423290"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "垸飯",
+      "reading": "おうばん",
+      "source_id": 15267,
+      "canvas": 673,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/673",
+      "source_snapshot": "references/673.jpg",
+      "source_sha256": "c135aeb17d62413b2e5d452b5f91e5f60738f47db520df9971168b138d9a67f7",
+      "checked_at": "2026-12-12",
+      "reading_basis": "673コマ右96頁4列の刻字は「垸飯」、右傍はワウ・バン。現代表記の「おうばん」とする。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "朝光",
+      "reading": "ともみつ",
+      "source_id": 15267,
+      "canvas": 673,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/673",
+      "source_snapshot": "references/673.jpg",
+      "source_sha256": "c135aeb17d62413b2e5d452b5f91e5f60738f47db520df9971168b138d9a67f7",
+      "checked_at": "2026-12-12",
+      "reading_basis": "傍訓トモミツ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "心経会",
+      "reading": "しんぎょうえ",
+      "source_id": 15268,
+      "canvas": 673,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/673",
+      "source_snapshot": "references/673.jpg",
+      "source_sha256": "c135aeb17d62413b2e5d452b5f91e5f60738f47db520df9971168b138d9a67f7",
+      "checked_at": "2026-12-12",
+      "reading_basis": "傍訓シンギヤウエ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "行慈",
+      "reading": "ぎょうじ",
+      "source_id": 15268,
+      "canvas": 673,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/673",
+      "source_snapshot": "references/673.jpg",
+      "source_sha256": "c135aeb17d62413b2e5d452b5f91e5f60738f47db520df9971168b138d9a67f7",
+      "checked_at": "2026-12-12",
+      "reading_basis": "傍訓ギヤウジ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15267,
+      "canvas": 673,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙未",
+      "reading": "きのとひつじ",
+      "source_id": 15267,
+      "canvas": 673,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "3e018270d1416f0c09112c9a84334e81088596501201e3ad9c15c93370423290",
+  "image": {
+    "file": "1796-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "殿中の心経会に添える、板敷に届く光（想像図）",
+    "alt": "暗い木の壁を背に、板敷の上を細い斜めの光が横切る。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      673
+    ],
+    "scan_sha256": {
+      "673": "c135aeb17d62413b2e5d452b5f91e5f60738f47db520df9971168b138d9a67f7"
+    },
+    "evidence_file": "1796-facsimile-review.md",
+    "evidence_sha256": "3c539ae12887104d2ee898472766a674693bd9ea99de164d789d10597c1a7264",
+    "findings": "673右96頁4〜6列を全字再照合。八日乙未の結城七郎朝光、殿中の心経会、鶴岡供僧と行慈を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1a3fadd28958347223d8eda9ef62772a31acb699b062af147613922e3357442a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

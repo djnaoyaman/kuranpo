@@ -404,6 +404,13 @@ def validate(episodes, rows, first, last):
             separate_rows.add(source_id)
         else:
             need("volume_end" not in e, "末題を巻の最終話に登録してください")
+        if e["number"] == 1789:
+            heading = rows.get(15252, {})
+            need(e["source_start"] == 15253 and heading.get("source") == "正治二年庚申"
+                 and heading.get("kind") == "year_heading" and heading.get("standalone_paratext") is True
+                 and heading.get("year_translation") == "正治二年、庚申。"
+                 and scan_number(heading) == 672, "巻十六の正治二年年記の底本・位置が不一致")
+            separate_rows.add(15252)
         review = e["review"]
         for kind in ("校正", "推敲"):
             need(sorted(r["pass"] for r in review if r["kind"] == kind) == [1, 2, 3, 4, 5], tag + " 十回の編集記録")
@@ -481,6 +488,11 @@ def render_article(e, rows, all_titles, hosted_images=None):
         for part in front.get("opening_parts", []) if spec.volume == 16 else ():
             out.append(f'<h3>{escape(part["heading"])}</h3><p class="words">{part["translation"]}</p>')
         out.append('</section>')
+    if n == 1789:
+        year = rows[15252]
+        out.append('<section id="entry-15252" aria-labelledby="heading-entry-15252"><h2 id="heading-entry-15252">正治二年の年記</h2>')
+        out.append(f'<p class="words">{escape(year["year_translation"])}</p>')
+        out.append(f'<details class="note"><summary>年記の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』巻十六、<a href="{NIJL}672">672コマ</a>。翻刻ID 15252。</p><div class="original">{escape(year["source"])}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details></section>')
     for i, section in enumerate(e["sections"], 1):
         sid = f'entry-{section["source_start"]}'
         weather = f' <small class="meta">{escape(section.get("weather", ""))}</small>' if section.get("weather") else ""

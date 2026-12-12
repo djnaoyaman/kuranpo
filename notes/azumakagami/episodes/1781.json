@@ -1,0 +1,250 @@
+{
+  "number": 1781,
+  "title": "頼家が連署状を読み景時に弁明を求める",
+  "sections": [
+    {
+      "date": "十一月十二日",
+      "heading": "十一月十二日",
+      "weather": "庚子",
+      "source_start": 15218,
+      "source_end": 15219,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>広元<rt>ひろもと</rt></ruby>朝臣が、例の連署状を持参して申し上げた。",
+          "source_ids": [
+            15218
+          ],
+          "source_spans": [
+            {
+              "source_id": 15218,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "中将家の頼家はこれを読まれた。すぐに<ruby>景時<rt>かげとき</rt></ruby>に書状を下し、訴えに対して事の当否を述べるよう命じられたという。",
+          "source_ids": [
+            15219
+          ],
+          "source_spans": [
+            {
+              "source_id": 15219,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「即」は読んだ直後に書状を下したことを示す。記事の日付は十二日。弁明を求める指示までで、景時の行動は十三日の記事。",
+    "日付は十一月十二日、刊本の干支は<ruby>庚子<rt>かのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/671\">底本671コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家が連署状を読み<ruby>景時<rt>かげとき</rt></ruby>に弁明を求める",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>元年（一一九九）十一月十二日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治元年十一月十二日",
+  "date_label": "正治元年（一一九九）十一月十二日",
+  "summary": "広元が連署状を持参し、頼家は景時に事の当否を述べさせることにした。",
+  "source_start": 15218,
+  "source_end": 15219,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "671右92頁3〜4列、十二日庚子、持参、閲覧、下付、陳是非を実見。",
+      "target_snapshot": "versions/1781-01-before.json",
+      "target": "478b72d67aeae2df05ba64646746ba64cabc88be8684c8aaa1ae0ad85a01d241",
+      "result_snapshot": "versions/1781-01-after.json",
+      "result_sha256": "478b72d67aeae2df05ba64646746ba64cabc88be8684c8aaa1ae0ad85a01d241"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "持参した広元、読んで指示した頼家を二段にした。",
+      "target_snapshot": "versions/1781-02-before.json",
+      "target": "478b72d67aeae2df05ba64646746ba64cabc88be8684c8aaa1ae0ad85a01d241",
+      "result_snapshot": "versions/1781-02-after.json",
+      "result_sha256": "5f90cf750b41d4285dc154ae6d0ae39dce5a9249082d0c87d254efc20c9a05af"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "例の書状が連署状であることを前条と照合。",
+      "target_snapshot": "versions/1781-03-before.json",
+      "target": "5f90cf750b41d4285dc154ae6d0ae39dce5a9249082d0c87d254efc20c9a05af",
+      "result_snapshot": "versions/1781-03-after.json",
+      "result_sha256": "5f90cf750b41d4285dc154ae6d0ae39dce5a9249082d0c87d254efc20c9a05af"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "読む主体と書状を下す主体はともに中将家。",
+      "target_snapshot": "versions/1781-04-before.json",
+      "target": "5f90cf750b41d4285dc154ae6d0ae39dce5a9249082d0c87d254efc20c9a05af",
+      "result_snapshot": "versions/1781-04-after.json",
+      "result_sha256": "3872b7024c5c887463b8481341fab28369f9157be7344b559e7251d0ce83775c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景時が述べた内容を加えず、発話手前まで。",
+      "target_snapshot": "versions/1781-05-before.json",
+      "target": "3872b7024c5c887463b8481341fab28369f9157be7344b559e7251d0ce83775c",
+      "result_snapshot": "versions/1781-05-after.json",
+      "result_sha256": "3872b7024c5c887463b8481341fab28369f9157be7344b559e7251d0ce83775c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "即をこの日の時間のつながりに反映。",
+      "target_snapshot": "versions/1781-06-before.json",
+      "target": "3872b7024c5c887463b8481341fab28369f9157be7344b559e7251d0ce83775c",
+      "result_snapshot": "versions/1781-06-after.json",
+      "result_sha256": "90a84b001f49a706e3b2bac1c11d3c5ed3345d5b221fe067dc4fa71dcd5f9c26"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "景時の行動は次の記事に委ねる注を残した。",
+      "target_snapshot": "versions/1781-07-before.json",
+      "target": "90a84b001f49a706e3b2bac1c11d3c5ed3345d5b221fe067dc4fa71dcd5f9c26",
+      "result_snapshot": "versions/1781-07-after.json",
+      "result_sha256": "20f13ac1635fc4e2bb04f18c33ed06d2c33441263bd7dcb9b42eda166e90c173"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を読んだあとに求めた行動へ。",
+      "target_snapshot": "versions/1781-08-before.json",
+      "target": "20f13ac1635fc4e2bb04f18c33ed06d2c33441263bd7dcb9b42eda166e90c173",
+      "result_snapshot": "versions/1781-08-after.json",
+      "result_sha256": "ee597cf152cff757a430332d38d20bd5dd52e5c4c832a1e437fe3cb362907fe2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "広元・景時の傍訓を確認。",
+      "target_snapshot": "versions/1781-09-before.json",
+      "target": "ee597cf152cff757a430332d38d20bd5dd52e5c4c832a1e437fe3cb362907fe2",
+      "result_snapshot": "versions/1781-09-after.json",
+      "result_sha256": "240651411d476cd4e57691d9df558d20bc0dbe8e2fc2d444abbf1c22b1df9108"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列と次条の十三日辛丑を確認。",
+      "target_snapshot": "versions/1781-10-before.json",
+      "target": "240651411d476cd4e57691d9df558d20bc0dbe8e2fc2d444abbf1c22b1df9108",
+      "result_snapshot": "versions/1781-10-after.json",
+      "result_sha256": "240651411d476cd4e57691d9df558d20bc0dbe8e2fc2d444abbf1c22b1df9108"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 15218,
+      "canvas": 671,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/671",
+      "source_snapshot": "references/671.jpg",
+      "source_sha256": "fdc140f6f8ccace9d996c422d9afa8bb938f5172e351688b777b06772ab0c71d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヒロ。直前の15214にヒロモト。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "景時",
+      "reading": "かげとき",
+      "source_id": 15219,
+      "canvas": 671,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/671",
+      "source_snapshot": "references/671.jpg",
+      "source_sha256": "fdc140f6f8ccace9d996c422d9afa8bb938f5172e351688b777b06772ab0c71d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓カゲトキ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15218,
+      "canvas": 671,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚子",
+      "reading": "かのえね",
+      "source_id": 15218,
+      "canvas": 671,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "240651411d476cd4e57691d9df558d20bc0dbe8e2fc2d444abbf1c22b1df9108",
+  "image": {
+    "file": "1781-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "頼家は連署状を読み、景時に訴えの当否を述べるよう命じられた（書状の記事に寄せた想像図）。",
+    "alt": "木の板に、たたんだ淡い紙が置かれている。くらんぽ版『吾妻鏡』第1781話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      671
+    ],
+    "scan_sha256": {
+      "671": "fdc140f6f8ccace9d996c422d9afa8bb938f5172e351688b777b06772ab0c71d"
+    },
+    "evidence_file": "1781-facsimile-review.md",
+    "evidence_sha256": "c2d3014d7d77ced007195811881ba67f2a7bc1f72baf8764ca5545e047eef413",
+    "findings": "671右92頁3〜4列、十二日庚子、持参、閲覧、下付、陳是非を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7502ce30a7cafe1b0bc9ff373f09cf077346c3115d69af5c0c80510e7a86e418",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

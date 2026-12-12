@@ -1,0 +1,269 @@
+{
+  "number": 1688,
+  "title": "由比浦で流鏑馬の射手十六騎を選ぶ",
+  "sections": [
+    {
+      "date": "八月十四日",
+      "heading": "八月十四日",
+      "weather": "丙寅",
+      "source_start": 14704,
+      "source_end": 14705,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は、<ruby>放生会<rt>ほうじょうえ</rt></ruby>の<ruby>流鏑馬<rt>やぶさめ</rt></ruby>を射る者たちを連れて、<ruby>由比浦<rt>ゆいのうら</rt></ruby>へ出た。",
+          "source_ids": [
+            14704,
+            14705
+          ],
+          "source_spans": [
+            {
+              "source_id": 14704,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14705,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一人ひとりに弓の腕を試させ、十六騎を選び定めたという。",
+          "source_ids": [
+            14705
+          ],
+          "source_spans": [
+            {
+              "source_id": 14705,
+              "start": 7,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十四日は試しの日で、射手の番次と名は十六日条に記される。",
+    "日付は八月十四日、干支は<ruby>丙寅<rt>ひのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/649\">底本649コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>由比浦<rt>ゆいのうら</rt></ruby>で<ruby>流鏑馬<rt>やぶさめ</rt></ruby>の射手十六騎を選ぶ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）八月十四日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年八月十四日",
+  "date_label": "建久六年（一一九五）八月十四日",
+  "summary": "頼朝は由比浦で、放生会の流鏑馬に出る射手の腕を試し、十六騎を選んだという。",
+  "source_start": 14704,
+  "source_end": 14705,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "649右48頁10・11列。十四日丙寅、放生會流鏑馬射手、由比浦、試面々射藝を確認。",
+      "target_snapshot": "versions/1688-01-before.json",
+      "target": "d62e6fef4f48728206f1ac8b9219c12f6f8e36b572efe9bff1502b80e5ef52a0",
+      "result_snapshot": "versions/1688-01-after.json",
+      "result_sha256": "d62e6fef4f48728206f1ac8b9219c12f6f8e36b572efe9bff1502b80e5ef52a0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "浦へ出る動作と撃つ腕の試し、十六騎選定を二段にした。",
+      "target_snapshot": "versions/1688-02-before.json",
+      "target": "d62e6fef4f48728206f1ac8b9219c12f6f8e36b572efe9bff1502b80e5ef52a0",
+      "result_snapshot": "versions/1688-02-after.json",
+      "result_sha256": "511edc4af88a73020b739ef27e560b21f0fc135f4ab5bd154a1244edd8c79040"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "率いて出たのは頼朝、試されたのは一人ずつの射手。",
+      "target_snapshot": "versions/1688-03-before.json",
+      "target": "511edc4af88a73020b739ef27e560b21f0fc135f4ab5bd154a1244edd8c79040",
+      "result_snapshot": "versions/1688-03-after.json",
+      "result_sha256": "511edc4af88a73020b739ef27e560b21f0fc135f4ab5bd154a1244edd8c79040"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "放生会と流鏑馬を残し、誰を連れて出たかを前段で示す。",
+      "target_snapshot": "versions/1688-04-before.json",
+      "target": "511edc4af88a73020b739ef27e560b21f0fc135f4ab5bd154a1244edd8c79040",
+      "result_snapshot": "versions/1688-04-after.json",
+      "result_sha256": "345141d4ba6bf1810c99d38e491956e49ad4378488de97d99f1cf09502676f4b"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十四日の試射と十六日本番を日付で書き分ける。選んだのは十六騎。",
+      "target_snapshot": "versions/1688-05-before.json",
+      "target": "345141d4ba6bf1810c99d38e491956e49ad4378488de97d99f1cf09502676f4b",
+      "result_snapshot": "versions/1688-05-after.json",
+      "result_sha256": "345141d4ba6bf1810c99d38e491956e49ad4378488de97d99f1cf09502676f4b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "面々を一人ひとりとし、被撰定を選び定めるとした。",
+      "target_snapshot": "versions/1688-06-before.json",
+      "target": "345141d4ba6bf1810c99d38e491956e49ad4378488de97d99f1cf09502676f4b",
+      "result_snapshot": "versions/1688-06-after.json",
+      "result_sha256": "32659eb92766946ffbf6aae3a2502c656cb7791396ed0ecbf5463da858c57270"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "弓の腕を試す記事は勝敗には触れない。人名は原文にない。",
+      "target_snapshot": "versions/1688-07-before.json",
+      "target": "32659eb92766946ffbf6aae3a2502c656cb7791396ed0ecbf5463da858c57270",
+      "result_snapshot": "versions/1688-07-after.json",
+      "result_sha256": "5743e481ebd6b8da698f618dbd221e7ace9dd6fdc22ad5dfc72d33c412db4f8e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "名簿への関係を注に置き、試したその場面で本文を閉じる。",
+      "target_snapshot": "versions/1688-08-before.json",
+      "target": "5743e481ebd6b8da698f618dbd221e7ace9dd6fdc22ad5dfc72d33c412db4f8e",
+      "result_snapshot": "versions/1688-08-after.json",
+      "result_sha256": "956d53fdfdd1a42001711db97423ca12ddd5829c27bcee5e41760845710a1bc8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "列またがりの射手等と出由比浦、令試から次段の境を通読。",
+      "target_snapshot": "versions/1688-09-before.json",
+      "target": "956d53fdfdd1a42001711db97423ca12ddd5829c27bcee5e41760845710a1bc8",
+      "result_snapshot": "versions/1688-09-after.json",
+      "result_sha256": "c480a49bf18a8c4e55a560d1d6c2c3d4173d2011485ad0a20f7c17e917787bcd"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列45字、射芸、十六騎と伝聞、次の十五日境界を原文に戻して再確認。",
+      "target_snapshot": "versions/1688-10-before.json",
+      "target": "c480a49bf18a8c4e55a560d1d6c2c3d4173d2011485ad0a20f7c17e917787bcd",
+      "result_snapshot": "versions/1688-10-after.json",
+      "result_sha256": "c480a49bf18a8c4e55a560d1d6c2c3d4173d2011485ad0a20f7c17e917787bcd"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "放生会",
+      "reading": "ほうじょうえ",
+      "source_id": 14704,
+      "canvas": 649,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/649",
+      "source_snapshot": "references/649.jpg",
+      "source_sha256": "38afabb756998bcab0e5aee5018ca32dda2da830e51ed454b0869dbab53db60a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓ハウジヤウエ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 14704,
+      "canvas": 649,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/649",
+      "source_snapshot": "references/649.jpg",
+      "source_sha256": "38afabb756998bcab0e5aee5018ca32dda2da830e51ed454b0869dbab53db60a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓ヤブサメ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "由比浦",
+      "reading": "ゆいのうら",
+      "source_id": 14705,
+      "canvas": 649,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/649",
+      "source_snapshot": "references/649.jpg",
+      "source_sha256": "38afabb756998bcab0e5aee5018ca32dda2da830e51ed454b0869dbab53db60a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の由比・浦の傍訓ユヒ・ウラ。現代仮名と語のつなぎを採った。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14704,
+      "canvas": 649,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙寅",
+      "reading": "ひのえとら",
+      "source_id": 14704,
+      "canvas": 649,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c480a49bf18a8c4e55a560d1d6c2c3d4173d2011485ad0a20f7c17e917787bcd",
+  "image": {
+    "file": "1688-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "放生会の流鏑馬に先立ち、頼朝は射手たちを連れて由比浦へ出た（由比浦に寄せた想像図）。",
+    "alt": "波打ち際の遠くまで淡い砂浜が広がっている。くらんぽ版『吾妻鏡』第1688話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      649
+    ],
+    "scan_sha256": {
+      "649": "38afabb756998bcab0e5aee5018ca32dda2da830e51ed454b0869dbab53db60a"
+    },
+    "evidence_file": "1688-facsimile-review.md",
+    "evidence_sha256": "b3e0183af24a74c821dabba56b9ddf2f336280e069586963436cf26cf9590ac7",
+    "findings": "649右48頁10・11列。十四日丙寅、放生會流鏑馬射手、由比浦、試面々射藝を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d5b185f87f993b716f7ffeb127ff5dcf3ddd51360ee87b86194f073944c80683",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

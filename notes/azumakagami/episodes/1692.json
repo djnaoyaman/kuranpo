@@ -1,0 +1,223 @@
+{
+  "number": 1692,
+  "title": "頼朝の歯の病、再び",
+  "sections": [
+    {
+      "date": "八月十九日",
+      "heading": "八月十九日",
+      "weather": "辛未",
+      "source_start": 14748,
+      "source_end": 14748,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝の<ruby>歯<rt>は</rt></ruby>の病がまた起きたという。",
+          "source_ids": [
+            14748
+          ],
+          "source_spans": [
+            {
+              "source_id": 14748,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「御歯御労」を歯の病と訳した。",
+    "日付は八月十九日、干支は<ruby>辛未<rt>かのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/651\">底本651コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝の歯の病、再び",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）八月十九日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年八月十九日",
+  "date_label": "建久六年（一一九五）八月十九日",
+  "summary": "頼朝の歯の病がまた起きたという。",
+  "source_start": 14748,
+  "source_end": 14748,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "651右52頁6列の辛未、將軍家、御齒御勞、再發、云云を原順に照合。",
+      "target_snapshot": "versions/1692-01-before.json",
+      "target": "6bdd07d188f2ef06d1c5b62773a82bf027fb764384d3479b6c6cde5192b4d25a",
+      "result_snapshot": "versions/1692-01-after.json",
+      "result_sha256": "6bdd07d188f2ef06d1c5b62773a82bf027fb764384d3479b6c6cde5192b4d25a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "症状を補わず、頼朝の歯の病と発症の反復を一文で伝える。",
+      "target_snapshot": "versions/1692-02-before.json",
+      "target": "6bdd07d188f2ef06d1c5b62773a82bf027fb764384d3479b6c6cde5192b4d25a",
+      "result_snapshot": "versions/1692-02-after.json",
+      "result_sha256": "6fcdb8361fadfe18d8d4db087292994231c5101ed68cdc1878ea8393a7093f90"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "再發を初発と混同せず、前後の病・治療をこの記事の情報に加えない。",
+      "target_snapshot": "versions/1692-03-before.json",
+      "target": "6fcdb8361fadfe18d8d4db087292994231c5101ed68cdc1878ea8393a7093f90",
+      "result_snapshot": "versions/1692-03-after.json",
+      "result_sha256": "6fcdb8361fadfe18d8d4db087292994231c5101ed68cdc1878ea8393a7093f90"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家は既刊の語りに合わせて頼朝と明示。",
+      "target_snapshot": "versions/1692-04-before.json",
+      "target": "6fcdb8361fadfe18d8d4db087292994231c5101ed68cdc1878ea8393a7093f90",
+      "result_snapshot": "versions/1692-04-after.json",
+      "result_sha256": "6c0ec03b30e374ed1914e94f840a8eb2e2d883518363255e3483437eb0b6f847"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十九日辛未と、前の十七日条に二日空くことを確認。",
+      "target_snapshot": "versions/1692-05-before.json",
+      "target": "6c0ec03b30e374ed1914e94f840a8eb2e2d883518363255e3483437eb0b6f847",
+      "result_snapshot": "versions/1692-05-after.json",
+      "result_sha256": "6c0ec03b30e374ed1914e94f840a8eb2e2d883518363255e3483437eb0b6f847"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "再びをまたとし、短い報告の文体に揃えた。",
+      "target_snapshot": "versions/1692-06-before.json",
+      "target": "6c0ec03b30e374ed1914e94f840a8eb2e2d883518363255e3483437eb0b6f847",
+      "result_snapshot": "versions/1692-06-after.json",
+      "result_sha256": "2bd3cce4d41b9ca7dac37707e00735a0a40cf2ceb829b8cfed72026ef8eda6dc"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御齒と御勞の傍訓を本文の歯の病に対応させる。",
+      "target_snapshot": "versions/1692-07-before.json",
+      "target": "2bd3cce4d41b9ca7dac37707e00735a0a40cf2ceb829b8cfed72026ef8eda6dc",
+      "result_snapshot": "versions/1692-07-after.json",
+      "result_sha256": "aa90edfef6589d23b1320af4a0bf01d29d38901eadbc5ef549b650f9e418e40a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "云云に対応するというを文末に保つ。",
+      "target_snapshot": "versions/1692-08-before.json",
+      "target": "aa90edfef6589d23b1320af4a0bf01d29d38901eadbc5ef549b650f9e418e40a",
+      "result_snapshot": "versions/1692-08-after.json",
+      "result_sha256": "320017f3ab2fab50177bc75394d468a17c49fb2a92e221b13be2cadef8cde293"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "見出しと短い本文を通読し、病名や処置を補わないことを確認。",
+      "target_snapshot": "versions/1692-09-before.json",
+      "target": "320017f3ab2fab50177bc75394d468a17c49fb2a92e221b13be2cadef8cde293",
+      "result_snapshot": "versions/1692-09-after.json",
+      "result_sha256": "4798350e135a7b75dbf36c80451ef2a7b2b6388cf6b1e3558a6b75a38c0bc478"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全二十一字、干支、次二十一日条との境界を再検。 底本651コマ右52頁6列の「御齒御勞再發」とデジタル大辞泉「は【歯】」の歯を指す語義を照合し、現代語訳の歯に振り仮名を補った。 訳文の字面、日条、史料範囲を維持し、本文の一箇所にルビを補った。",
+      "target_snapshot": "versions/1692-10-before.json",
+      "target": "4798350e135a7b75dbf36c80451ef2a7b2b6388cf6b1e3558a6b75a38c0bc478",
+      "result_snapshot": "versions/1692-10-after.json",
+      "result_sha256": "0aeb33c47a8e17662e92a0c4b044b967da35ee93fd3b2598c39b91351d9a1198"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14748,
+      "canvas": 651,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛未",
+      "reading": "かのとひつじ",
+      "source_id": 14748,
+      "canvas": 651,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    },
+    {
+      "term": "歯",
+      "reading": "は",
+      "source_id": 14748,
+      "canvas": 651,
+      "source": "https://www.weblio.jp/content/%E6%AD%AF",
+      "source_snapshot": "references/weblio-ha-tooth.html",
+      "source_sha256": "02ca568248083a2a3a974ee2925c02a23d4cfe5bc52ddd423b80e422ae4b9d64",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本651コマ右52頁6列の「御齒御勞再發」とデジタル大辞泉「は【歯】」の歯を指す語義を照合し、現代語訳の歯に振り仮名を補った。",
+      "status": "confirmed",
+      "locations": "本文p-01"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0aeb33c47a8e17662e92a0c4b044b967da35ee93fd3b2598c39b91351d9a1198",
+  "image": {
+    "file": "1692-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼朝の歯の病が再び起きたという（病の記事に寄せた想像図）。",
+    "alt": "木の板の上に、小さな素焼きの器が一つ置かれている。くらんぽ版『吾妻鏡』第1692話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      651
+    ],
+    "scan_sha256": {
+      "651": "3261537cc912b72a4cbdc65f98bb7b4d948da6749dca11d7d054a5a35d045deb"
+    },
+    "evidence_file": "1692-facsimile-review.md",
+    "evidence_sha256": "f9f0d482d0053aac48d58aec0cc5138771ba5faae78dc12f0aa95fbf35953a0c",
+    "findings": "651右52頁6列の辛未、將軍家、御齒御勞、再發、云云を原順に照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3403389ccf38cd5d1c39b6f38f5d42302bf11f4c0a34e3923d8daee095544f0d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

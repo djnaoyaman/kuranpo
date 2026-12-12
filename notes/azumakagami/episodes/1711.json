@@ -1,0 +1,301 @@
+{
+  "number": 1711,
+  "title": "美濃の地頭に所当の催促",
+  "sections": [
+    {
+      "date": "十月十七日",
+      "heading": "十月十七日",
+      "weather": "己巳",
+      "source_start": 14817,
+      "source_end": 14819,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>美濃国<rt>みののくに</rt></ruby>の<ruby>地頭<rt>じとう</rt></ruby>たちが、<ruby>所当<rt>しょとう</rt></ruby>を納めるのは難しいという件で、仰せがあった。早く催促して納めさせるよう、この日、<ruby>相模守<rt>さがみのかみ</rt></ruby><ruby>惟義<rt>これよし</rt></ruby>のもとに指示が送られたという。",
+          "source_ids": [
+            14817,
+            14818,
+            14819
+          ],
+          "source_spans": [
+            {
+              "source_id": 14817,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14818,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14819,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "所当はここでは地頭らが納めるべき負担をいう。刊本の字は「催促」で、比較本は「促」を欠く。",
+    "十月十七日の刊本と国書データベース翻刻の干支は己巳。十一日の壬戌からの暦日の順では戊辰に当たる。",
+    "日付は十月十七日、刊本の干支は<ruby>己巳<rt>つちのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654\">底本654コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>美濃<rt>みの</rt></ruby>の<ruby>地頭<rt>じとう</rt></ruby>に<ruby>所当<rt>しょとう</rt></ruby>の催促",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月十七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月十七日",
+  "date_label": "建久六年（一一九五）十月十七日",
+  "summary": "美濃国の地頭たちの所当について、早く納めさせるよう惟義のもとへ指示が送られた。",
+  "source_start": 14817,
+  "source_end": 14819,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "654右58頁3〜5列で己巳、美濃地頭、所當難濟、催促、相摸守惟義を確認。",
+      "target_snapshot": "versions/1711-01-before.json",
+      "target": "966eed49068ce679da8970d3a1b9b237194ab14ad90eefa327fe8dd6d1b0c66d",
+      "result_snapshot": "versions/1711-01-after.json",
+      "result_sha256": "966eed49068ce679da8970d3a1b9b237194ab14ad90eefa327fe8dd6d1b0c66d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "未納の難しさと、催促の指示を二文にする。",
+      "target_snapshot": "versions/1711-02-before.json",
+      "target": "966eed49068ce679da8970d3a1b9b237194ab14ad90eefa327fe8dd6d1b0c66d",
+      "result_snapshot": "versions/1711-02-after.json",
+      "result_sha256": "2c3115fc721289b9fe0dd92523442b1f8901c9ea2ad4c65cc65d0dd63c7ae381"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "早可令催促進を早く催促して納めさせるとし、納付の実現を記さない。",
+      "target_snapshot": "versions/1711-03-before.json",
+      "target": "2c3115fc721289b9fe0dd92523442b1f8901c9ea2ad4c65cc65d0dd63c7ae381",
+      "result_snapshot": "versions/1711-03-after.json",
+      "result_sha256": "2c3115fc721289b9fe0dd92523442b1f8901c9ea2ad4c65cc65d0dd63c7ae381"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "所当の制度語を注で解き、金額・納期は補わない。",
+      "target_snapshot": "versions/1711-04-before.json",
+      "target": "2c3115fc721289b9fe0dd92523442b1f8901c9ea2ad4c65cc65d0dd63c7ae381",
+      "result_snapshot": "versions/1711-04-after.json",
+      "result_sha256": "2e6634a570493d0fa5bcff55399134f369c4545b05486570ae7351190376400b"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本十七日己巳の見出しと暦順戊辰を併記。",
+      "target_snapshot": "versions/1711-05-before.json",
+      "target": "2e6634a570493d0fa5bcff55399134f369c4545b05486570ae7351190376400b",
+      "result_snapshot": "versions/1711-05-after.json",
+      "result_sha256": "2e6634a570493d0fa5bcff55399134f369c4545b05486570ae7351190376400b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "指示の送り先を相模守惟義のもとにとし、美濃の地頭の所在と区別。",
+      "target_snapshot": "versions/1711-06-before.json",
+      "target": "2e6634a570493d0fa5bcff55399134f369c4545b05486570ae7351190376400b",
+      "result_snapshot": "versions/1711-06-after.json",
+      "result_sha256": "611eadfab853a970edd6788ad001f6dfe80c9a7cacea5c29a4486425735120b5"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原本の催促、比較本の促の欠字、訓点差を確認。",
+      "target_snapshot": "versions/1711-07-before.json",
+      "target": "611eadfab853a970edd6788ad001f6dfe80c9a7cacea5c29a4486425735120b5",
+      "result_snapshot": "versions/1711-07-after.json",
+      "result_sha256": "f2f41c7b4a8ac9d994154ef3fa9989892d313155420eb89adc79d25d3f0736f4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "惟／義の連続、相摸の歴史表記、云云の有無を照合。",
+      "target_snapshot": "versions/1711-08-before.json",
+      "target": "f2f41c7b4a8ac9d994154ef3fa9989892d313155420eb89adc79d25d3f0736f4",
+      "result_snapshot": "versions/1711-08-after.json",
+      "result_sha256": "e3cd4e9c4f333f16f2cbadd751afc9741993f329098ebd7165efab8c90c20830"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文と注を読み返し、催促の指示の範囲を明らかにした。",
+      "target_snapshot": "versions/1711-09-before.json",
+      "target": "e3cd4e9c4f333f16f2cbadd751afc9741993f329098ebd7165efab8c90c20830",
+      "result_snapshot": "versions/1711-09-after.json",
+      "result_sha256": "99e2eab0f1c3f2cc270a0364a3b4e6ddfe899a21aa9c0cb7d5ef115c6fcbd434"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列全字、次二十日条の境界、干支・地名・官職を再確認。",
+      "target_snapshot": "versions/1711-10-before.json",
+      "target": "99e2eab0f1c3f2cc270a0364a3b4e6ddfe899a21aa9c0cb7d5ef115c6fcbd434",
+      "result_snapshot": "versions/1711-10-after.json",
+      "result_sha256": "99e2eab0f1c3f2cc270a0364a3b4e6ddfe899a21aa9c0cb7d5ef115c6fcbd434"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "美濃",
+      "reading": "みの",
+      "source_id": 14817,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同巻の令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "題"
+    },
+    {
+      "term": "美濃国",
+      "reading": "みののくに",
+      "source_id": 14817,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該行の令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "地頭",
+      "reading": "じとう",
+      "source_id": 14817,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヂトウ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "所当",
+      "reading": "しょとう",
+      "source_id": 14817,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本當にタウ、年貢・課役の史料語。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "相模守",
+      "reading": "さがみのかみ",
+      "source_id": 14818,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本相摸守、守にカミと令制国名の慣用読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "惟義",
+      "reading": "これよし",
+      "source_id": 14818,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "惟／義の跨ぎと刊本傍訓コレヨシ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14817,
+      "canvas": 654,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己巳",
+      "reading": "つちのとみ",
+      "source_id": 14817,
+      "canvas": 654,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "99e2eab0f1c3f2cc270a0364a3b4e6ddfe899a21aa9c0cb7d5ef115c6fcbd434",
+  "image": {
+    "file": "1711-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "美濃の地頭に所当を納めさせるよう、相模守惟義へ指示が送られたという（所当の記事に寄せた想像図）。",
+    "alt": "古い戸口の横に、低い空の板棚が見える。くらんぽ版『吾妻鏡』第1711話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      654
+    ],
+    "scan_sha256": {
+      "654": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a"
+    },
+    "evidence_file": "1711-facsimile-review.md",
+    "evidence_sha256": "bca844ff91aef20c003c41cd01677548f11d01bea6f13363b8799318e1574197",
+    "findings": "654右58頁3〜5列で己巳、美濃地頭、所當難濟、催促、相摸守惟義を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b6cd23a1371aecf2d611483828da60cb42dca111b8a480ac390c108f773d7fb3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,419 @@
+{
+  "number": 1709,
+  "title": "箱根山の覚明に、外出を制する書状",
+  "sections": [
+    {
+      "date": "十月十三日",
+      "heading": "十月十三日",
+      "weather": "乙丑",
+      "source_start": 14806,
+      "source_end": 14810,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "亡くなった<ruby>木曽<rt>きそ</rt></ruby><ruby>左馬頭<rt>さまのかみ</rt></ruby><ruby>義仲<rt>よしなか</rt></ruby><ruby>朝臣<rt>あそん</rt></ruby>の<ruby>右筆<rt>ゆうひつ</rt></ruby>に、<ruby>大夫房<rt>たいふぼう</rt></ruby><ruby>覚明<rt>かくめい</rt></ruby>という者がいた。もとは<ruby>南都<rt>なんと</rt></ruby>の学僧である。",
+          "source_ids": [
+            14806,
+            14807
+          ],
+          "source_spans": [
+            {
+              "source_id": 14806,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14807,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "義仲朝臣が討たれた後、元の名に戻って<ruby>信救<rt>しんぐ</rt></ruby><ruby>得業<rt>とくごう</rt></ruby>と称した。",
+          "source_ids": [
+            14807,
+            14808
+          ],
+          "source_spans": [
+            {
+              "source_id": 14807,
+              "start": 13,
+              "end": 21
+            },
+            {
+              "source_id": 14808,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "いま<ruby>箱根山<rt>はこねやま</rt></ruby>に住むと聞き及び、山を離れて鎌倉や近国へ出てはならないという旨の書状が、この日、<ruby>別当<rt>べっとう</rt></ruby>のもとに送られたという。",
+          "source_ids": [
+            14808,
+            14809,
+            14810
+          ],
+          "source_spans": [
+            {
+              "source_id": 14808,
+              "start": 11,
+              "end": 23
+            },
+            {
+              "source_id": 14809,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14810,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "南都は奈良。右筆は文書を読み書きする役。箱根山の別当のもとへ命が伝えられた。",
+    "十月十三日の刊本と国書データベース翻刻の干支は乙丑。十一日の壬戌からの暦日の順では甲子に当たる。",
+    "日付は十月十三日、刊本の干支は<ruby>乙丑<rt>きのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653\">底本653コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>箱根山<rt>はこねやま</rt></ruby>の<ruby>覚明<rt>かくめい</rt></ruby>に、外出を制する書状",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月十三日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月十三日",
+  "date_label": "建久六年（一一九五）十月十三日",
+  "summary": "義仲の右筆だった覚明は、義仲の死後、信救得業と称した。箱根山を出て鎌倉や近国へ行かせぬよう書状が送られた。",
+  "source_start": 14806,
+  "source_end": 14810,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "653左57頁4〜8列、乙丑、覚明と信救得業、箱根山、鎌倉中・近国、宛先を確認。",
+      "target_snapshot": "versions/1709-01-before.json",
+      "target": "4d030dd0f0581d0d15e6fb971f3ab7314c4a050715e4efeebe0f74d054ff87df",
+      "result_snapshot": "versions/1709-01-after.json",
+      "result_sha256": "4d030dd0f0581d0d15e6fb971f3ab7314c4a050715e4efeebe0f74d054ff87df"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "学僧の経歴、義仲の死後と改名、箱根山と書状の三段にする。",
+      "target_snapshot": "versions/1709-02-before.json",
+      "target": "4d030dd0f0581d0d15e6fb971f3ab7314c4a050715e4efeebe0f74d054ff87df",
+      "result_snapshot": "versions/1709-02-after.json",
+      "result_sha256": "b6f2bf9ce729f41f108add3c12d6bef19a31ab1c740369f3f3d1b10161d65666"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "亡くなったのは義仲。覚明が死んだと読まず、元の名に戻ったとする。",
+      "target_snapshot": "versions/1709-03-before.json",
+      "target": "b6f2bf9ce729f41f108add3c12d6bef19a31ab1c740369f3f3d1b10161d65666",
+      "result_snapshot": "versions/1709-03-after.json",
+      "result_sha256": "b6f2bf9ce729f41f108add3c12d6bef19a31ab1c740369f3f3d1b10161d65666"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "右筆の役の意味と南都を短い注にまとめる。",
+      "target_snapshot": "versions/1709-04-before.json",
+      "target": "b6f2bf9ce729f41f108add3c12d6bef19a31ab1c740369f3f3d1b10161d65666",
+      "result_snapshot": "versions/1709-04-after.json",
+      "result_sha256": "13a9f37aca3fd338f0ccf486d6c7487a4dd176dc2da2a8f9df43f38f53b9bfd6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "干支は刊本乙丑を残し、暦日上の甲子を注記。",
+      "target_snapshot": "versions/1709-05-before.json",
+      "target": "13a9f37aca3fd338f0ccf486d6c7487a4dd176dc2da2a8f9df43f38f53b9bfd6",
+      "result_snapshot": "versions/1709-05-after.json",
+      "result_sha256": "13a9f37aca3fd338f0ccf486d6c7487a4dd176dc2da2a8f9df43f38f53b9bfd6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "箱根山の外に出る規制の具体例として鎌倉と近国を記す。",
+      "target_snapshot": "versions/1709-06-before.json",
+      "target": "13a9f37aca3fd338f0ccf486d6c7487a4dd176dc2da2a8f9df43f38f53b9bfd6",
+      "result_snapshot": "versions/1709-06-after.json",
+      "result_sha256": "a30f179cce8837158781ef1d054d3806e76ee15b867378d19e963ed81890052b"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "信救得業の立場と別当の宛先を別の段で保持。",
+      "target_snapshot": "versions/1709-07-before.json",
+      "target": "a30f179cce8837158781ef1d054d3806e76ee15b867378d19e963ed81890052b",
+      "result_snapshot": "versions/1709-07-after.json",
+      "result_sha256": "fc030bdff51b0d829fbaec31a282005a5e86d1f077a4fcac0e69734507e9c8a8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "実際の配流、入山・移動の準備を底本に付け足さない。",
+      "target_snapshot": "versions/1709-08-before.json",
+      "target": "fc030bdff51b0d829fbaec31a282005a5e86d1f077a4fcac0e69734507e9c8a8",
+      "result_snapshot": "versions/1709-08-after.json",
+      "result_sha256": "3f7714277e2a647c55893a1da69dfaed5b829c8395cefae4c063cc196b167477"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三段を通読し、義仲の経歴と書状が同日事件に見えないよう整えた。",
+      "target_snapshot": "versions/1709-09-before.json",
+      "target": "3f7714277e2a647c55893a1da69dfaed5b829c8395cefae4c063cc196b167477",
+      "result_snapshot": "versions/1709-09-after.json",
+      "result_sha256": "00b5ee1fd3b5421855bf94fe94365db2d8130c5009a847d6b2e3c5289c2d171e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列全字、地名・氏名・位職、次の十五日条を再照合。",
+      "target_snapshot": "versions/1709-10-before.json",
+      "target": "00b5ee1fd3b5421855bf94fe94365db2d8130c5009a847d6b2e3c5289c2d171e",
+      "result_snapshot": "versions/1709-10-after.json",
+      "result_sha256": "00b5ee1fd3b5421855bf94fe94365db2d8130c5009a847d6b2e3c5289c2d171e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "箱根山",
+      "reading": "はこねやま",
+      "source_id": 14808,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本筥根山の傍訓ハコネヤマ。",
+      "status": "confirmed",
+      "locations": "題・p-03"
+    },
+    {
+      "term": "覚明",
+      "reading": "かくめい",
+      "source_id": 14807,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓カクメイ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "木曽",
+      "reading": "きそ",
+      "source_id": 14806,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓キソ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "左馬頭",
+      "reading": "さまのかみ",
+      "source_id": 14806,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "既出の馬寮の官称、頭に傍訓カミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義仲",
+      "reading": "よしなか",
+      "source_id": 14806,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨシナカ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "朝臣",
+      "reading": "あそん",
+      "source_id": 14806,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓アソン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "右筆",
+      "reading": "ゆうひつ",
+      "source_id": 14806,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ユウヒツ、武家文書の役。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "大夫房",
+      "reading": "たいふぼう",
+      "source_id": 14807,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本房にボウ、僧の呼称と大夫の標準読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "南都",
+      "reading": "なんと",
+      "source_id": 14807,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ナント。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "信救",
+      "reading": "しんぐ",
+      "source_id": 14808,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓シング。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "得業",
+      "reading": "とくごう",
+      "source_id": 14808,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "学僧の資格名の標準読み、刊本の業にトク。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "別当",
+      "reading": "べっとう",
+      "source_id": 14810,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ベツタウ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14806,
+      "canvas": 653,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙丑",
+      "reading": "きのとうし",
+      "source_id": 14806,
+      "canvas": 653,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "00b5ee1fd3b5421855bf94fe94365db2d8130c5009a847d6b2e3c5289c2d171e",
+  "image": {
+    "file": "1709-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "箱根山に住むと聞いた覚明に、山を離れぬよう書状が送られたという（書状の記事に寄せた想像図）。",
+    "alt": "木々の茂る斜面の先に、灰色の雲がかかった山並みが見える。くらんぽ版『吾妻鏡』第1709話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      653
+    ],
+    "scan_sha256": {
+      "653": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2"
+    },
+    "evidence_file": "1709-facsimile-review.md",
+    "evidence_sha256": "af2fee711a7c3b313e83d79e7c1d4ba892bbb2ec1408f4be1a2be4a9badfe1fc",
+    "findings": "653左57頁4〜8列、乙丑、覚明と信救得業、箱根山、鎌倉中・近国、宛先を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b6cd23a1371aecf2d611483828da60cb42dca111b8a480ac390c108f773d7fb3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

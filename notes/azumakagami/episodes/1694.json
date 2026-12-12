@@ -1,0 +1,249 @@
+{
+  "number": 1694,
+  "title": "頼朝、舟で三崎へ",
+  "sections": [
+    {
+      "date": "八月二十六日",
+      "heading": "八月二十六日",
+      "weather": "戊寅",
+      "source_start": 14751,
+      "source_end": 14753,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "歯の病がいくらかよくなったので、頼朝は舟で海岸沿いを進み、<ruby>三崎<rt>みさき</rt></ruby>へ渡って遊覧した。",
+          "source_ids": [
+            14751,
+            14752
+          ],
+          "source_spans": [
+            {
+              "source_id": 14751,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14752,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "このたび京都から帰って以来、このようなことは初めてだったという。",
+          "source_ids": [
+            14752,
+            14753
+          ],
+          "source_spans": [
+            {
+              "source_id": 14752,
+              "start": 14,
+              "end": 22
+            },
+            {
+              "source_id": 14753,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「聊」を「いくらか」と訳した。八月十九日に再発が記された歯の病について、ここには回復の程度が示される。",
+    "日付は八月二十六日、干支は<ruby>戊寅<rt>つちのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/651\">底本651コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝、舟で<ruby>三崎<rt>みさき</rt></ruby>へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）八月二十六日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年八月二十六日",
+  "date_label": "建久六年（一一九五）八月二十六日",
+  "summary": "歯の病がいくらかよくなった頼朝は、海岸沿いを舟で進み、三崎へ渡った。",
+  "source_start": 14751,
+  "source_end": 14753,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "651右52頁9〜11列の廿六日、齒御勞、聊御平愈、御舟、海浦、三崎、今度を原本照合。",
+      "target_snapshot": "versions/1694-01-before.json",
+      "target": "af54b8bd86a6fad85c5333d39827dd7c071fcc4d53c14710a50c12827b68d2c7",
+      "result_snapshot": "versions/1694-01-after.json",
+      "result_sha256": "af54b8bd86a6fad85c5333d39827dd7c071fcc4d53c14710a50c12827b68d2c7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "舟で進んだ経路と、今回の下向後という付記を二段に分ける。",
+      "target_snapshot": "versions/1694-02-before.json",
+      "target": "af54b8bd86a6fad85c5333d39827dd7c071fcc4d53c14710a50c12827b68d2c7",
+      "result_snapshot": "versions/1694-02-after.json",
+      "result_sha256": "c7f98952a329c714ae3f0824ae9805758f4882d35562aa8540f42628fdf49c5d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "聊の語気を残し、平癒を全快と読まない。京都から帰って以来という限定を守る。",
+      "target_snapshot": "versions/1694-03-before.json",
+      "target": "c7f98952a329c714ae3f0824ae9805758f4882d35562aa8540f42628fdf49c5d",
+      "result_snapshot": "versions/1694-03-after.json",
+      "result_sha256": "c7f98952a329c714ae3f0824ae9805758f4882d35562aa8540f42628fdf49c5d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "経路は海岸沿いを進みとし、船着場・船種・航程を補わない。",
+      "target_snapshot": "versions/1694-04-before.json",
+      "target": "c7f98952a329c714ae3f0824ae9805758f4882d35562aa8540f42628fdf49c5d",
+      "result_snapshot": "versions/1694-04-after.json",
+      "result_sha256": "277f778087ce1542fbaab45c11bf5bbfc8175168bcc9317b43f68f8baa169d01"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二十六日戊寅、先行の歯の再発十九日、次の二十八日を独立記録として点検。",
+      "target_snapshot": "versions/1694-05-before.json",
+      "target": "277f778087ce1542fbaab45c11bf5bbfc8175168bcc9317b43f68f8baa169d01",
+      "result_snapshot": "versions/1694-05-after.json",
+      "result_sha256": "277f778087ce1542fbaab45c11bf5bbfc8175168bcc9317b43f68f8baa169d01"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "頼朝は文脈から補い、遊覧という目的を巡礼に替えない。",
+      "target_snapshot": "versions/1694-06-before.json",
+      "target": "277f778087ce1542fbaab45c11bf5bbfc8175168bcc9317b43f68f8baa169d01",
+      "result_snapshot": "versions/1694-06-after.json",
+      "result_sha256": "a4952e81dd7ce3fca56504ecf5a0fd920162be7ab66814edf3193571e8862305"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前段末の遊覧等と次段の今度の字の境を確認。",
+      "target_snapshot": "versions/1694-07-before.json",
+      "target": "a4952e81dd7ce3fca56504ecf5a0fd920162be7ab66814edf3193571e8862305",
+      "result_snapshot": "versions/1694-07-after.json",
+      "result_sha256": "98f4a2403ceb8a225f0e223e2a65dc425290c7cc892fa7f856531d09ff87a602"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三崎の地名の傍訓を保持し、上洛後初の範囲と云云を訳文に反映。",
+      "target_snapshot": "versions/1694-08-before.json",
+      "target": "98f4a2403ceb8a225f0e223e2a65dc425290c7cc892fa7f856531d09ff87a602",
+      "result_snapshot": "versions/1694-08-after.json",
+      "result_sha256": "9eab60c39b91e4ae09a4b52366503d290b6a2913c4a00cbd71ce2ec382fd42df"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "病状、舟、行先、帰京ではなく京都から帰った後という流れを通読。",
+      "target_snapshot": "versions/1694-09-before.json",
+      "target": "9eab60c39b91e4ae09a4b52366503d290b6a2913c4a00cbd71ce2ec382fd42df",
+      "result_snapshot": "versions/1694-09-after.json",
+      "result_sha256": "86632d48c2a60a64ac93031212ff9844ac2262c366825e068ac24f4322792667"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列の原文範囲、本文二段、紀日、次の荘園記事の始点を再照合。",
+      "target_snapshot": "versions/1694-10-before.json",
+      "target": "86632d48c2a60a64ac93031212ff9844ac2262c366825e068ac24f4322792667",
+      "result_snapshot": "versions/1694-10-after.json",
+      "result_sha256": "86632d48c2a60a64ac93031212ff9844ac2262c366825e068ac24f4322792667"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三崎",
+      "reading": "みさき",
+      "source_id": 14752,
+      "canvas": 651,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/651",
+      "source_snapshot": "references/651.jpg",
+      "source_sha256": "3261537cc912b72a4cbdc65f98bb7b4d948da6749dca11d7d054a5a35d045deb",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ミサキ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14751,
+      "canvas": 651,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊寅",
+      "reading": "つちのえとら",
+      "source_id": 14751,
+      "canvas": 651,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "86632d48c2a60a64ac93031212ff9844ac2262c366825e068ac24f4322792667",
+  "image": {
+    "file": "1694-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼朝は舟で海岸沿いを進み、三崎へ渡って遊覧した（舟行に寄せた想像図）。",
+    "alt": "穏やかな海に木の舟が一そう浮かび、奥に岬のような陸地が続く。くらんぽ版『吾妻鏡』第1694話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      651
+    ],
+    "scan_sha256": {
+      "651": "3261537cc912b72a4cbdc65f98bb7b4d948da6749dca11d7d054a5a35d045deb"
+    },
+    "evidence_file": "1694-facsimile-review.md",
+    "evidence_sha256": "fb09204d279789b6768e8d21416db74d0872574540c6e51fcd66b58c32949435",
+    "findings": "651右52頁9〜11列の廿六日、齒御勞、聊御平愈、御舟、海浦、三崎、今度を原本照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "81f09b75bc481dfb3bdb92c09a1b5114abee5433574288b1d749fb95db5b82b5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

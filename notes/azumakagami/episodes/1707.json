@@ -1,0 +1,257 @@
+{
+  "number": 1707,
+  "title": "貢馬八頭を京へ送る",
+  "sections": [
+    {
+      "date": "十月八日",
+      "heading": "十月八日",
+      "weather": "乙未",
+      "source_start": 14797,
+      "source_end": 14798,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>貢馬<rt>くめ</rt></ruby>八頭が京へ送られた。<ruby>和泉<rt>いずみ</rt></ruby>大拯國守が、その馬を伴っていったという。",
+          "source_ids": [
+            14797,
+            14798
+          ],
+          "source_spans": [
+            {
+              "source_id": 14797,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14798,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本および国書データベース翻刻の日条は「乙未」。前日の戊午と十一日の壬戌に合わせて日を送ると、八日は「己未」に当たる。",
+    "刊本に「和泉大拯國守」とあり、公式標準欄は「和泉大丞國守」。役名・人名の区切りは保留し、「具足」は比較本の「相具」も参照して「馬を伴っていった」とした。",
+    "日付は十月八日、刊本の干支は<ruby>乙未<rt>きのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653\">底本653コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>貢馬<rt>くめ</rt></ruby>八頭を京へ送る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月八日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月八日",
+  "date_label": "建久六年（一一九五）十月八日",
+  "summary": "貢馬八頭が京へ送られた。和泉大拯國守が馬を伴ったという。",
+  "source_start": 14797,
+  "source_end": 14798,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "653右56頁7〜8列で八日乙未、貢馬八疋、京都、大拯國守、具足を見た。",
+      "target_snapshot": "versions/1707-01-before.json",
+      "target": "bcdd7f8883d00f19e4a846e074ed023a2ccdb49a132e6449c46957ae308e6731",
+      "result_snapshot": "versions/1707-01-after.json",
+      "result_sha256": "bcdd7f8883d00f19e4a846e074ed023a2ccdb49a132e6449c46957ae308e6731"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "発送と同行の二文にした。",
+      "target_snapshot": "versions/1707-02-before.json",
+      "target": "bcdd7f8883d00f19e4a846e074ed023a2ccdb49a132e6449c46957ae308e6731",
+      "result_snapshot": "versions/1707-02-after.json",
+      "result_sha256": "352cc5604c7969772e9c1105fb393acc3098d73f9153953e1c89f006c620c5ca"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "馬八頭を維持し、二十日の三頭と区別。",
+      "target_snapshot": "versions/1707-03-before.json",
+      "target": "352cc5604c7969772e9c1105fb393acc3098d73f9153953e1c89f006c620c5ca",
+      "result_snapshot": "versions/1707-03-after.json",
+      "result_sha256": "352cc5604c7969772e9c1105fb393acc3098d73f9153953e1c89f006c620c5ca"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "京都を京とし、具足は相具との対照を記録して馬を伴うと仮訳。",
+      "target_snapshot": "versions/1707-04-before.json",
+      "target": "352cc5604c7969772e9c1105fb393acc3098d73f9153953e1c89f006c620c5ca",
+      "result_snapshot": "versions/1707-04-after.json",
+      "result_sha256": "4991030a3cc69ecd2efa902fd203f51041e03aa2fac1e54fcdeaab114bfee8bd"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刻字乙未・公式乙未を残し、前後暦順の己未を独立注記。",
+      "target_snapshot": "versions/1707-05-before.json",
+      "target": "4991030a3cc69ecd2efa902fd203f51041e03aa2fac1e54fcdeaab114bfee8bd",
+      "result_snapshot": "versions/1707-05-after.json",
+      "result_sha256": "4991030a3cc69ecd2efa902fd203f51041e03aa2fac1e54fcdeaab114bfee8bd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "國守の名乗りや役職を断定せず、原表記から選び足さない。",
+      "target_snapshot": "versions/1707-06-before.json",
+      "target": "4991030a3cc69ecd2efa902fd203f51041e03aa2fac1e54fcdeaab114bfee8bd",
+      "result_snapshot": "versions/1707-06-after.json",
+      "result_sha256": "387f39bd4bc0ffbb785fb52f76fbe9868c45b05d78767b1034f8330da8b66b09"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の拯と標準の丞、和泉の傍訓、具足と相具を別記。",
+      "target_snapshot": "versions/1707-07-before.json",
+      "target": "387f39bd4bc0ffbb785fb52f76fbe9868c45b05d78767b1034f8330da8b66b09",
+      "result_snapshot": "versions/1707-07-after.json",
+      "result_sha256": "03782ef01f1bd3c51269e304ce4211c13ca05d52c1c02b35d210db896baf4857"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "貢馬のクメ、八疋の単位、云云の位置を照合。",
+      "target_snapshot": "versions/1707-08-before.json",
+      "target": "03782ef01f1bd3c51269e304ce4211c13ca05d52c1c02b35d210db896baf4857",
+      "result_snapshot": "versions/1707-08-after.json",
+      "result_sha256": "34129acec83bbe99fb975d22724e43b1d77a1880ccd11e2533ec7dc7f412f41b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文と注を通読して八日の記事に任国・人名の推定は加えない。",
+      "target_snapshot": "versions/1707-09-before.json",
+      "target": "34129acec83bbe99fb975d22724e43b1d77a1880ccd11e2533ec7dc7f412f41b",
+      "result_snapshot": "versions/1707-09-after.json",
+      "result_sha256": "c47d8454eb414770254b6eaa3a638f1d309e6ac39a24e361f4052cae7110b725"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列の全字と次の十一日条を再確認。",
+      "target_snapshot": "versions/1707-10-before.json",
+      "target": "c47d8454eb414770254b6eaa3a638f1d309e6ac39a24e361f4052cae7110b725",
+      "result_snapshot": "versions/1707-10-after.json",
+      "result_sha256": "c47d8454eb414770254b6eaa3a638f1d309e6ac39a24e361f4052cae7110b725"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "貢馬",
+      "reading": "くめ",
+      "source_id": 14797,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓クメ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "和泉",
+      "reading": "いずみ",
+      "source_id": 14797,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓イヅミの現代仮名。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14797,
+      "canvas": 653,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙未",
+      "reading": "きのとひつじ",
+      "source_id": 14797,
+      "canvas": 653,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大拯國守",
+      "reading": null,
+      "source_id": 14797,
+      "canvas": 653,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/653",
+      "source_snapshot": "references/653.jpg",
+      "source_sha256": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本大拯と標準の大丞が異なる。傍訓ゼウ・クニモリを参照し、役名と人名の区切りや読みの採用を保留。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "c47d8454eb414770254b6eaa3a638f1d309e6ac39a24e361f4052cae7110b725",
+  "image": {
+    "file": "1707-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "貢馬八頭が京へ送られ、和泉大拯國守が伴ったという（貢馬に寄せた想像図）。",
+    "alt": "木の低い柵に沿って、土の道が開けている。くらんぽ版『吾妻鏡』第1707話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      653
+    ],
+    "scan_sha256": {
+      "653": "1fbdb7769c4d072faad9c5da8dbe5c53fc36ccccbc6f3988bce42a4ed6cbe8a2"
+    },
+    "evidence_file": "1707-facsimile-review.md",
+    "evidence_sha256": "eee80e1a55260ed5e3725d856e1bfe1637defbaff8f544de03dc21f7c8b74d32",
+    "findings": "653右56頁7〜8列で八日乙未、貢馬八疋、京都、大拯國守、具足を見た。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "34cfcb3e0305f299d0d8da9b2a0fa9fdac4761b1212445572e322077a5cc7245",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

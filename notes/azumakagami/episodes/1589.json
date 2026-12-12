@@ -1,0 +1,243 @@
+{
+  "number": 1589,
+  "title": "季時が京都から戻り、導師下向の予定を伝える",
+  "sections": [
+    {
+      "date": "十二月十三日",
+      "heading": "十二月十三日",
+      "weather": "己巳",
+      "source_start": 14063,
+      "source_end": 14064,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "右京小進の<ruby>季時<rt>すえとき</rt></ruby>が京都から戻った。",
+          "source_ids": [
+            14063
+          ],
+          "source_spans": [
+            {
+              "source_id": 14063,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "御堂供養の導師は、もうこちらに下ることになった、とのことだったという。",
+          "source_ids": [
+            14063,
+            14064
+          ],
+          "source_spans": [
+            {
+              "source_id": 14063,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 14064,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「右京小進」がこの日条の刊本の表記。「右京進」と記す先行の日条と区別した。季時は帰着し、導師は下向の予定が伝わった。",
+    "十二月十三日の干支は<ruby>己巳<rt>つちのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/619\">底本619コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "季時が京都から戻り、導師下向の予定を伝える",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十二月十三日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十二月十三日",
+  "date_label": "建久五年（一一九四）十二月十三日",
+  "summary": "右京小進の季時が京都から帰り、御堂供養の導師がこちらに下ることになったと伝えた。",
+  "source_start": 14063,
+  "source_end": 14064,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "619右95頁10〜11列を実見。十三日己巳、右京小進季時、自京都下著。",
+      "target_snapshot": "versions/1589-01-before.json",
+      "target": "26918353b948d48a9730a56a9c54e69f493874d3fc881018f8f81ea3c0b56519",
+      "result_snapshot": "versions/1589-01-after.json",
+      "result_sha256": "26918353b948d48a9730a56a9c54e69f493874d3fc881018f8f81ea3c0b56519"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "季時の到着と導師の予定を二段にした。",
+      "target_snapshot": "versions/1589-02-before.json",
+      "target": "26918353b948d48a9730a56a9c54e69f493874d3fc881018f8f81ea3c0b56519",
+      "result_snapshot": "versions/1589-02-after.json",
+      "result_sha256": "0bccca84a04e6c5e678965203752ad3200cea5ec7ec75b8bc9f94745b63dbc34"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「御堂／供養」の改列をつないだ。",
+      "target_snapshot": "versions/1589-03-before.json",
+      "target": "0bccca84a04e6c5e678965203752ad3200cea5ec7ec75b8bc9f94745b63dbc34",
+      "result_snapshot": "versions/1589-03-after.json",
+      "result_sha256": "0bccca84a04e6c5e678965203752ad3200cea5ec7ec75b8bc9f94745b63dbc34"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "すでに来た人と今後下向する人を入れ替えなかった。",
+      "target_snapshot": "versions/1589-04-before.json",
+      "target": "0bccca84a04e6c5e678965203752ad3200cea5ec7ec75b8bc9f94745b63dbc34",
+      "result_snapshot": "versions/1589-04-after.json",
+      "result_sha256": "5e2db56536a83b96078f0e604dd2abe4b87a87921e7e03bc35957f73d016f53c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "右京小進と他日条の右京進を比較。",
+      "target_snapshot": "versions/1589-05-before.json",
+      "target": "5e2db56536a83b96078f0e604dd2abe4b87a87921e7e03bc35957f73d016f53c",
+      "result_snapshot": "versions/1589-05-after.json",
+      "result_sha256": "5e2db56536a83b96078f0e604dd2abe4b87a87921e7e03bc35957f73d016f53c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「已可有下向」は、もうこちらへ下ることになったとした。",
+      "target_snapshot": "versions/1589-06-before.json",
+      "target": "5e2db56536a83b96078f0e604dd2abe4b87a87921e7e03bc35957f73d016f53c",
+      "result_snapshot": "versions/1589-06-after.json",
+      "result_sha256": "77c0769137925aa48ba604f155f124ed039dd972cea7bc244f2de9cd51c14720"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "季時スヱトキと己巳を照合。",
+      "target_snapshot": "versions/1589-07-before.json",
+      "target": "77c0769137925aa48ba604f155f124ed039dd972cea7bc244f2de9cd51c14720",
+      "result_snapshot": "versions/1589-07-after.json",
+      "result_sha256": "90472743aab9f6667826c296f8ffdc7bff13e91e67c2ded5fcecf7d0e1c5ac70"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に戻った季時と導師の予定の両方を置いた。",
+      "target_snapshot": "versions/1589-08-before.json",
+      "target": "90472743aab9f6667826c296f8ffdc7bff13e91e67c2ded5fcecf7d0e1c5ac70",
+      "result_snapshot": "versions/1589-08-after.json",
+      "result_sha256": "b22639ac4c75c6e8f73784c0469d22dcbc10147587fecfdac967926bf64b8d83"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "導師の出立の経路・到着日を補わない。",
+      "target_snapshot": "versions/1589-09-before.json",
+      "target": "b22639ac4c75c6e8f73784c0469d22dcbc10147587fecfdac967926bf64b8d83",
+      "result_snapshot": "versions/1589-09-after.json",
+      "result_sha256": "65dca18ec2c156f477d10a4555994a5d3fb4b94e59bcc4d9766c86c53cf1efa5"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "37字と十五日条の先使との境を確認。",
+      "target_snapshot": "versions/1589-10-before.json",
+      "target": "65dca18ec2c156f477d10a4555994a5d3fb4b94e59bcc4d9766c86c53cf1efa5",
+      "result_snapshot": "versions/1589-10-after.json",
+      "result_sha256": "65dca18ec2c156f477d10a4555994a5d3fb4b94e59bcc4d9766c86c53cf1efa5"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "季時",
+      "reading": "すえとき",
+      "source_id": 14063,
+      "canvas": 619,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/619",
+      "source_snapshot": "references/619.jpg",
+      "source_sha256": "978d7693e455f3ad977a8f18875bbb7335f2cd0f02af28c833ab99901788a5d0",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓スヱトキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14063,
+      "canvas": 619,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己巳",
+      "reading": "つちのとみ",
+      "source_id": 14063,
+      "canvas": 619,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "65dca18ec2c156f477d10a4555994a5d3fb4b94e59bcc4d9766c86c53cf1efa5",
+  "image": {
+    "file": "1589-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "右京小進季時が京都から戻ったと伝わる（帰着に寄せた想像図）。",
+    "alt": "土の道の先で、木の敷居と板戸の一部が見える。くらんぽ版『吾妻鏡』第1589話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      619
+    ],
+    "scan_sha256": {
+      "619": "978d7693e455f3ad977a8f18875bbb7335f2cd0f02af28c833ab99901788a5d0"
+    },
+    "evidence_file": "1589-facsimile-review.md",
+    "evidence_sha256": "90cfb6198af1bb143938147d99e5074ac1223de7040df4edd5e62126e4941ead",
+    "findings": "619右95頁10〜11列を実見。十三日己巳、右京小進季時、自京都下著。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6b5265971a8908c1c5eac0ee39baf545bc0178309f791f41ee916fa15f7ae466",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

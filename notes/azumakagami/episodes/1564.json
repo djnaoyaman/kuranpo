@@ -1,0 +1,256 @@
+{
+  "number": 1564,
+  "title": "義兼が日向の薬師堂に参り、歯の平癒を祈る",
+  "sections": [
+    {
+      "date": "十月十八日",
+      "heading": "十月十八日",
+      "weather": "乙亥",
+      "source_start": 13958,
+      "source_end": 13959,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "上総介の<ruby>義兼<rt>よしかね</rt></ruby>が、使いとして日向の<ruby>薬師堂<rt>やくしどう</rt></ruby>にお参りしたという。",
+          "source_ids": [
+            13958,
+            13959
+          ],
+          "source_spans": [
+            {
+              "source_id": 13958,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13959,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "歯のご病気がよくなるよう祈るためだったという。",
+          "source_ids": [
+            13959
+          ],
+          "source_spans": [
+            {
+              "source_id": 13959,
+              "start": 5,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "本文は日向の薬師堂への参詣と、歯の病のための祈りを記す。祈りの次第や病の経過は書かれない。",
+    "十月十八日の干支は<ruby>乙亥<rt>きのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615\">底本615コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "義兼が日向の薬師堂に参り、歯の平癒を祈る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十月十八日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十月十八日",
+  "date_label": "建久五年（一一九四）十月十八日",
+  "summary": "上総介義兼が使いとして日向の薬師堂に参った。歯のご病気の平癒を祈るためだったという。",
+  "source_start": 13958,
+  "source_end": 13959,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "615右87頁1〜2列を実見。十八日乙亥、上総介義兼、御使、日向藥師／堂。",
+      "target_snapshot": "versions/1564-01-before.json",
+      "target": "5ffe6bf8f983ea81ab6d5ee93c441b6a1eef11c58253acc4de4112bc1db1dceb",
+      "result_snapshot": "versions/1564-01-after.json",
+      "result_sha256": "5ffe6bf8f983ea81ab6d5ee93c441b6a1eef11c58253acc4de4112bc1db1dceb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣とその目的を短い二段とした。",
+      "target_snapshot": "versions/1564-02-before.json",
+      "target": "5ffe6bf8f983ea81ab6d5ee93c441b6a1eef11c58253acc4de4112bc1db1dceb",
+      "result_snapshot": "versions/1564-02-after.json",
+      "result_sha256": "053ec2419da54f531bc27e84f89bf0eb582e96eb22323700090cdd1432d566fb"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「爲齒御勞御祈」と二つの云云を確認。",
+      "target_snapshot": "versions/1564-03-before.json",
+      "target": "053ec2419da54f531bc27e84f89bf0eb582e96eb22323700090cdd1432d566fb",
+      "result_snapshot": "versions/1564-03-after.json",
+      "result_sha256": "053ec2419da54f531bc27e84f89bf0eb582e96eb22323700090cdd1432d566fb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「平癒を祈る」趣旨に限り、効験を加えない。",
+      "target_snapshot": "versions/1564-04-before.json",
+      "target": "053ec2419da54f531bc27e84f89bf0eb582e96eb22323700090cdd1432d566fb",
+      "result_snapshot": "versions/1564-04-after.json",
+      "result_sha256": "2412d89cc2dc685e989f28ed8a963c11ca2ebefeb8f76aebe134939f0a4cb621"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十七日の献薬と十八日乙亥の参詣を別記事として確認。",
+      "target_snapshot": "versions/1564-05-before.json",
+      "target": "2412d89cc2dc685e989f28ed8a963c11ca2ebefeb8f76aebe134939f0a4cb621",
+      "result_snapshot": "versions/1564-05-after.json",
+      "result_sha256": "2412d89cc2dc685e989f28ed8a963c11ca2ebefeb8f76aebe134939f0a4cb621"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "祈りの主体を使いとして示し、誰と同行したかは補わない。",
+      "target_snapshot": "versions/1564-06-before.json",
+      "target": "2412d89cc2dc685e989f28ed8a963c11ca2ebefeb8f76aebe134939f0a4cb621",
+      "result_snapshot": "versions/1564-06-after.json",
+      "result_sha256": "fb2ef9157e1f39f0e5d324c5c1f1fd4ca8712afb714c53311fe893a89a3adbdd"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義兼ヨシカヌを現代の名の読みと照合し、薬師堂ヤクシダウを確認。",
+      "target_snapshot": "versions/1564-07-before.json",
+      "target": "fb2ef9157e1f39f0e5d324c5c1f1fd4ca8712afb714c53311fe893a89a3adbdd",
+      "result_snapshot": "versions/1564-07-after.json",
+      "result_sha256": "e67eb06c501ac97a37c87158966a70a04a0f9841a302527d0343d81d2a8db97a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に人と場所、祈りの目的を置いた。",
+      "target_snapshot": "versions/1564-08-before.json",
+      "target": "e67eb06c501ac97a37c87158966a70a04a0f9841a302527d0343d81d2a8db97a",
+      "result_snapshot": "versions/1564-08-after.json",
+      "result_sha256": "26bfe5ad59bac4a64219f12ec6dfdd4b0625860bb2b8c880624edf44051e0c7f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "院名や地名の現代比定、祈祷の儀式を補わない。",
+      "target_snapshot": "versions/1564-09-before.json",
+      "target": "26bfe5ad59bac4a64219f12ec6dfdd4b0625860bb2b8c880624edf44051e0c7f",
+      "result_snapshot": "versions/1564-09-after.json",
+      "result_sha256": "16b22741e45ea063fae895e97c581345c93a21c2f83855dbe4008cfff00b0d0a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全37字と後続廿二日の白鷹の記事を区切った。",
+      "target_snapshot": "versions/1564-10-before.json",
+      "target": "16b22741e45ea063fae895e97c581345c93a21c2f83855dbe4008cfff00b0d0a",
+      "result_snapshot": "versions/1564-10-after.json",
+      "result_sha256": "16b22741e45ea063fae895e97c581345c93a21c2f83855dbe4008cfff00b0d0a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義兼",
+      "reading": "よしかね",
+      "source_id": 13958,
+      "canvas": 615,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615",
+      "source_snapshot": "references/615.jpg",
+      "source_sha256": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヨシカヌを現代の名の読みと照合。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "薬師堂",
+      "reading": "やくしどう",
+      "source_id": 13958,
+      "canvas": 615,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/615",
+      "source_snapshot": "references/615.jpg",
+      "source_sha256": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヤクシダウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13958,
+      "canvas": 615,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙亥",
+      "reading": "きのとい",
+      "source_id": 13958,
+      "canvas": 615,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "16b22741e45ea063fae895e97c581345c93a21c2f83855dbe4008cfff00b0d0a",
+  "image": {
+    "file": "1564-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "義兼が日向の薬師堂に参り、歯の平癒を祈ったと伝わる（堂の想像図）。",
+    "alt": "木立の広がる中に、小さな木造の堂が見える。くらんぽ版『吾妻鏡』第1564話の挿絵",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      615
+    ],
+    "scan_sha256": {
+      "615": "f54db37b9e0538922a0b6f2a9341cad341a73ce0498c1417a0cdb02ae961239d"
+    },
+    "evidence_file": "1564-facsimile-review.md",
+    "evidence_sha256": "99e0a5d0eece034945e89443ddd163c5d37891cfa7e38def6e0858326548b809",
+    "findings": "615右87頁1〜2列を実見。十八日乙亥、上総介義兼、御使、日向藥師／堂。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3d723ed42f945c046b37d5fc2bc9da025e2b4a1b278079f0d84f1ebb9540a9c5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

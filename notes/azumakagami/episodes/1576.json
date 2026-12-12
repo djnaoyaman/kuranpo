@@ -1,0 +1,284 @@
+{
+  "number": 1576,
+  "title": "義兼の曼荼羅が鶴岡の上宮東廊に納められる",
+  "sections": [
+    {
+      "date": "十一月十四日",
+      "heading": "十一月十四日",
+      "weather": "辛丑",
+      "source_start": 14001,
+      "source_end": 14004,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "上総介義兼は、因幡前司の<ruby>広元<rt>ひろもと</rt></ruby>を通じて申し上げた。",
+          "source_ids": [
+            14001
+          ],
+          "source_spans": [
+            {
+              "source_id": 14001,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "きのう供養した<ruby>曼荼羅<rt>まんだら</rt></ruby>は、将軍家のためのご祈禱のものでございます。",
+          "source_ids": [
+            14002
+          ],
+          "source_spans": [
+            {
+              "source_id": 14002,
+              "start": 0,
+              "end": 22
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-03",
+          "html": "そこで、宮寺に奉納するよう、別当法眼の<ruby>円暁<rt>えんきょう</rt></ruby>に仰せがあった。すぐに上宮の東廊に安置されたという。",
+          "source_ids": [
+            14003,
+            14004
+          ],
+          "source_spans": [
+            {
+              "source_id": 14003,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14004,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "前日の供養と、この日の申し上げ、奉納の命、安置を区別した。刊本は命に結ぶ助字が「仍」で、比較本は「乃」。",
+    "十一月十四日の干支は<ruby>辛丑<rt>かのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616\">底本616コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "義兼の曼荼羅が鶴岡の上宮東廊に納められる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十一月十四日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十一月十四日",
+  "date_label": "建久五年（一一九四）十一月十四日",
+  "summary": "義兼は前日に供養した曼荼羅が将軍家のための祈禱であると伝えた。別当に命が下り、曼荼羅は上宮の東廊に納められた。",
+  "source_start": 14001,
+  "source_end": 14004,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "616左90頁8〜11列を実見。十四日辛丑、因幡前司広元経由の申し出、円暁・上宮東廊。",
+      "target_snapshot": "versions/1576-01-before.json",
+      "target": "2a170c2544c46439a67800fda89e5fde00ba1041ce6f590c5e1c95fa080cecbc",
+      "result_snapshot": "versions/1576-01-after.json",
+      "result_sha256": "2a170c2544c46439a67800fda89e5fde00ba1041ce6f590c5e1c95fa080cecbc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "申し出の導入、引用、奉納命から安置へと三段にした。",
+      "target_snapshot": "versions/1576-02-before.json",
+      "target": "2a170c2544c46439a67800fda89e5fde00ba1041ce6f590c5e1c95fa080cecbc",
+      "result_snapshot": "versions/1576-02-after.json",
+      "result_sha256": "0148e51a8120b3b8b97cda091f1cc0af351ade33aef7b0a4f66c7157a7303819"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「申／云」と「也者」で始まりと終わりを確認した。",
+      "target_snapshot": "versions/1576-03-before.json",
+      "target": "0148e51a8120b3b8b97cda091f1cc0af351ade33aef7b0a4f66c7157a7303819",
+      "result_snapshot": "versions/1576-03-after.json",
+      "result_sha256": "0148e51a8120b3b8b97cda091f1cc0af351ade33aef7b0a4f66c7157a7303819"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「昨日」を引用内に置き、当日の安置と同日の供養と誤解させない。",
+      "target_snapshot": "versions/1576-04-before.json",
+      "target": "0148e51a8120b3b8b97cda091f1cc0af351ade33aef7b0a4f66c7157a7303819",
+      "result_snapshot": "versions/1576-04-after.json",
+      "result_sha256": "d42a9395fb32a6e79b05f832a054e1d5c00805c4f0dd72cee0a0bdff576708cb"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「仍」と比較本「乃」、さらに「則」に続く安置を確認。",
+      "target_snapshot": "versions/1576-05-before.json",
+      "target": "d42a9395fb32a6e79b05f832a054e1d5c00805c4f0dd72cee0a0bdff576708cb",
+      "result_snapshot": "versions/1576-05-after.json",
+      "result_sha256": "d42a9395fb32a6e79b05f832a054e1d5c00805c4f0dd72cee0a0bdff576708cb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "祈禱は将軍家のためとし、詳細な願意や供養法は加えない。",
+      "target_snapshot": "versions/1576-06-before.json",
+      "target": "d42a9395fb32a6e79b05f832a054e1d5c00805c4f0dd72cee0a0bdff576708cb",
+      "result_snapshot": "versions/1576-06-after.json",
+      "result_sha256": "d4e5c88f70b208c3c92f36cc25a1e018b5ea5a763135a2f3af52a5f6d34ce522"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "広元、曼荼羅、別当法眼円暁の傍訓を確認。",
+      "target_snapshot": "versions/1576-07-before.json",
+      "target": "d4e5c88f70b208c3c92f36cc25a1e018b5ea5a763135a2f3af52a5f6d34ce522",
+      "result_snapshot": "versions/1576-07-after.json",
+      "result_sha256": "a09dd5c458adf569f1659bcb45d42e1364d4a0fc0d13a7612dc4f4c755e6792b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に納める場所を示し、宮寺への奉納と東廊への安置を区分。",
+      "target_snapshot": "versions/1576-08-before.json",
+      "target": "a09dd5c458adf569f1659bcb45d42e1364d4a0fc0d13a7612dc4f4c755e6792b",
+      "result_snapshot": "versions/1576-08-after.json",
+      "result_sha256": "479ae94643facef54b2ec2ac06fc06dabbb02e7d71c92f5207eddf9c4a0a8672"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "命を受けた相手は円暁であり、安置した手の主などは補わなかった。",
+      "target_snapshot": "versions/1576-09-before.json",
+      "target": "479ae94643facef54b2ec2ac06fc06dabbb02e7d71c92f5207eddf9c4a0a8672",
+      "result_snapshot": "versions/1576-09-after.json",
+      "result_sha256": "1df8c7a7c4c08ca6e90dfebea5900e38dcad4af96b671230a4372ea7dd611f12"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全74字と次の十五日参詣との切れ目を確認。",
+      "target_snapshot": "versions/1576-10-before.json",
+      "target": "1df8c7a7c4c08ca6e90dfebea5900e38dcad4af96b671230a4372ea7dd611f12",
+      "result_snapshot": "versions/1576-10-after.json",
+      "result_sha256": "1df8c7a7c4c08ca6e90dfebea5900e38dcad4af96b671230a4372ea7dd611f12"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 14001,
+      "canvas": 616,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616",
+      "source_snapshot": "references/616.jpg",
+      "source_sha256": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ヒロモト。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "曼荼羅",
+      "reading": "まんだら",
+      "source_id": 14002,
+      "canvas": 616,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616",
+      "source_snapshot": "references/616.jpg",
+      "source_sha256": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓マンダラ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "円暁",
+      "reading": "えんきょう",
+      "source_id": 14003,
+      "canvas": 616,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/616",
+      "source_snapshot": "references/616.jpg",
+      "source_sha256": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヱンケウを現代仮名にした。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14001,
+      "canvas": 616,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛丑",
+      "reading": "かのとうし",
+      "source_id": 14001,
+      "canvas": 616,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "1df8c7a7c4c08ca6e90dfebea5900e38dcad4af96b671230a4372ea7dd611f12",
+  "image": {
+    "file": "1576-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "義兼の曼荼羅は鶴岡の上宮の東廊に安置されたと伝わる（廊の想像図）。",
+    "alt": "長い木の廊下の奥に、布を掛けた低い台が見える。くらんぽ版『吾妻鏡』第1576話の挿絵",
+    "focus_y": 0.49
+  },
+  "scan_verification": {
+    "scans": [
+      616
+    ],
+    "scan_sha256": {
+      "616": "5a7587d5d3a6653662405212e97b97ab73d8ff14f0798416939769d867320f00"
+    },
+    "evidence_file": "1576-facsimile-review.md",
+    "evidence_sha256": "b881322c528dbdb391c08b0c81d6034abe76509c2349d72ceff9ce2ccdee7d1f",
+    "findings": "616左90頁8〜11列を実見。十四日辛丑、因幡前司広元経由の申し出、円暁・上宮東廊。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2df414a34f6349c340741cd5999ce25aed3fa5a46bc97d2b0c40d6631c843f9f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

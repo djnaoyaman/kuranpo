@@ -1,0 +1,277 @@
+{
+  "number": 1583,
+  "title": "武蔵と相模の貢物などが京都へ送られる",
+  "sections": [
+    {
+      "date": "十一月二十六日",
+      "heading": "十一月二十六日",
+      "weather": "甲寅",
+      "source_start": 14028,
+      "source_end": 14029,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "武蔵と相模、両国の貢物などが京都へ送られた。",
+          "source_ids": [
+            14028
+          ],
+          "source_spans": [
+            {
+              "source_id": 14028,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>行政<rt>ゆきまさ</rt></ruby>、<ruby>仲業<rt>なかなり</rt></ruby>、<ruby>実景<rt>さねかげ</rt></ruby>らが奉行を務めた。使いは雑色の<ruby>時沢成里<rt>ときざわなりさと</rt></ruby>だったという。",
+          "source_ids": [
+            14029
+          ],
+          "source_spans": [
+            {
+              "source_id": 14029,
+              "start": 0,
+              "end": 27
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本「相摸」「乃貢」「雜色」をそれぞれ相模、貢物、雑色とした。「雜」は比較欄に「難」の異文がある。刊本の「時澤、成里」は姓と名と取り、九月二日条の清常と区別した。",
+    "刊本の干支「甲寅」を保持した。十一月一日「戊子」からの日数と次月朔日「丁巳」からの逆算では「癸丑」となる。",
+    "十一月二十六日の刊本の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617\">底本617コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "武蔵と相模の貢物などが京都へ送られる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）十一月二十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年十一月二十六日",
+  "date_label": "建久五年（一一九四）十一月二十六日",
+  "summary": "武蔵と相模の貢物などが京都へ送られた。行政、仲業、実景らが奉行を務め、雑色の時沢成里が使いとなった。",
+  "source_start": 14028,
+  "source_end": 14029,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "617左92頁11〜12列を実見。廿六日甲寅、武藏・相摸、乃貢、京都。",
+      "target_snapshot": "versions/1583-01-before.json",
+      "target": "2485c88b9a1084533f5bb7f69f15de74efc3c5561577ec0048f91812540155ad",
+      "result_snapshot": "versions/1583-01-after.json",
+      "result_sha256": "2485c88b9a1084533f5bb7f69f15de74efc3c5561577ec0048f91812540155ad"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "貢物の送付、奉行と使者を二段にした。",
+      "target_snapshot": "versions/1583-02-before.json",
+      "target": "2485c88b9a1084533f5bb7f69f15de74efc3c5561577ec0048f91812540155ad",
+      "result_snapshot": "versions/1583-02-after.json",
+      "result_sha256": "685eac303a6c7d281057fb6cfe16196f82c1fe110859dc36e505373d381ab4bb"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三名の後の等と、「御使、雜色時澤、成里」の刻字を確認。",
+      "target_snapshot": "versions/1583-03-before.json",
+      "target": "685eac303a6c7d281057fb6cfe16196f82c1fe110859dc36e505373d381ab4bb",
+      "result_snapshot": "versions/1583-03-after.json",
+      "result_sha256": "685eac303a6c7d281057fb6cfe16196f82c1fe110859dc36e505373d381ab4bb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "乃貢の品目の内訳は見えないため、貢物などとした。",
+      "target_snapshot": "versions/1583-04-before.json",
+      "target": "685eac303a6c7d281057fb6cfe16196f82c1fe110859dc36e505373d381ab4bb",
+      "result_snapshot": "versions/1583-04-after.json",
+      "result_sha256": "9c8313b73b3f1b2edee8016e1cd2c121c1ad798cd9080ed3def0f31296d1de33"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「雜」の比較異文「難」と、先の日条の時澤清常とを確認。",
+      "target_snapshot": "versions/1583-05-before.json",
+      "target": "9c8313b73b3f1b2edee8016e1cd2c121c1ad798cd9080ed3def0f31296d1de33",
+      "result_snapshot": "versions/1583-05-after.json",
+      "result_sha256": "9c8313b73b3f1b2edee8016e1cd2c121c1ad798cd9080ed3def0f31296d1de33"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "使いを時沢成里とし、奉行らと別の文にした。",
+      "target_snapshot": "versions/1583-06-before.json",
+      "target": "9c8313b73b3f1b2edee8016e1cd2c121c1ad798cd9080ed3def0f31296d1de33",
+      "result_snapshot": "versions/1583-06-after.json",
+      "result_sha256": "d1a2dd0f85fe9c59517ddf2be5a2bcba222c01ffdda6dc71e5fa1d7832946afe"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "行政、仲業、実景、時沢成里の傍訓を照合。",
+      "target_snapshot": "versions/1583-07-before.json",
+      "target": "d1a2dd0f85fe9c59517ddf2be5a2bcba222c01ffdda6dc71e5fa1d7832946afe",
+      "result_snapshot": "versions/1583-07-after.json",
+      "result_sha256": "5f0ac7bf5686580560a9bc72a835bd64c31a04417dc0bc7ecb79a6499cba6459"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "甲寅の刻字は保ち、十一月小の配当癸丑は注に回した。",
+      "target_snapshot": "versions/1583-08-before.json",
+      "target": "5f0ac7bf5686580560a9bc72a835bd64c31a04417dc0bc7ecb79a6499cba6459",
+      "result_snapshot": "versions/1583-08-after.json",
+      "result_sha256": "e865a328a3a05f58722f82731960cc9b16b922f886e9df98c333ce4200b69ca3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時沢・成里を姓と名と読む扱いを注に明示した。",
+      "target_snapshot": "versions/1583-09-before.json",
+      "target": "e865a328a3a05f58722f82731960cc9b16b922f886e9df98c333ce4200b69ca3",
+      "result_snapshot": "versions/1583-09-after.json",
+      "result_sha256": "1103a6616a92aa0876c52bf559e88f074f90f2c878834b7fd765b84c59e6af8b"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "50字と、次の廿七日の寺社修復を別記事として照合。",
+      "target_snapshot": "versions/1583-10-before.json",
+      "target": "1103a6616a92aa0876c52bf559e88f074f90f2c878834b7fd765b84c59e6af8b",
+      "result_snapshot": "versions/1583-10-after.json",
+      "result_sha256": "1103a6616a92aa0876c52bf559e88f074f90f2c878834b7fd765b84c59e6af8b"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 14029,
+      "canvas": 617,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617",
+      "source_snapshot": "references/617.jpg",
+      "source_sha256": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ユキマサ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "仲業",
+      "reading": "なかなり",
+      "source_id": 14029,
+      "canvas": 617,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617",
+      "source_snapshot": "references/617.jpg",
+      "source_sha256": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ナカナリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "実景",
+      "reading": "さねかげ",
+      "source_id": 14029,
+      "canvas": 617,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617",
+      "source_snapshot": "references/617.jpg",
+      "source_sha256": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓サネカゲ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "時沢成里",
+      "reading": "ときざわなりさと",
+      "source_id": 14029,
+      "canvas": 617,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/617",
+      "source_snapshot": "references/617.jpg",
+      "source_sha256": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキザワ・ナリサト。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14028,
+      "canvas": 617,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 14028,
+      "canvas": 617,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "1103a6616a92aa0876c52bf559e88f074f90f2c878834b7fd765b84c59e6af8b",
+  "image": {
+    "file": "1583-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "武蔵と相模の貢物などが京都へ送られた（荷支度の想像図）。",
+    "alt": "木製の低い腰掛けの脇に、縄でまとめられた無地の荷がある。くらんぽ版『吾妻鏡』第1583話の挿絵",
+    "focus_y": 0.51
+  },
+  "scan_verification": {
+    "scans": [
+      617
+    ],
+    "scan_sha256": {
+      "617": "9ff7d0f7c537527cb7e823dd9ed81ec24ef41674552e0bd1d91cd255bcf08e44"
+    },
+    "evidence_file": "1583-facsimile-review.md",
+    "evidence_sha256": "1567f4a600131aa8c507e8c8441f960c46a62a708d117ee4ca420d12e7bf4b95",
+    "findings": "617左92頁11〜12列を実見。廿六日甲寅、武藏・相摸、乃貢、京都。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d44ecd08a861882f54ae4ebb8e2d9cd6cb4b979d26b46dac4dbee2f478c00eed",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,313 @@
+{
+  "number": 1331,
+  "title": "公佐の訴えに頼朝が答える",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年九月五日",
+  "date_label": "建久三年（一一九二）九月五日",
+  "summary": "右馬権頭の公佐が除籍を訴え、書き付けを求めた。頼朝はたやすく取り次ぐことはできないと答えた。",
+  "source_start": 12705,
+  "source_end": 12708,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "九月五日",
+      "heading": "九月五日",
+      "weather": "甲戌",
+      "source_start": 12705,
+      "source_end": 12708,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "右馬<ruby>権頭<rt>ごんのかみ</rt></ruby>の<ruby>公佐<rt>きんすけ</rt></ruby><ruby>朝臣<rt>あそん</rt></ruby>が書状を差し出した。先月二十日に<ruby>讒言<rt>ざんげん</rt></ruby>で籍を除かれたが、自分にはとががない。一筆をいただき、訴え申し上げたいという。",
+          "source_ids": [
+            12705,
+            12706
+          ],
+          "source_spans": [
+            {
+              "source_id": 12705,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 12706,
+              "start": 0,
+              "end": 27
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>頼朝<rt>よりとも</rt></ruby>は答えた。たとえ讒言する者でも、まったくの作り事で天皇のお耳に入れることはできない。内々に怠ったことがあったのは、間違いないのではないか。",
+          "source_ids": [
+            12707,
+            12708
+          ],
+          "source_spans": [
+            {
+              "source_id": 12707,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 12708,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "親しい間柄だからといって、たやすく取り次ぐことはできない、との仰せだったという。",
+          "source_ids": [
+            12708
+          ],
+          "source_spans": [
+            {
+              "source_id": 12708,
+              "start": 8,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「依令讒口」、公式翻刻の校異には「令」に対して「人之」とある。「讒口」は人を悪く告げ口すること。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/559\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>",
+    "「一行」はここでは、訴えの取り次ぎを求めて願い出た短い書き付け。除かれた籍の制度や、訴えのその後はこの条に記されない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/559\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）九月五日",
+  "title_html": "<ruby>公佐<rt>きんすけ</rt></ruby>の訴えに<ruby>頼朝<rt>よりとも</rt></ruby>が答える",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "224e39b30ed141f4d3b3939468e05d7106c6a62ee7a204688d22d00ff8d69084",
+      "target_snapshot": "versions/1331-01-before.json",
+      "result_sha256": "224e39b30ed141f4d3b3939468e05d7106c6a62ee7a204688d22d00ff8d69084",
+      "result_snapshot": "versions/1331-01-after.json",
+      "findings": "559コマ右100頁2〜5列の全4列95字を照合。五日甲戌、去月廿から次列の日、後続十一日庚辰との切れ目を確認した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "224e39b30ed141f4d3b3939468e05d7106c6a62ee7a204688d22d00ff8d69084",
+      "target_snapshot": "versions/1331-02-before.json",
+      "result_sha256": "db28fc02e1c9ac683e8c3e157c3ac72ef7d3a688eb0a34567f02f8648c095b0c",
+      "result_snapshot": "versions/1331-02-after.json",
+      "findings": "書状を出した事実から、公佐自身の主張を分けた。先月二十日の去月廿日と一行の要求を戻した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "db28fc02e1c9ac683e8c3e157c3ac72ef7d3a688eb0a34567f02f8648c095b0c",
+      "target_snapshot": "versions/1331-03-before.json",
+      "result_sha256": "db28fc02e1c9ac683e8c3e157c3ac72ef7d3a688eb0a34567f02f8648c095b0c",
+      "result_snapshot": "versions/1331-03-after.json",
+      "findings": "公佐朝臣が差し出す書状、前月二十日の除籍、とががないとの言い分、一筆を求める末尾までを区分した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "db28fc02e1c9ac683e8c3e157c3ac72ef7d3a688eb0a34567f02f8648c095b0c",
+      "target_snapshot": "versions/1331-04-before.json",
+      "result_sha256": "48aa3638a2b9b42a0e52c6426384ad6f966b36c6b9483d11cc005314aa8c9b90",
+      "result_snapshot": "versions/1331-04-after.json",
+      "findings": "「仰云」の応答を公佐の書状と切り分けた。天聴と無異儀歟を、断定の種類が伝わるように言い換えた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "48aa3638a2b9b42a0e52c6426384ad6f966b36c6b9483d11cc005314aa8c9b90",
+      "target_snapshot": "versions/1331-05-before.json",
+      "result_sha256": "48aa3638a2b9b42a0e52c6426384ad6f966b36c6b9483d11cc005314aa8c9b90",
+      "result_snapshot": "versions/1331-05-after.json",
+      "findings": "天聴に届くという話と、内々の懈緩について問いかける文を区別した。親眤を理由に取り次がないという結びに続く。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "48aa3638a2b9b42a0e52c6426384ad6f966b36c6b9483d11cc005314aa8c9b90",
+      "target_snapshot": "versions/1331-06-before.json",
+      "result_sha256": "2a2f030e6a4bc3095ebd7c1b7276bae5b2da9b73b6ca8c2345c4b11cd23af33d",
+      "result_snapshot": "versions/1331-06-after.json",
+      "findings": "執申の対象を奏達の取り次ぎとして訳した。末尾小字云云を伝聞として残した。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2a2f030e6a4bc3095ebd7c1b7276bae5b2da9b73b6ca8c2345c4b11cd23af33d",
+      "target_snapshot": "versions/1331-07-before.json",
+      "result_sha256": "2a2f030e6a4bc3095ebd7c1b7276bae5b2da9b73b6ca8c2345c4b11cd23af33d",
+      "result_snapshot": "versions/1331-07-after.json",
+      "findings": "原字「依令讒口」と比較本の「人之」の差を底本と訳注に保存。賜一行を簡単な書き付けとして読者向けに補った。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2a2f030e6a4bc3095ebd7c1b7276bae5b2da9b73b6ca8c2345c4b11cd23af33d",
+      "target_snapshot": "versions/1331-08-before.json",
+      "result_sha256": "3a60a22c954561aca5c7dc6947c0ba6bc903550dacaddf5faa761ddfe0ba9af2",
+      "result_snapshot": "versions/1331-08-after.json",
+      "findings": "刊本傍訓と既刊を参照して権頭、公佐、朝臣、讒言、頼朝にルビを付けた。讒口の原字と令・人之は訳注へ移した。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3a60a22c954561aca5c7dc6947c0ba6bc903550dacaddf5faa761ddfe0ba9af2",
+      "target_snapshot": "versions/1331-09-before.json",
+      "result_sha256": "9a77d407c1d7a515a3c471930ec35c08c50707c897f8469740a96d36cd56ecb1",
+      "result_snapshot": "versions/1331-09-after.json",
+      "findings": "音読して書状と応答の区別を明確にした。取り次ぎを拒む結句を質問調の前段から分けた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9a77d407c1d7a515a3c471930ec35c08c50707c897f8469740a96d36cd56ecb1",
+      "target_snapshot": "versions/1331-10-before.json",
+      "result_sha256": "9a77d407c1d7a515a3c471930ec35c08c50707c897f8469740a96d36cd56ecb1",
+      "result_snapshot": "versions/1331-10-after.json",
+      "findings": "隔離した正式生成器で原文4列・第四章・建久三年九月五日・段落ID・前後リンクを確認。末尾の伝聞が公佐の訴えと混同されないことを再確認。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12705,
+      "canvas": 559,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻十二の年記と既刊の元号辞典。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "権頭",
+      "reading": "ごんのかみ",
+      "source_id": 12705,
+      "canvas": 559,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/559",
+      "source_snapshot": "references/559.jpg",
+      "source_sha256": "3dc9de69a68b101278d63cea7562e4d6244a4c6e62d81d5316483e56705b5bfc",
+      "reading_basis": "「權頭」にかかる刊本傍訓ゴンノカミ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "公佐",
+      "reading": "きんすけ",
+      "source_id": 12705,
+      "canvas": 559,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/559",
+      "source_snapshot": "references/559.jpg",
+      "source_sha256": "3dc9de69a68b101278d63cea7562e4d6244a4c6e62d81d5316483e56705b5bfc",
+      "reading_basis": "当該人名の刊本傍訓キンスケ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "朝臣",
+      "reading": "あそん",
+      "source_id": 12705,
+      "canvas": 559,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/559",
+      "source_snapshot": "references/559.jpg",
+      "source_sha256": "3dc9de69a68b101278d63cea7562e4d6244a4c6e62d81d5316483e56705b5bfc",
+      "reading_basis": "朝臣の刊本傍訓アソン。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "讒言",
+      "reading": "ざんげん",
+      "source_id": 12706,
+      "canvas": 559,
+      "source": "https://kotobank.jp/word/%E8%AE%92%E8%A8%80",
+      "source_snapshot": "references/zangen.html",
+      "source_sha256": "e87a8e0779d7925cd4f5bf0727fe9936390453659136018cd8734311f15a873f",
+      "reading_basis": "讒口を現代語の讒言に移した。第704話の読みに使った辞典の同項目を再照合した。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 12707,
+      "canvas": 559,
+      "source": "https://kotobank.jp/word/%E6%BA%90%E9%A0%BC%E6%9C%9D",
+      "source_snapshot": "references/yoritomo.html",
+      "source_sha256": "c7295873f76d910e6b7ee48109c24c52225b17eab0b4f1084bd0a4d2b032f3b5",
+      "reading_basis": "巻十二建久三年の幕下・将軍家。第704話の人物項目で使った事典見出しを参照。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9a77d407c1d7a515a3c471930ec35c08c50707c897f8469740a96d36cd56ecb1",
+  "image": {
+    "file": "1331-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "書状を差し出す（想像図）",
+    "alt": "板敷きで、衣の袖から伸びた手が、白い紙をもう一人に差し出している。",
+    "focus_y": 0.55,
+    "caption_html": "書状を差し出す（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      559
+    ],
+    "scan_sha256": {
+      "559": "3dc9de69a68b101278d63cea7562e4d6244a4c6e62d81d5316483e56705b5bfc"
+    },
+    "evidence_file": "1331-facsimile-review.md",
+    "evidence_sha256": "02cc7b1678c5b0dc2009823938c4c6289d32e9d0fad67a3935a2f2cb318f4187",
+    "findings": "559コマ右100頁2〜5列の全4列95字を照合。五日甲戌、去月廿から次列の日、後続十一日庚辰との切れ目を確認した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "4794517ed65745575ac85e74df79038b885066a57b68401161a91188d146a4aa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12705,
+    "source_excerpt": "公佐朝臣、献書状",
+    "source_spans": [
+      {
+        "source_id": 12705,
+        "start": 10,
+        "end": 18
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/559",
+    "scene": "公佐の書状が差し出された想像図。書状と受け取りを表し、人物の顔や書状の本文、除籍の様子は創作しない。",
+    "historical_scope": "底本の日条に出る役目・物品・動作を根拠とし、建物・人物の肖像は未特定。",
+    "status": "illustration_not_started"
+  }
+}

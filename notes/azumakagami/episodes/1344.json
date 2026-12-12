@@ -1,0 +1,282 @@
+{
+  "number": 1344,
+  "title": "貢馬五頭を都へ送る",
+  "source_volume": 12,
+  "physical_book": 8,
+  "chapter": 4,
+  "period": "巻12・建久三年十一月十五日",
+  "date_label": "建久三年（一一九二）十一月十五日",
+  "summary": "献上する馬五頭が都へ向かった。御厩の舎人、家重が付き添ったと伝える。",
+  "source_start": 12775,
+  "source_end": 12776,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "十一月十五日",
+      "heading": "十一月十五日",
+      "weather": "甲申",
+      "source_start": 12775,
+      "source_end": 12776,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "献上する馬五頭が都へ上った。<ruby>御厩<rt>おんうまや</rt></ruby>の<ruby>舎人<rt>とねり</rt></ruby>、<ruby>家重<rt>いえしげ</rt></ruby>が付き添ったという。",
+          "source_ids": [
+            12775,
+            12776
+          ],
+          "source_spans": [
+            {
+              "source_id": 12775,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 12776,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の干支は<ruby>甲申<rt>きのえさる</rt></ruby>。<ruby>貢馬<rt>くめ</rt></ruby>は献上する馬。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/561\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>",
+    "刊本は<ruby>家重<rt>いえしげ</rt></ruby>と刻み「イヱシゲ」と傍訓を付す。公式標準欄の表記は「宗重」。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/561\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>",
+    "刊本では「相」「具」が頁をまたぐ。「具」の後に、比較本に見える「之」はない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/561\">底本</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>三年（一一九二）十一月十五日",
+  "title_html": "<ruby>貢馬<rt>くめ</rt></ruby>五頭を都へ送る",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9f0601149149a2b1f4ba9fedeef04740aefab2093e1f242c07b39190f8d6ea88",
+      "target_snapshot": "versions/1344-01-before.json",
+      "result_sha256": "9f0601149149a2b1f4ba9fedeef04740aefab2093e1f242c07b39190f8d6ea88",
+      "result_snapshot": "versions/1344-01-after.json",
+      "findings": "561コマ左105頁12列から562コマ右106頁1列、2列26字。上洛、家重、相具、小字云云まで確認。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "9f0601149149a2b1f4ba9fedeef04740aefab2093e1f242c07b39190f8d6ea88",
+      "target_snapshot": "versions/1344-02-before.json",
+      "result_sha256": "c6ff9ba3f5dfaf79b75b11c193a8ae265848434d1f3fb609f420517e955bf2ec",
+      "result_snapshot": "versions/1344-02-after.json",
+      "findings": "最初に馬五頭の移動を置き、次に付き添った人物を述べた。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c6ff9ba3f5dfaf79b75b11c193a8ae265848434d1f3fb609f420517e955bf2ec",
+      "target_snapshot": "versions/1344-03-before.json",
+      "result_sha256": "c6ff9ba3f5dfaf79b75b11c193a8ae265848434d1f3fb609f420517e955bf2ec",
+      "result_snapshot": "versions/1344-03-after.json",
+      "findings": "12775の刻字は家重、傍訓イヱシゲ。公式標準欄の宗重と分け、加藤の家重・いえしげも照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c6ff9ba3f5dfaf79b75b11c193a8ae265848434d1f3fb609f420517e955bf2ec",
+      "target_snapshot": "versions/1344-04-before.json",
+      "result_sha256": "e0db45ff0c61a3c289c3a185bd914e674a0113cbd871ef653ef32bf011cac8f2",
+      "result_snapshot": "versions/1344-04-after.json",
+      "findings": "御厩と舎人の関係を示し、翻刻標準欄の宗重ではなく刻字の家重を保った。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e0db45ff0c61a3c289c3a185bd914e674a0113cbd871ef653ef32bf011cac8f2",
+      "target_snapshot": "versions/1344-05-before.json",
+      "result_sha256": "e0db45ff0c61a3c289c3a185bd914e674a0113cbd871ef653ef32bf011cac8f2",
+      "result_snapshot": "versions/1344-05-after.json",
+      "findings": "十一月十五日甲申。貢馬は五疋、付き添うのは家重。馬の種類や献上先の個人名を書き足さない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "e0db45ff0c61a3c289c3a185bd914e674a0113cbd871ef653ef32bf011cac8f2",
+      "target_snapshot": "versions/1344-06-before.json",
+      "result_sha256": "5aff4addc62cc10bae87352268897c93427d311637aff210de7025be5dae06c0",
+      "result_snapshot": "versions/1344-06-after.json",
+      "findings": "「上洛」の向き先と奉納の意味が明確になるよう短くした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5aff4addc62cc10bae87352268897c93427d311637aff210de7025be5dae06c0",
+      "target_snapshot": "versions/1344-07-before.json",
+      "result_sha256": "5aff4addc62cc10bae87352268897c93427d311637aff210de7025be5dae06c0",
+      "result_snapshot": "versions/1344-07-after.json",
+      "findings": "12775末の相と12776頭の具が一語をなす。刊本にはその後の「之」がない。比較本との違いを訳注に分ける。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "5aff4addc62cc10bae87352268897c93427d311637aff210de7025be5dae06c0",
+      "target_snapshot": "versions/1344-08-before.json",
+      "result_sha256": "6f7f8e15ec761a6370a6b9138f7ebe83f63ada51e7f569d563402045210fb9c0",
+      "result_snapshot": "versions/1344-08-after.json",
+      "findings": "当該傍訓と同日比較訓を照合し、御厩、舎人と家重に読みを添えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6f7f8e15ec761a6370a6b9138f7ebe83f63ada51e7f569d563402045210fb9c0",
+      "target_snapshot": "versions/1344-09-before.json",
+      "result_sha256": "2a7670c574228c5b61bad6eedb733fd2f4638fdb7572958675ae1bd7071ac1f7",
+      "result_snapshot": "versions/1344-09-after.json",
+      "findings": "通読し、舎人という役と人名を短い同格表現にした。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "2a7670c574228c5b61bad6eedb733fd2f4638fdb7572958675ae1bd7071ac1f7",
+      "target_snapshot": "versions/1344-10-before.json",
+      "result_sha256": "2a7670c574228c5b61bad6eedb733fd2f4638fdb7572958675ae1bd7071ac1f7",
+      "result_snapshot": "versions/1344-10-after.json",
+      "findings": "26字、一段落、章4、五頭と家重、頁をまたぐ語、次の廿日己丑12777、全ルビを再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 12775,
+      "canvas": 561,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/kenkyu-dictionary.html",
+      "source_sha256": "c25dc7fddb1c3dedd31dda6d036ef021aad1c0d2c2be0e987ef5ee547ff00447",
+      "reading_basis": "巻の年記と元号辞典。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "甲申",
+      "reading": "きのえさる",
+      "source_id": 12775,
+      "canvas": 561,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "reading_basis": "刊本のキノヱと国立国会図書館の六十干支表。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "貢馬",
+      "reading": "くめ",
+      "source_id": 12775,
+      "canvas": 561,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/kato-119211.html",
+      "source_sha256": "7a8c191a77314c85202c53ca50daa1b1e817a8e572a9962cd7c14e604c4191fd",
+      "reading_basis": "刊本のクメと同日比較訓くめ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "御厩",
+      "reading": "おんうまや",
+      "source_id": 12775,
+      "canvas": 561,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/561",
+      "source_snapshot": "references/561.jpg",
+      "source_sha256": "ec35fe7a8335a9cffc003c1caf36edf6aa60ff73061ff3b7425dfc6a99cac790",
+      "reading_basis": "刊本のヲン・ムマヤを採用。比較訓は御厩舎人に『みんまやのとねり』。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "舎人",
+      "reading": "とねり",
+      "source_id": 12775,
+      "canvas": 561,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/kato-119211.html",
+      "source_sha256": "7a8c191a77314c85202c53ca50daa1b1e817a8e572a9962cd7c14e604c4191fd",
+      "reading_basis": "刊本のドネリと公式標準欄『御厩舎人』、同日比較訓のみんまやのとねりを照合。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    },
+    {
+      "term": "家重",
+      "reading": "いえしげ",
+      "source_id": 12775,
+      "canvas": 561,
+      "source": "https://adumakagami.web.fc2.com/aduma12-11.htm",
+      "source_snapshot": "references/kato-119211.html",
+      "source_sha256": "7a8c191a77314c85202c53ca50daa1b1e817a8e572a9962cd7c14e604c4191fd",
+      "reading_basis": "刊本傍訓イヱシゲ、当該文字は家。比較訓も家重・いえしげ。",
+      "checked_at": "2026-12-10",
+      "status": "confirmed"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "2a7670c574228c5b61bad6eedb733fd2f4638fdb7572958675ae1bd7071ac1f7",
+  "image": {
+    "file": "1344-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "都へ向かう貢馬五頭（想像図）",
+    "alt": "山裾の道を、一人の付き添いと馬五頭が歩く。",
+    "focus_y": 0.55,
+    "caption_html": "都へ向かう貢馬五頭（想像図）"
+  },
+  "scan_verification": {
+    "scans": [
+      561,
+      562
+    ],
+    "scan_sha256": {
+      "561": "ec35fe7a8335a9cffc003c1caf36edf6aa60ff73061ff3b7425dfc6a99cac790",
+      "562": "c53e9ddf11c086d7415d83e2a8833601fc3aca7d40a4db3d08ab6ac10ecb22ec"
+    },
+    "evidence_file": "1344-facsimile-review.md",
+    "evidence_sha256": "46fe0112d75de30d30b761f1bebb4262a2c7b2735640f8db41e683eaa0f2407b",
+    "findings": "561コマ左105頁12列から562コマ右106頁1列、2列26字。上洛、家重、相具、小字云云まで確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9a3e66f21623333b993f7a18041b3566aca76ba0dc791e6b96cfe33a6228446c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 12775,
+    "source_excerpt": "貢馬五疋上洛",
+    "source_spans": [
+      {
+        "source_id": 12775,
+        "start": 7,
+        "end": 13
+      }
+    ],
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/561",
+    "scene": "都へ向かう貢馬五頭を道の緩い曲がりに配置する想像図。家重は人影程度にとどめ、馬の毛色、届け先、実際の道筋は特定しない。",
+    "historical_scope": "底本の日条に出る役目・物品・動作を根拠とし、建物・人物の肖像は未特定。",
+    "status": "illustration_not_started"
+  }
+}

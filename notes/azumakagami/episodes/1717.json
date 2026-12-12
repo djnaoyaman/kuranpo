@@ -1,0 +1,250 @@
+{
+  "number": 1717,
+  "title": "十一月一日、頼朝が鶴岡に参る",
+  "sections": [
+    {
+      "date": "十一月一日",
+      "heading": "十一月一日",
+      "weather": "壬午",
+      "source_start": 14830,
+      "source_end": 14831,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十一月小（二十九日ある月）。",
+          "source_ids": [
+            14830
+          ],
+          "source_spans": [
+            {
+              "source_id": 14830,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "頼朝は<ruby>鶴岡八幡宮<rt>つるがおかはちまんぐう</rt></ruby>に参ったという。",
+          "source_ids": [
+            14831
+          ],
+          "source_spans": [
+            {
+              "source_id": 14831,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「十一月小」と日条を別の列に置く。",
+    "日付は十一月一日、干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654\">底本654コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "十一月一日、頼朝が<ruby>鶴岡<rt>つるがおか</rt></ruby>に参る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十一月一日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十一月一日",
+  "date_label": "建久六年（一一九五）十一月一日",
+  "summary": "十一月は小の月。この月の一日、頼朝が鶴岡八幡宮に参ったという。",
+  "source_start": 14830,
+  "source_end": 14831,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "654左59頁4〜5列の十一月小、一日壬午、将軍家、鶴岡八幡宮を影印照合。",
+      "target_snapshot": "versions/1717-01-before.json",
+      "target": "a241be63a6b785c0f6dfb4617b5f94d510f616fc44838e2d50e03af891195c9c",
+      "result_snapshot": "versions/1717-01-after.json",
+      "result_sha256": "a241be63a6b785c0f6dfb4617b5f94d510f616fc44838e2d50e03af891195c9c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月見出しと参宮の正文を別の段にする。",
+      "target_snapshot": "versions/1717-02-before.json",
+      "target": "a241be63a6b785c0f6dfb4617b5f94d510f616fc44838e2d50e03af891195c9c",
+      "result_snapshot": "versions/1717-02-after.json",
+      "result_sha256": "9c6ea228d908055f4cf34fb9b3791474e828ec6c79c290ea1176d02f23230057"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "月は十一月、大ではなく小を保持。",
+      "target_snapshot": "versions/1717-03-before.json",
+      "target": "9c6ea228d908055f4cf34fb9b3791474e828ec6c79c290ea1176d02f23230057",
+      "result_snapshot": "versions/1717-03-after.json",
+      "result_sha256": "9c6ea228d908055f4cf34fb9b3791474e828ec6c79c290ea1176d02f23230057"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小の月の意味を括弧に置く。",
+      "target_snapshot": "versions/1717-04-before.json",
+      "target": "9c6ea228d908055f4cf34fb9b3791474e828ec6c79c290ea1176d02f23230057",
+      "result_snapshot": "versions/1717-04-after.json",
+      "result_sha256": "c3d8c4f351ed932ee6543206c84f299e3b07c180cf90b3cff23fb2dbde602bbc"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一日壬午の独立日条と次の四日乙酉を区別。",
+      "target_snapshot": "versions/1717-05-before.json",
+      "target": "c3d8c4f351ed932ee6543206c84f299e3b07c180cf90b3cff23fb2dbde602bbc",
+      "result_snapshot": "versions/1717-05-after.json",
+      "result_sha256": "c3d8c4f351ed932ee6543206c84f299e3b07c180cf90b3cff23fb2dbde602bbc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家を頼朝とし、参宮内容を一文で訳した。",
+      "target_snapshot": "versions/1717-06-before.json",
+      "target": "c3d8c4f351ed932ee6543206c84f299e3b07c180cf90b3cff23fb2dbde602bbc",
+      "result_snapshot": "versions/1717-06-after.json",
+      "result_sha256": "c9af8e9b1152a938a9d087dba3aee09c74bfe7c04c758c3cc2ee41f8b6f81571"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八幡宮の字、岡の傍訓、月見出しの行長を確認。",
+      "target_snapshot": "versions/1717-07-before.json",
+      "target": "c9af8e9b1152a938a9d087dba3aee09c74bfe7c04c758c3cc2ee41f8b6f81571",
+      "result_snapshot": "versions/1717-07-after.json",
+      "result_sha256": "64e3d5a68dcc213e53c2602da3dd7d7cc6635f659c99648ca412f3f751027a84"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣の理由・随行者は本文への補充を避ける。",
+      "target_snapshot": "versions/1717-08-before.json",
+      "target": "64e3d5a68dcc213e53c2602da3dd7d7cc6635f659c99648ca412f3f751027a84",
+      "result_snapshot": "versions/1717-08-after.json",
+      "result_sha256": "1525f52004f20777373a73c777b6142a65cb69114bbe01cc03e399dbe5d6cdf7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二段と日付注を通読し、云云を末尾に残す。",
+      "target_snapshot": "versions/1717-09-before.json",
+      "target": "1525f52004f20777373a73c777b6142a65cb69114bbe01cc03e399dbe5d6cdf7",
+      "result_snapshot": "versions/1717-09-after.json",
+      "result_sha256": "a7d78eaa5e07f0f18b55e2310fdaadbe3870b4c90c5b7f7f206e1e7e8eccfd02"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "見出しと本文を各一列・無重複で再照合。",
+      "target_snapshot": "versions/1717-10-before.json",
+      "target": "a7d78eaa5e07f0f18b55e2310fdaadbe3870b4c90c5b7f7f206e1e7e8eccfd02",
+      "result_snapshot": "versions/1717-10-after.json",
+      "result_sha256": "a7d78eaa5e07f0f18b55e2310fdaadbe3870b4c90c5b7f7f206e1e7e8eccfd02"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 14831,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本岡にガヲカ、既出の神社と同じ。",
+      "status": "confirmed",
+      "locations": "題"
+    },
+    {
+      "term": "鶴岡八幡宮",
+      "reading": "つるがおかはちまんぐう",
+      "source_id": 14831,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の鶴岡八幡宮、神社名の標準読み。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14831,
+      "canvas": 654,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 14831,
+      "canvas": 654,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a7d78eaa5e07f0f18b55e2310fdaadbe3870b4c90c5b7f7f206e1e7e8eccfd02",
+  "image": {
+    "file": "1717-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "十一月一日、頼朝は鶴岡八幡宮に参ったという（参詣に寄せた想像図）。",
+    "alt": "ひかえめな光を受けた低い石段の先に、木立が続いている。くらんぽ版『吾妻鏡』第1717話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      654
+    ],
+    "scan_sha256": {
+      "654": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a"
+    },
+    "evidence_file": "1717-facsimile-review.md",
+    "evidence_sha256": "099530441ccae23bc25aaf623bdb20c324e6181d619a9f94ddce78a6f4d756b3",
+    "findings": "654左59頁4〜5列の十一月小、一日壬午、将軍家、鶴岡八幡宮を影印照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2ab9dca2c8ab971b7e4240643b5efeaf456c7e3afea3c792007b79246e47f3c4",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

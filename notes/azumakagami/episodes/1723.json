@@ -1,0 +1,288 @@
+{
+  "number": 1723,
+  "title": "三嶋社の第三御殿からの知らせ",
+  "sections": [
+    {
+      "date": "十一月二十日",
+      "heading": "十一月二十日",
+      "weather": "辛丑",
+      "source_start": 14858,
+      "source_end": 14860,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>北条<rt>ほうじょう</rt></ruby>殿が<ruby>伊豆国<rt>いずのくに</rt></ruby>から駆けつけられた。",
+          "source_ids": [
+            14858
+          ],
+          "source_spans": [
+            {
+              "source_id": 14858,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一昨日、十八日のこと、<ruby>三嶋社<rt>みしまのやしろ</rt></ruby>の第三<ruby>御殿<rt>ごてん</rt></ruby>の上で、カラスの頭が切れ、死んで伏していたと申し上げられたという。",
+          "source_ids": [
+            14858,
+            14859,
+            14860
+          ],
+          "source_spans": [
+            {
+              "source_id": 14858,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "source_id": 14859,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "source_id": 14860,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「一昨日」には、小字で「十八日」と添う。北条殿がこのことを申し上げたのは二十日。",
+    "日付は十一月二十日、干支は<ruby>辛丑<rt>かのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655\">底本655コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>三嶋社<rt>みしまのやしろ</rt></ruby>の第三<ruby>御殿<rt>ごてん</rt></ruby>からの知らせ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十一月二十日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十一月二十日",
+  "date_label": "建久六年（一一九五）十一月二十日",
+  "summary": "伊豆から駆けつけた北条殿が、三嶋社の第三御殿で見つかったカラスについて報告した。",
+  "source_start": 14858,
+  "source_end": 14860,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "655左61頁8〜10列、廿日辛丑、伊豆馳参、第三御殿、烏頭、死伏を確認。",
+      "target_snapshot": "versions/1723-01-before.json",
+      "target": "c3819314e9883548b7e3d170d8479a687f57b75ef2ae657ea885a06dd3eecd47",
+      "result_snapshot": "versions/1723-01-after.json",
+      "result_sha256": "c3819314e9883548b7e3d170d8479a687f57b75ef2ae657ea885a06dd3eecd47"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "駆けつけたことと報告の内容を二段に分ける。",
+      "target_snapshot": "versions/1723-02-before.json",
+      "target": "c3819314e9883548b7e3d170d8479a687f57b75ef2ae657ea885a06dd3eecd47",
+      "result_snapshot": "versions/1723-02-after.json",
+      "result_sha256": "7052b0efe54d69b84ad76afa9958604c122a44108e3fb8d547b563d522fa456d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "第三御殿の上・烏の頭・伏していた状態を残す。",
+      "target_snapshot": "versions/1723-03-before.json",
+      "target": "7052b0efe54d69b84ad76afa9958604c122a44108e3fb8d547b563d522fa456d",
+      "result_snapshot": "versions/1723-03-after.json",
+      "result_sha256": "7052b0efe54d69b84ad76afa9958604c122a44108e3fb8d547b563d522fa456d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "見出しに第三御殿を残し、報告の原因を足さない。",
+      "target_snapshot": "versions/1723-04-before.json",
+      "target": "7052b0efe54d69b84ad76afa9958604c122a44108e3fb8d547b563d522fa456d",
+      "result_snapshot": "versions/1723-04-after.json",
+      "result_sha256": "a7bfd6aaeb8852fbeeefaf88156b350c9a0b1ea55d34bab22d0c211187dfbf89"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文の日付二十日と小字十八日を区別。",
+      "target_snapshot": "versions/1723-05-before.json",
+      "target": "a7bfd6aaeb8852fbeeefaf88156b350c9a0b1ea55d34bab22d0c211187dfbf89",
+      "result_snapshot": "versions/1723-05-after.json",
+      "result_sha256": "a7bfd6aaeb8852fbeeefaf88156b350c9a0b1ea55d34bab22d0c211187dfbf89"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一昨日からを報告の内容に入れ、駆けつけにかけない。",
+      "target_snapshot": "versions/1723-06-before.json",
+      "target": "a7bfd6aaeb8852fbeeefaf88156b350c9a0b1ea55d34bab22d0c211187dfbf89",
+      "result_snapshot": "versions/1723-06-after.json",
+      "result_sha256": "4b2fe9f3c8fc1554fb9a897243148b8a44808a4c26146f21aad76fd8b567f4b2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "死因や頭を切った主体が不詳であるため具体化しない。",
+      "target_snapshot": "versions/1723-07-before.json",
+      "target": "4b2fe9f3c8fc1554fb9a897243148b8a44808a4c26146f21aad76fd8b567f4b2",
+      "result_snapshot": "versions/1723-07-after.json",
+      "result_sha256": "4760f2e2d5ec05ea92dbceab2a3488332f11ab1a8f8b9f20c924ba85902ef612"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原文の小字表示・京都からではなく伊豆からの移動を照合。",
+      "target_snapshot": "versions/1723-08-before.json",
+      "target": "4760f2e2d5ec05ea92dbceab2a3488332f11ab1a8f8b9f20c924ba85902ef612",
+      "result_snapshot": "versions/1723-08-after.json",
+      "result_sha256": "7a6c2b35e58a1a2d9d1f7f9619bc7c57627ca6ef4165f99ba9654e26440c4d22"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全体を通読し、二十日に北条殿が伝えた情報だとわかる順序にした。",
+      "target_snapshot": "versions/1723-09-before.json",
+      "target": "7a6c2b35e58a1a2d9d1f7f9619bc7c57627ca6ef4165f99ba9654e26440c4d22",
+      "result_snapshot": "versions/1723-09-after.json",
+      "result_sha256": "89b22ab67b71e6eae9eefc2e3054ef89a2a0e167b9eb5a0482cfe4656d53567e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列の全字と小字、次の二十一日の使いの派遣を再照合。",
+      "target_snapshot": "versions/1723-10-before.json",
+      "target": "89b22ab67b71e6eae9eefc2e3054ef89a2a0e167b9eb5a0482cfe4656d53567e",
+      "result_snapshot": "versions/1723-10-after.json",
+      "result_sha256": "89b22ab67b71e6eae9eefc2e3054ef89a2a0e167b9eb5a0482cfe4656d53567e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 14858,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "同巻の刊本傍訓ホウデウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "伊豆国",
+      "reading": "いずのくに",
+      "source_id": 14858,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "再出する令制国名。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "三嶋社",
+      "reading": "みしまのやしろ",
+      "source_id": 14859,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本三嶋のミシマ、先出条14843の社にヤシロ。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "御殿",
+      "reading": "ごてん",
+      "source_id": 14859,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ゴテン。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14858,
+      "canvas": 655,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛丑",
+      "reading": "かのとうし",
+      "source_id": 14858,
+      "canvas": 655,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "89b22ab67b71e6eae9eefc2e3054ef89a2a0e167b9eb5a0482cfe4656d53567e",
+  "image": {
+    "file": "1723-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "北条殿は、三嶋社の第三御殿の上で見つかったカラスのことを申し上げたという（御殿に寄せた想像図）。",
+    "alt": "曇った空の下で、古い木の屋根の端が見える。くらんぽ版『吾妻鏡』第1723話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      655
+    ],
+    "scan_sha256": {
+      "655": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e"
+    },
+    "evidence_file": "1723-facsimile-review.md",
+    "evidence_sha256": "67e4e068bebad2b084e83a7ccbaa759b2f4af0831cce1843853fa8c65352620a",
+    "findings": "655左61頁8〜10列、廿日辛丑、伊豆馳参、第三御殿、烏頭、死伏を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "52e16882782c2f700bd6429d19c6de16e145d53516291def4cc639b5756bfca2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

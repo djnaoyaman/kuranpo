@@ -1,0 +1,295 @@
+{
+  "number": 1738,
+  "title": "姫君の病で針博士を招く",
+  "sections": [
+    {
+      "date": "三月十二日",
+      "heading": "三月十二日",
+      "weather": "甲辰",
+      "source_start": 14958,
+      "source_end": 14962,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "姫君は日ごとに衰えていかれた。治療を受けさせようと、<ruby>針博士<rt>しんはかせ</rt></ruby>の丹波<ruby>時長<rt>ときなが</rt></ruby>を召されたが、時長は何度も固く辞し、どうしても仰せに応じなかった。",
+          "source_ids": [
+            14958,
+            14959
+          ],
+          "source_spans": [
+            {
+              "source_id": 14958,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14959,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "時長は当代の名医との評判だったので、重ねて取り計らい、この日、<ruby>専使<rt>せんし</rt></ruby>を京に上らせた。それでも差し障りを申し立てるのなら、事情を<ruby>仙洞<rt>せんとう</rt></ruby>に申し上げるよう、京にいる御家人らに仰せがあったという。",
+          "source_ids": [
+            14960,
+            14961,
+            14962
+          ],
+          "source_spans": [
+            {
+              "source_id": 14960,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14961,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 14962,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "針博士は、針治療をつかさどる医の官。仙洞は、ここでは院に事情を申し上げる先。専使を送った日で、時長の到着は後の日条に出る。",
+    "刊本は加療治。比較本の「療養」を正文には加えず、ご治療の意味に訳した。",
+    "日付は三月十二日、刊本の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660\">底本660コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "姫君の病で<ruby>針博士<rt>しんはかせ</rt></ruby>を招く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>十年（一一九九）三月十二日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・建久十年三月十二日",
+  "date_label": "建久十年（一一九九）三月十二日",
+  "summary": "名医の丹波時長を迎えるため、京へ専使を上らせた。",
+  "source_start": 14958,
+  "source_end": 14962,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "660右70頁7〜11列、甲辰、加療治、頻固辞、名医、専使、仙洞、在京御家人を確認。",
+      "target_snapshot": "versions/1738-01-before.json",
+      "target": "8c872998ec1ea852d818508ba5af1feede581a7fe6eecdaa471ff3feb9606d0b",
+      "result_snapshot": "versions/1738-01-after.json",
+      "result_sha256": "8c872998ec1ea852d818508ba5af1feede581a7fe6eecdaa471ff3feb9606d0b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "治療を求めて辞退された経緯と、専使を出す判断を別段落にした。",
+      "target_snapshot": "versions/1738-02-before.json",
+      "target": "8c872998ec1ea852d818508ba5af1feede581a7fe6eecdaa471ff3feb9606d0b",
+      "result_snapshot": "versions/1738-02-after.json",
+      "result_sha256": "b7e8ff6d093c94a9414fa665f9269c31546eb1c0f68831ec79de1b36a451bfed"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "治の字は次の列へ継ぐ。療養との差を区分。",
+      "target_snapshot": "versions/1738-03-before.json",
+      "target": "b7e8ff6d093c94a9414fa665f9269c31546eb1c0f68831ec79de1b36a451bfed",
+      "result_snapshot": "versions/1738-03-after.json",
+      "result_sha256": "b7e8ff6d093c94a9414fa665f9269c31546eb1c0f68831ec79de1b36a451bfed"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "何度もとどうしてもを頻と敢不応に対応させた。",
+      "target_snapshot": "versions/1738-04-before.json",
+      "target": "b7e8ff6d093c94a9414fa665f9269c31546eb1c0f68831ec79de1b36a451bfed",
+      "result_snapshot": "versions/1738-04-after.json",
+      "result_sha256": "7eda140dab1cc1dbaaec2eb6719db7a762039c686183221b2c89f4d9a719ddc6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "今日の専使と猶以令申障者の条件を確かめた。",
+      "target_snapshot": "versions/1738-05-before.json",
+      "target": "7eda140dab1cc1dbaaec2eb6719db7a762039c686183221b2c89f4d9a719ddc6",
+      "result_snapshot": "versions/1738-05-after.json",
+      "result_sha256": "7eda140dab1cc1dbaaec2eb6719db7a762039c686183221b2c89f4d9a719ddc6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "奏達を院への申し上げとして間接話法で読める形にした。",
+      "target_snapshot": "versions/1738-06-before.json",
+      "target": "7eda140dab1cc1dbaaec2eb6719db7a762039c686183221b2c89f4d9a719ddc6",
+      "result_snapshot": "versions/1738-06-after.json",
+      "result_sha256": "37750b475292b14d42da9e31f0f8232c95eb3411ee2c84bd5b23fec5792e7c11"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "在京の御家人が奏達する主体であり、時長の到着は本文にない。",
+      "target_snapshot": "versions/1738-07-before.json",
+      "target": "37750b475292b14d42da9e31f0f8232c95eb3411ee2c84bd5b23fec5792e7c11",
+      "result_snapshot": "versions/1738-07-after.json",
+      "result_sha256": "5ec907420bd7e3e6b9a51d637d2b99c1e0f053986ee0634bed5166cd3627d9a2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題を姫君の病と針博士にし、針博士と仙洞を読者注で補った。",
+      "target_snapshot": "versions/1738-08-before.json",
+      "target": "5ec907420bd7e3e6b9a51d637d2b99c1e0f053986ee0634bed5166cd3627d9a2",
+      "result_snapshot": "versions/1738-08-after.json",
+      "result_sha256": "c027d7b887862bb969c2305a8f2d05b83fde5676235072b49c3fde662b8e1d75"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "針博士・時長・仙洞・専使の傍訓と語の区切りを照合実装。",
+      "target_snapshot": "versions/1738-09-before.json",
+      "target": "c027d7b887862bb969c2305a8f2d05b83fde5676235072b49c3fde662b8e1d75",
+      "result_snapshot": "versions/1738-09-after.json",
+      "result_sha256": "8a3cc4e0ffab2723577192bbf31a3f2208cb6c5229df7e0de8d06c843f8a834d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列全字、前後記事と日付、重ねて取り計らう語と云云を確認。",
+      "target_snapshot": "versions/1738-10-before.json",
+      "target": "8a3cc4e0ffab2723577192bbf31a3f2208cb6c5229df7e0de8d06c843f8a834d",
+      "result_snapshot": "versions/1738-10-after.json",
+      "result_sha256": "8a3cc4e0ffab2723577192bbf31a3f2208cb6c5229df7e0de8d06c843f8a834d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "針博士",
+      "reading": "しんはかせ",
+      "source_id": 14959,
+      "canvas": 660,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660",
+      "source_snapshot": "references/660.jpg",
+      "source_sha256": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シン・ハカセ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "時長",
+      "reading": "ときなが",
+      "source_id": 14959,
+      "canvas": 660,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660",
+      "source_snapshot": "references/660.jpg",
+      "source_sha256": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓トキナガ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "専使",
+      "reading": "せんし",
+      "source_id": 14960,
+      "canvas": 660,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660",
+      "source_snapshot": "references/660.jpg",
+      "source_sha256": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓センシ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "仙洞",
+      "reading": "せんとう",
+      "source_id": 14961,
+      "canvas": 660,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/660",
+      "source_snapshot": "references/660.jpg",
+      "source_sha256": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓セントウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14958,
+      "canvas": 660,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 14958,
+      "canvas": 660,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8a3cc4e0ffab2723577192bbf31a3f2208cb6c5229df7e0de8d06c843f8a834d",
+  "image": {
+    "file": "1738-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "丹波時長が辞し続けたため、重ねて取り計らい、この日、専使を京に上らせたという（使いの旅に寄せた想像図）。",
+    "alt": "細い道が木立を抜けて、遠くの空へ続いている。くらんぽ版『吾妻鏡』第1738話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      660
+    ],
+    "scan_sha256": {
+      "660": "8c1b918c105e2d033e93ba243b5f1911eb9a6d017cc42af5521fa7b0c583761e"
+    },
+    "evidence_file": "1738-facsimile-review.md",
+    "evidence_sha256": "375cf228c62827c4de67d90c205ce1a4746115ea3fd3e64c290e6e07f44c750c",
+    "findings": "660右70頁7〜11列、甲辰、加療治、頻固辞、名医、専使、仙洞、在京御家人を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "722a6daaf822dc4028212b449e5b5832b905927a0ddc1843f3dbd3b1e23c8bc7",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

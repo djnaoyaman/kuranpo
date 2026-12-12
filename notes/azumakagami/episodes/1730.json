@@ -1,0 +1,285 @@
+{
+  "number": 1730,
+  "title": "願成就院の鎮守をまつる",
+  "sections": [
+    {
+      "date": "十二月十六日",
+      "heading": "十二月十六日",
+      "weather": "丁卯",
+      "source_start": 14885,
+      "source_end": 14888,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "伊豆国の<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>で、<ruby>鎮守<rt>ちんじゅ</rt></ruby>をあつくおまつりするよう取り計らいがあった。先ごろから、寺の中で夜ごと怪異が起きていたためである。",
+          "source_ids": [
+            14885,
+            14886
+          ],
+          "source_spans": [
+            {
+              "source_id": 14885,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14886,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "石つぶてで堂の扉が打ち破られ、まるで人が歩いたように天井が揺れたという。",
+          "source_ids": [
+            14886,
+            14887
+          ],
+          "source_spans": [
+            {
+              "source_id": 14886,
+              "start": 21,
+              "end": 23
+            },
+            {
+              "source_id": 14887,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "怪異は徳に勝てない。偽りのない心で仏や神を敬う者なら、魔や鬼に妨げられても、何の危ういことがあろうか。",
+          "source_ids": [
+            14887,
+            14888
+          ],
+          "source_spans": [
+            {
+              "source_id": 14887,
+              "start": 22,
+              "end": 27
+            },
+            {
+              "source_id": 14888,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "鎮守は、その寺や土地を守る神。この段では「という」までが寺の怪異の報告で、その後に編者の評語が続く。",
+    "刊本と国書データベース翻刻は丁卯。二日からの暦日の順では丙寅に当たる。",
+    "日付は十二月十六日、刊本の干支は<ruby>丁卯<rt>ひのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656\">底本656コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/657\">底本657コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>願成就院<rt>がんじょうじゅいん</rt></ruby>の<ruby>鎮守<rt>ちんじゅ</rt></ruby>をまつる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十二月十六日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十二月十六日",
+  "date_label": "建久六年（一一九五）十二月十六日",
+  "summary": "伊豆の願成就院で怪異が相次ぎ、鎮守をあつくまつる手配が行われた。",
+  "source_start": 14885,
+  "source_end": 14888,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "656左63頁11・12列、657右64頁1・2列で鎮守と夜ごとの怪異、天井、評語を逐列確認。",
+      "target_snapshot": "versions/1730-01-before.json",
+      "target": "587f634c66428f91064f1974185bd5ce7e22275ae17138dddc4ea834faeb9ac5",
+      "result_snapshot": "versions/1730-01-after.json",
+      "result_sha256": "587f634c66428f91064f1974185bd5ce7e22275ae17138dddc4ea834faeb9ac5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "沙汰・理由、怪異の報告、評語を独立した三段にした。",
+      "target_snapshot": "versions/1730-02-before.json",
+      "target": "587f634c66428f91064f1974185bd5ce7e22275ae17138dddc4ea834faeb9ac5",
+      "result_snapshot": "versions/1730-02-after.json",
+      "result_sha256": "5452d4a920e346b1d61db3787fe05e0a616e096707ec952d0c43ad82078ff524"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "飛礫は石つぶて。堂舎の扉を破ることと天井が揺れることの並列を確認。",
+      "target_snapshot": "versions/1730-03-before.json",
+      "target": "5452d4a920e346b1d61db3787fe05e0a616e096707ec952d0c43ad82078ff524",
+      "result_snapshot": "versions/1730-03-after.json",
+      "result_sha256": "5452d4a920e346b1d61db3787fe05e0a616e096707ec952d0c43ad82078ff524"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "文末の云云を報告の末に戻し、編者の評語を断定と反語に整える。",
+      "target_snapshot": "versions/1730-04-before.json",
+      "target": "5452d4a920e346b1d61db3787fe05e0a616e096707ec952d0c43ad82078ff524",
+      "result_snapshot": "versions/1730-04-after.json",
+      "result_sha256": "de6e76776ef00147ab09b4b93277fdb5339419221c12274364ae3ca4c02c093d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本丁卯と暦順丙寅を別記し、比較本にある于や無を本文へ足さない。",
+      "target_snapshot": "versions/1730-05-before.json",
+      "target": "de6e76776ef00147ab09b4b93277fdb5339419221c12274364ae3ca4c02c093d",
+      "result_snapshot": "versions/1730-05-after.json",
+      "result_sha256": "de6e76776ef00147ab09b4b93277fdb5339419221c12274364ae3ca4c02c093d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "不詐を偽りのない心、障碍を妨げられることと説明した。",
+      "target_snapshot": "versions/1730-06-before.json",
+      "target": "de6e76776ef00147ab09b4b93277fdb5339419221c12274364ae3ca4c02c093d",
+      "result_snapshot": "versions/1730-06-after.json",
+      "result_sha256": "484accd421537135ae5b52999eb1acd2eb95f4e943337cdc6f341141cad1cb22"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原文の如人之歩は人が歩くような揺れ。報告を実際に人が歩いたと断定しないことを確認。",
+      "target_snapshot": "versions/1730-07-before.json",
+      "target": "484accd421537135ae5b52999eb1acd2eb95f4e943337cdc6f341141cad1cb22",
+      "result_snapshot": "versions/1730-07-after.json",
+      "result_sha256": "0146c58987f667f72bdda84ab96074a530d28d4d717fb950a7dd3562f9e7937a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "記事の冒頭に即した題にし、鎮守の意味を短い注で補う。",
+      "target_snapshot": "versions/1730-08-before.json",
+      "target": "0146c58987f667f72bdda84ab96074a530d28d4d717fb950a7dd3562f9e7937a",
+      "result_snapshot": "versions/1730-08-after.json",
+      "result_sha256": "1f9a8efbfcb1e9d252493caa5e227e9c5f8d390c8dff3a455f05077707bbd11e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "願成就院の全読を先行確認済み台帳、鎮守をチンジユの傍訓と照合して実装する。",
+      "target_snapshot": "versions/1730-09-before.json",
+      "target": "1f9a8efbfcb1e9d252493caa5e227e9c5f8d390c8dff3a455f05077707bbd11e",
+      "result_snapshot": "versions/1730-09-after.json",
+      "result_sha256": "3b918a2ef860d3e9f202e995a9c9f54df4245a34d1342f4ad157aa9ae9f8b3fb"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列の連鎖、読み、別の廿二日条への接続と段落対応を読み直した。",
+      "target_snapshot": "versions/1730-10-before.json",
+      "target": "3b918a2ef860d3e9f202e995a9c9f54df4245a34d1342f4ad157aa9ae9f8b3fb",
+      "result_snapshot": "versions/1730-10-after.json",
+      "result_sha256": "3b918a2ef860d3e9f202e995a9c9f54df4245a34d1342f4ad157aa9ae9f8b3fb"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "願成就院",
+      "reading": "がんじょうじゅいん",
+      "source_id": 14885,
+      "canvas": 656,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1014.html",
+      "source_snapshot": "references/1014-reading-ledger.json",
+      "source_sha256": "523edbcf46177c79ec956ec6b07e08912b061b1dca69deb21d4204b5fa0fb505",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓と第1014話の確認済み典拠を照合。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "鎮守",
+      "reading": "ちんじゅ",
+      "source_id": 14885,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓チンジユ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14885,
+      "canvas": 656,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁卯",
+      "reading": "ひのとう",
+      "source_id": 14885,
+      "canvas": 656,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "3b918a2ef860d3e9f202e995a9c9f54df4245a34d1342f4ad157aa9ae9f8b3fb",
+  "image": {
+    "file": "1730-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "願成就院で夜ごと怪異が起き、鎮守をあつくまつるよう取り計らわれた（寺の夜に寄せた想像図）。",
+    "alt": "暗くなりかけた木々のそばに、木の軒と閉じた戸が見える。くらんぽ版『吾妻鏡』第1730話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      656,
+      657
+    ],
+    "scan_sha256": {
+      "656": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "657": "1916eae561936f2d6a74d9def31378ebc7ab79ed78932ed3a63333eeb4d60627"
+    },
+    "evidence_file": "1730-facsimile-review.md",
+    "evidence_sha256": "db218871d86b328d7f05c6f9484cba67439c0fcb33c1f2102b30a685f97213cf",
+    "findings": "656左63頁11・12列、657右64頁1・2列で鎮守と夜ごとの怪異、天井、評語を逐列確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2f69151212de563b7433db7ca30a3f4f16d28b7fe0720a6e8ad71d06acc6c539",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

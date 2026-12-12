@@ -1,0 +1,388 @@
+{
+  "number": 1724,
+  "title": "三嶋社へ幣物を届け、千度詣へ",
+  "sections": [
+    {
+      "date": "十一月二十一日",
+      "heading": "十一月二十一日",
+      "weather": "壬寅",
+      "source_start": 14861,
+      "source_end": 14864,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>北条<rt>ほうじょう</rt></ruby>五郎<ruby>時連<rt>ときつら</rt></ruby>は使いとして<ruby>三嶋社<rt>みしまのやしろ</rt></ruby>に参った。<ruby>神馬<rt>じんめ</rt></ruby>や<ruby>御剣<rt>ぎょけん</rt></ruby>をはじめ、<ruby>幣物<rt>へいもつ</rt></ruby>などを携えていたという。",
+          "source_ids": [
+            14861,
+            14862
+          ],
+          "source_spans": [
+            {
+              "source_id": 14861,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14862,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また、<ruby>菊太<rt>きくだ</rt></ruby>三郎<ruby>家正<rt>いえまさ</rt></ruby>も、仰せによって同じく出立した。日ごろから<ruby>潔斎<rt>けっさい</rt></ruby>を続けているといい、<ruby>千度詣<rt>せんどもうで</rt></ruby>のために出立したのである。",
+          "source_ids": [
+            14862,
+            14863
+          ],
+          "source_spans": [
+            {
+              "source_id": 14862,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 14863,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "以上の二件は、怪異を鎮めるためのものだったという。",
+          "source_ids": [
+            14863,
+            14864
+          ],
+          "source_spans": [
+            {
+              "source_id": 14863,
+              "start": 19,
+              "end": 26
+            },
+            {
+              "source_id": 14864,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「不断潔斎」は底本の小字。千度詣は祈願して繰り返し参ること。「怪異を謝する」はここでは鎮めるとした。",
+    "日付は十一月二十一日、干支は<ruby>壬寅<rt>みずのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655\">底本655コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656\">底本656コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>三嶋社<rt>みしまのやしろ</rt></ruby>へ<ruby>幣物<rt>へいもつ</rt></ruby>を届け、<ruby>千度詣<rt>せんどもうで</rt></ruby>へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十一月二十一日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十一月二十一日",
+  "date_label": "建久六年（一一九五）十一月二十一日",
+  "summary": "北条時連が神馬や御剣などを三嶋社へ運ぶ使いとなり、菊太三郎家正も千度詣のため出立した。",
+  "source_start": 14861,
+  "source_end": 14864,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "655左61頁11〜12列と656右62頁1〜2列、壬寅、神馬・御劔、家正と千度詣を影印で照合。",
+      "target_snapshot": "versions/1724-01-before.json",
+      "target": "4d1c94833abc387c666891e227c3d380cfd1d147b1972aa63b4685952cbbcbb7",
+      "result_snapshot": "versions/1724-01-after.json",
+      "result_sha256": "4d1c94833abc387c666891e227c3d380cfd1d147b1972aa63b4685952cbbcbb7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時連の使い、家正の出立、両条の目的を区分。",
+      "target_snapshot": "versions/1724-02-before.json",
+      "target": "4d1c94833abc387c666891e227c3d380cfd1d147b1972aa63b4685952cbbcbb7",
+      "result_snapshot": "versions/1724-02-after.json",
+      "result_sha256": "6746e595c8fd71dcee5cabb32cc8572df0c0b8f777cc5155fe3cf7cb7834b35d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神馬・御剣と幣物、家正と潔斎の主体を区別。",
+      "target_snapshot": "versions/1724-03-before.json",
+      "target": "6746e595c8fd71dcee5cabb32cc8572df0c0b8f777cc5155fe3cf7cb7834b35d",
+      "result_snapshot": "versions/1724-03-after.json",
+      "result_sha256": "6746e595c8fd71dcee5cabb32cc8572df0c0b8f777cc5155fe3cf7cb7834b35d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "千度詣を目的として、実施した回数を足さない。",
+      "target_snapshot": "versions/1724-04-before.json",
+      "target": "6746e595c8fd71dcee5cabb32cc8572df0c0b8f777cc5155fe3cf7cb7834b35d",
+      "result_snapshot": "versions/1724-04-after.json",
+      "result_sha256": "92c9dd6073c9834d95f70f136e1ec3cfe1b83f355450065647f732ffb9b3ee16"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十一月二十一日壬寅、前日報告の二十日とは別。",
+      "target_snapshot": "versions/1724-05-before.json",
+      "target": "92c9dd6073c9834d95f70f136e1ec3cfe1b83f355450065647f732ffb9b3ee16",
+      "result_snapshot": "versions/1724-05-after.json",
+      "result_sha256": "92c9dd6073c9834d95f70f136e1ec3cfe1b83f355450065647f732ffb9b3ee16"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "怪異を鎮めると訳し、祭の結果を補わない。",
+      "target_snapshot": "versions/1724-06-before.json",
+      "target": "92c9dd6073c9834d95f70f136e1ec3cfe1b83f355450065647f732ffb9b3ee16",
+      "result_snapshot": "versions/1724-06-after.json",
+      "result_sha256": "f0ec29db8daf52fa8713bf61152900830573974561883f9e64d94bdc73eaf7a4"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小字八字と近接する依仰、又・両条の位置を確認。",
+      "target_snapshot": "versions/1724-07-before.json",
+      "target": "f0ec29db8daf52fa8713bf61152900830573974561883f9e64d94bdc73eaf7a4",
+      "result_snapshot": "versions/1724-07-after.json",
+      "result_sha256": "d2ffb1908d01c1a48ea91a02587da6528789bd00827cad7068263de195590773"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "神馬のジンメ、時連・家正を原順に照合。",
+      "target_snapshot": "versions/1724-08-before.json",
+      "target": "d2ffb1908d01c1a48ea91a02587da6528789bd00827cad7068263de195590773",
+      "result_snapshot": "versions/1724-08-after.json",
+      "result_sha256": "e6f18c8ab3eed4bceb77e22a70d7b34937a443a13b4300731c8e7dc429c02caf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "全段を通読し、付記の潔斎の伝聞を残した。",
+      "target_snapshot": "versions/1724-09-before.json",
+      "target": "e6f18c8ab3eed4bceb77e22a70d7b34937a443a13b4300731c8e7dc429c02caf",
+      "result_snapshot": "versions/1724-09-after.json",
+      "result_sha256": "5335a2ddea23b826d825f7b890968b8de74f2dad301d94cf0770e987bbe610e9"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列全字と小字、次の二十五日条の境界を確認。",
+      "target_snapshot": "versions/1724-10-before.json",
+      "target": "5335a2ddea23b826d825f7b890968b8de74f2dad301d94cf0770e987bbe610e9",
+      "result_snapshot": "versions/1724-10-after.json",
+      "result_sha256": "5335a2ddea23b826d825f7b890968b8de74f2dad301d94cf0770e987bbe610e9"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三嶋社",
+      "reading": "みしまのやしろ",
+      "source_id": 14861,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "三嶋と次列の社に傍訓ミシマ・ヤシロ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "幣物",
+      "reading": "へいもつ",
+      "source_id": 14862,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヘイモツ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "千度詣",
+      "reading": "せんどもうで",
+      "source_id": 14863,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓センドマウデ。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "北条",
+      "reading": "ほうじょう",
+      "source_id": 14861,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "前出の氏名の傍訓ホウデウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "時連",
+      "reading": "ときつら",
+      "source_id": 14861,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓トキツラ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "source_id": 14862,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ジンメ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "御剣",
+      "reading": "ぎょけん",
+      "source_id": 14862,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ギヨケン。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "菊太",
+      "reading": "きくだ",
+      "source_id": 14862,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓キクダ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "家正",
+      "reading": "いえまさ",
+      "source_id": 14862,
+      "canvas": 655,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/655",
+      "source_snapshot": "references/655.jpg",
+      "source_sha256": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓イヱマサ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "潔斎",
+      "reading": "けっさい",
+      "source_id": 14863,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "小字の刊本傍訓ケツサイ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14861,
+      "canvas": 655,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬寅",
+      "reading": "みずのえとら",
+      "source_id": 14861,
+      "canvas": 655,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5335a2ddea23b826d825f7b890968b8de74f2dad301d94cf0770e987bbe610e9",
+  "image": {
+    "file": "1724-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "菊太家正は、仰せにより千度詣のため出立したという（千度詣に寄せた想像図）。",
+    "alt": "木立の中の土の道に、平たい石が敷かれている。くらんぽ版『吾妻鏡』第1724話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      655,
+      656
+    ],
+    "scan_sha256": {
+      "655": "e918aa51f184e9037bca9c8f93da8c51f47a2cc3cd38e331dd0c0018f5e8de6e",
+      "656": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23"
+    },
+    "evidence_file": "1724-facsimile-review.md",
+    "evidence_sha256": "bd81f1f360e82e147f28d8dc77521b005816c45b74fdc370bed810e9135c705e",
+    "findings": "655左61頁11〜12列と656右62頁1〜2列、壬寅、神馬・御劔、家正と千度詣を影印で照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c1ed4a4eafcd72c305f051cdf80dc27b6f842b73785208c80d00552b48c59820",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

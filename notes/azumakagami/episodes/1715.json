@@ -1,0 +1,321 @@
+{
+  "number": 1715,
+  "title": "若君、三浦から帰る",
+  "sections": [
+    {
+      "date": "十月二十七日",
+      "heading": "十月二十七日",
+      "weather": "己卯",
+      "source_start": 14826,
+      "source_end": 14827,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>若君<rt>わかぎみ</rt></ruby>は<ruby>三浦<rt>みうら</rt></ruby>からお帰りになった。<ruby>介<rt>すけ</rt></ruby>の<ruby>義澄<rt>よしずみ</rt></ruby>が<ruby>引出物<rt>ひきでもの</rt></ruby>を献じた。その折、<ruby>和田<rt>わだ</rt></ruby><ruby>左衛門尉<rt>さえもんのじょう</rt></ruby><ruby>義盛<rt>よしもり</rt></ruby>の家にお入りになったという。",
+          "source_ids": [
+            14826,
+            14827
+          ],
+          "source_spans": [
+            {
+              "source_id": 14826,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14827,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "義澄は贈り物を献じた人で、義盛は若君が入った家の主である。",
+    "刊本と国書データベース翻刻は己卯。十一日の壬戌からの暦日の順では戊寅に当たる。",
+    "日付は十月二十七日、刊本の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654\">底本654コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>若君<rt>わかぎみ</rt></ruby>、<ruby>三浦<rt>みうら</rt></ruby>から帰る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十月二十七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十月二十七日",
+  "date_label": "建久六年（一一九五）十月二十七日",
+  "summary": "三浦から帰る若君に義澄が贈り物を献じた。その折、若君は和田義盛の家に寄ったという。",
+  "source_start": 14826,
+  "source_end": 14827,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "654右58頁12列、左59頁1列の己卯、三浦、介義澄、引出物、和田義盛宅を照合。",
+      "target_snapshot": "versions/1715-01-before.json",
+      "target": "783dda38e16dca7c53e44bcfcc7e3daa503932401ddd9471b059f7a818346407",
+      "result_snapshot": "versions/1715-01-after.json",
+      "result_sha256": "783dda38e16dca7c53e44bcfcc7e3daa503932401ddd9471b059f7a818346407"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "帰着・贈り物・家への訪問を三文にする。",
+      "target_snapshot": "versions/1715-02-before.json",
+      "target": "783dda38e16dca7c53e44bcfcc7e3daa503932401ddd9471b059f7a818346407",
+      "result_snapshot": "versions/1715-02-after.json",
+      "result_sha256": "1a114eed08fa339a63632dfcc2b26b591d1adcbad6e672c7fdcff857efc48704"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義澄と義盛は別人で、役名・行動もそれぞれ保持。",
+      "target_snapshot": "versions/1715-03-before.json",
+      "target": "1a114eed08fa339a63632dfcc2b26b591d1adcbad6e672c7fdcff857efc48704",
+      "result_snapshot": "versions/1715-03-after.json",
+      "result_sha256": "1a114eed08fa339a63632dfcc2b26b591d1adcbad6e672c7fdcff857efc48704"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "引出物の具体の品目は加えない。",
+      "target_snapshot": "versions/1715-04-before.json",
+      "target": "1a114eed08fa339a63632dfcc2b26b591d1adcbad6e672c7fdcff857efc48704",
+      "result_snapshot": "versions/1715-04-after.json",
+      "result_sha256": "990ad05f6c74322ce59e2d4b8e6c797827341b0b9a5a9ff715ea56fe7a1d63d4"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本己卯と暦順戊寅、前日の三浦参詣との日付差を注記。",
+      "target_snapshot": "versions/1715-05-before.json",
+      "target": "990ad05f6c74322ce59e2d4b8e6c797827341b0b9a5a9ff715ea56fe7a1d63d4",
+      "result_snapshot": "versions/1715-05-after.json",
+      "result_sha256": "990ad05f6c74322ce59e2d4b8e6c797827341b0b9a5a9ff715ea56fe7a1d63d4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "以其次をその折とし、道順を補足しない。",
+      "target_snapshot": "versions/1715-06-before.json",
+      "target": "990ad05f6c74322ce59e2d4b8e6c797827341b0b9a5a9ff715ea56fe7a1d63d4",
+      "result_snapshot": "versions/1715-06-after.json",
+      "result_sha256": "59672e810f8b967ac6a070dd547d223ea2c7a789c096cdf8f5e8256929edf50a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御／引出物の字の跨ぎと介・左衛門尉を照合。",
+      "target_snapshot": "versions/1715-07-before.json",
+      "target": "59672e810f8b967ac6a070dd547d223ea2c7a789c096cdf8f5e8256929edf50a",
+      "result_snapshot": "versions/1715-07-after.json",
+      "result_sha256": "8b397ecece94b32092643184ef7582d1e54cb56e1f5730e956acdce3deb9b7a0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "若公の敬語、入御の敬語を訳文に残す。",
+      "target_snapshot": "versions/1715-08-before.json",
+      "target": "8b397ecece94b32092643184ef7582d1e54cb56e1f5730e956acdce3deb9b7a0",
+      "result_snapshot": "versions/1715-08-after.json",
+      "result_sha256": "a97fb7b3f3f113150bf065946a7d3c5b73fb2a1b5700d334496cc3f07a1fe4e6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原順で三文を通読し、末尾の云云を確認。",
+      "target_snapshot": "versions/1715-09-before.json",
+      "target": "a97fb7b3f3f113150bf065946a7d3c5b73fb2a1b5700d334496cc3f07a1fe4e6",
+      "result_snapshot": "versions/1715-09-after.json",
+      "result_sha256": "feab5f89bd533dfd4bfe2de433dc271104844749e109674808cd5b5094ab774a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列全字、次の護念上人の帰国と境界を照合。",
+      "target_snapshot": "versions/1715-10-before.json",
+      "target": "feab5f89bd533dfd4bfe2de433dc271104844749e109674808cd5b5094ab774a",
+      "result_snapshot": "versions/1715-10-after.json",
+      "result_sha256": "feab5f89bd533dfd4bfe2de433dc271104844749e109674808cd5b5094ab774a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "若君",
+      "reading": "わかぎみ",
+      "source_id": 14826,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本若公の傍訓ワカギミ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "三浦",
+      "reading": "みうら",
+      "source_id": 14826,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ミウラ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "介",
+      "reading": "すけ",
+      "source_id": 14826,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓スケ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義澄",
+      "reading": "よしずみ",
+      "source_id": 14826,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨシズミ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "引出物",
+      "reading": "ひきでもの",
+      "source_id": 14827,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヒキデモノ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "和田",
+      "reading": "わだ",
+      "source_id": 14827,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本和田にダ、前出の和田氏。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "左衛門尉",
+      "reading": "さえもんのじょう",
+      "source_id": 14827,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "官称の既出読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義盛",
+      "reading": "よしもり",
+      "source_id": 14827,
+      "canvas": 654,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/654",
+      "source_snapshot": "references/654.jpg",
+      "source_sha256": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨシモリ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14826,
+      "canvas": 654,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 14826,
+      "canvas": 654,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "feab5f89bd533dfd4bfe2de433dc271104844749e109674808cd5b5094ab774a",
+  "image": {
+    "file": "1715-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "若君が三浦から帰り、義澄が引出物を献じた。その折、義盛の家に入られたという（引出物に寄せた想像図）。",
+    "alt": "素朴な木の敷居のそばに、無地の小さな包みが置かれている。くらんぽ版『吾妻鏡』第1715話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      654
+    ],
+    "scan_sha256": {
+      "654": "a9d630636ccdc97c4155e0339a1420df2bda25d9e591d03352c1307a53ffa11a"
+    },
+    "evidence_file": "1715-facsimile-review.md",
+    "evidence_sha256": "dec22d3175b92771240c62626a74985a5894b735296650e8f9589ecd4e1ae5c6",
+    "findings": "654右58頁12列、左59頁1列の己卯、三浦、介義澄、引出物、和田義盛宅を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2ab9dca2c8ab971b7e4240643b5efeaf456c7e3afea3c792007b79246e47f3c4",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

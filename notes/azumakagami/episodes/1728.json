@@ -1,0 +1,270 @@
+{
+  "number": 1728,
+  "title": "相模と武蔵の糸・綿を京へ",
+  "sections": [
+    {
+      "date": "十二月七日",
+      "heading": "十二月七日",
+      "weather": "戊午",
+      "source_start": 14872,
+      "source_end": 14873,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>相模<rt>さがみ</rt></ruby>・<ruby>武蔵<rt>むさし</rt></ruby>の両国から納められた糸や綿などが、京へ送られた。新藤二<ruby>俊長<rt>としなが</rt></ruby>がこれに付き添ったという。",
+          "source_ids": [
+            14872,
+            14873
+          ],
+          "source_spans": [
+            {
+              "source_id": 14872,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14873,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "十二月二日の駿河国富士郡からの綿千両とは別の荷で、ここには量が記されない。",
+    "刊本と国書データベース翻刻は戊午。二日の壬子からの暦日の順では丁巳に当たる。",
+    "日付は十二月七日、刊本の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656\">底本656コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>相模<rt>さがみ</rt></ruby>と<ruby>武蔵<rt>むさし</rt></ruby>の糸・綿を京へ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）十二月七日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年十二月七日",
+  "date_label": "建久六年（一一九五）十二月七日",
+  "summary": "相模・武蔵から納められた糸や綿などを京へ送り、俊長が付き添った。",
+  "source_start": 14872,
+  "source_end": 14873,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "656右62頁10〜11列の戊午、相摸・武藏、絲綿、京都、俊長を照合。",
+      "target_snapshot": "versions/1728-01-before.json",
+      "target": "ed3fe01d8a5b5a11c02f3fe8d86ddc4c1118ac40c5932bc43fef99e21d9b4a92",
+      "result_snapshot": "versions/1728-01-after.json",
+      "result_sha256": "ed3fe01d8a5b5a11c02f3fe8d86ddc4c1118ac40c5932bc43fef99e21d9b4a92"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "荷の内容と付き添った人物を二文で示す。",
+      "target_snapshot": "versions/1728-02-before.json",
+      "target": "ed3fe01d8a5b5a11c02f3fe8d86ddc4c1118ac40c5932bc43fef99e21d9b4a92",
+      "result_snapshot": "versions/1728-02-after.json",
+      "result_sha256": "f7e11644f39bdb88f8c4b4059b2d491042ec3af4bab07fe4a5858aa12599e578"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二国の並び、糸と綿の両方、等を保持。",
+      "target_snapshot": "versions/1728-03-before.json",
+      "target": "f7e11644f39bdb88f8c4b4059b2d491042ec3af4bab07fe4a5858aa12599e578",
+      "result_snapshot": "versions/1728-03-after.json",
+      "result_sha256": "f7e11644f39bdb88f8c4b4059b2d491042ec3af4bab07fe4a5858aa12599e578"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "所済を納められた物と訳す。",
+      "target_snapshot": "versions/1728-04-before.json",
+      "target": "f7e11644f39bdb88f8c4b4059b2d491042ec3af4bab07fe4a5858aa12599e578",
+      "result_snapshot": "versions/1728-04-after.json",
+      "result_sha256": "e6a8e5fed04f1f6b575dd3f161199425af52ca09ca327d06aad68bbec40a396a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本戊午と暦順丁巳を分け、十二月二日の別記事を確認。",
+      "target_snapshot": "versions/1728-05-before.json",
+      "target": "e6a8e5fed04f1f6b575dd3f161199425af52ca09ca327d06aad68bbec40a396a",
+      "result_snapshot": "versions/1728-05-after.json",
+      "result_sha256": "e6a8e5fed04f1f6b575dd3f161199425af52ca09ca327d06aad68bbec40a396a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "量と実際の到着は本文に加えず、相具を付き添いとした。",
+      "target_snapshot": "versions/1728-06-before.json",
+      "target": "e6a8e5fed04f1f6b575dd3f161199425af52ca09ca327d06aad68bbec40a396a",
+      "result_snapshot": "versions/1728-06-after.json",
+      "result_sha256": "e6a8e5fed04f1f6b575dd3f161199425af52ca09ca327d06aad68bbec40a396a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "京／都の跨ぎと新藤二を照合。",
+      "target_snapshot": "versions/1728-07-before.json",
+      "target": "e6a8e5fed04f1f6b575dd3f161199425af52ca09ca327d06aad68bbec40a396a",
+      "result_snapshot": "versions/1728-07-after.json",
+      "result_sha256": "aa229d86a046767b2aba5409f4655a5741b2a95b55d80deb227d8312e1ed5a88"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "俊長の傍訓を採り、新藤二全体のルビは保留。",
+      "target_snapshot": "versions/1728-08-before.json",
+      "target": "aa229d86a046767b2aba5409f4655a5741b2a95b55d80deb227d8312e1ed5a88",
+      "result_snapshot": "versions/1728-08-after.json",
+      "result_sha256": "06c878564609f05bb3a9358a59705ddff4e99427d7df86b458a1a8fac4f459c6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二文・注を通読し荷と旅の係りを確認。",
+      "target_snapshot": "versions/1728-09-before.json",
+      "target": "06c878564609f05bb3a9358a59705ddff4e99427d7df86b458a1a8fac4f459c6",
+      "result_snapshot": "versions/1728-09-after.json",
+      "result_sha256": "642ccece97dc52643f92d5fb7aeb21b906173f44aebfd71dadaf9df1c6f6058e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列全字と十二日条への文境を確認。",
+      "target_snapshot": "versions/1728-10-before.json",
+      "target": "642ccece97dc52643f92d5fb7aeb21b906173f44aebfd71dadaf9df1c6f6058e",
+      "result_snapshot": "versions/1728-10-after.json",
+      "result_sha256": "642ccece97dc52643f92d5fb7aeb21b906173f44aebfd71dadaf9df1c6f6058e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "相模",
+      "reading": "さがみ",
+      "source_id": 14872,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本相摸、令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "武蔵",
+      "reading": "むさし",
+      "source_id": 14872,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "既出の令制国名の標準読み。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "俊長",
+      "reading": "としなが",
+      "source_id": 14873,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓トシナガ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14872,
+      "canvas": 656,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 14872,
+      "canvas": 656,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "新藤二",
+      "reading": null,
+      "source_id": 14873,
+      "canvas": 656,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/656",
+      "source_snapshot": "references/656.jpg",
+      "source_sha256": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓シンの範囲と、第1700話の藤の傍訓トウを参照し、通称全体の採用は保留。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "642ccece97dc52643f92d5fb7aeb21b906173f44aebfd71dadaf9df1c6f6058e",
+  "image": {
+    "file": "1728-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "相模と武蔵から納められた糸や綿などを京へ送り、新藤二俊長が付き添ったという（糸と綿に寄せた想像図）。",
+    "alt": "素木の上に、輪にまとめた淡い糸と柔らかそうな繊維が置かれている。くらんぽ版『吾妻鏡』第1728話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      656
+    ],
+    "scan_sha256": {
+      "656": "8bd0f0f6ca4f758275cc20a2d2c4fdd65f1700bcbef4e3fa0d3521a6bf23be23"
+    },
+    "evidence_file": "1728-facsimile-review.md",
+    "evidence_sha256": "196224b15a73fe8e3450b5a55aac6a61d4e2d73ba72662a849980d24cfec2da1",
+    "findings": "656右62頁10〜11列の戊午、相摸・武藏、絲綿、京都、俊長を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2ea7ae73a5987f2ed642e423556328b08479f8ce7a1e4679040215d64ee1aa3d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

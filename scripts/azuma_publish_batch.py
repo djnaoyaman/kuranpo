@@ -45,7 +45,7 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久[元二三四五六]年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久(?:[元二三四五六]|十)年|正治[元二]年|建仁[元二三]年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
@@ -69,6 +69,12 @@ def volume_info(e):
         year = "1194"
     elif era == "建久六年":
         year = "1195"
+    elif era in {"建久十年", "正治元年"}:
+        year = "1199"
+    elif era == "正治二年":
+        year = "1200"
+    elif era.startswith("建仁"):
+        year = str(1201 + "元二三".index(era[2]))
     elif era.startswith("文治"):
         year = str(1185 + "元二三四五六".index(era[2]))
     else:
@@ -91,8 +97,8 @@ def scan_number(row):
 class VolumeFront:
     volume: int
     era: str
-    source_ids: tuple[int, int]
-    scans: tuple[int, int]
+    source_ids: tuple[int, ...]
+    scans: tuple[int, ...]
     first_body_scan: int | None = None
 
     @property
@@ -160,7 +166,13 @@ VOLUME_FOURTEEN_START = 13564
 VOLUME_FIFTEEN_TRANSITION_SCANS = (622, 625, 625, 625)
 VOLUME_FOURTEEN_END = 14130
 VOLUME_FIFTEEN_START = 14133
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END, 13: VOLUME_THIRTEEN_END, 14: VOLUME_FOURTEEN_END}
+# 冊十の657右64頁7列から659右68頁1列。巻十六の巻頭36列は独立。
+VOLUME_FIFTEEN_END = 14891
+VOLUME_SIXTEEN_START = 14928
+VOLUME_SIXTEEN_OPENING_IDS = tuple(range(14892, 14928))
+VOLUME_SIXTEEN_OPENING_SCANS = (657,) * 12 + (658,) * 24
+VOLUME_SIXTEEN_TRANSITION_SCANS = (657, 657, 658, 659)
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END, 13: VOLUME_THIRTEEN_END, 14: VOLUME_FOURTEEN_END, 15: VOLUME_FIFTEEN_END}
 VOLUME_STARTS = {
     5: (VOLUME_FIVE_START, "文治元年"),
     6: (VOLUME_SIX_START, "文治二年"),
@@ -173,6 +185,7 @@ VOLUME_STARTS = {
     13: (VOLUME_THIRTEEN_START, "建久四年"),
     14: (VOLUME_FOURTEEN_START, "建久五年"),
     15: (VOLUME_FIFTEEN_START, "建久六年"),
+    16: (VOLUME_SIXTEEN_START, "建久十年"),
 }
 
 
@@ -190,6 +203,7 @@ def transition_scans(volume):
         13: VOLUME_THIRTEEN_TRANSITION_SCANS,
         14: VOLUME_FOURTEEN_TRANSITION_SCANS,
         15: VOLUME_FIFTEEN_TRANSITION_SCANS,
+        16: VOLUME_SIXTEEN_TRANSITION_SCANS,
     }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
@@ -211,6 +225,8 @@ def volume_front_spec(episode):
     if volume == 5 or source_start == start:
         need(manuscript_era == era, f"{label}の日条年記は{era}")
     if source_start == start:
+        if volume == 16:
+            return VolumeFront(volume, era, VOLUME_SIXTEEN_OPENING_IDS, VOLUME_SIXTEEN_OPENING_SCANS, body)
         return VolumeFront(volume, era, (start - 2, start - 1), (front_a, front_b), body)
     return None
 
@@ -232,6 +248,8 @@ def volume_end_spec(episode):
                 need(era == "建久四年", "巻十三最終日条は建久四年十二月")
             if source_id == VOLUME_FOURTEEN_END:
                 need(era == "建久五年", "巻十四最終日条は建久五年十二月")
+            if source_id == VOLUME_FIFTEEN_END:
+                need(era == "建久六年", "巻十五最終日条は建久六年十二月")
             return source_id, label, transition_scans(ending_volume + 1)[0]
     return None
 
@@ -293,6 +311,11 @@ def paratext_original(line):
              "巻十四末題・巻十五巻題の底本字形が未照合")
     if line.get("id") == VOLUME_FIFTEEN_START - 1:
         need(source == "△建久六年乙卯", "巻十五の年記が未照合")
+    if line.get("id") in (VOLUME_FIFTEEN_END, VOLUME_SIXTEEN_OPENING_IDS[0]):
+        title = "新刊吾妻鏡巻第十五" if line["id"] == VOLUME_FIFTEEN_END else "新刊吾妻鏡巻第十六"
+        printed = line.get("printed_reading")
+        need(source == title and printed == title.replace("巻", "卷"), "巻十五末題・巻十六巻題の底本字形が未照合")
+        source = printed
     return source.replace("△", "　")
 
 
@@ -360,6 +383,12 @@ def validate(episodes, rows, first, last):
             if spec.first_body_scan is not None:
                 need(scan_number(rows[e["source_start"]]) == spec.first_body_scan,
                      f"{spec.label}日条開始の底本コマが不一致")
+            if spec.volume == 16:
+                opening = front.get("opening_parts", [])
+                expected = ("土御門院", "基通", "良経", "袖書の対象期間", "年記", "月見出し", "頼家の誕生と家系")
+                need(tuple(part.get("heading") for part in opening) == expected
+                     and all(part.get("translation", "").strip() for part in opening),
+                     "巻十六袖書・年記・月見出し・頼家誕生記の別掲が必要")
             separate_rows.update(spec.source_ids)
         else:
             need("volume_front" not in e, "巻扉を同じ巻の初話に登録してください")
@@ -448,7 +477,10 @@ def render_article(e, rows, all_titles, hosted_images=None):
             front_width, front_height = cover.size
         out.append(f'<section id="entry-{front_entry}" data-entry-date="{spec.label}・{spec.era}巻頭" aria-labelledby="heading-entry-{front_entry}"><h2 id="heading-entry-{front_entry}">{spec.label}のはじまり</h2>')
         out.append(f'<div id="p-00" class="passage" data-passage><p class="words">{front["translation"]}</p></div>')
-        out.append(f'<figure class="volume-print"><img src="{spec.image_file}" width="{front_width}" height="{front_height}" loading="lazy" decoding="async" alt="{escape(front["alt"])}"><figcaption>{escape(front["caption"])}　<span>{spec.label}扉・創作挿絵</span></figcaption></figure></section>')
+        out.append(f'<figure class="volume-print"><img src="{spec.image_file}" width="{front_width}" height="{front_height}" loading="lazy" decoding="async" alt="{escape(front["alt"])}"><figcaption>{escape(front["caption"])}　<span>{spec.label}扉・創作挿絵</span></figcaption></figure>')
+        for part in front.get("opening_parts", []) if spec.volume == 16 else ():
+            out.append(f'<h3>{escape(part["heading"])}</h3><p class="words">{part["translation"]}</p>')
+        out.append('</section>')
     for i, section in enumerate(e["sections"], 1):
         sid = f'entry-{section["source_start"]}'
         weather = f' <small class="meta">{escape(section.get("weather", ""))}</small>' if section.get("weather") else ""
@@ -471,7 +503,7 @@ def render_article(e, rows, all_titles, hosted_images=None):
     if spec is not None:
         original = '\n'.join(paratext_original(rows[i]) for i in spec.source_ids)
         refs = '・'.join(f'<a href="{NIJL}{k}">{k}コマ</a>' for k in dict.fromkeys(spec.scans))
-        first_id, last_id = spec.source_ids
+        first_id, last_id = spec.source_ids[0], spec.source_ids[-1]
         out.append(f'<details class="note"><summary>{spec.label}扉の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』{spec.label}、{refs}。翻刻ID {first_id}–{last_id}。</p><div class="original">{escape(original)}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details>')
     if "volume_end" in e:
         source_id, label, canvas = volume_end_spec(e)

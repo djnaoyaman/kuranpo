@@ -1,0 +1,399 @@
+{
+  "number": 1735,
+  "title": "讃岐守護の交代と姫君の祈り",
+  "sections": [
+    {
+      "date": "三月五日",
+      "heading": "三月五日",
+      "weather": "丁酉",
+      "source_start": 14946,
+      "source_end": 14951,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "雨が降った。後藤左衛門尉<ruby>基清<rt>もときよ</rt></ruby>は罪科があったため、<ruby>讃岐<rt>さぬき</rt></ruby>の<ruby>守護職<rt>しゅごしょく</rt></ruby>を解かれた。近藤七<ruby>国平<rt>くにひら</rt></ruby>が後任に任じられた。先の将軍の代に定められたことが改められるのは、これが初めてだったという。",
+          "source_ids": [
+            14946,
+            14947,
+            14948
+          ],
+          "source_spans": [
+            {
+              "source_id": 14946,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14947,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14948,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また、故将軍の姫君は、このところ熱を伴う病でたいそう危うい容体になられた。刊本の小字では、<ruby>乙姫君<rt>おとひめぎみ</rt></ruby>と呼ばれ、字は三幡という。<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>は諸社で祈願し、諸寺で経を読ませられた。御所では<ruby>阿野<rt>あの</rt></ruby>少輔公と号する大法師<ruby>聖尊<rt>しょうそん</rt></ruby>が、<ruby>一字金輪<rt>いちじこんりん</rt></ruby>の法を修めた。",
+          "source_ids": [
+            14948,
+            14949,
+            14950,
+            14951
+          ],
+          "source_spans": [
+            {
+              "source_id": 14948,
+              "start": 14,
+              "end": 30
+            },
+            {
+              "source_id": 14949,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 14950,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14951,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "守護交代と姫君の病は同日の別件。基清の罪科の内容は刊本に出ない。尼御台所は出家した御台所のこと。御温気は発熱を伴う病とした。",
+    "姫君の呼称、字、阿野少輔公の号は刊本の小字による。一字金輪法は仏に祈る修法の名。",
+    "日付は三月五日、刊本の干支は<ruby>丁酉<rt>ひのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659\">底本659コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>讃岐<rt>さぬき</rt></ruby>守護の交代と姫君の祈り",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>十年（一一九九）三月五日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・建久十年三月五日",
+  "date_label": "建久十年（一一九九）三月五日",
+  "summary": "讃岐の守護が交代した。同じ日、病の姫君のために祈りが行われた。",
+  "source_start": 14946,
+  "source_end": 14951,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "659左69頁7〜12列の全字、後藤・近藤、又故将軍、御病悩、二通りの小字を実見。",
+      "target_snapshot": "versions/1735-01-before.json",
+      "target": "deb005c2b2ed1ccdef48333adbc7b8b864806b4bd616f6d59614cbc3259e2aaa",
+      "result_snapshot": "versions/1735-01-after.json",
+      "result_sha256": "deb005c2b2ed1ccdef48333adbc7b8b864806b4bd616f6d59614cbc3259e2aaa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "守護交代と姫君の病を又の前後で分けた。",
+      "target_snapshot": "versions/1735-02-before.json",
+      "target": "deb005c2b2ed1ccdef48333adbc7b8b864806b4bd616f6d59614cbc3259e2aaa",
+      "result_snapshot": "versions/1735-02-after.json",
+      "result_sha256": "4efa51ae1dc9cd4f61e7502a00be35fae857469a11c08bee139131016fd34e30"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "先代が定めたことが改まった最初の例という係りを慎重に確認。",
+      "target_snapshot": "versions/1735-03-before.json",
+      "target": "4efa51ae1dc9cd4f61e7502a00be35fae857469a11c08bee139131016fd34e30",
+      "result_snapshot": "versions/1735-03-after.json",
+      "result_sha256": "4efa51ae1dc9cd4f61e7502a00be35fae857469a11c08bee139131016fd34e30"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "任免を二文にして後任の関係をはっきりさせた。",
+      "target_snapshot": "versions/1735-04-before.json",
+      "target": "4efa51ae1dc9cd4f61e7502a00be35fae857469a11c08bee139131016fd34e30",
+      "result_snapshot": "versions/1735-04-after.json",
+      "result_sha256": "3d5a590d143b8a89fb993f9c28e2fd33ed485ed42cf9c6b1861f61b9b4a1bba9"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三幡と阿野少輔公は別人の小字。基清の罪科に明記のない情報を補わない。",
+      "target_snapshot": "versions/1735-05-before.json",
+      "target": "3d5a590d143b8a89fb993f9c28e2fd33ed485ed42cf9c6b1861f61b9b4a1bba9",
+      "result_snapshot": "versions/1735-05-after.json",
+      "result_sha256": "3d5a590d143b8a89fb993f9c28e2fd33ed485ed42cf9c6b1861f61b9b4a1bba9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御温気を発熱の病とし、諸社での祈願・諸寺での誦経・御所での修法の場所を明確にした。",
+      "target_snapshot": "versions/1735-06-before.json",
+      "target": "3d5a590d143b8a89fb993f9c28e2fd33ed485ed42cf9c6b1861f61b9b4a1bba9",
+      "result_snapshot": "versions/1735-06-after.json",
+      "result_sha256": "176ff42061ce262a3912c05c81438886e145d1d42e53c61f96cc97ed25d244ee"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "聖尊の法と施行主体を傍訓付き原文から再確認。",
+      "target_snapshot": "versions/1735-07-before.json",
+      "target": "176ff42061ce262a3912c05c81438886e145d1d42e53c61f96cc97ed25d244ee",
+      "result_snapshot": "versions/1735-07-after.json",
+      "result_sha256": "c145752b9db8465a6dbbe34d5149c8be7b4f5d39822449fdf61a94cc2f971cea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "小字の意味と鎮護の三つの場を短く補い、題を具体化。",
+      "target_snapshot": "versions/1735-08-before.json",
+      "target": "c145752b9db8465a6dbbe34d5149c8be7b4f5d39822449fdf61a94cc2f971cea",
+      "result_snapshot": "versions/1735-08-after.json",
+      "result_sha256": "8881d15b7a023e80a2949097b9ebc96c8f37b54c6f1cdfd21181aca86fdb9924"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文の固有名、令制国名、修法の読みに刊本傍訓を付す。",
+      "target_snapshot": "versions/1735-09-before.json",
+      "target": "8881d15b7a023e80a2949097b9ebc96c8f37b54c6f1cdfd21181aca86fdb9924",
+      "result_snapshot": "versions/1735-09-after.json",
+      "result_sha256": "d5afd47dcee6773247182e68c1aa29644a3d5bbcb22c52d140d1fb7c78e3f2e2"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "六列・二段・先代の回顧、本日と次日の区分を再照合。",
+      "target_snapshot": "versions/1735-10-before.json",
+      "target": "d5afd47dcee6773247182e68c1aa29644a3d5bbcb22c52d140d1fb7c78e3f2e2",
+      "result_snapshot": "versions/1735-10-after.json",
+      "result_sha256": "d5afd47dcee6773247182e68c1aa29644a3d5bbcb22c52d140d1fb7c78e3f2e2"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "基清",
+      "reading": "もときよ",
+      "source_id": 14946,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓モトキヨ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "讃岐",
+      "reading": "さぬき",
+      "source_id": 14947,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓サヌキ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "守護職",
+      "reading": "しゅごしょく",
+      "source_id": 14947,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シユゴシヨク。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "国平",
+      "reading": "くにひら",
+      "source_id": 14947,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓クニヒラ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "乙姫君",
+      "reading": "おとひめぎみ",
+      "source_id": 14948,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "小字のヲト・ヒメキミ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "尼御台所",
+      "reading": "あまみだいどころ",
+      "source_id": 14949,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓アマミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "一字金輪",
+      "reading": "いちじこんりん",
+      "source_id": 14950,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓ジ・コンリン、一字金輪法の通用訓。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "阿野",
+      "reading": "あの",
+      "source_id": 14951,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "小字のアノ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "聖尊",
+      "reading": "しょうそん",
+      "source_id": 14951,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シヤウゾン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14946,
+      "canvas": 659,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁酉",
+      "reading": "ひのととり",
+      "source_id": 14946,
+      "canvas": 659,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "三幡",
+      "reading": null,
+      "source_id": 14948,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "小字とマンの傍訓を保ち、字全体の読みは保留。",
+      "status": "held",
+      "locations": "p-02"
+    },
+    {
+      "term": "阿野少輔公",
+      "reading": null,
+      "source_id": 14951,
+      "canvas": 659,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/659",
+      "source_snapshot": "references/659.jpg",
+      "source_sha256": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c",
+      "checked_at": "2026-12-11",
+      "reading_basis": "阿野の傍訓のみ採り、号全体の読みは保留。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "d5afd47dcee6773247182e68c1aa29644a3d5bbcb22c52d140d1fb7c78e3f2e2",
+  "image": {
+    "file": "1735-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "雨の日、讃岐の守護が後藤基清から近藤国平に替わった（雨の記事に寄せた想像図）。",
+    "alt": "細い雨が降り、軒の下の土の地面が濡れている。くらんぽ版『吾妻鏡』第1735話の挿絵",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      659
+    ],
+    "scan_sha256": {
+      "659": "05c2743357776068a8ee9affab2953cd9e1ca057187ce3a7f2b2588d64c6552c"
+    },
+    "evidence_file": "1735-facsimile-review.md",
+    "evidence_sha256": "6126b656f2e0657481e93c7cd78e6e148315b971dcf8d20962ce051b722f8e71",
+    "findings": "659左69頁7〜12列の全字、後藤・近藤、又故将軍、御病悩、二通りの小字を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "74b4a0ac3abd6cc289237326b735ebf88052df1a6414a353d37565f6e09e45d4",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,249 @@
+{
+  "number": 1860,
+  "title": "御所の心経会で尊暁が導師を務める",
+  "sections": [
+    {
+      "date": "正月十五日",
+      "heading": "正月十五日",
+      "weather": "丙寅",
+      "source_start": 15739,
+      "source_end": 15741,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十五日。空は晴れ、風は静かだった。御所の<ruby>心経会<rt>しんぎょうえ</rt></ruby>では尊暁阿闍梨が導師を務め、左金吾の頼家が例のとおり出御した。",
+          "source_ids": [
+            15739,
+            15740
+          ],
+          "source_spans": [
+            {
+              "source_id": 15739,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15740,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "法要が終わると、導師に馬や衣などが与えられた。源右近将監親広、江左近将監能広らが、その布施を取り扱ったという。",
+          "source_ids": [
+            15740,
+            15741
+          ],
+          "source_spans": [
+            {
+              "source_id": 15740,
+              "start": 10,
+              "end": 22
+            },
+            {
+              "source_id": 15741,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この条の「源右近将監親広」は、御的始の記事にある「右近大夫将監親広」と区別した。",
+    "日付は正月十五日、刊本の干支は<ruby>丙寅<rt>ひのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/696\">底本696コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御所の心経会で尊暁が導師を務める",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>三年（一二〇一）正月十五日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・正治三年正月十五日",
+  "date_label": "正治三年（一二〇一）正月十五日",
+  "summary": "心経会に頼家が出御し、法要後に導師へ馬と衣などが布施される。",
+  "source_start": 15739,
+  "source_end": 15741,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "696右8〜10列で丙寅・風静・導師と二人の官名を照合。 696コマ右2頁8列。「心經會」の傍訓「シンギヤウヱ」を実見し、「しんぎょうえ」を採用。",
+      "target_snapshot": "versions/1860-01-before.json",
+      "target": "d09dedfbcf91f07de8467cba3a86a1d3fcaab4f7132fbf1f2b03d424f9085fe7",
+      "result_snapshot": "versions/1860-01-after.json",
+      "result_sha256": "d09dedfbcf91f07de8467cba3a86a1d3fcaab4f7132fbf1f2b03d424f9085fe7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "心経会の出御までと布施を二段にした。",
+      "target_snapshot": "versions/1860-02-before.json",
+      "target": "d09dedfbcf91f07de8467cba3a86a1d3fcaab4f7132fbf1f2b03d424f9085fe7",
+      "result_snapshot": "versions/1860-02-after.json",
+      "result_sha256": "afcbadbb3eadf55474f40919a60dd928cb7f1ab8ef7b20e3bb223fee65fbcfeb"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "導師は尊暁阿闍梨とした。",
+      "target_snapshot": "versions/1860-03-before.json",
+      "target": "afcbadbb3eadf55474f40919a60dd928cb7f1ab8ef7b20e3bb223fee65fbcfeb",
+      "result_snapshot": "versions/1860-03-after.json",
+      "result_sha256": "afcbadbb3eadf55474f40919a60dd928cb7f1ab8ef7b20e3bb223fee65fbcfeb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "頼家の出御如例を訳した。",
+      "target_snapshot": "versions/1860-04-before.json",
+      "target": "afcbadbb3eadf55474f40919a60dd928cb7f1ab8ef7b20e3bb223fee65fbcfeb",
+      "result_snapshot": "versions/1860-04-after.json",
+      "result_sha256": "320616080f3e3a8b9e5755289169d44a83014b5904aad3be98a76d372e74f0f3"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "馬と衣は導師への布施とした。",
+      "target_snapshot": "versions/1860-05-before.json",
+      "target": "320616080f3e3a8b9e5755289169d44a83014b5904aad3be98a76d372e74f0f3",
+      "result_snapshot": "versions/1860-05-after.json",
+      "result_sha256": "320616080f3e3a8b9e5755289169d44a83014b5904aad3be98a76d372e74f0f3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "親広と能広を布施の扱い手として分けた。",
+      "target_snapshot": "versions/1860-06-before.json",
+      "target": "320616080f3e3a8b9e5755289169d44a83014b5904aad3be98a76d372e74f0f3",
+      "result_snapshot": "versions/1860-06-after.json",
+      "result_sha256": "c5996d1f3c67446dbfaa0b674a99f01417f6d11f46e052db2cf77c37a4155cce"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "官名の前条との表記差を注で明示した。",
+      "target_snapshot": "versions/1860-07-before.json",
+      "target": "c5996d1f3c67446dbfaa0b674a99f01417f6d11f46e052db2cf77c37a4155cce",
+      "result_snapshot": "versions/1860-07-after.json",
+      "result_sha256": "53a5997b46e26d87ac64b98afc295a57d0128857fd01768e74cdb0f3ef1de650"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに場所、法会、導師を示した。 p-01「心経会」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1860-08-before.json",
+      "target": "53a5997b46e26d87ac64b98afc295a57d0128857fd01768e74cdb0f3ef1de650",
+      "result_snapshot": "versions/1860-08-after.json",
+      "result_sha256": "c02766a1a02caa5e04470589050588be29ead1c1df776c9b41ae466bb03b7834"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "典拠未照合の名に読みを加えない。 底本15739の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1860-09-before.json",
+      "target": "c02766a1a02caa5e04470589050588be29ead1c1df776c9b41ae466bb03b7834",
+      "result_snapshot": "versions/1860-09-after.json",
+      "result_sha256": "7e02e0509328ccb0471559f56234c1f031a115d4ed350d460a2dd3195c5764b3"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "官名・布施、前の名簿と次の二月小境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1860-10-before.json",
+      "target": "7e02e0509328ccb0471559f56234c1f031a115d4ed350d460a2dd3195c5764b3",
+      "result_snapshot": "versions/1860-10-after.json",
+      "result_sha256": "7e02e0509328ccb0471559f56234c1f031a115d4ed350d460a2dd3195c5764b3"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "心経会",
+      "reading": "しんぎょうえ",
+      "source_id": 15739,
+      "canvas": 696,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/696",
+      "source_snapshot": "references/696.jpg",
+      "source_sha256": "1d39937ea6660ffc2935daeb196183485d8a149a40d8854b8e95aade4327166f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "696コマ右2頁8列。「心經會」の傍訓「シンギヤウヱ」を実見し、「しんぎょうえ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15739,
+      "canvas": 696,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙寅",
+      "reading": "ひのえとら",
+      "source_id": 15739,
+      "canvas": 696,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "7e02e0509328ccb0471559f56234c1f031a115d4ed350d460a2dd3195c5764b3",
+  "image": {
+    "file": "1860-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御所の心経会の日の静かな空（想像図）",
+    "alt": "広い青空の下に、白い縁のある木の軒と葉のない枝が見える。",
+    "focus_y": 0.63
+  },
+  "scan_verification": {
+    "scans": [
+      696
+    ],
+    "scan_sha256": {
+      "696": "1d39937ea6660ffc2935daeb196183485d8a149a40d8854b8e95aade4327166f"
+    },
+    "evidence_file": "1860-facsimile-review.md",
+    "evidence_sha256": "fba81bd2ef1033d8fd1cc9821993e79211a95ec7c5dee241aafe255ece50a8a8",
+    "findings": "696右8〜10列で丙寅・風静・導師と二人の官名を照合。 696コマ右2頁8列。「心經會」の傍訓「シンギヤウヱ」を実見し、「しんぎょうえ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3bf89823adb55e762558f666a317e7d545c86da71d52a9643c1fb12200576e63",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

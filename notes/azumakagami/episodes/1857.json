@@ -1,0 +1,308 @@
+{
+  "number": 1857,
+  "title": "新恩の所領の見直しが翌春に延びる",
+  "sections": [
+    {
+      "date": "十二月二十八日",
+      "heading": "十二月二十八日",
+      "weather": "庚戌",
+      "source_start": 15706,
+      "source_end": 15712,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十八日。金吾の頼家は<ruby>政所<rt>まんどころ</rt></ruby>に命じて諸国の田文などを出させ、源性に計算させた。",
+          "source_ids": [
+            15706,
+            15707
+          ],
+          "source_spans": [
+            {
+              "source_id": 15706,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15707,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "治承・養和以来新たに与えられた所領について、一人五百町を区切りに余る分を取り上げ、所領を持たない近侍らに与える案が、以前から内々に審議されていた。",
+          "source_ids": [
+            15707,
+            15708,
+            15709
+          ],
+          "source_spans": [
+            {
+              "source_id": 15707,
+              "start": 6,
+              "end": 23
+            },
+            {
+              "source_id": 15708,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15709,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "昨日、実施せよとの命が広元朝臣に下った。「まことに異例のことだ。人々を嘆かせ、世の非難を招くこと、これに並ぶものがあろうか。」その広元朝臣をはじめ、宿老たちは大いにうろたえた。",
+          "source_ids": [
+            15709,
+            15710,
+            15711
+          ],
+          "source_spans": [
+            {
+              "source_id": 15709,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 15710,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15711,
+              "start": 0,
+              "end": 7
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-04",
+          "html": "今日、善信らが言葉を尽くして繰り返し諫めたため、頼家は哀れに思ってひとまずこの件を差し置き、来年の春に審議することになったという。",
+          "source_ids": [
+            15711,
+            15712
+          ],
+          "source_spans": [
+            {
+              "source_id": 15711,
+              "start": 7,
+              "end": 24
+            },
+            {
+              "source_id": 15712,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の「毎人於五百町者」には比較本の「過」がなく、「其餘」に「剰」がない。余りの扱いを述べる文脈から、五百町を区切りとする案と解した。",
+    "巻十六の末尾、正治二年十二月二十七日に続く廿八日。公式CSVの和暦欄にある正治三年は、巻十七の巻頭年記とは区別した。",
+    "日付は十二月二十八日、刊本の干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/691\">底本691コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "新恩の所領の見直しが翌春に延びる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）十二月二十八日",
+  "volume_end": {
+    "source_id": 15719,
+    "translation": "新刊『吾妻鏡』巻第十六。",
+    "review_evidence": "/workspace/azumakagami-source-coverage/numbered-text-editorial-1805-continuity-20261211.M2Cwtx/volume-seventeen-isolated-renderer/checkpoint.json"
+  },
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年十二月二十八日",
+  "date_label": "正治二年（一二〇〇）十二月二十八日",
+  "summary": "頼家が諸国の田文を計算させ、善信らの諫言を聞いて審議を先へ延ばす。",
+  "source_start": 15706,
+  "source_end": 15712,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "691右12〜左6列、廿八日から閣之までを照合。巻尾題は左の独立列。 691コマ右132頁12列。「政所」の傍訓「マンドコロ」を実見し、「まんどころ」を採用。",
+      "target_snapshot": "versions/1857-01-before.json",
+      "target": "47a766341ac6740f1d840619d77449858f8d28ba3622b83cd7c35bf6771564e6",
+      "result_snapshot": "versions/1857-01-after.json",
+      "result_sha256": "47a766341ac6740f1d840619d77449858f8d28ba3622b83cd7c35bf6771564e6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "田文の計算、以前からの案、昨日の命と宿老、今日の諫言と翌春の四段。",
+      "target_snapshot": "versions/1857-02-before.json",
+      "target": "47a766341ac6740f1d840619d77449858f8d28ba3622b83cd7c35bf6771564e6",
+      "result_snapshot": "versions/1857-02-after.json",
+      "result_sha256": "391f5f85cef9f0ef6bea6faeeb8ed95da0883610dc824edc007cffbdc30b2176"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "田文等、源性の算勘、治承養和、新恩を分けた。",
+      "target_snapshot": "versions/1857-03-before.json",
+      "target": "391f5f85cef9f0ef6bea6faeeb8ed95da0883610dc824edc007cffbdc30b2176",
+      "result_snapshot": "versions/1857-03-after.json",
+      "result_sha256": "391f5f85cef9f0ef6bea6faeeb8ed95da0883610dc824edc007cffbdc30b2176"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "五百町への過・剰の補い方を訳注で明示し、原文には足さない。",
+      "target_snapshot": "versions/1857-04-before.json",
+      "target": "391f5f85cef9f0ef6bea6faeeb8ed95da0883610dc824edc007cffbdc30b2176",
+      "result_snapshot": "versions/1857-04-after.json",
+      "result_sha256": "2d42b3b69a3ffc2aa1df92209ddae5797648e60d06aba03d84be6d249906e798"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "昨日の命と本日の議論延期が分かるようにした。",
+      "target_snapshot": "versions/1857-05-before.json",
+      "target": "2d42b3b69a3ffc2aa1df92209ddae5797648e60d06aba03d84be6d249906e798",
+      "result_snapshot": "versions/1857-05-after.json",
+      "result_sha256": "2d42b3b69a3ffc2aa1df92209ddae5797648e60d06aba03d84be6d249906e798"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "新恩の召放は案であり、既実施と書かなかった。",
+      "target_snapshot": "versions/1857-06-before.json",
+      "target": "2d42b3b69a3ffc2aa1df92209ddae5797648e60d06aba03d84be6d249906e798",
+      "result_snapshot": "versions/1857-06-after.json",
+      "result_sha256": "aed643ad930b79bf4d306e75a786098eaf745f16b8312f3b4e431174aba4792d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "公式CSVの正治三年と、史料の前条・次巻年記から正治二年を分けた。",
+      "target_snapshot": "versions/1857-07-before.json",
+      "target": "aed643ad930b79bf4d306e75a786098eaf745f16b8312f3b4e431174aba4792d",
+      "result_snapshot": "versions/1857-07-after.json",
+      "result_sha256": "02e21a2dacf06cf8251474341212aa37f5d1f7e6d6b8c6f5b005100f8ceff4aa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しは翌春への延期にした。 p-01「政所」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1857-08-before.json",
+      "target": "02e21a2dacf06cf8251474341212aa37f5d1f7e6d6b8c6f5b005100f8ceff4aa",
+      "result_snapshot": "versions/1857-08-after.json",
+      "result_sha256": "1dd74b0c62e42da276cc37a954dd4cacab739a804c194f1398ac55b1cf63ef49"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "田文や善信への未確認ルビを足さない。 底本15706の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1857-09-before.json",
+      "target": "1dd74b0c62e42da276cc37a954dd4cacab739a804c194f1398ac55b1cf63ef49",
+      "result_snapshot": "versions/1857-09-after.json",
+      "result_sha256": "751f8584dd3489498bd32615f9753db83fddea367269f958f59ce9cefd9400cd"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "正治二年巻末の本文末15712、比較欄15713〜15718、紙面にある尾題15719を個別に再照合。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1857-10-before.json",
+      "target": "751f8584dd3489498bd32615f9753db83fddea367269f958f59ce9cefd9400cd",
+      "result_snapshot": "versions/1857-10-after.json",
+      "result_sha256": "751f8584dd3489498bd32615f9753db83fddea367269f958f59ce9cefd9400cd"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "政所",
+      "reading": "まんどころ",
+      "source_id": 15706,
+      "canvas": 691,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/691",
+      "source_snapshot": "references/691.jpg",
+      "source_sha256": "0bed4d7dc420c8d767becb184d892725323f61bcff41a6645de6fdde2e49ff0e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "691コマ右132頁12列。「政所」の傍訓「マンドコロ」を実見し、「まんどころ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15706,
+      "canvas": 691,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 15706,
+      "canvas": 691,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "751f8584dd3489498bd32615f9753db83fddea367269f958f59ce9cefd9400cd",
+  "image": {
+    "file": "1857-episode.webp",
+    "after_paragraph": "p-04",
+    "caption": "所領の審議を翌春に延べた記事に添える、紙の束（想像図）",
+    "alt": "広い木の台の奥に、ひもで結んだ薄い紙の束が三つ並んでいる。",
+    "focus_y": 0.34
+  },
+  "scan_verification": {
+    "scans": [
+      691
+    ],
+    "scan_sha256": {
+      "691": "0bed4d7dc420c8d767becb184d892725323f61bcff41a6645de6fdde2e49ff0e"
+    },
+    "evidence_file": "1857-facsimile-review.md",
+    "evidence_sha256": "3547954c3bdac183d6477594b40a1775a8bd596961a1a9f30e1b63801a474615",
+    "findings": "691右12〜左6列、廿八日から閣之までを照合。巻尾題は左の独立列。 691コマ右132頁12列。「政所」の傍訓「マンドコロ」を実見し、「まんどころ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2ed19e36b737571e1d98bd7f6cf97b5a26c2f6ef0aa764187bdc75fca52268e8",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

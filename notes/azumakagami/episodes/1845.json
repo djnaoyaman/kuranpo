@@ -1,0 +1,228 @@
+{
+  "number": 1845,
+  "title": "鶴岡に幣を奉る使い",
+  "sections": [
+    {
+      "date": "九月九日",
+      "heading": "九月九日",
+      "weather": "壬戌",
+      "source_start": 15637,
+      "source_end": 15638,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "九日、<ruby>鶴岡<rt>つるがおか</rt></ruby>で神事があった。羽林の頼家は参宮せず、江馬太郎殿が幣を奉る使いを務めた。",
+          "source_ids": [
+            15637,
+            15638
+          ],
+          "source_spans": [
+            {
+              "source_id": 15637,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15638,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "日付は九月九日、刊本の干支は<ruby>壬戌<rt>みずのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/688\">底本688コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡に幣を奉る使い",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）九月九日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年九月九日",
+  "date_label": "正治二年（一二〇〇）九月九日",
+  "summary": "鶴岡で神事があり、江馬太郎主が幣を奉る。",
+  "source_start": 15637,
+  "source_end": 15638,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "688左3〜4列で日付・鶴岡神事・奉幣の末を照合。 688コマ左127頁3列。「鶴岡」の傍訓「ツルガヲカ」を実見し、「つるがおか」を採用。",
+      "target_snapshot": "versions/1845-01-before.json",
+      "target": "bc57a92f2bd13affb1f98af8df3bb5eb203a170b2ee9f2df9ef5ca8907b000ee",
+      "result_snapshot": "versions/1845-01-after.json",
+      "result_sha256": "bc57a92f2bd13affb1f98af8df3bb5eb203a170b2ee9f2df9ef5ca8907b000ee"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "同日の一段に据えた。",
+      "target_snapshot": "versions/1845-02-before.json",
+      "target": "bc57a92f2bd13affb1f98af8df3bb5eb203a170b2ee9f2df9ef5ca8907b000ee",
+      "result_snapshot": "versions/1845-02-after.json",
+      "result_sha256": "fccfdf81ee0df8783e9a3c477fb89278be8058044803b8fce48056acd8f8dd0b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "壬戌と神事名の範囲を確認し、祭名を特定しない。",
+      "target_snapshot": "versions/1845-03-before.json",
+      "target": "fccfdf81ee0df8783e9a3c477fb89278be8058044803b8fce48056acd8f8dd0b",
+      "result_snapshot": "versions/1845-03-after.json",
+      "result_sha256": "fccfdf81ee0df8783e9a3c477fb89278be8058044803b8fce48056acd8f8dd0b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "無御參宮の主語を頼家とした。",
+      "target_snapshot": "versions/1845-04-before.json",
+      "target": "fccfdf81ee0df8783e9a3c477fb89278be8058044803b8fce48056acd8f8dd0b",
+      "result_snapshot": "versions/1845-04-after.json",
+      "result_sha256": "d60bebdb0607d663cc3394e85dc07f3ad490df6511bb0329fc802b38b7629225"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "江馬太郎主の主を敬称として訳した。",
+      "target_snapshot": "versions/1845-05-before.json",
+      "target": "d60bebdb0607d663cc3394e85dc07f3ad490df6511bb0329fc802b38b7629225",
+      "result_snapshot": "versions/1845-05-after.json",
+      "result_sha256": "d60bebdb0607d663cc3394e85dc07f3ad490df6511bb0329fc802b38b7629225"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "奉幣の目的を幣を奉る使いとして訳した。",
+      "target_snapshot": "versions/1845-06-before.json",
+      "target": "d60bebdb0607d663cc3394e85dc07f3ad490df6511bb0329fc802b38b7629225",
+      "result_snapshot": "versions/1845-06-after.json",
+      "result_sha256": "04f064d3bce58434dae8e6a8d321eae90b5cc0d8f458d8fa6422d9ce72b04a9b"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参宮中止の理由は書き足さない。",
+      "target_snapshot": "versions/1845-07-before.json",
+      "target": "04f064d3bce58434dae8e6a8d321eae90b5cc0d8f458d8fa6422d9ce72b04a9b",
+      "result_snapshot": "versions/1845-07-after.json",
+      "result_sha256": "05a66af324912919b92688a3683d0808b02e151579149a23e94406673f54ca20"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "奉幣使を見出しの中心にした。 p-01「鶴岡」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1845-08-before.json",
+      "target": "05a66af324912919b92688a3683d0808b02e151579149a23e94406673f54ca20",
+      "result_snapshot": "versions/1845-08-after.json",
+      "result_sha256": "f902e08ad401a87f5c3939abe68d84f9588a4f7bbe9fad8010486e1a248276e4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "新規の人名の読みを補わない。 底本15637の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1845-09-before.json",
+      "target": "f902e08ad401a87f5c3939abe68d84f9588a4f7bbe9fad8010486e1a248276e4",
+      "result_snapshot": "versions/1845-09-after.json",
+      "result_sha256": "fa19a4cc7ff740a2312362e40765cce97363fba0cfa0161de83ebec77958222e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付と主語の取り違え、前条の頼家の行動混入がないことを確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1845-10-before.json",
+      "target": "fa19a4cc7ff740a2312362e40765cce97363fba0cfa0161de83ebec77958222e",
+      "result_snapshot": "versions/1845-10-after.json",
+      "result_sha256": "fa19a4cc7ff740a2312362e40765cce97363fba0cfa0161de83ebec77958222e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 15637,
+      "canvas": 688,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/688",
+      "source_snapshot": "references/688.jpg",
+      "source_sha256": "90efb25dd23e1e84812c6b15ee9b5e8e0f6c26cda88f7b7a7bc1999e0ec9f28b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "688コマ左127頁3列。「鶴岡」の傍訓「ツルガヲカ」を実見し、「つるがおか」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15637,
+      "canvas": 688,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬戌",
+      "reading": "みずのえいぬ",
+      "source_id": 15637,
+      "canvas": 688,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "fa19a4cc7ff740a2312362e40765cce97363fba0cfa0161de83ebec77958222e",
+  "image": {
+    "file": "1845-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の奉幣の記述に添える、木陰の参道（想像図）",
+    "alt": "木の根が出た参道が木陰を抜け、明るい奥へ続いている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      688
+    ],
+    "scan_sha256": {
+      "688": "90efb25dd23e1e84812c6b15ee9b5e8e0f6c26cda88f7b7a7bc1999e0ec9f28b"
+    },
+    "evidence_file": "1845-facsimile-review.md",
+    "evidence_sha256": "13aeaa4b0fdabadc7ea49cefaf8b94c41dc7846e3a8e45b2916732c5623a8b46",
+    "findings": "688左3〜4列で日付・鶴岡神事・奉幣の末を照合。 688コマ左127頁3列。「鶴岡」の傍訓「ツルガヲカ」を実見し、「つるがおか」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1d4c22c60b67c0f67730478e92364548f9a56a4af7191d635f9a2497b9e6d54a",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

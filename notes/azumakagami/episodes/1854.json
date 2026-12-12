@@ -1,0 +1,249 @@
+{
+  "number": 1854,
+  "title": "頼家を左衛門督に任じる除書が届く",
+  "sections": [
+    {
+      "date": "十一月七日",
+      "heading": "十一月七日",
+      "weather": "己未",
+      "source_start": 15679,
+      "source_end": 15681,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "七日、晴れ。京都の使者が着き、先月二十六日付の<ruby>除書<rt>じしょ</rt></ruby>を持参した。中将家の頼家は左衛門督に任ぜられ、従三位に叙せられた。",
+          "source_ids": [
+            15679,
+            15680
+          ],
+          "source_spans": [
+            {
+              "source_id": 15679,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15680,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "かねて推挙された安達源三親長、山城次郎行村らも、少尉に任ぜられたという。",
+          "source_ids": [
+            15680,
+            15681
+          ],
+          "source_spans": [
+            {
+              "source_id": 15680,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 15681,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日の底本では山城次郎行村、九月二十五日の条では山城三郎行村と記す。使者の到着日と除書の日付は異なる。",
+    "日付は十一月七日、刊本の干支は<ruby>己未<rt>つちのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/690\">底本690コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家を左衛門督に任じる除書が届く",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）十一月七日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年十一月七日",
+  "date_label": "正治二年（一二〇〇）十一月七日",
+  "summary": "先月二十六日付の除書が着き、頼家の任官と叙位、親長らの任官が伝わる。",
+  "source_start": 15679,
+  "source_end": 15681,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "690右9〜11列で己未、去月廿六、任左衛門督、從三位、少尉を照合。 690コマ右130頁10列。「除書」の傍訓「ヂシヨ」を実見し、「じしょ」を採用。",
+      "target_snapshot": "versions/1854-01-before.json",
+      "target": "5a4fc1897957a94fdc0327e728fd5723b3e31210696dc0f2b0863da1e7381470",
+      "result_snapshot": "versions/1854-01-after.json",
+      "result_sha256": "5a4fc1897957a94fdc0327e728fd5723b3e31210696dc0f2b0863da1e7381470"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "頼家の任官・叙位と、親長らの任官を二段に区分。",
+      "target_snapshot": "versions/1854-02-before.json",
+      "target": "5a4fc1897957a94fdc0327e728fd5723b3e31210696dc0f2b0863da1e7381470",
+      "result_snapshot": "versions/1854-02-after.json",
+      "result_sha256": "5a13456f13a7b2b287c8be4f10e40514fd51a94f43fbd2e6cad79936fcafeb40"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "廿六日を除書の日付に係らせた。",
+      "target_snapshot": "versions/1854-03-before.json",
+      "target": "5a13456f13a7b2b287c8be4f10e40514fd51a94f43fbd2e6cad79936fcafeb40",
+      "result_snapshot": "versions/1854-03-after.json",
+      "result_sha256": "5a13456f13a7b2b287c8be4f10e40514fd51a94f43fbd2e6cad79936fcafeb40"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "中將家を頼家と解して添えた。",
+      "target_snapshot": "versions/1854-04-before.json",
+      "target": "5a13456f13a7b2b287c8be4f10e40514fd51a94f43fbd2e6cad79936fcafeb40",
+      "result_snapshot": "versions/1854-04-after.json",
+      "result_sha256": "b1215ab02b19138a6d1406cc085485b4bab201bf44de9437221c87115d14d4fc"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "任官と叙位の動詞を分けた。",
+      "target_snapshot": "versions/1854-05-before.json",
+      "target": "b1215ab02b19138a6d1406cc085485b4bab201bf44de9437221c87115d14d4fc",
+      "result_snapshot": "versions/1854-05-after.json",
+      "result_sha256": "b1215ab02b19138a6d1406cc085485b4bab201bf44de9437221c87115d14d4fc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九月の推挙と、ここでの少尉任官を混同しない。",
+      "target_snapshot": "versions/1854-06-before.json",
+      "target": "b1215ab02b19138a6d1406cc085485b4bab201bf44de9437221c87115d14d4fc",
+      "result_snapshot": "versions/1854-06-after.json",
+      "result_sha256": "a84969b7f4a97a0aa4550d45c3f3ab025fd4a83246e79e3c19579ce867e56cb9"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "山城の通称差を注記。",
+      "target_snapshot": "versions/1854-07-before.json",
+      "target": "a84969b7f4a97a0aa4550d45c3f3ab025fd4a83246e79e3c19579ce867e56cb9",
+      "result_snapshot": "versions/1854-07-after.json",
+      "result_sha256": "5ad8a5763055b9e38ccea1fcd2ff2136f751bc7e77d9763c78ea592feadda028"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しは除書の到着と左衛門督を示した。 p-01「除書」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1854-08-before.json",
+      "target": "5ad8a5763055b9e38ccea1fcd2ff2136f751bc7e77d9763c78ea592feadda028",
+      "result_snapshot": "versions/1854-08-after.json",
+      "result_sha256": "221bc5ac6dafeebd2faf70bc2797b99f1359d1bcb400a57fee205d77452fcce0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "未確認の官職・人名に読みを付さない。 底本15680の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1854-09-before.json",
+      "target": "221bc5ac6dafeebd2faf70bc2797b99f1359d1bcb400a57fee205d77452fcce0",
+      "result_snapshot": "versions/1854-09-after.json",
+      "result_sha256": "3e6a612158433e5e2ff466f06d23a969b52687641024b988de22f901fd548ea0"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "先月の月、次郎、従三位、次の十二月小境界を再照合。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1854-10-before.json",
+      "target": "3e6a612158433e5e2ff466f06d23a969b52687641024b988de22f901fd548ea0",
+      "result_snapshot": "versions/1854-10-after.json",
+      "result_sha256": "3e6a612158433e5e2ff466f06d23a969b52687641024b988de22f901fd548ea0"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "除書",
+      "reading": "じしょ",
+      "source_id": 15680,
+      "canvas": 690,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/690",
+      "source_snapshot": "references/690.jpg",
+      "source_sha256": "d4fcf46c7628d9718122bd8bb22fab1894196448d8549b6026cedfce47433bec",
+      "checked_at": "2026-12-12",
+      "reading_basis": "690コマ右130頁10列。「除書」の傍訓「ヂシヨ」を実見し、「じしょ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15679,
+      "canvas": 690,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 15679,
+      "canvas": 690,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "3e6a612158433e5e2ff466f06d23a969b52687641024b988de22f901fd548ea0",
+  "image": {
+    "file": "1854-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "京都の使者が除書を届けた記事に添える、木の台の紙（想像図）",
+    "alt": "低い木の台に、折り目のある無地の淡い紙が一枚載っている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      690
+    ],
+    "scan_sha256": {
+      "690": "d4fcf46c7628d9718122bd8bb22fab1894196448d8549b6026cedfce47433bec"
+    },
+    "evidence_file": "1854-facsimile-review.md",
+    "evidence_sha256": "95e1fbecbc75c623b9ce6bc12a4863b433ad3b85b88be0b7a7176ca6e2535969",
+    "findings": "690右9〜11列で己未、去月廿六、任左衛門督、從三位、少尉を照合。 690コマ右130頁10列。「除書」の傍訓「ヂシヨ」を実見し、「じしょ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ce175c219f9d6d6ea1b46d950337fa186a4b8c8fd1d7a16080b4754fcb537f58",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,257 @@
+{
+  "number": 1834,
+  "title": "京で描いた十六羅漢の像絵が届く",
+  "sections": [
+    {
+      "date": "七月六日",
+      "heading": "七月六日",
+      "weather": "庚申",
+      "source_start": 15577,
+      "source_end": 15579,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "尼御台所は京都で十六羅漢の姿を絵に描かせた。",
+          "source_ids": [
+            15577
+          ],
+          "source_spans": [
+            {
+              "source_id": 15577,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "佐々木左衛門尉<ruby>定綱<rt>さだつな</rt></ruby>が、これを調達して届けた。",
+          "source_ids": [
+            15578
+          ],
+          "source_spans": [
+            {
+              "source_id": 15578,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "絵はこの日到着した。尼御台所はご覧になったあと、葉上房の寺へお送りになったという。",
+          "source_ids": [
+            15578,
+            15579
+          ],
+          "source_spans": [
+            {
+              "source_id": 15578,
+              "start": 13,
+              "end": 22
+            },
+            {
+              "source_id": 15579,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この条には「像」の刻字がある。十五日条の「十六羅漢」には「像」を加えない。刻字の庚申と暦順の己未を区分した。",
+    "日付は七月六日。刊本の干支欄は「庚申」、巻内の暦順に基づく干支は<ruby>己未<rt>つちのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/686\">底本686コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "京で描いた十六羅漢の像絵が届く",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）七月六日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年七月六日",
+  "date_label": "正治二年（一二〇〇）七月六日",
+  "summary": "尼御台所の求めた十六羅漢の絵を定綱が調達し、拝見のあと葉上房の寺へ送った。",
+  "source_start": 15577,
+  "source_end": 15579,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "686右122頁3〜5列。被圖、十六羅漢像、定綱、御拜見、寺への送付を実見。",
+      "target_snapshot": "versions/1834-01-before.json",
+      "target": "481f0010193d83b1a7a44cf28543f6b413b00393fb7ec434b987b4e8ef402587",
+      "result_snapshot": "versions/1834-01-after.json",
+      "result_sha256": "481f0010193d83b1a7a44cf28543f6b413b00393fb7ec434b987b4e8ef402587"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "絵の用意、調進、到着後の行き先を分けた。",
+      "target_snapshot": "versions/1834-02-before.json",
+      "target": "481f0010193d83b1a7a44cf28543f6b413b00393fb7ec434b987b4e8ef402587",
+      "result_snapshot": "versions/1834-02-after.json",
+      "result_sha256": "1253ac942921d1335bafc9a760edf40aa1645044cc9c314f19e50ebd05eea2c6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "依頼主は尼御台所。描いた人物は無名。",
+      "target_snapshot": "versions/1834-03-before.json",
+      "target": "1253ac942921d1335bafc9a760edf40aa1645044cc9c314f19e50ebd05eea2c6",
+      "result_snapshot": "versions/1834-03-after.json",
+      "result_sha256": "1253ac942921d1335bafc9a760edf40aa1645044cc9c314f19e50ebd05eea2c6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "定綱は描いた人でなく、調達した人。",
+      "target_snapshot": "versions/1834-04-before.json",
+      "target": "1253ac942921d1335bafc9a760edf40aa1645044cc9c314f19e50ebd05eea2c6",
+      "result_snapshot": "versions/1834-04-after.json",
+      "result_sha256": "3f572cc2c66c48f17cd9361714daaa854aedbccaa8d5f3dcfa767a0c7dc6e14f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "拝見と寺への移送の順序を保存。",
+      "target_snapshot": "versions/1834-05-before.json",
+      "target": "3f572cc2c66c48f17cd9361714daaa854aedbccaa8d5f3dcfa767a0c7dc6e14f",
+      "result_snapshot": "versions/1834-05-after.json",
+      "result_sha256": "3f572cc2c66c48f17cd9361714daaa854aedbccaa8d5f3dcfa767a0c7dc6e14f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「像」はこの条と後の十五日条との異同として扱う。",
+      "target_snapshot": "versions/1834-06-before.json",
+      "target": "3f572cc2c66c48f17cd9361714daaa854aedbccaa8d5f3dcfa767a0c7dc6e14f",
+      "result_snapshot": "versions/1834-06-after.json",
+      "result_sha256": "2a7143f43cb7eedcb11c6eb67658d5a61e339c9f4dc7681c59416f3f672f0c6a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本の庚申、暦順の己未を読者注に。",
+      "target_snapshot": "versions/1834-07-before.json",
+      "target": "2a7143f43cb7eedcb11c6eb67658d5a61e339c9f4dc7681c59416f3f672f0c6a",
+      "result_snapshot": "versions/1834-07-after.json",
+      "result_sha256": "2c7d24f8bcfbc34bc0dfca8b3ed577df53ad970365580d829be7cb38652df987"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は絵が届いた事実に置く。",
+      "target_snapshot": "versions/1834-08-before.json",
+      "target": "2c7d24f8bcfbc34bc0dfca8b3ed577df53ad970365580d829be7cb38652df987",
+      "result_snapshot": "versions/1834-08-after.json",
+      "result_sha256": "cf9d8e37ccb717c53b312ba8ea0a56c980f9c14149542baa62b23e6796b508b4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "定綱の傍訓と地名を照合。",
+      "target_snapshot": "versions/1834-09-before.json",
+      "target": "cf9d8e37ccb717c53b312ba8ea0a56c980f9c14149542baa62b23e6796b508b4",
+      "result_snapshot": "versions/1834-09-after.json",
+      "result_sha256": "a1ea5f1334c3b9ab32e8d82d1d46b2824889a3af0cb1e3b2c5df1da041e022bf"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列、調進者と拝見者の区分を再確認。",
+      "target_snapshot": "versions/1834-10-before.json",
+      "target": "a1ea5f1334c3b9ab32e8d82d1d46b2824889a3af0cb1e3b2c5df1da041e022bf",
+      "result_snapshot": "versions/1834-10-after.json",
+      "result_sha256": "a1ea5f1334c3b9ab32e8d82d1d46b2824889a3af0cb1e3b2c5df1da041e022bf"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "定綱",
+      "reading": "さだつな",
+      "source_id": 15578,
+      "canvas": 686,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/686",
+      "source_snapshot": "references/686.jpg",
+      "source_sha256": "e4d68ee8667b7d48ffb8309723d65db4c36c41dd333c07a41d027766c2b56eba",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓サタツナ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15577,
+      "canvas": 686,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-11",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 15577,
+      "canvas": 686,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本表記ではなく、巻内の暦順に基づく干支を国立国会図書館の表で照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a1ea5f1334c3b9ab32e8d82d1d46b2824889a3af0cb1e3b2c5df1da041e022bf",
+  "image": {
+    "file": "1834-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "届いた十六羅漢図に添える、木の上の巻物（想像図）",
+    "alt": "濃い木の板の中央に、ひもで束ねた淡い紙の巻物が置かれている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      686
+    ],
+    "scan_sha256": {
+      "686": "e4d68ee8667b7d48ffb8309723d65db4c36c41dd333c07a41d027766c2b56eba"
+    },
+    "evidence_file": "1834-facsimile-review.md",
+    "evidence_sha256": "9eaee35d3e96abb958bd36e4614981d72eb6f680f9d3189800c1f7dec84b1967",
+    "findings": "686右122頁3〜5列。被圖、十六羅漢像、定綱、御拜見、寺への送付を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "87a9fdd645fffc3e240cd638dd7e3b76d5e3dc5df71f5248e3e2fc434702cffa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

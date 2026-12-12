@@ -45,7 +45,7 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久(?:[元二三四五六]|十)年|正治[元二]年|建仁[元二三]年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久(?:[元二三四五六]|十)年|正治[元二三]年|建仁[元二三]年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
@@ -73,6 +73,8 @@ def volume_info(e):
         year = "1199"
     elif era == "正治二年":
         year = "1200"
+    elif era == "正治三年":
+        year = "1201"
     elif era.startswith("建仁"):
         year = str(1201 + "元二三".index(era[2]))
     elif era.startswith("文治"):
@@ -172,7 +174,13 @@ VOLUME_SIXTEEN_START = 14928
 VOLUME_SIXTEEN_OPENING_IDS = tuple(range(14892, 14928))
 VOLUME_SIXTEEN_OPENING_SCANS = (657,) * 12 + (658,) * 24
 VOLUME_SIXTEEN_TRANSITION_SCANS = (657, 657, 658, 659)
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END, 13: VOLUME_THIRTEEN_END, 14: VOLUME_FOURTEEN_END, 15: VOLUME_FIFTEEN_END}
+# 書誌200005040。15713〜15718は刊本にない文覚書状の比較欄。
+VOLUME_SIXTEEN_BODY_END = 15712
+VOLUME_SIXTEEN_END = 15719
+VOLUME_SEVENTEEN_START = 15722
+VOLUME_SIXTEEN_COMPARISON_IDS = tuple(range(15713, 15719))
+VOLUME_SEVENTEEN_TRANSITION_SCANS = (691, 695, 695, 695)
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END, 13: VOLUME_THIRTEEN_END, 14: VOLUME_FOURTEEN_END, 15: VOLUME_FIFTEEN_END, 16: VOLUME_SIXTEEN_END}
 VOLUME_STARTS = {
     5: (VOLUME_FIVE_START, "文治元年"),
     6: (VOLUME_SIX_START, "文治二年"),
@@ -186,6 +194,7 @@ VOLUME_STARTS = {
     14: (VOLUME_FOURTEEN_START, "建久五年"),
     15: (VOLUME_FIFTEEN_START, "建久六年"),
     16: (VOLUME_SIXTEEN_START, "建久十年"),
+    17: (VOLUME_SEVENTEEN_START, "正治三年"),
 }
 
 
@@ -204,6 +213,7 @@ def transition_scans(volume):
         14: VOLUME_FOURTEEN_TRANSITION_SCANS,
         15: VOLUME_FIFTEEN_TRANSITION_SCANS,
         16: VOLUME_SIXTEEN_TRANSITION_SCANS,
+        17: VOLUME_SEVENTEEN_TRANSITION_SCANS,
     }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
@@ -236,8 +246,11 @@ def volume_end_spec(episode):
     source_end = episode["source_end"]
     if volume in VOLUME_ENDS:
         need(source_end < VOLUME_ENDS[volume], f"巻{japanese_number(volume)}の末題は日条に含めない")
+    if volume == 16:
+        need(source_end <= VOLUME_SIXTEEN_BODY_END, "巻十六の比較欄は日条に含めない")
     for ending_volume, source_id in VOLUME_ENDS.items():
-        if source_end == source_id - 1:
+        body_end = VOLUME_SIXTEEN_BODY_END if ending_volume == 16 else source_id - 1
+        if source_end == body_end:
             label = f"巻{japanese_number(ending_volume)}"
             need(volume == ending_volume, f"ID{source_id}は{label}の末題")
             if source_id == VOLUME_ELEVEN_END:
@@ -250,6 +263,8 @@ def volume_end_spec(episode):
                 need(era == "建久五年", "巻十四最終日条は建久五年十二月")
             if source_id == VOLUME_FIFTEEN_END:
                 need(era == "建久六年", "巻十五最終日条は建久六年十二月")
+            if source_id == VOLUME_SIXTEEN_END:
+                need(era == "正治二年", "巻十六最終日条は正治二年十二月")
             return source_id, label, transition_scans(ending_volume + 1)[0]
     return None
 
@@ -316,6 +331,18 @@ def paratext_original(line):
         printed = line.get("printed_reading")
         need(source == title and printed == title.replace("巻", "卷"), "巻十五末題・巻十六巻題の底本字形が未照合")
         source = printed
+    volume_seventeen_titles = {
+        VOLUME_SIXTEEN_END: "新刊吾妻鏡巻第十六",
+        VOLUME_SEVENTEEN_START - 2: "新刊吾妻鏡巻第十七",
+    }
+    title = volume_seventeen_titles.get(line.get("id"))
+    if title is not None:
+        printed = line.get("printed_reading")
+        need(source == title and printed == title.replace("巻", "卷"),
+             "巻十六末題・巻十七巻題の底本字形が未照合")
+        source = printed
+    if line.get("id") == VOLUME_SEVENTEEN_START - 1:
+        need(source == "△正治三年辛酉〈二月十三日爲建仁元年〉", "巻十七の年記が未照合")
     return source.replace("△", "　")
 
 
@@ -438,6 +465,10 @@ def validate(episodes, rows, first, last):
         summaries.append(e["summary"])
         images.append(e["image"]["file"])
     begin, end = episodes[0]["source_start"], episodes[-1]["source_end"]
+    if begin <= VOLUME_SIXTEEN_BODY_END and VOLUME_SEVENTEEN_START <= end:
+        need(VOLUME_SIXTEEN_END in separate_rows and VOLUME_SEVENTEEN_START - 2 in separate_rows,
+             "巻十六尾題と巻十七扉を別掲してください")
+        separate_rows.update(VOLUME_SIXTEEN_COMPARISON_IDS)
     episode_ids = set(range(begin, end + 1)) - separate_rows
     # Volume-front rows are published on their own page and are not episodes.
     if begin <= 1332 <= end:

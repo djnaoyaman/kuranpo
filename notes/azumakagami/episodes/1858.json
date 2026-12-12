@@ -1,0 +1,255 @@
+{
+  "number": 1858,
+  "title": "鶴岡に幣と神馬三疋を奉る",
+  "sections": [
+    {
+      "date": "正月四日",
+      "heading": "正月四日",
+      "weather": "乙卯",
+      "source_start": 15722,
+      "source_end": 15724,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "正月は大の月。",
+          "source_ids": [
+            15722
+          ],
+          "source_spans": [
+            {
+              "source_id": 15722,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "四日、晴れ。江馬四郎殿は<ruby>左金吾<rt>さきんご</rt></ruby>の頼家の使いとして、鶴岡八幡宮に幣を奉った。神馬三疋も奉られた。",
+          "source_ids": [
+            15723,
+            15724
+          ],
+          "source_spans": [
+            {
+              "source_id": 15723,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15724,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "巻十七の巻題・正治三年辛酉の年記と二月十三日の改元割書は、正月大・四日条から区分した。",
+    "日付は正月四日、刊本の干支は<ruby>乙卯<rt>きのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/695\">底本695コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡に幣と神馬三疋を奉る",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>三年（一二〇一）正月四日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・正治三年正月四日",
+  "date_label": "正治三年（一二〇一）正月四日",
+  "summary": "江馬四郎殿は左金吾の頼家の使いとして鶴岡へ赴く。",
+  "source_start": 15722,
+  "source_end": 15724,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "695左の巻題、改元割書を含む年記、正月大、第4〜5列の四日条を現物で順に照合。 695コマ左1頁4列。「左金吾」の傍訓「サキンゴ」を実見し、「さきんご」を採用。",
+      "target_snapshot": "versions/1858-01-before.json",
+      "target": "4477bebcef63d2884d1fe177a93999675c21e4a3b4824f4129ebe387adf7ae0d",
+      "result_snapshot": "versions/1858-01-after.json",
+      "result_sha256": "4477bebcef63d2884d1fe177a93999675c21e4a3b4824f4129ebe387adf7ae0d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "巻頭と話本文を分け、正月の月建と日条を二段にした。",
+      "target_snapshot": "versions/1858-02-before.json",
+      "target": "4477bebcef63d2884d1fe177a93999675c21e4a3b4824f4129ebe387adf7ae0d",
+      "result_snapshot": "versions/1858-02-after.json",
+      "result_sha256": "81a3897303e7964b36751a2efe21cf12d103be67ac41848e3753884cf745a308"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "乙卯・晴・江馬四郎主を再照合。",
+      "target_snapshot": "versions/1858-03-before.json",
+      "target": "81a3897303e7964b36751a2efe21cf12d103be67ac41848e3753884cf745a308",
+      "result_snapshot": "versions/1858-03-after.json",
+      "result_sha256": "81a3897303e7964b36751a2efe21cf12d103be67ac41848e3753884cf745a308"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "使いの派遣者は左金吾の頼家とした。",
+      "target_snapshot": "versions/1858-04-before.json",
+      "target": "81a3897303e7964b36751a2efe21cf12d103be67ac41848e3753884cf745a308",
+      "result_snapshot": "versions/1858-04-after.json",
+      "result_sha256": "1e6cbf851300ce6a147657c887d5de4cd65c21783b676ee756fd2faa645b9c0f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鶴岳宮の刊本表記と訳文の鶴岡八幡宮を区分。",
+      "target_snapshot": "versions/1858-05-before.json",
+      "target": "1e6cbf851300ce6a147657c887d5de4cd65c21783b676ee756fd2faa645b9c0f",
+      "result_snapshot": "versions/1858-05-after.json",
+      "result_sha256": "1e6cbf851300ce6a147657c887d5de4cd65c21783b676ee756fd2faa645b9c0f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "神馬三疋の受け身を保ち、行為者を足さない。",
+      "target_snapshot": "versions/1858-06-before.json",
+      "target": "1e6cbf851300ce6a147657c887d5de4cd65c21783b676ee756fd2faa645b9c0f",
+      "result_snapshot": "versions/1858-06-after.json",
+      "result_sha256": "3cc95d94ff523477fcbfd5f0cc3e0113a77d1f67a9308bcac4fe322adc78eaa2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "改元は二月十三日の年記としてのみ注記。",
+      "target_snapshot": "versions/1858-07-before.json",
+      "target": "3cc95d94ff523477fcbfd5f0cc3e0113a77d1f67a9308bcac4fe322adc78eaa2",
+      "result_snapshot": "versions/1858-07-after.json",
+      "result_sha256": "4268cf45ed2c5c986d8ee44dacc159fd5761b1510ad6574ea81b4e432c55291b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しで奉納物と場所を示した。 p-02「左金吾」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1858-08-before.json",
+      "target": "4268cf45ed2c5c986d8ee44dacc159fd5761b1510ad6574ea81b4e432c55291b",
+      "result_snapshot": "versions/1858-08-after.json",
+      "result_sha256": "ec2e8b4c7f7638d77bf4d3f90b31a3f6ebbae3521c66c1f3025fd75e3df59902"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "江馬四郎主の読みを発案しない。 底本15723の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1858-09-before.json",
+      "target": "ec2e8b4c7f7638d77bf4d3f90b31a3f6ebbae3521c66c1f3025fd75e3df59902",
+      "result_snapshot": "versions/1858-09-after.json",
+      "result_sha256": "e731ead928c78b859f51538b7bf6b5d9fd8ab00bcb3dbc152b12f97d34144386"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "正月大15722と日条15723を区別し、次の御的始の列を再照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1858-10-before.json",
+      "target": "e731ead928c78b859f51538b7bf6b5d9fd8ab00bcb3dbc152b12f97d34144386",
+      "result_snapshot": "versions/1858-10-after.json",
+      "result_sha256": "e731ead928c78b859f51538b7bf6b5d9fd8ab00bcb3dbc152b12f97d34144386"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "左金吾",
+      "reading": "さきんご",
+      "source_id": 15723,
+      "canvas": 695,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/695",
+      "source_snapshot": "references/695.jpg",
+      "source_sha256": "643b34a01204ea251da5a7612e5d401748d7160fae21cf587b8585093c00eb62",
+      "checked_at": "2026-12-12",
+      "reading_basis": "695コマ左1頁4列。「左金吾」の傍訓「サキンゴ」を実見し、「さきんご」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15723,
+      "canvas": 695,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 15723,
+      "canvas": 695,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ece472ec48f9d408847c5513e8a618d36b270e21c1299cc0565b7755b0b03a0b",
+  "image": {
+    "file": "1858-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "奉納された神馬三疋を思う（想像図）",
+    "alt": "冬の木立の脇に、栗色、淡い灰色、暗い茶色の馬が一疋ずつ立っている。",
+    "focus_y": 0.63
+  },
+  "scan_verification": {
+    "scans": [
+      695
+    ],
+    "scan_sha256": {
+      "695": "643b34a01204ea251da5a7612e5d401748d7160fae21cf587b8585093c00eb62"
+    },
+    "evidence_file": "1858-facsimile-review.md",
+    "evidence_sha256": "55192837feb51ec1ce35ed32e64112e60c7fea9016a6bf46f9626bea733f3954",
+    "findings": "695左の巻題、改元割書を含む年記、正月大、第4〜5列の四日条を現物で順に照合。 695コマ左1頁4列。「左金吾」の傍訓「サキンゴ」を実見し、「さきんご」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3bf89823adb55e762558f666a317e7d545c86da71d52a9643c1fb12200576e63",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review",
+  "volume_front": {
+    "source_ids": [
+      15720,
+      15721
+    ],
+    "caption": "巻十七のはじまり（想像図）",
+    "alt": "木の面に開いた冊子が置かれ、中央に折り目と、文字のない見開きに細い縁取りが見える。",
+    "translation": "新刊『吾妻鏡』巻第十七。正治三年、辛酉（1201年）。小字に「二月十三日を建仁元年とする」とある。",
+    "review_evidence": "/workspace/azumakagami-source-coverage/volume-16-17-transition-15712-15723-20261211/checkpoint.json",
+    "approved_sha256": "6114d6b0c7f9dbd2e490ab937cab65129e8b19c0c831c4c4dc241045b4b97135"
+  },
+  "final_body_manuscript_sha256": "e731ead928c78b859f51538b7bf6b5d9fd8ab00bcb3dbc152b12f97d34144386"
+}

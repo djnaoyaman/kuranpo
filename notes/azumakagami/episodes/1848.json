@@ -1,0 +1,297 @@
+{
+  "number": 1848,
+  "title": "芝田の館を落としたとの報告",
+  "sections": [
+    {
+      "date": "十月十三日",
+      "heading": "十月十三日",
+      "weather": "丙申",
+      "source_start": 15644,
+      "source_end": 15650,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十三日。宮城四郎が今日、奥州から戻った。先月の十四日に戦い、夕方になって<ruby>芝田<rt>しばた</rt></ruby>の館を攻め落とした。宮城は、そのとき称賛すべき働きがあったと報告した。",
+          "source_ids": [
+            15644,
+            15645
+          ],
+          "source_spans": [
+            {
+              "source_id": 15644,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15645,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "工藤小次郎行光の郎従、藤五と藤三郎の兄弟は、奥州の所領から鎌倉へ向かう途中だった。白河の関の近くで、使節による芝田の追討を聞いて急ぎ引き返した。合戦の日は館の背後に回り、数えきれないほどの矢を射た。",
+          "source_ids": [
+            15646,
+            15647,
+            15648,
+            15649
+          ],
+          "source_spans": [
+            {
+              "source_id": 15646,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15647,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15648,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15649,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "矢に当たって死んだ者は十人あまりだった。敵の首領が退いたのは、ひとえにこの二人の忠節によると宮城は伝えた。",
+          "source_ids": [
+            15649,
+            15650
+          ],
+          "source_spans": [
+            {
+              "source_id": 15649,
+              "start": 4,
+              "end": 24
+            },
+            {
+              "source_id": 15650,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "藤五と藤三郎は底本の表記。比較本の「郎」は一人目に補わない。宮城が帰ったのは十月十三日、合戦は前月十四日。",
+    "日付は十月十三日、刊本の干支は<ruby>丙申<rt>ひのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/688\">底本688コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/689\">底本689コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "芝田の館を落としたとの報告",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）十月十三日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年十月十三日",
+  "date_label": "正治二年（一二〇〇）十月十三日",
+  "summary": "奥州から戻った宮城四郎が、芝田の館での藤五・藤三郎の働きを伝える。",
+  "source_start": 15644,
+  "source_end": 15650,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "688左10列から689右4列まで、帰参・白河關・語尾申之を照合。 688コマ左127頁11列。「芝田」の傍訓「シバタ」を実見し、「しばた」を採用。",
+      "target_snapshot": "versions/1848-01-before.json",
+      "target": "007a5275f79a8a5d28bdb65756812e95f2334d69f613b96c1ea7c019da051691",
+      "result_snapshot": "versions/1848-01-after.json",
+      "result_sha256": "007a5275f79a8a5d28bdb65756812e95f2334d69f613b96c1ea7c019da051691"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "帰参、兄弟の行動、その戦果の三段にした。",
+      "target_snapshot": "versions/1848-02-before.json",
+      "target": "007a5275f79a8a5d28bdb65756812e95f2334d69f613b96c1ea7c019da051691",
+      "result_snapshot": "versions/1848-02-after.json",
+      "result_sha256": "1d24ee512482b0e212bb11a177418311cba65f6b40bbd27cc878640ea97bd619"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十月十三日と先月十四日を明確に分けた。",
+      "target_snapshot": "versions/1848-03-before.json",
+      "target": "1d24ee512482b0e212bb11a177418311cba65f6b40bbd27cc878640ea97bd619",
+      "result_snapshot": "versions/1848-03-after.json",
+      "result_sha256": "1d24ee512482b0e212bb11a177418311cba65f6b40bbd27cc878640ea97bd619"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宮城の報告として芝田の館の陥落を置いた。",
+      "target_snapshot": "versions/1848-04-before.json",
+      "target": "1d24ee512482b0e212bb11a177418311cba65f6b40bbd27cc878640ea97bd619",
+      "result_snapshot": "versions/1848-04-after.json",
+      "result_sha256": "f07b81ff3cb29738c0271daf931913c41ca61a59e6ee0891913678410c19b67d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "白河の関で聞く、引き返す、背後に回り射るの順を保った。",
+      "target_snapshot": "versions/1848-05-before.json",
+      "target": "f07b81ff3cb29738c0271daf931913c41ca61a59e6ee0891913678410c19b67d",
+      "result_snapshot": "versions/1848-05-after.json",
+      "result_sha256": "f07b81ff3cb29738c0271daf931913c41ca61a59e6ee0891913678410c19b67d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "死者十余人を部隊規模と混同しない。",
+      "target_snapshot": "versions/1848-06-before.json",
+      "target": "f07b81ff3cb29738c0271daf931913c41ca61a59e6ee0891913678410c19b67d",
+      "result_snapshot": "versions/1848-06-after.json",
+      "result_sha256": "d0f3f3da2752e428d46fd328e126f7f78bbf6846f99a0dd8004749c04f4397b1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "藤五の比較本異同を注に置いた。",
+      "target_snapshot": "versions/1848-07-before.json",
+      "target": "d0f3f3da2752e428d46fd328e126f7f78bbf6846f99a0dd8004749c04f4397b1",
+      "result_snapshot": "versions/1848-07-after.json",
+      "result_sha256": "170d14b0302639f7dfd4d20c1044e9fc904f8ba656d4cdeadd3fc9f9bfc930fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しの「報告」で情報源を示した。 p-01「芝田」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1848-08-before.json",
+      "target": "170d14b0302639f7dfd4d20c1044e9fc904f8ba656d4cdeadd3fc9f9bfc930fe",
+      "result_snapshot": "versions/1848-08-after.json",
+      "result_sha256": "ac7a13feadb27369535e2056c9b84b32c18f6fc5ee4b7e0859dc50d07faf9b97"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "藤五の読みは未確定のため無ルビ。 底本15645の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1848-09-before.json",
+      "target": "ac7a13feadb27369535e2056c9b84b32c18f6fc5ee4b7e0859dc50d07faf9b97",
+      "result_snapshot": "versions/1848-09-after.json",
+      "result_sha256": "90f8561247630f7f2d3939162d20dee4891f0fc87bf4626d7f48075f40fe0fa1"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "藤五→藤三郎の順、人員、報告の結び、次条の浜御所との境界を再照合。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1848-10-before.json",
+      "target": "90f8561247630f7f2d3939162d20dee4891f0fc87bf4626d7f48075f40fe0fa1",
+      "result_snapshot": "versions/1848-10-after.json",
+      "result_sha256": "90f8561247630f7f2d3939162d20dee4891f0fc87bf4626d7f48075f40fe0fa1"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "芝田",
+      "reading": "しばた",
+      "source_id": 15645,
+      "canvas": 688,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/688",
+      "source_snapshot": "references/688.jpg",
+      "source_sha256": "90efb25dd23e1e84812c6b15ee9b5e8e0f6c26cda88f7b7a7bc1999e0ec9f28b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "688コマ左127頁11列。「芝田」の傍訓「シバタ」を実見し、「しばた」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15644,
+      "canvas": 688,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙申",
+      "reading": "ひのえさる",
+      "source_id": 15644,
+      "canvas": 688,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "藤五",
+      "reading": null,
+      "source_id": 15646,
+      "canvas": 688,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/688",
+      "source_snapshot": "references/688.jpg",
+      "source_sha256": "90efb25dd23e1e84812c6b15ee9b5e8e0f6c26cda88f7b7a7bc1999e0ec9f28b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刊本の形を保ち、別本の藤五郎の読みを移さない。",
+      "status": "held",
+      "locations": "p-02・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "90f8561247630f7f2d3939162d20dee4891f0fc87bf4626d7f48075f40fe0fa1",
+  "image": {
+    "file": "1848-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "芝田の館の報告に添える、暮れ方の木の塀（想像図）",
+    "alt": "暮れかかる空の下、草地の奥の右手に低い木の塀が見える。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      688,
+      689
+    ],
+    "scan_sha256": {
+      "688": "90efb25dd23e1e84812c6b15ee9b5e8e0f6c26cda88f7b7a7bc1999e0ec9f28b",
+      "689": "2b59bb75b17aa6b69727eea0a0cce911c665ba9a752e63767a9f24ad10715bf6"
+    },
+    "evidence_file": "1848-facsimile-review.md",
+    "evidence_sha256": "84ab402e61a4aeb61d50df4dd9d34038be3c387f8334297e66b94a3cb9882121",
+    "findings": "688左10列から689右4列まで、帰参・白河關・語尾申之を照合。 688コマ左127頁11列。「芝田」の傍訓「シバタ」を実見し、「しばた」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "523575e137e5696a62c1658ddc1153a3f149a62fd3778b4e13cb80655dde6fe3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

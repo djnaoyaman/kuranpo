@@ -137,7 +137,9 @@ jobs:
           unresolved = []
           for name in sorted(unexpected):
               path = Path(name)
-              sources = (path.with_suffix('.md').as_posix(), path.with_suffix('.markdown').as_posix())
+              sources = [path.with_suffix('.md').as_posix(), path.with_suffix('.markdown').as_posix()]
+              if path.name == 'index.html':
+                  sources.append((path.parent/'README.md').as_posix())
               same_markdown = any(old_tree.get(src) and old_tree.get(src)==new_tree.get(src) for src in sources)
               if name not in changes or path.suffix != '.html' or not same_markdown:
                   unresolved.append(name)
@@ -235,10 +237,29 @@ jobs:
                   const noOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+2);
                   assert.ok(noOverflow, `overflow ${n} at ${width}`);
                   assert.deepEqual(errors, []);
-                  results.push({episode:n,width,originalToggle:true,passageTargets:true});
+                  let bookmark = false;
+                  if (width === 390 && n >= 1264) {
+                    const mark = page.locator('#p-01 button.mark');
+                    assert.equal(await mark.getAttribute('aria-pressed'), 'false');
+                    await mark.press('Enter');
+                    assert.equal(await mark.getAttribute('aria-pressed'), 'true');
+                    await page.reload({waitUntil:'domcontentloaded'});
+                    await mark.waitFor({state:'visible'});
+                    assert.equal(await mark.getAttribute('aria-pressed'), 'true');
+                    bookmark = true;
+                  }
+                  results.push({episode:n,width,originalToggle:true,passageTargets:true,bookmark});
                 }
                 await page.goto(base);
                 assert.equal(await page.locator('ol.toc img[src="vol-12.webp"]').count(), 1);
+                if (width === 390) {
+                  const panel = page.locator('details#bookmarks');
+                  if (await panel.getAttribute('open') === null) await panel.locator('summary').press('Enter');
+                  const target = base + '1264.html?reading=bookmark#p-01';
+                  await page.locator('#bookmarks [data-marks] a[href="' + target + '"]').click();
+                  await page.waitForURL(target);
+                  assert.ok(await page.locator('#p-01').isVisible());
+                }
                 await context.close();
               }));
             } finally {

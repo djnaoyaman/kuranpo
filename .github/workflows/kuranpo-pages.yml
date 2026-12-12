@@ -1,0 +1,261 @@
+name: Build and publish Kuranpo Pages
+on:
+  push:
+    branches: [pages-actions-preflight-20261212]
+    paths: [.github/workflows/kuranpo-pages.yml]
+  workflow_dispatch:
+    inputs:
+      expected_main:
+        description: Exact signed protected main SHA containing the reviewed workflow
+        required: true
+        type: string
+      deploy:
+        description: Publish the validated artifact using the github-pages environment
+        default: false
+        type: boolean
+
+permissions: {}
+concurrency:
+  group: kuranpo-pages-${{ github.ref }}
+  cancel-in-progress: false
+env:
+  PREVIOUS_CONTENT: 6ff81cc27c8c406d495e69d920340b80ba6b24a7
+  APPROVED_CONTENT: 0db670c09d95ad2edf28245733e58b4a620b5a54
+  APPROVED_TREE: 0ba530954792785f52236d2f25c15123a4393f0c
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check workflow event and signed release provenance
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_MAIN: ${{ inputs.expected_main }}
+          DEPLOY: ${{ inputs.deploy || false }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+            [[ "$GITHUB_REF" == refs/heads/main && "$EXPECTED_MAIN" == "$GITHUB_SHA" ]]
+            gh api "repos/$GITHUB_REPOSITORY/branches/main" --jq '
+              {sha:.commit.sha, protected, signed:.commit.commit.verification.verified}' |
+              jq -e --arg sha "$GITHUB_SHA" '.sha==$sha and .protected and .signed'
+            gh api "repos/$GITHUB_REPOSITORY/compare/$APPROVED_CONTENT...$GITHUB_SHA" |
+              jq -e --arg base "$APPROVED_CONTENT" '
+                .status=="ahead" and .merge_base_commit.sha==$base and
+                [.files[].filename]==[".github/workflows/kuranpo-pages.yml"]'
+            if [[ "$DEPLOY" == true ]]; then
+              gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type | grep -Fx workflow
+            fi
+          else
+            [[ "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/heads/pages-actions-preflight-20261212 ]]
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/pulls/208" |
+            jq -e --arg sha "$APPROVED_CONTENT" '.merged and .merge_commit_sha==$sha'
+          gh api "repos/$GITHUB_REPOSITORY/commits/$APPROVED_CONTENT" |
+            jq -e --arg tree "$APPROVED_TREE" '.commit.verification.verified and .commit.tree.sha==$tree'
+
+      - name: Check out last verified and approved content
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ env.PREVIOUS_CONTENT }}
+          path: baseline
+          persist-credentials: false
+      - name: Check out approved manuscript tree
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: ${{ env.APPROVED_CONTENT }}
+          path: candidate
+          persist-credentials: false
+      - name: Configure the existing Pages site without changing source settings
+        uses: actions/configure-pages@983d7736d9b0ae728b81ab479565c72886d7745b
+        with:
+          enablement: false
+      - name: Reproduce last verified Pages output
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697
+        with:
+          source: ./baseline
+          destination: ./previous-site
+          build_revision: ${{ env.PREVIOUS_CONTENT }}
+          verbose: false
+      - name: Build the approved Pages output
+        uses: actions/jekyll-build-pages@44a6e6beabd48582f863aeeb6cb2151cc1716697
+        with:
+          source: ./candidate
+          destination: ./site
+          build_revision: ${{ env.APPROVED_CONTENT }}
+          verbose: false
+
+      - name: Compare output, approved changes, image bytes and package size
+        run: |
+          set -euo pipefail
+          [[ "$(git -C baseline rev-parse HEAD)" == "$PREVIOUS_CONTENT" ]]
+          [[ "$(git -C candidate rev-parse HEAD)" == "$APPROVED_CONTENT" ]]
+          [[ "$(git -C candidate rev-parse 'HEAD^{tree}')" == "$APPROVED_TREE" ]]
+          mkdir -p proof
+          tar --dereference --hard-dereference --directory site             --exclude=.git --exclude=.github -cf "$RUNNER_TEMP/kuranpo-pages.tar" .
+          export TAR_BYTES="$(stat -c %s "$RUNNER_TEMP/kuranpo-pages.tar")"
+          rm "$RUNNER_TEMP/kuranpo-pages.tar"
+          python3 - <<'PY'
+          import hashlib
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import subprocess
+
+          def rendered(directory):
+              root = Path(directory)
+              result = {}
+              for path in sorted(root.rglob('*')):
+                  assert not path.is_symlink(), path
+                  if path.is_dir():
+                      continue
+                  assert path.is_file() and path.stat().st_nlink == 1, path
+                  with path.open('rb') as stream:
+                      result[path.relative_to(root).as_posix()] = {
+                          'sha256': hashlib.file_digest(stream, 'sha256').hexdigest(), 'bytes': path.stat().st_size}
+              return result
+
+          def tree(directory):
+              listing = subprocess.check_output(['git', '-C', directory, 'ls-tree', '-r', '-z', 'HEAD'])
+              return {p.decode(): ident for entry in listing.split(b'\0') if entry for ident, p in [entry.split(b'\t', 1)]}
+
+          baseline, candidate = rendered('previous-site'), rendered('site')
+          old_tree, new_tree = tree('baseline'), tree('candidate')
+          old_paths, new_paths = set(baseline), set(candidate)
+          additions = sorted(new_paths - old_paths)
+          changes = sorted(name for name in old_paths & new_paths if baseline[name] != candidate[name])
+          losses = sorted(old_paths - new_paths)
+          assert not losses, losses
+          authorized = {name for name in set(new_tree)|set(old_tree) if old_tree.get(name)!=new_tree.get(name)}
+          unexpected = (set(additions)|set(changes))-authorized
+          assert not unexpected, sorted(unexpected)
+          assert not [name for name in changes if Path(name).suffix.lower() in {'.png','.jpg','.jpeg','.webp','.svg','.gif'}], changes
+          new_articles = [f'azumakagami/{n}.html' for n in range(1264,1294)]
+          assert set(new_articles) <= set(additions), additions
+          assert 'azumakagami/1263.html' in candidate and 'azumakagami/1294.html' not in candidate
+          for name in new_articles:
+              text = (Path('site')/name).read_text()
+              assert '原文と底本を見る' in text and 'data-passage' in text and '<ruby>' in text, name
+              assert re.search(r'<link rel="canonical" href="https://djnaoyaman\.github\.io/kuranpo/'+re.escape(name), text), name
+
+          total = sum(item['bytes'] for item in candidate.values())
+          tar_bytes = int(os.environ['TAR_BYTES'])
+          assert 0 < total <= 1_000_000_000, total
+          assert tar_bytes >= total, tar_bytes
+          proof = {
+              'control_revision': os.environ['GITHUB_SHA'], 'approved_content': os.environ['APPROVED_CONTENT'],
+              'previous_content': os.environ['PREVIOUS_CONTENT'], 'approved_tree': os.environ['APPROVED_TREE'],
+              'github_run_id': os.environ['GITHUB_RUN_ID'], 'file_bytes': total, 'tar_bytes': tar_bytes,
+              'file_count': len(candidate), 'retained_path_count': len(baseline),
+              'new_files': additions, 'changed_approved_files': changes,
+              'existing_image_files_byte_identical': sum(Path(path).suffix.lower() in {'.webp','.png','.jpg','.jpeg','.svg','.gif'} for path in baseline),
+              'new_numbered_articles': new_articles,
+          }
+          (Path('proof')/'output-manifest.json').write_text(json.dumps(candidate, sort_keys=True) + '\n')
+          (Path('proof')/'build.json').write_text(json.dumps(proof, ensure_ascii=False, indent=2) + '\n')
+          print(json.dumps(proof, ensure_ascii=False))
+          PY
+
+      - name: Install locked reader-browser tooling
+        working-directory: candidate
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+          npx --no-install playwright install --with-deps chromium
+      - name: Verify reading and the first and last published routes
+        timeout-minutes: 7
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/serve"
+          ln -s "$GITHUB_WORKSPACE/site" "$RUNNER_TEMP/serve/kuranpo"
+          python3 -m http.server 8123 --bind 127.0.0.1 --directory "$RUNNER_TEMP/serve" > "$RUNNER_TEMP/reader-server.log" 2>&1 &
+          child=$!
+          trap 'kill "$child"' EXIT
+          cat > "$RUNNER_TEMP/reader-check.cjs" <<'JS'
+          const assert = require('node:assert/strict');
+          const fs = require('node:fs');
+          const {chromium} = require(process.cwd() + '/candidate/node_modules/@playwright/test');
+          const base = 'http://127.0.0.1:8123/kuranpo/azumakagami/';
+          async function main() {
+            const browser = await chromium.launch();
+            const results = [];
+            const widths = [320, 375, 390, 430, 1280];
+            try {
+              await Promise.all(widths.map(async width => {
+                const context = await browser.newContext({viewport:{width,height:900}});
+                await context.route('**/*', route => route.request().url().startsWith('http://127.0.0.1:8123/') ? route.continue() : route.abort());
+                const page = await context.newPage();
+                const errors = [];
+                page.on('pageerror', error => errors.push(error.message));
+                for (let n = 1263; n <= 1293; n++) {
+                  const response = await page.goto(base+n+'.html');
+                  assert.equal(response.status(), 200);
+                  const title = page.locator('article h1');
+                  assert.equal(await title.count(), 1);
+                  const details = page.locator('article details').filter({has:page.locator('summary', {hasText:'原文と底本を見る'})});
+                  assert.equal(await details.count(), 1);
+                  await details.locator('summary').click();
+                  assert.equal(await details.evaluate(element=>element.open), true);
+                  assert.ok((await details.locator('.original').allTextContents()).join('').trim());
+                  await details.locator('summary').click();
+                  assert.equal(await details.evaluate(element=>element.open), false);
+                  assert.ok(await page.locator('article [data-passage]').count());
+                  assert.equal(await page.locator('article nav.nav').count(), 1);
+                  const noOverflow = await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth+2);
+                  assert.ok(noOverflow, `overflow ${n} at ${width}`);
+                  assert.deepEqual(errors, []);
+                  results.push({episode:n,width,originalToggle:true,passageTargets:true});
+                }
+                await page.goto(base);
+                assert.equal(await page.locator('ol.toc img[src="vol-12.webp"]').count(), 1);
+                await context.close();
+              }));
+            } finally {
+              await browser.close();
+            }
+            assert.equal(results.length, 155);
+            fs.writeFileSync('proof/reading.json', JSON.stringify({results},null,2)+'\n');
+          }
+          main().catch(error=>{console.error(error);process.exitCode=1;});
+          JS
+          node "$RUNNER_TEMP/reader-check.cjs"
+
+      - name: Save audit evidence
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: pages-validation-evidence
+          path: proof
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload the validated artifact only for authorized main deployments
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.deploy
+        uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+        with:
+          path: site
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.deploy
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Recheck main and Pages source before publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/branches/main" |
+            jq -e --arg sha "$GITHUB_SHA" '.protected and .commit.sha==$sha and .commit.commit.verification.verified'
+          gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type | grep -Fx workflow
+      - uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+        id: deployment

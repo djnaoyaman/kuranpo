@@ -1,0 +1,289 @@
+{
+  "number": 1390,
+  "title": "藍沢の屋形を駿河へ戻す",
+  "source_volume": 13,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻13・建久四年四月二十三日",
+  "date_label": "建久四年（一一九三）四月二十三日",
+  "summary": "那須野などでの御狩が終わり、藍沢の屋形を駿河へ運び戻すことになった。",
+  "source_start": 13095,
+  "source_end": 13096,
+  "translated": "2026-12-10",
+  "sections": [
+    {
+      "date": "四月二十三日",
+      "heading": "四月二十三日",
+      "weather": "己未",
+      "source_start": 13095,
+      "source_end": 13096,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>那須野<rt>なすの</rt></ruby>などでの狩りが終わり、<ruby>藍沢<rt>あいざわ</rt></ruby>の<ruby>屋形<rt>やかた</rt></ruby>は<ruby>駿河<rt>するが</rt></ruby>国へ運び戻すことになったという。",
+          "source_ids": [
+            13095,
+            13096
+          ],
+          "source_spans": [
+            {
+              "source_id": 13095,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "source_id": 13095,
+              "start": 7,
+              "end": 22
+            },
+            {
+              "source_id": 13096,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この日は<ruby>己未<rt>つちのとひつじ</rt></ruby>。刊本は「事終」、公式翻刻の校異は「漸」の有無を記す。運び戻すことになった記事で、到着した日は示されていない。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/578\">底本578コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>藍沢<rt>あいざわ</rt></ruby>の<ruby>屋形<rt>やかた</rt></ruby>を<ruby>駿河<rt>するが</rt></ruby>へ戻す",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>四年（一一九三）四月二十三日",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d0ccb8ceda74786a850e0ac858202a4b5077e2c28426acd0c63a787c326ddf5d",
+      "target_snapshot": "versions/1390-01-before.json",
+      "result_sha256": "d0ccb8ceda74786a850e0ac858202a4b5077e2c28426acd0c63a787c326ddf5d",
+      "result_snapshot": "versions/1390-01-after.json",
+      "findings": "578右14頁11〜12列。二十三日己未、藍澤屋／形、駿河國、云云を配列順に照合。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "d0ccb8ceda74786a850e0ac858202a4b5077e2c28426acd0c63a787c326ddf5d",
+      "target_snapshot": "versions/1390-02-before.json",
+      "result_sha256": "6ea7694bd407f91f833c35ab025e246fc6d8f5d7ade5eb2bdc245eaae4198345",
+      "result_snapshot": "versions/1390-02-after.json",
+      "findings": "狩りの終わりと返送の予定を切って読む。"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6ea7694bd407f91f833c35ab025e246fc6d8f5d7ade5eb2bdc245eaae4198345",
+      "target_snapshot": "versions/1390-03-before.json",
+      "result_sha256": "6ea7694bd407f91f833c35ab025e246fc6d8f5d7ade5eb2bdc245eaae4198345",
+      "result_snapshot": "versions/1390-03-after.json",
+      "findings": "那須野「等」は他の場所も含む。狩りを終えたことが返送の理由。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "6ea7694bd407f91f833c35ab025e246fc6d8f5d7ade5eb2bdc245eaae4198345",
+      "target_snapshot": "versions/1390-04-before.json",
+      "result_sha256": "eaaae905ad65fa85b2724939517cfd730906982a9d8d3a5a4b86875f6f4984e0",
+      "result_snapshot": "versions/1390-04-after.json",
+      "findings": "「事終之間」を返送理由としてつなぐ。"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "eaaae905ad65fa85b2724939517cfd730906982a9d8d3a5a4b86875f6f4984e0",
+      "target_snapshot": "versions/1390-05-before.json",
+      "result_sha256": "eaaae905ad65fa85b2724939517cfd730906982a9d8d3a5a4b86875f6f4984e0",
+      "result_snapshot": "versions/1390-05-after.json",
+      "findings": "「又可運還」は運び戻す予定。帰着や再築の記録は本条にない。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "eaaae905ad65fa85b2724939517cfd730906982a9d8d3a5a4b86875f6f4984e0",
+      "target_snapshot": "versions/1390-06-before.json",
+      "result_sha256": "c8a3fe35ada5377ac70b7b3bafc9cb2ff04a858cbfa93e06a6285922ed65cb96",
+      "result_snapshot": "versions/1390-06-after.json",
+      "findings": "御狩を平明な「狩り」にする。"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c8a3fe35ada5377ac70b7b3bafc9cb2ff04a858cbfa93e06a6285922ed65cb96",
+      "target_snapshot": "versions/1390-07-before.json",
+      "result_sha256": "c8a3fe35ada5377ac70b7b3bafc9cb2ff04a858cbfa93e06a6285922ed65cb96",
+      "result_snapshot": "versions/1390-07-after.json",
+      "findings": "「漸」は刊本で刻されない。公式校異「ナシ：漸」と本文の事終を区別。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "c8a3fe35ada5377ac70b7b3bafc9cb2ff04a858cbfa93e06a6285922ed65cb96",
+      "target_snapshot": "versions/1390-08-before.json",
+      "result_sha256": "3526a240bdf300934dffd31ef83763f4f8da8465c6064e59b8c1f821ee9aff41",
+      "result_snapshot": "versions/1390-08-after.json",
+      "findings": "那須野・藍沢・屋形の傍訓と駿河の既刊ルビを添えた。"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "3526a240bdf300934dffd31ef83763f4f8da8465c6064e59b8c1f821ee9aff41",
+      "target_snapshot": "versions/1390-09-before.json",
+      "result_sha256": "a0d40af0a5c12ca3fd09588b1c22ca50b3f50dfa518f4ec483fd1dd0763598cd",
+      "result_snapshot": "versions/1390-09-after.json",
+      "findings": "屋形を話題に据え、戻す予定と伝聞を文末に残す。"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-10",
+      "scope": "episode_text",
+      "target": "a0d40af0a5c12ca3fd09588b1c22ca50b3f50dfa518f4ec483fd1dd0763598cd",
+      "target_snapshot": "versions/1390-10-before.json",
+      "result_sha256": "a0d40af0a5c12ca3fd09588b1c22ca50b3f50dfa518f4ec483fd1dd0763598cd",
+      "result_snapshot": "versions/1390-10-after.json",
+      "findings": "移る物、行き先、予定、伝聞、干支と読みを再照合。"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 13095,
+      "canvas": 578,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-10",
+      "reading_basis": "国立国会図書館の六十干支表と傍訓ツチノトを照合。",
+      "status": "confirmed",
+      "locations": "訳注1"
+    },
+    {
+      "term": "那須野",
+      "reading": "なすの",
+      "source_id": 13095,
+      "canvas": 578,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/578",
+      "source_snapshot": "references/578.jpg",
+      "source_sha256": "f0a1bf85a4584b33d6fb4650711216b45d938bc9d4f6716b9e637e4ecf847faa",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該列の傍訓ナスノ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "藍沢",
+      "reading": "あいざわ",
+      "source_id": 13095,
+      "canvas": 578,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/578",
+      "source_snapshot": "references/578.jpg",
+      "source_sha256": "f0a1bf85a4584b33d6fb4650711216b45d938bc9d4f6716b9e637e4ecf847faa",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本の藍澤にアイザワ。",
+      "status": "confirmed",
+      "locations": "p-01、題"
+    },
+    {
+      "term": "屋形",
+      "reading": "やかた",
+      "source_id": 13095,
+      "canvas": 578,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/578",
+      "source_snapshot": "references/578.jpg",
+      "source_sha256": "f0a1bf85a4584b33d6fb4650711216b45d938bc9d4f6716b9e637e4ecf847faa",
+      "checked_at": "2026-12-10",
+      "reading_basis": "当該列のヤカタ、屋／形の列分断を照合。",
+      "status": "confirmed",
+      "locations": "p-01、題"
+    },
+    {
+      "term": "駿河",
+      "reading": "するが",
+      "source_id": 13096,
+      "canvas": 578,
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1000.html",
+      "source_snapshot": "references/1000-reading-ledger.json",
+      "source_sha256": "96ec0db05293e9cb51fb4d8cf420bfcf8fd970b4d7cfa09e1e30931f76d77e7c",
+      "checked_at": "2026-12-10",
+      "reading_basis": "刊本の国名を第1000話の確定ルビと照合。",
+      "status": "confirmed",
+      "locations": "p-01、題"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13095,
+      "canvas": 578,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-10",
+      "reading_basis": "同じ元号の既刊ルビの典拠。",
+      "status": "confirmed",
+      "locations": "年記"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a0d40af0a5c12ca3fd09588b1c22ca50b3f50dfa518f4ec483fd1dd0763598cd",
+  "image": {
+    "file": "1390-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "縄でくくった屋形の材を、出発前の一場面として描いた。",
+    "alt": "木の屋根の下に、太い縄で束ねた角材が積まれ、奥に土の道がのびる。",
+    "focus_y": 0.6,
+    "caption_html": "縄でくくった屋形の材を、出発前の一場面として描いた。"
+  },
+  "scan_verification": {
+    "scans": [
+      578
+    ],
+    "scan_sha256": {
+      "578": "f0a1bf85a4584b33d6fb4650711216b45d938bc9d4f6716b9e637e4ecf847faa"
+    },
+    "evidence_file": "1390-facsimile-review.md",
+    "evidence_sha256": "49c3b8427c7dd1be97757d0ffcf30da3dbacb68dc5ae49c1b6a94e0ab85545d7",
+    "findings": "578右14頁11〜12列。二十三日己未、藍澤屋／形、駿河國、云云を配列順に照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "13d322b07352f109a5d9e8ce7bf6d670c8d93786d1cc1238137c8f6a73499960",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_author_illustration_awaiting_independent_Q04",
+  "art_brief": {
+    "paragraph": "p-01",
+    "source_id": 13096,
+    "source_excerpt": "又可運還駿河國",
+    "source_url": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/578",
+    "source_spans": [
+      {
+        "source_id": 13096,
+        "start": 2,
+        "end": 9
+      }
+    ],
+    "scene": "屋形を駿河へ戻す予定の一節の想像図。到着や再築、実景の特定は行わない。",
+    "historical_scope": "当該列と訳の段落を根拠とする想像図。史料に記載のない人物の肖像や建物は未特定。",
+    "status": "illustration_not_started"
+  }
+}

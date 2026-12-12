@@ -1,0 +1,262 @@
+{
+  "number": 1525,
+  "title": "放生会まで殺生を禁じる仰せ",
+  "sections": [
+    {
+      "date": "八月一日",
+      "heading": "八月一日",
+      "weather": "己丑",
+      "source_start": 13773,
+      "source_end": 13775,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "八月小。きょうから<ruby>放生会<rt>ほうじょうえ</rt></ruby>まで、殺生を禁じるようにとの仰せが下った。",
+          "source_ids": [
+            13773,
+            13774,
+            13775
+          ],
+          "source_spans": [
+            {
+              "source_id": 13773,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 13774,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 13775,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "東国の分は<ruby>行政<rt>ゆきまさ</rt></ruby>が取り仕切った。",
+          "source_ids": [
+            13775
+          ],
+          "source_spans": [
+            {
+              "source_id": 13775,
+              "start": 6,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "八月小は日条の前の月見出し。東国の分は行政が担当したと記され、ほかの地域の扱いはこの日条には見えない。",
+    "八月一日の干支は<ruby>己丑<rt>つちのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607\">底本607コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>放生会<rt>ほうじょうえ</rt></ruby>まで殺生を禁じる仰せ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月一日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月一日",
+  "date_label": "建久五年（一一九四）八月一日",
+  "summary": "八月一日から放生会までの殺生を禁じる仰せが下り、東国の分は行政が取り仕切った。",
+  "source_start": 13773,
+  "source_end": 13775,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "607右71頁8〜10列の八月小と一日己丑、今日以後、放生會、可禁斷殺生、東國分と行政を実見。",
+      "target_snapshot": "versions/1525-01-before.json",
+      "target": "ec54f397a024c4c9bd346475326a9d60184e20f42d6c4c017cd2ef110869c0d9",
+      "result_snapshot": "versions/1525-01-after.json",
+      "result_sha256": "ec54f397a024c4c9bd346475326a9d60184e20f42d6c4c017cd2ef110869c0d9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "期限の付いた仰せと担当者を二段に分けた。",
+      "target_snapshot": "versions/1525-02-before.json",
+      "target": "ec54f397a024c4c9bd346475326a9d60184e20f42d6c4c017cd2ef110869c0d9",
+      "result_snapshot": "versions/1525-02-after.json",
+      "result_sha256": "1b9293e26fe69ae76dc109954c5aeee5e47964971f589f193ccebf5871c4346c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八月小は見出し、本文は次の一日から。今日以後から放生会に至る範囲を確認した。",
+      "target_snapshot": "versions/1525-03-before.json",
+      "target": "1b9293e26fe69ae76dc109954c5aeee5e47964971f589f193ccebf5871c4346c",
+      "result_snapshot": "versions/1525-03-after.json",
+      "result_sha256": "1b9293e26fe69ae76dc109954c5aeee5e47964971f589f193ccebf5871c4346c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "禁断を「禁じる」とし、罰則や例外、期間の日数までは本文に足さなかった。",
+      "target_snapshot": "versions/1525-04-before.json",
+      "target": "1b9293e26fe69ae76dc109954c5aeee5e47964971f589f193ccebf5871c4346c",
+      "result_snapshot": "versions/1525-04-after.json",
+      "result_sha256": "cbdd19c834889db33b730f95edb2bb3b9018d64056b997fcda05babaac24f774"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "東國分は行政の担当。命令全体の地理的範囲と区別した。",
+      "target_snapshot": "versions/1525-05-before.json",
+      "target": "cbdd19c834889db33b730f95edb2bb3b9018d64056b997fcda05babaac24f774",
+      "result_snapshot": "versions/1525-05-after.json",
+      "result_sha256": "cbdd19c834889db33b730f95edb2bb3b9018d64056b997fcda05babaac24f774"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "至于を「まで」と短くし、開始日と終わりが読み取れる順序を保った。",
+      "target_snapshot": "versions/1525-06-before.json",
+      "target": "cbdd19c834889db33b730f95edb2bb3b9018d64056b997fcda05babaac24f774",
+      "result_snapshot": "versions/1525-06-after.json",
+      "result_sha256": "c98497affa25de08b659c5ba09a7088395ff20eacc99c29edc59084242771e62"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "ハウシヤウヱ、ユキマサ、己丑の読みを傍訓と六十干支表で確認した。",
+      "target_snapshot": "versions/1525-07-before.json",
+      "target": "c98497affa25de08b659c5ba09a7088395ff20eacc99c29edc59084242771e62",
+      "result_snapshot": "versions/1525-07-after.json",
+      "result_sha256": "aba5cb4cc71dee076c3cc21cab0d3959ecc797602182dc79a0dde157e26cf43d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に期限と仰せを示し、東国の役と日条見出しは注で補助した。",
+      "target_snapshot": "versions/1525-08-before.json",
+      "target": "aba5cb4cc71dee076c3cc21cab0d3959ecc797602182dc79a0dde157e26cf43d",
+      "result_snapshot": "versions/1525-08-after.json",
+      "result_sha256": "5eae498d144cf619a97831e5de2624bea1a94a86d6056074f778377d783604be"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "命令の後に担当を述べる原文の順を保持し、その後の実施結果は記さなかった。",
+      "target_snapshot": "versions/1525-09-before.json",
+      "target": "5eae498d144cf619a97831e5de2624bea1a94a86d6056074f778377d783604be",
+      "result_snapshot": "versions/1525-09-after.json",
+      "result_sha256": "621a16b3b0aa0ae0e055b0305b588c6fe9f2c2465453ff478d3a04384062b4a6"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列42字を再照合し、後続の三日辛卯を別の日条と確認した。",
+      "target_snapshot": "versions/1525-10-before.json",
+      "target": "621a16b3b0aa0ae0e055b0305b588c6fe9f2c2465453ff478d3a04384062b4a6",
+      "result_snapshot": "versions/1525-10-after.json",
+      "result_sha256": "621a16b3b0aa0ae0e055b0305b588c6fe9f2c2465453ff478d3a04384062b4a6"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "放生会",
+      "reading": "ほうじょうえ",
+      "source_id": 13774,
+      "canvas": 607,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607",
+      "source_snapshot": "references/607.jpg",
+      "source_sha256": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ハウシヤウヱを現代仮名遣いにした。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "行政",
+      "reading": "ゆきまさ",
+      "source_id": 13775,
+      "canvas": 607,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607",
+      "source_snapshot": "references/607.jpg",
+      "source_sha256": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ユキマサを照合した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13774,
+      "canvas": 607,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 13774,
+      "canvas": 607,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "621a16b3b0aa0ae0e055b0305b588c6fe9f2c2465453ff478d3a04384062b4a6",
+  "image": {
+    "file": "1525-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "放生会まで殺生を禁じるよう命じられた（川辺の想像図）。",
+    "alt": "草の生えた川辺の浅い水に、小さな魚の影が見える。くらんぽ版『吾妻鏡』第1525話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      607
+    ],
+    "scan_sha256": {
+      "607": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529"
+    },
+    "evidence_file": "1525-facsimile-review.md",
+    "evidence_sha256": "3afe9df24b1e6aeb66e1866245aa266c0e2d5574fc2e5ef1d6cf2a0cb51b484d",
+    "findings": "607右71頁8〜10列の八月小と一日己丑、今日以後、放生會、可禁斷殺生、東國分と行政を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "e2f4bd9c86d21fffa8f93fc2647a9446e039141930131291a137e5a9a7d12969",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,256 @@
+{
+  "number": 1530,
+  "title": "鶴岡の放生会で舞楽が行われる",
+  "sections": [
+    {
+      "date": "八月十五日",
+      "heading": "八月十五日",
+      "weather": "癸卯",
+      "source_start": 13821,
+      "source_end": 13822,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>放生会<rt>ほうじょうえ</rt></ruby>で舞楽が行われた。",
+          "source_ids": [
+            13821
+          ],
+          "source_spans": [
+            {
+              "source_id": 13821,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍家がお参りになり、右兵衛督は回廊の席についた。",
+          "source_ids": [
+            13821,
+            13822
+          ],
+          "source_spans": [
+            {
+              "source_id": 13821,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 13822,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "右兵衛督は前日の記事にも見える。この日条は呼称だけを記す。舞楽の曲目や回廊の具体の位置は分からない。",
+    "八月十五日の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609\">底本609コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>鶴岡<rt>つるがおか</rt></ruby>の<ruby>放生会<rt>ほうじょうえ</rt></ruby>で舞楽が行われる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）八月十五日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年八月十五日",
+  "date_label": "建久五年（一一九四）八月十五日",
+  "summary": "鶴岡の放生会に舞楽があり、将軍家がお参りになった。右兵衛督は回廊の席についた。",
+  "source_start": 13821,
+  "source_end": 13822,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "609右75頁8〜9列の十五日癸卯、鶴岡放生會、有舞樂、將軍家御／參、右兵衛督、廻廊を実見した。",
+      "target_snapshot": "versions/1530-01-before.json",
+      "target": "4d8ba029350bcc98568427a1628200099dccc790517c79644576ffb144587c2a",
+      "result_snapshot": "versions/1530-01-after.json",
+      "result_sha256": "4d8ba029350bcc98568427a1628200099dccc790517c79644576ffb144587c2a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "舞楽と二人の行動を二段に分け、将軍家から第二段にした。",
+      "target_snapshot": "versions/1530-02-before.json",
+      "target": "4d8ba029350bcc98568427a1628200099dccc790517c79644576ffb144587c2a",
+      "result_snapshot": "versions/1530-02-after.json",
+      "result_sha256": "e95be1735de772f4965377f89a580e35d732b8833d9e661003cab1f567b88549"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御／參の列またぎを確認。廻廊に著すのは右兵衛督である。",
+      "target_snapshot": "versions/1530-03-before.json",
+      "target": "e95be1735de772f4965377f89a580e35d732b8833d9e661003cab1f567b88549",
+      "result_snapshot": "versions/1530-03-after.json",
+      "result_sha256": "e95be1735de772f4965377f89a580e35d732b8833d9e661003cab1f567b88549"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前日に高能とある右兵衛督の呼称をそのまま保ち、座った具体の席や演目を補わない。",
+      "target_snapshot": "versions/1530-04-before.json",
+      "target": "e95be1735de772f4965377f89a580e35d732b8833d9e661003cab1f567b88549",
+      "result_snapshot": "versions/1530-04-after.json",
+      "result_sha256": "885b4a20f908b1914e270bf544987fa692b0fe130bf42388ed279a7cab524f1a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "十五日の舞楽と、次の十六日の流鏑馬は別の条であることを頁内の日付で確認した。",
+      "target_snapshot": "versions/1530-05-before.json",
+      "target": "885b4a20f908b1914e270bf544987fa692b0fe130bf42388ed279a7cab524f1a",
+      "result_snapshot": "versions/1530-05-after.json",
+      "result_sha256": "885b4a20f908b1914e270bf544987fa692b0fe130bf42388ed279a7cab524f1a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「著す」を「回廊の席についた」とし、到着した場所と着座の話を区別した。",
+      "target_snapshot": "versions/1530-06-before.json",
+      "target": "885b4a20f908b1914e270bf544987fa692b0fe130bf42388ed279a7cab524f1a",
+      "result_snapshot": "versions/1530-06-after.json",
+      "result_sha256": "44653fbdd6798afeb0b955f9dc204b1b70b2d852928fc1054ef94dad1c881140"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鶴岡、放生会の傍訓と癸卯を照合した。",
+      "target_snapshot": "versions/1530-07-before.json",
+      "target": "44653fbdd6798afeb0b955f9dc204b1b70b2d852928fc1054ef94dad1c881140",
+      "result_snapshot": "versions/1530-07-after.json",
+      "result_sha256": "bbd5bd9926e94e98901277ac3c4000ad6f27f99fb7c7a284da83e140b645110c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に舞楽と放生会を置き、右兵衛督の前日記事との関係を注に記した。",
+      "target_snapshot": "versions/1530-08-before.json",
+      "target": "bbd5bd9926e94e98901277ac3c4000ad6f27f99fb7c7a284da83e140b645110c",
+      "result_snapshot": "versions/1530-08-after.json",
+      "result_sha256": "f649db37bc41d2fbc5939b38790d834b382e6020a12fb37e652ba0493085e380"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前日の対面・宿泊や翌日の馬場をこの日の挿話に混ぜず、原文の末尾を保持した。",
+      "target_snapshot": "versions/1530-09-before.json",
+      "target": "f649db37bc41d2fbc5939b38790d834b382e6020a12fb37e652ba0493085e380",
+      "result_snapshot": "versions/1530-09-after.json",
+      "result_sha256": "544f141184016a813ec6e73643f3371e4df7781dcae2470054b3a9cd90871e0a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "32字を最終稿と照合し、舞楽・参詣・着座を確認した。",
+      "target_snapshot": "versions/1530-10-before.json",
+      "target": "544f141184016a813ec6e73643f3371e4df7781dcae2470054b3a9cd90871e0a",
+      "result_snapshot": "versions/1530-10-after.json",
+      "result_sha256": "544f141184016a813ec6e73643f3371e4df7781dcae2470054b3a9cd90871e0a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 13821,
+      "canvas": 609,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609",
+      "source_snapshot": "references/609.jpg",
+      "source_sha256": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ツルガヲカの現代仮名遣い。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "放生会",
+      "reading": "ほうじょうえ",
+      "source_id": 13821,
+      "canvas": 609,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/609",
+      "source_snapshot": "references/609.jpg",
+      "source_sha256": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ハウジヤウヱの現代仮名遣い。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13821,
+      "canvas": 609,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 13821,
+      "canvas": 609,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "544f141184016a813ec6e73643f3371e4df7781dcae2470054b3a9cd90871e0a",
+  "image": {
+    "file": "1530-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の放生会で舞楽が行われた（舞楽の想像図）。",
+    "alt": "緑に囲まれた木の舞台で、赤みがかった重ね着の舞人が両腕を広げる。くらんぽ版『吾妻鏡』第1530話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      609
+    ],
+    "scan_sha256": {
+      "609": "ab1daed93bc0599eda8a2ba3087658ad4c50709388961f8c5c8404ccc4adc9f8"
+    },
+    "evidence_file": "1530-facsimile-review.md",
+    "evidence_sha256": "a815741e18af525e66cec1cd9ff1814d76e37119df5f814cb9972f81e7a3ffa4",
+    "findings": "609右75頁8〜9列の十五日癸卯、鶴岡放生會、有舞樂、將軍家御／參、右兵衛督、廻廊を実見した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c0e1500250f96682ac8f13d25f143e1a9293c7511dfcbd2d0c62e3e34883d212",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

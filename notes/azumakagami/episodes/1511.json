@@ -1,0 +1,243 @@
+{
+  "number": 1511,
+  "title": "将軍家が六代禅師に会い、別当職について話す",
+  "sections": [
+    {
+      "date": "六月十五日",
+      "heading": "六月十五日",
+      "weather": "甲辰",
+      "source_start": 13720,
+      "source_end": 13721,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家は<ruby>六代<rt>ろくだい</rt></ruby>禅師を招き、お会いになった。",
+          "source_ids": [
+            13720
+          ],
+          "source_spans": [
+            {
+              "source_id": 13720,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "背く心がなければ、ある寺の別当に任じようと、仰せになったという。",
+          "source_ids": [
+            13720,
+            13721
+          ],
+          "source_spans": [
+            {
+              "source_id": 13720,
+              "start": 20,
+              "end": 22
+            },
+            {
+              "source_id": 13721,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「無異心者」は別当に任じるための条件。この日条に寺の名や実際に任命された日は記されない。",
+    "六月十五日の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605\">底本605コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が<ruby>六代<rt>ろくだい</rt></ruby>禅師に会い、別当職について話す",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）六月十五日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年六月十五日",
+  "date_label": "建久五年（一一九四）六月十五日",
+  "summary": "将軍家は六代禅師に会い、異心がなければある寺の別当に任じようと仰せになったという。",
+  "source_start": 13720,
+  "source_end": 13721,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "605右67頁3〜4列の十五日甲辰、招六代禪師、對面給、無異／心者、可補一寺別當職を実見。",
+      "target_snapshot": "versions/1511-01-before.json",
+      "target": "469cf17170095d1e28a674515af037a7c2d118b75142abfd97b43d53a906670e",
+      "result_snapshot": "versions/1511-01-after.json",
+      "result_sha256": "469cf17170095d1e28a674515af037a7c2d118b75142abfd97b43d53a906670e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "招いて対面したことと、条件付きの仰せを二段にして、無異を第二段へ続けた。",
+      "target_snapshot": "versions/1511-02-before.json",
+      "target": "469cf17170095d1e28a674515af037a7c2d118b75142abfd97b43d53a906670e",
+      "result_snapshot": "versions/1511-02-after.json",
+      "result_sha256": "4b4c583e0a5a4058a96a16fb1c043a9596af5f294e43e2ab7f628400d81b42c3"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "無異心者は列をまたぐ。可補は将来の任命の意向で、既に補任された記事とは区別した。",
+      "target_snapshot": "versions/1511-03-before.json",
+      "target": "4b4c583e0a5a4058a96a16fb1c043a9596af5f294e43e2ab7f628400d81b42c3",
+      "result_snapshot": "versions/1511-03-after.json",
+      "result_sha256": "4b4c583e0a5a4058a96a16fb1c043a9596af5f294e43e2ab7f628400d81b42c3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一寺を「ある寺」とし、寺の名や六代禅師の返事を加えなかった。",
+      "target_snapshot": "versions/1511-04-before.json",
+      "target": "4b4c583e0a5a4058a96a16fb1c043a9596af5f294e43e2ab7f628400d81b42c3",
+      "result_snapshot": "versions/1511-04-after.json",
+      "result_sha256": "0178a52f381bc1479281662285902b41e0f753c8771f0025620f93c1bb99b668"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "甲辰の刻字と前の十一日の丙子、次の十七日の丙午を確認した。",
+      "target_snapshot": "versions/1511-05-before.json",
+      "target": "0178a52f381bc1479281662285902b41e0f753c8771f0025620f93c1bb99b668",
+      "result_snapshot": "versions/1511-05-after.json",
+      "result_sha256": "0178a52f381bc1479281662285902b41e0f753c8771f0025620f93c1bb99b668"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "異心を「背く心」、別当職を「寺の別当」に移し、条件と役目が分かるように整えた。",
+      "target_snapshot": "versions/1511-06-before.json",
+      "target": "0178a52f381bc1479281662285902b41e0f753c8771f0025620f93c1bb99b668",
+      "result_snapshot": "versions/1511-06-after.json",
+      "result_sha256": "c11bd0e88202789d034f36d03e1d853290d6037bac14620004528debfcd00e9c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "ロクダイの傍訓と六十干支表の甲辰を再照合した。",
+      "target_snapshot": "versions/1511-07-before.json",
+      "target": "c11bd0e88202789d034f36d03e1d853290d6037bac14620004528debfcd00e9c",
+      "result_snapshot": "versions/1511-07-after.json",
+      "result_sha256": "701fa6e8be59186db36a00db06a68c22412eafe1dd98c8bc798876b2039d6332"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に対面と話の内容を置き、任命の未確定は訳注で確認できるようにした。",
+      "target_snapshot": "versions/1511-08-before.json",
+      "target": "701fa6e8be59186db36a00db06a68c22412eafe1dd98c8bc798876b2039d6332",
+      "result_snapshot": "versions/1511-08-after.json",
+      "result_sha256": "54ebd3c05ef436064bc76b4afcb4342b0163fd59130afaa67ff68d2cfc09622c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「という」を仰せに残し、後代の結果をこの対面に書き足していない。",
+      "target_snapshot": "versions/1511-09-before.json",
+      "target": "54ebd3c05ef436064bc76b4afcb4342b0163fd59130afaa67ff68d2cfc09622c",
+      "result_snapshot": "versions/1511-09-after.json",
+      "result_sha256": "3f9fc210c106fc637d7d22c6ba621f9381cd8265867cc1fc363ac329b4196607"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "41字を二段に当て、招く人と招かれた人、仰せと条件の境を確かめた。",
+      "target_snapshot": "versions/1511-10-before.json",
+      "target": "3f9fc210c106fc637d7d22c6ba621f9381cd8265867cc1fc363ac329b4196607",
+      "result_snapshot": "versions/1511-10-after.json",
+      "result_sha256": "3f9fc210c106fc637d7d22c6ba621f9381cd8265867cc1fc363ac329b4196607"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "六代",
+      "reading": "ろくだい",
+      "source_id": 13720,
+      "canvas": 605,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605",
+      "source_snapshot": "references/605.jpg",
+      "source_sha256": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓ロクダイを照合した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13720,
+      "canvas": 605,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 13720,
+      "canvas": 605,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "3f9fc210c106fc637d7d22c6ba621f9381cd8265867cc1fc363ac329b4196607",
+  "image": {
+    "file": "1511-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家が六代禅師を招いて対面した（会見の想像図）。",
+    "alt": "板間に二人が向かい合って座る。左の人物は剃髪し、右の人物は黒い烏帽子をかぶる。くらんぽ版『吾妻鏡』第1511話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      605
+    ],
+    "scan_sha256": {
+      "605": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4"
+    },
+    "evidence_file": "1511-facsimile-review.md",
+    "evidence_sha256": "b64d16e488a647792b323dd65ba1e429862c9ae52bf145edbf4ea66b3d84831d",
+    "findings": "605右67頁3〜4列の十五日甲辰、招六代禪師、對面給、無異／心者、可補一寺別當職を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a4892224b544a4fcb22ad4334e90bcea5a205ec28ba40e0c113fe5b05c46aea0",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

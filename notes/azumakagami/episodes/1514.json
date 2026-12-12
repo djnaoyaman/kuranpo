@@ -1,0 +1,257 @@
+{
+  "number": 1514,
+  "title": "将軍家が未明に甘縄宮へ参る",
+  "sections": [
+    {
+      "date": "六月二十六日",
+      "heading": "六月二十六日",
+      "weather": "乙卯",
+      "source_start": 13727,
+      "source_end": 13728,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "夜が明ける前に、将軍家は甘縄宮にお参りになった。",
+          "source_ids": [
+            13727
+          ],
+          "source_spans": [
+            {
+              "source_id": 13727,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ここは<ruby>伊勢<rt>いせ</rt></ruby>の別宮であると、記事に記されている。",
+          "source_ids": [
+            13727,
+            13728
+          ],
+          "source_spans": [
+            {
+              "source_id": 13727,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 13728,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の甘縄には、公式注記にタマナワの傍訓がある。本文の社名は底本の表記を用いた。",
+    "六月二十六日の干支は<ruby>乙卯<rt>きのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605\">底本605コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家が未明に甘縄宮へ参る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）六月二十六日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年六月二十六日",
+  "date_label": "建久五年（一一九四）六月二十六日",
+  "summary": "夜が明ける前に、将軍家は甘縄宮にお参りになった。記事は伊勢の別宮だと伝える。",
+  "source_start": 13727,
+  "source_end": 13728,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "605右67頁10〜11列を実見。廿六日乙卯、未明、將軍家御參甘縄宮、是伊／勢別宮也を確認。",
+      "target_snapshot": "versions/1514-01-before.json",
+      "target": "7bc41b3784728a570564a3bdfcf82fa4cad5387a655e51efbcc6b1c6c4ac455d",
+      "result_snapshot": "versions/1514-01-after.json",
+      "result_sha256": "7bc41b3784728a570564a3bdfcf82fa4cad5387a655e51efbcc6b1c6c4ac455d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "参詣と宮についての日条の説明を二段に分けた。",
+      "target_snapshot": "versions/1514-02-before.json",
+      "target": "7bc41b3784728a570564a3bdfcf82fa4cad5387a655e51efbcc6b1c6c4ac455d",
+      "result_snapshot": "versions/1514-02-after.json",
+      "result_sha256": "2243be90467e3155a3af43b192d1d22fc50b9cad089a0a9321b483198d04675b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伊勢は列をまたぐ。本条の「是伊勢別宮也」の全句をつないだ。",
+      "target_snapshot": "versions/1514-03-before.json",
+      "target": "2243be90467e3155a3af43b192d1d22fc50b9cad089a0a9321b483198d04675b",
+      "result_snapshot": "versions/1514-03-after.json",
+      "result_sha256": "2243be90467e3155a3af43b192d1d22fc50b9cad089a0a9321b483198d04675b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "未明は夜が明ける前。具体の時刻や参詣の理由を添えない。",
+      "target_snapshot": "versions/1514-04-before.json",
+      "target": "2243be90467e3155a3af43b192d1d22fc50b9cad089a0a9321b483198d04675b",
+      "result_snapshot": "versions/1514-04-after.json",
+      "result_sha256": "701917b0f0b5e584d7d28c88222606908210f4e36e186b21c5ebd3b8b5f368be"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "底本の甘縄と、公式注記のタマナワを分けて照合した。",
+      "target_snapshot": "versions/1514-05-before.json",
+      "target": "701917b0f0b5e584d7d28c88222606908210f4e36e186b21c5ebd3b8b5f368be",
+      "result_snapshot": "versions/1514-05-after.json",
+      "result_sha256": "701917b0f0b5e584d7d28c88222606908210f4e36e186b21c5ebd3b8b5f368be"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伊勢の別宮は当日の記事が伝える形にし、現代の社の比定や制度を補わなかった。",
+      "target_snapshot": "versions/1514-06-before.json",
+      "target": "701917b0f0b5e584d7d28c88222606908210f4e36e186b21c5ebd3b8b5f368be",
+      "result_snapshot": "versions/1514-06-after.json",
+      "result_sha256": "5fd7ee286ddb35f03be28d83ede00a9859ecca56ba26acd0d03500b82cb3ba80"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "乙卯の六十干支表を再照合。列をまたぐ伊勢は辞典の「伊勢(いせ)神宮」の訓を照合した。甘縄宮の全読は保留した。",
+      "target_snapshot": "versions/1514-07-before.json",
+      "target": "5fd7ee286ddb35f03be28d83ede00a9859ecca56ba26acd0d03500b82cb3ba80",
+      "result_snapshot": "versions/1514-07-after.json",
+      "result_sha256": "a578938a33a2866bf50765ece96990bd1f34935835026cf311f00afe88f773a6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は将軍家と未明の行動に絞り、底本傍訓は注で確認できるようにした。",
+      "target_snapshot": "versions/1514-08-before.json",
+      "target": "a578938a33a2866bf50765ece96990bd1f34935835026cf311f00afe88f773a6",
+      "result_snapshot": "versions/1514-08-after.json",
+      "result_sha256": "89e768a86caa1c9ed0a4df4b6e05958d3f942c0f241b3a91f7aba0997c047912"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前日の獄囚の仰せと次の日条の東大寺に、この参詣を直接結び付けていない。",
+      "target_snapshot": "versions/1514-09-before.json",
+      "target": "89e768a86caa1c9ed0a4df4b6e05958d3f942c0f241b3a91f7aba0997c047912",
+      "result_snapshot": "versions/1514-09-after.json",
+      "result_sha256": "ba31ba54aca48947a86be59649d5da4afd754e01477e375b746609366b391b60"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "25字を二段の最終稿と合わせ、六月二十六日と次の二十八日を分けた。",
+      "target_snapshot": "versions/1514-10-before.json",
+      "target": "ba31ba54aca48947a86be59649d5da4afd754e01477e375b746609366b391b60",
+      "result_snapshot": "versions/1514-10-after.json",
+      "result_sha256": "ba31ba54aca48947a86be59649d5da4afd754e01477e375b746609366b391b60"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "伊勢",
+      "reading": "いせ",
+      "source_id": 13728,
+      "canvas": 605,
+      "source": "https://kotobank.jp/word/%E5%A4%A7%E7%A5%9E%E5%AE%AE",
+      "source_snapshot": "references/大神宮.html",
+      "source_sha256": "e1cad90feb0f022f25c94fe635a98d5225b3fe475836c10a288a8d2690b50505",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本605右67頁の第10列末「伊」と第11列頭「勢」をつなぐ。典拠の「伊勢(いせ)神宮」「伊勢宮（いせみや）」の訓を照合し、甘縄宮の全読保留は維持。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13727,
+      "canvas": 605,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 13727,
+      "canvas": 605,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "甘縄宮",
+      "reading": null,
+      "source_id": 13727,
+      "canvas": 605,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605",
+      "source_snapshot": "references/605.jpg",
+      "source_sha256": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本では甘縄宮、公式注記はタマナワ。社名の通用読と同一かは、この時点の資料では確定しない。",
+      "status": "held",
+      "locations": "題、p-01"
+    }
+  ],
+  "final_manuscript_sha256": "ba31ba54aca48947a86be59649d5da4afd754e01477e375b746609366b391b60",
+  "image": {
+    "file": "1514-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家は夜が明ける前に甘縄宮に参った（未明の参詣の想像図）。",
+    "alt": "薄明かりの木立を背に木造の社殿が建ち、長い木の通路を烏帽子の人が進む。くらんぽ版『吾妻鏡』第1514話の挿絵",
+    "focus_y": 0.51
+  },
+  "scan_verification": {
+    "scans": [
+      605
+    ],
+    "scan_sha256": {
+      "605": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4"
+    },
+    "evidence_file": "1514-facsimile-review.md",
+    "evidence_sha256": "e88031ffb3d6abd741ab56af717f9fd7cb6ebeca27db14d986302dde56ee87c5",
+    "findings": "605右67頁10〜11列を実見。廿六日乙卯、未明、將軍家御參甘縄宮、是伊／勢別宮也を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fa86ac4b6c2671cc0afe8f14a26385ace1f85b03944b0549d636879ac902e4ab",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,257 @@
+{
+  "number": 1512,
+  "title": "若公が岩殿観音堂にこもり、供の者が相撲を取る",
+  "sections": [
+    {
+      "date": "六月十七日",
+      "heading": "六月十七日",
+      "weather": "丙午",
+      "source_start": 13722,
+      "source_end": 13723,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家の<ruby>若公<rt>わかぎみ</rt></ruby>は、岩殿の観音堂に一晩おこもりになった。",
+          "source_ids": [
+            13722,
+            13723
+          ],
+          "source_spans": [
+            {
+              "source_id": 13722,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13723,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その間に相撲があり、お供の武士たちを呼んで勝負をさせたという。",
+          "source_ids": [
+            13723
+          ],
+          "source_spans": [
+            {
+              "source_id": 13723,
+              "start": 1,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この「通夜」は観音堂で一晩を過ごすこと。底本の「岩殿」は、公式注記にイハヤドの傍訓がある。堂の比定や若公の実名、相撲の勝敗はこの日条に記されない。",
+    "六月十七日の干支は<ruby>丙午<rt>ひのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605\">底本605コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>若公<rt>わかぎみ</rt></ruby>が岩殿観音堂にこもり、供の者が相撲を取る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）六月十七日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年六月十七日",
+  "date_label": "建久五年（一一九四）六月十七日",
+  "summary": "将軍家の若公が岩殿の観音堂に一晩こもった。その間、お供の武士たちが相撲の勝負をしたという。",
+  "source_start": 13722,
+  "source_end": 13723,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "605右67頁5〜6列の十七日丙午、將軍家若公、通夜岩殿觀音堂／給、相撲、お供の壯士を実見した。",
+      "target_snapshot": "versions/1512-01-before.json",
+      "target": "4b8c9ee2a060bb3e45922de5725ff0d6ca88f69f02753a0a009b16784874777c",
+      "result_snapshot": "versions/1512-01-after.json",
+      "result_sha256": "4b8c9ee2a060bb3e45922de5725ff0d6ca88f69f02753a0a009b16784874777c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "観音堂での通夜と相撲を二段にし、列頭の給は若公の文に続けた。",
+      "target_snapshot": "versions/1512-02-before.json",
+      "target": "4b8c9ee2a060bb3e45922de5725ff0d6ca88f69f02753a0a009b16784874777c",
+      "result_snapshot": "versions/1512-02-after.json",
+      "result_sha256": "b8b2e87098434149fa688cd2a6ad9424305053df702ff54f1d4b310168c5c7ae"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通夜したのは将軍家若公、相撲をしたのは御共の壯士らと原文の順に分けた。",
+      "target_snapshot": "versions/1512-03-before.json",
+      "target": "b8b2e87098434149fa688cd2a6ad9424305053df702ff54f1d4b310168c5c7ae",
+      "result_snapshot": "versions/1512-03-after.json",
+      "result_sha256": "b8b2e87098434149fa688cd2a6ad9424305053df702ff54f1d4b310168c5c7ae"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "通夜を一晩こもるとし、祈りの次第や時間帯を加えなかった。",
+      "target_snapshot": "versions/1512-04-before.json",
+      "target": "b8b2e87098434149fa688cd2a6ad9424305053df702ff54f1d4b310168c5c7ae",
+      "result_snapshot": "versions/1512-04-after.json",
+      "result_sha256": "a330ec27bc2370f13a0c53bf469bca1933d9f6d09ca9a3eadde101212c1c51b6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「其間」と「御共」の語を照合し、通夜と相撲は同じ日の記載に置いた。",
+      "target_snapshot": "versions/1512-05-before.json",
+      "target": "a330ec27bc2370f13a0c53bf469bca1933d9f6d09ca9a3eadde101212c1c51b6",
+      "result_snapshot": "versions/1512-05-after.json",
+      "result_sha256": "a330ec27bc2370f13a0c53bf469bca1933d9f6d09ca9a3eadde101212c1c51b6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "壮士を供の武士たちとし、取り組みの数や勝敗は記さなかった。",
+      "target_snapshot": "versions/1512-06-before.json",
+      "target": "a330ec27bc2370f13a0c53bf469bca1933d9f6d09ca9a3eadde101212c1c51b6",
+      "result_snapshot": "versions/1512-06-after.json",
+      "result_sha256": "3095a88b0a4b9829b206a33915975bb6451243063ae14079d5697e57074e9446"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "ワカギミと丙午の読みを照合。岩殿の傍訓と通用の比定を区別して全読を保留した。",
+      "target_snapshot": "versions/1512-07-before.json",
+      "target": "3095a88b0a4b9829b206a33915975bb6451243063ae14079d5697e57074e9446",
+      "result_snapshot": "versions/1512-07-after.json",
+      "result_sha256": "f3db8f8e7271c87b5229389f4800e5b0f9bfe345b71f87f474c65f5ba5b2bdc5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に通夜の場と相撲を示し、若公の実名や堂の比定を文中・注で推定しなかった。",
+      "target_snapshot": "versions/1512-08-before.json",
+      "target": "f3db8f8e7271c87b5229389f4800e5b0f9bfe345b71f87f474c65f5ba5b2bdc5",
+      "result_snapshot": "versions/1512-08-after.json",
+      "result_sha256": "2f02e1fe6ccae89113a32cbd9784ce88b3187309d78d6fdf86c2682e07dc16f0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "記録にある相撲の実施と誰が勝ったかを混同せず、云云を保った。",
+      "target_snapshot": "versions/1512-09-before.json",
+      "target": "2f02e1fe6ccae89113a32cbd9784ce88b3187309d78d6fdf86c2682e07dc16f0",
+      "result_snapshot": "versions/1512-09-after.json",
+      "result_sha256": "4e538e2dfd6a0d1f4a8a209d0727c1260b8b61a1696d7b42bb1f08c153b17717"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "40字を最終稿と合わせ、直前の六代禅師、次の二十五日の獄囚とは記事を分けた。",
+      "target_snapshot": "versions/1512-10-before.json",
+      "target": "4e538e2dfd6a0d1f4a8a209d0727c1260b8b61a1696d7b42bb1f08c153b17717",
+      "result_snapshot": "versions/1512-10-after.json",
+      "result_sha256": "4e538e2dfd6a0d1f4a8a209d0727c1260b8b61a1696d7b42bb1f08c153b17717"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "若公",
+      "reading": "わかぎみ",
+      "source_id": 13722,
+      "canvas": 605,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605",
+      "source_snapshot": "references/605.jpg",
+      "source_sha256": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ワカギミを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13722,
+      "canvas": 605,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙午",
+      "reading": "ひのえうま",
+      "source_id": 13722,
+      "canvas": 605,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "岩殿",
+      "reading": null,
+      "source_id": 13722,
+      "canvas": 605,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/605",
+      "source_snapshot": "references/605.jpg",
+      "source_sha256": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "公式注記イハヤドを保全。堂の比定と地名の通用読は刊本の一列から確定しない。",
+      "status": "held",
+      "locations": "題、p-01"
+    }
+  ],
+  "final_manuscript_sha256": "4e538e2dfd6a0d1f4a8a209d0727c1260b8b61a1696d7b42bb1f08c153b17717",
+  "image": {
+    "file": "1512-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "若公が岩殿の観音堂に一晩こもった（夜の観音堂の想像図）。",
+    "alt": "木々に囲まれた夜の小堂に灯がともり、戸口の奥に人の後ろ姿が見える。くらんぽ版『吾妻鏡』第1512話の挿絵",
+    "focus_y": 0.49
+  },
+  "scan_verification": {
+    "scans": [
+      605
+    ],
+    "scan_sha256": {
+      "605": "bdf273b7250b4ea1421e2328ccfca05ce0b3fb0048df45641e599bab8ce13bc4"
+    },
+    "evidence_file": "1512-facsimile-review.md",
+    "evidence_sha256": "fe7d6c0906c651619c138be3b2754ae68fdb3488cf7f58a7c2cd3dbaedf70932",
+    "findings": "605右67頁5〜6列の十七日丙午、將軍家若公、通夜岩殿觀音堂／給、相撲、お供の壯士を実見した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a4892224b544a4fcb22ad4334e90bcea5a205ec28ba40e0c113fe5b05c46aea0",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,272 @@
+{
+  "number": 1504,
+  "title": "大仏の光背に充てる砂金百三十両を京都へ送る",
+  "sections": [
+    {
+      "date": "五月十日",
+      "heading": "五月十日",
+      "weather": "庚午",
+      "source_start": 13693,
+      "source_end": 13696,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "京都に砂金百三十両を送った。",
+          "source_ids": [
+            13693
+          ],
+          "source_spans": [
+            {
+              "source_id": 13693,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "取り次いで奉納するよう、二条の前中納言、<ruby>能保<rt>よしやす</rt></ruby>卿のもとへ仰せを遣わしたという。",
+          "source_ids": [
+            13693,
+            13694
+          ],
+          "source_spans": [
+            {
+              "source_id": 13693,
+              "start": 17,
+              "end": 20
+            },
+            {
+              "source_id": 13694,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "これは東大寺の大仏の光背に充てる、先の春ごろに進上した分の残りである。必要なのは三百両だという。",
+          "source_ids": [
+            13694,
+            13695,
+            13696
+          ],
+          "source_spans": [
+            {
+              "source_id": 13694,
+              "start": 23,
+              "end": 26
+            },
+            {
+              "source_id": 13695,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 13696,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「二條前中納言」、公式標準欄は国史大系により「一条前ノ中納言」とする。能保卿は刊本の割書。",
+    "大仏の光背に充てる費用。刻字は「御光粉」に見え、傍訓ゴクワウレウがあり、公式翻刻は「御光料」とする。砂金の送付は百三十両、必要と記された額は三百両。",
+    "五月十日の干支は<ruby>庚午<rt>かのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/603\">底本603コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604\">底本604コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "大仏の光背に充てる砂金百三十両を京都へ送る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）五月十日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年五月十日",
+  "date_label": "建久五年（一一九四）五月十日",
+  "summary": "東大寺の大仏の光背に充てる砂金百三十両が京都へ送られ、二条前中納言の能保卿に取次ぎを頼む仰せが遣わされたという。",
+  "source_start": 13693,
+  "source_end": 13696,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "603左64頁12列から604右65頁3列まで実見。砂金百三十兩、二條前中納言の能保卿、光背の刻字、三百兩を確認。",
+      "target_snapshot": "versions/1504-01-before.json",
+      "target": "ab262f735fdaa7c8907a9a97a8592e4909120d548a5cf5b9ea30c2ea87111555",
+      "result_snapshot": "versions/1504-01-after.json",
+      "result_sha256": "ab262f735fdaa7c8907a9a97a8592e4909120d548a5cf5b9ea30c2ea87111555"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "砂金を送ったこと、奉納の取次ぎを命じたこと、用途と必要額を三段にした。",
+      "target_snapshot": "versions/1504-02-before.json",
+      "target": "ab262f735fdaa7c8907a9a97a8592e4909120d548a5cf5b9ea30c2ea87111555",
+      "result_snapshot": "versions/1504-02-after.json",
+      "result_sha256": "438c9fc4f998fc2a97476f52dbef5aed16b984ea8ee153b35db8c57433ea3eaf"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "傳と献、東大と寺が列をまたぐ。割書「能保卿」と二條の官職を合わせて読んだ。",
+      "target_snapshot": "versions/1504-03-before.json",
+      "target": "438c9fc4f998fc2a97476f52dbef5aed16b984ea8ee153b35db8c57433ea3eaf",
+      "result_snapshot": "versions/1504-03-after.json",
+      "result_sha256": "438c9fc4f998fc2a97476f52dbef5aed16b984ea8ee153b35db8c57433ea3eaf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "送った百三十両と必要な三百両を別の段に置き、両額を足した結果や別の支払いを言わなかった。",
+      "target_snapshot": "versions/1504-04-before.json",
+      "target": "438c9fc4f998fc2a97476f52dbef5aed16b984ea8ee153b35db8c57433ea3eaf",
+      "result_snapshot": "versions/1504-04-after.json",
+      "result_sha256": "b2bc4c3e2eb877ad56fca0e4f69a3104a8c285242fea5e7cafb8e4cf850dfb59"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "比較の一條と刊本二條、粉に見える主字とゴクワウレウ、公式御光料をそれぞれ確認した。",
+      "target_snapshot": "versions/1504-05-before.json",
+      "target": "b2bc4c3e2eb877ad56fca0e4f69a3104a8c285242fea5e7cafb8e4cf850dfb59",
+      "result_snapshot": "versions/1504-05-after.json",
+      "result_sha256": "b2bc4c3e2eb877ad56fca0e4f69a3104a8c285242fea5e7cafb8e4cf850dfb59"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "傳献を取り次いで奉納するように整え、去春は「先の春ごろ」とした。",
+      "target_snapshot": "versions/1504-06-before.json",
+      "target": "b2bc4c3e2eb877ad56fca0e4f69a3104a8c285242fea5e7cafb8e4cf850dfb59",
+      "result_snapshot": "versions/1504-06-after.json",
+      "result_sha256": "f0dedea9b692cae34ab740b687d97a51c1004fceb94d146a60bffdcfced274d6"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "能保のヨシヤスと庚午の六十干支表を再照合。割書の卿は敬称として残した。",
+      "target_snapshot": "versions/1504-07-before.json",
+      "target": "f0dedea9b692cae34ab740b687d97a51c1004fceb94d146a60bffdcfced274d6",
+      "result_snapshot": "versions/1504-07-after.json",
+      "result_sha256": "d0ed43772c34a3a744a187dc013f468bd03a075b06990b930f9961c34d9d8e0c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題に金額と用途を置き、二條・一條、光粉・光料を訳注で確認できる形にした。",
+      "target_snapshot": "versions/1504-08-before.json",
+      "target": "d0ed43772c34a3a744a187dc013f468bd03a075b06990b930f9961c34d9d8e0c",
+      "result_snapshot": "versions/1504-08-after.json",
+      "result_sha256": "5b4ab5420eca501e7d33a01fff379d594c479566641658b933ba9eee63fb7713"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伝献を命じた文と必要額を記す文に、それぞれ云云に対応する「という」を残した。",
+      "target_snapshot": "versions/1504-09-before.json",
+      "target": "5b4ab5420eca501e7d33a01fff379d594c479566641658b933ba9eee63fb7713",
+      "result_snapshot": "versions/1504-09-after.json",
+      "result_sha256": "c553329a2334d11bb3de6327066cd844aca5d2af770dea5fbefa88720c833d68"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列76字を最終稿と再照合し、先の春の残りと今回の百三十両を一方的に現代の年に置き換えなかった。",
+      "target_snapshot": "versions/1504-10-before.json",
+      "target": "c553329a2334d11bb3de6327066cd844aca5d2af770dea5fbefa88720c833d68",
+      "result_snapshot": "versions/1504-10-after.json",
+      "result_sha256": "c553329a2334d11bb3de6327066cd844aca5d2af770dea5fbefa88720c833d68"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "能保",
+      "reading": "よしやす",
+      "source_id": 13694,
+      "canvas": 604,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/604",
+      "source_snapshot": "references/604.jpg",
+      "source_sha256": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の割書の傍訓ヨシヤスキヤウのうち人名ヨシヤスを照合した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13693,
+      "canvas": 603,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚午",
+      "reading": "かのえうま",
+      "source_id": 13693,
+      "canvas": 603,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c553329a2334d11bb3de6327066cd844aca5d2af770dea5fbefa88720c833d68",
+  "image": {
+    "file": "1504-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "大仏の光背に充てる砂金を京都へ送る（荷造りの想像図）。",
+    "alt": "板敷きに座った人が布包みに紐を掛けている。そのそばの器に細かな金色の粒が見える。くらんぽ版『吾妻鏡』第1504話の挿絵",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      603,
+      604
+    ],
+    "scan_sha256": {
+      "603": "b692c8788f472c223b19a7e2a9a0cc6ae9e19e91f1f6bcf8f92cfa4f7a4818a9",
+      "604": "7d02e667eb25c44d9f8112ca980a7c31e83fa984d0998104b08df17c66eb8ad3"
+    },
+    "evidence_file": "1504-facsimile-review.md",
+    "evidence_sha256": "0e5af1348a59f4d41c215fd2d86aeb9f2d6aa93ef31de9426833bd5b9e8b2de9",
+    "findings": "603左64頁12列から604右65頁3列まで実見。砂金百三十兩、二條前中納言の能保卿、光背の刻字、三百兩を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "022520b49625106c787afebef8bee55fd2b6b84c67c38020fe825433cfe1fca2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

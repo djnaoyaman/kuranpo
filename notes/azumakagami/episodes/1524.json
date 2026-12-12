@@ -1,0 +1,283 @@
+{
+  "number": 1524,
+  "title": "将軍家の姫君の病が重くなる",
+  "sections": [
+    {
+      "date": "七月二十九日",
+      "heading": "七月二十九日",
+      "weather": "戊子",
+      "source_start": 13769,
+      "source_end": 13772,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "将軍家の<ruby>姫君<rt>ひめぎみ</rt></ruby>は夜から具合が悪くなられた。ふだんからのこととはいえ、きょうはことに危うかった。",
+          "source_ids": [
+            13769,
+            13770
+          ],
+          "source_spans": [
+            {
+              "source_id": 13769,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 13770,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>志水殿<rt>しみずどの</rt></ruby>の一件のあと、悲しみのために日ごとにやつれていらっしゃった。金をも断つほど固い絆ゆえのつらさに耐えられず、身も石となって沈むほどの思いでいられたのだろうか。",
+          "source_ids": [
+            13770,
+            13771
+          ],
+          "source_spans": [
+            {
+              "source_id": 13770,
+              "start": 8,
+              "end": 23
+            },
+            {
+              "source_id": 13771,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "人々は貞節な振る舞いだとたたえ、また、おいさめしたと記される。",
+          "source_ids": [
+            13771,
+            13772
+          ],
+          "source_spans": [
+            {
+              "source_id": 13771,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 13772,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「断金」は、金をも断つほど固い絆を表す。「沈為石」は石に寄せた比喩として読んだ。ここでの「沈為石」の典拠は確定しない。",
+    "刊本は「美諫」。傍訓にホメ、イサとある。比較本は「美談」。いさめた言葉の内容はこの日条に記されない。",
+    "七月二十九日の干支は<ruby>戊子<rt>つちのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607\">底本607コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "将軍家の<ruby>姫君<rt>ひめぎみ</rt></ruby>の病が重くなる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>五年（一一九四）七月二十九日",
+  "source_volume": 14,
+  "physical_book": 9,
+  "chapter": 4,
+  "period": "巻14・建久五年七月二十九日",
+  "date_label": "建久五年（一一九四）七月二十九日",
+  "summary": "将軍家の姫君の病がことに重くなり、記事は志水殿の一件のあとの悲しみを伝える。",
+  "source_start": 13769,
+  "source_end": 13772,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "607右71頁4〜7列を実見。廿九日戊子、姫君の不例と危急、志水殿、斷金之志と沈爲石、貞女と美諫を再照合。",
+      "target_snapshot": "versions/1524-01-before.json",
+      "target": "bf8c360fe4e94b30d447737d52141c8d62d434ad7be561022fd84760e603df19",
+      "result_snapshot": "versions/1524-01-after.json",
+      "result_sha256": "bf8c360fe4e94b30d447737d52141c8d62d434ad7be561022fd84760e603df19"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "病状、志水殿の一件の後の悲しみと二つの比喩、人々の評を三段にした。",
+      "target_snapshot": "versions/1524-02-before.json",
+      "target": "bf8c360fe4e94b30d447737d52141c8d62d434ad7be561022fd84760e603df19",
+      "result_snapshot": "versions/1524-02-after.json",
+      "result_sha256": "4fc0e2ae89a424adce6f0a8f423b31c861758b1b3b81e61910ee97e0d3d25947"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "歟を残して「のだろうか」とし、記事の推量を姫君自身の発言に改めなかった。",
+      "target_snapshot": "versions/1524-03-before.json",
+      "target": "4fc0e2ae89a424adce6f0a8f423b31c861758b1b3b81e61910ee97e0d3d25947",
+      "result_snapshot": "versions/1524-03-after.json",
+      "result_sha256": "4fc0e2ae89a424adce6f0a8f423b31c861758b1b3b81e61910ee97e0d3d25947"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "斷金と沈爲石を一つの比喩にまとめず、石とする典拠の特定は保留した。",
+      "target_snapshot": "versions/1524-04-before.json",
+      "target": "4fc0e2ae89a424adce6f0a8f423b31c861758b1b3b81e61910ee97e0d3d25947",
+      "result_snapshot": "versions/1524-04-after.json",
+      "result_sha256": "ff594a7b292b81fe86a529bef97fb995f3a41d5e2545464f1ffc3d5269514e37"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本美諫と傍訓ホメ・イサ、比較本の美談を公式注と照合し、語の違いを注に置いた。",
+      "target_snapshot": "versions/1524-05-before.json",
+      "target": "ff594a7b292b81fe86a529bef97fb995f3a41d5e2545464f1ffc3d5269514e37",
+      "result_snapshot": "versions/1524-05-after.json",
+      "result_sha256": "ff594a7b292b81fe86a529bef97fb995f3a41d5e2545464f1ffc3d5269514e37"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「危急」を「ことに危うかった」、「日を追って憔悴」を「日ごとにやつれて」と整えた。",
+      "target_snapshot": "versions/1524-06-before.json",
+      "target": "ff594a7b292b81fe86a529bef97fb995f3a41d5e2545464f1ffc3d5269514e37",
+      "result_snapshot": "versions/1524-06-after.json",
+      "result_sha256": "f70db1f9991c63802ac5d848ea056866f365c5e4d82100cc80d769a41439fade"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "姫君、志水殿の傍訓と戊子を確認した。病名、実名、関係者の具体の行動を補わない。",
+      "target_snapshot": "versions/1524-07-before.json",
+      "target": "f70db1f9991c63802ac5d848ea056866f365c5e4d82100cc80d769a41439fade",
+      "result_snapshot": "versions/1524-07-after.json",
+      "result_sha256": "3c8be5c3967f7084441700788ee5099559b4ea9c9ae148f16a3e507a892d6df0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "題は病状に絞り、比喩の読みと美諫の異同は分けて注に示した。",
+      "target_snapshot": "versions/1524-08-before.json",
+      "target": "3c8be5c3967f7084441700788ee5099559b4ea9c9ae148f16a3e507a892d6df0",
+      "result_snapshot": "versions/1524-08-after.json",
+      "result_sha256": "4f65aa7a3489830abebdecd3680caa4185c48e1c0f70b6b93e66b2b83470584e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一件の詳細、病がどうなったか、諫言が何であったかの推定を本文に加えなかった。",
+      "target_snapshot": "versions/1524-09-before.json",
+      "target": "4f65aa7a3489830abebdecd3680caa4185c48e1c0f70b6b93e66b2b83470584e",
+      "result_snapshot": "versions/1524-09-after.json",
+      "result_sha256": "73546ac4e52a37fc4295d02c537486bade6b5551783f321fc7c709a03b2b3a09"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列76字を三段で再照合し、且貞／女をつないだ。次は八月小13773、日条13774。",
+      "target_snapshot": "versions/1524-10-before.json",
+      "target": "73546ac4e52a37fc4295d02c537486bade6b5551783f321fc7c709a03b2b3a09",
+      "result_snapshot": "versions/1524-10-after.json",
+      "result_sha256": "73546ac4e52a37fc4295d02c537486bade6b5551783f321fc7c709a03b2b3a09"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "姫君",
+      "reading": "ひめぎみ",
+      "source_id": 13769,
+      "canvas": 607,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607",
+      "source_snapshot": "references/607.jpg",
+      "source_sha256": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヒメギミを確認した。",
+      "status": "confirmed",
+      "locations": "題、p-01"
+    },
+    {
+      "term": "志水殿",
+      "reading": "しみずどの",
+      "source_id": 13770,
+      "canvas": 607,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/607",
+      "source_snapshot": "references/607.jpg",
+      "source_sha256": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓シミズドノを確認した。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 13769,
+      "canvas": 607,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊子",
+      "reading": "つちのえね",
+      "source_id": 13769,
+      "canvas": 607,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "73546ac4e52a37fc4295d02c537486bade6b5551783f321fc7c709a03b2b3a09",
+  "image": {
+    "file": "1524-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "将軍家の姫君は夜に具合が悪くなられた（夜の室内の想像図）。",
+    "alt": "夜の木の廊下から御簾の切れ間を通して、小さな灯と寝具の端が見える。くらんぽ版『吾妻鏡』第1524話の挿絵",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      607
+    ],
+    "scan_sha256": {
+      "607": "289fa546a3887d7de032b44ae566feeb4d14b532fd6fc88340dfcd5570e41529"
+    },
+    "evidence_file": "1524-facsimile-review.md",
+    "evidence_sha256": "cb59e10bb1156c3aa736beaa32bdebc216d4510458ab81464ba3f2d2af6059f0",
+    "findings": "607右71頁4〜7列を実見。廿九日戊子、姫君の不例と危急、志水殿、斷金之志と沈爲石、貞女と美諫を再照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c6ba65ccc48e1f48bffa76a83e200bad27e7b00f6b31f5d5e578b35cceb1f754",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

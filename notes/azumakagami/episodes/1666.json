@@ -1,0 +1,275 @@
+{
+  "number": 1666,
+  "title": "妻を亡くした稲毛重成が出家する",
+  "sections": [
+    {
+      "date": "七月四日",
+      "heading": "七月四日",
+      "weather": "丙戌",
+      "source_start": 14638,
+      "source_end": 14640,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>稲毛<rt>いなげ</rt></ruby>三郎<ruby>重成<rt>しげなり</rt></ruby>の妻が、武蔵で亡くなった。前から病の苦しみは重く、治療を受けたが、ついには風の病に冒された。",
+          "source_ids": [
+            14638,
+            14639
+          ],
+          "source_spans": [
+            {
+              "source_id": 14638,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14639,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "重成は別れの悲しみに堪えられなかった。すっかり勇気を失い、たちまち出家したという。",
+          "source_ids": [
+            14639,
+            14640
+          ],
+          "source_spans": [
+            {
+              "source_id": 14639,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 14640,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「鵲療」は文脈に即して治療とした。「<ruby>風痾<rt>ふうあ</rt></ruby>」は当時の病の呼び方。病名や治療法の詳細は記されない。",
+    "日付は七月四日、干支は<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646\">底本646コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "妻を亡くした<ruby>稲毛<rt>いなげ</rt></ruby><ruby>重成<rt>しげなり</rt></ruby>が出家する",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）七月四日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年七月四日",
+  "date_label": "建久六年（一一九五）七月四日",
+  "summary": "武蔵で重成の妻が亡くなった。別れの悲しみに堪えられず、重成はたちまち出家したという。",
+  "source_start": 14638,
+  "source_end": 14640,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "646左43頁4〜6列を通し、稲毛三郎重成妻、他界、鵲療と風痾を確認。",
+      "target_snapshot": "versions/1666-01-before.json",
+      "target": "107b57766c7b2a0dcc4a587e0d0f80e00932509912601435eaedb8a1830a14ec",
+      "result_snapshot": "versions/1666-01-after.json",
+      "result_sha256": "107b57766c7b2a0dcc4a587e0d0f80e00932509912601435eaedb8a1830a14ec"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "死亡と病の経過を前段、重成の心持ちと出家を後段に分ける。",
+      "target_snapshot": "versions/1666-02-before.json",
+      "target": "107b57766c7b2a0dcc4a587e0d0f80e00932509912601435eaedb8a1830a14ec",
+      "result_snapshot": "versions/1666-02-after.json",
+      "result_sha256": "486629edc41124f148a86ac93d85db322e28fc74cab3baffcaaa5d94881be834"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "妻の名は記されない。妻と重成の指す人物を分けままにした。",
+      "target_snapshot": "versions/1666-03-before.json",
+      "target": "486629edc41124f148a86ac93d85db322e28fc74cab3baffcaaa5d94881be834",
+      "result_snapshot": "versions/1666-03-after.json",
+      "result_sha256": "486629edc41124f148a86ac93d85db322e28fc74cab3baffcaaa5d94881be834"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "亡くなった場所を最初に示し、後段で出家した人を重成と置いた。",
+      "target_snapshot": "versions/1666-04-before.json",
+      "target": "486629edc41124f148a86ac93d85db322e28fc74cab3baffcaaa5d94881be834",
+      "result_snapshot": "versions/1666-04-after.json",
+      "result_sha256": "d4b99c6f9b4e57a8325e2a8a7c3d291f0fc425c4966ec8243c9e065e118c3c06"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "七月四日丙戌と妻の病、前の一日の到着、六日条の区分を確認。",
+      "target_snapshot": "versions/1666-05-before.json",
+      "target": "d4b99c6f9b4e57a8325e2a8a7c3d291f0fc425c4966ec8243c9e065e118c3c06",
+      "result_snapshot": "versions/1666-05-after.json",
+      "result_sha256": "d4b99c6f9b4e57a8325e2a8a7c3d291f0fc425c4966ec8243c9e065e118c3c06"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "別れに耐えられなかったという文を一度切り、続く行動を明瞭にした。",
+      "target_snapshot": "versions/1666-06-before.json",
+      "target": "d4b99c6f9b4e57a8325e2a8a7c3d291f0fc425c4966ec8243c9e065e118c3c06",
+      "result_snapshot": "versions/1666-06-after.json",
+      "result_sha256": "d3ce7e4cecc28706d1f09a48dbc95b612c501aea7feb6cf7b0d5e547167f8fc6"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "鵲療の意味を治療とし、風痾の現代病名を知り得る範囲以上に補わない。",
+      "target_snapshot": "versions/1666-07-before.json",
+      "target": "d3ce7e4cecc28706d1f09a48dbc95b612c501aea7feb6cf7b0d5e547167f8fc6",
+      "result_snapshot": "versions/1666-07-after.json",
+      "result_sha256": "a8a0ca1571718bd6d0fe187da122ee19579a7ad76c1177820d991c06e87f977b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「忽遂」をたちまちとして出家の速さを出し、葬儀や出家後のことまで創作しない。",
+      "target_snapshot": "versions/1666-08-before.json",
+      "target": "a8a0ca1571718bd6d0fe187da122ee19579a7ad76c1177820d991c06e87f977b",
+      "result_snapshot": "versions/1666-08-after.json",
+      "result_sha256": "48c2a62afcf99a036b8e4ac7a54d85293d99402cce6a006f11dc88e857822047"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "底本三列63字と二段・伝聞の位置を通読し、挿絵の位置も最終段後と記した。",
+      "target_snapshot": "versions/1666-09-before.json",
+      "target": "48c2a62afcf99a036b8e4ac7a54d85293d99402cce6a006f11dc88e857822047",
+      "result_snapshot": "versions/1666-09-after.json",
+      "result_sha256": "9bc84064a409b15e916c1f7ae35180af625d767fefd9d076effcd94babea0473"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "妻の死の記述から病、重成の悲しみ、出家に戻る順を原文と再照合。",
+      "target_snapshot": "versions/1666-10-before.json",
+      "target": "9bc84064a409b15e916c1f7ae35180af625d767fefd9d076effcd94babea0473",
+      "result_snapshot": "versions/1666-10-after.json",
+      "result_sha256": "9bc84064a409b15e916c1f7ae35180af625d767fefd9d076effcd94babea0473"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "稲毛",
+      "reading": "いなげ",
+      "source_id": 14638,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓イナゲ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "重成",
+      "reading": "しげなり",
+      "source_id": 14638,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓シゲナリ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "風痾",
+      "reading": "ふうあ",
+      "source_id": 14639,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓フウア。",
+      "status": "confirmed",
+      "locations": "訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14638,
+      "canvas": 646,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 14638,
+      "canvas": 646,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9bc84064a409b15e916c1f7ae35180af625d767fefd9d076effcd94babea0473",
+  "image": {
+    "file": "1666-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "妻に先立たれた稲毛重成は、別れの悲しみに堪えられず出家したという（出家に寄せた想像図）。",
+    "alt": "窓から淡い光が差す板の間に、小さな数珠が置かれている。くらんぽ版『吾妻鏡』第1666話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      646
+    ],
+    "scan_sha256": {
+      "646": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d"
+    },
+    "evidence_file": "1666-facsimile-review.md",
+    "evidence_sha256": "dc9b4e5a0dcd122511ab162665f7c6ed2bc73dffab9e29701f69b88740f91c54",
+    "findings": "646左43頁4〜6列を通し、稲毛三郎重成妻、他界、鵲療と風痾を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b77b2ea6d7d71074e6f7dc821404a99cc74ad17e2147a68d9f24c100e3d2e949",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

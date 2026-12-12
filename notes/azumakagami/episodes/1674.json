@@ -1,0 +1,347 @@
+{
+  "number": 1674,
+  "title": "武蔵の政務をほめる書状が下る",
+  "sections": [
+    {
+      "date": "七月十六日",
+      "heading": "七月十六日",
+      "weather": "戊戌",
+      "source_start": 14654,
+      "source_end": 14657,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>武蔵<rt>むさし</rt></ruby>の政務について、<ruby>義信<rt>よしのぶ</rt></ruby><ruby>朝臣<rt>あそん</rt></ruby>の裁きがよく人々の望みにかなっていると頼朝は聞いた。この日、義信をほめる書状を下したという。",
+          "source_ids": [
+            14654,
+            14655
+          ],
+          "source_spans": [
+            {
+              "source_id": 14654,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14655,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "今後の<ruby>国司<rt>こくし</rt></ruby>は今回のやり方を守るように、その旨を記した<ruby>壁書<rt>へきしょ</rt></ruby>を国府の役所に置いたという。",
+          "source_ids": [
+            14655,
+            14656
+          ],
+          "source_spans": [
+            {
+              "source_id": 14655,
+              "start": 24,
+              "end": 25
+            },
+            {
+              "source_id": 14656,
+              "start": 0,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "<ruby>散位<rt>さんい</rt></ruby>の<ruby>盛時<rt>もりとき</rt></ruby>がその手配をしたという。",
+          "source_ids": [
+            14656,
+            14657
+          ],
+          "source_spans": [
+            {
+              "source_id": 14656,
+              "start": 24,
+              "end": 25
+            },
+            {
+              "source_id": 14657,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "ほめる書状は「御感御書」、国府に置かれた掲示は「壁書」と、刊本では別の語で記される。",
+    "日付は七月十六日、干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647\">底本647コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "武蔵の政務をほめる書状が下る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）七月十六日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年七月十六日",
+  "date_label": "建久六年（一一九五）七月十六日",
+  "summary": "武蔵の政務について義信をほめる書状が下った。今後の国司にも今回のやり方を守るよう掲示されたという。",
+  "source_start": 14654,
+  "source_end": 14657,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "647右44頁8〜11列。十六日戊戌、武藏國務、義信朝臣成敗、御感御書、壁書、散／位盛時を照合。",
+      "target_snapshot": "versions/1674-01-before.json",
+      "target": "a4c712ac46cb4429a91a718787d951aa97340f237b2206f29de2260f0940ac9b",
+      "result_snapshot": "versions/1674-01-after.json",
+      "result_sha256": "a4c712ac46cb4429a91a718787d951aa97340f237b2206f29de2260f0940ac9b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "称賛、後任への掲示、手配を三段に区分した。",
+      "target_snapshot": "versions/1674-02-before.json",
+      "target": "a4c712ac46cb4429a91a718787d951aa97340f237b2206f29de2260f0940ac9b",
+      "result_snapshot": "versions/1674-02-after.json",
+      "result_sha256": "f8a106cf9dad345ad4fc5488ac0d39a31d092a0f4c5568c94371ccb4d975ade4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "政務と裁きは義信、実務の奉行は散位の盛時。名前や職を入れ替えない。",
+      "target_snapshot": "versions/1674-03-before.json",
+      "target": "f8a106cf9dad345ad4fc5488ac0d39a31d092a0f4c5568c94371ccb4d975ade4",
+      "result_snapshot": "versions/1674-03-after.json",
+      "result_sha256": "f8a106cf9dad345ad4fc5488ac0d39a31d092a0f4c5568c94371ccb4d975ade4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "頼朝が民の評判を聞き、義信に書状を下した順を本文に見せる。",
+      "target_snapshot": "versions/1674-04-before.json",
+      "target": "f8a106cf9dad345ad4fc5488ac0d39a31d092a0f4c5568c94371ccb4d975ade4",
+      "result_snapshot": "versions/1674-04-after.json",
+      "result_sha256": "96acc8eed66ae5661f92a75e73f092f884b582acd71b795143e19936ebefe671"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "今日を七月十六日に対応させ、今後の国司の規定を同日以後と読む。",
+      "target_snapshot": "versions/1674-05-before.json",
+      "target": "96acc8eed66ae5661f92a75e73f092f884b582acd71b795143e19936ebefe671",
+      "result_snapshot": "versions/1674-05-after.json",
+      "result_sha256": "96acc8eed66ae5661f92a75e73f092f884b582acd71b795143e19936ebefe671"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御感御書と壁書を別の文書として読みやすい語順に整えた。",
+      "target_snapshot": "versions/1674-06-before.json",
+      "target": "96acc8eed66ae5661f92a75e73f092f884b582acd71b795143e19936ebefe671",
+      "result_snapshot": "versions/1674-06-after.json",
+      "result_sha256": "a4ffbd01b79376f2679c22025b3b2c371c82b3a2f0d78e312a7fd646ce5f329e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雅意は民の望み。成敗を処刑とせず、具体的な裁きの内容や命令文を付け足さない。",
+      "target_snapshot": "versions/1674-07-before.json",
+      "target": "a4ffbd01b79376f2679c22025b3b2c371c82b3a2f0d78e312a7fd646ce5f329e",
+      "result_snapshot": "versions/1674-07-after.json",
+      "result_sha256": "b7d39aca38a3e51b194b42159523ee5ccdfb79fcbd9968185adbe96e17aebe4e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「府庁」の場所を国府の役所と説明し、壁書と盛時の二つの云云も分けた。",
+      "target_snapshot": "versions/1674-08-before.json",
+      "target": "b7d39aca38a3e51b194b42159523ee5ccdfb79fcbd9968185adbe96e17aebe4e",
+      "result_snapshot": "versions/1674-08-after.json",
+      "result_sha256": "f0482fe48b645385b19a50c76e1e661ef13d5f7f518cb9bf18b2a259122fc1cb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "四列82字、於と散の列末を次段に割り当て、字重複がないことを読み直した。",
+      "target_snapshot": "versions/1674-09-before.json",
+      "target": "f0482fe48b645385b19a50c76e1e661ef13d5f7f518cb9bf18b2a259122fc1cb",
+      "result_snapshot": "versions/1674-09-after.json",
+      "result_sha256": "68d4fccca49c159f429298509df1a07447606436144975e8bdcaddc33285c750"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義信と盛時、称賛の書状と掲示、日付と次の十七日条の原文を再照合。",
+      "target_snapshot": "versions/1674-10-before.json",
+      "target": "68d4fccca49c159f429298509df1a07447606436144975e8bdcaddc33285c750",
+      "result_snapshot": "versions/1674-10-after.json",
+      "result_sha256": "68d4fccca49c159f429298509df1a07447606436144975e8bdcaddc33285c750"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "武蔵",
+      "reading": "むさし",
+      "source_id": 14654,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の国名と既出の採録表記。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "義信",
+      "reading": "よしのぶ",
+      "source_id": 14654,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヨシノブ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "朝臣",
+      "reading": "あそん",
+      "source_id": 14654,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "近接の六月二十一日条のアソンと称号の読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "国司",
+      "reading": "こくし",
+      "source_id": 14656,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓コクシ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "壁書",
+      "reading": "へきしょ",
+      "source_id": 14656,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ベキシヨの歴史語表記と慣用のヘキショ。",
+      "status": "confirmed",
+      "locations": "p-02・訳注"
+    },
+    {
+      "term": "散位",
+      "reading": "さんい",
+      "source_id": 14656,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "二列にわたる「散／位」とサンの傍訓、位階の用語としての読み。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "盛時",
+      "reading": "もりとき",
+      "source_id": 14657,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓モリトキ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14654,
+      "canvas": 647,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 14654,
+      "canvas": 647,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "68d4fccca49c159f429298509df1a07447606436144975e8bdcaddc33285c750",
+  "image": {
+    "file": "1674-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "先例を守るよう、教えを記した壁書を国府の役所に置いたという（壁書に寄せた想像図）。",
+    "alt": "木の壁の一角に、字の読めない明るい色の紙が見える。くらんぽ版『吾妻鏡』第1674話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      647
+    ],
+    "scan_sha256": {
+      "647": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d"
+    },
+    "evidence_file": "1674-facsimile-review.md",
+    "evidence_sha256": "9a67ba11c7583beaaa66a46dd6558563fd3b066a5d9c1ac25a2e633a04ac2fe9",
+    "findings": "647右44頁8〜11列。十六日戊戌、武藏國務、義信朝臣成敗、御感御書、壁書、散／位盛時を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c064be223e7c65da87a56469b95b6e6b8664902f8674ef4953355150da30f34f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,223 @@
+{
+  "number": 1654,
+  "title": "頼朝、六条殿へ参る",
+  "sections": [
+    {
+      "date": "六月八日",
+      "heading": "六月八日",
+      "weather": "辛酉",
+      "source_start": 14605,
+      "source_end": 14605,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "頼朝は<ruby>六条殿<rt>ろくじょうどの</rt></ruby>へ参ったという。",
+          "source_ids": [
+            14605
+          ],
+          "source_spans": [
+            {
+              "source_id": 14605,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "行き先の「六條殿」と伝聞を示す「云云」は、刊本では小字。",
+    "日付は六月八日、干支は<ruby>辛酉<rt>かのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645\">底本645コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝、六条殿へ参る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）六月八日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年六月八日",
+  "date_label": "建久六年（一一九五）六月八日",
+  "summary": "頼朝が参上した。行き先は刊本の小字に六条殿と記される。",
+  "source_start": 14605,
+  "source_end": 14605,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八日辛酉と将軍家の刻字を確認。",
+      "target_snapshot": "versions/1654-01-before.json",
+      "target": "7c92b2e91897485593a0f2c2caf79fff72ff37f6b27166e863657c3c32790670",
+      "result_snapshot": "versions/1654-01-after.json",
+      "result_sha256": "7c92b2e91897485593a0f2c2caf79fff72ff37f6b27166e863657c3c32790670"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家を頼朝とし、短い一文にする。",
+      "target_snapshot": "versions/1654-02-before.json",
+      "target": "7c92b2e91897485593a0f2c2caf79fff72ff37f6b27166e863657c3c32790670",
+      "result_snapshot": "versions/1654-02-after.json",
+      "result_sha256": "4ba244787d0662fe137aa108c37f20163c07c1149ff2aece1125f598b001b04d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "六條殿、云云は御參の小字で続く。",
+      "target_snapshot": "versions/1654-03-before.json",
+      "target": "4ba244787d0662fe137aa108c37f20163c07c1149ff2aece1125f598b001b04d",
+      "result_snapshot": "versions/1654-03-after.json",
+      "result_sha256": "4ba244787d0662fe137aa108c37f20163c07c1149ff2aece1125f598b001b04d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "行き先は訳に示し、刊本上の扱いを注で分ける。",
+      "target_snapshot": "versions/1654-04-before.json",
+      "target": "4ba244787d0662fe137aa108c37f20163c07c1149ff2aece1125f598b001b04d",
+      "result_snapshot": "versions/1654-04-after.json",
+      "result_sha256": "6832f540d8451bfee2c6a6d597ba6fae93ac6dca891913847383e3096d72433f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "同施設は前の五月二十三日条にも出る。",
+      "target_snapshot": "versions/1654-05-before.json",
+      "target": "6832f540d8451bfee2c6a6d597ba6fae93ac6dca891913847383e3096d72433f",
+      "result_snapshot": "versions/1654-05-after.json",
+      "result_sha256": "6832f540d8451bfee2c6a6d597ba6fae93ac6dca891913847383e3096d72433f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "今回の参上の用件や対面者は補わない。",
+      "target_snapshot": "versions/1654-06-before.json",
+      "target": "6832f540d8451bfee2c6a6d597ba6fae93ac6dca891913847383e3096d72433f",
+      "result_snapshot": "versions/1654-06-after.json",
+      "result_sha256": "56e4b6ff7b3fa7f2dae0accedac22ed2925964a3cfdfdd1973d2a65a34fe70c7"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "御參の敬意の方向を誤らない。",
+      "target_snapshot": "versions/1654-07-before.json",
+      "target": "56e4b6ff7b3fa7f2dae0accedac22ed2925964a3cfdfdd1973d2a65a34fe70c7",
+      "result_snapshot": "versions/1654-07-after.json",
+      "result_sha256": "bd307dee899cb3a2dc68a1ebd048b81cfbba0bd3d82b1ec8e219468ac7efaf26"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伝聞を文末に置いて地名と切り離さない。",
+      "target_snapshot": "versions/1654-08-before.json",
+      "target": "bd307dee899cb3a2dc68a1ebd048b81cfbba0bd3d82b1ec8e219468ac7efaf26",
+      "result_snapshot": "versions/1654-08-after.json",
+      "result_sha256": "f47ea9a603fb3037a1fdd51e6610c64e6b2b53849c2a0e4c06e62fc3a33b8284"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一列19字が次の十三日条と独立していることを確認。",
+      "target_snapshot": "versions/1654-09-before.json",
+      "target": "f47ea9a603fb3037a1fdd51e6610c64e6b2b53849c2a0e4c06e62fc3a33b8284",
+      "result_snapshot": "versions/1654-09-after.json",
+      "result_sha256": "85ee006f9836bb9c1d7253a991fa7c6eb8617601bd595c9933630a68048e07d3"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日付、読み、ひとつの段落と原文の対応を校正。",
+      "target_snapshot": "versions/1654-10-before.json",
+      "target": "85ee006f9836bb9c1d7253a991fa7c6eb8617601bd595c9933630a68048e07d3",
+      "result_snapshot": "versions/1654-10-after.json",
+      "result_sha256": "85ee006f9836bb9c1d7253a991fa7c6eb8617601bd595c9933630a68048e07d3"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "六条殿",
+      "reading": "ろくじょうどの",
+      "source_id": 14605,
+      "canvas": 645,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645",
+      "source_snapshot": "references/645.jpg",
+      "source_sha256": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本小字六條殿とドノの傍訓、五月同名施設の既出例。",
+      "status": "confirmed",
+      "locations": "題・p-01・訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14605,
+      "canvas": 645,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛酉",
+      "reading": "かのととり",
+      "source_id": 14605,
+      "canvas": 645,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "85ee006f9836bb9c1d7253a991fa7c6eb8617601bd595c9933630a68048e07d3",
+  "image": {
+    "file": "1654-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼朝は六条殿へ参ったと伝わる（六条殿への訪れに寄せた想像図）。",
+    "alt": "枝の向こうの低い塀の先に、木造の屋根が見える。くらんぽ版『吾妻鏡』第1654話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      645
+    ],
+    "scan_sha256": {
+      "645": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f"
+    },
+    "evidence_file": "1654-facsimile-review.md",
+    "evidence_sha256": "a1e57e37b78a1f99f41da41733067ebf09e85f21fc206d80e14a2e0707675f27",
+    "findings": "八日辛酉と将軍家の刻字を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "da0d22d459ac4c0b2d68d95f5387e2585a6794f5467861297df71ca75d1032dc",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

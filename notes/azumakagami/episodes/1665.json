@@ -1,0 +1,327 @@
+{
+  "number": 1665,
+  "title": "遠江の橋下で国の政務や裁きを調べる",
+  "sections": [
+    {
+      "date": "七月二日",
+      "heading": "七月二日",
+      "weather": "甲申",
+      "source_start": 14635,
+      "source_end": 14637,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>遠江<rt>とおとうみ</rt></ruby>の<ruby>橋下<rt>はしもと</rt></ruby>の宿には、この国の<ruby>在庁<rt>ざいちょう</rt></ruby>や<ruby>守護<rt>しゅご</rt></ruby>の<ruby>沙汰<rt>さた</rt></ruby>を取り扱う人々が、前もって集まっていた。",
+          "source_ids": [
+            14635,
+            14636
+          ],
+          "source_spans": [
+            {
+              "source_id": 14635,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14636,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>義定<rt>よしさだ</rt></ruby><ruby>朝臣<rt>あそん</rt></ruby>のあと、国の政務や裁きなどが公正に行われていたか、頼朝は一部の件を尋ね、処理したという。",
+          "source_ids": [
+            14636,
+            14637
+          ],
+          "source_spans": [
+            {
+              "source_id": 14636,
+              "start": 8,
+              "end": 23
+            },
+            {
+              "source_id": 14637,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「清濁」は、行いの公正さについての記述。「検断」は裁きの働きを指す。「義定朝臣之後」がどの出来事の後を指すか、この条では詳述しない。",
+    "日付は七月二日、干支は<ruby>甲申<rt>きのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646\">底本646コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>遠江<rt>とおとうみ</rt></ruby>の<ruby>橋下<rt>はしもと</rt></ruby>で国の政務や裁きを調べる",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）七月二日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年七月二日",
+  "date_label": "建久六年（一一九五）七月二日",
+  "summary": "遠江の橋下の宿で、頼朝は先に集まっていた在庁や守護の担当者らに、政務や裁きについて尋ねたという。",
+  "source_start": 14635,
+  "source_end": 14637,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "646左43頁1〜3列。二日甲申、橋下驛、在廳と守護沙汰人、清濁・成敗・云云を照合。",
+      "target_snapshot": "versions/1665-01-before.json",
+      "target": "090e0cf21931b0440052c2022f54132280b0f51d0efa0b5a7023de6d71ea1f8d",
+      "result_snapshot": "versions/1665-01-after.json",
+      "result_sha256": "090e0cf21931b0440052c2022f54132280b0f51d0efa0b5a7023de6d71ea1f8d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "集まっていた人々を一段、後の政務と裁きについての調査を次段とした。",
+      "target_snapshot": "versions/1665-02-before.json",
+      "target": "090e0cf21931b0440052c2022f54132280b0f51d0efa0b5a7023de6d71ea1f8d",
+      "result_snapshot": "versions/1665-02-after.json",
+      "result_sha256": "33f86fbdb05acaa18b9cedc29c2720931a18325bbf3116e10283ec00b825eb28"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "義定朝臣の名と称号を保ち、義定本人を集会の参加者に加えない。",
+      "target_snapshot": "versions/1665-03-before.json",
+      "target": "33f86fbdb05acaa18b9cedc29c2720931a18325bbf3116e10283ec00b825eb28",
+      "result_snapshot": "versions/1665-03-after.json",
+      "result_sha256": "33f86fbdb05acaa18b9cedc29c2720931a18325bbf3116e10283ec00b825eb28"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "在庁と守護の担当層を先の段に置き、調査した者は前後の文脈で頼朝とした。",
+      "target_snapshot": "versions/1665-04-before.json",
+      "target": "33f86fbdb05acaa18b9cedc29c2720931a18325bbf3116e10283ec00b825eb28",
+      "result_snapshot": "versions/1665-04-after.json",
+      "result_sha256": "853f0b024968c83b5d4967439add8c02dcc70356f4614fba3698f6b9541358ea"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "七月二日、前話の一日と次の四日を区分。聊を一部とし、件数は具体化しない。",
+      "target_snapshot": "versions/1665-05-before.json",
+      "target": "853f0b024968c83b5d4967439add8c02dcc70356f4614fba3698f6b9541358ea",
+      "result_snapshot": "versions/1665-05-after.json",
+      "result_sha256": "853f0b024968c83b5d4967439add8c02dcc70356f4614fba3698f6b9541358ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "問いと処理を簡潔にして、調べた結果や処分を付け加えない。",
+      "target_snapshot": "versions/1665-06-before.json",
+      "target": "853f0b024968c83b5d4967439add8c02dcc70356f4614fba3698f6b9541358ea",
+      "result_snapshot": "versions/1665-06-after.json",
+      "result_sha256": "c6ff78a1b2cfa39f28e9acb71e308deb88f2a140f9b5ccb7323412dcd0feef5a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "清濁は政務・検断の公正さの問い。成敗を処刑と訳さず、この条の範囲で事件の処理とした。",
+      "target_snapshot": "versions/1665-07-before.json",
+      "target": "c6ff78a1b2cfa39f28e9acb71e308deb88f2a140f9b5ccb7323412dcd0feef5a",
+      "result_snapshot": "versions/1665-07-after.json",
+      "result_sha256": "6265e1842bee7f996909f2b253d5eb0ca76dcf8555246ed642746dbc994907a4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本文にある時の区切りを維持。義定の来歴・事件はこの日の話に持ち込まない。",
+      "target_snapshot": "versions/1665-08-before.json",
+      "target": "6265e1842bee7f996909f2b253d5eb0ca76dcf8555246ed642746dbc994907a4",
+      "result_snapshot": "versions/1665-08-after.json",
+      "result_sha256": "ff3c470acc59b4c2b0045048189bb9e01c9ea803d79776b4571b1be0f74a9aab"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "橋下・在庁・義定の傍訓を確認し、三列61字と二段の接続を通読。",
+      "target_snapshot": "versions/1665-09-before.json",
+      "target": "ff3c470acc59b4c2b0045048189bb9e01c9ea803d79776b4571b1be0f74a9aab",
+      "result_snapshot": "versions/1665-09-after.json",
+      "result_sha256": "55b73f2742c34a429d807e523b723d974271475cc64b89da351fcb0cc308723c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原文と二段、地名読み、次日条四日丙戌との独立を再確認。",
+      "target_snapshot": "versions/1665-10-before.json",
+      "target": "55b73f2742c34a429d807e523b723d974271475cc64b89da351fcb0cc308723c",
+      "result_snapshot": "versions/1665-10-after.json",
+      "result_sha256": "55b73f2742c34a429d807e523b723d974271475cc64b89da351fcb0cc308723c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "遠江",
+      "reading": "とおとうみ",
+      "source_id": 14635,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の国名と既出の遠江国の採録。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "橋下",
+      "reading": "はしもと",
+      "source_id": 14635,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該行の傍訓ハシモト。字面から「はしした」と推測しない。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "在庁",
+      "reading": "ざいちょう",
+      "source_id": 14635,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本傍訓ザイチヤウの現代仮名。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "守護",
+      "reading": "しゅご",
+      "source_id": 14635,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "傍訓シユゴ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "沙汰",
+      "reading": "さた",
+      "source_id": 14636,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の沙汰と既出語義・読み。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義定",
+      "reading": "よしさだ",
+      "source_id": 14636,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本の傍訓ヨシサダ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "朝臣",
+      "reading": "あそん",
+      "source_id": 14636,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本の傍訓アソン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14635,
+      "canvas": 646,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲申",
+      "reading": "きのえさる",
+      "source_id": 14635,
+      "canvas": 646,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "55b73f2742c34a429d807e523b723d974271475cc64b89da351fcb0cc308723c",
+  "image": {
+    "file": "1665-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "頼朝は遠江の橋下の宿で、国の政務や裁きの一部について尋ね、処理したという（政務に寄せた想像図）。",
+    "alt": "板の間に、物の載っていない低い木の台が置かれている。くらんぽ版『吾妻鏡』第1665話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      646
+    ],
+    "scan_sha256": {
+      "646": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d"
+    },
+    "evidence_file": "1665-facsimile-review.md",
+    "evidence_sha256": "ebcbff402e0a64246f084a95f5832f9969a16ae91139031ab247865d32808688",
+    "findings": "646左43頁1〜3列。二日甲申、橋下驛、在廳と守護沙汰人、清濁・成敗・云云を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8aa85e62aef415c3c3e37fa81103ca60f35042762e15cb56731f1e330200fa91",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

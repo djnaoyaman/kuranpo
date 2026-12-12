@@ -1,0 +1,316 @@
+{
+  "number": 1670,
+  "title": "北条殿と江間殿が伊豆へ下る",
+  "sections": [
+    {
+      "date": "七月十日",
+      "heading": "七月十日",
+      "weather": "壬辰",
+      "source_start": 14646,
+      "source_end": 14648,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>北条殿<rt>ほうじょうどの</rt></ruby>と<ruby>江間殿<rt>えまどの</rt></ruby>は伊豆へ下られた。<ruby>軽服<rt>けいふく</rt></ruby>のためである。",
+          "source_ids": [
+            14646,
+            14647
+          ],
+          "source_spans": [
+            {
+              "source_id": 14646,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14647,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "今回の<ruby>上洛<rt>じょうらく</rt></ruby>にお供した<ruby>御家人<rt>ごけにん</rt></ruby>たちも、多くは<ruby>暇<rt>いとま</rt></ruby>をもらい、それぞれの国へ帰ったという。",
+          "source_ids": [
+            14647,
+            14648
+          ],
+          "source_spans": [
+            {
+              "source_id": 14647,
+              "start": 3,
+              "end": 22
+            },
+            {
+              "source_id": 14648,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "七月十二日条はこの版面にはなく、公式翻刻の校異は別巻を参照する。附載の40297〜40298列は日付備考で建久六年七月十二日とされる。",
+    "「軽服」は服喪の区分の名。日付は七月十日、干支は<ruby>壬辰<rt>みずのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646\">底本646コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647\">底本647コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>北条殿<rt>ほうじょうどの</rt></ruby>と<ruby>江間殿<rt>えまどの</rt></ruby>が伊豆へ下る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）七月十日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年七月十日",
+  "date_label": "建久六年（一一九五）七月十日",
+  "summary": "北条殿と江間殿が軽服のため伊豆へ下り、上洛に付き従った御家人たちも多くが帰国したという。",
+  "source_start": 14646,
+  "source_end": 14648,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "646左43頁12列から647右44頁1・2列。十日壬辰、北條殿、江間殿、伊豆、輕服をまたぐ位置を確認。",
+      "target_snapshot": "versions/1670-01-before.json",
+      "target": "a7b1d710439b41a6dd46158c69623459c3cbb369f4fe4a786a5469f352a124ea",
+      "result_snapshot": "versions/1670-01-after.json",
+      "result_sha256": "a7b1d710439b41a6dd46158c69623459c3cbb369f4fe4a786a5469f352a124ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二人の下向と、上洛に供奉した人々の帰国を別段とした。",
+      "target_snapshot": "versions/1670-02-before.json",
+      "target": "a7b1d710439b41a6dd46158c69623459c3cbb369f4fe4a786a5469f352a124ea",
+      "result_snapshot": "versions/1670-02-after.json",
+      "result_sha256": "a375a03050b9c4c2007f2473c07a94da3a673fb72386eb4834041ddddad9e51a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "北條殿と江間殿の呼称を本文どおり残し、御家人を別の集団として書いた。",
+      "target_snapshot": "versions/1670-03-before.json",
+      "target": "a375a03050b9c4c2007f2473c07a94da3a673fb72386eb4834041ddddad9e51a",
+      "result_snapshot": "versions/1670-03-after.json",
+      "result_sha256": "a375a03050b9c4c2007f2473c07a94da3a673fb72386eb4834041ddddad9e51a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「身暇」を日常語の暇にし、帰国を命令されたものとしない。",
+      "target_snapshot": "versions/1670-04-before.json",
+      "target": "a375a03050b9c4c2007f2473c07a94da3a673fb72386eb4834041ddddad9e51a",
+      "result_snapshot": "versions/1670-04-after.json",
+      "result_sha256": "e6a6118f899afcd6ec07c4e73d85168ec8a7964d45ab6e7afd02e5aac804570e"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "七月十日から同巻版面の次は十三日。比較の十二日を別扱いにした。",
+      "target_snapshot": "versions/1670-05-before.json",
+      "target": "e6a6118f899afcd6ec07c4e73d85168ec8a7964d45ab6e7afd02e5aac804570e",
+      "result_snapshot": "versions/1670-05-after.json",
+      "result_sha256": "e6a6118f899afcd6ec07c4e73d85168ec8a7964d45ab6e7afd02e5aac804570e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "軽服を最初の行為の理由として同段に置き、次段へ範囲を広げない。",
+      "target_snapshot": "versions/1670-06-before.json",
+      "target": "e6a6118f899afcd6ec07c4e73d85168ec8a7964d45ab6e7afd02e5aac804570e",
+      "result_snapshot": "versions/1670-06-after.json",
+      "result_sha256": "25cbe1e4dd11df55fc1cbba53fa3b6474497b71c82a5a255bfeb8610bc604d57"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "「多」は多数であり全員ではない。本文の「之」は続く帰国の読みを確かめた。",
+      "target_snapshot": "versions/1670-07-before.json",
+      "target": "25cbe1e4dd11df55fc1cbba53fa3b6474497b71c82a5a255bfeb8610bc604d57",
+      "result_snapshot": "versions/1670-07-after.json",
+      "result_sha256": "b27f4f42c370574a641eee0bfbb2d0e32eea7c9a577def94fae576911a142305"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "公式翻刻14648備考と附載40297〜40298を照合し、現存版面と別巻参照を訳注で区分。",
+      "target_snapshot": "versions/1670-08-before.json",
+      "target": "b27f4f42c370574a641eee0bfbb2d0e32eea7c9a577def94fae576911a142305",
+      "result_snapshot": "versions/1670-08-after.json",
+      "result_sha256": "0e107226a5cec407f02fb5aa6a712f6360917130b6249c8194d7f3b6545f9d55"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "三列52字、二つの行動と年月日、別巻の注を通読。",
+      "target_snapshot": "versions/1670-09-before.json",
+      "target": "0e107226a5cec407f02fb5aa6a712f6360917130b6249c8194d7f3b6545f9d55",
+      "result_snapshot": "versions/1670-09-after.json",
+      "result_sha256": "263521619f6311c93e6a90a32c07798a2a7a14ba27b5ec0afa6ee54c8b2f683a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "軽服之故也と又の境、御家人と帰国の数の範囲、伝聞・次条を再確認。",
+      "target_snapshot": "versions/1670-10-before.json",
+      "target": "263521619f6311c93e6a90a32c07798a2a7a14ba27b5ec0afa6ee54c8b2f683a",
+      "result_snapshot": "versions/1670-10-after.json",
+      "result_sha256": "263521619f6311c93e6a90a32c07798a2a7a14ba27b5ec0afa6ee54c8b2f683a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "北条殿",
+      "reading": "ほうじょうどの",
+      "source_id": 14646,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の北條の地名・殿の傍訓ドノ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "江間殿",
+      "reading": "えまどの",
+      "source_id": 14646,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓エマドノ。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "軽服",
+      "reading": "けいふく",
+      "source_id": 14646,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓ケイフク。",
+      "status": "confirmed",
+      "locations": "p-01・訳注"
+    },
+    {
+      "term": "上洛",
+      "reading": "じょうらく",
+      "source_id": 14647,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "本文の御上洛と歴史語の慣用読み。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 14647,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の固定的な身分呼称と傍訓ケ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "暇",
+      "reading": "いとま",
+      "source_id": 14648,
+      "canvas": 647,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/647",
+      "source_snapshot": "references/647.jpg",
+      "source_sha256": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓イトマ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14646,
+      "canvas": 646,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬辰",
+      "reading": "みずのえたつ",
+      "source_id": 14646,
+      "canvas": 646,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "263521619f6311c93e6a90a32c07798a2a7a14ba27b5ec0afa6ee54c8b2f683a",
+  "image": {
+    "file": "1670-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "北条殿と江間殿は軽服のため伊豆へ下られた。一方、御家人の多くはそれぞれの国へ帰ったという（旅路に寄せた想像図）。",
+    "alt": "草の間の道が斜面を下り、遠くに低い丘が重なる。くらんぽ版『吾妻鏡』第1670話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      646,
+      647
+    ],
+    "scan_sha256": {
+      "646": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "647": "7dd7ea2c23743105be33823b82e3c46fd942df708f4af1a94c555788db3b692d"
+    },
+    "evidence_file": "1670-facsimile-review.md",
+    "evidence_sha256": "cb8660104b04db0b7eb739f13582f4d9e5fd2cac002ebbbbe40d645d75aa34de",
+    "findings": "646左43頁12列から647右44頁1・2列。十日壬辰、北條殿、江間殿、伊豆、輕服をまたぐ位置を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3b3f43c520058262c68d54838156fdeeab5412fab1d6b47b162c9dd67c794797",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

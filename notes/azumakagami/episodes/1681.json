@@ -1,0 +1,282 @@
+{
+  "number": 1681,
+  "title": "浜御所で笠懸と管弦を楽しむ",
+  "sections": [
+    {
+      "date": "七月二十九日",
+      "heading": "七月二十九日",
+      "weather": "辛亥",
+      "source_start": 14682,
+      "source_end": 14683,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "朝早く、頼朝は<ruby>浜御所<rt>はまごしょ</rt></ruby>へ移り、遊びを催した。一日を通して<ruby>笠懸<rt>かさがけ</rt></ruby>などがあった。",
+          "source_ids": [
+            14682,
+            14683
+          ],
+          "source_spans": [
+            {
+              "source_id": 14682,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 14683,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "また<ruby>管弦<rt>かんげん</rt></ruby>の見事な曲を聞いた。<ruby>北条殿<rt>ほうじょうどの</rt></ruby>がこの催しを取り仕切ったという。",
+          "source_ids": [
+            14683
+          ],
+          "source_spans": [
+            {
+              "source_id": 14683,
+              "start": 4,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刻字は「早且」。公式標準は校訂して「早旦」とし、刊本傍訓サウタンと合わせて「朝早く」と訳した。",
+    "日付は七月二十九日、干支は<ruby>辛亥<rt>かのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/648\">底本648コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>浜御所<rt>はまごしょ</rt></ruby>で<ruby>笠懸<rt>かさがけ</rt></ruby>と<ruby>管弦<rt>かんげん</rt></ruby>を楽しむ",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）七月二十九日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年七月二十九日",
+  "date_label": "建久六年（一一九五）七月二十九日",
+  "summary": "頼朝は朝早く浜御所に移り、笠懸と管弦を楽しんだ。北条殿が取り仕切ったという。",
+  "source_start": 14682,
+  "source_end": 14683,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "648右頁末と左頁頭。廿九日辛亥、早且渡御濱御所、笠懸、管絃を通して照合。",
+      "target_snapshot": "versions/1681-01-before.json",
+      "target": "72b03899ef3d3b0c5d7a6c374ff5ec82db2d81d0a2e8f232769275c3b1378e43",
+      "result_snapshot": "versions/1681-01-after.json",
+      "result_sha256": "72b03899ef3d3b0c5d7a6c374ff5ec82db2d81d0a2e8f232769275c3b1378e43"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "渡御と笠懸を第一段、またから後を第二段に置く。",
+      "target_snapshot": "versions/1681-02-before.json",
+      "target": "72b03899ef3d3b0c5d7a6c374ff5ec82db2d81d0a2e8f232769275c3b1378e43",
+      "result_snapshot": "versions/1681-02-after.json",
+      "result_sha256": "4e06bfaa0a38b6464767ad8df63173589841ba382b141f67838d8c31f211c8cf"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "聞いた側は頼朝、経営した側は北条殿。楽人は名を補わない。",
+      "target_snapshot": "versions/1681-03-before.json",
+      "target": "4e06bfaa0a38b6464767ad8df63173589841ba382b141f67838d8c31f211c8cf",
+      "result_snapshot": "versions/1681-03-after.json",
+      "result_sha256": "4e06bfaa0a38b6464767ad8df63173589841ba382b141f67838d8c31f211c8cf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "浜御所へ移ったこととそこでの遊びを切り分ける。",
+      "target_snapshot": "versions/1681-04-before.json",
+      "target": "4e06bfaa0a38b6464767ad8df63173589841ba382b141f67838d8c31f211c8cf",
+      "result_snapshot": "versions/1681-04-after.json",
+      "result_sha256": "300e54fb9f7e7320f6cb7e94deddfa00f95dc73d9016eca2e3c20fb758375f32"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "七月二十九日と次の八月小を別扱いにする。",
+      "target_snapshot": "versions/1681-05-before.json",
+      "target": "300e54fb9f7e7320f6cb7e94deddfa00f95dc73d9016eca2e3c20fb758375f32",
+      "result_snapshot": "versions/1681-05-after.json",
+      "result_sha256": "300e54fb9f7e7320f6cb7e94deddfa00f95dc73d9016eca2e3c20fb758375f32"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "終日を一日を通してと訳し、管弦の時間帯は補わない。",
+      "target_snapshot": "versions/1681-06-before.json",
+      "target": "300e54fb9f7e7320f6cb7e94deddfa00f95dc73d9016eca2e3c20fb758375f32",
+      "result_snapshot": "versions/1681-06-after.json",
+      "result_sha256": "c009effabc6cc9dc597f41f17f3fd57985ee9a6ea70b7de29ea0eca444dd536f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "刊本早且と標準早旦を分ける。動詞「聞食」と経営の意味を確かめた。",
+      "target_snapshot": "versions/1681-07-before.json",
+      "target": "c009effabc6cc9dc597f41f17f3fd57985ee9a6ea70b7de29ea0eca444dd536f",
+      "result_snapshot": "versions/1681-07-after.json",
+      "result_sha256": "c1d54319f615efaa8b2a11c5472e1763fbfc00dfcecbcacf79ca84a225c662c1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "曲の具体名や音色、景色を添えず、手配の伝聞で閉じる。",
+      "target_snapshot": "versions/1681-08-before.json",
+      "target": "c1d54319f615efaa8b2a11c5472e1763fbfc00dfcecbcacf79ca84a225c662c1",
+      "result_snapshot": "versions/1681-08-after.json",
+      "result_sha256": "9cb6537a23c8c62e6d423305620cb58310aeb02a691c4ec63fd364e83bfe5594"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "二列42字、笠懸と管弦の語順、段のアンカーを通読。",
+      "target_snapshot": "versions/1681-09-before.json",
+      "target": "9cb6537a23c8c62e6d423305620cb58310aeb02a691c4ec63fd364e83bfe5594",
+      "result_snapshot": "versions/1681-09-after.json",
+      "result_sha256": "ba2c6f14207776cee6c3a22e620823e9aa6eba203fb2007a6953a5a70da69842"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "八月小の前で閉じること、校訂語を刊本文字へ混ぜていないことを再照合。",
+      "target_snapshot": "versions/1681-10-before.json",
+      "target": "ba2c6f14207776cee6c3a22e620823e9aa6eba203fb2007a6953a5a70da69842",
+      "result_snapshot": "versions/1681-10-after.json",
+      "result_sha256": "ba2c6f14207776cee6c3a22e620823e9aa6eba203fb2007a6953a5a70da69842"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "浜御所",
+      "reading": "はまごしょ",
+      "source_id": 14682,
+      "canvas": 648,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/648",
+      "source_snapshot": "references/648.jpg",
+      "source_sha256": "0130b79d5cdcdb20a1b756cc7ceaedc329e077cbb04277288c425d7244c87723",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の浜・所にハマ・シヨの傍訓。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "笠懸",
+      "reading": "かさがけ",
+      "source_id": 14683,
+      "canvas": 648,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/648",
+      "source_snapshot": "references/648.jpg",
+      "source_sha256": "0130b79d5cdcdb20a1b756cc7ceaedc329e077cbb04277288c425d7244c87723",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓カサカケに対応する武芸名。",
+      "status": "confirmed",
+      "locations": "題・p-01"
+    },
+    {
+      "term": "管弦",
+      "reading": "かんげん",
+      "source_id": 14683,
+      "canvas": 648,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/648",
+      "source_snapshot": "references/648.jpg",
+      "source_sha256": "0130b79d5cdcdb20a1b756cc7ceaedc329e077cbb04277288c425d7244c87723",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓クワゲンと管絃の文字。",
+      "status": "confirmed",
+      "locations": "題・p-02"
+    },
+    {
+      "term": "北条殿",
+      "reading": "ほうじょうどの",
+      "source_id": 14683,
+      "canvas": 648,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/648",
+      "source_snapshot": "references/648.jpg",
+      "source_sha256": "0130b79d5cdcdb20a1b756cc7ceaedc329e077cbb04277288c425d7244c87723",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の殿の傍訓ドノと七月十日条の同名。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14682,
+      "canvas": 648,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛亥",
+      "reading": "かのとい",
+      "source_id": 14682,
+      "canvas": 648,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ba2c6f14207776cee6c3a22e620823e9aa6eba203fb2007a6953a5a70da69842",
+  "image": {
+    "file": "1681-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "浜御所では笠懸のほか、管弦の曲も楽しまれた。北条殿が取り仕切ったという（管弦に寄せた想像図）。",
+    "alt": "木の縁に、丸みのある胴と細い柄を持つ弦楽器が置かれている。くらんぽ版『吾妻鏡』第1681話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      648
+    ],
+    "scan_sha256": {
+      "648": "0130b79d5cdcdb20a1b756cc7ceaedc329e077cbb04277288c425d7244c87723"
+    },
+    "evidence_file": "1681-facsimile-review.md",
+    "evidence_sha256": "64a824386582a0d17074bf520c68f8547ff64e58f796350da69159f11c6aad74",
+    "findings": "648右頁末と左頁頭。廿九日辛亥、早且渡御濱御所、笠懸、管絃を通して照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f28fe59c6b5563de759ba588af80468989f78c01a17280568669bc98d7bbfa05",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

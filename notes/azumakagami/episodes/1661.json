@@ -1,0 +1,408 @@
+{
+  "number": 1661,
+  "title": "雨がときどき降るなか、頼朝が関東へ下る",
+  "sections": [
+    {
+      "date": "六月二十五日",
+      "heading": "六月二十五日",
+      "weather": "戊寅",
+      "source_start": 14620,
+      "source_end": 14624,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "ときどき雨が降った。頼朝は関東へ下った。供の人々は京に入ったときと同じだった。",
+          "source_ids": [
+            14620,
+            14621
+          ],
+          "source_spans": [
+            {
+              "source_id": 14620,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 14621,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "ただし、<ruby>畿内<rt>きない</rt></ruby>や<ruby>西海<rt>さいかい</rt></ruby>のあいだでは、おもだった人々が大勢供をしたという。",
+          "source_ids": [
+            14621,
+            14622
+          ],
+          "source_spans": [
+            {
+              "source_id": 14621,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "source_id": 14622,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "また、中納言<ruby>律師<rt>りっし</rt></ruby>の<ruby>忠快<rt>ちゅうかい</rt></ruby>（<ruby>門脇<rt>かどわき</rt></ruby>中納言<ruby>教盛<rt>のりもり</rt></ruby>卿の子）、中納言<ruby>禅師<rt>ぜんじ</rt></ruby>の<ruby>増盛<rt>そうじょう</rt></ruby>（新中納言<ruby>知盛<rt>とももり</rt></ruby>卿の子）らと、前美濃守<ruby>則清<rt>のりきよ</rt></ruby>の子息を同行させたという。みな平氏の<ruby>縁坐<rt>えんざ</rt></ruby>とされた人々だった。",
+          "source_ids": [
+            14622,
+            14623,
+            14624
+          ],
+          "source_spans": [
+            {
+              "source_id": 14622,
+              "start": 10,
+              "end": 31
+            },
+            {
+              "source_id": 14623,
+              "start": 0,
+              "end": 28
+            },
+            {
+              "source_id": 14624,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二人の父を記す「門脇中納言教盛卿子」「新中納言知盛卿息」はそれぞれ刊本の小字。刊本は「等前美濃守則清子息」と続き、比較欄には「并」を含む本文が挙がる。",
+    "「縁坐」は、罪とされた人との関わりにより処分の対象となること。",
+    "日付は六月二十五日、干支は<ruby>戊寅<rt>つちのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645\">底本645コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646\">底本646コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "雨がときどき降るなか、頼朝が関東へ下る",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）六月二十五日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年六月二十五日",
+  "date_label": "建久六年（一一九五）六月二十五日",
+  "summary": "頼朝は雨のなか関東へ向かった。入洛時と同じ供のほか、平氏の縁坐とされる人々も連れ立ったという。",
+  "source_start": 14620,
+  "source_end": 14624,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "645左41頁10〜12列、646右42頁1・2列。廿五日戊寅、雨、供奉、畿内西海と新たな同行者を照合。",
+      "target_snapshot": "versions/1661-01-before.json",
+      "target": "84c5bf62e13c7e05a7c3a63d2700197bcf0be21da9a9b56ae03b165a2bdd3613",
+      "result_snapshot": "versions/1661-01-after.json",
+      "result_sha256": "84c5bf62e13c7e05a7c3a63d2700197bcf0be21da9a9b56ae03b165a2bdd3613"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "本隊の出立、各地の扈従、忠快らの同行の順に三段とした。",
+      "target_snapshot": "versions/1661-02-before.json",
+      "target": "84c5bf62e13c7e05a7c3a63d2700197bcf0be21da9a9b56ae03b165a2bdd3613",
+      "result_snapshot": "versions/1661-02-after.json",
+      "result_sha256": "c85f821585f85d0b0d247a29e4cb24d7a3f64ea742fad1593b6de55418786355"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "教盛は忠快の父、知盛は増盛の父。小字二つを父の官称付きでそれぞれ本文の同じ文の内に置く。",
+      "target_snapshot": "versions/1661-03-before.json",
+      "target": "c85f821585f85d0b0d247a29e4cb24d7a3f64ea742fad1593b6de55418786355",
+      "result_snapshot": "versions/1661-03-after.json",
+      "result_sha256": "c85f821585f85d0b0d247a29e4cb24d7a3f64ea742fad1593b6de55418786355"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "入洛時の人数を参照する供と、それ以外に大勢が従った説明が分かるようにする。",
+      "target_snapshot": "versions/1661-04-before.json",
+      "target": "c85f821585f85d0b0d247a29e4cb24d7a3f64ea742fad1593b6de55418786355",
+      "result_snapshot": "versions/1661-04-after.json",
+      "result_sha256": "b7e93f8c245075096e634fef7ece883521b35d62e9a2cb52aa0a368287c96075"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "日条本文の戊寅を確認。公式傍訓欄のツチノトという表記は本文の戊と区別し、NDL表から戊の読みを採用。",
+      "target_snapshot": "versions/1661-05-before.json",
+      "target": "b7e93f8c245075096e634fef7ece883521b35d62e9a2cb52aa0a368287c96075",
+      "result_snapshot": "versions/1661-05-after.json",
+      "result_sha256": "b7e93f8c245075096e634fef7ece883521b35d62e9a2cb52aa0a368287c96075"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "雨の一文を置き、出立と供の説明を読み分けられるよう二文に切った。",
+      "target_snapshot": "versions/1661-06-before.json",
+      "target": "b7e93f8c245075096e634fef7ece883521b35d62e9a2cb52aa0a368287c96075",
+      "result_snapshot": "versions/1661-06-after.json",
+      "result_sha256": "ab78365e5d50dfbd1c3321833c8a4dcde2753bf2bdbad7f393e7413ac38650e5"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "列をまたぐ中納言禪師と「等前美濃守」および比較欄の「并」を分ける。前美濃守則清本人でなく子息が列挙される。",
+      "target_snapshot": "versions/1661-07-before.json",
+      "target": "ab78365e5d50dfbd1c3321833c8a4dcde2753bf2bdbad7f393e7413ac38650e5",
+      "result_snapshot": "versions/1661-07-after.json",
+      "result_sha256": "aada7d66dfbed56d7d6008f09e5712a029f586c0e9e5df38bb19cf34b0e2d952"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "縁坐の意味を短い訳注に出す。本文では具体的な罪状や身柄の扱いまで決めない。",
+      "target_snapshot": "versions/1661-08-before.json",
+      "target": "aada7d66dfbed56d7d6008f09e5712a029f586c0e9e5df38bb19cf34b0e2d952",
+      "result_snapshot": "versions/1661-08-after.json",
+      "result_sha256": "3f2118df595d1b3b70af3329b556e3148d3ae7988b3719ee26adf98709c84ff2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "118字、五列の親子関係・官称・人名と挿絵候補段落を最終稿で点検。",
+      "target_snapshot": "versions/1661-09-before.json",
+      "target": "3f2118df595d1b3b70af3329b556e3148d3ae7988b3719ee26adf98709c84ff2",
+      "result_snapshot": "versions/1661-09-after.json",
+      "result_sha256": "d99e8cb06adbc1af5476547c24ffde40be0b1a380c773a9fc2594763991460e4"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "五列を再照合し、小字二つと縁坐の位置、句読の順、章四・巻十五本文を確認。",
+      "target_snapshot": "versions/1661-10-before.json",
+      "target": "d99e8cb06adbc1af5476547c24ffde40be0b1a380c773a9fc2594763991460e4",
+      "result_snapshot": "versions/1661-10-after.json",
+      "result_sha256": "d99e8cb06adbc1af5476547c24ffde40be0b1a380c773a9fc2594763991460e4"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "畿内",
+      "reading": "きない",
+      "source_id": 14621,
+      "canvas": 645,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645",
+      "source_snapshot": "references/645.jpg",
+      "source_sha256": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "当該刊本にある地理語「畿内」の標準的な慣用読み。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "西海",
+      "reading": "さいかい",
+      "source_id": 14621,
+      "canvas": 645,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645",
+      "source_snapshot": "references/645.jpg",
+      "source_sha256": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本の傍訓サイカイ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "律師",
+      "reading": "りっし",
+      "source_id": 14622,
+      "canvas": 645,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645",
+      "source_snapshot": "references/645.jpg",
+      "source_sha256": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓リツシ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "忠快",
+      "reading": "ちゅうかい",
+      "source_id": 14622,
+      "canvas": 645,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645",
+      "source_snapshot": "references/645.jpg",
+      "source_sha256": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓チウクワイの現代仮名。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "門脇",
+      "reading": "かどわき",
+      "source_id": 14622,
+      "canvas": 645,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645",
+      "source_snapshot": "references/645.jpg",
+      "source_sha256": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "脇小字の傍訓カトワキ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "教盛",
+      "reading": "のりもり",
+      "source_id": 14622,
+      "canvas": 645,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/645",
+      "source_snapshot": "references/645.jpg",
+      "source_sha256": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "checked_at": "2026-12-11",
+      "reading_basis": "脇小字の傍訓ノリモリ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "禅師",
+      "reading": "ぜんじ",
+      "source_id": 14623,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ゼンジ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "増盛",
+      "reading": "そうじょう",
+      "source_id": 14623,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ソウジヤウに従い、人物名を別読みで置き換えない。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "知盛",
+      "reading": "とももり",
+      "source_id": 14623,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "脇小字の傍訓トモモリ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "則清",
+      "reading": "のりきよ",
+      "source_id": 14623,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ノリキヨ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "縁坐",
+      "reading": "えんざ",
+      "source_id": 14624,
+      "canvas": 646,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646",
+      "source_snapshot": "references/646.jpg",
+      "source_sha256": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d",
+      "checked_at": "2026-12-11",
+      "reading_basis": "刊本傍訓ヱンサ。",
+      "status": "confirmed",
+      "locations": "p-03・訳注"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14620,
+      "canvas": 645,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊寅",
+      "reading": "つちのえとら",
+      "source_id": 14620,
+      "canvas": 645,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "d99e8cb06adbc1af5476547c24ffde40be0b1a380c773a9fc2594763991460e4",
+  "image": {
+    "file": "1661-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "ときどき雨が降る日、頼朝は関東へ下ったという（雨の道の想像図）。",
+    "alt": "濡れた土の道に、小さな水たまりがいくつか見える。くらんぽ版『吾妻鏡』第1661話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      645,
+      646
+    ],
+    "scan_sha256": {
+      "645": "f3238d2329094485adff9b75e2a20540e877715f612be9c719a124eb0dcbc28f",
+      "646": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d"
+    },
+    "evidence_file": "1661-facsimile-review.md",
+    "evidence_sha256": "a2c4b94668205994e7d26dc5fc14c0d448734d36d6b8f529d094d9a1c9c01890",
+    "findings": "645左41頁10〜12列、646右42頁1・2列。廿五日戊寅、雨、供奉、畿内西海と新たな同行者を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "babad8e2018c4827573797591a9f2d0ba12e02be2fcd1cbe353ee3c5945a169d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

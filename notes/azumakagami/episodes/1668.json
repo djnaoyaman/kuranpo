@@ -1,0 +1,223 @@
+{
+  "number": 1668,
+  "title": "頼朝が鎌倉へ帰り着く",
+  "sections": [
+    {
+      "date": "七月八日",
+      "heading": "七月八日",
+      "weather": "庚寅",
+      "source_start": 14643,
+      "source_end": 14643,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "<ruby>申<rt>さる</rt></ruby>の刻、頼朝は鎌倉に帰り着いたという。",
+          "source_ids": [
+            14643
+          ],
+          "source_spans": [
+            {
+              "source_id": 14643,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「申剋」は申の刻とした。",
+    "日付は七月八日、干支は<ruby>庚寅<rt>かのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/646\">底本646コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼朝が鎌倉へ帰り着く",
+  "date_label_html": "<ruby>建久<rt>けんきゅう</rt></ruby>六年（一一九五）七月八日",
+  "source_volume": 15,
+  "physical_book": 10,
+  "chapter": 4,
+  "period": "巻15・建久六年七月八日",
+  "date_label": "建久六年（一一九五）七月八日",
+  "summary": "申の刻、頼朝が鎌倉に着いたと伝わる。",
+  "source_start": 14643,
+  "source_end": 14643,
+  "translated": "2026-12-11",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "646左43頁9列を実見。八日庚寅、申剋、鎌倉着御、云云と続く。",
+      "target_snapshot": "versions/1668-01-before.json",
+      "target": "bdf0dbece35c8d33cf71eba4d33d346ebc3902b38e4af8fb5543cbae74e022a3",
+      "result_snapshot": "versions/1668-01-after.json",
+      "result_sha256": "bdf0dbece35c8d33cf71eba4d33d346ebc3902b38e4af8fb5543cbae74e022a3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時刻から動作へ向け、一文で鎌倉到着を置いた。",
+      "target_snapshot": "versions/1668-02-before.json",
+      "target": "bdf0dbece35c8d33cf71eba4d33d346ebc3902b38e4af8fb5543cbae74e022a3",
+      "result_snapshot": "versions/1668-02-after.json",
+      "result_sha256": "e82a6bcf2ed42c6ab6ff45faefb0ec99a554fa2210661359aaa08c0c343e5ff6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "将軍家の動作を頼朝とし、同行者や迎え手はこの日条に加えない。",
+      "target_snapshot": "versions/1668-03-before.json",
+      "target": "e82a6bcf2ed42c6ab6ff45faefb0ec99a554fa2210661359aaa08c0c343e5ff6",
+      "result_snapshot": "versions/1668-03-after.json",
+      "result_sha256": "e82a6bcf2ed42c6ab6ff45faefb0ec99a554fa2210661359aaa08c0c343e5ff6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "戻った先の鎌倉を明示し、同日の別行程があるように書かない。",
+      "target_snapshot": "versions/1668-04-before.json",
+      "target": "e82a6bcf2ed42c6ab6ff45faefb0ec99a554fa2210661359aaa08c0c343e5ff6",
+      "result_snapshot": "versions/1668-04-after.json",
+      "result_sha256": "c6554a7f1a53788f3d27f75a51f7b2c49592a6bb47551c07b92f70814c57c3a0"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "七月八日庚寅と申の刻を、日付と時刻で混同しない。",
+      "target_snapshot": "versions/1668-05-before.json",
+      "target": "c6554a7f1a53788f3d27f75a51f7b2c49592a6bb47551c07b92f70814c57c3a0",
+      "result_snapshot": "versions/1668-05-after.json",
+      "result_sha256": "c6554a7f1a53788f3d27f75a51f7b2c49592a6bb47551c07b92f70814c57c3a0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "前話までの関東への下向に続く到着として「帰り着いた」と整えた。",
+      "target_snapshot": "versions/1668-06-before.json",
+      "target": "c6554a7f1a53788f3d27f75a51f7b2c49592a6bb47551c07b92f70814c57c3a0",
+      "result_snapshot": "versions/1668-06-after.json",
+      "result_sha256": "fe3322fc45c4a17c52457897f9ecc8cdb0d33271f58aaf1c2da9d2247ab5c071"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "時刻を現代の一定の時刻に換算せず、原文の十二支を残す。",
+      "target_snapshot": "versions/1668-07-before.json",
+      "target": "fe3322fc45c4a17c52457897f9ecc8cdb0d33271f58aaf1c2da9d2247ab5c071",
+      "result_snapshot": "versions/1668-07-after.json",
+      "result_sha256": "23f0e197739f6c0fc01e32bcf1d585aa3c93814492e35cc350204e54ca3d2bf3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "伝聞「云云」は文末のというに収め、感想で結ばない。",
+      "target_snapshot": "versions/1668-08-before.json",
+      "target": "23f0e197739f6c0fc01e32bcf1d585aa3c93814492e35cc350204e54ca3d2bf3",
+      "result_snapshot": "versions/1668-08-after.json",
+      "result_sha256": "67bec366a4ac4d6970ed3ece7fbd8ce78e1e2aa03af5c6257c0c2a9488c8e88a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "一列21字の短い話。次の九日条が御台所について述べる境界を確認。",
+      "target_snapshot": "versions/1668-09-before.json",
+      "target": "67bec366a4ac4d6970ed3ece7fbd8ce78e1e2aa03af5c6257c0c2a9488c8e88a",
+      "result_snapshot": "versions/1668-09-after.json",
+      "result_sha256": "db5c947411e42369fccd3af9d64e59b14c398488a7bc43430a9e661a15d8b905"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-11",
+      "scope": "episode_text",
+      "findings": "原文の時刻・着御の地名・云云を最終稿に戻し、出発・次の日条と別に保った。",
+      "target_snapshot": "versions/1668-10-before.json",
+      "target": "db5c947411e42369fccd3af9d64e59b14c398488a7bc43430a9e661a15d8b905",
+      "result_snapshot": "versions/1668-10-after.json",
+      "result_sha256": "db5c947411e42369fccd3af9d64e59b14c398488a7bc43430a9e661a15d8b905"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "申",
+      "reading": "さる",
+      "source_id": 14643,
+      "canvas": 646,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の申剋。時刻を示す十二支として、保存した国立国会図書館の暦の資料でも申をさると確認。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建久",
+      "reading": "けんきゅう",
+      "source_id": 14643,
+      "canvas": 646,
+      "source": "https://www.weblio.jp/content/%E5%BB%BA%E4%B9%85",
+      "source_snapshot": "references/1262-reading-ledger.json",
+      "source_sha256": "dc742fb2e6e53c3e22916df20e156b73dd65793eb16a8bbdddbd69e2eb4c23b1",
+      "checked_at": "2026-12-11",
+      "reading_basis": "第1262話の典拠付き元号ルビを再照合した。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚寅",
+      "reading": "かのえとら",
+      "source_id": 14643,
+      "canvas": 646,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-11",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "db5c947411e42369fccd3af9d64e59b14c398488a7bc43430a9e661a15d8b905",
+  "image": {
+    "file": "1668-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "申の刻、頼朝は鎌倉に帰り着いたという（帰着に寄せた想像図）。",
+    "alt": "丘の間から、午後の光に照らされた遠くの屋根が見える。くらんぽ版『吾妻鏡』第1668話の挿絵",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      646
+    ],
+    "scan_sha256": {
+      "646": "acf54a06572005b8195496b05f5be652ea80550563dfffac9fdc2a8291a9d79d"
+    },
+    "evidence_file": "1668-facsimile-review.md",
+    "evidence_sha256": "c65a46d80d0d60b5deb0db00e7e5efb17f1ee2faacdb5354d87b5a0717f5328f",
+    "findings": "646左43頁9列を実見。八日庚寅、申剋、鎌倉着御、云云と続く。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b77b2ea6d7d71074e6f7dc821404a99cc74ad17e2147a68d9f24c100e3d2e949",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

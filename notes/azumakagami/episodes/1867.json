@@ -1,0 +1,250 @@
+{
+  "number": 1867,
+  "title": "鎌倉で地震があり若宮大路の西で火災",
+  "sections": [
+    {
+      "date": "三月十日",
+      "heading": "三月十日",
+      "weather": "庚申",
+      "source_start": 15768,
+      "source_end": 15770,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十日。卯の刻に地震があった。",
+          "source_ids": [
+            15768
+          ],
+          "source_spans": [
+            {
+              "source_id": 15768,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "未の刻、若宮大路の西側が焼けた。壊島平権守の旧跡や、<ruby>土屋<rt>つちや</rt></ruby>二郎、和田左衛門尉らの屋敷から南、由井の人屋まで、わずかな間に焼失が数十に及んだ。",
+          "source_ids": [
+            15768,
+            15769,
+            15770
+          ],
+          "source_spans": [
+            {
+              "source_id": 15768,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "source_id": 15769,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15770,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本「數十災」は焼失の多さとして訳した。比較本の「丁」は本文に入れず、距離に換算しない。",
+    "日付は三月十日、刊本の干支は<ruby>庚申<rt>かのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697\">底本697コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鎌倉で地震があり若宮大路の西で火災",
+  "date_label_html": "建仁元年（一二〇一）三月十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年三月十日",
+  "date_label": "建仁元年（一二〇一）三月十日",
+  "summary": "十日、卯の刻に地震が起き、未の刻に若宮大路の西側が焼ける。",
+  "source_start": 15768,
+  "source_end": 15770,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "697左1〜3列の卯剋・未剋・西頬・數十災を照合。 697コマ左5頁2列。「土屋」の傍訓「ツチヤ」を実見し、「つちや」を採用。",
+      "target_snapshot": "versions/1867-01-before.json",
+      "target": "cb87317d842c381286afd5b6bf6a47e4b46e5a18d664cb334c4183ce1a7ecf81",
+      "result_snapshot": "versions/1867-01-after.json",
+      "result_sha256": "cb87317d842c381286afd5b6bf6a47e4b46e5a18d664cb334c4183ce1a7ecf81"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地震と火災を別段に置いた。",
+      "target_snapshot": "versions/1867-02-before.json",
+      "target": "cb87317d842c381286afd5b6bf6a47e4b46e5a18d664cb334c4183ce1a7ecf81",
+      "result_snapshot": "versions/1867-02-after.json",
+      "result_sha256": "209b85dd5cc1872f2875c518c1d8d1fff7ee0b1a6fbdfa3b1006379b2b041ca7"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "卯を地震、未を火災の時刻とした。",
+      "target_snapshot": "versions/1867-03-before.json",
+      "target": "209b85dd5cc1872f2875c518c1d8d1fff7ee0b1a6fbdfa3b1006379b2b041ca7",
+      "result_snapshot": "versions/1867-03-after.json",
+      "result_sha256": "209b85dd5cc1872f2875c518c1d8d1fff7ee0b1a6fbdfa3b1006379b2b041ca7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "若宮大路の方向は西。",
+      "target_snapshot": "versions/1867-04-before.json",
+      "target": "209b85dd5cc1872f2875c518c1d8d1fff7ee0b1a6fbdfa3b1006379b2b041ca7",
+      "result_snapshot": "versions/1867-04-after.json",
+      "result_sha256": "bf6c6c6c2c11c95fd5ce334e6c5d03513d1cd459dda2ff942b1d6843383c224e"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "旧跡と土屋・和田らの宅、南方の由井人屋を順に並べた。",
+      "target_snapshot": "versions/1867-05-before.json",
+      "target": "bf6c6c6c2c11c95fd5ce334e6c5d03513d1cd459dda2ff942b1d6843383c224e",
+      "result_snapshot": "versions/1867-05-after.json",
+      "result_sha256": "bf6c6c6c2c11c95fd5ce334e6c5d03513d1cd459dda2ff942b1d6843383c224e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "片時は短い時間と読み距離の表現にしない。",
+      "target_snapshot": "versions/1867-06-before.json",
+      "target": "bf6c6c6c2c11c95fd5ce334e6c5d03513d1cd459dda2ff942b1d6843383c224e",
+      "result_snapshot": "versions/1867-06-after.json",
+      "result_sha256": "70ebdb5e1b464d84ab4564566d8a07708e6327c3a1e3d7cfb9cbb7b8904ced53"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「災」の本文と比較本「丁」を別にした。",
+      "target_snapshot": "versions/1867-07-before.json",
+      "target": "70ebdb5e1b464d84ab4564566d8a07708e6327c3a1e3d7cfb9cbb7b8904ced53",
+      "result_snapshot": "versions/1867-07-after.json",
+      "result_sha256": "3750b9bb4174580f4f380658a8dcca8fa45d807cdc3837101824912a60b66dd0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに二つの出来事を置いた。 p-02「土屋」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1867-08-before.json",
+      "target": "3750b9bb4174580f4f380658a8dcca8fa45d807cdc3837101824912a60b66dd0",
+      "result_snapshot": "versions/1867-08-after.json",
+      "result_sha256": "2da81bd1b5e88a77085d78fafe9d78de59552ea09802f563806621ca27a33232"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "壊島平権守は根拠のある字で止めた。 底本15769の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1867-09-before.json",
+      "target": "2da81bd1b5e88a77085d78fafe9d78de59552ea09802f563806621ca27a33232",
+      "result_snapshot": "versions/1867-09-after.json",
+      "result_sha256": "bd8d3924a63d0c713dabf2ac5cdfc1ae2a07e39dc5122a1c2ae5bf8fae3d17b9"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "方向、時刻、終端と次の十三日条を確認。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1867-10-before.json",
+      "target": "bd8d3924a63d0c713dabf2ac5cdfc1ae2a07e39dc5122a1c2ae5bf8fae3d17b9",
+      "result_snapshot": "versions/1867-10-after.json",
+      "result_sha256": "bd8d3924a63d0c713dabf2ac5cdfc1ae2a07e39dc5122a1c2ae5bf8fae3d17b9"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "土屋",
+      "reading": "つちや",
+      "source_id": 15769,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "697コマ左5頁2列。「土屋」の傍訓「ツチヤ」を実見し、「つちや」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "庚申",
+      "reading": "かのえさる",
+      "source_id": 15768,
+      "canvas": 697,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "壊島平権守",
+      "reading": null,
+      "source_id": 15769,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "役名を含む全読は刊本の字から推測しない。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "bd8d3924a63d0c713dabf2ac5cdfc1ae2a07e39dc5122a1c2ae5bf8fae3d17b9",
+  "image": {
+    "file": "1867-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "若宮大路の西側の火災の記録に添える、屋根と煙（想像図）",
+    "alt": "広い土の道に沿って低い木造の家が並び、遠い屋根の向こうから灰色の煙が上がる。",
+    "focus_y": 0.48
+  },
+  "scan_verification": {
+    "scans": [
+      697
+    ],
+    "scan_sha256": {
+      "697": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00"
+    },
+    "evidence_file": "1867-facsimile-review.md",
+    "evidence_sha256": "0589b82f68f213534925b8009f2684c573b3b6993633a85fa9dfd8584f6eebb9",
+    "findings": "697左1〜3列の卯剋・未剋・西頬・數十災を照合。 697コマ左5頁2列。「土屋」の傍訓「ツチヤ」を実見し、「つちや」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fb588f9a25357bebb7bc9486708da5bd83d46ac6cc0febc77815f242605d0ee6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

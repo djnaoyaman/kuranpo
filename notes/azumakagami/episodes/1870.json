@@ -1,0 +1,260 @@
+{
+  "number": 1870,
+  "title": "越後から資盛挙兵の知らせが届く",
+  "sections": [
+    {
+      "date": "四月二日",
+      "heading": "四月二日",
+      "weather": "辛巳",
+      "source_start": 15777,
+      "source_end": 15781,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "四月は大の月。",
+          "source_ids": [
+            15777
+          ],
+          "source_spans": [
+            {
+              "source_id": 15777,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "二日、晴れ。越後国から急使が参上し、こう申し上げた。「城小太郎資盛がこの国で北国の人々を招き、謀反を企てようとしています。",
+          "source_ids": [
+            15778,
+            15779
+          ],
+          "source_spans": [
+            {
+              "source_id": 15778,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15779,
+              "start": 0,
+              "end": 27
+            }
+          ],
+          "quoted_document": true
+        },
+        {
+          "id": "p-03",
+          "html": "佐渡と越後の二国の兵が攻めましたが、<ruby>資盛<rt>すけもり</rt></ruby>が猛威を振るったため、どうしても陣を破ることができません。」",
+          "source_ids": [
+            15779,
+            15780,
+            15781
+          ],
+          "source_spans": [
+            {
+              "source_id": 15779,
+              "start": 27,
+              "end": 29
+            },
+            {
+              "source_id": 15780,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15781,
+              "start": 0,
+              "end": 5
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の小字では資盛を城太郎助永の子で長用の甥とする。公式標準の「資永」「長茂」は区別した。謀反は急使が伝えた言葉。",
+    "日付は四月二日、刊本の干支は<ruby>辛巳<rt>かのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697\">底本697コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/698\">底本698コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "越後から資盛挙兵の知らせが届く",
+  "date_label_html": "建仁元年（一二〇一）四月二日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年四月二日",
+  "date_label": "建仁元年（一二〇一）四月二日",
+  "summary": "越後の急使は城資盛が兵を集め、佐渡と越後の兵が陣を破れずにいると伝える。",
+  "source_start": 15777,
+  "source_end": 15781,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "697左10〜698右2列で月建、急使の言葉と小字、敗れない陣の記述を確認。 698コマ右6頁1列。「資盛」の傍訓「スケモリ」を実見し、「すけもり」を採用。",
+      "target_snapshot": "versions/1870-01-before.json",
+      "target": "65a8443fbc4a761ed9868b13199fbd3b4c4ecae90fce9d28544b253549028b32",
+      "result_snapshot": "versions/1870-01-after.json",
+      "result_sha256": "65a8443fbc4a761ed9868b13199fbd3b4c4ecae90fce9d28544b253549028b32"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "四月の月建、急報、戦況を分けた。",
+      "target_snapshot": "versions/1870-02-before.json",
+      "target": "65a8443fbc4a761ed9868b13199fbd3b4c4ecae90fce9d28544b253549028b32",
+      "result_snapshot": "versions/1870-02-after.json",
+      "result_sha256": "875379f5c54550c750fa04053162f06ad997cdc503533e0dd7c32ce6f6e72fe1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "発言のこの国は越後。",
+      "target_snapshot": "versions/1870-03-before.json",
+      "target": "875379f5c54550c750fa04053162f06ad997cdc503533e0dd7c32ce6f6e72fe1",
+      "result_snapshot": "versions/1870-03-after.json",
+      "result_sha256": "875379f5c54550c750fa04053162f06ad997cdc503533e0dd7c32ce6f6e72fe1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "資盛の名、北国から招くことと謀反を企てる段階を保つ。",
+      "target_snapshot": "versions/1870-04-before.json",
+      "target": "875379f5c54550c750fa04053162f06ad997cdc503533e0dd7c32ce6f6e72fe1",
+      "result_snapshot": "versions/1870-04-after.json",
+      "result_sha256": "4c8a776b4caaf85c1853f4fe970972ce5386816601c8cdc901eac5820d78cd44"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "佐渡・越後の両国軍と資盛の陣を分けた。",
+      "target_snapshot": "versions/1870-05-before.json",
+      "target": "4c8a776b4caaf85c1853f4fe970972ce5386816601c8cdc901eac5820d78cd44",
+      "result_snapshot": "versions/1870-05-after.json",
+      "result_sha256": "4c8a776b4caaf85c1853f4fe970972ce5386816601c8cdc901eac5820d78cd44"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "陣を破れなかったことを、打ち負かされたと強めない。",
+      "target_snapshot": "versions/1870-06-before.json",
+      "target": "4c8a776b4caaf85c1853f4fe970972ce5386816601c8cdc901eac5820d78cd44",
+      "result_snapshot": "versions/1870-06-after.json",
+      "result_sha256": "4d3e42a8e4f56162fe6ad1924eea1979449c85cf3843fa0180d3ee94efc46614"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "助永の子、長用の甥の小字と別本の字形を記した。",
+      "target_snapshot": "versions/1870-07-before.json",
+      "target": "4d3e42a8e4f56162fe6ad1924eea1979449c85cf3843fa0180d3ee94efc46614",
+      "result_snapshot": "versions/1870-07-after.json",
+      "result_sha256": "96bcbcda48ffb6cf1e6d8a858c51ede3350f658011ffcf6025f686b89b9f4486"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに報告の来着を示した。 p-03「資盛」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1870-08-before.json",
+      "target": "96bcbcda48ffb6cf1e6d8a858c51ede3350f658011ffcf6025f686b89b9f4486",
+      "result_snapshot": "versions/1870-08-after.json",
+      "result_sha256": "66db9554961b07f65e186f2f251c4828572ec49e72f62d126433d466526b4f25"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "資盛の家系の読みを勝手に確定しない。 底本15780の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1870-09-before.json",
+      "target": "66db9554961b07f65e186f2f251c4828572ec49e72f62d126433d466526b4f25",
+      "result_snapshot": "versions/1870-09-after.json",
+      "result_sha256": "ce89c0e030dac260df74f74ceab98ae59fa1b53ad5ae977b61ee1fadc28dcfed"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二国と人名、小字、発話、次の三日条を照合。 行ごとの原文・段落・挿絵位置を照合し、p-03の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1870-10-before.json",
+      "target": "ce89c0e030dac260df74f74ceab98ae59fa1b53ad5ae977b61ee1fadc28dcfed",
+      "result_snapshot": "versions/1870-10-after.json",
+      "result_sha256": "ce89c0e030dac260df74f74ceab98ae59fa1b53ad5ae977b61ee1fadc28dcfed"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "資盛",
+      "reading": "すけもり",
+      "source_id": 15780,
+      "canvas": 698,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/698",
+      "source_snapshot": "references/698.jpg",
+      "source_sha256": "d11c01c59068a89331b8e13c08649bc0cb53e969a288dac6a5a2a443d140d355",
+      "checked_at": "2026-12-12",
+      "reading_basis": "698コマ右6頁1列。「資盛」の傍訓「スケモリ」を実見し、「すけもり」を採用。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "辛巳",
+      "reading": "かのとみ",
+      "source_id": 15778,
+      "canvas": 697,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ce89c0e030dac260df74f74ceab98ae59fa1b53ad5ae977b61ee1fadc28dcfed",
+  "image": {
+    "file": "1870-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "越後から急使が着いた記事に添える、山裾の道（想像図）",
+    "alt": "花のついた枝と大きな岩の間を土の道が上り、遠くに淡い山並みが見える。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      697,
+      698
+    ],
+    "scan_sha256": {
+      "697": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "698": "d11c01c59068a89331b8e13c08649bc0cb53e969a288dac6a5a2a443d140d355"
+    },
+    "evidence_file": "1870-facsimile-review.md",
+    "evidence_sha256": "84105df4ac8751ac3b2e199f07c642ec9e817bd0ac3320b88c5b0b4ae19c6f3c",
+    "findings": "697左10〜698右2列で月建、急使の言葉と小字、敗れない陣の記述を確認。 698コマ右6頁1列。「資盛」の傍訓「スケモリ」を実見し、「すけもり」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ef40d345e220e248019683d8be7a5d92d01c6e4857b575415dadd740a9e59ebb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

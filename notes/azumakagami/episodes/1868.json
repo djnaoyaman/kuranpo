@@ -1,0 +1,236 @@
+{
+  "number": 1868,
+  "title": "城長茂の一味が討たれたと伝わる",
+  "sections": [
+    {
+      "date": "三月十三日",
+      "heading": "三月十三日",
+      "weather": "壬戌",
+      "source_start": 15771,
+      "source_end": 15773,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十三日。京都の<ruby>飛脚<rt>ひきゃく</rt></ruby>が参上し、報告した。",
+          "source_ids": [
+            15771
+          ],
+          "source_spans": [
+            {
+              "source_id": 15771,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "先月二十九日、城四郎長茂の一味の城小二郎資家入道、同三郎資正、本吉冠者隆衡が、官軍によって討たれたという。",
+          "source_ids": [
+            15771,
+            15772,
+            15773
+          ],
+          "source_spans": [
+            {
+              "source_id": 15771,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 15772,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15773,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本に「十三日壬戌」とあり、本文はその日付を採る。比較本・公式標準訓読の暦日欄では三月十二日。",
+    "日付は三月十三日、刊本の干支は<ruby>壬戌<rt>みずのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697\">底本697コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "城長茂の一味が討たれたと伝わる",
+  "date_label_html": "建仁元年（一二〇一）三月十三日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年三月十三日",
+  "date_label": "建仁元年（一二〇一）三月十三日",
+  "summary": "京都の飛脚が、城資家ら三人を官軍が討ったと報告する。",
+  "source_start": 15771,
+  "source_end": 15773,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "697左4〜6列を全列照合し、日頭の十三日壬戌は良好に読める。 697コマ左5頁4列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。",
+      "target_snapshot": "versions/1868-01-before.json",
+      "target": "95f6e439192adf3d4a7e0e44cf67efce824022ed32ebaca83e0578bac925a9fc",
+      "result_snapshot": "versions/1868-01-after.json",
+      "result_sha256": "95f6e439192adf3d4a7e0e44cf67efce824022ed32ebaca83e0578bac925a9fc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "飛脚の報告と前月の出来事を分けた。",
+      "target_snapshot": "versions/1868-02-before.json",
+      "target": "95f6e439192adf3d4a7e0e44cf67efce824022ed32ebaca83e0578bac925a9fc",
+      "result_snapshot": "versions/1868-02-after.json",
+      "result_sha256": "fb90a25e4ab3ca095a35b65f8cd71ca056be22a817d74775ada39e5f2ea721d2"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十三日の刻字と標準欄の十二日を区別。",
+      "target_snapshot": "versions/1868-03-before.json",
+      "target": "fb90a25e4ab3ca095a35b65f8cd71ca056be22a817d74775ada39e5f2ea721d2",
+      "result_snapshot": "versions/1868-03-after.json",
+      "result_sha256": "fb90a25e4ab3ca095a35b65f8cd71ca056be22a817d74775ada39e5f2ea721d2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前月二十九日をこの一味への攻撃として訳した。",
+      "target_snapshot": "versions/1868-04-before.json",
+      "target": "fb90a25e4ab3ca095a35b65f8cd71ca056be22a817d74775ada39e5f2ea721d2",
+      "result_snapshot": "versions/1868-04-after.json",
+      "result_sha256": "678f5f0843ea18c4110708e96f9f2f9fbf79b80936d4677def1fc9f92d461d65"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "資家入道、資正、隆衡の通称を底本順に置いた。",
+      "target_snapshot": "versions/1868-05-before.json",
+      "target": "678f5f0843ea18c4110708e96f9f2f9fbf79b80936d4677def1fc9f92d461d65",
+      "result_snapshot": "versions/1868-05-after.json",
+      "result_sha256": "678f5f0843ea18c4110708e96f9f2f9fbf79b80936d4677def1fc9f92d461d65"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "官軍が討ったという飛脚の報告であることを保った。",
+      "target_snapshot": "versions/1868-06-before.json",
+      "target": "678f5f0843ea18c4110708e96f9f2f9fbf79b80936d4677def1fc9f92d461d65",
+      "result_snapshot": "versions/1868-06-after.json",
+      "result_sha256": "e4fb85859ddca5f2204c93224d3ecae58dcdca14258fef32b40801522604e119"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "欄の相違を読者注と原票に残した。",
+      "target_snapshot": "versions/1868-07-before.json",
+      "target": "e4fb85859ddca5f2204c93224d3ecae58dcdca14258fef32b40801522604e119",
+      "result_snapshot": "versions/1868-07-after.json",
+      "result_sha256": "480fb3f413b3d45185da8cdf276c384eea344582356db098cf031a31cd584a33"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに長茂本人の再度の戦死を感じさせない。 p-01「飛脚」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1868-08-before.json",
+      "target": "480fb3f413b3d45185da8cdf276c384eea344582356db098cf031a31cd584a33",
+      "result_snapshot": "versions/1868-08-after.json",
+      "result_sha256": "7b38fbe61f61e886e17c554396afaa17626a40478c3eed6dc4b1d00a7ca0b5a0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "人名への新規ルビは根拠のあるものだけとする。 底本15771の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1868-09-before.json",
+      "target": "7b38fbe61f61e886e17c554396afaa17626a40478c3eed6dc4b1d00a7ca0b5a0",
+      "result_snapshot": "versions/1868-09-after.json",
+      "result_sha256": "808384034e9d54312e5664f7923195c8ac635685625dafd8fe9855fd12d6faec"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日二件・三名・次の廿四日条の切れ目を照合。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1868-10-before.json",
+      "target": "808384034e9d54312e5664f7923195c8ac635685625dafd8fe9855fd12d6faec",
+      "result_snapshot": "versions/1868-10-after.json",
+      "result_sha256": "808384034e9d54312e5664f7923195c8ac635685625dafd8fe9855fd12d6faec"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 15771,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "697コマ左5頁4列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "壬戌",
+      "reading": "みずのえいぬ",
+      "source_id": 15771,
+      "canvas": 697,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "808384034e9d54312e5664f7923195c8ac635685625dafd8fe9855fd12d6faec",
+  "image": {
+    "file": "1868-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "飛脚が着いた記事に添える、石のある坂道（想像図）",
+    "alt": "手前の二つの岩の脇から土の坂道が延び、木立の間を下っていく。",
+    "focus_y": 0.63
+  },
+  "scan_verification": {
+    "scans": [
+      697
+    ],
+    "scan_sha256": {
+      "697": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00"
+    },
+    "evidence_file": "1868-facsimile-review.md",
+    "evidence_sha256": "22464ff25facbd47133f23bb0fa6af7e382f19d07388f4a674ef69a05bc19136",
+    "findings": "697左4〜6列を全列照合し、日頭の十三日壬戌は良好に読める。 697コマ左5頁4列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fb588f9a25357bebb7bc9486708da5bd83d46ac6cc0febc77815f242605d0ee6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

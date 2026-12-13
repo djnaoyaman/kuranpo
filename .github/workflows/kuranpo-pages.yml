@@ -49,6 +49,7 @@ jobs:
           import hashlib
           import json
           import os
+          from datetime import date
           from pathlib import Path
           import re
           import subprocess
@@ -117,6 +118,8 @@ jobs:
           VOLUME17_YEAR_VIEWS = ((1789, 15252, 15253, 15254, 672, '正治二年庚申', '一日'), (1908, 16001, 16002, 16003, 707, '建仁二年壬戌', '三日'))
           VOLUME17_YEAR_WIDTHS = (320, 375, 390, 430, 1280)
 
+          VOLUME18_RANGE = (1992, 2021)
+          VOLUME18_COVER = 'azumakagami/vol-18.webp'
           HEX = re.compile(r"[0-9a-f]+")
 
 
@@ -180,12 +183,19 @@ jobs:
               if (first, last) == VOLUME17_YEAR_RANGE:
                   need(not volume_covers, "The separate Volume XVII year heading adds no cover")
                   changed.add(VOLUME17_YEAR_GENERATOR)
+              if (first, last) == VOLUME18_RANGE:
+                  need(volume_covers == {VOLUME18_COVER}, 'Volume XVIII requires its exact cover')
+                  changed.add(VOLUME17_YEAR_GENERATOR)
+              else:
+                  need(VOLUME18_COVER not in volume_covers, 'The Volume XVIII cover is restricted to its reviewed range')
               need(set(paths) == added | changed | volume_covers, "Outside the numbered publication path scope")
               return request, added | volume_covers, changed
 
 
-          def api(endpoint, output=None):
+          def api(endpoint, output=None, *, accept=None):
               command = ["gh", "api", "--method", "GET", f"repos/{REPO}/{endpoint}"]
+              if accept is not None:
+                  command.extend(['-H', f'Accept: {accept}'])
               if output is not None:
                   with output.open("xb") as stream:
                       subprocess.run(command, stdout=stream, stderr=subprocess.DEVNULL, check=True, timeout=45)
@@ -288,7 +298,61 @@ jobs:
                        "Unexpected Volume XVII year renderer SHA-256")
 
 
-          def staged_evidence(run_id, expected_record):
+          def volume18_publication_date(approved):
+              info = api(f'contents/notes/azumakagami/discovery.json?ref={approved}',
+                         accept='application/vnd.github.object+json')
+              need(info['type'] == 'file' and digest(info['sha'],40) and positive(info['size']),
+                   'Volume XVIII approved discovery is not a Git blob')
+              blob = api(f'git/blobs/{info["sha"]}')
+              need(blob['encoding']=='base64' and blob['sha']==info['sha'] and blob['size']==info['size'],
+                   'Volume XVIII discovery Git blob metadata differs')
+              raw = base64.b64decode(''.join(blob['content'].split()), validate=True)
+              actual_blob = hashlib.sha1(f'blob {len(raw)}\0'.encode() + raw, usedforsecurity=False).hexdigest()
+              need(len(raw) == info['size'] and actual_blob == info['sha'], 'Volume XVIII signed discovery bytes differ')
+              discovery = json.loads(raw)
+              first,last = VOLUME18_RANGE
+              published = discovery[f'{first}.html']['published']
+              need(isinstance(published,str) and date.fromisoformat(published).isoformat() == published,
+                   'Volume XVIII publication date is not ISO format')
+              need(all((discovery[f'{episode}.html']['published'],discovery[f'{episode}.html']['modified']) == (published,published)
+                       for episode in range(first,last+1)), 'Volume XVIII approved publication dates disagree')
+              return published
+
+
+          def check_volume18_files(previous, approved):
+              for revision, path, blob, checksum, size in (
+                  (previous, VOLUME17_YEAR_GENERATOR, VOLUME17_YEAR_NEW_BLOB, VOLUME17_YEAR_NEW_SHA, 47416),
+                  (approved, VOLUME17_YEAR_GENERATOR, '3af21dba28c234f0e84b463b85e2f348080e1c7b',
+                   '166a803971ed7aca18d7c63341ee03dcf6181b58dda440be4f1e1e63ca2f1109', 48398),
+                  (approved, VOLUME18_COVER, '0c066f6b095bc63d7fb5c082c23a769899b18825',
+                   '4f0c871c6c4fc6ca51fd15b3420d7c79c55ed7e9a9ab731fd66a3b1f80f1d7d5', 721612),
+                  (approved, 'notes/azumakagami/sources/batch-1992-2021.json', 'b6ebf1829cfdeebf45bd721d5e21841f61b843ed',
+                   '4b65b911d2019d57c633f0e7a6dae1fda92e0e45069a5ada5e7d2de12b819f4e', 146142),
+              ):
+                  info = api(f'contents/{path}?ref={revision}')
+                  need(info['type'] == 'file' and info['encoding'] == 'base64' and info['sha'] == blob and info['size'] == size,
+                       f'Unexpected Volume XVIII Git identity: {path}')
+                  raw = base64.b64decode(''.join(info['content'].split()), validate=True)
+                  need(len(raw) == size and hashlib.sha256(raw).hexdigest() == checksum,
+                       f'Unexpected Volume XVIII SHA-256: {path}')
+
+
+          def check_volume18_receipt(document, publication_date):
+              years = VOLUME17_YEAR_VIEWS + ((1964, 16227, 16228, 16229, 716, '建仁三年癸亥', '一日'),)
+              expected_years = [dict(episode=episode, width=width, source_id=year, month_source_id=month,
+                                     first_dated_source_id=dated, original=original, original_toggled=True,
+                                     numbered_original_toggled=True, first_body_anchor='p-01')
+                                for episode,year,month,dated,_,original,_ in years for width in VOLUME17_YEAR_WIDTHS]
+              tail = [dict(episode=2017, width=width, source_id=16491, original='新刊吾妻鏡卷第十七',
+                           original_toggled=True, numbered_original_toggled=True) for width in VOLUME17_YEAR_WIDTHS]
+              opening = [dict(episode=2018, width=width, first_source_id=16492, last_source_id=16523,
+                              original_lines=32, year_source_id=16518, month_source_id=16524, first_dated_source_id=16525,
+                              original_toggled=True, numbered_original_toggled=True, cover_anchor='p-00',
+                              first_body_anchor='p-01', cover_bookmark=width==390) for width in VOLUME17_YEAR_WIDTHS]
+              need(document.get('yearBoundaries') == expected_years, 'Volume XVIII predecessor year checks differ')
+              need(document.get('volume18') == {'publication_date_jst':publication_date,'tail':tail,'opening':opening},
+                   'Volume XVIII date, tail or frontispiece evidence differs')
+          def staged_evidence(run_id, expected_record, publication_date=None):
               run = api(f"actions/runs/{run_id}")
               need(run["name"] == WORKFLOW_NAME and run["path"] == WORKFLOW and
                    run["head_branch"] == staging_branch(expected_record["first"], expected_record["last"]) and run["event"] == "push"
@@ -321,6 +385,8 @@ jobs:
                       reading = reading_document["results"]
                       if (expected_record["first"], expected_record["last"]) == VOLUME17_YEAR_RANGE:
                           check_volume17_year_receipt(reading_document)
+                      if (expected_record["first"], expected_record["last"]) == VOLUME18_RANGE:
+                          check_volume18_receipt(reading_document, publication_date)
                       manifest = json.loads(archive.read("output-manifest.json"))
               need(build["release_route"] == expected_record and build["control_revision"] == run["head_sha"] and
                    build["github_run_id"] == str(run_id) and build["github_run_attempt"] == str(run["run_attempt"])
@@ -424,6 +490,13 @@ jobs:
                   if deploying:
                       need(approved != current and request["workflow_pr"] is not None,
                            "Volume XVII year deployment requires its separately reviewed workflow-only merge")
+              publication_date = None
+              if (request["first"], request["last"]) == VOLUME18_RANGE:
+                  check_volume18_files(previous, approved)
+                  publication_date = volume18_publication_date(approved)
+                  if deploying:
+                      need(approved != current and request["workflow_pr"] is not None,
+                           'Volume XVIII requires its separately reviewed workflow-only merge')
               main = api("branches/main")
               need(main["protected"] and main["commit"]["commit"]["verification"]["verified"], "Main is not signed and protected")
               if deploying:
@@ -445,16 +518,21 @@ jobs:
                       need(staging_delta == {STAGE_SPEC: "added", WORKFLOW: "modified"},
                            "Use the revised Volume XVII year workflow only on the isolated staging branch")
 
+              if not deploying and (request["first"], request["last"]) == VOLUME18_RANGE:
+                  need(staging_delta == {STAGE_SPEC: "added", WORKFLOW: "modified"},
+                       'Use the revised Volume XVIII workflow only on the isolated staging branch')
               route = dict(request)
               del route["staging_run"]
               del route["workflow_pr"]
               route.update(workflow_blob=workflow_identity(current), manuscript_revision=approved,
                            manuscript_tree=manuscript["tree"]["sha"], approval_review_id=review["id"],
                            previous_deployment_id=prior_id)
-              evidence = staged_evidence(request["staging_run"], route) if deploying else None
+              evidence = staged_evidence(request["staging_run"], route, publication_date) if deploying else None
               Path("release-route.json").write_text(json.dumps(route, sort_keys=True) + "\n", encoding="utf-8")
               Path("release-staging.json").write_text(json.dumps(evidence, sort_keys=True) + "\n", encoding="utf-8")
               with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as outputs:
+                  if publication_date is not None:
+                      print(f'publication_date_jst={publication_date}', file=outputs)
                   print(f"previous_content={previous}", f"previous_build_revision={source}",
                         f"approved_content={approved}", f"approved_tree={manuscript['tree']['sha']}",
                         f"first={request['first']}", f"last={request['last']}", f"prior_deployment={prior_id}", sep="\n", file=outputs)
@@ -627,6 +705,7 @@ jobs:
       - name: Verify reading and the first and last published routes
         timeout-minutes: 7
         env:
+          PUBLICATION_DATE_JST: ${{ steps.release.outputs.publication_date_jst }}
           FIRST: ${{ steps.release.outputs.first }}
           LAST: ${{ steps.release.outputs.last }}
         run: |
@@ -644,10 +723,12 @@ jobs:
           const first = Number(process.env.FIRST);
           const last = Number(process.env.LAST);
           const yearScope = first === 1902 && last === 1931;
+          const volume18Scope = first === 1992 && last === 2021;
           const yearViews = [[1789, 15252, 15253, 15254, 672, "正治二年庚申", "一日"], [1908, 16001, 16002, 16003, 707, "建仁二年壬戌", "三日"]];
+          if (volume18Scope) yearViews.push([1964,16227,16228,16229,716,'建仁三年癸亥','一日']);
           async function readYear(page, width, specification) {
             const [episode, year, month, dated, canvas, original, firstDate] = specification;
-            const sourceFile = episode === 1789 ? 'batch-1774-1803.json' : 'batch-1902-1931.json';
+            const sourceFile = episode === 1789 ? 'batch-1774-1803.json' : episode === 1964 ? 'batch-1962-1991.json' : 'batch-1902-1931.json';
             const packet = JSON.parse(fs.readFileSync(`site/notes/azumakagami/sources/${sourceFile}`, 'utf8'));
             const sourceRows = packet.rows.filter(row => [year,month,dated].includes(row.id));
             assert.deepEqual(sourceRows.map(row => row.id), [year,month,dated]);
@@ -690,7 +771,87 @@ jobs:
             return {episode, width, source_id:year, month_source_id:month, first_dated_source_id:dated,
               original, original_toggled:true, numbered_original_toggled:true, first_body_anchor:'p-01'};
           }
+          async function volume18Original(page, name) {
+            const panel = page.locator('article details').filter({has:page.locator('summary', {hasText:name})});
+            assert.equal(await panel.count(), 1);
+            const toggle = panel.locator('summary');
+            assert.equal((await toggle.innerText()).trim(), name);
+            assert.equal(await panel.evaluate(node => node.open), false);
+            await toggle.click();
+            assert.equal(await panel.evaluate(node => node.open), true);
+            const result = {raw:await panel.locator('.original').textContent(), label:await panel.innerText(),
+              links:await panel.locator('a').evaluateAll(nodes => nodes.map(node => node.getAttribute('href')))};
+            await toggle.click();
+            assert.equal(await panel.evaluate(node => node.open), false);
+            return result;
+          }
+          async function readVolume18(page, episode, width, rows) {
+            const witness = id => rows.get(id).source.replaceAll('△','　');
+            const facsimile = 'https://kokusho.nijl.ac.jp/biblio/200005040/';
+            const stock = 'https://kokubunken.repo.nii.ac.jp/records/4719';
+            const numbered = await volume18Original(page, '原文と底本を見る');
+            const body = numbered.raw.split('\n');
+            if (episode === 2017) {
+              const tail = await volume18Original(page, '巻十七の末題');
+              assert.equal(tail.raw, '新刊吾妻鏡卷第十七');
+              assert.ok(tail.label.includes('16491'));
+              assert.deepEqual(tail.links, [facsimile+'727',stock]);
+              assert.equal(body.at(-1),witness(16490));
+              assert.ok(!numbered.raw.includes(tail.raw));
+              assert.equal(await page.locator('#p-00, figure.volume-print').count(),0);
+              return {episode,width,source_id:16491,original:tail.raw,original_toggled:true,numbered_original_toggled:true};
+            }
+            const front = page.locator('#entry-16492');
+            assert.equal(await front.count(),1);
+            assert.equal(await page.locator('#entry-16492 + section').getAttribute('id'),'entry-16524');
+            assert.equal(await front.locator('[data-passage]').count(),1);
+            assert.equal(await front.locator('[data-passage]').getAttribute('id'),'p-00');
+            assert.equal(await page.locator('#entry-16524 [data-passage]').first().getAttribute('id'),'p-01');
+            assert.deepEqual(await front.locator('h3').allTextContents(),
+              ['土御門院','摂政左大臣良経','摂政左大臣家実','順徳院','関白左大臣家実','記事の範囲','年記','源実朝','底本注']);
+            const picture=front.locator('figure.volume-print img');
+            assert.equal(await picture.getAttribute('src'),'vol-18.webp');
+            assert.equal(await picture.getAttribute('alt'),'山あいの坂道から、向こうの家並みと光を受ける水辺が小さく見える。');
+            await picture.scrollIntoViewIfNeeded();
+            assert.deepEqual(await picture.evaluate(async img=>{await img.decode();return [img.naturalWidth,img.naturalHeight]}),[1536,1024]);
+            const opening=await volume18Original(page, '巻十八扉の原文');
+            const originals=opening.raw.split('\n');
+            assert.deepEqual(originals,Array.from({length:32},(_,i)=>witness(16492+i)));
+            assert.equal(originals[0],'新刊吾妻鏡巻第十八');
+            assert.equal(originals[16518-16492],'　建仁三年癸亥');
+            assert.ok(opening.label.includes('16492–16523'));
+            assert.deepEqual(opening.links,[facsimile+'728',facsimile+'729',stock]);
+            assert.deepEqual(body.slice(0,2),[witness(16524),witness(16525)]);
+            assert.ok(!numbered.raw.includes('建仁三年癸亥'));
+            let coverBookmark=false;
+            if (width===390) {
+              const mark=front.locator('#p-00 button.mark');
+              assert.equal(await mark.getAttribute('aria-pressed'),'false');
+              await mark.press('Enter');
+              assert.equal(await mark.getAttribute('aria-pressed'),'true');
+              coverBookmark=true;
+            }
+            return {episode,width,first_source_id:16492,last_source_id:16523,original_lines:32,
+              year_source_id:16518,month_source_id:16524,first_dated_source_id:16525,original_toggled:true,
+              numbered_original_toggled:true,cover_anchor:'p-00',first_body_anchor:'p-01',cover_bookmark:coverBookmark};
+          }
           async function main() {
+            const publicationDate=process.env.PUBLICATION_DATE_JST;
+            const volume18={publication_date_jst:publicationDate,tail:[],opening:[]};
+            let volume18Rows;
+            if (volume18Scope) {
+              assert.match(publicationDate,/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/);
+              const data=JSON.parse(fs.readFileSync('site/notes/azumakagami/discovery.json','utf8'));
+              for (let n=first; n<=last; n++) {
+                assert.equal(data[n+'.html'].published,publicationDate);
+                assert.equal(data[n+'.html'].modified,publicationDate);
+              }
+              const physical=JSON.parse(fs.readFileSync('site/notes/azumakagami/sources/batch-1992-2021.json','utf8'));
+              volume18Rows=new Map(physical.rows.map(row=>[row.id,row]));
+              assert.equal(volume18Rows.size,212);
+              assert.deepEqual(physical.rows.filter(row=>row.standalone_paratext).map(row=>row.id),
+                Array.from({length:33},(_,i)=>16491+i));
+            }
             const browser = await chromium.launch();
             const results = [];
             const yearBoundaries = [];
@@ -706,6 +867,11 @@ jobs:
                   const previousYear = await page.goto(base+yearViews[0][0]+'.html');
                   assert.equal(previousYear.status(), 200);
                   yearBoundaries.push(await readYear(page,width,yearViews[0]));
+                }
+                if (volume18Scope) for (const specification of yearViews) {
+                  const prior=await page.goto(base+specification[0]+'.html');
+                  assert.equal(prior.status(),200);
+                  yearBoundaries.push(await readYear(page,width,specification));
                 }
                 for (let n = first - 1; n <= last; n++) {
                   const response = await page.goto(base+n+'.html');
@@ -738,9 +904,29 @@ jobs:
                   if (yearScope && n === yearViews[1][0]) {
                     yearBoundaries.push(await readYear(page,width,yearViews[1]));
                   }
+                  if (volume18Scope && (n===2017 || n===2018)) {
+                    const target=n===2017 ? volume18.tail : volume18.opening;
+                    target.push(await readVolume18(page,n,width,volume18Rows));
+                  }
                   results.push({episode:n,width,originalToggle:true,passageTargets:true,bookmark});
                 }
                 await page.goto(base);
+                if (volume18Scope) {
+                  const cover=page.locator('ol.toc li.volume-break').filter({has:page.locator('img[src="vol-18.webp"]')});
+                  assert.equal(await cover.count(),1);
+                  const siblings=await cover.evaluate(node=>[node.previousElementSibling,node.nextElementSibling]
+                    .map(item=>item.querySelector(':scope > a').getAttribute('href')));
+                  assert.deepEqual(siblings,['2017.html','2018.html']);
+                  if (width===390) {
+                    const panel=page.locator('details#bookmarks');
+                    if (await panel.getAttribute('open')===null) await panel.locator('summary').press('Enter');
+                    const target=base+'2018.html?reading=bookmark#p-00';
+                    await panel.locator('[data-marks] a[href="'+target+'"]').click();
+                    await page.waitForURL(target);
+                    assert.ok(await page.locator('#entry-16492 #p-00').isVisible());
+                    await page.goto(base);
+                  }
+                }
                 assert.equal(await page.locator('ol.toc img[src="vol-12.webp"]').count(), 1);
                 if (width === 390) {
                   const panel = page.locator('details#bookmarks');
@@ -757,9 +943,16 @@ jobs:
             }
             assert.equal(results.length, (last - first + 2) * widths.length);
             const reading = {results};
-            if (yearScope) {
+            if (yearScope || volume18Scope) {
               assert.equal(yearBoundaries.length, yearViews.length * widths.length);
               reading.yearBoundaries = yearBoundaries.sort((a,b) => a.episode-b.episode || a.width-b.width);
+            }
+            if (volume18Scope) {
+              assert.equal(volume18.tail.length,5);
+              assert.equal(volume18.opening.length,5);
+              volume18.tail.sort((a,b)=>a.width-b.width);
+              volume18.opening.sort((a,b)=>a.width-b.width);
+              reading.volume18=volume18;
             }
             fs.writeFileSync('proof/reading.json', JSON.stringify(reading,null,2)+'\n');
           }

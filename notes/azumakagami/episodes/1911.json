@@ -1,0 +1,278 @@
+{
+  "number": 1911,
+  "title": "康清の庭で鞠を蹴る",
+  "sections": [
+    {
+      "date": "正月十二日",
+      "heading": "正月十二日",
+      "weather": "戊午",
+      "source_start": 16018,
+      "source_end": 16020,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十二日。また蹴鞠があった。人数は前と同じだった。",
+          "source_ids": [
+            16018
+          ],
+          "source_spans": [
+            {
+              "source_id": 16018,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "隼人佐<ruby>康清<rt>やすきよ</rt></ruby>入道は、去年、自分の屋敷に鞠場の<ruby>懸<rt>かかり</rt></ruby>の木を植えた。この庭はたいそう興があるので、ご覧いただけないのは残念です、と申し上げた。",
+          "source_ids": [
+            16018,
+            16019,
+            16020
+          ],
+          "source_spans": [
+            {
+              "source_id": 16018,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 16019,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16020,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "頼家はその一同を率い、すぐ康清の庭へ渡った。鞠は五百を数えた。",
+          "source_ids": [
+            16020
+          ],
+          "source_spans": [
+            {
+              "source_id": 16020,
+              "start": 7,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「懸」は蹴鞠の場所を囲う木。前回と同じとされるのは人数で、顔ぶれの同一までは確かめられない。",
+    "日付は正月十二日、刊本の干支は<ruby>戊午<rt>つちのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707\">底本707コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708\">底本708コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>康清<rt>やすきよ</rt></ruby>の庭で鞠を蹴る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）正月十二日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年正月十二日",
+  "date_label": "建仁二年（一二〇二）正月十二日",
+  "summary": "頼家はその一同を連れ、康清入道の庭へ渡る。",
+  "source_start": 16018,
+  "source_end": 16020,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "707左25頁11〜12列と708右26頁1列で戊午、人數同前、懸樹の植栽、五百を確認。",
+      "target_snapshot": "versions/1911-01-before.json",
+      "target": "b5567f208d6356cb2d4f6dd3c47fe90310382dc469d31bfee6791b8d728793aa",
+      "result_snapshot": "versions/1911-01-after.json",
+      "result_sha256": "b5567f208d6356cb2d4f6dd3c47fe90310382dc469d31bfee6791b8d728793aa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "御所の人数、康清の申し出、移動と数を三区分。",
+      "target_snapshot": "versions/1911-02-before.json",
+      "target": "b5567f208d6356cb2d4f6dd3c47fe90310382dc469d31bfee6791b8d728793aa",
+      "result_snapshot": "versions/1911-02-after.json",
+      "result_sha256": "c502824e1c894df6775607f2f3450ad24b5e6f1d5faa892da4a7601e250512a6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "去年は植えた時期。",
+      "target_snapshot": "versions/1911-03-before.json",
+      "target": "c502824e1c894df6775607f2f3450ad24b5e6f1d5faa892da4a7601e250512a6",
+      "result_snapshot": "versions/1911-03-after.json",
+      "result_sha256": "c502824e1c894df6775607f2f3450ad24b5e6f1d5faa892da4a7601e250512a6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "申し出たのは隼人佐康清入道。",
+      "target_snapshot": "versions/1911-04-before.json",
+      "target": "c502824e1c894df6775607f2f3450ad24b5e6f1d5faa892da4a7601e250512a6",
+      "result_snapshot": "versions/1911-04-after.json",
+      "result_sha256": "d3d108236fa5e70db31be70cacca40e32819d0ac3684c7e9df26ef34025733f1"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "仍は申し出に続く移動。",
+      "target_snapshot": "versions/1911-05-before.json",
+      "target": "d3d108236fa5e70db31be70cacca40e32819d0ac3684c7e9df26ef34025733f1",
+      "result_snapshot": "versions/1911-05-after.json",
+      "result_sha256": "d3d108236fa5e70db31be70cacca40e32819d0ac3684c7e9df26ef34025733f1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "主語を補いつつ人数と顔ぶれの同一を区別した。",
+      "target_snapshot": "versions/1911-06-before.json",
+      "target": "d3d108236fa5e70db31be70cacca40e32819d0ac3684c7e9df26ef34025733f1",
+      "result_snapshot": "versions/1911-06-after.json",
+      "result_sha256": "32d572758ed82171bd4e9c822b7caea7c4a6f6fc952696896684713bbdbfc72e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "懸と五百が指すものを確認。",
+      "target_snapshot": "versions/1911-07-before.json",
+      "target": "32d572758ed82171bd4e9c822b7caea7c4a6f6fc952696896684713bbdbfc72e",
+      "result_snapshot": "versions/1911-07-after.json",
+      "result_sha256": "c790124246b727c38c1dd64b8877ecab37b93ecc7912f5d59c948fa0b6cb7306"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は康清の庭での蹴鞠。",
+      "target_snapshot": "versions/1911-08-before.json",
+      "target": "c790124246b727c38c1dd64b8877ecab37b93ecc7912f5d59c948fa0b6cb7306",
+      "result_snapshot": "versions/1911-08-after.json",
+      "result_sha256": "cea3adef2b9584248de0117c89119e11f88835fed811b3606b362bfcfcf15378"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "隼人佐、康清、懸の傍訓を精査。",
+      "target_snapshot": "versions/1911-09-before.json",
+      "target": "cea3adef2b9584248de0117c89119e11f88835fed811b3606b362bfcfcf15378",
+      "result_snapshot": "versions/1911-09-after.json",
+      "result_sha256": "0bbce512cdfb5cbd4ac4c1bbdfab770604108e15144f71800004285d3ab912f9"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "跨頁の残念だとの申し出と移動、次の十四日を確認。",
+      "target_snapshot": "versions/1911-10-before.json",
+      "target": "0bbce512cdfb5cbd4ac4c1bbdfab770604108e15144f71800004285d3ab912f9",
+      "result_snapshot": "versions/1911-10-after.json",
+      "result_sha256": "0bbce512cdfb5cbd4ac4c1bbdfab770604108e15144f71800004285d3ab912f9"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "康清",
+      "reading": "やすきよ",
+      "source_id": 16018,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁11列「康」から次列「清」の傍訓ヤスキヨ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "懸",
+      "reading": "かかり",
+      "source_id": 16019,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁12列の傍訓カヽリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16018,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊午",
+      "reading": "つちのえうま",
+      "source_id": 16018,
+      "canvas": 707,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0bbce512cdfb5cbd4ac4c1bbdfab770604108e15144f71800004285d3ab912f9",
+  "image": {
+    "file": "1911-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "康清の鞠場に添える、木を植えた土の庭（想像図）",
+    "alt": "板塀の内側に土の広い庭があり、細い幹の若い木が間を空けて立っている。",
+    "focus_y": 0.53
+  },
+  "scan_verification": {
+    "scans": [
+      707,
+      708
+    ],
+    "scan_sha256": {
+      "707": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "708": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f"
+    },
+    "evidence_file": "1911-facsimile-review.md",
+    "evidence_sha256": "405cb0c0662136b006bc231e86f484abb06ce89e9f669cdba5abbf5ac45e37fd",
+    "findings": "707左25頁11〜12列と708右26頁1列で戊午、人數同前、懸樹の植栽、五百を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "76e7feb32c29e09fbc6621bb1dc18dd85f2dab44431a3c5d69ad0dc27cddda6d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

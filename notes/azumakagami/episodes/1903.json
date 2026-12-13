@@ -1,0 +1,244 @@
+{
+  "number": 1903,
+  "title": "宣衡が左衛門督の辞状を届けに上洛する",
+  "sections": [
+    {
+      "date": "十二月二日",
+      "heading": "十二月二日",
+      "weather": "戊寅",
+      "source_start": 15983,
+      "source_end": 15984,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二日、晴れ。文章生宣衡が使いとして京へ上った。左衛門督の辞状を差し出すためである。",
+          "source_ids": [
+            15983,
+            15984
+          ],
+          "source_spans": [
+            {
+              "source_id": 15983,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15984,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "このため、位階の署名を省くよう<ruby>政所<rt>まんどころ</rt></ruby>に仰せがあった。",
+          "source_ids": [
+            15984
+          ],
+          "source_spans": [
+            {
+              "source_id": 15984,
+              "start": 7,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "公式月日欄と暦に従い十二月二日とした。底本に月建はなく、比較本文の「十二月大」を本文に補わない。「御位署」は位階の署名と解した。",
+    "日付は十二月二日、刊本の干支は<ruby>戊寅<rt>つちのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/706\">底本706コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "宣衡が左衛門督の辞状を届けに上洛する",
+  "date_label_html": "建仁元年（一二〇一）十二月二日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年十二月二日",
+  "date_label": "建仁元年（一二〇一）十二月二日",
+  "summary": "宣衡が使いとなり、政所には位階の署名を省くよう指示が出る。",
+  "source_start": 15983,
+  "source_end": 15984,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "706右12〜左1列の戊寅、宣衡、左衛門督辞状、御位署、政所を改面を追って確認。 706コマ左23頁1列。「政所」の傍訓「マンドコロ」を実見し、「まんどころ」を採用。",
+      "target_snapshot": "versions/1903-01-before.json",
+      "target": "f8d4c6787582e234e970aab5651dfa758db348bef9a14ac698e8442efccffe07",
+      "result_snapshot": "versions/1903-01-after.json",
+      "result_sha256": "f8d4c6787582e234e970aab5651dfa758db348bef9a14ac698e8442efccffe07"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "上洛の目的と役所への指示を二段にした。",
+      "target_snapshot": "versions/1903-02-before.json",
+      "target": "f8d4c6787582e234e970aab5651dfa758db348bef9a14ac698e8442efccffe07",
+      "result_snapshot": "versions/1903-02-after.json",
+      "result_sha256": "19ec444c726fd0298558a32951c9f4ea2246fd5c1993cb5cc3e2a49ac4c51332"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十二月の日付は刊本に月建を増やさず表示する。",
+      "target_snapshot": "versions/1903-03-before.json",
+      "target": "19ec444c726fd0298558a32951c9f4ea2246fd5c1993cb5cc3e2a49ac4c51332",
+      "result_snapshot": "versions/1903-03-after.json",
+      "result_sha256": "19ec444c726fd0298558a32951c9f4ea2246fd5c1993cb5cc3e2a49ac4c51332"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "文章生の宣衡が使いの側。",
+      "target_snapshot": "versions/1903-04-before.json",
+      "target": "19ec444c726fd0298558a32951c9f4ea2246fd5c1993cb5cc3e2a49ac4c51332",
+      "result_snapshot": "versions/1903-04-after.json",
+      "result_sha256": "d0485b1c823286b851e8057a54499b2622e213e3648e90b7abad4a58df5bebc1"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "辞状の対象は左衛門督。",
+      "target_snapshot": "versions/1903-05-before.json",
+      "target": "d0485b1c823286b851e8057a54499b2622e213e3648e90b7abad4a58df5bebc1",
+      "result_snapshot": "versions/1903-05-after.json",
+      "result_sha256": "d0485b1c823286b851e8057a54499b2622e213e3648e90b7abad4a58df5bebc1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "位署は位階の署名とし辞職の許可は書かない。",
+      "target_snapshot": "versions/1903-06-before.json",
+      "target": "d0485b1c823286b851e8057a54499b2622e213e3648e90b7abad4a58df5bebc1",
+      "result_snapshot": "versions/1903-06-after.json",
+      "result_sha256": "fd7033a78b4ec431a77bef2f4180d98ddcbac2026a6f42ed8fcaf1990dd4952c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建の比較本との差と御位署の訳を注に記した。",
+      "target_snapshot": "versions/1903-07-before.json",
+      "target": "fd7033a78b4ec431a77bef2f4180d98ddcbac2026a6f42ed8fcaf1990dd4952c",
+      "result_snapshot": "versions/1903-07-after.json",
+      "result_sha256": "537c98753614d8e7fc34e0c951bf39ef14d187a6128ecb77ca0bfd9693db8f83"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに宣衡と上洛目的を示した。 p-02「政所」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1903-08-before.json",
+      "target": "537c98753614d8e7fc34e0c951bf39ef14d187a6128ecb77ca0bfd9693db8f83",
+      "result_snapshot": "versions/1903-08-after.json",
+      "result_sha256": "7c19fd3f18345fc8b8e8fa0388f71e15e8282af820321ab8a8a9bff836991ea7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "筆記官と人名の未確認読みを補わない。 底本15984の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1903-09-before.json",
+      "target": "7c19fd3f18345fc8b8e8fa0388f71e15e8282af820321ab8a8a9bff836991ea7",
+      "result_snapshot": "versions/1903-09-after.json",
+      "result_sha256": "61cd29e2bf1eaca42e323010672fd0c09db7436528e2264c0e74c4991e8bdcfd"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "官、書名、次の三日、次回の十二月の継続を照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1903-10-before.json",
+      "target": "61cd29e2bf1eaca42e323010672fd0c09db7436528e2264c0e74c4991e8bdcfd",
+      "result_snapshot": "versions/1903-10-after.json",
+      "result_sha256": "61cd29e2bf1eaca42e323010672fd0c09db7436528e2264c0e74c4991e8bdcfd"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "政所",
+      "reading": "まんどころ",
+      "source_id": 15984,
+      "canvas": 706,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/706",
+      "source_snapshot": "references/706.jpg",
+      "source_sha256": "7e09a0d8abf428fc03f154dd3f3d5ba629b0fdcf1c1d4cfa842caeaccd8ca83e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "706コマ左23頁1列。「政所」の傍訓「マンドコロ」を実見し、「まんどころ」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "戊寅",
+      "reading": "つちのえとら",
+      "source_id": 15983,
+      "canvas": 706,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "御位署",
+      "reading": null,
+      "source_id": 15984,
+      "canvas": 706,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/706",
+      "source_snapshot": "references/706.jpg",
+      "source_sha256": "7e09a0d8abf428fc03f154dd3f3d5ba629b0fdcf1c1d4cfa842caeaccd8ca83e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刊本の字を保存し、位階の署名とした。",
+      "status": "held",
+      "locations": "p-02・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "61cd29e2bf1eaca42e323010672fd0c09db7436528e2264c0e74c4991e8bdcfd",
+  "image": {
+    "file": "1903-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "宣衡が京へ届けた辞状に添える、折った紙（想像図）",
+    "alt": "濃い緑の布に、細い紐を掛けた無地の折った紙が置かれている。",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      706
+    ],
+    "scan_sha256": {
+      "706": "7e09a0d8abf428fc03f154dd3f3d5ba629b0fdcf1c1d4cfa842caeaccd8ca83e"
+    },
+    "evidence_file": "1903-facsimile-review.md",
+    "evidence_sha256": "d485c4348483ec1afa5efb381d181ecc31c51f7e4aa129438393dc4248005476",
+    "findings": "706右12〜左1列の戊寅、宣衡、左衛門督辞状、御位署、政所を改面を追って確認。 706コマ左23頁1列。「政所」の傍訓「マンドコロ」を実見し、「まんどころ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a858d3a7a48799b27c44741e99d9d86ee716d7689c673f5c49ab57b56611d424",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

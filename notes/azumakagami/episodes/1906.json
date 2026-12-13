@@ -1,0 +1,245 @@
+{
+  "number": 1906,
+  "title": "左衛門督の辞表が返される",
+  "sections": [
+    {
+      "date": "十二月二十八日",
+      "heading": "十二月二十八日",
+      "weather": "甲辰",
+      "source_start": 15997,
+      "source_end": 15998,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十八日。善進士が京都から戻った。",
+          "source_ids": [
+            15997
+          ],
+          "source_spans": [
+            {
+              "source_id": 15997,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "こう報告した。「十五日に辞表を差し出しましたが、<ruby>勅許<rt>ちょっきょ</rt></ruby>が得られず、返されました。」",
+          "source_ids": [
+            15997,
+            15998
+          ],
+          "source_spans": [
+            {
+              "source_id": 15997,
+              "start": 16,
+              "end": 22
+            },
+            {
+              "source_id": 15998,
+              "start": 0,
+              "end": 16
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本「善進士」は二日の宣衡という表記と区別した。",
+    "日付は十二月二十八日、刊本の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707\">底本707コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "左衛門督の辞表が返される",
+  "date_label_html": "建仁元年（一二〇一）十二月二十八日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年十二月二十八日",
+  "date_label": "建仁元年（一二〇一）十二月二十八日",
+  "summary": "善進士は、辞表を届けたものの勅許がなかったと伝える。",
+  "source_start": 15997,
+  "source_end": 15998,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "707右2〜3列で甲辰、善進士、十五日、無勅許、返下を照合。 707コマ右24頁3列。「勅許」の傍訓「チヨクキヨ」を実見し、「ちょっきょ」を採用。",
+      "target_snapshot": "versions/1906-01-before.json",
+      "target": "ea6aa75d01769aad8de3f27b3440c81018187a98390e0587cea3310edbd7c506",
+      "result_snapshot": "versions/1906-01-after.json",
+      "result_sha256": "ea6aa75d01769aad8de3f27b3440c81018187a98390e0587cea3310edbd7c506"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "帰参と報告を二段にした。",
+      "target_snapshot": "versions/1906-02-before.json",
+      "target": "ea6aa75d01769aad8de3f27b3440c81018187a98390e0587cea3310edbd7c506",
+      "result_snapshot": "versions/1906-02-after.json",
+      "result_sha256": "0ac72b562be0eca05103c52676f4fd15f9b00457bb41c89c886c3ccdd85f72b8"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二十八日は帰参。",
+      "target_snapshot": "versions/1906-03-before.json",
+      "target": "0ac72b562be0eca05103c52676f4fd15f9b00457bb41c89c886c3ccdd85f72b8",
+      "result_snapshot": "versions/1906-03-after.json",
+      "result_sha256": "0ac72b562be0eca05103c52676f4fd15f9b00457bb41c89c886c3ccdd85f72b8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十五日は辞表の提出。",
+      "target_snapshot": "versions/1906-04-before.json",
+      "target": "0ac72b562be0eca05103c52676f4fd15f9b00457bb41c89c886c3ccdd85f72b8",
+      "result_snapshot": "versions/1906-04-after.json",
+      "result_sha256": "2bfec26d999b26c98834014d15c80dc131c9a6987608fdba4d17fff3a4667f9c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "勅許が得られなかったことを残す。",
+      "target_snapshot": "versions/1906-05-before.json",
+      "target": "2bfec26d999b26c98834014d15c80dc131c9a6987608fdba4d17fff3a4667f9c",
+      "result_snapshot": "versions/1906-05-after.json",
+      "result_sha256": "2bfec26d999b26c98834014d15c80dc131c9a6987608fdba4d17fff3a4667f9c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "返された対象は辞表。",
+      "target_snapshot": "versions/1906-06-before.json",
+      "target": "2bfec26d999b26c98834014d15c80dc131c9a6987608fdba4d17fff3a4667f9c",
+      "result_snapshot": "versions/1906-06-after.json",
+      "result_sha256": "e5c9d116089ccad2bc99fc3bec8a1e1927ea449829a3160c221d711e1fa5c230"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "肩書の善進士と宣衡を揃えない。",
+      "target_snapshot": "versions/1906-07-before.json",
+      "target": "e5c9d116089ccad2bc99fc3bec8a1e1927ea449829a3160c221d711e1fa5c230",
+      "result_snapshot": "versions/1906-07-after.json",
+      "result_sha256": "4e6ea49d58a62c51100646a71805af3d7e8fec974d5a9fa429192aa732d002cb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに辞表返却を示す。 p-02「勅許」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1906-08-before.json",
+      "target": "4e6ea49d58a62c51100646a71805af3d7e8fec974d5a9fa429192aa732d002cb",
+      "result_snapshot": "versions/1906-08-after.json",
+      "result_sha256": "27de0f01bd8a3f2393c38d71c727e98e1c573add9b7bf092afaef30893253450"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "善進士の全読は保留。 底本15998の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1906-09-before.json",
+      "target": "27de0f01bd8a3f2393c38d71c727e98e1c573add9b7bf092afaef30893253450",
+      "result_snapshot": "versions/1906-09-after.json",
+      "result_sha256": "9c1afd98c3c878ceaed262bb2faebef39756bcef815fa56697d4bac6d5867305"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二日付と次の廿九日との境界を確かめた。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1906-10-before.json",
+      "target": "9c1afd98c3c878ceaed262bb2faebef39756bcef815fa56697d4bac6d5867305",
+      "result_snapshot": "versions/1906-10-after.json",
+      "result_sha256": "9c1afd98c3c878ceaed262bb2faebef39756bcef815fa56697d4bac6d5867305"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "勅許",
+      "reading": "ちょっきょ",
+      "source_id": 15998,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707コマ右24頁3列。「勅許」の傍訓「チヨクキヨ」を実見し、「ちょっきょ」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 15997,
+      "canvas": 707,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "善進士",
+      "reading": null,
+      "source_id": 15997,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の呼称を保存した。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "9c1afd98c3c878ceaed262bb2faebef39756bcef815fa56697d4bac6d5867305",
+  "image": {
+    "file": "1906-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "差し戻された辞表に添える、板の盆と折り紙（想像図）",
+    "alt": "低い木の盆の縁の下から、無地の折った紙が手前にのぞいている。",
+    "focus_y": 0.65
+  },
+  "scan_verification": {
+    "scans": [
+      707
+    ],
+    "scan_sha256": {
+      "707": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043"
+    },
+    "evidence_file": "1906-facsimile-review.md",
+    "evidence_sha256": "6caf3131eca4beab1eb8386b67bfba70735d9fc01d31a4adecaa2651091121be",
+    "findings": "707右2〜3列で甲辰、善進士、十五日、無勅許、返下を照合。 707コマ右24頁3列。「勅許」の傍訓「チヨクキヨ」を実見し、「ちょっきょ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0b76aa942dd87b6e739b8a5369536fd55f93d9efdf671aa367217150d784612c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

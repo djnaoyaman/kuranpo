@@ -1,0 +1,268 @@
+{
+  "number": 1931,
+  "title": "遠州が夢のお告げを受け、伊豆へ下る",
+  "sections": [
+    {
+      "date": "六月一日",
+      "heading": "六月一日",
+      "weather": "甲戌",
+      "source_start": 16099,
+      "source_end": 16102,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "一日。晴れ。遠州は伊豆国の北条へ下った。夢のお告げがあり、亡き息子の北条三郎<ruby>宗時<rt>むねとき</rt></ruby>の菩提を弔うためだった。",
+          "source_ids": [
+            16099,
+            16100,
+            16101
+          ],
+          "source_spans": [
+            {
+              "source_id": 16099,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 16100,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16101,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "宗時の墓と堂は、伊豆国の<ruby>桑原<rt>くわばら</rt></ruby>郷にあった。",
+          "source_ids": [
+            16101,
+            16102
+          ],
+          "source_spans": [
+            {
+              "source_id": 16101,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 16102,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "六月小は月見出し。干支の刻字・翻刻は甲戌。甲の傍訓は「キノト」に見え、六十干支表の甲戌の全読とは区別した。",
+    "日付は六月一日、刊本の干支は<ruby>甲戌<rt>きのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/711\">底本711コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "遠州が夢のお告げを受け、伊豆へ下る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）六月一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年六月一日",
+  "date_label": "建仁二年（一二〇二）六月一日",
+  "summary": "亡くした息子宗時の菩提を弔うため、遠州が伊豆国の北条に向かう。",
+  "source_start": 16099,
+  "source_end": 16102,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "711右32頁8〜11列で六月小、甲戌晴、遠州、夢想告、亡息宗時、墳墓堂、桑原郷を照合。",
+      "target_snapshot": "versions/1931-01-before.json",
+      "target": "9d98225acf6b3722ee6df38aa52784f28f0c8e2b7a00cf2d3df1e9514ff6f35d",
+      "result_snapshot": "versions/1931-01-after.json",
+      "result_sha256": "9d98225acf6b3722ee6df38aa52784f28f0c8e2b7a00cf2d3df1e9514ff6f35d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "旅の目的と墓所について二段にした。",
+      "target_snapshot": "versions/1931-02-before.json",
+      "target": "9d98225acf6b3722ee6df38aa52784f28f0c8e2b7a00cf2d3df1e9514ff6f35d",
+      "result_snapshot": "versions/1931-02-after.json",
+      "result_sha256": "4a065c41468971c906a067058753b19feba408b3b3ed069a0fdb41501249bfc6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "六月一日、前話の五月末と別。",
+      "target_snapshot": "versions/1931-03-before.json",
+      "target": "4a065c41468971c906a067058753b19feba408b3b3ed069a0fdb41501249bfc6",
+      "result_snapshot": "versions/1931-03-after.json",
+      "result_sha256": "4a065c41468971c906a067058753b19feba408b3b3ed069a0fdb41501249bfc6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "遠州とその亡息宗時を区別。",
+      "target_snapshot": "versions/1931-04-before.json",
+      "target": "4a065c41468971c906a067058753b19feba408b3b3ed069a0fdb41501249bfc6",
+      "result_snapshot": "versions/1931-04-after.json",
+      "result_sha256": "99afbc64fcb7fb46a535e866567a69926c9dec783eb9c063270de25f2e98a24c"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "墓と堂がある場所は桑原郷。",
+      "target_snapshot": "versions/1931-05-before.json",
+      "target": "99afbc64fcb7fb46a535e866567a69926c9dec783eb9c063270de25f2e98a24c",
+      "result_snapshot": "versions/1931-05-after.json",
+      "result_sha256": "99afbc64fcb7fb46a535e866567a69926c9dec783eb9c063270de25f2e98a24c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "お告げの具体的内容を補わない。",
+      "target_snapshot": "versions/1931-06-before.json",
+      "target": "99afbc64fcb7fb46a535e866567a69926c9dec783eb9c063270de25f2e98a24c",
+      "result_snapshot": "versions/1931-06-after.json",
+      "result_sha256": "9d9a52697b99623accc90378f975cc6898ec9ea06a9d2060cd40a09b2ecad230"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "甲戌と甲の傍訓の違いを注記。",
+      "target_snapshot": "versions/1931-07-before.json",
+      "target": "9d9a52697b99623accc90378f975cc6898ec9ea06a9d2060cd40a09b2ecad230",
+      "result_snapshot": "versions/1931-07-after.json",
+      "result_sha256": "09e3cb712858df877a7aa2097013082534828fa82b8e3937b2f3fb638598552d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は旅のきっかけと行き先。",
+      "target_snapshot": "versions/1931-08-before.json",
+      "target": "09e3cb712858df877a7aa2097013082534828fa82b8e3937b2f3fb638598552d",
+      "result_snapshot": "versions/1931-08-after.json",
+      "result_sha256": "0580d24e9b009cf7414c4ed28dd203f40e0de0083e424f9b6e4c32ead39fa102"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宗時と桑原の傍訓を確認。",
+      "target_snapshot": "versions/1931-09-before.json",
+      "target": "0580d24e9b009cf7414c4ed28dd203f40e0de0083e424f9b6e4c32ead39fa102",
+      "result_snapshot": "versions/1931-09-after.json",
+      "result_sha256": "0405f8a3b9bc0a43ed03884ad441c3a0d062aacc080a148a314ab0b573b84c41"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "亡息、菩提、墳墓堂と廿五日の境界を確認。",
+      "target_snapshot": "versions/1931-10-before.json",
+      "target": "0405f8a3b9bc0a43ed03884ad441c3a0d062aacc080a148a314ab0b573b84c41",
+      "result_snapshot": "versions/1931-10-after.json",
+      "result_sha256": "0405f8a3b9bc0a43ed03884ad441c3a0d062aacc080a148a314ab0b573b84c41"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "宗時",
+      "reading": "むねとき",
+      "source_id": 16101,
+      "canvas": 711,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/711",
+      "source_snapshot": "references/711.jpg",
+      "source_sha256": "26f8709e5e9e34228740ce9cf9a5d7b71011a5c401347ad7f1547a439c33e717",
+      "checked_at": "2026-12-12",
+      "reading_basis": "711右32頁10列の傍訓ムネトキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "桑原",
+      "reading": "くわばら",
+      "source_id": 16102,
+      "canvas": 711,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/711",
+      "source_snapshot": "references/711.jpg",
+      "source_sha256": "26f8709e5e9e34228740ce9cf9a5d7b71011a5c401347ad7f1547a439c33e717",
+      "checked_at": "2026-12-12",
+      "reading_basis": "711右32頁11列の傍訓クハバラ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16100,
+      "canvas": 711,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲戌",
+      "reading": "きのえいぬ",
+      "source_id": 16100,
+      "canvas": 711,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0405f8a3b9bc0a43ed03884ad441c3a0d062aacc080a148a314ab0b573b84c41",
+  "image": {
+    "file": "1931-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "桑原郷の墓堂に添える、木立に囲まれた小堂（想像図）",
+    "alt": "緑の木立の中を細い道が延び、格子戸のある木造の小堂に続いている。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      711
+    ],
+    "scan_sha256": {
+      "711": "26f8709e5e9e34228740ce9cf9a5d7b71011a5c401347ad7f1547a439c33e717"
+    },
+    "evidence_file": "1931-facsimile-review.md",
+    "evidence_sha256": "c57f2834f199b8d87d9dce93c2545d924ad81d23592584422d88c63f48b20c4b",
+    "findings": "711右32頁8〜11列で六月小、甲戌晴、遠州、夢想告、亡息宗時、墳墓堂、桑原郷を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7eebac99c7608e7bf291ece7c99630d34c1df37b417f603a37ea98780f723f44",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

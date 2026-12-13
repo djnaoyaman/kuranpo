@@ -1,0 +1,251 @@
+{
+  "number": 1876,
+  "title": "拍原弥三郎を討ち取ったとの知らせ",
+  "sections": [
+    {
+      "date": "五月十七日",
+      "heading": "五月十七日",
+      "weather": "丙寅",
+      "source_start": 15840,
+      "source_end": 15843,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十七日。佐々木左衛門尉<ruby>定綱<rt>さだつな</rt></ruby>の飛脚が着いた。",
+          "source_ids": [
+            15840
+          ],
+          "source_spans": [
+            {
+              "source_id": 15840,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "飛脚はこう報告した。「拍原弥三郎は去年、三尾谷十郎に襲われたときに逃げてから、行方が分かりませんでした。広綱の弟、四郎信綱がその居場所を突き止め、今月九日に討ち取りました。」",
+          "source_ids": [
+            15841,
+            15842,
+            15843
+          ],
+          "source_spans": [
+            {
+              "source_id": 15841,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15842,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15843,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "quoted_document": true
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この条の表記は底本「拍原」。比較欄の「柏原」、先の条の「栢原」と区別した。飛脚の到着は五月十七日、討ち取ったのは同月九日。",
+    "日付は五月十七日、刊本の干支は<ruby>丙寅<rt>ひのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/700\">底本700コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "拍原弥三郎を討ち取ったとの知らせ",
+  "date_label_html": "建仁元年（一二〇一）五月十七日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年五月十七日",
+  "date_label": "建仁元年（一二〇一）五月十七日",
+  "summary": "佐々木定綱の飛脚が、信綱が逃亡中の弥三郎を見つけて討ち取ったと報告する。",
+  "source_start": 15840,
+  "source_end": 15843,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "700左1〜4列で丙寅、拍原、広綱弟、九日の誅戮を確認。 700コマ左11頁1列。「定綱」の傍訓「サダツナ」を実見し、「さだつな」を採用。",
+      "target_snapshot": "versions/1876-01-before.json",
+      "target": "47f978df3df28ff98c9c3222c14e7164fc0cbd277ef8ee57ab34126b1ce01f07",
+      "result_snapshot": "versions/1876-01-after.json",
+      "result_sha256": "47f978df3df28ff98c9c3222c14e7164fc0cbd277ef8ee57ab34126b1ce01f07"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "到着と報告を二段に分けた。",
+      "target_snapshot": "versions/1876-02-before.json",
+      "target": "47f978df3df28ff98c9c3222c14e7164fc0cbd277ef8ee57ab34126b1ce01f07",
+      "result_snapshot": "versions/1876-02-after.json",
+      "result_sha256": "12a762777d8b838ee899bc17e804e8c7973d85baf2cb9e85c50f73925da8734e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "報告者は定綱本人でなく飛脚。",
+      "target_snapshot": "versions/1876-03-before.json",
+      "target": "12a762777d8b838ee899bc17e804e8c7973d85baf2cb9e85c50f73925da8734e",
+      "result_snapshot": "versions/1876-03-after.json",
+      "result_sha256": "12a762777d8b838ee899bc17e804e8c7973d85baf2cb9e85c50f73925da8734e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "逃げたのは前年、襲ったのは三尾谷十郎。",
+      "target_snapshot": "versions/1876-04-before.json",
+      "target": "12a762777d8b838ee899bc17e804e8c7973d85baf2cb9e85c50f73925da8734e",
+      "result_snapshot": "versions/1876-04-after.json",
+      "result_sha256": "8771abc3bd66516ac9e00cd64e88724a8509579be600dd313d3cc7a4e510a6c3"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "討った四郎信綱は広綱の弟。",
+      "target_snapshot": "versions/1876-05-before.json",
+      "target": "8771abc3bd66516ac9e00cd64e88724a8509579be600dd313d3cc7a4e510a6c3",
+      "result_snapshot": "versions/1876-05-after.json",
+      "result_sha256": "8771abc3bd66516ac9e00cd64e88724a8509579be600dd313d3cc7a4e510a6c3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "襲撃と討死を別の人物・時点として保存。",
+      "target_snapshot": "versions/1876-06-before.json",
+      "target": "8771abc3bd66516ac9e00cd64e88724a8509579be600dd313d3cc7a4e510a6c3",
+      "result_snapshot": "versions/1876-06-after.json",
+      "result_sha256": "693fbb2cf506bad89ba1bb38ebbc7d44a1ecb7090ff5d77651145c4812c069c6"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "拍・柏・栢の字形を注で区別。",
+      "target_snapshot": "versions/1876-07-before.json",
+      "target": "693fbb2cf506bad89ba1bb38ebbc7d44a1ecb7090ff5d77651145c4812c069c6",
+      "result_snapshot": "versions/1876-07-after.json",
+      "result_sha256": "2f899dc38b706b856e606ab5e86eecc752b0a71b58e7dcf2e2801e50fb2347a6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しで報告を示した。 p-01「定綱」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1876-08-before.json",
+      "target": "2f899dc38b706b856e606ab5e86eecc752b0a71b58e7dcf2e2801e50fb2347a6",
+      "result_snapshot": "versions/1876-08-after.json",
+      "result_sha256": "ab27bf32be715de62b61e5ce092aa562dac8ef1022b006e4074a03c2f9faf127"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "異字から人名ルビを推測しない。 底本15840の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1876-09-before.json",
+      "target": "ab27bf32be715de62b61e5ce092aa562dac8ef1022b006e4074a03c2f9faf127",
+      "result_snapshot": "versions/1876-09-after.json",
+      "result_sha256": "5ad73577c5a4c1cf574ba3a41c4635a0465b54df2f871b1b75bdc74875c02c14"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九日・十七日、二人の通称、六月大境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1876-10-before.json",
+      "target": "5ad73577c5a4c1cf574ba3a41c4635a0465b54df2f871b1b75bdc74875c02c14",
+      "result_snapshot": "versions/1876-10-after.json",
+      "result_sha256": "5ad73577c5a4c1cf574ba3a41c4635a0465b54df2f871b1b75bdc74875c02c14"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "定綱",
+      "reading": "さだつな",
+      "source_id": 15840,
+      "canvas": 700,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/700",
+      "source_snapshot": "references/700.jpg",
+      "source_sha256": "815779e25b2153d4fb6e2ee0bd072dc0ce3bb5d02d21066847f5d635c52e678c",
+      "checked_at": "2026-12-12",
+      "reading_basis": "700コマ左11頁1列。「定綱」の傍訓「サダツナ」を実見し、「さだつな」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "丙寅",
+      "reading": "ひのえとら",
+      "source_id": 15840,
+      "canvas": 700,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "拍原弥三郎",
+      "reading": null,
+      "source_id": 15841,
+      "canvas": 700,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/700",
+      "source_snapshot": "references/700.jpg",
+      "source_sha256": "815779e25b2153d4fb6e2ee0bd072dc0ce3bb5d02d21066847f5d635c52e678c",
+      "checked_at": "2026-12-12",
+      "reading_basis": "この条の刻字と比較・前掲の字は揃えず、読みに決め手を置かない。",
+      "status": "held",
+      "locations": "p-02・訳注"
+    }
+  ],
+  "final_manuscript_sha256": "5ad73577c5a4c1cf574ba3a41c4635a0465b54df2f871b1b75bdc74875c02c14",
+  "image": {
+    "file": "1876-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "定綱の飛脚が着いた記事に添える、小川の橋（想像図）",
+    "alt": "緑の木と草の間で、青い浅瀬に木の橋が架かっている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      700
+    ],
+    "scan_sha256": {
+      "700": "815779e25b2153d4fb6e2ee0bd072dc0ce3bb5d02d21066847f5d635c52e678c"
+    },
+    "evidence_file": "1876-facsimile-review.md",
+    "evidence_sha256": "39d6ada1a8596b55bf68c184a73e35eebd3f0afb89f593d6850a8d5cb68f45c8",
+    "findings": "700左1〜4列で丙寅、拍原、広綱弟、九日の誅戮を確認。 700コマ左11頁1列。「定綱」の傍訓「サダツナ」を実見し、「さだつな」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0dd4618efa2179cfc49f522e15532969beb7b2421db4e921be3343a432126f9f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

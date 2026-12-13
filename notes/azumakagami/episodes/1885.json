@@ -1,0 +1,230 @@
+{
+  "number": 1885,
+  "title": "二度の暴風で穀物が失われる",
+  "sections": [
+    {
+      "date": "八月二十三日",
+      "heading": "八月二十三日",
+      "weather": "庚子",
+      "source_start": 15889,
+      "source_end": 15890,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十三日。去る十一日と同じように激しい雨と大風があった。",
+          "source_ids": [
+            15889
+          ],
+          "source_spans": [
+            {
+              "source_id": 15889,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "二度にわたる<ruby>暴風<rt>ぼうふう</rt></ruby>で各地の穀物が損なわれ、倉には何一つ納まらなかったという。",
+          "source_ids": [
+            15889,
+            15890
+          ],
+          "source_spans": [
+            {
+              "source_id": 15889,
+              "start": 18,
+              "end": 22
+            },
+            {
+              "source_id": 15890,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "八月十一日とこの日の暴風をまとめて、底本は「兩度」とする。",
+    "日付は八月二十三日、刊本の干支は<ruby>庚子<rt>かのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/702\">底本702コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "二度の暴風で穀物が失われる",
+  "date_label_html": "建仁元年（一二〇一）八月二十三日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年八月二十三日",
+  "date_label": "建仁元年（一二〇一）八月二十三日",
+  "summary": "八月十一日に続いて暴風雨に見舞われ、穀物が倉に納まらなかったと伝わる。",
+  "source_start": 15889,
+  "source_end": 15890,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "702左2〜3列で庚子、如去十一日、兩度、五穀、庫倉を照合。 702コマ左15頁2列と次列。「暴風」と傍訓「ボ」を実見。同じ底本の471コマ左59頁9列（10692）の「暴風」傍訓「ボフウ」を照合し、「ぼうふう」を採用。",
+      "target_snapshot": "versions/1885-01-before.json",
+      "target": "a5a3197cc518267da5db1a09864731bea20950faa6eeba386e898bd86d9437c5",
+      "result_snapshot": "versions/1885-01-after.json",
+      "result_sha256": "a5a3197cc518267da5db1a09864731bea20950faa6eeba386e898bd86d9437c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "本日の雨風と二度を通じた被害を二段に分けた。",
+      "target_snapshot": "versions/1885-02-before.json",
+      "target": "a5a3197cc518267da5db1a09864731bea20950faa6eeba386e898bd86d9437c5",
+      "result_snapshot": "versions/1885-02-after.json",
+      "result_sha256": "e9036479c239e2658192407201b23e391b4726a413c4a2b681478643b8fa537a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "同月十一日の暴風と比較すると読んだ。",
+      "target_snapshot": "versions/1885-03-before.json",
+      "target": "e9036479c239e2658192407201b23e391b4726a413c4a2b681478643b8fa537a",
+      "result_snapshot": "versions/1885-03-after.json",
+      "result_sha256": "e9036479c239e2658192407201b23e391b4726a413c4a2b681478643b8fa537a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "雨と風の程度を原文どおりとした。",
+      "target_snapshot": "versions/1885-04-before.json",
+      "target": "e9036479c239e2658192407201b23e391b4726a413c4a2b681478643b8fa537a",
+      "result_snapshot": "versions/1885-04-after.json",
+      "result_sha256": "5ddb8dddca4eba62866d5ac6cd66eb61e7f10fec477c02564bd746b7990c207d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "穀物被害の広がりを書き、具体県数は入れない。",
+      "target_snapshot": "versions/1885-05-before.json",
+      "target": "5ddb8dddca4eba62866d5ac6cd66eb61e7f10fec477c02564bd746b7990c207d",
+      "result_snapshot": "versions/1885-05-after.json",
+      "result_sha256": "5ddb8dddca4eba62866d5ac6cd66eb61e7f10fec477c02564bd746b7990c207d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "庫倉への未納の数量一物を訳した。",
+      "target_snapshot": "versions/1885-06-before.json",
+      "target": "5ddb8dddca4eba62866d5ac6cd66eb61e7f10fec477c02564bd746b7990c207d",
+      "result_snapshot": "versions/1885-06-after.json",
+      "result_sha256": "71722625ee49495bca8a153f2b75ff801e2e3ffeceac9b9a9c77b0436b6ed3e3"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "兩度の指示を読者注で示した。",
+      "target_snapshot": "versions/1885-07-before.json",
+      "target": "71722625ee49495bca8a153f2b75ff801e2e3ffeceac9b9a9c77b0436b6ed3e3",
+      "result_snapshot": "versions/1885-07-after.json",
+      "result_sha256": "cbcc15735db1ade089d0be894b6b0ece4d0406042fc2b29f80ee963c322be466"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しを明かな被害に合わせた。 p-02「暴風」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1885-08-before.json",
+      "target": "cbcc15735db1ade089d0be894b6b0ece4d0406042fc2b29f80ee963c322be466",
+      "result_snapshot": "versions/1885-08-after.json",
+      "result_sha256": "69d8783eae85d86eda4f0ea90b325d1eac4b20df78d758239fa15069dcf5baee"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "典拠未照合の語に読みを足さなかった。 底本15889の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1885-09-before.json",
+      "target": "69d8783eae85d86eda4f0ea90b325d1eac4b20df78d758239fa15069dcf5baee",
+      "result_snapshot": "versions/1885-09-after.json",
+      "result_sha256": "567e07ab9d85916f6ab79f25ec2db90afbff61da23d056d287c729e3a6fda3a1"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付二件・他条の潮被害との区別・九月大境界を確かめた。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1885-10-before.json",
+      "target": "567e07ab9d85916f6ab79f25ec2db90afbff61da23d056d287c729e3a6fda3a1",
+      "result_snapshot": "versions/1885-10-after.json",
+      "result_sha256": "567e07ab9d85916f6ab79f25ec2db90afbff61da23d056d287c729e3a6fda3a1"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "暴風",
+      "reading": "ぼうふう",
+      "source_id": 15889,
+      "canvas": 702,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/702",
+      "source_snapshot": "references/702.jpg",
+      "source_sha256": "d4be6ddc4cb9dddcf3229985e6e201e32b24d73fa90049bbd76cf64662d79d44",
+      "checked_at": "2026-12-12",
+      "reading_basis": "702コマ左15頁2列と次列。「暴風」と傍訓「ボ」を実見。同じ底本の471コマ左59頁9列（10692）の「暴風」傍訓「ボフウ」を照合し、「ぼうふう」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "庚子",
+      "reading": "かのえね",
+      "source_id": 15889,
+      "canvas": 702,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "567e07ab9d85916f6ab79f25ec2db90afbff61da23d056d287c729e3a6fda3a1",
+  "image": {
+    "file": "1885-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "二度の暴風で穀物が損なわれた記事に添える、雨のあとの田（想像図）",
+    "alt": "低い雲の下、水のたまった田に稲が倒れ、その先に木造の倉が見える。",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      702
+    ],
+    "scan_sha256": {
+      "702": "d4be6ddc4cb9dddcf3229985e6e201e32b24d73fa90049bbd76cf64662d79d44"
+    },
+    "evidence_file": "1885-facsimile-review.md",
+    "evidence_sha256": "6fff7e1c4d06ecf8e1e4d77e7d2b6b3c2e979761f6954be42fc57acdedac2c53",
+    "findings": "702左2〜3列で庚子、如去十一日、兩度、五穀、庫倉を照合。 702コマ左15頁2列と次列。「暴風」と傍訓「ボ」を実見。同じ底本の471コマ左59頁9列（10692）の「暴風」傍訓「ボフウ」を照合し、「ぼうふう」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "97a70caae69d46472f5c13c9d0ce41aea48b71ecfbc052fa4bcd6d66ee39b312",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

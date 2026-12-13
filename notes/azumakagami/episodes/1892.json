@@ -1,0 +1,256 @@
+{
+  "number": 1892,
+  "title": "蹴鞠の数が七百に達し、夜空から物が降る",
+  "sections": [
+    {
+      "date": "九月二十日",
+      "heading": "九月二十日",
+      "weather": "丁卯",
+      "source_start": 15926,
+      "source_end": 15929,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十日、晴れ。御所で蹴鞠があった。このところ政務を顧みず、連日この芸ばかりが重んじられ、人々もみな打ち込んでいた。",
+          "source_ids": [
+            15926,
+            15927
+          ],
+          "source_spans": [
+            {
+              "source_id": 15926,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15927,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "北条五郎をはじめ人々が集まったが、いずれも<ruby>布衣<rt>ほうい</rt></ruby>を着ていなかった。この日の鞠は七百を数えた。",
+          "source_ids": [
+            15927,
+            15928
+          ],
+          "source_spans": [
+            {
+              "source_id": 15927,
+              "start": 10,
+              "end": 22
+            },
+            {
+              "source_id": 15928,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "その夜、夜更けに月や星のようなものが空から降った。これを不思議に思わない者はいなかった。",
+          "source_ids": [
+            15928,
+            15929
+          ],
+          "source_spans": [
+            {
+              "source_id": 15928,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "source_id": 15929,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "七百は文脈から鞠の数とした。空から降ったものの正体についてこの記事は説明していない。",
+    "日付は九月二十日、刊本の干支は<ruby>丁卯<rt>ひのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/704\">底本704コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "蹴鞠の数が七百に達し、夜空から物が降る",
+  "date_label_html": "建仁元年（一二〇一）九月二十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年九月二十日",
+  "date_label": "建仁元年（一二〇一）九月二十日",
+  "summary": "御所の蹴鞠のあと、夜更けに月や星のようなものが降り、人々が不思議がる。",
+  "source_start": 15926,
+  "source_end": 15929,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "704右3〜6列で丁卯、抛政務、布衣の否定、七百、如月星の跨列を確認。",
+      "target_snapshot": "versions/1892-01-before.json",
+      "target": "0e8df4e8a1d57ecb81c1aa4a97ca20cd384a624a44f6637c1aff5c3c7c11db4a",
+      "result_snapshot": "versions/1892-01-after.json",
+      "result_sha256": "0e8df4e8a1d57ecb81c1aa4a97ca20cd384a624a44f6637c1aff5c3c7c11db4a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "蹴鞠への傾倒、当日の参加と数、夜の異変を三段にまとめた。",
+      "target_snapshot": "versions/1892-02-before.json",
+      "target": "0e8df4e8a1d57ecb81c1aa4a97ca20cd384a624a44f6637c1aff5c3c7c11db4a",
+      "result_snapshot": "versions/1892-02-after.json",
+      "result_sha256": "f6c4cbe885b5c032fc7358563c2c0725c3eac8fe639891aca879df74312ad33f"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "政務を顧みないとの文は記事の評価として置いた。",
+      "target_snapshot": "versions/1892-03-before.json",
+      "target": "f6c4cbe885b5c032fc7358563c2c0725c3eac8fe639891aca879df74312ad33f",
+      "result_snapshot": "versions/1892-03-after.json",
+      "result_sha256": "f6c4cbe885b5c032fc7358563c2c0725c3eac8fe639891aca879df74312ad33f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "北条五郎以下と布衣の否定を保持。",
+      "target_snapshot": "versions/1892-04-before.json",
+      "target": "f6c4cbe885b5c032fc7358563c2c0725c3eac8fe639891aca879df74312ad33f",
+      "result_snapshot": "versions/1892-04-after.json",
+      "result_sha256": "e62cc09b93ffbda3572a6c17544c351b4f9bf523fe5d6d982eba02df99ef6310"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "七百は鞠の数と解し参加人数としない。",
+      "target_snapshot": "versions/1892-05-before.json",
+      "target": "e62cc09b93ffbda3572a6c17544c351b4f9bf523fe5d6d982eba02df99ef6310",
+      "result_snapshot": "versions/1892-05-after.json",
+      "result_sha256": "e62cc09b93ffbda3572a6c17544c351b4f9bf523fe5d6d982eba02df99ef6310"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月星は比喩で原因の説明はしない。",
+      "target_snapshot": "versions/1892-06-before.json",
+      "target": "e62cc09b93ffbda3572a6c17544c351b4f9bf523fe5d6d982eba02df99ef6310",
+      "result_snapshot": "versions/1892-06-after.json",
+      "result_sha256": "2a79cf22799c3c13773a7bae15ea03154a2907c53ce6a5081c1ab8a565f09c04"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "数と異物の扱いを短く注記。",
+      "target_snapshot": "versions/1892-07-before.json",
+      "target": "2a79cf22799c3c13773a7bae15ea03154a2907c53ce6a5081c1ab8a565f09c04",
+      "result_snapshot": "versions/1892-07-after.json",
+      "result_sha256": "b84757ff7b29569a3e80ec79ae04d060889a4aed56c2da9b3a40057babae6bc8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しで日中と夜の二件を示した。",
+      "target_snapshot": "versions/1892-08-before.json",
+      "target": "b84757ff7b29569a3e80ec79ae04d060889a4aed56c2da9b3a40057babae6bc8",
+      "result_snapshot": "versions/1892-08-after.json",
+      "result_sha256": "646cfe572e5a913bcec817d0d37efe2f212af0114b9e9e9b721abe8cb66b5eee"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "布衣の傍訓は本文欄と先の十一日で照合した。",
+      "target_snapshot": "versions/1892-09-before.json",
+      "target": "646cfe572e5a913bcec817d0d37efe2f212af0114b9e9e9b721abe8cb66b5eee",
+      "result_snapshot": "versions/1892-09-after.json",
+      "result_sha256": "8a16c212d588c780d309b80ae2ba366abf58b9ca3688a9882edaee76f18d8bf2"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付、七百、空からの方向、次の二十二日境界を再確認。",
+      "target_snapshot": "versions/1892-10-before.json",
+      "target": "8a16c212d588c780d309b80ae2ba366abf58b9ca3688a9882edaee76f18d8bf2",
+      "result_snapshot": "versions/1892-10-after.json",
+      "result_sha256": "8a16c212d588c780d309b80ae2ba366abf58b9ca3688a9882edaee76f18d8bf2"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "布衣",
+      "reading": "ほうい",
+      "source_id": 15928,
+      "canvas": 704,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/704",
+      "source_snapshot": "references/704.jpg",
+      "source_sha256": "8dd8961568622fd048af1ea1efb5806ed26e07bcfde3d206d9cfde130ba71773",
+      "checked_at": "2026-12-12",
+      "reading_basis": "704右5列と703右4列「布衣」の傍のホウイを照合。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "丁卯",
+      "reading": "ひのとう",
+      "source_id": 15926,
+      "canvas": 704,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8a16c212d588c780d309b80ae2ba366abf58b9ca3688a9882edaee76f18d8bf2",
+  "image": {
+    "file": "1892-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "夜空から物が降ったという記述に添える、夜更けの空（想像図）",
+    "alt": "低い屋根と木の影の上に、薄雲のある濃い藍色の夜空が広がっている。",
+    "focus_y": 0.95
+  },
+  "scan_verification": {
+    "scans": [
+      704
+    ],
+    "scan_sha256": {
+      "704": "8dd8961568622fd048af1ea1efb5806ed26e07bcfde3d206d9cfde130ba71773"
+    },
+    "evidence_file": "1892-facsimile-review.md",
+    "evidence_sha256": "d8d3b989f25c90bcc2eee7e124cfb85c086cf214434ce0ebcc8de07095195b45",
+    "findings": "704右3〜6列で丁卯、抛政務、布衣の否定、七百、如月星の跨列を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "920411327148a1422425da22e032dff417567fcfd80c5e6fdbc23f430009e18c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

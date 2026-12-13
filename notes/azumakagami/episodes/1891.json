@@ -1,0 +1,302 @@
+{
+  "number": 1891,
+  "title": "猟犬の世話をする三組を決める",
+  "sections": [
+    {
+      "date": "九月十八日",
+      "heading": "九月十八日",
+      "weather": "乙丑",
+      "source_start": 15917,
+      "source_end": 15925,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十八日。左金吾の頼家が犬を飼わせることになり、それぞれに世話をする者を定め、日ごとの当番を組んだ。いずれも狩りに携わる者たちである。その名の札は石壺に置かれた。",
+          "source_ids": [
+            15917,
+            15918,
+            15919,
+            15920
+          ],
+          "source_spans": [
+            {
+              "source_id": 15917,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15918,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15919,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 15920,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一番　<ruby>小笠原<rt>おがさわら</rt></ruby>弥大郎、細野兵衛尉。",
+          "source_ids": [
+            15920,
+            15921,
+            15922
+          ],
+          "source_spans": [
+            {
+              "source_id": 15920,
+              "start": 1,
+              "end": 3
+            },
+            {
+              "source_id": 15921,
+              "start": 0,
+              "end": 16
+            },
+            {
+              "source_id": 15922,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "二番　中野五郎、工藤十郎。",
+          "source_ids": [
+            15922,
+            15923,
+            15924
+          ],
+          "source_spans": [
+            {
+              "source_id": 15922,
+              "start": 1,
+              "end": 3
+            },
+            {
+              "source_id": 15923,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "source_id": 15924,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "三番　比企弥四郎、本間源太。",
+          "source_ids": [
+            15924,
+            15925
+          ],
+          "source_spans": [
+            {
+              "source_id": 15924,
+              "start": 1,
+              "end": 3
+            },
+            {
+              "source_id": 15925,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本の名簿は三番まで各二名。御簡は札と訳し、材質や形、犬の頭数は補っていない。",
+    "日付は九月十八日、刊本の干支は<ruby>乙丑<rt>きのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/703\">底本703コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/704\">底本704コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "猟犬の世話をする三組を決める",
+  "date_label_html": "建仁元年（一二〇一）九月十八日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年九月十八日",
+  "date_label": "建仁元年（一二〇一）九月十八日",
+  "summary": "頼家が犬を飼わせるため狩りに携わる六人の当番を組み、札を石壺に置く。",
+  "source_start": 15917,
+  "source_end": 15925,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "703左6〜704右2列で飼口、番、石壺、三番の跨面と六名を確認。 703コマ左17頁10列。「小笠原」の傍訓「ヲガサハラ」を実見し、「おがさわら」を採用。",
+      "target_snapshot": "versions/1891-01-before.json",
+      "target": "6453f242fbd3caecc33eb76cdfbeedb97d2ef61db0c0c0189f67cb043760f9ba",
+      "result_snapshot": "versions/1891-01-after.json",
+      "result_sha256": "6453f242fbd3caecc33eb76cdfbeedb97d2ef61db0c0c0189f67cb043760f9ba"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "制度の一段、組ごとの三段とした。",
+      "target_snapshot": "versions/1891-02-before.json",
+      "target": "6453f242fbd3caecc33eb76cdfbeedb97d2ef61db0c0c0189f67cb043760f9ba",
+      "result_snapshot": "versions/1891-02-after.json",
+      "result_sha256": "f4d0c11af3e0004238cb85df12f5286fc4475f7e862c3fe3cf334795d081620a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "飼口はここでは犬の世話をする人。",
+      "target_snapshot": "versions/1891-03-before.json",
+      "target": "f4d0c11af3e0004238cb85df12f5286fc4475f7e862c3fe3cf334795d081620a",
+      "result_snapshot": "versions/1891-03-after.json",
+      "result_sha256": "f4d0c11af3e0004238cb85df12f5286fc4475f7e862c3fe3cf334795d081620a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "毎日を日ごとの当番に係らせた。",
+      "target_snapshot": "versions/1891-04-before.json",
+      "target": "f4d0c11af3e0004238cb85df12f5286fc4475f7e862c3fe3cf334795d081620a",
+      "result_snapshot": "versions/1891-04-after.json",
+      "result_sha256": "e58438275a7a02aa54169fd730e3b33a04aad6fbef7fbeac26d0c17b46aef3d3"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "石壺は札を置く場所。",
+      "target_snapshot": "versions/1891-05-before.json",
+      "target": "e58438275a7a02aa54169fd730e3b33a04aad6fbef7fbeac26d0c17b46aef3d3",
+      "result_snapshot": "versions/1891-05-after.json",
+      "result_sha256": "e58438275a7a02aa54169fd730e3b33a04aad6fbef7fbeac26d0c17b46aef3d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "六名の順と通称を全て残した。",
+      "target_snapshot": "versions/1891-06-before.json",
+      "target": "e58438275a7a02aa54169fd730e3b33a04aad6fbef7fbeac26d0c17b46aef3d3",
+      "result_snapshot": "versions/1891-06-after.json",
+      "result_sha256": "ca5477129c5ebf947469a41409144fa87e34474a5f1fb4d1a6566f31cc45a65f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "札の種類と犬の数は史料のない情報として加えない。",
+      "target_snapshot": "versions/1891-07-before.json",
+      "target": "ca5477129c5ebf947469a41409144fa87e34474a5f1fb4d1a6566f31cc45a65f",
+      "result_snapshot": "versions/1891-07-after.json",
+      "result_sha256": "113c5c63f3a44cd8c7a9cb9106ee4d57554cdb9c979a2e29378446be3769d559"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しで三組の役を示した。 p-02「小笠原」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1891-08-before.json",
+      "target": "113c5c63f3a44cd8c7a9cb9106ee4d57554cdb9c979a2e29378446be3769d559",
+      "result_snapshot": "versions/1891-08-after.json",
+      "result_sha256": "025284e08ed4ee2117c310d3bb064cdb4ef1e540ac80f51bcf61f319181c263f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "個人名は確かな典拠に届かない限り訓を足さない。 底本15921の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1891-09-before.json",
+      "target": "025284e08ed4ee2117c310d3bb064cdb4ef1e540ac80f51bcf61f319181c263f",
+      "result_snapshot": "versions/1891-09-after.json",
+      "result_sha256": "144a92709558515d9ee2f2a91a570af2f0dd61d18c3cf1c006bdfa475acc6505"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "小笠原弥大郎の中字、二・三番、次の二十日条との境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1891-10-before.json",
+      "target": "144a92709558515d9ee2f2a91a570af2f0dd61d18c3cf1c006bdfa475acc6505",
+      "result_snapshot": "versions/1891-10-after.json",
+      "result_sha256": "144a92709558515d9ee2f2a91a570af2f0dd61d18c3cf1c006bdfa475acc6505"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "小笠原",
+      "reading": "おがさわら",
+      "source_id": 15921,
+      "canvas": 703,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/703",
+      "source_snapshot": "references/703.jpg",
+      "source_sha256": "1acbcfaba5dfbcaf471e1ffcc2a3ee2a037cf125e2067b6093ec793ec4762dc2",
+      "checked_at": "2026-12-12",
+      "reading_basis": "703コマ左17頁10列。「小笠原」の傍訓「ヲガサハラ」を実見し、「おがさわら」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "乙丑",
+      "reading": "きのとうし",
+      "source_id": 15917,
+      "canvas": 703,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "144a92709558515d9ee2f2a91a570af2f0dd61d18c3cf1c006bdfa475acc6505",
+  "image": {
+    "file": "1891-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "犬の世話をする当番の札を収めた石壺（想像図）",
+    "alt": "木の台の上に粗い灰色の石の器が置かれ、無地の淡い細長い札が中からのぞいている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      703,
+      704
+    ],
+    "scan_sha256": {
+      "703": "1acbcfaba5dfbcaf471e1ffcc2a3ee2a037cf125e2067b6093ec793ec4762dc2",
+      "704": "8dd8961568622fd048af1ea1efb5806ed26e07bcfde3d206d9cfde130ba71773"
+    },
+    "evidence_file": "1891-facsimile-review.md",
+    "evidence_sha256": "32b109c84454b47db72227e5d0ad832e9989d37241300a152d30b56715f08be3",
+    "findings": "703左6〜704右2列で飼口、番、石壺、三番の跨面と六名を確認。 703コマ左17頁10列。「小笠原」の傍訓「ヲガサハラ」を実見し、「おがさわら」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8a01212224f8840f1f16f7e1455aae32f9f8c328d9333d423086006eb6400db2",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,209 @@
+{
+  "number": 1898,
+  "title": "泰時が伊豆から帰り着く",
+  "sections": [
+    {
+      "date": "十月十日",
+      "heading": "十月十日",
+      "weather": "丁亥",
+      "source_start": 15965,
+      "source_end": 15965,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十日、晴れ上がった。<ruby>江馬<rt>えま</rt></ruby>太郎泰時が伊豆国から帰り着いた。",
+          "source_ids": [
+            15965
+          ],
+          "source_spans": [
+            {
+              "source_id": 15965,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "日付は十月十日、刊本の干支は<ruby>丁亥<rt>ひのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705\">底本705コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "泰時が伊豆から帰り着く",
+  "date_label_html": "建仁元年（一二〇一）十月十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年十月十日",
+  "date_label": "建仁元年（一二〇一）十月十日",
+  "summary": "江馬太郎泰時が、下向先の伊豆国から帰る。",
+  "source_start": 15965,
+  "source_end": 15965,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "705左6列で丁亥・霽・伊豆國・歸著を照合。 705コマ左21頁6列。「江馬」の傍訓「エマ」を実見し、「えま」を採用。",
+      "target_snapshot": "versions/1898-01-before.json",
+      "target": "214e4055c62fb339f14546fed5356e17b662b7ae515c6c5cb6a0745587bb7a29",
+      "result_snapshot": "versions/1898-01-after.json",
+      "result_sha256": "214e4055c62fb339f14546fed5356e17b662b7ae515c6c5cb6a0745587bb7a29"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一日の帰着を一段にした。",
+      "target_snapshot": "versions/1898-02-before.json",
+      "target": "214e4055c62fb339f14546fed5356e17b662b7ae515c6c5cb6a0745587bb7a29",
+      "result_snapshot": "versions/1898-02-after.json",
+      "result_sha256": "3bd752f6a71e677eca77fdfc83b9d8c29676cd27451c24e79a7a223b085cd505"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "霽は晴れ上がった様子とした。",
+      "target_snapshot": "versions/1898-03-before.json",
+      "target": "3bd752f6a71e677eca77fdfc83b9d8c29676cd27451c24e79a7a223b085cd505",
+      "result_snapshot": "versions/1898-03-after.json",
+      "result_sha256": "3bd752f6a71e677eca77fdfc83b9d8c29676cd27451c24e79a7a223b085cd505"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "江馬太郎は前条および小字から泰時。",
+      "target_snapshot": "versions/1898-04-before.json",
+      "target": "3bd752f6a71e677eca77fdfc83b9d8c29676cd27451c24e79a7a223b085cd505",
+      "result_snapshot": "versions/1898-04-after.json",
+      "result_sha256": "ebd830d20cdeea8fa6ee96ec0c434df0d27bb84d87ffca251eb73a51d54ba588"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "起点の伊豆を保持。",
+      "target_snapshot": "versions/1898-05-before.json",
+      "target": "ebd830d20cdeea8fa6ee96ec0c434df0d27bb84d87ffca251eb73a51d54ba588",
+      "result_snapshot": "versions/1898-05-after.json",
+      "result_sha256": "ebd830d20cdeea8fa6ee96ec0c434df0d27bb84d87ffca251eb73a51d54ba588"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "到着地の明示がないので補わない。",
+      "target_snapshot": "versions/1898-06-before.json",
+      "target": "ebd830d20cdeea8fa6ee96ec0c434df0d27bb84d87ffca251eb73a51d54ba588",
+      "result_snapshot": "versions/1898-06-after.json",
+      "result_sha256": "214e4055c62fb339f14546fed5356e17b662b7ae515c6c5cb6a0745587bb7a29"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前条の伊豆での救済とこの日の帰参を別日とした。",
+      "target_snapshot": "versions/1898-07-before.json",
+      "target": "214e4055c62fb339f14546fed5356e17b662b7ae515c6c5cb6a0745587bb7a29",
+      "result_snapshot": "versions/1898-07-after.json",
+      "result_sha256": "bc1acf1840e878d0b443d4a2c02c710ea4d4eb93639539e61de8daa83d8393d9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに伊豆と帰着を置いた。 p-01「江馬」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1898-08-before.json",
+      "target": "bc1acf1840e878d0b443d4a2c02c710ea4d4eb93639539e61de8daa83d8393d9",
+      "result_snapshot": "versions/1898-08-after.json",
+      "result_sha256": "f9d362c9721c4434775f9d5982a63ac734c1c68dd30569c86915a7e1867c0bc5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地名と人名は字を確認した範囲で記した。 底本15965の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1898-09-before.json",
+      "target": "f9d362c9721c4434775f9d5982a63ac734c1c68dd30569c86915a7e1867c0bc5",
+      "result_snapshot": "versions/1898-09-after.json",
+      "result_sha256": "6bb26ea095682eecd7a1467ad6087aaab14c0c626db0c4902b5162ed289f8cda"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付、官称、本文範囲と次の廿一日を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1898-10-before.json",
+      "target": "6bb26ea095682eecd7a1467ad6087aaab14c0c626db0c4902b5162ed289f8cda",
+      "result_snapshot": "versions/1898-10-after.json",
+      "result_sha256": "6bb26ea095682eecd7a1467ad6087aaab14c0c626db0c4902b5162ed289f8cda"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "江馬",
+      "reading": "えま",
+      "source_id": 15965,
+      "canvas": 705,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705",
+      "source_snapshot": "references/705.jpg",
+      "source_sha256": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "705コマ左21頁6列。「江馬」の傍訓「エマ」を実見し、「えま」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "丁亥",
+      "reading": "ひのとい",
+      "source_id": 15965,
+      "canvas": 705,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "6bb26ea095682eecd7a1467ad6087aaab14c0c626db0c4902b5162ed289f8cda",
+  "image": {
+    "file": "1898-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "泰時が伊豆から帰り着いた日に添える、晴れ間の道（想像図）",
+    "alt": "雨上がりの土の道が低い木の家と枝の柵の脇を通り、遠くに晴れ間が見える。",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      705
+    ],
+    "scan_sha256": {
+      "705": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f"
+    },
+    "evidence_file": "1898-facsimile-review.md",
+    "evidence_sha256": "00558ee6c4c3a51d0e9d2ede22ce6ef10f19c240438f5450178983c741733ee1",
+    "findings": "705左6列で丁亥・霽・伊豆國・歸著を照合。 705コマ左21頁6列。「江馬」の傍訓「エマ」を実見し、「えま」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "20b5bc688ac73576f177ba538c49f43561fe70f6883a6cc622b6a96dfc55e150",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

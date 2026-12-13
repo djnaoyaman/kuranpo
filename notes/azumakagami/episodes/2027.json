@@ -1,0 +1,288 @@
+{
+  "number": 2027,
+  "title": "実朝が法華堂で頼朝の追善に参る",
+  "sections": [
+    {
+      "date": "十月十三日",
+      "heading": "十月十三日",
+      "weather": "戊申",
+      "source_start": 16582,
+      "source_end": 16584,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十三日。<ruby>法華堂<rt>ほっけどう</rt></ruby>で、亡くなった大将軍頼朝の追善が営まれた。導師は<ruby>真智<rt>しんち</rt></ruby><ruby>法橋<rt>ほっきょう</rt></ruby>である。",
+          "source_ids": [
+            16582,
+            16583
+          ],
+          "source_spans": [
+            {
+              "source_id": 16582,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16583,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍実朝は堂に参った。源大夫将監<ruby>親広<rt>ちかひろ</rt></ruby>が布施を取り扱ったという。",
+          "source_ids": [
+            16583,
+            16584
+          ],
+          "source_spans": [
+            {
+              "source_id": 16583,
+              "start": 8,
+              "end": 23
+            },
+            {
+              "source_id": 16584,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「真智法橋」は底本。比較欄の「真智坊」と区別する。",
+    "日付は十月十三日、刊本の干支は<ruby>戊申<rt>つちのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732\">底本732コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "実朝が<ruby>法華堂<rt>ほっけどう</rt></ruby>で頼朝の追善に参る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十月十三日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十月十三日",
+  "date_label": "建仁三年（一二〇三）十月十三日",
+  "summary": "真智法橋が導師を務め、親広が布施を取り扱ったという。",
+  "source_start": 16582,
+  "source_end": 16584,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "732右74頁7〜9列で戊申、法華堂、故大將軍、眞智法橋、参堂、親廣、布施を照合。",
+      "target_snapshot": "versions/2027-01-before.json",
+      "target": "21a43636b4f8b7a2192fa5338d96fac26b66aaa7ae56452a568a3b78bba6c634",
+      "result_snapshot": "versions/2027-01-after.json",
+      "result_sha256": "21a43636b4f8b7a2192fa5338d96fac26b66aaa7ae56452a568a3b78bba6c634"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "供養と参堂の二段。",
+      "target_snapshot": "versions/2027-02-before.json",
+      "target": "21a43636b4f8b7a2192fa5338d96fac26b66aaa7ae56452a568a3b78bba6c634",
+      "result_snapshot": "versions/2027-02-after.json",
+      "result_sha256": "b087a4225b09c403f5d3ff43e63552ee79b17ae95c186576dca006616fa5cac8"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十月十三日。",
+      "target_snapshot": "versions/2027-03-before.json",
+      "target": "b087a4225b09c403f5d3ff43e63552ee79b17ae95c186576dca006616fa5cac8",
+      "result_snapshot": "versions/2027-03-after.json",
+      "result_sha256": "b087a4225b09c403f5d3ff43e63552ee79b17ae95c186576dca006616fa5cac8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "故大将軍は頼朝、堂に参った将軍は実朝。",
+      "target_snapshot": "versions/2027-04-before.json",
+      "target": "b087a4225b09c403f5d3ff43e63552ee79b17ae95c186576dca006616fa5cac8",
+      "result_snapshot": "versions/2027-04-after.json",
+      "result_sha256": "41ce5930fd51ae9ddbbb6f9d9b4d69d18b8a865fdec8abbdcbf25a421e1cfb00"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "親広の布施については取り扱いにとどめ、最終的な渡し先を補わない。",
+      "target_snapshot": "versions/2027-05-before.json",
+      "target": "41ce5930fd51ae9ddbbb6f9d9b4d69d18b8a865fdec8abbdcbf25a421e1cfb00",
+      "result_snapshot": "versions/2027-05-after.json",
+      "result_sha256": "41ce5930fd51ae9ddbbb6f9d9b4d69d18b8a865fdec8abbdcbf25a421e1cfb00"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法会から参堂と役割へ。",
+      "target_snapshot": "versions/2027-06-before.json",
+      "target": "41ce5930fd51ae9ddbbb6f9d9b4d69d18b8a865fdec8abbdcbf25a421e1cfb00",
+      "result_snapshot": "versions/2027-06-after.json",
+      "result_sha256": "4d34fa24043b8a7bcf1c2a92b5aa3fbaed28890c37da345de10eda69011a8886"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法橋・坊の異文を注。",
+      "target_snapshot": "versions/2027-07-before.json",
+      "target": "4d34fa24043b8a7bcf1c2a92b5aa3fbaed28890c37da345de10eda69011a8886",
+      "result_snapshot": "versions/2027-07-after.json",
+      "result_sha256": "014248be6d31f020056680a508deaa7e181ee47c550991f16e27de598f549930"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は頼朝の追善。",
+      "target_snapshot": "versions/2027-08-before.json",
+      "target": "014248be6d31f020056680a508deaa7e181ee47c550991f16e27de598f549930",
+      "result_snapshot": "versions/2027-08-after.json",
+      "result_sha256": "5a1e9f24b76824de8a7906cebd1f6b30de7d721810883ac09fed7d74bd8d00ff"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法華堂・真智・親広と法橋の傍訓。",
+      "target_snapshot": "versions/2027-09-before.json",
+      "target": "5a1e9f24b76824de8a7906cebd1f6b30de7d721810883ac09fed7d74bd8d00ff",
+      "result_snapshot": "versions/2027-09-after.json",
+      "result_sha256": "3d1e010b79ce0a1fa7032baf94ec5b9d17b2e97f4957f8d8d9f941cfd9ae6b31"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "次の諸社は別条。",
+      "target_snapshot": "versions/2027-10-before.json",
+      "target": "3d1e010b79ce0a1fa7032baf94ec5b9d17b2e97f4957f8d8d9f941cfd9ae6b31",
+      "result_snapshot": "versions/2027-10-after.json",
+      "result_sha256": "3d1e010b79ce0a1fa7032baf94ec5b9d17b2e97f4957f8d8d9f941cfd9ae6b31"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "法華堂",
+      "reading": "ほっけどう",
+      "source_id": 16582,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "732右74頁7列の傍訓ホツケダウ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "真智",
+      "reading": "しんち",
+      "source_id": 16583,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同8列「眞智」の傍訓シンチ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 16583,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓ホツケウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "親広",
+      "reading": "ちかひろ",
+      "source_id": 16583,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列「親廣」の傍訓チカヒロ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16582,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊申",
+      "reading": "つちのえさる",
+      "source_id": 16582,
+      "canvas": 732,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "3d1e010b79ce0a1fa7032baf94ec5b9d17b2e97f4957f8d8d9f941cfd9ae6b31",
+  "image": {
+    "file": "2027-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "法華堂の追善に添える堂内の一灯（想像図）",
+    "alt": "木造の堂の薄暗い板敷に、小さな灯りがともっている。",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      732
+    ],
+    "scan_sha256": {
+      "732": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949"
+    },
+    "evidence_file": "2027-facsimile-review.md",
+    "evidence_sha256": "7aa1dc3041f4b458e56c6238691f8f796ef9a04bd4214ab8c1ed34df8752314d",
+    "findings": "732右74頁7〜9列で戊申、法華堂、故大將軍、眞智法橋、参堂、親廣、布施を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "23d90e839b98148ecb85689898e3d0ca7eb7abc5e57c75975503718a54fc45fd",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,275 @@
+{
+  "number": 2026,
+  "title": "御弓始の射手が竹壺で褒美を受ける",
+  "sections": [
+    {
+      "date": "十月十日",
+      "heading": "十月十日",
+      "weather": "乙巳",
+      "source_start": 16579,
+      "source_end": 16581,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十日。前日の御弓始に出た射手十人が、北面の<ruby>竹壺<rt>たけつぼ</rt></ruby>に召された。特に褒美が下され、<ruby>野剣<rt>のだち</rt></ruby>一腰を賜る者も、<ruby>腹巻<rt>はらまき</rt></ruby>一領を賜る者もいた。",
+          "source_ids": [
+            16579,
+            16580
+          ],
+          "source_spans": [
+            {
+              "source_id": 16579,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16580,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "東太郎、和田兵衛尉、足立八郎らがこれを取り次いだ。",
+          "source_ids": [
+            16580,
+            16581
+          ],
+          "source_spans": [
+            {
+              "source_id": 16580,
+              "start": 17,
+              "end": 23
+            },
+            {
+              "source_id": 16581,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「故」の傍訓は「コトサラ」。褒美の配分表はない。",
+    "日付は十月十日、刊本の干支は<ruby>乙巳<rt>きのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732\">底本732コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御弓始の射手が<ruby>竹壺<rt>たけつぼ</rt></ruby>で褒美を受ける",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十月十日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十月十日",
+  "date_label": "建仁三年（一二〇三）十月十日",
+  "summary": "前日の射手十人に、野剣または腹巻が下された。",
+  "source_start": 16579,
+  "source_end": 16581,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "732右74頁4〜6列で乙巳、昨日、射手十人、北面竹壺、故、野劔一腰、腹巻一領、伝達の三名を照合。",
+      "target_snapshot": "versions/2026-01-before.json",
+      "target": "febde65a783cf42b1e3dd225dd1d6ab280bd1fcd2c0700c5ab8c737511f5002b",
+      "result_snapshot": "versions/2026-01-after.json",
+      "result_sha256": "febde65a783cf42b1e3dd225dd1d6ab280bd1fcd2c0700c5ab8c737511f5002b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "召集と褒美、取次の二段。",
+      "target_snapshot": "versions/2026-02-before.json",
+      "target": "febde65a783cf42b1e3dd225dd1d6ab280bd1fcd2c0700c5ab8c737511f5002b",
+      "result_snapshot": "versions/2026-02-after.json",
+      "result_sha256": "5ef75f2ef1aa536b4e6eb75347d2acc29502fb8856938a4cf80b70ba92565b64"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十日の褒美に対する昨日は九日。",
+      "target_snapshot": "versions/2026-03-before.json",
+      "target": "5ef75f2ef1aa536b4e6eb75347d2acc29502fb8856938a4cf80b70ba92565b64",
+      "result_snapshot": "versions/2026-03-after.json",
+      "result_sha256": "5ef75f2ef1aa536b4e6eb75347d2acc29502fb8856938a4cf80b70ba92565b64"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十人と取次の三名を分けた。",
+      "target_snapshot": "versions/2026-04-before.json",
+      "target": "5ef75f2ef1aa536b4e6eb75347d2acc29502fb8856938a4cf80b70ba92565b64",
+      "result_snapshot": "versions/2026-04-after.json",
+      "result_sha256": "dceeaf3c91ffc30bd2fbd9411aae93c7b82ae1c6ca66b0ea5e4062e81482384f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一腰と一領、いずれかを保持。",
+      "target_snapshot": "versions/2026-05-before.json",
+      "target": "dceeaf3c91ffc30bd2fbd9411aae93c7b82ae1c6ca66b0ea5e4062e81482384f",
+      "result_snapshot": "versions/2026-05-after.json",
+      "result_sha256": "dceeaf3c91ffc30bd2fbd9411aae93c7b82ae1c6ca66b0ea5e4062e81482384f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "褒美に続く取次の原順。",
+      "target_snapshot": "versions/2026-06-before.json",
+      "target": "dceeaf3c91ffc30bd2fbd9411aae93c7b82ae1c6ca66b0ea5e4062e81482384f",
+      "result_snapshot": "versions/2026-06-after.json",
+      "result_sha256": "52492370a34126b4232631dcd1467ffc1d016adce0f7900e87b7c49b0060d92d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "故は傍訓を採った。",
+      "target_snapshot": "versions/2026-07-before.json",
+      "target": "52492370a34126b4232631dcd1467ffc1d016adce0f7900e87b7c49b0060d92d",
+      "result_snapshot": "versions/2026-07-after.json",
+      "result_sha256": "d8b07f6b79149967abb0c6c146997aa8d07436de6d42617b90a6eade875fb66a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は場所と褒美。",
+      "target_snapshot": "versions/2026-08-before.json",
+      "target": "d8b07f6b79149967abb0c6c146997aa8d07436de6d42617b90a6eade875fb66a",
+      "result_snapshot": "versions/2026-08-after.json",
+      "result_sha256": "bb82a40d5c48dc876578db19a181c0d389ee511df42c4ec04335d842d8c5d804"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "竹壺・野剣・腹巻の傍訓。",
+      "target_snapshot": "versions/2026-09-before.json",
+      "target": "bb82a40d5c48dc876578db19a181c0d389ee511df42c4ec04335d842d8c5d804",
+      "result_snapshot": "versions/2026-09-after.json",
+      "result_sha256": "eafd28bc132d2534214dfacf209fbdf290cdd344b2d360600e596a422b3523f0"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十三日の法事を区分。",
+      "target_snapshot": "versions/2026-10-before.json",
+      "target": "eafd28bc132d2534214dfacf209fbdf290cdd344b2d360600e596a422b3523f0",
+      "result_snapshot": "versions/2026-10-after.json",
+      "result_sha256": "eafd28bc132d2534214dfacf209fbdf290cdd344b2d360600e596a422b3523f0"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "竹壺",
+      "reading": "たけつぼ",
+      "source_id": 16579,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "732右74頁4列末〜5列の傍訓タケツボ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "野剣",
+      "reading": "のだち",
+      "source_id": 16580,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同5列「野劔」の傍訓ノダチ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "腹巻",
+      "reading": "はらまき",
+      "source_id": 16580,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓ハラマキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16579,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙巳",
+      "reading": "きのとみ",
+      "source_id": 16579,
+      "canvas": 732,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "eafd28bc132d2534214dfacf209fbdf290cdd344b2d360600e596a422b3523f0",
+  "image": {
+    "file": "2026-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "竹壺の記事に添える竹の庭（想像図）",
+    "alt": "木の縁側に接する庭で、竹の葉や石に日が当たっている。",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      732
+    ],
+    "scan_sha256": {
+      "732": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949"
+    },
+    "evidence_file": "2026-facsimile-review.md",
+    "evidence_sha256": "19f80087611166b993a45075975ccbdfd3b1da58b8e3bcd11451aa131f33df72",
+    "findings": "732右74頁4〜6列で乙巳、昨日、射手十人、北面竹壺、故、野劔一腰、腹巻一領、伝達の三名を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "23d90e839b98148ecb85689898e3d0ca7eb7abc5e57c75975503718a54fc45fd",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

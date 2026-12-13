@@ -1,0 +1,294 @@
+{
+  "number": 2022,
+  "title": "前将軍頼家が伊豆の修禅寺へ向かう",
+  "sections": [
+    {
+      "date": "九月二十九日",
+      "heading": "九月二十九日",
+      "weather": "甲午",
+      "source_start": 16542,
+      "source_end": 16545,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十九日。晴れ上がった。出家した<ruby>左金吾<rt>さきんご</rt></ruby>、前将軍頼家が、伊豆国の<ruby>修禅寺<rt>しゅぜんじ</rt></ruby>へ下った。巳の刻に出発した。",
+          "source_ids": [
+            16542,
+            16543
+          ],
+          "source_spans": [
+            {
+              "source_id": 16542,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16543,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "先陣の<ruby>随兵<rt>ずいびょう</rt></ruby>が百騎、次に馬に乗った女たちが十五騎、次いで輿が三帳、<ruby>小舎人童<rt>こどねりわらわ</rt></ruby>が一人だった。童は征矢を背負い、馬に乗っていた。後陣の随兵は二百余騎であった。",
+          "source_ids": [
+            16543,
+            16544,
+            16545
+          ],
+          "source_spans": [
+            {
+              "source_id": 16543,
+              "start": 11,
+              "end": 21
+            },
+            {
+              "source_id": 16544,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16545,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「前將軍」「負征箭騎馬」は小字。百騎・十五騎・三帳・一人・二百余騎は、刊本どおり別々に示した。",
+    "日付は九月二十九日、刊本の干支は<ruby>甲午<rt>きのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730\">底本730コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "前将軍頼家が伊豆の<ruby>修禅寺<rt>しゅぜんじ</rt></ruby>へ向かう",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）九月二十九日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年九月二十九日",
+  "date_label": "建仁三年（一二〇三）九月二十九日",
+  "summary": "巳の刻に出発した頼家の行列を、先陣から後陣まで刊本が数える。",
+  "source_start": 16542,
+  "source_end": 16545,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "730左71頁3〜6列で甲午、霽の晴訓、左金吾禪室、修禪寺、巳剋、先陣・後陣および四中間項目を確認。",
+      "target_snapshot": "versions/2022-01-before.json",
+      "target": "a489a7b07dd0ad95214f1e1a342f3ae25da80d320f8dc5451ab6d3473e5e18e6",
+      "result_snapshot": "versions/2022-01-after.json",
+      "result_sha256": "a489a7b07dd0ad95214f1e1a342f3ae25da80d320f8dc5451ab6d3473e5e18e6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "出発と行列を分けた。",
+      "target_snapshot": "versions/2022-02-before.json",
+      "target": "a489a7b07dd0ad95214f1e1a342f3ae25da80d320f8dc5451ab6d3473e5e18e6",
+      "result_snapshot": "versions/2022-02-after.json",
+      "result_sha256": "52500b84f06d59dc0243c893594fdfcd692a14962cba089e48c36db81634a667"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九月二十九日、巳の刻。",
+      "target_snapshot": "versions/2022-03-before.json",
+      "target": "52500b84f06d59dc0243c893594fdfcd692a14962cba089e48c36db81634a667",
+      "result_snapshot": "versions/2022-03-after.json",
+      "result_sha256": "52500b84f06d59dc0243c893594fdfcd692a14962cba089e48c36db81634a667"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "小舎人童が騎馬で征矢を負う。",
+      "target_snapshot": "versions/2022-04-before.json",
+      "target": "52500b84f06d59dc0243c893594fdfcd692a14962cba089e48c36db81634a667",
+      "result_snapshot": "versions/2022-04-after.json",
+      "result_sha256": "d55a00c78aec61a59e05359baca0ce8cfeb4e5bff4d67056cc7a57f09c533b9a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前後の兵、女騎、輿、童の数量・単位を保持。",
+      "target_snapshot": "versions/2022-05-before.json",
+      "target": "d55a00c78aec61a59e05359baca0ce8cfeb4e5bff4d67056cc7a57f09c533b9a",
+      "result_snapshot": "versions/2022-05-after.json",
+      "result_sha256": "d55a00c78aec61a59e05359baca0ce8cfeb4e5bff4d67056cc7a57f09c533b9a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "先陣から後陣を原順に。",
+      "target_snapshot": "versions/2022-06-before.json",
+      "target": "d55a00c78aec61a59e05359baca0ce8cfeb4e5bff4d67056cc7a57f09c533b9a",
+      "result_snapshot": "versions/2022-06-after.json",
+      "result_sha256": "f9c05e098f2c413dffc5c3d4617241e0371ca37ed103309fccd5f029d57a217e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "小字は本文に反映して注で示す。",
+      "target_snapshot": "versions/2022-07-before.json",
+      "target": "f9c05e098f2c413dffc5c3d4617241e0371ca37ed103309fccd5f029d57a217e",
+      "result_snapshot": "versions/2022-07-after.json",
+      "result_sha256": "614df505051392178b4546c224d244f6fac84851a63cb547a9159bfdd7e2122c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は行き先。",
+      "target_snapshot": "versions/2022-08-before.json",
+      "target": "614df505051392178b4546c224d244f6fac84851a63cb547a9159bfdd7e2122c",
+      "result_snapshot": "versions/2022-08-after.json",
+      "result_sha256": "65a7e4fa75c8cc40219cb9dab9fa8956cfae055e2ad8fa7d47c60e09336e11d9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "左金吾、修禅寺、随兵と小舎人童の傍訓。",
+      "target_snapshot": "versions/2022-09-before.json",
+      "target": "65a7e4fa75c8cc40219cb9dab9fa8956cfae055e2ad8fa7d47c60e09336e11d9",
+      "result_snapshot": "versions/2022-09-after.json",
+      "result_sha256": "590941f8cdd7627c3027a40ed8e8a87ad003982e9580799c6a65feac55695023"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十月小は次話。",
+      "target_snapshot": "versions/2022-10-before.json",
+      "target": "590941f8cdd7627c3027a40ed8e8a87ad003982e9580799c6a65feac55695023",
+      "result_snapshot": "versions/2022-10-after.json",
+      "result_sha256": "590941f8cdd7627c3027a40ed8e8a87ad003982e9580799c6a65feac55695023"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "左金吾",
+      "reading": "さきんご",
+      "source_id": 16542,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730",
+      "source_snapshot": "references/730.jpg",
+      "source_sha256": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685",
+      "checked_at": "2026-12-12",
+      "reading_basis": "730左71頁3列の傍訓サキンゴ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "修禅寺",
+      "reading": "しゅぜんじ",
+      "source_id": 16543,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730",
+      "source_snapshot": "references/730.jpg",
+      "source_sha256": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同4列「修禪寺」の傍訓シユゼンジ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "随兵",
+      "reading": "ずいびょう",
+      "source_id": 16543,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730",
+      "source_snapshot": "references/730.jpg",
+      "source_sha256": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同4列「隨兵」の傍訓ズイビヤウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "小舎人童",
+      "reading": "こどねりわらわ",
+      "source_id": 16544,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730",
+      "source_snapshot": "references/730.jpg",
+      "source_sha256": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同5列の傍訓コドネリ／ワラハ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16542,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲午",
+      "reading": "きのえうま",
+      "source_id": 16542,
+      "canvas": 730,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "590941f8cdd7627c3027a40ed8e8a87ad003982e9580799c6a65feac55695023",
+  "image": {
+    "file": "2022-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "修禅寺への出発に添える山あいの道（想像図）",
+    "alt": "晴れた山あいに川が流れ、脇の道が木立の中へ続いている。",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      730
+    ],
+    "scan_sha256": {
+      "730": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685"
+    },
+    "evidence_file": "2022-facsimile-review.md",
+    "evidence_sha256": "9d96a10f6f74a71b57788ed2e3ecf70b99829a16be8932f778d1057fabead18f",
+    "findings": "730左71頁3〜6列で甲午、霽の晴訓、左金吾禪室、修禪寺、巳剋、先陣・後陣および四中間項目を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "addc356ac4ec35bc4a2ae5ec2d02c418a85abe07854b0d2bf1cdb128385a9bf3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

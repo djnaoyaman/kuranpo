@@ -1,0 +1,270 @@
+{
+  "number": 2023,
+  "title": "武蔵守朝政が京都の警固に向かう",
+  "sections": [
+    {
+      "date": "十月三日",
+      "heading": "十月三日",
+      "weather": "戊戌",
+      "source_start": 16546,
+      "source_end": 16548,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十月。小の月である。",
+          "source_ids": [
+            16546
+          ],
+          "source_spans": [
+            {
+              "source_id": 16546,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "三日。武蔵守<ruby>朝政<rt>ともまさ</rt></ruby>が、京都の警固のため京に上った。",
+          "source_ids": [
+            16547
+          ],
+          "source_spans": [
+            {
+              "source_id": 16547,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "西国に<ruby>所領<rt>しょりょう</rt></ruby>を持つ者たちを一団に加え、京にとどめるようにとの書状が回されたという。",
+          "source_ids": [
+            16547,
+            16548
+          ],
+          "source_spans": [
+            {
+              "source_id": 16547,
+              "start": 19,
+              "end": 21
+            },
+            {
+              "source_id": 16548,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "朝政が刊本の表記。比較欄は吉川本により「朝雅」と校訂する。",
+    "日付は十月三日、刊本の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730\">底本730コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "武蔵守<ruby>朝政<rt>ともまさ</rt></ruby>が京都の警固に向かう",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十月三日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十月三日",
+  "date_label": "建仁三年（一二〇三）十月三日",
+  "summary": "西国に所領のある者を一団に加え、京にとどめるよう書状が回される。",
+  "source_start": 16546,
+  "source_end": 16548,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "730左71頁7〜9列で十月小、戊戌、武藏守朝政、京都警固、西國所領、伴黨、在京、廻御書を照合。",
+      "target_snapshot": "versions/2023-01-before.json",
+      "target": "aad6a881dbffcc3040b98a88647fcb645368fa9761be1bd98dbdaeef53484ba4",
+      "result_snapshot": "versions/2023-01-after.json",
+      "result_sha256": "aad6a881dbffcc3040b98a88647fcb645368fa9761be1bd98dbdaeef53484ba4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月見出し、上洛、書状の三段。",
+      "target_snapshot": "versions/2023-02-before.json",
+      "target": "aad6a881dbffcc3040b98a88647fcb645368fa9761be1bd98dbdaeef53484ba4",
+      "result_snapshot": "versions/2023-02-after.json",
+      "result_sha256": "589ef943855494763be50bd1424e8de860ea63fea17ec220ebc586d046f81acd"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十月三日。",
+      "target_snapshot": "versions/2023-03-before.json",
+      "target": "589ef943855494763be50bd1424e8de860ea63fea17ec220ebc586d046f81acd",
+      "result_snapshot": "versions/2023-03-after.json",
+      "result_sha256": "589ef943855494763be50bd1424e8de860ea63fea17ec220ebc586d046f81acd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "上洛するのは武蔵守。",
+      "target_snapshot": "versions/2023-04-before.json",
+      "target": "589ef943855494763be50bd1424e8de860ea63fea17ec220ebc586d046f81acd",
+      "result_snapshot": "versions/2023-04-after.json",
+      "result_sha256": "26aef586827d285fb4255a7be0b0c0ea80845e90f98e20667670631e3a6a0af4"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "朝政を朝雅で置き換えない。",
+      "target_snapshot": "versions/2023-05-before.json",
+      "target": "26aef586827d285fb4255a7be0b0c0ea80845e90f98e20667670631e3a6a0af4",
+      "result_snapshot": "versions/2023-05-after.json",
+      "result_sha256": "26aef586827d285fb4255a7be0b0c0ea80845e90f98e20667670631e3a6a0af4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "上洛から京にとどまる指示へ。",
+      "target_snapshot": "versions/2023-06-before.json",
+      "target": "26aef586827d285fb4255a7be0b0c0ea80845e90f98e20667670631e3a6a0af4",
+      "result_snapshot": "versions/2023-06-after.json",
+      "result_sha256": "d9f67c87802f3e46258927a7cf59794df7a4998797501d3c2e741ae1e9e3c6c0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "京警固の詳しい場所や担当地は不明。",
+      "target_snapshot": "versions/2023-07-before.json",
+      "target": "d9f67c87802f3e46258927a7cf59794df7a4998797501d3c2e741ae1e9e3c6c0",
+      "result_snapshot": "versions/2023-07-after.json",
+      "result_sha256": "0d243d881666658090a751759e7e95c7a69cfac78ddd732e4f81c353098a0232"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に記事の朝政。",
+      "target_snapshot": "versions/2023-08-before.json",
+      "target": "0d243d881666658090a751759e7e95c7a69cfac78ddd732e4f81c353098a0232",
+      "result_snapshot": "versions/2023-08-after.json",
+      "result_sha256": "34ff21d27a1274e9f2607335810d4a5c002e5dcae990542dae4335140a5bb171"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "朝政と所領の傍訓を確認。",
+      "target_snapshot": "versions/2023-09-before.json",
+      "target": "34ff21d27a1274e9f2607335810d4a5c002e5dcae990542dae4335140a5bb171",
+      "result_snapshot": "versions/2023-09-after.json",
+      "result_sha256": "6dcaf812d83c31f5d8f5dfe6a61c62687645d6fda27b4c1a93631c34b501f3a7"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "次の十月八日を分離。",
+      "target_snapshot": "versions/2023-10-before.json",
+      "target": "6dcaf812d83c31f5d8f5dfe6a61c62687645d6fda27b4c1a93631c34b501f3a7",
+      "result_snapshot": "versions/2023-10-after.json",
+      "result_sha256": "6dcaf812d83c31f5d8f5dfe6a61c62687645d6fda27b4c1a93631c34b501f3a7"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "朝政",
+      "reading": "ともまさ",
+      "source_id": 16547,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730",
+      "source_snapshot": "references/730.jpg",
+      "source_sha256": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685",
+      "checked_at": "2026-12-12",
+      "reading_basis": "730左71頁8列の傍訓トモマサ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "所領",
+      "reading": "しょりょう",
+      "source_id": 16548,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/730",
+      "source_snapshot": "references/730.jpg",
+      "source_sha256": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同9列「所領」の傍訓シヨリヤウ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16547,
+      "canvas": 730,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 16547,
+      "canvas": 730,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "6dcaf812d83c31f5d8f5dfe6a61c62687645d6fda27b4c1a93631c34b501f3a7",
+  "image": {
+    "file": "2023-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "朝政の上洛に添える秋の道（想像図）",
+    "alt": "草の穂が立つ丘の間を土の道が続き、遠くに旅人の後ろ姿が見える。",
+    "focus_y": 0.59
+  },
+  "scan_verification": {
+    "scans": [
+      730
+    ],
+    "scan_sha256": {
+      "730": "78070baa9852c05b35847238727584dd9e43202caa27fa49af5c5885bf778685"
+    },
+    "evidence_file": "2023-facsimile-review.md",
+    "evidence_sha256": "4d2d72ec8fad6ebd63d88d2ee026860336455e537bb9f4334b82ce6d7b1698c8",
+    "findings": "730左71頁7〜9列で十月小、戊戌、武藏守朝政、京都警固、西國所領、伴黨、在京、廻御書を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ea30fb1b0ae8831b01f26f600f401a4db85b7001975cb50c7c20a001e41a8f79",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

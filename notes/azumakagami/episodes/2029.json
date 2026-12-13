@@ -1,0 +1,301 @@
+{
+  "number": 2029,
+  "title": "新将軍の使いが京畿の御家人に忠節を求める",
+  "sections": [
+    {
+      "date": "十月十九日",
+      "heading": "十月十九日",
+      "weather": "甲寅",
+      "source_start": 16588,
+      "source_end": 16592,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十九日。佐々木左衛門尉<ruby>定綱<rt>さだつな</rt></ruby>と中条右衛門尉宗長が、使者として京に上った。将軍実朝の代が始まったことに伴う使いである。",
+          "source_ids": [
+            16588,
+            16589
+          ],
+          "source_spans": [
+            {
+              "source_id": 16588,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16589,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "京とその周辺の御家人たちに、ひときわ忠節を尽くし、二心を抱かぬよう触れた。",
+          "source_ids": [
+            16589,
+            16590
+          ],
+          "source_spans": [
+            {
+              "source_id": 16589,
+              "start": 17,
+              "end": 21
+            },
+            {
+              "source_id": 16590,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "また、<ruby>起請文<rt>きしょうもん</rt></ruby>を提出させるよう、武蔵守<ruby>朝政<rt>ともまさ</rt></ruby>と掃部頭入道寂忍らに命令を送った。使者の二人は、去る九日に出立したという。",
+          "source_ids": [
+            16590,
+            16591,
+            16592
+          ],
+          "source_spans": [
+            {
+              "source_id": 16590,
+              "start": 18,
+              "end": 23
+            },
+            {
+              "source_id": 16591,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16592,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「中條右衛門尉宗長」「武藏守朝政」。比較欄の「家長」「朝雅」と区別する。十九日条に、出立は「去九日」と記される。",
+    "日付は十月十九日、刊本の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732\">底本732コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "新将軍の使いが京畿の御家人に忠節を求める",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十月十九日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十月十九日",
+  "date_label": "建仁三年（一二〇三）十月十九日",
+  "summary": "佐々木定綱と中条宗長が使者として京へ赴く。京畿の御家人には起請文の提出も求められる。",
+  "source_start": 16588,
+  "source_end": 16592,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "732左75頁1〜5列で甲寅、左衛門尉定綱、右衛門尉宗長、代始、京畿、忠貞、起請文、朝政、寂忍、去九日を照合。",
+      "target_snapshot": "versions/2029-01-before.json",
+      "target": "72240d1a94a4a3ae39640c53405da75d7677f8073d2d67c4dc91f87ac81a422b",
+      "result_snapshot": "versions/2029-01-after.json",
+      "result_sha256": "72240d1a94a4a3ae39640c53405da75d7677f8073d2d67c4dc91f87ac81a422b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "派遣、布告、起請文と出立を三段。",
+      "target_snapshot": "versions/2029-02-before.json",
+      "target": "72240d1a94a4a3ae39640c53405da75d7677f8073d2d67c4dc91f87ac81a422b",
+      "result_snapshot": "versions/2029-02-after.json",
+      "result_sha256": "372ae87258afc9e1aa6a1d6369ce11e9f0aabfe150c0df30ad750804bd74cb78"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "記事十九日、出門九日。",
+      "target_snapshot": "versions/2029-03-before.json",
+      "target": "372ae87258afc9e1aa6a1d6369ce11e9f0aabfe150c0df30ad750804bd74cb78",
+      "result_snapshot": "versions/2029-03-after.json",
+      "result_sha256": "372ae87258afc9e1aa6a1d6369ce11e9f0aabfe150c0df30ad750804bd74cb78"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "使者二名と伝達先を区分。",
+      "target_snapshot": "versions/2029-04-before.json",
+      "target": "372ae87258afc9e1aa6a1d6369ce11e9f0aabfe150c0df30ad750804bd74cb78",
+      "result_snapshot": "versions/2029-04-after.json",
+      "result_sha256": "67e655a384f631d9b6370209ea067ca285481fbed11e88d61d1fe53f7c413f00"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宗長と家長、朝政と朝雅を区分。",
+      "target_snapshot": "versions/2029-05-before.json",
+      "target": "67e655a384f631d9b6370209ea067ca285481fbed11e88d61d1fe53f7c413f00",
+      "result_snapshot": "versions/2029-05-after.json",
+      "result_sha256": "67e655a384f631d9b6370209ea067ca285481fbed11e88d61d1fe53f7c413f00"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "忠節の求めと起請文を順に。",
+      "target_snapshot": "versions/2029-06-before.json",
+      "target": "67e655a384f631d9b6370209ea067ca285481fbed11e88d61d1fe53f7c413f00",
+      "result_snapshot": "versions/2029-06-after.json",
+      "result_sha256": "7c26ea4f74fd7a2af667d706265443e398cb499419a07c58c957a6b6abdd4d80"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "文面は載らず内容のみ。",
+      "target_snapshot": "versions/2029-07-before.json",
+      "target": "7c26ea4f74fd7a2af667d706265443e398cb499419a07c58c957a6b6abdd4d80",
+      "result_snapshot": "versions/2029-07-after.json",
+      "result_sha256": "8461e48352e049173f4f9f09a812b5c3b643cb3f0e4948c534f52edef3fe6efe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は京畿への忠節要求。",
+      "target_snapshot": "versions/2029-08-before.json",
+      "target": "8461e48352e049173f4f9f09a812b5c3b643cb3f0e4948c534f52edef3fe6efe",
+      "result_snapshot": "versions/2029-08-after.json",
+      "result_sha256": "e0c57bccad9a5c9cb3f7507b45d5738c1983c97d1c8a4aa7d9238aeaf92770f6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "定綱・起請文・朝政は傍訓。",
+      "target_snapshot": "versions/2029-09-before.json",
+      "target": "e0c57bccad9a5c9cb3f7507b45d5738c1983c97d1c8a4aa7d9238aeaf92770f6",
+      "result_snapshot": "versions/2029-09-after.json",
+      "result_sha256": "a579452f31643df8f8586ab6369c8e01a171b1802907f8ec4fe005c1bdf155d0"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二十五日と分離。",
+      "target_snapshot": "versions/2029-10-before.json",
+      "target": "a579452f31643df8f8586ab6369c8e01a171b1802907f8ec4fe005c1bdf155d0",
+      "result_snapshot": "versions/2029-10-after.json",
+      "result_sha256": "a579452f31643df8f8586ab6369c8e01a171b1802907f8ec4fe005c1bdf155d0"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "定綱",
+      "reading": "さだつな",
+      "source_id": 16588,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "732左75頁1列の傍訓サタツナ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "起請文",
+      "reading": "きしょうもん",
+      "source_id": 16590,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同3列末から4列へ跨ぐ語の傍訓キシヤウモン。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "朝政",
+      "reading": "ともまさ",
+      "source_id": 16591,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/732",
+      "source_snapshot": "references/732.jpg",
+      "source_sha256": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同4列の傍訓トモマサ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16588,
+      "canvas": 732,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 16588,
+      "canvas": 732,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a579452f31643df8f8586ab6369c8e01a171b1802907f8ec4fe005c1bdf155d0",
+  "image": {
+    "file": "2029-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "京への使いに添える橋のある道（想像図）",
+    "alt": "浅い流れに架かる素朴な木の橋の向こうを、二人の旅人が歩いている。",
+    "focus_y": 0.51
+  },
+  "scan_verification": {
+    "scans": [
+      732
+    ],
+    "scan_sha256": {
+      "732": "37cc92ef069cb4d98ef7f9cf724966e10acd0a210f44e6d257597c0e9d136949"
+    },
+    "evidence_file": "2029-facsimile-review.md",
+    "evidence_sha256": "30999ab35df2e3ef0f3e6461c3fde55078a5ed1e6a262cba013a817b2e4f486a",
+    "findings": "732左75頁1〜5列で甲寅、左衛門尉定綱、右衛門尉宗長、代始、京畿、忠貞、起請文、朝政、寂忍、去九日を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1de6c5310126693b98f28efa265bb7e032f30f5e5e12e9e31e596c1cec293249",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

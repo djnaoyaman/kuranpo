@@ -1,0 +1,256 @@
+{
+  "number": 2037,
+  "title": "伊豆に住む頼家の様子を義村が伝える",
+  "sections": [
+    {
+      "date": "十一月十日",
+      "heading": "十一月十日",
+      "weather": "甲戌",
+      "source_start": 16629,
+      "source_end": 16630,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十日。三浦兵衛尉<ruby>義村<rt>よしむら</rt></ruby>は伊豆国から帰参し、頼家がひっそり暮らしている様子を詳しく申し上げた。",
+          "source_ids": [
+            16629,
+            16630
+          ],
+          "source_spans": [
+            {
+              "source_id": 16629,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16630,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>はたいそう悲しまれたという。",
+          "source_ids": [
+            16630
+          ],
+          "source_spans": [
+            {
+              "source_id": 16630,
+              "start": 9,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「閑居」は、六日条の書状が伝えた伊豆での住まいを指す。報告の逐語の内容はない。",
+    "日付は十一月十日、刊本の干支は<ruby>甲戌<rt>きのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/734\">底本734コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "伊豆に住む頼家の様子を<ruby>義村<rt>よしむら</rt></ruby>が伝える",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十一月十日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十一月十日",
+  "date_label": "建仁三年（一二〇三）十一月十日",
+  "summary": "伊豆から戻った三浦義村の報告を聞き、尼御台所が深く悲しんだという。",
+  "source_start": 16629,
+  "source_end": 16630,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "734右78頁6〜7列で甲戌、三浦兵衛尉義村、豆州、帰参、閑居、具申、尼御臺所、悲歎を確認。",
+      "target_snapshot": "versions/2037-01-before.json",
+      "target": "96f782b6da7976f8d398b118c94ecbc7881777281bf86696a3d0f929d703a32b",
+      "result_snapshot": "versions/2037-01-after.json",
+      "result_sha256": "96f782b6da7976f8d398b118c94ecbc7881777281bf86696a3d0f929d703a32b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "報告と反応を二段。",
+      "target_snapshot": "versions/2037-02-before.json",
+      "target": "96f782b6da7976f8d398b118c94ecbc7881777281bf86696a3d0f929d703a32b",
+      "result_snapshot": "versions/2037-02-after.json",
+      "result_sha256": "12e8de39898d0a27817f6b2443629ca015f1baed26b0b79264eefbcceed11918"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十一月十日。",
+      "target_snapshot": "versions/2037-03-before.json",
+      "target": "12e8de39898d0a27817f6b2443629ca015f1baed26b0b79264eefbcceed11918",
+      "result_snapshot": "versions/2037-03-after.json",
+      "result_sha256": "12e8de39898d0a27817f6b2443629ca015f1baed26b0b79264eefbcceed11918"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "報告者は義村、悲しむのは尼御台所。",
+      "target_snapshot": "versions/2037-04-before.json",
+      "target": "12e8de39898d0a27817f6b2443629ca015f1baed26b0b79264eefbcceed11918",
+      "result_snapshot": "versions/2037-04-after.json",
+      "result_sha256": "4a003a29dc574ad5e8984f0fa59c47a380edcd9b6d2d69a8e2b62402af286e93"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "兵衛尉とし、六日条の門を補わない。",
+      "target_snapshot": "versions/2037-05-before.json",
+      "target": "4a003a29dc574ad5e8984f0fa59c47a380edcd9b6d2d69a8e2b62402af286e93",
+      "result_snapshot": "versions/2037-05-after.json",
+      "result_sha256": "4a003a29dc574ad5e8984f0fa59c47a380edcd9b6d2d69a8e2b62402af286e93"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "帰参、報告、反応。",
+      "target_snapshot": "versions/2037-06-before.json",
+      "target": "4a003a29dc574ad5e8984f0fa59c47a380edcd9b6d2d69a8e2b62402af286e93",
+      "result_snapshot": "versions/2037-06-after.json",
+      "result_sha256": "2f6720465dbb7558362266b66bffbf75ef015c4921bf76dbf0726e32d5de71e7"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "報告の逐語は出ない。",
+      "target_snapshot": "versions/2037-07-before.json",
+      "target": "2f6720465dbb7558362266b66bffbf75ef015c4921bf76dbf0726e32d5de71e7",
+      "result_snapshot": "versions/2037-07-after.json",
+      "result_sha256": "95743ca988fa0ae9d5d2dc55d03244f3319a0e736347d436a70db4312666988d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に義村の報告。",
+      "target_snapshot": "versions/2037-08-before.json",
+      "target": "95743ca988fa0ae9d5d2dc55d03244f3319a0e736347d436a70db4312666988d",
+      "result_snapshot": "versions/2037-08-after.json",
+      "result_sha256": "62f61d6ebf823310ad9e36dc72f2f8da43138181b51387ce4251cf9ee2247390"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "義村と尼御台所の傍訓。",
+      "target_snapshot": "versions/2037-09-before.json",
+      "target": "62f61d6ebf823310ad9e36dc72f2f8da43138181b51387ce4251cf9ee2247390",
+      "result_snapshot": "versions/2037-09-after.json",
+      "result_sha256": "ccb2e69db264ce3c2bdddcdd070d5d85a8fefc4ef7a5f0937bf42c7ed10583cc"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十五日の奉行名簿と区分。",
+      "target_snapshot": "versions/2037-10-before.json",
+      "target": "ccb2e69db264ce3c2bdddcdd070d5d85a8fefc4ef7a5f0937bf42c7ed10583cc",
+      "result_snapshot": "versions/2037-10-after.json",
+      "result_sha256": "ccb2e69db264ce3c2bdddcdd070d5d85a8fefc4ef7a5f0937bf42c7ed10583cc"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義村",
+      "reading": "よしむら",
+      "source_id": 16629,
+      "canvas": 734,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/734",
+      "source_snapshot": "references/734.jpg",
+      "source_sha256": "618dd83b05cbe9081db11b85ff4e6c8889e65ee59ef1725825f6e0fc16eebeaa",
+      "checked_at": "2026-12-12",
+      "reading_basis": "734右78頁6列の傍訓ヨシムラ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "尼御台所",
+      "reading": "あまみだいどころ",
+      "source_id": 16630,
+      "canvas": 734,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/734",
+      "source_snapshot": "references/734.jpg",
+      "source_sha256": "618dd83b05cbe9081db11b85ff4e6c8889e65ee59ef1725825f6e0fc16eebeaa",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同7列の傍訓アマミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16629,
+      "canvas": 734,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲戌",
+      "reading": "きのえいぬ",
+      "source_id": 16629,
+      "canvas": 734,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ccb2e69db264ce3c2bdddcdd070d5d85a8fefc4ef7a5f0937bf42c7ed10583cc",
+  "image": {
+    "file": "2037-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "尼御台所に伝わった知らせに添える薄暮の縁（想像図）",
+    "alt": "木の縁側から、暮れてゆく庭とその先の淡い空が見える。",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      734
+    ],
+    "scan_sha256": {
+      "734": "618dd83b05cbe9081db11b85ff4e6c8889e65ee59ef1725825f6e0fc16eebeaa"
+    },
+    "evidence_file": "2037-facsimile-review.md",
+    "evidence_sha256": "a6e9e14358933eeb95eba029fa9a2b02386afa99487c906c41e8b781a43743ab",
+    "findings": "734右78頁6〜7列で甲戌、三浦兵衛尉義村、豆州、帰参、閑居、具申、尼御臺所、悲歎を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "9b94c23efafebdf3b687a1c47c7e4e35873f4f28c9779b1d5d7c90a09462c94b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,315 @@
+{
+  "number": 2034,
+  "title": "伊豆の頼家が書状で二つの願いを伝える",
+  "sections": [
+    {
+      "date": "十一月六日",
+      "heading": "十一月六日",
+      "weather": "庚午",
+      "source_start": 16618,
+      "source_end": 16624,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "六日。出家した左金吾頼家が伊豆国から書状を送った。宛先は<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>と将軍実朝だった。",
+          "source_ids": [
+            16618,
+            16619
+          ],
+          "source_spans": [
+            {
+              "source_id": 16618,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16619,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "書状には、山深いところの隠居は今さら所在なさに耐えがたい、以前から近く仕えてきた者が訪れるのを許してほしい、と書いてあった。また、安達右衛門尉<ruby>景盛<rt>かげもり</rt></ruby>の身柄を申し受け、咎めたいとのことだった。",
+          "source_ids": [
+            16619,
+            16620,
+            16621
+          ],
+          "source_spans": [
+            {
+              "source_id": 16619,
+              "start": 12,
+              "end": 25
+            },
+            {
+              "source_id": 16620,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16621,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そこで評議があり、望みはいずれも聞き入れられず、今後は書状をやりとりすることも止めるという趣旨を、この日、三浦兵衛門尉<ruby>義村<rt>よしむら</rt></ruby>を使いとして伝えたという。",
+          "source_ids": [
+            16621,
+            16622,
+            16623,
+            16624
+          ],
+          "source_spans": [
+            {
+              "source_id": 16621,
+              "start": 20,
+              "end": 24
+            },
+            {
+              "source_id": 16622,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16623,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16624,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "頼家の書状は要旨で伝わる。刊本の「兵衛門尉」はこの日条の表記。十日条の「兵衛尉」と区別する。",
+    "日付は十一月六日、刊本の干支は<ruby>庚午<rt>かのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/733\">底本733コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/734\">底本734コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "伊豆の頼家が書状で二つの願いを伝える",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十一月六日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十一月六日",
+  "date_label": "建仁三年（一二〇三）十一月六日",
+  "summary": "尼御台所と実朝に前将軍の書状が届き、三浦義村が使いとして返答を届ける。",
+  "source_start": 16618,
+  "source_end": 16624,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "733左77頁7〜12列と734右78頁1列で庚午、左金吾禪室、二宛先、深山、近習、安達景盛、勘發、停止、義村と跨列を確認。",
+      "target_snapshot": "versions/2034-01-before.json",
+      "target": "b093e4bfaeceafaccf46fc285f4e1ac3c6c54bd821261c9b117b370d59e55657",
+      "result_snapshot": "versions/2034-01-after.json",
+      "result_sha256": "b093e4bfaeceafaccf46fc285f4e1ac3c6c54bd821261c9b117b370d59e55657"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "書状、二つの請願、返事の三段。",
+      "target_snapshot": "versions/2034-02-before.json",
+      "target": "b093e4bfaeceafaccf46fc285f4e1ac3c6c54bd821261c9b117b370d59e55657",
+      "result_snapshot": "versions/2034-02-after.json",
+      "result_sha256": "eaed22e29221b718fc401941cbc02d863385808486f4d2013809e404bf68808c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十一月六日。",
+      "target_snapshot": "versions/2034-03-before.json",
+      "target": "eaed22e29221b718fc401941cbc02d863385808486f4d2013809e404bf68808c",
+      "result_snapshot": "versions/2034-03-after.json",
+      "result_sha256": "eaed22e29221b718fc401941cbc02d863385808486f4d2013809e404bf68808c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "書状の差出人と返事の使いを区分。",
+      "target_snapshot": "versions/2034-04-before.json",
+      "target": "eaed22e29221b718fc401941cbc02d863385808486f4d2013809e404bf68808c",
+      "result_snapshot": "versions/2034-04-after.json",
+      "result_sha256": "48f17ab118e1e48203bafbab7222455e5f0e3b2a06a29e29a58438be95a3d0ea"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "近習の参入と景盛の処置の二件。",
+      "target_snapshot": "versions/2034-05-before.json",
+      "target": "48f17ab118e1e48203bafbab7222455e5f0e3b2a06a29e29a58438be95a3d0ea",
+      "result_snapshot": "versions/2034-05-after.json",
+      "result_sha256": "48f17ab118e1e48203bafbab7222455e5f0e3b2a06a29e29a58438be95a3d0ea"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "答えは拒否と以後の書状停止。",
+      "target_snapshot": "versions/2034-06-before.json",
+      "target": "48f17ab118e1e48203bafbab7222455e5f0e3b2a06a29e29a58438be95a3d0ea",
+      "result_snapshot": "versions/2034-06-after.json",
+      "result_sha256": "787155829ae73009f363a9c93b51ea839668e3dfc476e43163354ab2b676eb6d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "兵衛門尉の文字を欄に保持。",
+      "target_snapshot": "versions/2034-07-before.json",
+      "target": "787155829ae73009f363a9c93b51ea839668e3dfc476e43163354ab2b676eb6d",
+      "result_snapshot": "versions/2034-07-after.json",
+      "result_sha256": "5c0e2886edf8a7ea8236d7fe9a4bb104cb00f28df41a95e0e474331150f57540"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に二願。",
+      "target_snapshot": "versions/2034-08-before.json",
+      "target": "5c0e2886edf8a7ea8236d7fe9a4bb104cb00f28df41a95e0e474331150f57540",
+      "result_snapshot": "versions/2034-08-after.json",
+      "result_sha256": "cf0394f23e31b4d96f89ae6cbfe05963a3bfa0453e269f3404b40c743178fe8f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "尼御台所、景盛、義村の傍訓。",
+      "target_snapshot": "versions/2034-09-before.json",
+      "target": "cf0394f23e31b4d96f89ae6cbfe05963a3bfa0453e269f3404b40c743178fe8f",
+      "result_snapshot": "versions/2034-09-after.json",
+      "result_sha256": "e5603d0d9670ed32fd8cb97cdcffa17af0be5b4699a028401e9c0e616c867b2a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "改頁して送之云云の後に七日。",
+      "target_snapshot": "versions/2034-10-before.json",
+      "target": "e5603d0d9670ed32fd8cb97cdcffa17af0be5b4699a028401e9c0e616c867b2a",
+      "result_snapshot": "versions/2034-10-after.json",
+      "result_sha256": "e5603d0d9670ed32fd8cb97cdcffa17af0be5b4699a028401e9c0e616c867b2a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "尼御台所",
+      "reading": "あまみだいどころ",
+      "source_id": 16619,
+      "canvas": 733,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/733",
+      "source_snapshot": "references/733.jpg",
+      "source_sha256": "358f703d1cac0defef283a4ed1e443dc200456fff5c562ee7803e7b0b765ef2f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "733左77頁8列の傍訓アマミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "景盛",
+      "reading": "かげもり",
+      "source_id": 16621,
+      "canvas": 733,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/733",
+      "source_snapshot": "references/733.jpg",
+      "source_sha256": "358f703d1cac0defef283a4ed1e443dc200456fff5c562ee7803e7b0b765ef2f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同10列の傍訓カケモリ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "義村",
+      "reading": "よしむら",
+      "source_id": 16623,
+      "canvas": 733,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/733",
+      "source_snapshot": "references/733.jpg",
+      "source_sha256": "358f703d1cac0defef283a4ed1e443dc200456fff5c562ee7803e7b0b765ef2f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同12列の傍訓ヨシムラ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16618,
+      "canvas": 733,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚午",
+      "reading": "かのえうま",
+      "source_id": 16618,
+      "canvas": 733,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "e5603d0d9670ed32fd8cb97cdcffa17af0be5b4699a028401e9c0e616c867b2a",
+  "image": {
+    "file": "2034-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "頼家の書状にある山深い住まい（想像図）",
+    "alt": "木立に囲まれた山腹に、飾りのない小さな木造の家が見える。",
+    "focus_y": 0.46
+  },
+  "scan_verification": {
+    "scans": [
+      733,
+      734
+    ],
+    "scan_sha256": {
+      "733": "358f703d1cac0defef283a4ed1e443dc200456fff5c562ee7803e7b0b765ef2f",
+      "734": "618dd83b05cbe9081db11b85ff4e6c8889e65ee59ef1725825f6e0fc16eebeaa"
+    },
+    "evidence_file": "2034-facsimile-review.md",
+    "evidence_sha256": "3508205ff05da7dfec12920e84d8bc4dd98928b3c3f1bc2ddbe5f82ac95bf274",
+    "findings": "733左77頁7〜12列と734右78頁1列で庚午、左金吾禪室、二宛先、深山、近習、安達景盛、勘發、停止、義村と跨列を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0e013a0abfd3ade18577d764c0728c65a64de6979a5271f96e65d53a242289c9",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

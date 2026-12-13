@@ -101,6 +101,13 @@ jobs:
           VOLUME16_YEAR_GENERATOR_BEFORE = '5be48dce938aab5370f5408332e42c92ff4f8ca8'
           VOLUME16_YEAR_GENERATOR_AFTER = 'e15494a7dc2f2900b61df397c87d64b42a364121'
 
+          VOLUME17_RANGE = (1834, 1863)
+          VOLUME17_COVER = 'azumakagami/vol-17.webp'
+          VOLUME17_GENERATOR = 'scripts/azuma_publish_batch.py'
+          VOLUME17_GENERATOR_BEFORE = 'e15494a7dc2f2900b61df397c87d64b42a364121'
+          VOLUME17_GENERATOR_AFTER = 'bb2ec5a7044dd97ef7e5a27e0d9d02f9d5f5336c'
+          VOLUME17_COVER_BLOB = 'f6b59246794174ff14db451a2a92ecac0c1e48bf'
+
           HEX = re.compile(r"[0-9a-f]+")
 
 
@@ -155,6 +162,9 @@ jobs:
               if (first, last) == VOLUME16_RANGE:
                   need(volume_covers == {VOLUME16_COVER}, "This release requires exactly the volume XVI cover")
                   changed.add(VOLUME16_GENERATOR)
+              if (first, last) == VOLUME17_RANGE:
+                  need(volume_covers == {VOLUME17_COVER}, "This release requires exactly the volume XVII cover")
+                  changed.add(VOLUME17_GENERATOR)
               if (first, last) == VOLUME16_YEAR_RANGE:
                   need(not volume_covers, "The volume XVI year heading adds no cover")
                   changed.add(VOLUME16_YEAR_GENERATOR)
@@ -358,6 +368,14 @@ jobs:
                        and (prior_generator["sha"], approved_generator["sha"], approved_cover["sha"])
                        == (VOLUME16_GENERATOR_BEFORE, VOLUME16_GENERATOR_AFTER, VOLUME16_COVER_BLOB),
                        "Unreviewed volume XV/XVI generator or cover bytes")
+              if (request["first"], request["last"]) == VOLUME17_RANGE:
+                  prior_generator = api(f"contents/{VOLUME17_GENERATOR}?ref={previous}")
+                  approved_generator = api(f"contents/{VOLUME17_GENERATOR}?ref={approved}")
+                  approved_cover = api(f"contents/{VOLUME17_COVER}?ref={approved}")
+                  need(all(item["type"] == "file" for item in (prior_generator, approved_generator, approved_cover))
+                       and (prior_generator["sha"], approved_generator["sha"], approved_cover["sha"])
+                       == (VOLUME17_GENERATOR_BEFORE, VOLUME17_GENERATOR_AFTER, VOLUME17_COVER_BLOB),
+                       "Unreviewed volume XVI/XVII generator or cover bytes")
               if (request["first"], request["last"]) == VOLUME16_YEAR_RANGE:
                   prior_generator = api(f"contents/{VOLUME16_YEAR_GENERATOR}?ref={previous}")
                   approved_generator = api(f"contents/{VOLUME16_YEAR_GENERATOR}?ref={approved}")

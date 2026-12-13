@@ -1,0 +1,285 @@
+{
+  "number": 1851,
+  "title": "近江の栢原弥三郎に追討の宣下",
+  "sections": [
+    {
+      "date": "十一月一日",
+      "heading": "十一月一日",
+      "weather": "癸巳",
+      "source_start": 15669,
+      "source_end": 15673,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十一月は大の月。",
+          "source_ids": [
+            15669
+          ],
+          "source_spans": [
+            {
+              "source_id": 15669,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一日、晴れ。相模権守や佐々木左衛門尉定綱らの飛脚が京都から着いた。",
+          "source_ids": [
+            15670,
+            15671
+          ],
+          "source_spans": [
+            {
+              "source_id": 15670,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15671,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "先月二十二日、頭弁の<ruby>公定<rt>きんさだ</rt></ruby>朝臣を奉行に、近江国の住人、栢原弥三郎を追討するよう宣下があった。近年、折に触れて帝の命に背いたためだという。",
+          "source_ids": [
+            15671,
+            15672,
+            15673
+          ],
+          "source_spans": [
+            {
+              "source_id": 15671,
+              "start": 10,
+              "end": 22
+            },
+            {
+              "source_id": 15672,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15673,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "一日の刻字と公式翻刻は「癸巳」。比較本は「癸丑」で、六月十五日起算の暦順も癸丑。追討の宣下は飛脚到着より前月の二十二日。",
+    "日付は十一月一日。刊本の干支欄は「癸巳」、巻内の暦順に基づく干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/689\">底本689コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/690\">底本690コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "近江の栢原弥三郎に追討の宣下",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）十一月一日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年十一月一日",
+  "date_label": "正治二年（一二〇〇）十一月一日",
+  "summary": "京都から飛脚が到着し、近江の栢原弥三郎に追討の命が出たことを伝える。",
+  "source_start": 15669,
+  "source_end": 15673,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "689左11〜690右3列で月建・癸巳・宣下と帝命を照合。 690コマ右130頁1列。「公定」の傍訓「キンサダ」を実見し、「きんさだ」を採用。",
+      "target_snapshot": "versions/1851-01-before.json",
+      "target": "82bd57af1dac797af0fdc999b67b7cb9ef64800deba12fac99a45bb26f87ee34",
+      "result_snapshot": "versions/1851-01-after.json",
+      "result_sha256": "82bd57af1dac797af0fdc999b67b7cb9ef64800deba12fac99a45bb26f87ee34"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建・到着・先月の宣下を三段に切った。",
+      "target_snapshot": "versions/1851-02-before.json",
+      "target": "82bd57af1dac797af0fdc999b67b7cb9ef64800deba12fac99a45bb26f87ee34",
+      "result_snapshot": "versions/1851-02-after.json",
+      "result_sha256": "79c11de0c9fc89df2fce33e0ea0c8e6494786556f2a55ad0ee3ad8179d6b17fa"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "相模権守および定綱らの飛脚とした。",
+      "target_snapshot": "versions/1851-03-before.json",
+      "target": "79c11de0c9fc89df2fce33e0ea0c8e6494786556f2a55ad0ee3ad8179d6b17fa",
+      "result_snapshot": "versions/1851-03-after.json",
+      "result_sha256": "79c11de0c9fc89df2fce33e0ea0c8e6494786556f2a55ad0ee3ad8179d6b17fa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "公定は奉行とし、宣下の発給者を人名で補わない。",
+      "target_snapshot": "versions/1851-04-before.json",
+      "target": "79c11de0c9fc89df2fce33e0ea0c8e6494786556f2a55ad0ee3ad8179d6b17fa",
+      "result_snapshot": "versions/1851-04-after.json",
+      "result_sha256": "9b287cb113fd5a3d41215a76bef5b4b2683745eee894e36d2d0295eb2a8b7048"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "去月廿二日と十一月一日を分けた。",
+      "target_snapshot": "versions/1851-05-before.json",
+      "target": "9b287cb113fd5a3d41215a76bef5b4b2683745eee894e36d2d0295eb2a8b7048",
+      "result_snapshot": "versions/1851-05-after.json",
+      "result_sha256": "9b287cb113fd5a3d41215a76bef5b4b2683745eee894e36d2d0295eb2a8b7048"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "近江の住人と追討の理由を原文の順で説明。",
+      "target_snapshot": "versions/1851-06-before.json",
+      "target": "9b287cb113fd5a3d41215a76bef5b4b2683745eee894e36d2d0295eb2a8b7048",
+      "result_snapshot": "versions/1851-06-after.json",
+      "result_sha256": "ef7baf204cf0b49741e197cdedde2300e7557e7004c2d1048db81bf07704a07f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "癸巳と比較・暦順の癸丑を別立て。",
+      "target_snapshot": "versions/1851-07-before.json",
+      "target": "ef7baf204cf0b49741e197cdedde2300e7557e7004c2d1048db81bf07704a07f",
+      "result_snapshot": "versions/1851-07-after.json",
+      "result_sha256": "367de3fbb7d206eb3f3f7210cbf69cdf91bc48b8616c03f2e7f2a9d348c79d0f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しは宣下。実際の追討成否を加えない。 p-03「公定」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1851-08-before.json",
+      "target": "367de3fbb7d206eb3f3f7210cbf69cdf91bc48b8616c03f2e7f2a9d348c79d0f",
+      "result_snapshot": "versions/1851-08-after.json",
+      "result_sha256": "bd3a59e80756162e893a51b0e66fe5221b11a2ce431fe3d48cc44cc92ba5bd9c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "栢原は底本の字に従い不確かな読みを新規付与しない。 底本15671の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1851-09-before.json",
+      "target": "bd3a59e80756162e893a51b0e66fe5221b11a2ce431fe3d48cc44cc92ba5bd9c",
+      "result_snapshot": "versions/1851-09-after.json",
+      "result_sha256": "514eb6e685a3a01d59c3c5cd86a6778e8dfada0bfad41780e28972a2fe2ba32a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "左衛門尉、頭弁、日付、地名を再照合。 行ごとの原文・段落・挿絵位置を照合し、p-03の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1851-10-before.json",
+      "target": "514eb6e685a3a01d59c3c5cd86a6778e8dfada0bfad41780e28972a2fe2ba32a",
+      "result_snapshot": "versions/1851-10-after.json",
+      "result_sha256": "514eb6e685a3a01d59c3c5cd86a6778e8dfada0bfad41780e28972a2fe2ba32a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "公定",
+      "reading": "きんさだ",
+      "source_id": 15671,
+      "canvas": 690,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/690",
+      "source_snapshot": "references/690.jpg",
+      "source_sha256": "d4fcf46c7628d9718122bd8bb22fab1894196448d8549b6026cedfce47433bec",
+      "checked_at": "2026-12-12",
+      "reading_basis": "690コマ右130頁1列。「公定」の傍訓「キンサダ」を実見し、「きんさだ」を採用。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15670,
+      "canvas": 689,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 15670,
+      "canvas": 689,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刊本表記ではなく、巻内の暦順に基づく干支を国立国会図書館の表で照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "栢原弥三郎",
+      "reading": null,
+      "source_id": 15672,
+      "canvas": 690,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/690",
+      "source_snapshot": "references/690.jpg",
+      "source_sha256": "d4fcf46c7628d9718122bd8bb22fab1894196448d8549b6026cedfce47433bec",
+      "checked_at": "2026-12-12",
+      "reading_basis": "近江の地名・人名の根拠ある刊本表記を保留。",
+      "status": "held",
+      "locations": "p-03"
+    }
+  ],
+  "final_manuscript_sha256": "514eb6e685a3a01d59c3c5cd86a6778e8dfada0bfad41780e28972a2fe2ba32a",
+  "image": {
+    "file": "1851-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "京都からの飛脚の記事に添える、道と木立（想像図）",
+    "alt": "石と木立に挟まれた土の道が、明るい奥へ曲がっている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      689,
+      690
+    ],
+    "scan_sha256": {
+      "689": "2b59bb75b17aa6b69727eea0a0cce911c665ba9a752e63767a9f24ad10715bf6",
+      "690": "d4fcf46c7628d9718122bd8bb22fab1894196448d8549b6026cedfce47433bec"
+    },
+    "evidence_file": "1851-facsimile-review.md",
+    "evidence_sha256": "c2f44b10482afdc9f3db4b6fe70cca79d973d881118a8bbbc893a8683238c79b",
+    "findings": "689左11〜690右3列で月建・癸巳・宣下と帝命を照合。 690コマ右130頁1列。「公定」の傍訓「キンサダ」を実見し、「きんさだ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2cef9c85fdff375a13aed845e1a6357bc50ef86bd58a80fc98c8736f3f6921c0",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

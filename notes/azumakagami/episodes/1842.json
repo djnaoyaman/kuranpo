@@ -1,0 +1,243 @@
+{
+  "number": 1842,
+  "title": "大雨の中で例どおり流鏑馬を行う",
+  "sections": [
+    {
+      "date": "八月十六日",
+      "heading": "八月十六日",
+      "weather": "己亥",
+      "source_start": 15608,
+      "source_end": 15609,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "大雨が降った。<ruby>流鏑馬<rt>やぶさめ</rt></ruby>は例のとおり行われた。",
+          "source_ids": [
+            15608
+          ],
+          "source_spans": [
+            {
+              "source_id": 15608,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "羽林の頼家は出向かなかった。大膳大夫が、幣を奉る使いを務めた。",
+          "source_ids": [
+            15608,
+            15609
+          ],
+          "source_spans": [
+            {
+              "source_id": 15608,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "source_id": 15609,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「己亥」と比較本注の「乙亥」を区分。大膳大夫の名は補わない。",
+    "日付は八月十六日、刊本の干支は<ruby>己亥<rt>つちのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/687\">底本687コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "大雨の中で例どおり流鏑馬を行う",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）八月十六日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年八月十六日",
+  "date_label": "正治二年（一二〇〇）八月十六日",
+  "summary": "頼家は出向かず、大膳大夫が幣を奉る使いを務めた。",
+  "source_start": 15608,
+  "source_end": 15609,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "687右124頁10〜11列。己亥、甚雨、如例、無御出、奉幣を実見。 687コマ右124頁10列。「流鏑馬」の傍訓「ヤブサメ」を実見し、「やぶさめ」を採用。",
+      "target_snapshot": "versions/1842-01-before.json",
+      "target": "9f945b0af14f0f877ebdd52383a8cfe622d2e352cc162561622ed9977ed1b10d",
+      "result_snapshot": "versions/1842-01-after.json",
+      "result_sha256": "9f945b0af14f0f877ebdd52383a8cfe622d2e352cc162561622ed9977ed1b10d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "競技と奉幣の二段。",
+      "target_snapshot": "versions/1842-02-before.json",
+      "target": "9f945b0af14f0f877ebdd52383a8cfe622d2e352cc162561622ed9977ed1b10d",
+      "result_snapshot": "versions/1842-02-after.json",
+      "result_sha256": "5a854fc9cc32ac3ac5071db87a02fb830c10c0485a704b987796e3a2349bd283"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "雨が中止の理由とは書かれない。",
+      "target_snapshot": "versions/1842-03-before.json",
+      "target": "5a854fc9cc32ac3ac5071db87a02fb830c10c0485a704b987796e3a2349bd283",
+      "result_snapshot": "versions/1842-03-after.json",
+      "result_sha256": "5a854fc9cc32ac3ac5071db87a02fb830c10c0485a704b987796e3a2349bd283"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "如例は競技に係る。",
+      "target_snapshot": "versions/1842-04-before.json",
+      "target": "5a854fc9cc32ac3ac5071db87a02fb830c10c0485a704b987796e3a2349bd283",
+      "result_snapshot": "versions/1842-04-after.json",
+      "result_sha256": "526948fe259d3e43a1e31d16026facd805ef64813e9d7e59f228f1223ac545b8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "頼家が欠席、大膳大夫が出役。",
+      "target_snapshot": "versions/1842-05-before.json",
+      "target": "526948fe259d3e43a1e31d16026facd805ef64813e9d7e59f228f1223ac545b8",
+      "result_snapshot": "versions/1842-05-after.json",
+      "result_sha256": "526948fe259d3e43a1e31d16026facd805ef64813e9d7e59f228f1223ac545b8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前日の参宮と区分。",
+      "target_snapshot": "versions/1842-06-before.json",
+      "target": "526948fe259d3e43a1e31d16026facd805ef64813e9d7e59f228f1223ac545b8",
+      "result_snapshot": "versions/1842-06-after.json",
+      "result_sha256": "504bb671a67ae1bf31c7a409a4a573e71a18c380876ac6227a7eb23217d382cd"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "己と乙の差を注記。",
+      "target_snapshot": "versions/1842-07-before.json",
+      "target": "504bb671a67ae1bf31c7a409a4a573e71a18c380876ac6227a7eb23217d382cd",
+      "result_snapshot": "versions/1842-07-after.json",
+      "result_sha256": "674be32025793e3087d85d976f13cca801a2088e5f8138e02ec0006320c4a01c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は大雨と流鏑馬。 p-01「流鏑馬」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1842-08-before.json",
+      "target": "674be32025793e3087d85d976f13cca801a2088e5f8138e02ec0006320c4a01c",
+      "result_snapshot": "versions/1842-08-after.json",
+      "result_sha256": "c8df236557e48e8aae98a75db8f859304868120c3d16f1788ff19391984965e1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "官称だけを保つ。 底本15608の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1842-09-before.json",
+      "target": "c8df236557e48e8aae98a75db8f859304868120c3d16f1788ff19391984965e1",
+      "result_snapshot": "versions/1842-09-after.json",
+      "result_sha256": "0e6aac7a1202c26c71044a2595db3b2629c8fa8f07a48d6478d5bdc40a7027a5"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二列、月内の順と次条を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1842-10-before.json",
+      "target": "0e6aac7a1202c26c71044a2595db3b2629c8fa8f07a48d6478d5bdc40a7027a5",
+      "result_snapshot": "versions/1842-10-after.json",
+      "result_sha256": "0e6aac7a1202c26c71044a2595db3b2629c8fa8f07a48d6478d5bdc40a7027a5"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "流鏑馬",
+      "reading": "やぶさめ",
+      "source_id": 15608,
+      "canvas": 687,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/687",
+      "source_snapshot": "references/687.jpg",
+      "source_sha256": "b09f0232dd2da494689afa120563dd2343eeabff696c7dc19e0c6f2230dd5576",
+      "checked_at": "2026-12-12",
+      "reading_basis": "687コマ右124頁10列。「流鏑馬」の傍訓「ヤブサメ」を実見し、「やぶさめ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15608,
+      "canvas": 687,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己亥",
+      "reading": "つちのとい",
+      "source_id": 15608,
+      "canvas": 687,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0e6aac7a1202c26c71044a2595db3b2629c8fa8f07a48d6478d5bdc40a7027a5",
+  "image": {
+    "file": "1842-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "雨中の流鏑馬に添える、濡れた道（想像図）",
+    "alt": "木立のそばの広い土道へ雨が降り、浅い水たまりに波紋が立つ。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      687
+    ],
+    "scan_sha256": {
+      "687": "b09f0232dd2da494689afa120563dd2343eeabff696c7dc19e0c6f2230dd5576"
+    },
+    "evidence_file": "1842-facsimile-review.md",
+    "evidence_sha256": "6d2d5444aaec1e5d718f40688e76b6a7896f62c6fa27b340fb660fce42a1e41a",
+    "findings": "687右124頁10〜11列。己亥、甚雨、如例、無御出、奉幣を実見。 687コマ右124頁10列。「流鏑馬」の傍訓「ヤブサメ」を実見し、「やぶさめ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1855979daa8f159e14dd7ce623f9521f354c53b6cf04b3df2d73dd0750fcccc5",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

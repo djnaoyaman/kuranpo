@@ -1,0 +1,229 @@
+{
+  "number": 1850,
+  "title": "鶴岡八幡宮の円暁が入滅",
+  "sections": [
+    {
+      "date": "十月二十六日",
+      "heading": "十月二十六日",
+      "weather": "己酉",
+      "source_start": 15667,
+      "source_end": 15668,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十六日、晴れ。鶴岡八幡宮の<ruby>別当<rt>べっとう</rt></ruby>で法眼の円暁が入滅した。宮法眼と呼ばれた人である。",
+          "source_ids": [
+            15667,
+            15668
+          ],
+          "source_spans": [
+            {
+              "source_id": 15667,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15668,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「宮法眼」は小字で添えられた号。",
+    "日付は十月二十六日、刊本の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/689\">底本689コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡八幡宮の円暁が入滅",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）十月二十六日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年十月二十六日",
+  "date_label": "正治二年（一二〇〇）十月二十六日",
+  "summary": "別当で法眼の円暁が亡くなる。",
+  "source_start": 15667,
+  "source_end": 15668,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "689左9〜10列で己酉、別当、円暁、宮法眼の小字を照合。 689コマ左129頁9列。「別當」の傍訓「ベツタウ」を実見し、「べっとう」を採用。",
+      "target_snapshot": "versions/1850-01-before.json",
+      "target": "7857ff0205cee2a26ccc52658eeaf38c3e901e6a5925c9eff0e0e4ca85e9e031",
+      "result_snapshot": "versions/1850-01-after.json",
+      "result_sha256": "7857ff0205cee2a26ccc52658eeaf38c3e901e6a5925c9eff0e0e4ca85e9e031"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "官職・僧位・号を一段で分けた。",
+      "target_snapshot": "versions/1850-02-before.json",
+      "target": "7857ff0205cee2a26ccc52658eeaf38c3e901e6a5925c9eff0e0e4ca85e9e031",
+      "result_snapshot": "versions/1850-02-after.json",
+      "result_sha256": "6dcfe869c44ced7da29962ca28a1ae87d8d180082a531a37a218cafeb87206c9"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "別当を円暁の職とした。",
+      "target_snapshot": "versions/1850-03-before.json",
+      "target": "6dcfe869c44ced7da29962ca28a1ae87d8d180082a531a37a218cafeb87206c9",
+      "result_snapshot": "versions/1850-03-after.json",
+      "result_sha256": "6dcfe869c44ced7da29962ca28a1ae87d8d180082a531a37a218cafeb87206c9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法眼は僧位で、宮法眼は号とした。",
+      "target_snapshot": "versions/1850-04-before.json",
+      "target": "6dcfe869c44ced7da29962ca28a1ae87d8d180082a531a37a218cafeb87206c9",
+      "result_snapshot": "versions/1850-04-after.json",
+      "result_sha256": "5927e7475398a9cc983fc1fd159b58990e1c18189edcdfa5e16c97183cdac605"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宮法眼を人名に置き換えない。",
+      "target_snapshot": "versions/1850-05-before.json",
+      "target": "5927e7475398a9cc983fc1fd159b58990e1c18189edcdfa5e16c97183cdac605",
+      "result_snapshot": "versions/1850-05-after.json",
+      "result_sha256": "5927e7475398a9cc983fc1fd159b58990e1c18189edcdfa5e16c97183cdac605"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "死亡日と鶴岡の役職を明記。",
+      "target_snapshot": "versions/1850-06-before.json",
+      "target": "5927e7475398a9cc983fc1fd159b58990e1c18189edcdfa5e16c97183cdac605",
+      "result_snapshot": "versions/1850-06-after.json",
+      "result_sha256": "30499fb128c030e8568ababf9ffce6b2e2f00fd59c645008351b6021cf3f7b6b"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "小字の出所を注に残した。",
+      "target_snapshot": "versions/1850-07-before.json",
+      "target": "30499fb128c030e8568ababf9ffce6b2e2f00fd59c645008351b6021cf3f7b6b",
+      "result_snapshot": "versions/1850-07-after.json",
+      "result_sha256": "77c37f2e233451ad1c751565ed238f347277d544eab677dc0383e72fffa6ada8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "本文の入滅を見出しに採用。 p-01「別当」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1850-08-before.json",
+      "target": "77c37f2e233451ad1c751565ed238f347277d544eab677dc0383e72fffa6ada8",
+      "result_snapshot": "versions/1850-08-after.json",
+      "result_sha256": "e7381af33aec9d0463390962c22760526d16a04863a841a853a2863266d476d7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "人物名の未照合読みを補わない。 底本15667の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1850-09-before.json",
+      "target": "e7381af33aec9d0463390962c22760526d16a04863a841a853a2863266d476d7",
+      "result_snapshot": "versions/1850-09-after.json",
+      "result_sha256": "fb94c8f904ea9ad83fe115164c3c853ebd5a5546f74559af823998368b8b9d5a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "己酉と小字の跨列、次の十一月大境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1850-10-before.json",
+      "target": "fb94c8f904ea9ad83fe115164c3c853ebd5a5546f74559af823998368b8b9d5a",
+      "result_snapshot": "versions/1850-10-after.json",
+      "result_sha256": "fb94c8f904ea9ad83fe115164c3c853ebd5a5546f74559af823998368b8b9d5a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "別当",
+      "reading": "べっとう",
+      "source_id": 15667,
+      "canvas": 689,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/689",
+      "source_snapshot": "references/689.jpg",
+      "source_sha256": "2b59bb75b17aa6b69727eea0a0cce911c665ba9a752e63767a9f24ad10715bf6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "689コマ左129頁9列。「別當」の傍訓「ベツタウ」を実見し、「べっとう」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15667,
+      "canvas": 689,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己酉",
+      "reading": "つちのととり",
+      "source_id": 15667,
+      "canvas": 689,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "fb94c8f904ea9ad83fe115164c3c853ebd5a5546f74559af823998368b8b9d5a",
+  "image": {
+    "file": "1850-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "円暁の入滅の記事に添える、静かな木陰（想像図）",
+    "alt": "柱の立つ木の廊に落ち葉があり、板の壁と床に木漏れ日が差している。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      689
+    ],
+    "scan_sha256": {
+      "689": "2b59bb75b17aa6b69727eea0a0cce911c665ba9a752e63767a9f24ad10715bf6"
+    },
+    "evidence_file": "1850-facsimile-review.md",
+    "evidence_sha256": "fb9ed59e274a4e4746d17f44f69dcc9d3e3fe20b8549cab96829540e317c5f12",
+    "findings": "689左9〜10列で己酉、別当、円暁、宮法眼の小字を照合。 689コマ左129頁9列。「別當」の傍訓「ベツタウ」を実見し、「べっとう」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2cef9c85fdff375a13aed845e1a6357bc50ef86bd58a80fc98c8736f3f6921c0",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

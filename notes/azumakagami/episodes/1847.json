@@ -1,0 +1,243 @@
+{
+  "number": 1847,
+  "title": "金五百両と馬二十疋を京へ送る",
+  "sections": [
+    {
+      "date": "十月十日",
+      "heading": "十月十日",
+      "weather": "癸巳",
+      "source_start": 15641,
+      "source_end": 15643,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十月は小の月。",
+          "source_ids": [
+            15641
+          ],
+          "source_spans": [
+            {
+              "source_id": 15641,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "十日、晴れ。京都へ貢ぎ物として金五百両と馬二十疋を奉った。この日それらが鎌倉を出発し、佐々木五郎<ruby>義清<rt>よしきよ</rt></ruby>が使いとして付き添った。",
+          "source_ids": [
+            15642,
+            15643
+          ],
+          "source_spans": [
+            {
+              "source_id": 15642,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 15643,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "底本は「貢金」と記し、金の形状には触れない。",
+    "日付は十月十日、刊本の干支は<ruby>癸巳<rt>みずのとみ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/688\">底本688コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "金五百両と馬二十疋を京へ送る",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>二年（一二〇〇）十月十日",
+  "source_volume": 16,
+  "physical_book": 10,
+  "chapter": 5,
+  "period": "巻16・正治二年十月十日",
+  "date_label": "正治二年（一二〇〇）十月十日",
+  "summary": "佐々木義清が金と馬を京都へ運ぶ使いを務める。",
+  "source_start": 15641,
+  "source_end": 15643,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "688左7〜9列で十月小・癸巳・貢金と馬を照合。 688コマ左127頁9列。「義清」の傍訓「ヨシキヨ」を実見し、「よしきよ」を採用。",
+      "target_snapshot": "versions/1847-01-before.json",
+      "target": "1678298ea4893a02451f9d6fdb91bcb89c594ab9e7b4cc3340f0c88d69d64376",
+      "result_snapshot": "versions/1847-01-after.json",
+      "result_sha256": "1678298ea4893a02451f9d6fdb91bcb89c594ab9e7b4cc3340f0c88d69d64376"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建は日条と分けた。",
+      "target_snapshot": "versions/1847-02-before.json",
+      "target": "1678298ea4893a02451f9d6fdb91bcb89c594ab9e7b4cc3340f0c88d69d64376",
+      "result_snapshot": "versions/1847-02-after.json",
+      "result_sha256": "5206ab37bb67860ecb6459c06d0648a8efef2f19242b5bf74cc3636063e0111e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "五百両と二十疋の単位を原文どおり保持。",
+      "target_snapshot": "versions/1847-03-before.json",
+      "target": "5206ab37bb67860ecb6459c06d0648a8efef2f19242b5bf74cc3636063e0111e",
+      "result_snapshot": "versions/1847-03-after.json",
+      "result_sha256": "5206ab37bb67860ecb6459c06d0648a8efef2f19242b5bf74cc3636063e0111e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "進發の時点を今日にした。",
+      "target_snapshot": "versions/1847-04-before.json",
+      "target": "5206ab37bb67860ecb6459c06d0648a8efef2f19242b5bf74cc3636063e0111e",
+      "result_snapshot": "versions/1847-04-after.json",
+      "result_sha256": "e915f186b3bc577e98fd0a594e9b147f37ea28bbe12eedbe2d5215f8e9aa5854"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宛先の京都と義清の出立を区別。",
+      "target_snapshot": "versions/1847-05-before.json",
+      "target": "e915f186b3bc577e98fd0a594e9b147f37ea28bbe12eedbe2d5215f8e9aa5854",
+      "result_snapshot": "versions/1847-05-after.json",
+      "result_sha256": "e915f186b3bc577e98fd0a594e9b147f37ea28bbe12eedbe2d5215f8e9aa5854"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "義清は御使で、献納先を特定しない。",
+      "target_snapshot": "versions/1847-06-before.json",
+      "target": "e915f186b3bc577e98fd0a594e9b147f37ea28bbe12eedbe2d5215f8e9aa5854",
+      "result_snapshot": "versions/1847-06-after.json",
+      "result_sha256": "0faa64b0738521e639f1acf4d8356d673a70fbb8409184678dd1e4fedc542d1e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "金の形状を加えない旨を注に記した。",
+      "target_snapshot": "versions/1847-07-before.json",
+      "target": "0faa64b0738521e639f1acf4d8356d673a70fbb8409184678dd1e4fedc542d1e",
+      "result_snapshot": "versions/1847-07-after.json",
+      "result_sha256": "726728ab6fbadefe35ff0e75fb52aa76eb9daf040146c585e100d12ed744f2b2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "運ぶ品が分かる見出しにした。 p-02「義清」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1847-08-before.json",
+      "target": "726728ab6fbadefe35ff0e75fb52aa76eb9daf040146c585e100d12ed744f2b2",
+      "result_snapshot": "versions/1847-08-after.json",
+      "result_sha256": "facc58c58219d01eb9bd0bf8a3f19e24c9d88e1622b1818d1a3f889d958d1820"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "義清の読みを新規に付さない。 底本15643の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1847-09-before.json",
+      "target": "facc58c58219d01eb9bd0bf8a3f19e24c9d88e1622b1818d1a3f889d958d1820",
+      "result_snapshot": "versions/1847-09-after.json",
+      "result_sha256": "d9516a25294bf1dd4c3c91aade4dd85b7291c3b0c46202b44b9368ff27157753"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "前条九月廿五・次条十月十三との境界と数値を照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1847-10-before.json",
+      "target": "d9516a25294bf1dd4c3c91aade4dd85b7291c3b0c46202b44b9368ff27157753",
+      "result_snapshot": "versions/1847-10-after.json",
+      "result_sha256": "d9516a25294bf1dd4c3c91aade4dd85b7291c3b0c46202b44b9368ff27157753"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義清",
+      "reading": "よしきよ",
+      "source_id": 15643,
+      "canvas": 688,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/688",
+      "source_snapshot": "references/688.jpg",
+      "source_sha256": "90efb25dd23e1e84812c6b15ee9b5e8e0f6c26cda88f7b7a7bc1999e0ec9f28b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "688コマ左127頁9列。「義清」の傍訓「ヨシキヨ」を実見し、「よしきよ」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15642,
+      "canvas": 688,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸巳",
+      "reading": "みずのとみ",
+      "source_id": 15642,
+      "canvas": 688,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "d9516a25294bf1dd4c3c91aade4dd85b7291c3b0c46202b44b9368ff27157753",
+  "image": {
+    "file": "1847-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "京への貢ぎ物の記事に添える、往路の道（想像図）",
+    "alt": "晴れた野を土の道が横切り、遠くの山のほうへ続く。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      688
+    ],
+    "scan_sha256": {
+      "688": "90efb25dd23e1e84812c6b15ee9b5e8e0f6c26cda88f7b7a7bc1999e0ec9f28b"
+    },
+    "evidence_file": "1847-facsimile-review.md",
+    "evidence_sha256": "3d01392a6689bd7c3db5ccdb58dee4bde6f468b24319585b158bc53c31862973",
+    "findings": "688左7〜9列で十月小・癸巳・貢金と馬を照合。 688コマ左127頁9列。「義清」の傍訓「ヨシキヨ」を実見し、「よしきよ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "523575e137e5696a62c1658ddc1153a3f149a62fd3778b4e13cb80655dde6fe3",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

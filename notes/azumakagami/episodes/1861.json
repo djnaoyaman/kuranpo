@@ -1,0 +1,277 @@
+{
+  "number": 1861,
+  "title": "尊暁が鶴岡別当として初めて神拝する",
+  "sections": [
+    {
+      "date": "二月一日",
+      "heading": "二月一日",
+      "weather": "壬午",
+      "source_start": 15742,
+      "source_end": 15745,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二月は小の月。",
+          "source_ids": [
+            15742
+          ],
+          "source_spans": [
+            {
+              "source_id": 15742,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一日、晴れ。鶴岡の別当に任ぜられた宰相阿闍梨<ruby>尊暁<rt>そんきょう</rt></ruby>は、この日初めて神前を拝した。",
+          "source_ids": [
+            15743,
+            15744
+          ],
+          "source_spans": [
+            {
+              "source_id": 15743,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "source_id": 15744,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "その後、左金吾の頼家のもとに参上し、祝意を述べた。大官令が取り次いだ。",
+          "source_ids": [
+            15744,
+            15745
+          ],
+          "source_spans": [
+            {
+              "source_id": 15744,
+              "start": 10,
+              "end": 22
+            },
+            {
+              "source_id": 15745,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "尊暁が法眼円暁の弟子であったことは底本の小字。",
+    "日付は二月一日、刊本の干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/696\">底本696コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "尊暁が鶴岡別当として初めて神拝する",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>三年（一二〇一）二月一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・正治三年二月一日",
+  "date_label": "正治三年（一二〇一）二月一日",
+  "summary": "尊暁は鶴岡の神前を拝し、頼家のもとに出て祝意を述べる。",
+  "source_start": 15742,
+  "source_end": 15745,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "696右11から左2列まで二月小、宰相阿闍梨、小字、申次の改面を確認。 696コマ右2頁12列。「尊暁」の傍訓「ソンケウ」を実見し、「そんきょう」を採用。",
+      "target_snapshot": "versions/1861-01-before.json",
+      "target": "2b84f7d6b6669110597c619ab97235c14eee7f43dce99d4d961f25e4569213de",
+      "result_snapshot": "versions/1861-01-after.json",
+      "result_sha256": "2b84f7d6b6669110597c619ab97235c14eee7f43dce99d4d961f25e4569213de"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建・初神拝・頼家への参賀を三段に分けた。",
+      "target_snapshot": "versions/1861-02-before.json",
+      "target": "2b84f7d6b6669110597c619ab97235c14eee7f43dce99d4d961f25e4569213de",
+      "result_snapshot": "versions/1861-02-after.json",
+      "result_sha256": "83f7aacf7d3a562d0e0eb4656ce65b5c5104197dadb64842d80b573c48c6b260"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "初めては尊暁の別当としての神拝に掛けた。",
+      "target_snapshot": "versions/1861-03-before.json",
+      "target": "83f7aacf7d3a562d0e0eb4656ce65b5c5104197dadb64842d80b573c48c6b260",
+      "result_snapshot": "versions/1861-03-after.json",
+      "result_sha256": "83f7aacf7d3a562d0e0eb4656ce65b5c5104197dadb64842d80b573c48c6b260"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鶴岡別当の補任と神拝当日の記述を分けた。",
+      "target_snapshot": "versions/1861-04-before.json",
+      "target": "83f7aacf7d3a562d0e0eb4656ce65b5c5104197dadb64842d80b573c48c6b260",
+      "result_snapshot": "versions/1861-04-after.json",
+      "result_sha256": "fef4a4cc70fedd8a61693f3c401391a1f84c8d34778c6971578c7a08e064e9b0"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参賀の相手を左金吾の頼家とした。",
+      "target_snapshot": "versions/1861-05-before.json",
+      "target": "fef4a4cc70fedd8a61693f3c401391a1f84c8d34778c6971578c7a08e064e9b0",
+      "result_snapshot": "versions/1861-05-after.json",
+      "result_sha256": "fef4a4cc70fedd8a61693f3c401391a1f84c8d34778c6971578c7a08e064e9b0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大官令は取り次ぎの役として書いた。",
+      "target_snapshot": "versions/1861-06-before.json",
+      "target": "fef4a4cc70fedd8a61693f3c401391a1f84c8d34778c6971578c7a08e064e9b0",
+      "result_snapshot": "versions/1861-06-after.json",
+      "result_sha256": "e7b27d84aa4284e8ef2498c316055b15373b5092bf39d716dc2c53554760fbc7"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法眼円暁弟子は小字の注へ。",
+      "target_snapshot": "versions/1861-07-before.json",
+      "target": "e7b27d84aa4284e8ef2498c316055b15373b5092bf39d716dc2c53554760fbc7",
+      "result_snapshot": "versions/1861-07-after.json",
+      "result_sha256": "2c8e97e2e01a45e8f0a55ffc4e534298030f79b2690ab8713483944f5506d27c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに鶴岡の別当と最初の神拝を示す。 p-02「尊暁」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1861-08-before.json",
+      "target": "2c8e97e2e01a45e8f0a55ffc4e534298030f79b2690ab8713483944f5506d27c",
+      "result_snapshot": "versions/1861-08-after.json",
+      "result_sha256": "19b6f70babfe55beef3dabdfef339e63905537f0c42276b030b15fd40619e3c1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大官令の読みは底本の字のみとし推測ルビを付けない。 底本15743の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1861-09-before.json",
+      "target": "19b6f70babfe55beef3dabdfef339e63905537f0c42276b030b15fd40619e3c1",
+      "result_snapshot": "versions/1861-09-after.json",
+      "result_sha256": "7e7489cc6be36437ccb939988c5165f28cc861b9c5a6e34a441366a48bf295e6"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "役と人物・小字・次の三日条の境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1861-10-before.json",
+      "target": "7e7489cc6be36437ccb939988c5165f28cc861b9c5a6e34a441366a48bf295e6",
+      "result_snapshot": "versions/1861-10-after.json",
+      "result_sha256": "7e7489cc6be36437ccb939988c5165f28cc861b9c5a6e34a441366a48bf295e6"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "尊暁",
+      "reading": "そんきょう",
+      "source_id": 15743,
+      "canvas": 696,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/696",
+      "source_snapshot": "references/696.jpg",
+      "source_sha256": "1d39937ea6660ffc2935daeb196183485d8a149a40d8854b8e95aade4327166f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "696コマ右2頁12列。「尊暁」の傍訓「ソンケウ」を実見し、「そんきょう」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15743,
+      "canvas": 696,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 15743,
+      "canvas": 696,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大官令",
+      "reading": null,
+      "source_id": 15744,
+      "canvas": 696,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/696",
+      "source_snapshot": "references/696.jpg",
+      "source_sha256": "1d39937ea6660ffc2935daeb196183485d8a149a40d8854b8e95aade4327166f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "ここは大官令のまま置き、読みを確定しない。",
+      "status": "held",
+      "locations": "p-03"
+    }
+  ],
+  "final_manuscript_sha256": "7e7489cc6be36437ccb939988c5165f28cc861b9c5a6e34a441366a48bf295e6",
+  "image": {
+    "file": "1861-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "尊暁が初めて神前を拝した記事に添える、石段（想像図）",
+    "alt": "大きな木の間に石段があり、手前の段に葉の影、上方の木立の向こうに明るい山並みが見える。",
+    "focus_y": 0.62
+  },
+  "scan_verification": {
+    "scans": [
+      696
+    ],
+    "scan_sha256": {
+      "696": "1d39937ea6660ffc2935daeb196183485d8a149a40d8854b8e95aade4327166f"
+    },
+    "evidence_file": "1861-facsimile-review.md",
+    "evidence_sha256": "b09dfed06aaedcadc53b4840cacf084106e54f59c9af02531e922ff84a3f0a1a",
+    "findings": "696右11から左2列まで二月小、宰相阿闍梨、小字、申次の改面を確認。 696コマ右2頁12列。「尊暁」の傍訓「ソンケウ」を実見し、「そんきょう」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c0d9e2ec21dc257e1e7b21c6f41fc3068a12d283be927aefa9fa05e2a988117f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

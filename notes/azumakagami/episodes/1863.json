@@ -1,0 +1,229 @@
+{
+  "number": 1863,
+  "title": "京畿の御家人に長茂を捜させる",
+  "sections": [
+    {
+      "date": "二月五日",
+      "heading": "二月五日",
+      "weather": "丙戌",
+      "source_start": 15756,
+      "source_end": 15757,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五日。京都の<ruby>飛脚<rt>ひきゃく</rt></ruby>らが京へ帰った。長茂の居場所を捜すよう、京畿の御家人らに命じたという。",
+          "source_ids": [
+            15756,
+            15757
+          ],
+          "source_spans": [
+            {
+              "source_id": 15756,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15757,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月十三日の改元前の日付を正治三年とした。公式CSVの建仁元年という和暦欄は照合票に残した。",
+    "日付は二月五日、刊本の干支は<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697\">底本697コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "京畿の御家人に長茂を捜させる",
+  "date_label_html": "<ruby>正治<rt>しょうじ</rt></ruby>三年（一二〇一）二月五日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・正治三年二月五日",
+  "date_label": "正治三年（一二〇一）二月五日",
+  "summary": "京都の飛脚が帰り、京畿の御家人は長茂を捜すよう命を受ける。",
+  "source_start": 15756,
+  "source_end": 15757,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "697右1〜2列で丙戌、歸洛、長茂、京幾御家人を照合。 697コマ右4頁1列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。",
+      "target_snapshot": "versions/1863-01-before.json",
+      "target": "358902937fb59cc5ee7361a1a25a7cd0f17fe165648c3aa1f6a2fca63498b6b9",
+      "result_snapshot": "versions/1863-01-after.json",
+      "result_sha256": "358902937fb59cc5ee7361a1a25a7cd0f17fe165648c3aa1f6a2fca63498b6b9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "同日の帰洛と命令を一段に置いた。",
+      "target_snapshot": "versions/1863-02-before.json",
+      "target": "358902937fb59cc5ee7361a1a25a7cd0f17fe165648c3aa1f6a2fca63498b6b9",
+      "result_snapshot": "versions/1863-02-after.json",
+      "result_sha256": "986a5b398dc80d0b10590ff9886385e74e348f2a8cfbcfed56b30e082ca92296"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "帰った主体は京都の飛脚ら。",
+      "target_snapshot": "versions/1863-03-before.json",
+      "target": "986a5b398dc80d0b10590ff9886385e74e348f2a8cfbcfed56b30e082ca92296",
+      "result_snapshot": "versions/1863-03-after.json",
+      "result_sha256": "986a5b398dc80d0b10590ff9886385e74e348f2a8cfbcfed56b30e082ca92296"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "京畿の御家人を捜索の命を受ける側とした。",
+      "target_snapshot": "versions/1863-04-before.json",
+      "target": "986a5b398dc80d0b10590ff9886385e74e348f2a8cfbcfed56b30e082ca92296",
+      "result_snapshot": "versions/1863-04-after.json",
+      "result_sha256": "5a4c171a59f8f6ac3b4a647a9cfaf760225b89093641b7b428e86e1b9c4d5158"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "長茂の発見を付け加えない。",
+      "target_snapshot": "versions/1863-05-before.json",
+      "target": "5a4c171a59f8f6ac3b4a647a9cfaf760225b89093641b7b428e86e1b9c4d5158",
+      "result_snapshot": "versions/1863-05-after.json",
+      "result_sha256": "5a4c171a59f8f6ac3b4a647a9cfaf760225b89093641b7b428e86e1b9c4d5158"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "京畿の範囲を具体地名で加筆しない。",
+      "target_snapshot": "versions/1863-06-before.json",
+      "target": "5a4c171a59f8f6ac3b4a647a9cfaf760225b89093641b7b428e86e1b9c4d5158",
+      "result_snapshot": "versions/1863-06-after.json",
+      "result_sha256": "358902937fb59cc5ee7361a1a25a7cd0f17fe165648c3aa1f6a2fca63498b6b9"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "巻頭の改元十三日以前と公式の和暦欄の違いを記した。",
+      "target_snapshot": "versions/1863-07-before.json",
+      "target": "358902937fb59cc5ee7361a1a25a7cd0f17fe165648c3aa1f6a2fca63498b6b9",
+      "result_snapshot": "versions/1863-07-after.json",
+      "result_sha256": "8f5f3eca32603907067d9bce3d843c505218813ed41bfbd7886390f66eaa1025"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しを所在捜索とした。 p-01「飛脚」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1863-08-before.json",
+      "target": "8f5f3eca32603907067d9bce3d843c505218813ed41bfbd7886390f66eaa1025",
+      "result_snapshot": "versions/1863-08-after.json",
+      "result_sha256": "84cb5fbeea62a9ed03eded79624699f586a405beec7a5b705269bcbd89361013"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地名読みは確認範囲だけに止めた。 底本15756の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1863-09-before.json",
+      "target": "84cb5fbeea62a9ed03eded79624699f586a405beec7a5b705269bcbd89361013",
+      "result_snapshot": "versions/1863-09-after.json",
+      "result_sha256": "ada5cd0fd54326bee3ffeca696907112e6e6b6ee8046d9a7ee0c3e08be51052b"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "丙戌・場所・命令の向き、次の廿二日改元報告の境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1863-10-before.json",
+      "target": "ada5cd0fd54326bee3ffeca696907112e6e6b6ee8046d9a7ee0c3e08be51052b",
+      "result_snapshot": "versions/1863-10-after.json",
+      "result_sha256": "ada5cd0fd54326bee3ffeca696907112e6e6b6ee8046d9a7ee0c3e08be51052b"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 15756,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "697コマ右4頁1列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "正治",
+      "reading": "しょうじ",
+      "source_id": 15756,
+      "canvas": 697,
+      "source": "https://www.weblio.jp/content/%E6%AD%A3%E6%B2%BB",
+      "source_snapshot": "references/shoji-reference-extract.txt",
+      "source_sha256": "5b7a168dffb20ce04155004b5f0c4f8648bffbf89954fe9c7eaa428baee452ff",
+      "checked_at": "2026-12-12",
+      "reading_basis": "元号「正治（しょうじ）」と改元年を典拠の辞書箇所で照合。巻十六冒頭14922の年記を保持。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 15756,
+      "canvas": 697,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ada5cd0fd54326bee3ffeca696907112e6e6b6ee8046d9a7ee0c3e08be51052b",
+  "image": {
+    "file": "1863-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "飛脚の帰京の記事に添える、山あいの道（想像図）",
+    "alt": "山の斜面の間に細く明るい道が曲がりながら続き、後ろに淡い峰が重なっている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      697
+    ],
+    "scan_sha256": {
+      "697": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00"
+    },
+    "evidence_file": "1863-facsimile-review.md",
+    "evidence_sha256": "dfc255d21c1a5047591eb9b57e3d759d972ba94d60ebc51bfc29168ce5ecba40",
+    "findings": "697右1〜2列で丙戌、歸洛、長茂、京幾御家人を照合。 697コマ右4頁1列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "c0d9e2ec21dc257e1e7b21c6f41fc3068a12d283be927aefa9fa05e2a988117f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

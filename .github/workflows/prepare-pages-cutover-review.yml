@@ -1,0 +1,56 @@
+name: Prepare the Pages cutover review
+
+on:
+  push:
+    branches:
+      - pages-actions-dates-pr-setup-2051
+    paths:
+      - .github/workflows/prepare-pages-cutover-review.yml
+
+permissions: {}
+
+concurrency:
+  group: kuranpo-pages-cutover-draft
+  cancel-in-progress: false
+
+jobs:
+  submit:
+    if: github.repository == 'djnaoyaman/kuranpo' && github.actor == 'djnaoyaman'
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Mint a repository-scoped App token
+        id: app-token
+        uses: actions/create-github-app-token@fee1f7d63c2ff003460e3d139729b119787bc349
+        with:
+          app-id: '6110289'
+          private-key: ${{ secrets.KURANPO_RELEASE_PR_APP_KEY }}
+          owner: djnaoyaman
+          repositories: kuranpo
+          permission-pull-requests: write
+      - name: Submit the checked release candidate as a draft
+        shell: bash
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          set -euo pipefail
+          repo=djnaoyaman/kuranpo
+          branch=release/pages-actions-dates-2051
+          base_sha=8500f833e9a644589b0fe7bd8b5af9639cea0e10
+          head_sha=f0bf4226a077e78a319fb29db19b25aa1b54402d
+          base_branch=release/azuma-public-dates-20261213
+          published=67afe5655ba4833036177cf9d6ce0d906affbbb1
+          refs=$(git ls-remote --exit-code --heads "https://github.com/$repo.git" refs/heads/main "refs/heads/$base_branch" "refs/heads/$branch")
+          live=$(awk '$2 == "refs/heads/main" { print $1 }' <<<"$refs")
+          base=$(awk -v ref="refs/heads/$base_branch" '$2 == ref { print $1 }' <<<"$refs")
+          head=$(awk -v branch_ref="refs/heads/$branch" '$2 == branch_ref { print $1 }' <<<"$refs")
+          [[ "$live" == "$published" && "$base" == "$base_sha" && "$head" == "$head_sha" ]]
+          prs=$(gh api --method GET "repos/$repo/pulls" -f state=all -f "head=djnaoyaman:$branch")
+          [[ "$(jq length <<<"$prs")" == 0 ]]
+          pr=$(gh api --method POST "repos/$repo/pulls" -f "head=$branch" -f "base=$base_branch" -F draft=true \
+            -f 'title=吾妻鏡の公開日・更新日の配信検査を追加' \
+            -f 'body=PR #248の公開日と更新日の表示を、隔離Actions 49161708654と同じワークフローで検査します。変更対象は設定ワークフローのみ。内容PRをベースにした下書きです。')
+          jq -e --arg head "$head_sha" --arg base "$base_sha" --arg base_ref "$base_branch" \
+            '.user.login == "kuranpo-release-pr[bot]" and .user.type == "Bot" and .draft and .head.sha == $head and .base.sha == $base and .base.ref == $base_ref and .auto_merge == null' \
+            <<<"$pr" >/dev/null
+          jq -r '.html_url' <<<"$pr"

@@ -1,0 +1,235 @@
+{
+  "number": 1972,
+  "title": "鶴岡の一切経会に頼家が参る",
+  "sections": [
+    {
+      "date": "三月三日",
+      "heading": "三月三日",
+      "weather": "壬申",
+      "source_start": 16263,
+      "source_end": 16265,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三日。晴れ。鶴岡で<ruby>一切経会<rt>いっさいきょうえ</rt></ruby>があり、将軍頼家は例年どおり参った。",
+          "source_ids": [
+            16263,
+            16264,
+            16265
+          ],
+          "source_spans": [
+            {
+              "source_id": 16263,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 16264,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16265,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "三月小は月見出し。「如例」の「例」は次列に続く。",
+    "日付は三月三日、刊本の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718\">底本718コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡の<ruby>一切経会<rt>いっさいきょうえ</rt></ruby>に頼家が参る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）三月三日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年三月三日",
+  "date_label": "建仁三年（一二〇三）三月三日",
+  "summary": "晴れた三日、鶴岡で例どおり一切経会がある。",
+  "source_start": 16263,
+  "source_end": 16265,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "718右46頁4〜6列で三月小、壬申霽、一切經會、御參宮、如例を確認。",
+      "target_snapshot": "versions/1972-01-before.json",
+      "target": "22031ca4829a9da4e155362e6fac88bf72008fb742fc711064d32ebe01126f3a",
+      "result_snapshot": "versions/1972-01-after.json",
+      "result_sha256": "22031ca4829a9da4e155362e6fac88bf72008fb742fc711064d32ebe01126f3a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日条を一段に整理。",
+      "target_snapshot": "versions/1972-02-before.json",
+      "target": "22031ca4829a9da4e155362e6fac88bf72008fb742fc711064d32ebe01126f3a",
+      "result_snapshot": "versions/1972-02-after.json",
+      "result_sha256": "a2986c89fd676b2f3c5c0f4a23dee1f3f444219e80cb630a1a90d56fb865a411"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三月三日に晴れ。",
+      "target_snapshot": "versions/1972-03-before.json",
+      "target": "a2986c89fd676b2f3c5c0f4a23dee1f3f444219e80cb630a1a90d56fb865a411",
+      "result_snapshot": "versions/1972-03-after.json",
+      "result_sha256": "a2986c89fd676b2f3c5c0f4a23dee1f3f444219e80cb630a1a90d56fb865a411"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参るのは将軍家。",
+      "target_snapshot": "versions/1972-04-before.json",
+      "target": "a2986c89fd676b2f3c5c0f4a23dee1f3f444219e80cb630a1a90d56fb865a411",
+      "result_snapshot": "versions/1972-04-after.json",
+      "result_sha256": "ca8bdc8a58f46fd4cb5f297a2e709c701aad9adf4c695ea48b127618059e81af"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "人や読経の内容は補わない。",
+      "target_snapshot": "versions/1972-05-before.json",
+      "target": "ca8bdc8a58f46fd4cb5f297a2e709c701aad9adf4c695ea48b127618059e81af",
+      "result_snapshot": "versions/1972-05-after.json",
+      "result_sha256": "ca8bdc8a58f46fd4cb5f297a2e709c701aad9adf4c695ea48b127618059e81af"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "天候から祭へ短くつないだ。",
+      "target_snapshot": "versions/1972-06-before.json",
+      "target": "ca8bdc8a58f46fd4cb5f297a2e709c701aad9adf4c695ea48b127618059e81af",
+      "result_snapshot": "versions/1972-06-after.json",
+      "result_sha256": "cb9a6b28b7e02831d9544234a69e843d82fea84c2e10901eaa193295d76bf00f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "如例の跨列を注に残した。",
+      "target_snapshot": "versions/1972-07-before.json",
+      "target": "cb9a6b28b7e02831d9544234a69e843d82fea84c2e10901eaa193295d76bf00f",
+      "result_snapshot": "versions/1972-07-after.json",
+      "result_sha256": "abe67cdc3b4d56dfb8fa3d78eb25e46ce2ec0f059d9d59d22956f62ff86ae4da"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は会と参った人。",
+      "target_snapshot": "versions/1972-08-before.json",
+      "target": "abe67cdc3b4d56dfb8fa3d78eb25e46ce2ec0f059d9d59d22956f62ff86ae4da",
+      "result_snapshot": "versions/1972-08-after.json",
+      "result_sha256": "44469978e81928c0221a557778308c1307acd128daf046f22a76c1cc077e036d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一切経会の傍訓を確認。",
+      "target_snapshot": "versions/1972-09-before.json",
+      "target": "44469978e81928c0221a557778308c1307acd128daf046f22a76c1cc077e036d",
+      "result_snapshot": "versions/1972-09-after.json",
+      "result_sha256": "8db92b1d9347cc399d725c8ffca51f751c7a3d1a5190a5359d0f5c5296355113"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鬘などの別行事を加えず次四日を区分した。",
+      "target_snapshot": "versions/1972-10-before.json",
+      "target": "8db92b1d9347cc399d725c8ffca51f751c7a3d1a5190a5359d0f5c5296355113",
+      "result_snapshot": "versions/1972-10-after.json",
+      "result_sha256": "8db92b1d9347cc399d725c8ffca51f751c7a3d1a5190a5359d0f5c5296355113"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "一切経会",
+      "reading": "いっさいきょうえ",
+      "source_id": 16264,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718",
+      "source_snapshot": "references/718.jpg",
+      "source_sha256": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64",
+      "checked_at": "2026-12-12",
+      "reading_basis": "718右46頁5列「一切經會」の傍訓サイ・キヤウヱ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16264,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 16264,
+      "canvas": 718,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "8db92b1d9347cc399d725c8ffca51f751c7a3d1a5190a5359d0f5c5296355113",
+  "image": {
+    "file": "1972-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡の一切経会に添える、経を収めた棚（想像図）",
+    "alt": "晴れた光が入る板敷の堂の棚に、ひもを掛けた緑や生成りの包みが並んでいる。",
+    "focus_y": 0.64
+  },
+  "scan_verification": {
+    "scans": [
+      718
+    ],
+    "scan_sha256": {
+      "718": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64"
+    },
+    "evidence_file": "1972-facsimile-review.md",
+    "evidence_sha256": "584437a42bcca407ef94e6025ed71cdeb05af670a6b47285b6eafa38e3940f90",
+    "findings": "718右46頁4〜6列で三月小、壬申霽、一切經會、御參宮、如例を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "614f8001ff22b8538d7d592d1241db02681cd9e3eecf0ccaabb2726c95123bfc",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

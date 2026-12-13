@@ -1,0 +1,333 @@
+{
+  "number": 1968,
+  "title": "千幡と頼家がそれぞれ鶴岡へ参る",
+  "sections": [
+    {
+      "date": "二月四日",
+      "heading": "二月四日",
+      "weather": "癸卯",
+      "source_start": 16248,
+      "source_end": 16253,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "四日。晴れ。辰の刻、将軍の弟の千幡が鶴岡の宮へ参った。江馬四郎殿がお支えした。",
+          "source_ids": [
+            16248,
+            16249,
+            16250
+          ],
+          "source_spans": [
+            {
+              "source_id": 16248,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 16249,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16250,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>神馬<rt>じんめ</rt></ruby>は二疋が奉納された。<ruby>結城<rt>ゆうき</rt></ruby>七郎<ruby>朝光<rt>ともみつ</rt></ruby>、所右衛門尉太郎光季らが引いた。その手添えは、職掌と呼ばれる<ruby>神人<rt>じにん</rt></ruby>たちが務めた。",
+          "source_ids": [
+            16250,
+            16251,
+            16252
+          ],
+          "source_spans": [
+            {
+              "source_id": 16250,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 16251,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16252,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "午の刻には祭と<ruby>御神楽<rt>みかぐら</rt></ruby>があった。将軍頼家も参詣し、例どおり幣を奉った。",
+          "source_ids": [
+            16252,
+            16253
+          ],
+          "source_spans": [
+            {
+              "source_id": 16252,
+              "start": 9,
+              "end": 25
+            },
+            {
+              "source_id": 16253,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二月大は月見出し。千幡は将軍の弟として小字に名がある。「下手」は馬を引く人々に手を添える役と読んだ。光季の肩書の「尉」は比較欄で見えないが、刊本に従った。",
+    "日付は二月四日、刊本の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717\">底本717コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "千幡と頼家がそれぞれ鶴岡へ参る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）二月四日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年二月四日",
+  "date_label": "建仁三年（一二〇三）二月四日",
+  "summary": "辰の刻は将軍の弟の千幡、午の刻は頼家が奉幣する。",
+  "source_start": 16248,
+  "source_end": 16253,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "717左45頁1〜6列で二月大、癸卯晴、辰剋の千幡、扶持、神馬二疋・二名・下手、午の祭と奉幣を実見。",
+      "target_snapshot": "versions/1968-01-before.json",
+      "target": "c94c3fb52b92aa4f010a085e16598816121e1e9c99a87e52aaee1d71097d1fcc",
+      "result_snapshot": "versions/1968-01-after.json",
+      "result_sha256": "c94c3fb52b92aa4f010a085e16598816121e1e9c99a87e52aaee1d71097d1fcc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "千幡の参詣、神馬の役、午の将軍の参詣の三段。",
+      "target_snapshot": "versions/1968-02-before.json",
+      "target": "c94c3fb52b92aa4f010a085e16598816121e1e9c99a87e52aaee1d71097d1fcc",
+      "result_snapshot": "versions/1968-02-after.json",
+      "result_sha256": "7cdab8dc7415f5ff6299b344837a790d93eef343e32f2cc1e1d27d63976bb613"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "辰と午を取り違えない。",
+      "target_snapshot": "versions/1968-03-before.json",
+      "target": "7cdab8dc7415f5ff6299b344837a790d93eef343e32f2cc1e1d27d63976bb613",
+      "result_snapshot": "versions/1968-03-after.json",
+      "result_sha256": "7cdab8dc7415f5ff6299b344837a790d93eef343e32f2cc1e1d27d63976bb613"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "将軍の弟・子の呼称を混ぜない。",
+      "target_snapshot": "versions/1968-04-before.json",
+      "target": "7cdab8dc7415f5ff6299b344837a790d93eef343e32f2cc1e1d27d63976bb613",
+      "result_snapshot": "versions/1968-04-after.json",
+      "result_sha256": "2a1db81c3d464a6a15ccf06927ac3de604a901eaf38bb2a922fba8277c14c705"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二疋、馬を引く人と神人を区別。",
+      "target_snapshot": "versions/1968-05-before.json",
+      "target": "2a1db81c3d464a6a15ccf06927ac3de604a901eaf38bb2a922fba8277c14c705",
+      "result_snapshot": "versions/1968-05-after.json",
+      "result_sha256": "2a1db81c3d464a6a15ccf06927ac3de604a901eaf38bb2a922fba8277c14c705"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "役目順で説明し、二つの行事が続くことを残した。",
+      "target_snapshot": "versions/1968-06-before.json",
+      "target": "2a1db81c3d464a6a15ccf06927ac3de604a901eaf38bb2a922fba8277c14c705",
+      "result_snapshot": "versions/1968-06-after.json",
+      "result_sha256": "e85065aa335516e43b7d457ab516f511ce14feee5bef9ae498f7269e9c9052a1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "号職掌の小字と官称尉を注にした。",
+      "target_snapshot": "versions/1968-07-before.json",
+      "target": "e85065aa335516e43b7d457ab516f511ce14feee5bef9ae498f7269e9c9052a1",
+      "result_snapshot": "versions/1968-07-after.json",
+      "result_sha256": "a87586ed0c29ca460b0416c4b8733cb1ed5049e6874c5e081fa74d7f5a600557"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は二人の参詣。",
+      "target_snapshot": "versions/1968-08-before.json",
+      "target": "a87586ed0c29ca460b0416c4b8733cb1ed5049e6874c5e081fa74d7f5a600557",
+      "result_snapshot": "versions/1968-08-after.json",
+      "result_sha256": "6889b0c9e460a321ce8bb869fc40078e3eaab248193dda9e328dc33211cf3c90"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "神馬、結城、朝光、神人、御神楽の訓を照合。",
+      "target_snapshot": "versions/1968-09-before.json",
+      "target": "6889b0c9e460a321ce8bb869fc40078e3eaab248193dda9e328dc33211cf3c90",
+      "result_snapshot": "versions/1968-09-after.json",
+      "result_sha256": "43b579ae4f899c36379b5b71c446cadb0d5b693edac652c54ad27ccc57136b2a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宗教行事の順と次の五日との境界を確認。",
+      "target_snapshot": "versions/1968-10-before.json",
+      "target": "43b579ae4f899c36379b5b71c446cadb0d5b693edac652c54ad27ccc57136b2a",
+      "result_snapshot": "versions/1968-10-after.json",
+      "result_sha256": "43b579ae4f899c36379b5b71c446cadb0d5b693edac652c54ad27ccc57136b2a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "神馬",
+      "reading": "じんめ",
+      "source_id": 16250,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁3列の傍訓ジンメ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "結城",
+      "reading": "ゆうき",
+      "source_id": 16251,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁4列の傍訓ユウキ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "朝光",
+      "reading": "ともみつ",
+      "source_id": 16251,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁4列の傍訓トモミツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "神人",
+      "reading": "じにん",
+      "source_id": 16252,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁5列の傍訓ジニン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "御神楽",
+      "reading": "みかぐら",
+      "source_id": 16252,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁5列の傍訓ミカグラ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16249,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 16249,
+      "canvas": 717,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "43b579ae4f899c36379b5b71c446cadb0d5b693edac652c54ad27ccc57136b2a",
+  "image": {
+    "file": "1968-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "千幡が江馬四郎殿に支えられて参った記事に添える、社の段（想像図）",
+    "alt": "社へ続く石段を小さな人物が上り、そのすぐ後ろから背の高い人物が手を伸ばしている。",
+    "focus_y": 0.67
+  },
+  "scan_verification": {
+    "scans": [
+      717
+    ],
+    "scan_sha256": {
+      "717": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648"
+    },
+    "evidence_file": "1968-facsimile-review.md",
+    "evidence_sha256": "e627abed3f6c5ddfe4e53bf8a4fa7a1cc4db2c87a8e3e2e0020768a6b86b3f93",
+    "findings": "717左45頁1〜6列で二月大、癸卯晴、辰剋の千幡、扶持、神馬二疋・二名・下手、午の祭と奉幣を実見。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0bae11214c08b2c4ae997113e87d6b85dac3bb810b22191977c0b54d1b3ce0aa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

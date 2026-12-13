@@ -1,0 +1,229 @@
+{
+  "number": 1975,
+  "title": "病の癒えた頼家が沐浴する",
+  "sections": [
+    {
+      "date": "三月十四日",
+      "heading": "三月十四日",
+      "weather": "癸未",
+      "source_start": 16272,
+      "source_end": 16273,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十四日。将軍頼家は病が癒えたのち、<ruby>沐浴<rt>ぼくよく</rt></ruby>をした。",
+          "source_ids": [
+            16272,
+            16273
+          ],
+          "source_spans": [
+            {
+              "source_id": 16272,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16273,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「也」は次列で前の文を結ぶ。",
+    "日付は三月十四日、刊本の干支は<ruby>癸未<rt>みずのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718\">底本718コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "病の癒えた頼家が<ruby>沐浴<rt>ぼくよく</rt></ruby>する",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）三月十四日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年三月十四日",
+  "date_label": "建仁三年（一二〇三）三月十四日",
+  "summary": "回復した頼家が三月十四日に沐浴する。",
+  "source_start": 16272,
+  "source_end": 16273,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "718左47頁1〜2列で癸未、御不例、平愈、沐浴、也を照合。",
+      "target_snapshot": "versions/1975-01-before.json",
+      "target": "7e3b445c46cf3aca144f8496691d7adff21475e729caa29c21a73f69600c2efc",
+      "result_snapshot": "versions/1975-01-after.json",
+      "result_sha256": "7e3b445c46cf3aca144f8496691d7adff21475e729caa29c21a73f69600c2efc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "列の切れ目を跨いだ一文。",
+      "target_snapshot": "versions/1975-02-before.json",
+      "target": "7e3b445c46cf3aca144f8496691d7adff21475e729caa29c21a73f69600c2efc",
+      "result_snapshot": "versions/1975-02-after.json",
+      "result_sha256": "035f0eb198f579425a2e9b76ad10c410a2248721176c89be795e6e1e2ca72c4d"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三月十四日の条。",
+      "target_snapshot": "versions/1975-03-before.json",
+      "target": "035f0eb198f579425a2e9b76ad10c410a2248721176c89be795e6e1e2ca72c4d",
+      "result_snapshot": "versions/1975-03-after.json",
+      "result_sha256": "035f0eb198f579425a2e9b76ad10c410a2248721176c89be795e6e1e2ca72c4d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "将軍家は頼家。",
+      "target_snapshot": "versions/1975-04-before.json",
+      "target": "035f0eb198f579425a2e9b76ad10c410a2248721176c89be795e6e1e2ca72c4d",
+      "result_snapshot": "versions/1975-04-after.json",
+      "result_sha256": "a75bca70d55d0bea242b674a4c653017802cac35073c9aafce884b6f373c202d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "回復の原因を補わない。",
+      "target_snapshot": "versions/1975-05-before.json",
+      "target": "a75bca70d55d0bea242b674a4c653017802cac35073c9aafce884b6f373c202d",
+      "result_snapshot": "versions/1975-05-after.json",
+      "result_sha256": "a75bca70d55d0bea242b674a4c653017802cac35073c9aafce884b6f373c202d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "回復から沐浴へ時系列。",
+      "target_snapshot": "versions/1975-06-before.json",
+      "target": "a75bca70d55d0bea242b674a4c653017802cac35073c9aafce884b6f373c202d",
+      "result_snapshot": "versions/1975-06-after.json",
+      "result_sha256": "0a45a34d286c8cdbc77442c5dfc09ee3a5ae86c02be2f8f368d6c1846be968ad"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "病の詳細を追記しない。",
+      "target_snapshot": "versions/1975-07-before.json",
+      "target": "0a45a34d286c8cdbc77442c5dfc09ee3a5ae86c02be2f8f368d6c1846be968ad",
+      "result_snapshot": "versions/1975-07-after.json",
+      "result_sha256": "fddf13ea97cf3dd19408ddd8ecca81ab026613e571daf629bae096a726671c06"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は沐浴。",
+      "target_snapshot": "versions/1975-08-before.json",
+      "target": "fddf13ea97cf3dd19408ddd8ecca81ab026613e571daf629bae096a726671c06",
+      "result_snapshot": "versions/1975-08-after.json",
+      "result_sha256": "f3183bd318983821a7d4442c75b9ba0f7dce5db4c3c982118d11c793273faef1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "傍訓ボクヨクを確認。",
+      "target_snapshot": "versions/1975-09-before.json",
+      "target": "f3183bd318983821a7d4442c75b9ba0f7dce5db4c3c982118d11c793273faef1",
+      "result_snapshot": "versions/1975-09-after.json",
+      "result_sha256": "6c53612ca351c21b3092f25e9d28dabc9d070fc99ad06896399a479ea0eee2a0"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二列目也までをこの日とした。",
+      "target_snapshot": "versions/1975-10-before.json",
+      "target": "6c53612ca351c21b3092f25e9d28dabc9d070fc99ad06896399a479ea0eee2a0",
+      "result_snapshot": "versions/1975-10-after.json",
+      "result_sha256": "6c53612ca351c21b3092f25e9d28dabc9d070fc99ad06896399a479ea0eee2a0"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "沐浴",
+      "reading": "ぼくよく",
+      "source_id": 16272,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718",
+      "source_snapshot": "references/718.jpg",
+      "source_sha256": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64",
+      "checked_at": "2026-12-12",
+      "reading_basis": "718左47頁1列の傍訓ボクヨク。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16272,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸未",
+      "reading": "みずのとひつじ",
+      "source_id": 16272,
+      "canvas": 718,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "6c53612ca351c21b3092f25e9d28dabc9d070fc99ad06896399a479ea0eee2a0",
+  "image": {
+    "file": "1975-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "病が癒えた頼家の沐浴に添える、湯と布（想像図）",
+    "alt": "木の浴槽に湯気が立ち、手前の低い台にたたんだ布と木の柄杓がある。",
+    "focus_y": 0.74
+  },
+  "scan_verification": {
+    "scans": [
+      718
+    ],
+    "scan_sha256": {
+      "718": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64"
+    },
+    "evidence_file": "1975-facsimile-review.md",
+    "evidence_sha256": "7db52bee4c08b74e81b94646e129b019212af33e62d66a505b424e3c9e61b152",
+    "findings": "718左47頁1〜2列で癸未、御不例、平愈、沐浴、也を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b38c6675b246a81309c72f59aca1953ab8ead725377bc6534fc080fcc815c49f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

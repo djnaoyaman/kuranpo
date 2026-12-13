@@ -1,0 +1,265 @@
+{
+  "number": 1970,
+  "title": "鶴岡の焼けた塔、旧跡で地曳を始める",
+  "sections": [
+    {
+      "date": "二月十一日",
+      "heading": "二月十一日",
+      "weather": "庚戌",
+      "source_start": 16258,
+      "source_end": 16260,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十一日。鶴岡の宮で塔の<ruby>地曳<rt>じびき</rt></ruby>が始まった。建久三年に塔が焼けてから、取りかかることがなかった。",
+          "source_ids": [
+            16258,
+            16259
+          ],
+          "source_spans": [
+            {
+              "source_id": 16258,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16259,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、もとの場所で再興することになり、将軍頼家が出向いた。遠州、大官令らが供をし、大夫属入道が全体を取り仕切った。",
+          "source_ids": [
+            16259,
+            16260
+          ],
+          "source_spans": [
+            {
+              "source_id": 16259,
+              "start": 10,
+              "end": 23
+            },
+            {
+              "source_id": 16260,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の語は「地曵」。具体の工事工程はこの記事にない。建久三年は火災の年で、再興の準備は建仁三年二月十一日。",
+    "日付は二月十一日、刊本の干支は<ruby>庚戌<rt>かのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717\">底本717コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718\">底本718コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡の焼けた塔、旧跡で<ruby>地曳<rt>じびき</rt></ruby>を始める",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）二月十一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年二月十一日",
+  "date_label": "建仁三年（一二〇三）二月十一日",
+  "summary": "焼失以来取りかかっていなかった塔の再興が始まる。",
+  "source_start": 16258,
+  "source_end": 16260,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "717左45頁11〜12列〜718右46頁1列で庚戌、塔地曵、建久三年炎上、舊跡、出御、遠州、大官令、大夫属入道を照合。",
+      "target_snapshot": "versions/1970-01-before.json",
+      "target": "f67cde9b06164040347e6dd9d0be9ae371aaa3247eed2337bdfc15ca47569a1c",
+      "result_snapshot": "versions/1970-01-after.json",
+      "result_sha256": "f67cde9b06164040347e6dd9d0be9ae371aaa3247eed2337bdfc15ca47569a1c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "火災から沙汰のない状況とこの日の再興を二段。",
+      "target_snapshot": "versions/1970-02-before.json",
+      "target": "f67cde9b06164040347e6dd9d0be9ae371aaa3247eed2337bdfc15ca47569a1c",
+      "result_snapshot": "versions/1970-02-after.json",
+      "result_sha256": "21e68d575476a07adf6aad202686097e392676a2299a47efe2d29904992ef7d5"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "建久三年と建仁三年を区別。",
+      "target_snapshot": "versions/1970-03-before.json",
+      "target": "21e68d575476a07adf6aad202686097e392676a2299a47efe2d29904992ef7d5",
+      "result_snapshot": "versions/1970-03-after.json",
+      "result_sha256": "21e68d575476a07adf6aad202686097e392676a2299a47efe2d29904992ef7d5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "出御した頼家、供、取り仕切る者を区分。",
+      "target_snapshot": "versions/1970-04-before.json",
+      "target": "21e68d575476a07adf6aad202686097e392676a2299a47efe2d29904992ef7d5",
+      "result_snapshot": "versions/1970-04-after.json",
+      "result_sha256": "16fd308404cbdf758b22ae9b8684f9679fee899eb5a61ca1d097a3b74da286aa"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "もとの場所に再興する。",
+      "target_snapshot": "versions/1970-05-before.json",
+      "target": "16fd308404cbdf758b22ae9b8684f9679fee899eb5a61ca1d097a3b74da286aa",
+      "result_snapshot": "versions/1970-05-after.json",
+      "result_sha256": "16fd308404cbdf758b22ae9b8684f9679fee899eb5a61ca1d097a3b74da286aa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "この日始めた作業から背景、関係者へ原順で進めた。",
+      "target_snapshot": "versions/1970-06-before.json",
+      "target": "16fd308404cbdf758b22ae9b8684f9679fee899eb5a61ca1d097a3b74da286aa",
+      "result_snapshot": "versions/1970-06-after.json",
+      "result_sha256": "4d910a4d96ecdc834e40777c6d1fe55aad746867de1b249352c5e95a65aa0920"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地曵の詳しい工程を保留し注に置いた。",
+      "target_snapshot": "versions/1970-07-before.json",
+      "target": "4d910a4d96ecdc834e40777c6d1fe55aad746867de1b249352c5e95a65aa0920",
+      "result_snapshot": "versions/1970-07-after.json",
+      "result_sha256": "17bb1478324a99370e02feabe52b7c725198865297225f7f7cccf2692ba6cecd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は地曳の開始まで。",
+      "target_snapshot": "versions/1970-08-before.json",
+      "target": "17bb1478324a99370e02feabe52b7c725198865297225f7f7cccf2692ba6cecd",
+      "result_snapshot": "versions/1970-08-after.json",
+      "result_sha256": "d829eb5c082a7177a57e93bae14eded550d17b5cdd7e848a7a8b615c240fe2c7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地曳の傍訓チビキを確認。",
+      "target_snapshot": "versions/1970-09-before.json",
+      "target": "d829eb5c082a7177a57e93bae14eded550d17b5cdd7e848a7a8b615c240fe2c7",
+      "result_snapshot": "versions/1970-09-after.json",
+      "result_sha256": "a7fe7932210a065969f916b634bf924998cf033565b970ced1b4e535fe63e555"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "遠州の跨列と次十六日を確認。",
+      "target_snapshot": "versions/1970-10-before.json",
+      "target": "a7fe7932210a065969f916b634bf924998cf033565b970ced1b4e535fe63e555",
+      "result_snapshot": "versions/1970-10-after.json",
+      "result_sha256": "a7fe7932210a065969f916b634bf924998cf033565b970ced1b4e535fe63e555"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "地曳",
+      "reading": "じびき",
+      "source_id": 16258,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁11列「地曵」の傍訓チビキ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16258,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚戌",
+      "reading": "かのえいぬ",
+      "source_id": 16258,
+      "canvas": 717,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大夫属入道",
+      "reading": null,
+      "source_id": 16260,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718",
+      "source_snapshot": "references/718.jpg",
+      "source_sha256": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64",
+      "checked_at": "2026-12-12",
+      "reading_basis": "全体の傍訓はない。職名の全読を確定せず原表記を採る。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "a7fe7932210a065969f916b634bf924998cf033565b970ced1b4e535fe63e555",
+  "image": {
+    "file": "1970-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の塔を再興する旧跡に添える、石と地面（想像図）",
+    "alt": "何も建っていない土の一画の手前に、角の取れた大きな石がいくつか見える。",
+    "focus_y": 0.69
+  },
+  "scan_verification": {
+    "scans": [
+      717,
+      718
+    ],
+    "scan_sha256": {
+      "717": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "718": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64"
+    },
+    "evidence_file": "1970-facsimile-review.md",
+    "evidence_sha256": "fe2ade62389cdf9e861a117dccd175b885c6caf2e3a32b424a7282395c37f564",
+    "findings": "717左45頁11〜12列〜718右46頁1列で庚戌、塔地曵、建久三年炎上、舊跡、出御、遠州、大官令、大夫属入道を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "614f8001ff22b8538d7d592d1241db02681cd9e3eecf0ccaabb2726c95123bfc",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

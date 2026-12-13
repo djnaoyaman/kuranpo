@@ -1,0 +1,295 @@
+{
+  "number": 1983,
+  "title": "謀反のうわさで阿野全成が捕らえられる",
+  "sections": [
+    {
+      "date": "五月十九日",
+      "heading": "五月十九日",
+      "weather": "丙戌",
+      "source_start": 16296,
+      "source_end": 16298,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十九日。子の刻。先の将軍頼朝の弟、<ruby>阿野<rt>あの</rt></ruby><ruby>法橋<rt>ほっきょう</rt></ruby><ruby>全成<rt>ぜんじょう</rt></ruby>に謀反のうわさが立ったため、全成は御所内に召し籠められた。武田五郎<ruby>信光<rt>のぶみつ</rt></ruby>が捕らえた。",
+          "source_ids": [
+            16296,
+            16297
+          ],
+          "source_spans": [
+            {
+              "source_id": 16296,
+              "start": 0,
+              "end": 26
+            },
+            {
+              "source_id": 16297,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "全成はすぐに<ruby>宇都宮<rt>うつのみや</rt></ruby>四郎兵衛尉に預けられたという。",
+          "source_ids": [
+            16298
+          ],
+          "source_spans": [
+            {
+              "source_id": 16298,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「謀叛之聞」。ここでは謀反のうわさとして伝える。「虜之」に比較欄の「生」は補わない。",
+    "日付は五月十九日、刊本の干支は<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719\">底本719コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "謀反のうわさで<ruby>阿野<rt>あの</rt></ruby><ruby>全成<rt>ぜんじょう</rt></ruby>が捕らえられる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）五月十九日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年五月十九日",
+  "date_label": "建仁三年（一二〇三）五月十九日",
+  "summary": "頼朝の弟の全成が御所に召し籠められ、宇都宮四郎兵衛尉に預けられる。",
+  "source_start": 16296,
+  "source_end": 16298,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "719左49頁1〜3列で丙戌、子尅、幕下將軍御舎弟の小字、謀叛之聞、召篭、虜、預を確認。",
+      "target_snapshot": "versions/1983-01-before.json",
+      "target": "d57cc70ce0e4a78372aed9514540a678d62daf295c3c032244c7fb76ed6b5002",
+      "result_snapshot": "versions/1983-01-after.json",
+      "result_sha256": "d57cc70ce0e4a78372aed9514540a678d62daf295c3c032244c7fb76ed6b5002"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "拘束とその後の預け先に区分。",
+      "target_snapshot": "versions/1983-02-before.json",
+      "target": "d57cc70ce0e4a78372aed9514540a678d62daf295c3c032244c7fb76ed6b5002",
+      "result_snapshot": "versions/1983-02-after.json",
+      "result_sha256": "74152c9934c9a48d08e80676e910a399705b45e81b9783fd740d8ebbdeaa496f"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "五月十九日子刻。",
+      "target_snapshot": "versions/1983-03-before.json",
+      "target": "74152c9934c9a48d08e80676e910a399705b45e81b9783fd740d8ebbdeaa496f",
+      "result_snapshot": "versions/1983-03-after.json",
+      "result_sha256": "74152c9934c9a48d08e80676e910a399705b45e81b9783fd740d8ebbdeaa496f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "弟は頼朝の弟で、捕縛は信光。",
+      "target_snapshot": "versions/1983-04-before.json",
+      "target": "74152c9934c9a48d08e80676e910a399705b45e81b9783fd740d8ebbdeaa496f",
+      "result_snapshot": "versions/1983-04-after.json",
+      "result_sha256": "3b740c81f156f83f8af044a67407a3fe9f6f93cab17cbd295b8e407fe1d8883a"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "謀反は風聞として述べる。",
+      "target_snapshot": "versions/1983-05-before.json",
+      "target": "3b740c81f156f83f8af044a67407a3fe9f6f93cab17cbd295b8e407fe1d8883a",
+      "result_snapshot": "versions/1983-05-after.json",
+      "result_sha256": "3b740c81f156f83f8af044a67407a3fe9f6f93cab17cbd295b8e407fe1d8883a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "召し籠め、捕縛、預け先へ。",
+      "target_snapshot": "versions/1983-06-before.json",
+      "target": "3b740c81f156f83f8af044a67407a3fe9f6f93cab17cbd295b8e407fe1d8883a",
+      "result_snapshot": "versions/1983-06-after.json",
+      "result_sha256": "fb7b04c18e391fdca46dd972444176df853f34dc27decc92c537acbe61884ab0"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "生を加えない。",
+      "target_snapshot": "versions/1983-07-before.json",
+      "target": "fb7b04c18e391fdca46dd972444176df853f34dc27decc92c537acbe61884ab0",
+      "result_snapshot": "versions/1983-07-after.json",
+      "result_sha256": "59b089d0df346c317c992becf1dc5aca932fdeca7bc9bfd489c87b43bb7c7775"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題にも風聞の性質を出す。",
+      "target_snapshot": "versions/1983-08-before.json",
+      "target": "59b089d0df346c317c992becf1dc5aca932fdeca7bc9bfd489c87b43bb7c7775",
+      "result_snapshot": "versions/1983-08-after.json",
+      "result_sha256": "fc1c5210c0407b6a108d62b3eb58feb0379f3d364a3ceda6b8df032cdbd5977d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法橋、全成、信光、宇都宮の傍訓。",
+      "target_snapshot": "versions/1983-09-before.json",
+      "target": "fc1c5210c0407b6a108d62b3eb58feb0379f3d364a3ceda6b8df032cdbd5977d",
+      "result_snapshot": "versions/1983-09-after.json",
+      "result_sha256": "9c048b38c4544632de58eddd5968d5500e75cc3014f586d53b6b424f23cda9b4"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二十日の発言をこの日と混同しない。",
+      "target_snapshot": "versions/1983-10-before.json",
+      "target": "9c048b38c4544632de58eddd5968d5500e75cc3014f586d53b6b424f23cda9b4",
+      "result_snapshot": "versions/1983-10-after.json",
+      "result_sha256": "9c048b38c4544632de58eddd5968d5500e75cc3014f586d53b6b424f23cda9b4"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "阿野",
+      "reading": "あの",
+      "source_id": 16296,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "719左49頁1列の傍訓アノ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 16296,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓ホツケウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "全成",
+      "reading": "ぜんじょう",
+      "source_id": 16296,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓ゼンジヤウ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "信光",
+      "reading": "のぶみつ",
+      "source_id": 16297,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同2列の傍訓ノブミツ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "宇都宮",
+      "reading": "うつのみや",
+      "source_id": 16298,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同3列の傍訓ウツノミヤ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16296,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 16296,
+      "canvas": 719,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9c048b38c4544632de58eddd5968d5500e75cc3014f586d53b6b424f23cda9b4",
+  "image": {
+    "file": "1983-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "全成が御所に召し籠められた夜に添える廊下（想像図）",
+    "alt": "暗い木の廊下の奥に閉じた木戸があり、横から暖色の明かりが差している。",
+    "focus_y": 0.61
+  },
+  "scan_verification": {
+    "scans": [
+      719
+    ],
+    "scan_sha256": {
+      "719": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6"
+    },
+    "evidence_file": "1983-facsimile-review.md",
+    "evidence_sha256": "a1938663923b025228f502265ae3dd289440defa1f381933dbd258b129ab1143",
+    "findings": "719左49頁1〜3列で丙戌、子尅、幕下將軍御舎弟の小字、謀叛之聞、召篭、虜、預を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5521bf5be055f82e7c2deb451620c7a15d76007f127fdbc6f02df5be4c094b90",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

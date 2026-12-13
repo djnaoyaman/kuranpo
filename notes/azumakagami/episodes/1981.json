@@ -1,0 +1,237 @@
+{
+  "number": 1981,
+  "title": "頼家が鶴岡の臨時祭に参る",
+  "sections": [
+    {
+      "date": "五月五日",
+      "heading": "五月五日",
+      "weather": "壬申",
+      "source_start": 16292,
+      "source_end": 16293,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五月。小の月である。",
+          "source_ids": [
+            16292
+          ],
+          "source_spans": [
+            {
+              "source_id": 16292,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "五日。<ruby>鶴岡<rt>つるがおか</rt></ruby>で臨時祭があり、将軍頼家が参詣した。",
+          "source_ids": [
+            16293
+          ],
+          "source_spans": [
+            {
+              "source_id": 16293,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「五月小」の一列と五日の本文を区分する。",
+    "日付は五月五日、刊本の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719\">底本719コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家が<ruby>鶴岡<rt>つるがおか</rt></ruby>の臨時祭に参る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）五月五日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年五月五日",
+  "date_label": "建仁三年（一二〇三）五月五日",
+  "summary": "五月五日、鶴岡で臨時祭が行われ、将軍頼家が参宮する。",
+  "source_start": 16292,
+  "source_end": 16293,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "719右48頁9〜10列で五月小、壬申、鶴岳臨時祭、御參宮を確認。",
+      "target_snapshot": "versions/1981-01-before.json",
+      "target": "58dfeba7d6e482e4723df4fc9685697423170f1d39df49b3ac59fa86e525d1e8",
+      "result_snapshot": "versions/1981-01-after.json",
+      "result_sha256": "58dfeba7d6e482e4723df4fc9685697423170f1d39df49b3ac59fa86e525d1e8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月の見出しを先に置いた。",
+      "target_snapshot": "versions/1981-02-before.json",
+      "target": "58dfeba7d6e482e4723df4fc9685697423170f1d39df49b3ac59fa86e525d1e8",
+      "result_snapshot": "versions/1981-02-after.json",
+      "result_sha256": "1999c9aaf8dd9f5c4b959ed92235b695b87ad2483251bb33873be5042e2781f7"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "五月五日。",
+      "target_snapshot": "versions/1981-03-before.json",
+      "target": "1999c9aaf8dd9f5c4b959ed92235b695b87ad2483251bb33873be5042e2781f7",
+      "result_snapshot": "versions/1981-03-after.json",
+      "result_sha256": "1999c9aaf8dd9f5c4b959ed92235b695b87ad2483251bb33873be5042e2781f7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参るのは将軍家。",
+      "target_snapshot": "versions/1981-04-before.json",
+      "target": "1999c9aaf8dd9f5c4b959ed92235b695b87ad2483251bb33873be5042e2781f7",
+      "result_snapshot": "versions/1981-04-after.json",
+      "result_sha256": "c38c5a4c306d2e5f99d053f68a1160a1e4c2d6cb605ce86697ae38f2b8568e4f"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祭の内容は書かれない。",
+      "target_snapshot": "versions/1981-05-before.json",
+      "target": "c38c5a4c306d2e5f99d053f68a1160a1e4c2d6cb605ce86697ae38f2b8568e4f",
+      "result_snapshot": "versions/1981-05-after.json",
+      "result_sha256": "c38c5a4c306d2e5f99d053f68a1160a1e4c2d6cb605ce86697ae38f2b8568e4f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付、祭、参詣の順。",
+      "target_snapshot": "versions/1981-06-before.json",
+      "target": "c38c5a4c306d2e5f99d053f68a1160a1e4c2d6cb605ce86697ae38f2b8568e4f",
+      "result_snapshot": "versions/1981-06-after.json",
+      "result_sha256": "3b5ccc05bf1da6894c0ab10e998eacc9b6e549e4b5e9899c345bc9d808b1cd80"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "四月の祭と混同しない。",
+      "target_snapshot": "versions/1981-07-before.json",
+      "target": "3b5ccc05bf1da6894c0ab10e998eacc9b6e549e4b5e9899c345bc9d808b1cd80",
+      "result_snapshot": "versions/1981-07-after.json",
+      "result_sha256": "68a708912becd187f23f028366a47b40f675ecd31257e36f7b22f3a907f59ae5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は臨時祭。",
+      "target_snapshot": "versions/1981-08-before.json",
+      "target": "68a708912becd187f23f028366a47b40f675ecd31257e36f7b22f3a907f59ae5",
+      "result_snapshot": "versions/1981-08-after.json",
+      "result_sha256": "261ae6fde6c495b418d634175e1403351426d08f3853580c26343964fbab22d6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鶴岳の傍訓を採る。",
+      "target_snapshot": "versions/1981-09-before.json",
+      "target": "261ae6fde6c495b418d634175e1403351426d08f3853580c26343964fbab22d6",
+      "result_snapshot": "versions/1981-09-after.json",
+      "result_sha256": "85398c93739f753357e1c4e7a93b8773669842a464a94d51a9744d16ecd01645"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "次は十八日。",
+      "target_snapshot": "versions/1981-10-before.json",
+      "target": "85398c93739f753357e1c4e7a93b8773669842a464a94d51a9744d16ecd01645",
+      "result_snapshot": "versions/1981-10-after.json",
+      "result_sha256": "85398c93739f753357e1c4e7a93b8773669842a464a94d51a9744d16ecd01645"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 16293,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "719右48頁10列「鶴岳」の傍訓ツルガヲカ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16293,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 16293,
+      "canvas": 719,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "85398c93739f753357e1c4e7a93b8773669842a464a94d51a9744d16ecd01645",
+  "image": {
+    "file": "1981-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の臨時祭に頼家が参詣した記事に添える、社への道（想像図）",
+    "alt": "緑の木立の中で社へ続く石段を人々が上り、傍らの木の廊下に緑と白の布が掛かっている。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      719
+    ],
+    "scan_sha256": {
+      "719": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6"
+    },
+    "evidence_file": "1981-facsimile-review.md",
+    "evidence_sha256": "58594ef599dc7a8754f8f979278ba78076d1f6f3c81931c8604d19721c641778",
+    "findings": "719右48頁9〜10列で五月小、壬申、鶴岳臨時祭、御參宮を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "2e248ba401d9177250001d5601e8c620cf1c6b3d603a0d49d9397f1f95a7b9c0",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

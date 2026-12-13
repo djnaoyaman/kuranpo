@@ -180,7 +180,12 @@ VOLUME_SIXTEEN_END = 15719
 VOLUME_SEVENTEEN_START = 15722
 VOLUME_SIXTEEN_COMPARISON_IDS = tuple(range(15713, 15719))
 VOLUME_SEVENTEEN_TRANSITION_SCANS = (691, 695, 695, 695)
-VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END, 13: VOLUME_THIRTEEN_END, 14: VOLUME_FOURTEEN_END, 15: VOLUME_FIFTEEN_END, 16: VOLUME_SIXTEEN_END}
+VOLUME_SEVENTEEN_END = 16491
+VOLUME_EIGHTEEN_START = 16524
+VOLUME_EIGHTEEN_OPENING_IDS = tuple(range(16492, 16524))
+VOLUME_EIGHTEEN_OPENING_SCANS = (728,) * 12 + (729,) * 20
+VOLUME_EIGHTEEN_TRANSITION_SCANS = (727, 728, 729, 729)
+VOLUME_ENDS = {4: VOLUME_FOUR_END, 5: VOLUME_FIVE_END, 6: VOLUME_SIX_END, 7: VOLUME_SEVEN_END, 8: VOLUME_EIGHT_END, 9: VOLUME_NINE_END, 10: VOLUME_TEN_END, 11: VOLUME_ELEVEN_END, 12: VOLUME_TWELVE_END, 13: VOLUME_THIRTEEN_END, 14: VOLUME_FOURTEEN_END, 15: VOLUME_FIFTEEN_END, 16: VOLUME_SIXTEEN_END, 17: VOLUME_SEVENTEEN_END}
 VOLUME_STARTS = {
     5: (VOLUME_FIVE_START, "文治元年"),
     6: (VOLUME_SIX_START, "文治二年"),
@@ -195,6 +200,7 @@ VOLUME_STARTS = {
     15: (VOLUME_FIFTEEN_START, "建久六年"),
     16: (VOLUME_SIXTEEN_START, "建久十年"),
     17: (VOLUME_SEVENTEEN_START, "正治三年"),
+    18: (VOLUME_EIGHTEEN_START, "建仁三年"),
 }
 
 
@@ -214,6 +220,7 @@ def transition_scans(volume):
         15: VOLUME_FIFTEEN_TRANSITION_SCANS,
         16: VOLUME_SIXTEEN_TRANSITION_SCANS,
         17: VOLUME_SEVENTEEN_TRANSITION_SCANS,
+        18: VOLUME_EIGHTEEN_TRANSITION_SCANS,
     }[volume]
     need(scans is not None, f"{label}の扉と日条開始の底本コマが未照合")
     return scans
@@ -237,6 +244,8 @@ def volume_front_spec(episode):
     if source_start == start:
         if volume == 16:
             return VolumeFront(volume, era, VOLUME_SIXTEEN_OPENING_IDS, VOLUME_SIXTEEN_OPENING_SCANS, body)
+        if volume == 18:
+            return VolumeFront(volume, era, VOLUME_EIGHTEEN_OPENING_IDS, VOLUME_EIGHTEEN_OPENING_SCANS, body)
         return VolumeFront(volume, era, (start - 2, start - 1), (front_a, front_b), body)
     return None
 
@@ -265,6 +274,8 @@ def volume_end_spec(episode):
                 need(era == "建久六年", "巻十五最終日条は建久六年十二月")
             if source_id == VOLUME_SIXTEEN_END:
                 need(era == "正治二年", "巻十六最終日条は正治二年十二月")
+            if source_id == VOLUME_SEVENTEEN_END:
+                need(era == "建仁三年", "巻十七最終日条の年記は建仁三年")
             return source_id, label, transition_scans(ending_volume + 1)[0]
     return None
 
@@ -343,6 +354,10 @@ def paratext_original(line):
         source = printed
     if line.get("id") == VOLUME_SEVENTEEN_START - 1:
         need(source == "△正治三年辛酉〈二月十三日爲建仁元年〉", "巻十七の年記が未照合")
+    if line.get("id") in (VOLUME_SEVENTEEN_END, VOLUME_EIGHTEEN_OPENING_IDS[0]):
+        expected = "新刊吾妻鏡卷第十七" if line["id"] == VOLUME_SEVENTEEN_END else "新刊吾妻鏡巻第十八"
+        need(line.get("printed_reading") == expected, "巻十七の末題・巻十八の巻題の字形が未照合")
+        source = expected
     return source.replace("△", "　")
 
 
@@ -539,7 +554,7 @@ def render_article(e, rows, all_titles, hosted_images=None):
         out.append(f'<section id="entry-{front_entry}" data-entry-date="{spec.label}・{spec.era}巻頭" aria-labelledby="heading-entry-{front_entry}"><h2 id="heading-entry-{front_entry}">{spec.label}のはじまり</h2>')
         out.append(f'<div id="p-00" class="passage" data-passage><p class="words">{front["translation"]}</p></div>')
         out.append(f'<figure class="volume-print"><img src="{spec.image_file}" width="{front_width}" height="{front_height}" loading="lazy" decoding="async" alt="{escape(front["alt"])}"><figcaption>{escape(front["caption"])}　<span>{spec.label}扉・創作挿絵</span></figcaption></figure>')
-        for part in front.get("opening_parts", []) if spec.volume == 16 else ():
+        for part in front.get("opening_parts", []) if spec.volume in (16, 18) else ():
             out.append(f'<h3>{escape(part["heading"])}</h3><p class="words">{part["translation"]}</p>')
         out.append('</section>')
     if n == 1789:

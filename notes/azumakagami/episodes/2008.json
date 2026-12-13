@@ -1,0 +1,277 @@
+{
+  "number": 2008,
+  "title": "頼家の病で鎌倉が騒然とし、御家人が集まる",
+  "sections": [
+    {
+      "date": "九月一日",
+      "heading": "九月一日",
+      "weather": "丙寅",
+      "source_start": 16372,
+      "source_end": 16375,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "九月。大の月である。",
+          "source_ids": [
+            16372
+          ],
+          "source_spans": [
+            {
+              "source_id": 16372,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一日。将軍頼家の病には、祈りも治療も効き目がないようだった。鎌倉じゅうが騒然となり、諸国の<ruby>御家人<rt>ごけにん</rt></ruby>が競って参上した。",
+          "source_ids": [
+            16373,
+            16374
+          ],
+          "source_spans": [
+            {
+              "source_id": 16373,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16374,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "人々は語り合った。「家督をめぐる近い親族の不和が、突然表に出るのではないか。関東の安否がかかっているのは、今だろう」。",
+          "source_ids": [
+            16374,
+            16375
+          ],
+          "source_spans": [
+            {
+              "source_id": 16374,
+              "start": 19,
+              "end": 24
+            },
+            {
+              "source_id": 16375,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本に「家督姪戚等」とある。国史大系の比較欄には「叔」の異文があり、発言の親族関係はここでは特定しない。末尾の云々も比較欄の異文。",
+    "日付は九月一日、刊本の干支は<ruby>丙寅<rt>ひのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/722\">底本722コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家の病で鎌倉が騒然とし、<ruby>御家人<rt>ごけにん</rt></ruby>が集まる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）九月一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年九月一日",
+  "date_label": "建仁三年（一二〇三）九月一日",
+  "summary": "祈祷と治療の効き目が見えず、鎌倉の人々は後継をめぐる争いを案じる。",
+  "source_start": 16372,
+  "source_end": 16375,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "722左55頁5〜8列で九月大、丙寅、祈療共、如、物怱、國々御家人、家督姪戚、不和、關東安否を確認。",
+      "target_snapshot": "versions/2008-01-before.json",
+      "target": "50369e915148890f99eb7db555612c31dbb123cc58eaf2528bb273bdb3b0f39a",
+      "result_snapshot": "versions/2008-01-after.json",
+      "result_sha256": "50369e915148890f99eb7db555612c31dbb123cc58eaf2528bb273bdb3b0f39a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月見出し、鎌倉の様子、語りの三段。",
+      "target_snapshot": "versions/2008-02-before.json",
+      "target": "50369e915148890f99eb7db555612c31dbb123cc58eaf2528bb273bdb3b0f39a",
+      "result_snapshot": "versions/2008-02-after.json",
+      "result_sha256": "5182a8671124375b5adfb475f42e85b7957484616f53744fcdf9642e464f8c54"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九月一日。",
+      "target_snapshot": "versions/2008-03-before.json",
+      "target": "5182a8671124375b5adfb475f42e85b7957484616f53744fcdf9642e464f8c54",
+      "result_snapshot": "versions/2008-03-after.json",
+      "result_sha256": "5182a8671124375b5adfb475f42e85b7957484616f53744fcdf9642e464f8c54"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "人々の発言と筆者の叙述を区分。",
+      "target_snapshot": "versions/2008-04-before.json",
+      "target": "5182a8671124375b5adfb475f42e85b7957484616f53744fcdf9642e464f8c54",
+      "result_snapshot": "versions/2008-04-after.json",
+      "result_sha256": "55f4a2567b64238e5307e5e45143f100786ac8748a7728f8fd421a79d54f0680"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「如」を効き目がないようだったと訳す。",
+      "target_snapshot": "versions/2008-05-before.json",
+      "target": "55f4a2567b64238e5307e5e45143f100786ac8748a7728f8fd421a79d54f0680",
+      "result_snapshot": "versions/2008-05-after.json",
+      "result_sha256": "55f4a2567b64238e5307e5e45143f100786ac8748a7728f8fd421a79d54f0680"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "病から来集、発言の原順。",
+      "target_snapshot": "versions/2008-06-before.json",
+      "target": "55f4a2567b64238e5307e5e45143f100786ac8748a7728f8fd421a79d54f0680",
+      "result_snapshot": "versions/2008-06-after.json",
+      "result_sha256": "6c4d91c435d0f0083a540c6843c9d3c3c6b7bb03b9584c0b33c1da74cdce75ee"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "親族の具体的な関係を注で保留。",
+      "target_snapshot": "versions/2008-07-before.json",
+      "target": "6c4d91c435d0f0083a540c6843c9d3c3c6b7bb03b9584c0b33c1da74cdce75ee",
+      "result_snapshot": "versions/2008-07-after.json",
+      "result_sha256": "61121fd867a04ad6e5e44cd25ef1d8c4139f5bf4a5334b850035e0e4e6dc285a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は鎌倉の様子まで。",
+      "target_snapshot": "versions/2008-08-before.json",
+      "target": "61121fd867a04ad6e5e44cd25ef1d8c4139f5bf4a5334b850035e0e4e6dc285a",
+      "result_snapshot": "versions/2008-08-after.json",
+      "result_sha256": "7509535d59ed01f2835c4303ea2343270093e955d44d27d5201e28a332df972e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "御家人は本文傍訓から。",
+      "target_snapshot": "versions/2008-09-before.json",
+      "target": "7509535d59ed01f2835c4303ea2343270093e955d44d27d5201e28a332df972e",
+      "result_snapshot": "versions/2008-09-after.json",
+      "result_sha256": "255c6bdd5deea29e0447e07f7d8f50c4819324df3e470e5ec5a573717db7d9b0"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "次の二日と分けた。",
+      "target_snapshot": "versions/2008-10-before.json",
+      "target": "255c6bdd5deea29e0447e07f7d8f50c4819324df3e470e5ec5a573717db7d9b0",
+      "result_snapshot": "versions/2008-10-after.json",
+      "result_sha256": "255c6bdd5deea29e0447e07f7d8f50c4819324df3e470e5ec5a573717db7d9b0"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "御家人",
+      "reading": "ごけにん",
+      "source_id": 16374,
+      "canvas": 722,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/722",
+      "source_snapshot": "references/722.jpg",
+      "source_sha256": "30826ba5f4dc9d1b2bd57bbd4bb30e679a1d85c04040af564732cdd1b586b275",
+      "checked_at": "2026-12-12",
+      "reading_basis": "722左55頁7列「御家人」の傍訓ゴ・ケ。前後の公的身分表記の標準読みを採る。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16373,
+      "canvas": 722,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙寅",
+      "reading": "ひのえとら",
+      "source_id": 16373,
+      "canvas": 722,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "姪戚",
+      "reading": null,
+      "source_id": 16375,
+      "canvas": 722,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/722",
+      "source_snapshot": "references/722.jpg",
+      "source_sha256": "30826ba5f4dc9d1b2bd57bbd4bb30e679a1d85c04040af564732cdd1b586b275",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刻の傍訓はテツセキ。訳語の範囲は近い親族までとする。",
+      "status": "held",
+      "locations": "p-03"
+    }
+  ],
+  "final_manuscript_sha256": "255c6bdd5deea29e0447e07f7d8f50c4819324df3e470e5ec5a573717db7d9b0",
+  "image": {
+    "file": "2008-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鎌倉へ集まった御家人に添える、木立の道（想像図）",
+    "alt": "家並みへ曲がる土の道に、奥へ向かう小さな人影が離れて見える。",
+    "focus_y": 0.69
+  },
+  "scan_verification": {
+    "scans": [
+      722
+    ],
+    "scan_sha256": {
+      "722": "30826ba5f4dc9d1b2bd57bbd4bb30e679a1d85c04040af564732cdd1b586b275"
+    },
+    "evidence_file": "2008-facsimile-review.md",
+    "evidence_sha256": "93d5882716a80dfcc4f7082af95babf3e553606e4d438c624e4b67d0e833fda7",
+    "findings": "722左55頁5〜8列で九月大、丙寅、祈療共、如、物怱、國々御家人、家督姪戚、不和、關東安否を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "22e23067d8085c077f97e70963b9ac8d18d766aea9dc622ed1bedb944cd2988e",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

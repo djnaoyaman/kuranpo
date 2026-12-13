@@ -1,0 +1,256 @@
+{
+  "number": 2001,
+  "title": "播磨公頼全が討たれたと京から知らせが来る",
+  "sections": [
+    {
+      "date": "七月二十五日",
+      "heading": "七月二十五日",
+      "weather": "辛卯",
+      "source_start": 16350,
+      "source_end": 16352,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十五日。相模権守の使者が京都から着き、次のように報告した。",
+          "source_ids": [
+            16350
+          ],
+          "source_spans": [
+            {
+              "source_id": 16350,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "去る十六日、京都にいた御家人らを動員して遣わし、東山の<ruby>延年寺<rt>えんねんじ</rt></ruby>で播磨公<ruby>頼全<rt>らいぜん</rt></ruby>の動きをうかがって討ち取らせたという。頼全は法橋全成の息子である。",
+          "source_ids": [
+            16351,
+            16352
+          ],
+          "source_spans": [
+            {
+              "source_id": 16351,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16352,
+              "start": 0,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "報告は七月二十五日、討たれたのは同月十六日。「延年寺」は刊本の寺名。",
+    "日付は七月二十五日、刊本の干支は<ruby>辛卯<rt>かのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721\">底本721コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "播磨公<ruby>頼全<rt>らいぜん</rt></ruby>が討たれたと京から知らせが来る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）七月二十五日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年七月二十五日",
+  "date_label": "建仁三年（一二〇三）七月二十五日",
+  "summary": "京都から着いた使者が、在京御家人らを動員した件を報告する。",
+  "source_start": 16350,
+  "source_end": 16352,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "721左53頁7〜9列で辛卯、相摸權守使者、京都、十六日、在京御家人、東山延年寺、播磨公頼全と全成息を確認。",
+      "target_snapshot": "versions/2001-01-before.json",
+      "target": "a019152a36a8c5bab027fe36e8c2e3070632f875a9d0c6bf48cc35dacf63f13f",
+      "result_snapshot": "versions/2001-01-after.json",
+      "result_sha256": "a019152a36a8c5bab027fe36e8c2e3070632f875a9d0c6bf48cc35dacf63f13f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "使者の到着と報告を二段。",
+      "target_snapshot": "versions/2001-02-before.json",
+      "target": "a019152a36a8c5bab027fe36e8c2e3070632f875a9d0c6bf48cc35dacf63f13f",
+      "result_snapshot": "versions/2001-02-after.json",
+      "result_sha256": "cc33c1eb292a191f815bd8f58746a117758aa16db21ee97678cac1cd1eda578b"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "報告と実行の日を別に書く。",
+      "target_snapshot": "versions/2001-03-before.json",
+      "target": "cc33c1eb292a191f815bd8f58746a117758aa16db21ee97678cac1cd1eda578b",
+      "result_snapshot": "versions/2001-03-after.json",
+      "result_sha256": "cc33c1eb292a191f815bd8f58746a117758aa16db21ee97678cac1cd1eda578b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "相模権守は使者の派遣元。",
+      "target_snapshot": "versions/2001-04-before.json",
+      "target": "cc33c1eb292a191f815bd8f58746a117758aa16db21ee97678cac1cd1eda578b",
+      "result_snapshot": "versions/2001-04-after.json",
+      "result_sha256": "856202a16a4634942e77970ec0e6598c3ff367d5e03970b89a63c8d07b545457"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「播磨公」を官名への推定で置き換えない。",
+      "target_snapshot": "versions/2001-05-before.json",
+      "target": "856202a16a4634942e77970ec0e6598c3ff367d5e03970b89a63c8d07b545457",
+      "result_snapshot": "versions/2001-05-after.json",
+      "result_sha256": "856202a16a4634942e77970ec0e6598c3ff367d5e03970b89a63c8d07b545457"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "着報、京の実行、親子関係の順。",
+      "target_snapshot": "versions/2001-06-before.json",
+      "target": "856202a16a4634942e77970ec0e6598c3ff367d5e03970b89a63c8d07b545457",
+      "result_snapshot": "versions/2001-06-after.json",
+      "result_sha256": "451a3389d459d9b92bab7e3282d52786e80dd2af7d3adaf1afac26aa6eec388b"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "延年寺を底本どおり。",
+      "target_snapshot": "versions/2001-07-before.json",
+      "target": "451a3389d459d9b92bab7e3282d52786e80dd2af7d3adaf1afac26aa6eec388b",
+      "result_snapshot": "versions/2001-07-after.json",
+      "result_sha256": "ea48ad3e74a8f85b1ca68f33f3cff6e2caf6e529e3ed133581525b625332d53a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は知らせの着到。",
+      "target_snapshot": "versions/2001-08-before.json",
+      "target": "ea48ad3e74a8f85b1ca68f33f3cff6e2caf6e529e3ed133581525b625332d53a",
+      "result_snapshot": "versions/2001-08-after.json",
+      "result_sha256": "80ca67c590091c2a78e8507aa738bd7c84b3003ec13eee160a2a062b320543e5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "頼全と延年寺の傍訓を採る。",
+      "target_snapshot": "versions/2001-09-before.json",
+      "target": "80ca67c590091c2a78e8507aa738bd7c84b3003ec13eee160a2a062b320543e5",
+      "result_snapshot": "versions/2001-09-after.json",
+      "result_sha256": "f3e341609ee2e27845c80eeec124ec8ac1eda4790bf950bfab6564609d945980"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "八月大の前に記事を結ぶ。",
+      "target_snapshot": "versions/2001-10-before.json",
+      "target": "f3e341609ee2e27845c80eeec124ec8ac1eda4790bf950bfab6564609d945980",
+      "result_snapshot": "versions/2001-10-after.json",
+      "result_sha256": "f3e341609ee2e27845c80eeec124ec8ac1eda4790bf950bfab6564609d945980"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "頼全",
+      "reading": "らいぜん",
+      "source_id": 16352,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721",
+      "source_snapshot": "references/721.jpg",
+      "source_sha256": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "721左53頁9列の傍訓ライゼン。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "延年寺",
+      "reading": "えんねんじ",
+      "source_id": 16351,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721",
+      "source_snapshot": "references/721.jpg",
+      "source_sha256": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同8列「延年」にエンネン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16350,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛卯",
+      "reading": "かのとう",
+      "source_id": 16350,
+      "canvas": 721,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "f3e341609ee2e27845c80eeec124ec8ac1eda4790bf950bfab6564609d945980",
+  "image": {
+    "file": "2001-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "京都から報告を運んだ使者（想像図）",
+    "alt": "木の門へ向かう土の道を、旅装の人が奥へ歩いている。",
+    "focus_y": 0.66
+  },
+  "scan_verification": {
+    "scans": [
+      721
+    ],
+    "scan_sha256": {
+      "721": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d"
+    },
+    "evidence_file": "2001-facsimile-review.md",
+    "evidence_sha256": "18ee41956a5689a7d954f4fccac1267b2f1f83c14bdf267bfabea966734cf938",
+    "findings": "721左53頁7〜9列で辛卯、相摸權守使者、京都、十六日、在京御家人、東山延年寺、播磨公頼全と全成息を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d197ee3dcc1c4861fdd6f7f8a1302832309723ff9d3c79bc0e9f2e35c1cb5941",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

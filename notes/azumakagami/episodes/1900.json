@@ -1,0 +1,263 @@
+{
+  "number": 1900,
+  "title": "鶴岡八幡宮の回廊と八足門を上棟する",
+  "sections": [
+    {
+      "date": "十月二十七日",
+      "heading": "十月二十七日",
+      "weather": "甲辰",
+      "source_start": 15969,
+      "source_end": 15971,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十七日、晴れ。鶴岡八幡宮の回廊と八足門の<ruby>上棟<rt>むねあげ</rt></ruby>があり、大工たちが褒美を受けた。",
+          "source_ids": [
+            15969,
+            15970
+          ],
+          "source_spans": [
+            {
+              "source_id": 15969,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15970,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "遠州、大官令、大夫属入道らが宮寺に参り、この儀式を執り行った。ほかにも多くの人が参った。",
+          "source_ids": [
+            15970,
+            15971
+          ],
+          "source_spans": [
+            {
+              "source_id": 15970,
+              "start": 4,
+              "end": 24
+            },
+            {
+              "source_id": 15971,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "八月十一日の大風の条には鶴岡の回廊と八足門の倒壊が見える。この条は十月の上棟を記す。",
+    "日付は十月二十七日、刊本の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705\">底本705コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡八幡宮の回廊と八足門を上棟する",
+  "date_label_html": "建仁元年（一二〇一）十月二十七日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年十月二十七日",
+  "date_label": "建仁元年（一二〇一）十月二十七日",
+  "summary": "八月の大風で倒れた建物の上棟の儀が行われ、大工たちに褒美が与えられる。",
+  "source_start": 15969,
+  "source_end": 15971,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "705左10〜12列で廿七日甲辰、両建物、禄、三人、群参を確認。 705コマ左21頁10列。「上棟」の傍訓「ムネアゲ」を実見し、「むねあげ」を採用。",
+      "target_snapshot": "versions/1900-01-before.json",
+      "target": "ecef1ae8eaae2fc2cf49f6944d83b53f1fc0304e53a60a2883e96b66b6972e77",
+      "result_snapshot": "versions/1900-01-after.json",
+      "result_sha256": "ecef1ae8eaae2fc2cf49f6944d83b53f1fc0304e53a60a2883e96b66b6972e77"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "工事と大工への褒美、宮寺での儀式を二段に分けた。",
+      "target_snapshot": "versions/1900-02-before.json",
+      "target": "ecef1ae8eaae2fc2cf49f6944d83b53f1fc0304e53a60a2883e96b66b6972e77",
+      "result_snapshot": "versions/1900-02-after.json",
+      "result_sha256": "8d32dd0f610d86aa0ebc8ef332f5f4d212fb3bcc82006217c3846103e6762153"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "上棟の対象は回廊と八足門。",
+      "target_snapshot": "versions/1900-03-before.json",
+      "target": "8d32dd0f610d86aa0ebc8ef332f5f4d212fb3bcc82006217c3846103e6762153",
+      "result_snapshot": "versions/1900-03-after.json",
+      "result_sha256": "8d32dd0f610d86aa0ebc8ef332f5f4d212fb3bcc82006217c3846103e6762153"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "匠を禄を受けた大工として書いた。",
+      "target_snapshot": "versions/1900-04-before.json",
+      "target": "8d32dd0f610d86aa0ebc8ef332f5f4d212fb3bcc82006217c3846103e6762153",
+      "result_snapshot": "versions/1900-04-after.json",
+      "result_sha256": "ee94ee3224ac65cad51d6fde71447607ba596e02618165af349ae7cac0b2263e"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "遠州・大官令・大夫属入道を底本順にした。",
+      "target_snapshot": "versions/1900-05-before.json",
+      "target": "ee94ee3224ac65cad51d6fde71447607ba596e02618165af349ae7cac0b2263e",
+      "result_snapshot": "versions/1900-05-after.json",
+      "result_sha256": "ee94ee3224ac65cad51d6fde71447607ba596e02618165af349ae7cac0b2263e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "式を行う三人と参集した人々を区別。",
+      "target_snapshot": "versions/1900-06-before.json",
+      "target": "ee94ee3224ac65cad51d6fde71447607ba596e02618165af349ae7cac0b2263e",
+      "result_snapshot": "versions/1900-06-after.json",
+      "result_sha256": "3c263b31d1ddd97b7bf345c2aa15b90774405ea280e9a203be275eddb93bc28b"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "八月十一日の倒壊と十月の上棟を別記事として注記。",
+      "target_snapshot": "versions/1900-07-before.json",
+      "target": "3c263b31d1ddd97b7bf345c2aa15b90774405ea280e9a203be275eddb93bc28b",
+      "result_snapshot": "versions/1900-07-after.json",
+      "result_sha256": "6f048ba5d1a1de57f6ba0d127b7b04baab27447dd2ea4f932eb024c6e2b955e9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに両建物を挙げた。 p-01「上棟」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1900-08-before.json",
+      "target": "6f048ba5d1a1de57f6ba0d127b7b04baab27447dd2ea4f932eb024c6e2b955e9",
+      "result_snapshot": "versions/1900-08-after.json",
+      "result_sha256": "6cd05e7448fec288d468d50b83ae626ee36955eba334d5504c28a392b327f979"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大官令と大夫属入道の読みは底本表記のまま保留。 底本15969の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1900-09-before.json",
+      "target": "6cd05e7448fec288d468d50b83ae626ee36955eba334d5504c28a392b327f979",
+      "result_snapshot": "versions/1900-09-after.json",
+      "result_sha256": "97155918189037d75fac5e147b6658363466cd903b113b493bd498239c37ae0e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付、対象、褒美、参集、次の本文境界を確かめた。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1900-10-before.json",
+      "target": "97155918189037d75fac5e147b6658363466cd903b113b493bd498239c37ae0e",
+      "result_snapshot": "versions/1900-10-after.json",
+      "result_sha256": "97155918189037d75fac5e147b6658363466cd903b113b493bd498239c37ae0e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "上棟",
+      "reading": "むねあげ",
+      "source_id": 15969,
+      "canvas": 705,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705",
+      "source_snapshot": "references/705.jpg",
+      "source_sha256": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "705コマ左21頁10列。「上棟」の傍訓「ムネアゲ」を実見し、「むねあげ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 15969,
+      "canvas": 705,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大官令",
+      "reading": null,
+      "source_id": 15970,
+      "canvas": 705,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705",
+      "source_snapshot": "references/705.jpg",
+      "source_sha256": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "既出の刻字表記を保ち全読を推定しない。",
+      "status": "held",
+      "locations": "p-02"
+    },
+    {
+      "term": "大夫属入道",
+      "reading": null,
+      "source_id": 15970,
+      "canvas": 705,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705",
+      "source_snapshot": "references/705.jpg",
+      "source_sha256": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本表記を保ち全読を推定しない。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "97155918189037d75fac5e147b6658363466cd903b113b493bd498239c37ae0e",
+  "image": {
+    "file": "1900-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "鶴岡八幡宮の上棟に添える、屋根を支える木組み（想像図）",
+    "alt": "青空の下、太い柱の上で屋根を支える木材が組まれている。",
+    "focus_y": 0.02
+  },
+  "scan_verification": {
+    "scans": [
+      705
+    ],
+    "scan_sha256": {
+      "705": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f"
+    },
+    "evidence_file": "1900-facsimile-review.md",
+    "evidence_sha256": "241752ec821753d09c8095ed05ef82d4206115c43d34d0e3b8816c1132571e93",
+    "findings": "705左10〜12列で廿七日甲辰、両建物、禄、三人、群参を確認。 705コマ左21頁10列。「上棟」の傍訓「ムネアゲ」を実見し、「むねあげ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "20b5bc688ac73576f177ba538c49f43561fe70f6883a6cc622b6a96dfc55e150",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

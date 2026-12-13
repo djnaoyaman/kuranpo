@@ -1,0 +1,270 @@
+{
+  "number": 1883,
+  "title": "暴風で鶴岡の回廊や各地の堂塔が倒れる",
+  "sections": [
+    {
+      "date": "八月十一日",
+      "heading": "八月十一日",
+      "weather": "戊子",
+      "source_start": 15882,
+      "source_end": 15886,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "八月は大の月。",
+          "source_ids": [
+            15882
+          ],
+          "source_spans": [
+            {
+              "source_id": 15882,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "十一日、激しく雨が降り、午の刻に大風が吹いた。村里の家屋は破れ、河口や海辺の舟は覆った。",
+          "source_ids": [
+            15883,
+            15884
+          ],
+          "source_spans": [
+            {
+              "source_id": 15883,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15884,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "鶴岡の宮寺の回廊や八足門、そのほか各所の仏閣、塔や廟が倒れた。家々のうち無事なものは一軒もなかったという。",
+          "source_ids": [
+            15884,
+            15885
+          ],
+          "source_spans": [
+            {
+              "source_id": 15884,
+              "start": 2,
+              "end": 24
+            },
+            {
+              "source_id": 15885,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "下総国<ruby>葛西<rt>かさい</rt></ruby>郡の海辺では、潮が人家をのみ込み、千人余りが流されて溺れたと伝わる。",
+          "source_ids": [
+            15885,
+            15886
+          ],
+          "source_spans": [
+            {
+              "source_id": 15885,
+              "start": 12,
+              "end": 24
+            },
+            {
+              "source_id": 15886,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「萬家」は実際の戸数を確定する言い方として扱わず、家々と訳した。葛西郡の潮が起きた原因について、この記事には説明がない。",
+    "日付は八月十一日、刊本の干支は<ruby>戊子<rt>つちのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/702\">底本702コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "暴風で鶴岡の回廊や各地の堂塔が倒れる",
+  "date_label_html": "建仁元年（一二〇一）八月十一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年八月十一日",
+  "date_label": "建仁元年（一二〇一）八月十一日",
+  "summary": "家屋や船にも被害が出て、葛西郡では潮に流されて千人余りが溺れたと伝わる。",
+  "source_start": 15882,
+  "source_end": 15886,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "702右7〜11列で月建、大雨・午刻、覆舩、回廊ほかの倒壊、千余に対応する刻字を確認。 702コマ右14頁10列。「葛西」の傍訓「カサイ」を実見し、「かさい」を採用。",
+      "target_snapshot": "versions/1883-01-before.json",
+      "target": "31297c8aa68db4bca78ed29e0c31619aa91337c3662c61b28e3883734ba9b8c1",
+      "result_snapshot": "versions/1883-01-after.json",
+      "result_sha256": "31297c8aa68db4bca78ed29e0c31619aa91337c3662c61b28e3883734ba9b8c1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建、家屋と舟、倒壊した建築、葛西郡の潮を四段にした。",
+      "target_snapshot": "versions/1883-02-before.json",
+      "target": "31297c8aa68db4bca78ed29e0c31619aa91337c3662c61b28e3883734ba9b8c1",
+      "result_snapshot": "versions/1883-02-after.json",
+      "result_sha256": "4d025276bb991fe05e24e14980f64170a4eba25ff03990c169e71f5558be5f51"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "風の時刻を午にとった。",
+      "target_snapshot": "versions/1883-03-before.json",
+      "target": "4d025276bb991fe05e24e14980f64170a4eba25ff03990c169e71f5558be5f51",
+      "result_snapshot": "versions/1883-03-after.json",
+      "result_sha256": "4d025276bb991fe05e24e14980f64170a4eba25ff03990c169e71f5558be5f51"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "村里の家屋と江浦の舟を別にした。",
+      "target_snapshot": "versions/1883-04-before.json",
+      "target": "4d025276bb991fe05e24e14980f64170a4eba25ff03990c169e71f5558be5f51",
+      "result_snapshot": "versions/1883-04-after.json",
+      "result_sha256": "5bb0a2cf0c1f3881493c3b81041b2e471985e9dcf170ced522ea488e07706ea2"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鶴岡の八足門、各所の仏閣・塔・廟を保った。",
+      "target_snapshot": "versions/1883-05-before.json",
+      "target": "5bb0a2cf0c1f3881493c3b81041b2e471985e9dcf170ced522ea488e07706ea2",
+      "result_snapshot": "versions/1883-05-after.json",
+      "result_sha256": "5bb0a2cf0c1f3881493c3b81041b2e471985e9dcf170ced522ea488e07706ea2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "萬家の言い回しと千余人の数字の扱いを分けた。",
+      "target_snapshot": "versions/1883-06-before.json",
+      "target": "5bb0a2cf0c1f3881493c3b81041b2e471985e9dcf170ced522ea488e07706ea2",
+      "result_snapshot": "versions/1883-06-after.json",
+      "result_sha256": "af02a9fd46776ea4014ccad4b5f13a0b584eb473549394f48f014c174ff53dbc"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "潮の原因を史料外から補っていない。",
+      "target_snapshot": "versions/1883-07-before.json",
+      "target": "af02a9fd46776ea4014ccad4b5f13a0b584eb473549394f48f014c174ff53dbc",
+      "result_snapshot": "versions/1883-07-after.json",
+      "result_sha256": "12ea3417e315e85a6b23d2f8e32c741fb460b4bf64071018e981f6b2ef6d294a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しで鶴岡の建物を挙げた。 p-04「葛西」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1883-08-before.json",
+      "target": "12ea3417e315e85a6b23d2f8e32c741fb460b4bf64071018e981f6b2ef6d294a",
+      "result_snapshot": "versions/1883-08-after.json",
+      "result_sha256": "72be333ac23bd17142f65c8415155242ccc0e3d90f1961a46d60ea8781db682a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "葛西は底本の傍のカツサイから現代呼称を推定せず、ここでは無ルビ。 底本15885の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1883-09-before.json",
+      "target": "72be333ac23bd17142f65c8415155242ccc0e3d90f1961a46d60ea8781db682a",
+      "result_snapshot": "versions/1883-09-after.json",
+      "result_sha256": "11d35c5e375607fe97d6c5e60ef872f0da6630f23df0a95ac60df6003bfd27eb"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付、時計、倒れたもの、千余、十五日の延期を別件として確認。 行ごとの原文・段落・挿絵位置を照合し、p-04の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1883-10-before.json",
+      "target": "11d35c5e375607fe97d6c5e60ef872f0da6630f23df0a95ac60df6003bfd27eb",
+      "result_snapshot": "versions/1883-10-after.json",
+      "result_sha256": "11d35c5e375607fe97d6c5e60ef872f0da6630f23df0a95ac60df6003bfd27eb"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "葛西",
+      "reading": "かさい",
+      "source_id": 15885,
+      "canvas": 702,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/702",
+      "source_snapshot": "references/702.jpg",
+      "source_sha256": "d4be6ddc4cb9dddcf3229985e6e201e32b24d73fa90049bbd76cf64662d79d44",
+      "checked_at": "2026-12-12",
+      "reading_basis": "702コマ右14頁10列。「葛西」の傍訓「カサイ」を実見し、「かさい」を採用。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "戊子",
+      "reading": "つちのえね",
+      "source_id": 15883,
+      "canvas": 702,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "11d35c5e375607fe97d6c5e60ef872f0da6630f23df0a95ac60df6003bfd27eb",
+  "image": {
+    "file": "1883-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "大風で河口や海辺の舟が覆った記事に添える、雨の水辺（想像図）",
+    "alt": "風に草がなびく雨の水辺で、覆った小さな舟が波に浮かんでいる。",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      702
+    ],
+    "scan_sha256": {
+      "702": "d4be6ddc4cb9dddcf3229985e6e201e32b24d73fa90049bbd76cf64662d79d44"
+    },
+    "evidence_file": "1883-facsimile-review.md",
+    "evidence_sha256": "037f7177b754f1d63a769b2cc33c20e8f8288b9ade04cf402841a1a36eb0fc5c",
+    "findings": "702右7〜11列で月建、大雨・午刻、覆舩、回廊ほかの倒壊、千余に対応する刻字を確認。 702コマ右14頁10列。「葛西」の傍訓「カサイ」を実見し、「かさい」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3e0888e95dc14caec51e1883078007d76d9b501bb223296e88b759a4c85f485f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,250 @@
+{
+  "number": 1899,
+  "title": "御所の蹴鞠が九百五十を数える",
+  "sections": [
+    {
+      "date": "十月二十一日",
+      "heading": "十月二十一日",
+      "weather": "戊戌",
+      "source_start": 15966,
+      "source_end": 15968,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十一日。御所で蹴鞠があった。北条五郎、紀内、富部五郎、比企弥四郎、肥田八郎、源性、義印らが庭に控えた。",
+          "source_ids": [
+            15966,
+            15967
+          ],
+          "source_spans": [
+            {
+              "source_id": 15966,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 15967,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "相模守<ruby>重頼<rt>しげより</rt></ruby>、若宮三位房らが立ち会った。",
+          "source_ids": [
+            15967,
+            15968
+          ],
+          "source_spans": [
+            {
+              "source_id": 15967,
+              "start": 22,
+              "end": 24
+            },
+            {
+              "source_id": 15968,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "この日の鞠は九百五十を数えた。",
+          "source_ids": [
+            15968
+          ],
+          "source_spans": [
+            {
+              "source_id": 15968,
+              "start": 15,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "この条の「肥田」は他の記事の「肥多」と区別した。「數」は鞠の数として訳し、人数とは区分する。",
+    "日付は十月二十一日、刊本の干支は<ruby>戊戌<rt>つちのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705\">底本705コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御所の蹴鞠が九百五十を数える",
+  "date_label_html": "建仁元年（一二〇一）十月二十一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年十月二十一日",
+  "date_label": "建仁元年（一二〇一）十月二十一日",
+  "summary": "御所の鞠に北条五郎らが出て、相模守重頼らが立ち会う。",
+  "source_start": 15966,
+  "source_end": 15968,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "705左7〜9列で戊戌、七名、二人の見届け、九百五十を照合。 705コマ左21頁9列。「重頼」の傍訓「シゲヨリ」を実見し、「しげより」を採用。",
+      "target_snapshot": "versions/1899-01-before.json",
+      "target": "60a5caa46751ac68d84e43baefb06cf38337f462dceb322a14d5005365be3cc6",
+      "result_snapshot": "versions/1899-01-after.json",
+      "result_sha256": "60a5caa46751ac68d84e43baefb06cf38337f462dceb322a14d5005365be3cc6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参加、立会、数の三段にした。",
+      "target_snapshot": "versions/1899-02-before.json",
+      "target": "60a5caa46751ac68d84e43baefb06cf38337f462dceb322a14d5005365be3cc6",
+      "result_snapshot": "versions/1899-02-after.json",
+      "result_sha256": "44886fd936c3763ce005c0ff7beec860044294e935e9cbfd9b3b5d97a3eb0bb6"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "北条五郎と紀内から七人の順を確認。",
+      "target_snapshot": "versions/1899-03-before.json",
+      "target": "44886fd936c3763ce005c0ff7beec860044294e935e9cbfd9b3b5d97a3eb0bb6",
+      "result_snapshot": "versions/1899-03-after.json",
+      "result_sha256": "44886fd936c3763ce005c0ff7beec860044294e935e9cbfd9b3b5d97a3eb0bb6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "肥田を前条の肥多と同じ字にしない。",
+      "target_snapshot": "versions/1899-04-before.json",
+      "target": "44886fd936c3763ce005c0ff7beec860044294e935e9cbfd9b3b5d97a3eb0bb6",
+      "result_snapshot": "versions/1899-04-after.json",
+      "result_sha256": "dc466df1a8fc2cee12d9ec566370ca30fc561061177547827e3ad119efda6828"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見證は重頼・若宮三位房らの立会とした。",
+      "target_snapshot": "versions/1899-05-before.json",
+      "target": "dc466df1a8fc2cee12d9ec566370ca30fc561061177547827e3ad119efda6828",
+      "result_snapshot": "versions/1899-05-after.json",
+      "result_sha256": "dc466df1a8fc2cee12d9ec566370ca30fc561061177547827e3ad119efda6828"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九百五十は鞠の数とし、人の数としない。",
+      "target_snapshot": "versions/1899-06-before.json",
+      "target": "dc466df1a8fc2cee12d9ec566370ca30fc561061177547827e3ad119efda6828",
+      "result_snapshot": "versions/1899-06-after.json",
+      "result_sha256": "609bed744ee9975ec0117b0a701091a7ebf2c9684cbadec735c88e312d4696b2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "肥田の表記と数の扱いを注に書いた。",
+      "target_snapshot": "versions/1899-07-before.json",
+      "target": "609bed744ee9975ec0117b0a701091a7ebf2c9684cbadec735c88e312d4696b2",
+      "result_snapshot": "versions/1899-07-after.json",
+      "result_sha256": "be48365a679477ded418e119e7a044de160366448421002fd556efc5cbe1bdbd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに場所・行事・数を置いた。 p-02「重頼」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1899-08-before.json",
+      "target": "be48365a679477ded418e119e7a044de160366448421002fd556efc5cbe1bdbd",
+      "result_snapshot": "versions/1899-08-after.json",
+      "result_sha256": "c56bfd09063b2066aaf10b96c26890509ae586fecc90f348e700f2dde1290291"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "固有名の未照合ルビは足さない。 底本15968の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1899-09-before.json",
+      "target": "c56bfd09063b2066aaf10b96c26890509ae586fecc90f348e700f2dde1290291",
+      "result_snapshot": "versions/1899-09-after.json",
+      "result_sha256": "9ec4b73618abb0fbb362356aaee993bb8f831701fa552c59790d80aedff75782"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "位・氏名、数、次の上棟記事との境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1899-10-before.json",
+      "target": "9ec4b73618abb0fbb362356aaee993bb8f831701fa552c59790d80aedff75782",
+      "result_snapshot": "versions/1899-10-after.json",
+      "result_sha256": "9ec4b73618abb0fbb362356aaee993bb8f831701fa552c59790d80aedff75782"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "重頼",
+      "reading": "しげより",
+      "source_id": 15968,
+      "canvas": 705,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/705",
+      "source_snapshot": "references/705.jpg",
+      "source_sha256": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "705コマ左21頁9列。「重頼」の傍訓「シゲヨリ」を実見し、「しげより」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "戊戌",
+      "reading": "つちのえいぬ",
+      "source_id": 15966,
+      "canvas": 705,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "9ec4b73618abb0fbb362356aaee993bb8f831701fa552c59790d80aedff75782",
+  "image": {
+    "file": "1899-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "御所の蹴鞠に立ち会う人々に添える、庭の縁（想像図）",
+    "alt": "木の屋根の下から二人が、紅葉の影が差す広い土の庭を見ている。",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      705
+    ],
+    "scan_sha256": {
+      "705": "34fce8026d6e5fef35ce0b65bc60fb399574aebfaff477e779bab29b70f5c34f"
+    },
+    "evidence_file": "1899-facsimile-review.md",
+    "evidence_sha256": "424f6d71e8dc05e48e751bf5b1a7fac59fb08d232cf9b75ec1a6feb2a1a629b0",
+    "findings": "705左7〜9列で戊戌、七名、二人の見届け、九百五十を照合。 705コマ左21頁9列。「重頼」の傍訓「シゲヨリ」を実見し、「しげより」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "20b5bc688ac73576f177ba538c49f43561fe70f6883a6cc622b6a96dfc55e150",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

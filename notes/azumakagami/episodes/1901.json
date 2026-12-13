@@ -1,0 +1,230 @@
+{
+  "number": 1901,
+  "title": "十一月初めに御所で蹴鞠をする",
+  "sections": [
+    {
+      "date": "十一月二日",
+      "heading": "十一月二日",
+      "weather": "己酉",
+      "source_start": 15972,
+      "source_end": 15974,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十一月は小の月。",
+          "source_ids": [
+            15972
+          ],
+          "source_spans": [
+            {
+              "source_id": 15972,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "二日、晴れ。御所で蹴鞠があった。北条五郎以下、参加者の数は前と同じだった。この日の<ruby>鞠<rt>まり</rt></ruby>は三百六十を数えた。",
+          "source_ids": [
+            15973,
+            15974
+          ],
+          "source_spans": [
+            {
+              "source_id": 15973,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15974,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "前回と同じと記す参加人数と、鞠の数の三百六十を区別した。",
+    "日付は十一月二日、刊本の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/706\">底本706コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "十一月初めに御所で蹴鞠をする",
+  "date_label_html": "建仁元年（一二〇一）十一月二日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年十一月二日",
+  "date_label": "建仁元年（一二〇一）十一月二日",
+  "summary": "前回と同じ人数が御所へ参じ、鞠は三百六十を数える。",
+  "source_start": 15972,
+  "source_end": 15974,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "706右1〜3列で十一月小・己酉、人數同前と數三百六十を照合。 706コマ右22頁2列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。",
+      "target_snapshot": "versions/1901-01-before.json",
+      "target": "5c9aff224c724cf4f94537bf0c1feb065b9eddd908498546238e45820550dc07",
+      "result_snapshot": "versions/1901-01-after.json",
+      "result_sha256": "5c9aff224c724cf4f94537bf0c1feb065b9eddd908498546238e45820550dc07"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建と日条を分けた。",
+      "target_snapshot": "versions/1901-02-before.json",
+      "target": "5c9aff224c724cf4f94537bf0c1feb065b9eddd908498546238e45820550dc07",
+      "result_snapshot": "versions/1901-02-after.json",
+      "result_sha256": "c28279083423f80de1aac73a5beb9d46db8c069e555c83b3dbdc0e45893f11d0"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日頭に晴れを残した。",
+      "target_snapshot": "versions/1901-03-before.json",
+      "target": "c28279083423f80de1aac73a5beb9d46db8c069e555c83b3dbdc0e45893f11d0",
+      "result_snapshot": "versions/1901-03-after.json",
+      "result_sha256": "c28279083423f80de1aac73a5beb9d46db8c069e555c83b3dbdc0e45893f11d0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "行事は御所での蹴鞠。",
+      "target_snapshot": "versions/1901-04-before.json",
+      "target": "c28279083423f80de1aac73a5beb9d46db8c069e555c83b3dbdc0e45893f11d0",
+      "result_snapshot": "versions/1901-04-after.json",
+      "result_sha256": "0048b4aa7465caaf973cb1c426090c69bd4601f2b7fc97d86b9180b5c095e414"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "名のある北条五郎と「以下」を保つ。",
+      "target_snapshot": "versions/1901-05-before.json",
+      "target": "0048b4aa7465caaf973cb1c426090c69bd4601f2b7fc97d86b9180b5c095e414",
+      "result_snapshot": "versions/1901-05-after.json",
+      "result_sha256": "0048b4aa7465caaf973cb1c426090c69bd4601f2b7fc97d86b9180b5c095e414"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "人數と數を別々に訳した。",
+      "target_snapshot": "versions/1901-06-before.json",
+      "target": "0048b4aa7465caaf973cb1c426090c69bd4601f2b7fc97d86b9180b5c095e414",
+      "result_snapshot": "versions/1901-06-after.json",
+      "result_sha256": "d8209abf5b5881bc29fa25a75c239323685a9108bc1c39d2204bd1c36c815a22"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二種の数の違いを注に記した。",
+      "target_snapshot": "versions/1901-07-before.json",
+      "target": "d8209abf5b5881bc29fa25a75c239323685a9108bc1c39d2204bd1c36c815a22",
+      "result_snapshot": "versions/1901-07-after.json",
+      "result_sha256": "580d7aa3cac7400723d791e33967746a768cf49d732fd7dcd3247b0437478715"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに十一月の御鞠とした。 p-02「鞠」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1901-08-before.json",
+      "target": "580d7aa3cac7400723d791e33967746a768cf49d732fd7dcd3247b0437478715",
+      "result_snapshot": "versions/1901-08-after.json",
+      "result_sha256": "3262ec83389b188a66483ab677e503f82beec579d40e976877adb0dd73551c14"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "名前に不確定の読みを補わない。 底本15973の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1901-09-before.json",
+      "target": "3262ec83389b188a66483ab677e503f82beec579d40e976877adb0dd73551c14",
+      "result_snapshot": "versions/1901-09-after.json",
+      "result_sha256": "88c79070a9ced2d8a0e746b032e7860d8e8ef4c76f33bb14c9c97f914367d994"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月、日、晴れ、数、十三日の境界を照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1901-10-before.json",
+      "target": "88c79070a9ced2d8a0e746b032e7860d8e8ef4c76f33bb14c9c97f914367d994",
+      "result_snapshot": "versions/1901-10-after.json",
+      "result_sha256": "88c79070a9ced2d8a0e746b032e7860d8e8ef4c76f33bb14c9c97f914367d994"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鞠",
+      "reading": "まり",
+      "source_id": 15973,
+      "canvas": 706,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/706",
+      "source_snapshot": "references/706.jpg",
+      "source_sha256": "7e09a0d8abf428fc03f154dd3f3d5ba629b0fdcf1c1d4cfa842caeaccd8ca83e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "706コマ右22頁2列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "己酉",
+      "reading": "つちのととり",
+      "source_id": 15973,
+      "canvas": 706,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "88c79070a9ced2d8a0e746b032e7860d8e8ef4c76f33bb14c9c97f914367d994",
+  "image": {
+    "file": "1901-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "十一月初めの御所の蹴鞠に添える、冬の晴れた庭（想像図）",
+    "alt": "晴れた空の下、葉を落とした木の枝が明るい庭に影を落としている。",
+    "focus_y": 0.66
+  },
+  "scan_verification": {
+    "scans": [
+      706
+    ],
+    "scan_sha256": {
+      "706": "7e09a0d8abf428fc03f154dd3f3d5ba629b0fdcf1c1d4cfa842caeaccd8ca83e"
+    },
+    "evidence_file": "1901-facsimile-review.md",
+    "evidence_sha256": "952dba4563bc9227675d3468bf909b8641aa2fbe776789676d6db98b1f1f9d84",
+    "findings": "706右1〜3列で十一月小・己酉、人數同前と數三百六十を照合。 706コマ右22頁2列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "a858d3a7a48799b27c44741e99d9d86ee716d7689c673f5c49ab57b56611d424",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

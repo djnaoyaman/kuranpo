@@ -1,0 +1,250 @@
+{
+  "number": 1894,
+  "title": "十月初めの御所の蹴鞠",
+  "sections": [
+    {
+      "date": "十月一日",
+      "heading": "十月一日",
+      "weather": "戊寅",
+      "source_start": 15941,
+      "source_end": 15944,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十月は大の月。",
+          "source_ids": [
+            15941
+          ],
+          "source_spans": [
+            {
+              "source_id": 15941,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一日、晴れ。御所で蹴鞠があった。",
+          "source_ids": [
+            15942
+          ],
+          "source_spans": [
+            {
+              "source_id": 15942,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "北条五郎、紀内、富部五郎、肥多八郎、比企弥四郎、源性、<ruby>義印<rt>ぎいん</rt></ruby>らが控えた。この日の鞠は三百六十を数えた。",
+          "source_ids": [
+            15942,
+            15943,
+            15944
+          ],
+          "source_spans": [
+            {
+              "source_id": 15942,
+              "start": 11,
+              "end": 22
+            },
+            {
+              "source_id": 15943,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 15944,
+              "start": 0,
+              "end": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「數三百六十」は蹴鞠の数として訳した。列挙される人物とは区別する。",
+    "日付は十月一日、刊本の干支は<ruby>戊寅<rt>つちのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/704\">底本704コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "十月初めの御所の蹴鞠",
+  "date_label_html": "建仁元年（一二〇一）十月一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年十月一日",
+  "date_label": "建仁元年（一二〇一）十月一日",
+  "summary": "七人の名が記され、この日の鞠は三百六十を数える。",
+  "source_start": 15941,
+  "source_end": 15944,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "704左6〜9列で十月大・戊寅・七人・三百六十を照合。 704コマ左19頁8列。「義印」の傍訓「ギイン」を実見し、「ぎいん」を採用。",
+      "target_snapshot": "versions/1894-01-before.json",
+      "target": "c05d69fc66a75c49d0d0a03b4fcded4214508edc5484af653b135d18c130759e",
+      "result_snapshot": "versions/1894-01-after.json",
+      "result_sha256": "c05d69fc66a75c49d0d0a03b4fcded4214508edc5484af653b135d18c130759e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建、実施、参加者と数を三段にした。",
+      "target_snapshot": "versions/1894-02-before.json",
+      "target": "c05d69fc66a75c49d0d0a03b4fcded4214508edc5484af653b135d18c130759e",
+      "result_snapshot": "versions/1894-02-after.json",
+      "result_sha256": "cc740f5ddc59b926cd4cbe2395c68fce5407e3168e75ec3237d449d2ecf22cf4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一日は十月の月建に続くことを確認。",
+      "target_snapshot": "versions/1894-03-before.json",
+      "target": "cc740f5ddc59b926cd4cbe2395c68fce5407e3168e75ec3237d449d2ecf22cf4",
+      "result_snapshot": "versions/1894-03-after.json",
+      "result_sha256": "cc740f5ddc59b926cd4cbe2395c68fce5407e3168e75ec3237d449d2ecf22cf4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "御所での蹴鞠である。",
+      "target_snapshot": "versions/1894-04-before.json",
+      "target": "cc740f5ddc59b926cd4cbe2395c68fce5407e3168e75ec3237d449d2ecf22cf4",
+      "result_snapshot": "versions/1894-04-after.json",
+      "result_sha256": "0c644b21ba4d246cfa57f122903c215fc6a3b3aa4259c5f8140361a34961617b"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "七人の呼称を本文順に列挙し、紀内の実名は補わない。",
+      "target_snapshot": "versions/1894-05-before.json",
+      "target": "0c644b21ba4d246cfa57f122903c215fc6a3b3aa4259c5f8140361a34961617b",
+      "result_snapshot": "versions/1894-05-after.json",
+      "result_sha256": "0c644b21ba4d246cfa57f122903c215fc6a3b3aa4259c5f8140361a34961617b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三百／六十の改列をつないだ。",
+      "target_snapshot": "versions/1894-06-before.json",
+      "target": "0c644b21ba4d246cfa57f122903c215fc6a3b3aa4259c5f8140361a34961617b",
+      "result_snapshot": "versions/1894-06-after.json",
+      "result_sha256": "7e30f487f05aeaef764bd0b66715e40e4d8f767b76606862d4a374031bc077f9"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鞠の数と人数の区別を注にした。",
+      "target_snapshot": "versions/1894-07-before.json",
+      "target": "7e30f487f05aeaef764bd0b66715e40e4d8f767b76606862d4a374031bc077f9",
+      "result_snapshot": "versions/1894-07-after.json",
+      "result_sha256": "d5b5ea6cfa304c78edeef519b3a749680111dedf99605f6b49e1efd80b914862"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しは十月初めの御所。 p-03「義印」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1894-08-before.json",
+      "target": "d5b5ea6cfa304c78edeef519b3a749680111dedf99605f6b49e1efd80b914862",
+      "result_snapshot": "versions/1894-08-after.json",
+      "result_sha256": "8b1b4f33f205d8f5c37d482e415bd89068d3f101e39f20895eb764eeabb957f5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "確認できない官名・人名に読みを付けない。 底本15943の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1894-09-before.json",
+      "target": "8b1b4f33f205d8f5c37d482e415bd89068d3f101e39f20895eb764eeabb957f5",
+      "result_snapshot": "versions/1894-09-after.json",
+      "result_sha256": "5275a3feabd637d41b42495f035a7713e4d6ed35eeafa4503b2e132af5747b62"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "戊寅、数、次の二日条との境界を再確認。 行ごとの原文・段落・挿絵位置を照合し、p-03の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1894-10-before.json",
+      "target": "5275a3feabd637d41b42495f035a7713e4d6ed35eeafa4503b2e132af5747b62",
+      "result_snapshot": "versions/1894-10-after.json",
+      "result_sha256": "5275a3feabd637d41b42495f035a7713e4d6ed35eeafa4503b2e132af5747b62"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "義印",
+      "reading": "ぎいん",
+      "source_id": 15943,
+      "canvas": 704,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/704",
+      "source_snapshot": "references/704.jpg",
+      "source_sha256": "8dd8961568622fd048af1ea1efb5806ed26e07bcfde3d206d9cfde130ba71773",
+      "checked_at": "2026-12-12",
+      "reading_basis": "704コマ左19頁8列。「義印」の傍訓「ギイン」を実見し、「ぎいん」を採用。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "戊寅",
+      "reading": "つちのえとら",
+      "source_id": 15942,
+      "canvas": 704,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5275a3feabd637d41b42495f035a7713e4d6ed35eeafa4503b2e132af5747b62",
+  "image": {
+    "file": "1894-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "十月初めの御所の蹴鞠に添える、晴れた庭（想像図）",
+    "alt": "紅葉に縁取られた晴れた庭の中央に小さな淡色の鞠が一つ置いてある。",
+    "focus_y": 0.65
+  },
+  "scan_verification": {
+    "scans": [
+      704
+    ],
+    "scan_sha256": {
+      "704": "8dd8961568622fd048af1ea1efb5806ed26e07bcfde3d206d9cfde130ba71773"
+    },
+    "evidence_file": "1894-facsimile-review.md",
+    "evidence_sha256": "8d8ec85ce857f58bdc0fe49412d26632b948da8659370f07c4774be31c9c032d",
+    "findings": "704左6〜9列で十月大・戊寅・七人・三百六十を照合。 704コマ左19頁8列。「義印」の傍訓「ギイン」を実見し、「ぎいん」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "920411327148a1422425da22e032dff417567fcfd80c5e6fdbc23f430009e18c",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

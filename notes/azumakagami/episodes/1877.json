@@ -1,0 +1,256 @@
+{
+  "number": 1877,
+  "title": "頼家が江嶋に参り大磯に泊まる",
+  "sections": [
+    {
+      "date": "六月一日",
+      "heading": "六月一日",
+      "weather": "己卯",
+      "source_start": 15844,
+      "source_end": 15848,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "六月は大の月。",
+          "source_ids": [
+            15844
+          ],
+          "source_spans": [
+            {
+              "source_id": 15844,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "一日、曇り。寅の刻、左金吾の頼家は<ruby>江嶋<rt>えのしま</rt></ruby>明神に参詣し、その足で相模川のほとりをそぞろ歩いた。相模の御家人たちが大勢集まり、狩りや的を射る遊びが催された。",
+          "source_ids": [
+            15845,
+            15846,
+            15847
+          ],
+          "source_spans": [
+            {
+              "source_id": 15845,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15846,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15847,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "その夜は大磯に行って宿を取り、遊君たちを召してさまざまな歌を歌わせた。",
+          "source_ids": [
+            15847,
+            15848
+          ],
+          "source_spans": [
+            {
+              "source_id": 15847,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 15848,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「将猟射的」は狩りと的射の遊びと訳した。技法や具体的な競技手順はこの条にない。",
+    "日付は六月一日、刊本の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/700\">底本700コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家が<ruby>江嶋<rt>えのしま</rt></ruby>に参り大磯に泊まる",
+  "date_label_html": "建仁元年（一二〇一）六月一日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年六月一日",
+  "date_label": "建仁元年（一二〇一）六月一日",
+  "summary": "江嶋に参詣した頼家は相模川を巡り、大磯で遊君たちの歌を聞く。",
+  "source_start": 15844,
+  "source_end": 15848,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "700左5〜9列で六月大、寅尅、江嶋・河辺、大礒、歌曲を確認。",
+      "target_snapshot": "versions/1877-01-before.json",
+      "target": "b2af900427dbf9e1d1b697cbb48aa2df4123106ab6f432b1088125f6000e203e",
+      "result_snapshot": "versions/1877-01-after.json",
+      "result_sha256": "b2af900427dbf9e1d1b697cbb48aa2df4123106ab6f432b1088125f6000e203e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建、朝からの参詣と遊び、夜の宿に分けた。",
+      "target_snapshot": "versions/1877-02-before.json",
+      "target": "b2af900427dbf9e1d1b697cbb48aa2df4123106ab6f432b1088125f6000e203e",
+      "result_snapshot": "versions/1877-02-after.json",
+      "result_sha256": "092cd75dd771fefed21be24ea888c6701ff7abc2d99a53fa3eaf7b582d27b929"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参詣時刻は寅。",
+      "target_snapshot": "versions/1877-03-before.json",
+      "target": "092cd75dd771fefed21be24ea888c6701ff7abc2d99a53fa3eaf7b582d27b929",
+      "result_snapshot": "versions/1877-03-after.json",
+      "result_sha256": "092cd75dd771fefed21be24ea888c6701ff7abc2d99a53fa3eaf7b582d27b929"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "川辺に集まったのは相模の御家人。",
+      "target_snapshot": "versions/1877-04-before.json",
+      "target": "092cd75dd771fefed21be24ea888c6701ff7abc2d99a53fa3eaf7b582d27b929",
+      "result_snapshot": "versions/1877-04-after.json",
+      "result_sha256": "6f356a294887e06c7db3f9aa3bcbd265c07f593ab1118f09bf20f7a2984ec493"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "狩りと的射に射法名を補わない。",
+      "target_snapshot": "versions/1877-05-before.json",
+      "target": "6f356a294887e06c7db3f9aa3bcbd265c07f593ab1118f09bf20f7a2984ec493",
+      "result_snapshot": "versions/1877-05-after.json",
+      "result_sha256": "6f356a294887e06c7db3f9aa3bcbd265c07f593ab1118f09bf20f7a2984ec493"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宿は夜の大磯。召したのは遊君たち。",
+      "target_snapshot": "versions/1877-06-before.json",
+      "target": "6f356a294887e06c7db3f9aa3bcbd265c07f593ab1118f09bf20f7a2984ec493",
+      "result_snapshot": "versions/1877-06-after.json",
+      "result_sha256": "5677be1b2bd179e9dbddee026637b69bf937c05a867fb7997558b2d9c5673d3b"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "将猟射的の意味を注で限定。",
+      "target_snapshot": "versions/1877-07-before.json",
+      "target": "5677be1b2bd179e9dbddee026637b69bf937c05a867fb7997558b2d9c5673d3b",
+      "result_snapshot": "versions/1877-07-after.json",
+      "result_sha256": "f498e18de20722a3b52b914e991908834ae1a94bb2c51bcd6bbfa4ac63d58069"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに参詣地と宿泊地を示した。",
+      "target_snapshot": "versions/1877-08-before.json",
+      "target": "f498e18de20722a3b52b914e991908834ae1a94bb2c51bcd6bbfa4ac63d58069",
+      "result_snapshot": "versions/1877-08-after.json",
+      "result_sha256": "367138db95a4ad58032c59f774e07d32291dc4e4312c1437fba8f33bc2bb6a51"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "江嶋は傍のエ・ノ・シマを採った。",
+      "target_snapshot": "versions/1877-09-before.json",
+      "target": "367138db95a4ad58032c59f774e07d32291dc4e4312c1437fba8f33bc2bb6a51",
+      "result_snapshot": "versions/1877-09-after.json",
+      "result_sha256": "346390ed229dd149e71112189c7202c86cb5d9cc27aa08df9cbbbee74dc4c1e7"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二つの場所、時刻、歌の描写と翌日条を照合。",
+      "target_snapshot": "versions/1877-10-before.json",
+      "target": "346390ed229dd149e71112189c7202c86cb5d9cc27aa08df9cbbbee74dc4c1e7",
+      "result_snapshot": "versions/1877-10-after.json",
+      "result_sha256": "346390ed229dd149e71112189c7202c86cb5d9cc27aa08df9cbbbee74dc4c1e7"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "江嶋",
+      "reading": "えのしま",
+      "source_id": 15845,
+      "canvas": 700,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/700",
+      "source_snapshot": "references/700.jpg",
+      "source_sha256": "815779e25b2153d4fb6e2ee0bd072dc0ce3bb5d02d21066847f5d635c52e678c",
+      "checked_at": "2026-12-12",
+      "reading_basis": "700左6列の江エ・ノ・嶋シマの傍訓を照合。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 15845,
+      "canvas": 700,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "346390ed229dd149e71112189c7202c86cb5d9cc27aa08df9cbbbee74dc4c1e7",
+  "image": {
+    "file": "1877-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "頼家の江嶋参詣に添える、曇り空の島（想像図）",
+    "alt": "曇り空の下、波が寄せる岩場の向こうに、木々に覆われた島が見える。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      700
+    ],
+    "scan_sha256": {
+      "700": "815779e25b2153d4fb6e2ee0bd072dc0ce3bb5d02d21066847f5d635c52e678c"
+    },
+    "evidence_file": "1877-facsimile-review.md",
+    "evidence_sha256": "cad64e2040a806d38b630bc962b8c416952747954d5485648966899e3f5ff621",
+    "findings": "700左5〜9列で六月大、寅尅、江嶋・河辺、大礒、歌曲を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0dd4618efa2179cfc49f522e15532969beb7b2421db4e921be3343a432126f9f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

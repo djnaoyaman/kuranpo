@@ -1,0 +1,229 @@
+{
+  "number": 1865,
+  "title": "鶴岡の一切経会に頼家が参る",
+  "sections": [
+    {
+      "date": "三月三日",
+      "heading": "三月三日",
+      "weather": "癸丑",
+      "source_start": 15761,
+      "source_end": 15763,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三月は小の月。",
+          "source_ids": [
+            15761
+          ],
+          "source_spans": [
+            {
+              "source_id": 15761,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "三日、晴れ。<ruby>鶴岡<rt>つるがおか</rt></ruby>の一切経会の神事が例のとおり行われ、左金吾の頼家が参宮した。",
+          "source_ids": [
+            15762,
+            15763
+          ],
+          "source_spans": [
+            {
+              "source_id": 15762,
+              "start": 0,
+              "end": 20
+            },
+            {
+              "source_id": 15763,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "日付は三月三日、刊本の干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697\">底本697コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡の一切経会に頼家が参る",
+  "date_label_html": "建仁元年（一二〇一）三月三日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年三月三日",
+  "date_label": "建仁元年（一二〇一）三月三日",
+  "summary": "例のとおり鶴岡で一切経会が行われ、左金吾の頼家が参宮する。",
+  "source_start": 15761,
+  "source_end": 15763,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "697右6〜8列の三月小・癸丑・一切經會・御參を確認。 697コマ右4頁7列。「鶴岳」の傍訓「ガヲカ」を実見。同じ表記の第1852話底本15674列の傍訓「ツルガヲカ」を照合し、「つるがおか」を採用。",
+      "target_snapshot": "versions/1865-01-before.json",
+      "target": "20d3870018df27b1478f917761c7755f4e5e3f795b739496ad3da1ad10b61159",
+      "result_snapshot": "versions/1865-01-after.json",
+      "result_sha256": "20d3870018df27b1478f917761c7755f4e5e3f795b739496ad3da1ad10b61159"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月建と日条を分けた。",
+      "target_snapshot": "versions/1865-02-before.json",
+      "target": "20d3870018df27b1478f917761c7755f4e5e3f795b739496ad3da1ad10b61159",
+      "result_snapshot": "versions/1865-02-after.json",
+      "result_sha256": "39183a7c24a53909be71ef055792bb53254ef4dc3a500194727bdabf72c966cd"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一切経会は神事として記される。",
+      "target_snapshot": "versions/1865-03-before.json",
+      "target": "39183a7c24a53909be71ef055792bb53254ef4dc3a500194727bdabf72c966cd",
+      "result_snapshot": "versions/1865-03-after.json",
+      "result_sha256": "39183a7c24a53909be71ef055792bb53254ef4dc3a500194727bdabf72c966cd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "左金吾を頼家とした。",
+      "target_snapshot": "versions/1865-04-before.json",
+      "target": "39183a7c24a53909be71ef055792bb53254ef4dc3a500194727bdabf72c966cd",
+      "result_snapshot": "versions/1865-04-after.json",
+      "result_sha256": "7d8911076412e7c430ff8e59a9e74d50bd06d2ef656877567b02cddbd992ac6d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "例のとおりは行事に掛けた。",
+      "target_snapshot": "versions/1865-05-before.json",
+      "target": "7d8911076412e7c430ff8e59a9e74d50bd06d2ef656877567b02cddbd992ac6d",
+      "result_snapshot": "versions/1865-05-after.json",
+      "result_sha256": "7d8911076412e7c430ff8e59a9e74d50bd06d2ef656877567b02cddbd992ac6d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参宮した人数や随員は加えない。",
+      "target_snapshot": "versions/1865-06-before.json",
+      "target": "7d8911076412e7c430ff8e59a9e74d50bd06d2ef656877567b02cddbd992ac6d",
+      "result_snapshot": "versions/1865-06-after.json",
+      "result_sha256": "5defa308b6cbc52f40a6d2eff85410f35a15ae338c8783f7b7f16a851419a4e8"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "儀式名は前条の改元と切り分けた。",
+      "target_snapshot": "versions/1865-07-before.json",
+      "target": "5defa308b6cbc52f40a6d2eff85410f35a15ae338c8783f7b7f16a851419a4e8",
+      "result_snapshot": "versions/1865-07-after.json",
+      "result_sha256": "1dc756157915cf284a184b4567a60f052742ccde327b9dff63b6d8185217ed0e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しに行事と参宮者を置いた。 p-02「鶴岡」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1865-08-before.json",
+      "target": "1dc756157915cf284a184b4567a60f052742ccde327b9dff63b6d8185217ed0e",
+      "result_snapshot": "versions/1865-08-after.json",
+      "result_sha256": "a728ebb0f1f01ffe125651ff01b3f83fa119e5816cef73a62216b28bb36c2306"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "確証をとれない追加ルビは入れない。 底本15762の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1865-09-before.json",
+      "target": "a728ebb0f1f01ffe125651ff01b3f83fa119e5816cef73a62216b28bb36c2306",
+      "result_snapshot": "versions/1865-09-after.json",
+      "result_sha256": "3d941f5fa02993682470ab180dfca5c1b14e4444b77f83a68916270c5813d959"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "官名、日付、晴れ、次の四日条を照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1865-10-before.json",
+      "target": "3d941f5fa02993682470ab180dfca5c1b14e4444b77f83a68916270c5813d959",
+      "result_snapshot": "versions/1865-10-after.json",
+      "result_sha256": "3d941f5fa02993682470ab180dfca5c1b14e4444b77f83a68916270c5813d959"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 15762,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "697コマ右4頁7列。「鶴岳」の傍訓「ガヲカ」を実見。同じ表記の第1852話底本15674列の傍訓「ツルガヲカ」を照合し、「つるがおか」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 15762,
+      "canvas": 697,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "3d941f5fa02993682470ab180dfca5c1b14e4444b77f83a68916270c5813d959",
+  "image": {
+    "file": "1865-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の一切経会の記事に添える、静かな木の台（想像図）",
+    "alt": "柱のある板の間に低い木の台があり、横から差す光が台と床の半分を照らしている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      697
+    ],
+    "scan_sha256": {
+      "697": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00"
+    },
+    "evidence_file": "1865-facsimile-review.md",
+    "evidence_sha256": "e5e399b365dcaf16e6d560d0ba8636e61bd1ffe45d4813592a6b0f111c7173e6",
+    "findings": "697右6〜8列の三月小・癸丑・一切經會・御參を確認。 697コマ右4頁7列。「鶴岳」の傍訓「ガヲカ」を実見。同じ表記の第1852話底本15674列の傍訓「ツルガヲカ」を照合し、「つるがおか」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d688367230903f566e1178c4dd66fbca291cb882b69e4bfef6ca414e17d4f58b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

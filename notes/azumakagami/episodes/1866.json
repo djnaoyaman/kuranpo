@@ -1,0 +1,256 @@
+{
+  "number": 1866,
+  "title": "城長茂が吉野で討たれたとの知らせ",
+  "sections": [
+    {
+      "date": "三月四日",
+      "heading": "三月四日",
+      "weather": "甲寅",
+      "source_start": 15764,
+      "source_end": 15767,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "四日。京都の<ruby>飛脚<rt>ひきゃく</rt></ruby>が着いた。",
+          "source_ids": [
+            15764
+          ],
+          "source_spans": [
+            {
+              "source_id": 15764,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "先月二十二日、城四郎長茂と一味の新津四郎らが吉野の奥で討たれた。長茂はこれに先立って出家していた。",
+          "source_ids": [
+            15764,
+            15765,
+            15766
+          ],
+          "source_spans": [
+            {
+              "source_id": 15764,
+              "start": 12,
+              "end": 21
+            },
+            {
+              "source_id": 15765,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 15766,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "同月二十五日には、長茂と一味四人の首が大通りを引き回されたという。",
+          "source_ids": [
+            15766,
+            15767
+          ],
+          "source_spans": [
+            {
+              "source_id": 15766,
+              "start": 6,
+              "end": 23
+            },
+            {
+              "source_id": 15767,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "飛脚到着は三月四日。討たれたのは前月二十二日。首を引き回したのは同月二十五日。",
+    "日付は三月四日、刊本の干支は<ruby>甲寅<rt>きのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697\">底本697コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "城長茂が吉野で討たれたとの知らせ",
+  "date_label_html": "建仁元年（一二〇一）三月四日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年三月四日",
+  "date_label": "建仁元年（一二〇一）三月四日",
+  "summary": "京からの飛脚が、吉野で長茂らが討たれたことを伝える。",
+  "source_start": 15764,
+  "source_end": 15767,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "697右9〜12列で飛脚、二つの日、奥、出家、四人首を照合。 697コマ右4頁9列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。",
+      "target_snapshot": "versions/1866-01-before.json",
+      "target": "443cb1858d883611523a80a73ce6c951a26042a7eeb2e8b7c2cff74486b898d3",
+      "result_snapshot": "versions/1866-01-after.json",
+      "result_sha256": "443cb1858d883611523a80a73ce6c951a26042a7eeb2e8b7c2cff74486b898d3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "飛脚到着と討伐と首を引き回した日を三段に分けた。",
+      "target_snapshot": "versions/1866-02-before.json",
+      "target": "443cb1858d883611523a80a73ce6c951a26042a7eeb2e8b7c2cff74486b898d3",
+      "result_snapshot": "versions/1866-02-after.json",
+      "result_sha256": "9069a86a6111ebf2862861acd24ab2e0d107bca94102d54825016698dc625dd1"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "長茂と新津四郎以下を名指した。",
+      "target_snapshot": "versions/1866-03-before.json",
+      "target": "9069a86a6111ebf2862861acd24ab2e0d107bca94102d54825016698dc625dd1",
+      "result_snapshot": "versions/1866-03-after.json",
+      "result_sha256": "9069a86a6111ebf2862861acd24ab2e0d107bca94102d54825016698dc625dd1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "討死地は吉野の奥とした。",
+      "target_snapshot": "versions/1866-04-before.json",
+      "target": "9069a86a6111ebf2862861acd24ab2e0d107bca94102d54825016698dc625dd1",
+      "result_snapshot": "versions/1866-04-after.json",
+      "result_sha256": "cc487b66ae574146d09ed00549cf4dcd2079da521d27c3398d63c519e97add22"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "出家は討死以前。",
+      "target_snapshot": "versions/1866-05-before.json",
+      "target": "cc487b66ae574146d09ed00549cf4dcd2079da521d27c3398d63c519e97add22",
+      "result_snapshot": "versions/1866-05-after.json",
+      "result_sha256": "cc487b66ae574146d09ed00549cf4dcd2079da521d27c3398d63c519e97add22"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "首は底本の長茂并伴黨四人の言い回しを保つ。",
+      "target_snapshot": "versions/1866-06-before.json",
+      "target": "cc487b66ae574146d09ed00549cf4dcd2079da521d27c3398d63c519e97add22",
+      "result_snapshot": "versions/1866-06-after.json",
+      "result_sha256": "f2916e58ce31ea4866cf6f393000183366f6b167463c36fc44f0d6e8585e1fd3"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月の異同を注で読者に返した。",
+      "target_snapshot": "versions/1866-07-before.json",
+      "target": "f2916e58ce31ea4866cf6f393000183366f6b167463c36fc44f0d6e8585e1fd3",
+      "result_snapshot": "versions/1866-07-after.json",
+      "result_sha256": "754f10f79c17665d454a31087b817f079e327ea3ff779147d14489242b802e05"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しの知らせで出典の語りを示した。 p-01「飛脚」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1866-08-before.json",
+      "target": "754f10f79c17665d454a31087b817f079e327ea3ff779147d14489242b802e05",
+      "result_snapshot": "versions/1866-08-after.json",
+      "result_sha256": "667ada704fd70cc65805d9cd8efeae90a8007e3de5302861033618764471f43e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "名前の読みは実証済みの範囲に限った。 底本15764の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1866-09-before.json",
+      "target": "667ada704fd70cc65805d9cd8efeae90a8007e3de5302861033618764471f43e",
+      "result_snapshot": "versions/1866-09-after.json",
+      "result_sha256": "c6c605ce45247e1497ec1a3cc0d9a6cc5a27649b352dc88a6f08067ba1099ffb"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三日付、二名、四人、次の地震との境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1866-10-before.json",
+      "target": "c6c605ce45247e1497ec1a3cc0d9a6cc5a27649b352dc88a6f08067ba1099ffb",
+      "result_snapshot": "versions/1866-10-after.json",
+      "result_sha256": "c6c605ce45247e1497ec1a3cc0d9a6cc5a27649b352dc88a6f08067ba1099ffb"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 15764,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "697コマ右4頁9列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 15764,
+      "canvas": 697,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c6c605ce45247e1497ec1a3cc0d9a6cc5a27649b352dc88a6f08067ba1099ffb",
+  "image": {
+    "file": "1866-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "飛脚が伝えた吉野の奥に添える、峰々（想像図）",
+    "alt": "緑と藍色の峰が重なり、細長い谷に淡い霧がたまっている。",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      697
+    ],
+    "scan_sha256": {
+      "697": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00"
+    },
+    "evidence_file": "1866-facsimile-review.md",
+    "evidence_sha256": "8c11e4215c43b8054490f68df85831a8dee7685d1137603a1ed8f94a52515e47",
+    "findings": "697右9〜12列で飛脚、二つの日、奥、出家、四人首を照合。 697コマ右4頁9列。「飛脚」の傍訓「ヒキヤク」を実見し、「ひきゃく」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "fb588f9a25357bebb7bc9486708da5bd83d46ac6cc0febc77815f242605d0ee6",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

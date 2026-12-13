@@ -1,0 +1,264 @@
+{
+  "number": 1864,
+  "title": "建仁への改元を告げる詔書が届く",
+  "sections": [
+    {
+      "date": "二月二十二日",
+      "heading": "二月二十二日",
+      "weather": "癸卯",
+      "source_start": 15758,
+      "source_end": 15760,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十二日。曇りで、南風が強かった。",
+          "source_ids": [
+            15758
+          ],
+          "source_spans": [
+            {
+              "source_id": 15758,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "今日、<ruby>改元<rt>かいげん</rt></ruby>の詔書が届いた。先の十三日に、正治三年を建仁元年としたという。",
+          "source_ids": [
+            15758,
+            15759
+          ],
+          "source_spans": [
+            {
+              "source_id": 15758,
+              "start": 12,
+              "end": 22
+            },
+            {
+              "source_id": 15759,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "大夫属入道がその書を御所へ持参した。すぐに施行するよう仰せがあった。",
+          "source_ids": [
+            15759,
+            15760
+          ],
+          "source_spans": [
+            {
+              "source_id": 15759,
+              "start": 19,
+              "end": 26
+            },
+            {
+              "source_id": 15760,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "改元は二月十三日で、巻頭15721の年記の割書にも見える。詔書が到着し、施行が指示されたのは、この二月二十二日。",
+    "日付は二月二十二日、刊本の干支は<ruby>癸卯<rt>みずのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697\">底本697コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "建仁への改元を告げる詔書が届く",
+  "date_label_html": "建仁元年（一二〇一）二月二十二日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁元年二月二十二日",
+  "date_label": "建仁元年（一二〇一）二月二十二日",
+  "summary": "正治三年を建仁元年とする詔書が届き、御所で直ちに施行するよう指示が出る。",
+  "source_start": 15758,
+  "source_end": 15760,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "697右3〜5列の廿二日・去十三日・詔書持参を確認。巻頭695左の割書と照合。 697コマ右4頁3列。「改元」の傍訓「カイゲン」を実見し、「かいげん」を採用。",
+      "target_snapshot": "versions/1864-01-before.json",
+      "target": "663612f440304b43badefdddd6118d36a73b11f6da98b53fe86087cc412884e0",
+      "result_snapshot": "versions/1864-01-after.json",
+      "result_sha256": "663612f440304b43badefdddd6118d36a73b11f6da98b53fe86087cc412884e0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "天候、改元報告、持参と施行指示の三段にした。",
+      "target_snapshot": "versions/1864-02-before.json",
+      "target": "663612f440304b43badefdddd6118d36a73b11f6da98b53fe86087cc412884e0",
+      "result_snapshot": "versions/1864-02-after.json",
+      "result_sha256": "e61a701f3d45dfb36d081d52986a6aab74d24d994fb29bb48b8e821d2e04aeb3"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "詔書の到着と元号の発効を別の日にした。",
+      "target_snapshot": "versions/1864-03-before.json",
+      "target": "e61a701f3d45dfb36d081d52986a6aab74d24d994fb29bb48b8e821d2e04aeb3",
+      "result_snapshot": "versions/1864-03-after.json",
+      "result_sha256": "e61a701f3d45dfb36d081d52986a6aab74d24d994fb29bb48b8e821d2e04aeb3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "建仁元年と正治三年の関係を示した。",
+      "target_snapshot": "versions/1864-04-before.json",
+      "target": "e61a701f3d45dfb36d081d52986a6aab74d24d994fb29bb48b8e821d2e04aeb3",
+      "result_snapshot": "versions/1864-04-after.json",
+      "result_sha256": "13d681e477f0f6935a8de08670a7a800c735394491d67b4ab9f7bfb0fbd8da64"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大夫属入道は書を持参した者。",
+      "target_snapshot": "versions/1864-05-before.json",
+      "target": "13d681e477f0f6935a8de08670a7a800c735394491d67b4ab9f7bfb0fbd8da64",
+      "result_snapshot": "versions/1864-05-after.json",
+      "result_sha256": "13d681e477f0f6935a8de08670a7a800c735394491d67b4ab9f7bfb0fbd8da64"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "即施行を指示の内容として訳し、履行した時点を推測しない。",
+      "target_snapshot": "versions/1864-06-before.json",
+      "target": "13d681e477f0f6935a8de08670a7a800c735394491d67b4ab9f7bfb0fbd8da64",
+      "result_snapshot": "versions/1864-06-after.json",
+      "result_sha256": "5334e304ed92a8d3563e70b25a011615d3f14cda703b01a0f580f72bd80953b4"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "巻頭の改元日とそろえた読者注を付けた。",
+      "target_snapshot": "versions/1864-07-before.json",
+      "target": "5334e304ed92a8d3563e70b25a011615d3f14cda703b01a0f580f72bd80953b4",
+      "result_snapshot": "versions/1864-07-after.json",
+      "result_sha256": "7b399eea882abbc721eea60e60339e302ab54fee009d4a8ba8ef27ad47be135d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "見出しで改元自体の日と詔書到着日を区別。 p-02「改元」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1864-08-before.json",
+      "target": "7b399eea882abbc721eea60e60339e302ab54fee009d4a8ba8ef27ad47be135d",
+      "result_snapshot": "versions/1864-08-after.json",
+      "result_sha256": "8f1dfa5e6abd00a3d8e00bde19c4aa37a207e5008675cee3558b3d3fbc40c29c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大夫属入道への読みを新たに確定しない。 底本15758の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1864-09-before.json",
+      "target": "8f1dfa5e6abd00a3d8e00bde19c4aa37a207e5008675cee3558b3d3fbc40c29c",
+      "result_snapshot": "versions/1864-09-after.json",
+      "result_sha256": "43094b208299d67b4abbb1641bf40338b46643cc14f49a46486da6b265962825"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "南風、二つの日付、二つの元号、次の三月小との境界を照合。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1864-10-before.json",
+      "target": "43094b208299d67b4abbb1641bf40338b46643cc14f49a46486da6b265962825",
+      "result_snapshot": "versions/1864-10-after.json",
+      "result_sha256": "43094b208299d67b4abbb1641bf40338b46643cc14f49a46486da6b265962825"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "改元",
+      "reading": "かいげん",
+      "source_id": 15758,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "697コマ右4頁3列。「改元」の傍訓「カイゲン」を実見し、「かいげん」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "癸卯",
+      "reading": "みずのとう",
+      "source_id": 15758,
+      "canvas": 697,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "大夫属入道",
+      "reading": null,
+      "source_id": 15759,
+      "canvas": 697,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/697",
+      "source_snapshot": "references/697.jpg",
+      "source_sha256": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00",
+      "checked_at": "2026-12-12",
+      "reading_basis": "役と呼び名は記載の表記を残す。",
+      "status": "held",
+      "locations": "p-03"
+    }
+  ],
+  "final_manuscript_sha256": "43094b208299d67b4abbb1641bf40338b46643cc14f49a46486da6b265962825",
+  "image": {
+    "file": "1864-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "改元の知らせが届いた日の強い南風（想像図）",
+    "alt": "暗めの雲の下、手前の乾いた背の高い草が同じ方向になびいている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      697
+    ],
+    "scan_sha256": {
+      "697": "a9cecb60634667f884a28d74f13e45935b16454b35bf0537854539ed24daaf00"
+    },
+    "evidence_file": "1864-facsimile-review.md",
+    "evidence_sha256": "f0ffff90c2ef840edb8308ed0290049b148691b1a4046e7123872a569cb6781d",
+    "findings": "697右3〜5列の廿二日・去十三日・詔書持参を確認。巻頭695左の割書と照合。 697コマ右4頁3列。「改元」の傍訓「カイゲン」を実見し、「かいげん」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d688367230903f566e1178c4dd66fbca291cb882b69e4bfef6ca414e17d4f58b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

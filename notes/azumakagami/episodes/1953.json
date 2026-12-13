@@ -1,0 +1,281 @@
+{
+  "number": 1953,
+  "title": "忠常の邸で小笠懸をし、懸物を分ける",
+  "sections": [
+    {
+      "date": "九月二十九日",
+      "heading": "九月二十九日",
+      "weather": "庚午",
+      "source_start": 16190,
+      "source_end": 16193,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十九日。将軍頼家がようやく鎌倉へ帰った。この日、新田四郎忠常の邸へ出向き、終日、<ruby>小笠懸<rt>こがさがけ</rt></ruby>があった。",
+          "source_ids": [
+            16190,
+            16191
+          ],
+          "source_spans": [
+            {
+              "source_id": 16190,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16191,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "忠常は<ruby>懸物<rt>かけもの</rt></ruby>を差し出した。刊本はここに「十物百」と記す。この懸物の十のうち九は、幸氏、重隆、重朝、胤長、能成、<ruby>行光<rt>ゆきみつ</rt></ruby>らに、矢の数に応じて与えられた。",
+          "source_ids": [
+            16191,
+            16192,
+            16193
+          ],
+          "source_spans": [
+            {
+              "source_id": 16191,
+              "start": 16,
+              "end": 22
+            },
+            {
+              "source_id": 16192,
+              "start": 0,
+              "end": 27
+            },
+            {
+              "source_id": 16193,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「十物百」は切れ方と数量を確定せず、またぐ二列の刻字を続けて引用した。「十之九」は別に明記された割合。次の十月三日にも駿河からの帰着が記される。",
+    "日付は九月二十九日、刊本の干支は<ruby>庚午<rt>かのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/715\">底本715コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "忠常の邸で<ruby>小笠懸<rt>こがさがけ</rt></ruby>をし、<ruby>懸物<rt>かけもの</rt></ruby>を分ける",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）九月二十九日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年九月二十九日",
+  "date_label": "建仁二年（一二〇二）九月二十九日",
+  "summary": "頼家が鎌倉へ戻り、忠常の邸で終日、小笠懸が行われる。",
+  "source_start": 16190,
+  "source_end": 16193,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "715右40頁3〜6列で庚午、漸、鎌倉、新田四郎忠常、小笠懸、懸物十物百、十之九、六名、箭数を確認。",
+      "target_snapshot": "versions/1953-01-before.json",
+      "target": "bfa8833db744d059985cfd565b0160d24e34912de9e71a992f6a517c2a768104",
+      "result_snapshot": "versions/1953-01-after.json",
+      "result_sha256": "bfa8833db744d059985cfd565b0160d24e34912de9e71a992f6a517c2a768104"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "移動と競技、懸物とその分け方を二段。",
+      "target_snapshot": "versions/1953-02-before.json",
+      "target": "bfa8833db744d059985cfd565b0160d24e34912de9e71a992f6a517c2a768104",
+      "result_snapshot": "versions/1953-02-after.json",
+      "result_sha256": "98f27d4d50858b06553e438325feade99eeecf141dd217b54d14ec82f3006a39"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九月二十九日の帰着は十月三日の記述と区別。",
+      "target_snapshot": "versions/1953-03-before.json",
+      "target": "98f27d4d50858b06553e438325feade99eeecf141dd217b54d14ec82f3006a39",
+      "result_snapshot": "versions/1953-03-after.json",
+      "result_sha256": "98f27d4d50858b06553e438325feade99eeecf141dd217b54d14ec82f3006a39"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "邸に来た将軍と、懸物を献じた忠常を分けた。",
+      "target_snapshot": "versions/1953-04-before.json",
+      "target": "98f27d4d50858b06553e438325feade99eeecf141dd217b54d14ec82f3006a39",
+      "result_snapshot": "versions/1953-04-after.json",
+      "result_sha256": "77ee83789150c62d045459023e497ad16fe4afeb56e84b9ae182ae45ab8967e9"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十物百・十之九・六名をそれぞれ残した。",
+      "target_snapshot": "versions/1953-05-before.json",
+      "target": "77ee83789150c62d045459023e497ad16fe4afeb56e84b9ae182ae45ab8967e9",
+      "result_snapshot": "versions/1953-05-after.json",
+      "result_sha256": "77ee83789150c62d045459023e497ad16fe4afeb56e84b9ae182ae45ab8967e9"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "競技の一日から懸物へ移る。",
+      "target_snapshot": "versions/1953-06-before.json",
+      "target": "77ee83789150c62d045459023e497ad16fe4afeb56e84b9ae182ae45ab8967e9",
+      "result_snapshot": "versions/1953-06-after.json",
+      "result_sha256": "239a52205f3d265bbe783e6e82c958c1170d8be5f125b8ae903282fbae4e64bd"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "難しい数量は文字で示す。",
+      "target_snapshot": "versions/1953-07-before.json",
+      "target": "239a52205f3d265bbe783e6e82c958c1170d8be5f125b8ae903282fbae4e64bd",
+      "result_snapshot": "versions/1953-07-after.json",
+      "result_sha256": "f7ae5151bfd30366f5c619bd68ccb7a295cf76b42e8fc89e77f1decb7cb2597a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に忠常の邸と褒賞。",
+      "target_snapshot": "versions/1953-08-before.json",
+      "target": "f7ae5151bfd30366f5c619bd68ccb7a295cf76b42e8fc89e77f1decb7cb2597a",
+      "result_snapshot": "versions/1953-08-after.json",
+      "result_sha256": "daa66d0bfde9dc784d6b89e76aa16af16e4e387f123c2fff68a0cce21c6a7c2f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "小笠懸、懸物、行光の傍訓を確認。",
+      "target_snapshot": "versions/1953-09-before.json",
+      "target": "daa66d0bfde9dc784d6b89e76aa16af16e4e387f123c2fff68a0cce21c6a7c2f",
+      "result_snapshot": "versions/1953-09-after.json",
+      "result_sha256": "1484437c64ad7740d7cf77cd4d8d0f2c9ff9ae21f97ff8ad2eb29f3ac02b1200"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二列にまたがる懸物の刻字と十月大を照合。",
+      "target_snapshot": "versions/1953-10-before.json",
+      "target": "1484437c64ad7740d7cf77cd4d8d0f2c9ff9ae21f97ff8ad2eb29f3ac02b1200",
+      "result_snapshot": "versions/1953-10-after.json",
+      "result_sha256": "1484437c64ad7740d7cf77cd4d8d0f2c9ff9ae21f97ff8ad2eb29f3ac02b1200"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "小笠懸",
+      "reading": "こがさがけ",
+      "source_id": 16191,
+      "canvas": 715,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/715",
+      "source_snapshot": "references/715.jpg",
+      "source_sha256": "586ace6e371868f17d6b456cbf37f8a131e93f1246b172f6a5ca4fe76f7939ea",
+      "checked_at": "2026-12-12",
+      "reading_basis": "715右40頁4列の傍訓コガサガケ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "懸物",
+      "reading": "かけもの",
+      "source_id": 16191,
+      "canvas": 715,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/715",
+      "source_snapshot": "references/715.jpg",
+      "source_sha256": "586ace6e371868f17d6b456cbf37f8a131e93f1246b172f6a5ca4fe76f7939ea",
+      "checked_at": "2026-12-12",
+      "reading_basis": "715右40頁4列の傍訓カケモノ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "行光",
+      "reading": "ゆきみつ",
+      "source_id": 16193,
+      "canvas": 715,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/715",
+      "source_snapshot": "references/715.jpg",
+      "source_sha256": "586ace6e371868f17d6b456cbf37f8a131e93f1246b172f6a5ca4fe76f7939ea",
+      "checked_at": "2026-12-12",
+      "reading_basis": "715右40頁6列の傍訓ユキミツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16190,
+      "canvas": 715,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚午",
+      "reading": "かのえうま",
+      "source_id": 16190,
+      "canvas": 715,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "1484437c64ad7740d7cf77cd4d8d0f2c9ff9ae21f97ff8ad2eb29f3ac02b1200",
+  "image": {
+    "file": "1953-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "忠常が出した懸物に添える、折り重ねた布（想像図）",
+    "alt": "木の台に生成りや淡い藍の布が折りたたまれて並ぶ。",
+    "focus_y": 0.75
+  },
+  "scan_verification": {
+    "scans": [
+      715
+    ],
+    "scan_sha256": {
+      "715": "586ace6e371868f17d6b456cbf37f8a131e93f1246b172f6a5ca4fe76f7939ea"
+    },
+    "evidence_file": "1953-facsimile-review.md",
+    "evidence_sha256": "6dc8e5e98629a1ca80a287973fde57925e3680c27369c2a2b9f04465416e62de",
+    "findings": "715右40頁3〜6列で庚午、漸、鎌倉、新田四郎忠常、小笠懸、懸物十物百、十之九、六名、箭数を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "5f0ae37112e730077b681ef586307c89b22bb56969eb8a6379d3435619e69963",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

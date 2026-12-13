@@ -1,0 +1,237 @@
+{
+  "number": 1935,
+  "title": "頼家が狩りのために伊豆へ出発する",
+  "sections": [
+    {
+      "date": "七月十七日",
+      "heading": "七月十七日",
+      "weather": "己未",
+      "source_start": 16126,
+      "source_end": 16127,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十七日。晴れ。頼家は狩りのため、伊豆国へ出発した。",
+          "source_ids": [
+            16126
+          ],
+          "source_spans": [
+            {
+              "source_id": 16126,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "北条五郎が供をした。また鶴岡では<ruby>祈祷<rt>きとう</rt></ruby>が始まったという。",
+          "source_ids": [
+            16127
+          ],
+          "source_spans": [
+            {
+              "source_id": 16127,
+              "start": 0,
+              "end": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は北条五郎について「候」とし、比較欄の「催」と区別した。狩りの支度と鶴岡での祈祷を因果で結ばない。",
+    "日付は七月十七日、刊本の干支は<ruby>己未<rt>つちのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712\">底本712コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家が狩りのために伊豆へ出発する",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）七月十七日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年七月十七日",
+  "date_label": "建仁二年（一二〇二）七月十七日",
+  "summary": "伊豆へ狩りに出た頼家には、北条五郎が従う。鶴岡では祈祷が始まる。",
+  "source_start": 16126,
+  "source_end": 16127,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "712右34頁11〜12列で己未霽、狩獵、伊豆國、北条五郎、候、鶴岳の祈祷を確認。",
+      "target_snapshot": "versions/1935-01-before.json",
+      "target": "b7a3baa48400608219ae9cdde9310111a23d7ec04628e99da4a4a9c55d01c63f",
+      "result_snapshot": "versions/1935-01-after.json",
+      "result_sha256": "b7a3baa48400608219ae9cdde9310111a23d7ec04628e99da4a4a9c55d01c63f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "出発と供・別地点の祈祷を分けた。",
+      "target_snapshot": "versions/1935-02-before.json",
+      "target": "b7a3baa48400608219ae9cdde9310111a23d7ec04628e99da4a4a9c55d01c63f",
+      "result_snapshot": "versions/1935-02-after.json",
+      "result_sha256": "693c7bdcee7916c7b8dea0fc8e263aa309824cd901c44ea1ca51d3d4de9232fe"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十七日、晴れ。",
+      "target_snapshot": "versions/1935-03-before.json",
+      "target": "693c7bdcee7916c7b8dea0fc8e263aa309824cd901c44ea1ca51d3d4de9232fe",
+      "result_snapshot": "versions/1935-03-after.json",
+      "result_sha256": "693c7bdcee7916c7b8dea0fc8e263aa309824cd901c44ea1ca51d3d4de9232fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "狩りに出るのは頼家、供は北条五郎。",
+      "target_snapshot": "versions/1935-04-before.json",
+      "target": "693c7bdcee7916c7b8dea0fc8e263aa309824cd901c44ea1ca51d3d4de9232fe",
+      "result_snapshot": "versions/1935-04-after.json",
+      "result_sha256": "d9580b48138ec1791076c9845293b5f0d94c6bbaa478ede87965461a93555079"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈祷の担当者も場所の細部も加えない。",
+      "target_snapshot": "versions/1935-05-before.json",
+      "target": "d9580b48138ec1791076c9845293b5f0d94c6bbaa478ede87965461a93555079",
+      "result_snapshot": "versions/1935-05-after.json",
+      "result_sha256": "d9580b48138ec1791076c9845293b5f0d94c6bbaa478ede87965461a93555079"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "また、で祈祷を別件と示した。",
+      "target_snapshot": "versions/1935-06-before.json",
+      "target": "d9580b48138ec1791076c9845293b5f0d94c6bbaa478ede87965461a93555079",
+      "result_snapshot": "versions/1935-06-after.json",
+      "result_sha256": "97682b38e72ac21c82ca9533f6b3e6999ce1a245975e66fdff8d79c2a969bb83"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "候の異文を注に分けた。",
+      "target_snapshot": "versions/1935-07-before.json",
+      "target": "97682b38e72ac21c82ca9533f6b3e6999ce1a245975e66fdff8d79c2a969bb83",
+      "result_snapshot": "versions/1935-07-after.json",
+      "result_sha256": "ba9e95a5294a251a7fb26aa07f6faf84d0a1c28e0c8e7a6980179ca19f0edc45"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は出発の目的。",
+      "target_snapshot": "versions/1935-08-before.json",
+      "target": "ba9e95a5294a251a7fb26aa07f6faf84d0a1c28e0c8e7a6980179ca19f0edc45",
+      "result_snapshot": "versions/1935-08-after.json",
+      "result_sha256": "1c364ba12fa309f5a606479d581fcbbf1e9a968b4f2f32c51c2ed3edc6c35c1f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈祷の傍訓キタウを確認。",
+      "target_snapshot": "versions/1935-09-before.json",
+      "target": "1c364ba12fa309f5a606479d581fcbbf1e9a968b4f2f32c51c2ed3edc6c35c1f",
+      "result_snapshot": "versions/1935-09-after.json",
+      "result_sha256": "ece7e30fbb8e6ac708b3508e0097e4bf431129eae6165c435bbbfcfd0a1a2d2a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "次頁二十三日は帰着の日と区別した。",
+      "target_snapshot": "versions/1935-10-before.json",
+      "target": "ece7e30fbb8e6ac708b3508e0097e4bf431129eae6165c435bbbfcfd0a1a2d2a",
+      "result_snapshot": "versions/1935-10-after.json",
+      "result_sha256": "ece7e30fbb8e6ac708b3508e0097e4bf431129eae6165c435bbbfcfd0a1a2d2a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "祈祷",
+      "reading": "きとう",
+      "source_id": 16127,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712",
+      "source_snapshot": "references/712.jpg",
+      "source_sha256": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "712右34頁12列の傍訓キタウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16126,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 16126,
+      "canvas": 712,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ece7e30fbb8e6ac708b3508e0097e4bf431129eae6165c435bbbfcfd0a1a2d2a",
+  "image": {
+    "file": "1935-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡で祈祷が始まった記事に添える、木の社（想像図）",
+    "alt": "木の柱の向こうの庭に小さな社があり、手前に木の台が見える。",
+    "focus_y": 0.57
+  },
+  "scan_verification": {
+    "scans": [
+      712
+    ],
+    "scan_sha256": {
+      "712": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e"
+    },
+    "evidence_file": "1935-facsimile-review.md",
+    "evidence_sha256": "9fa56b647eefa071e7a6da032522f06545931874814302b926ca57071f6653c3",
+    "findings": "712右34頁11〜12列で己未霽、狩獵、伊豆國、北条五郎、候、鶴岳の祈祷を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d2a0f6a64dd59b48162694993347984fcf3ed7f80aa9faa3979222be42a9dfeb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

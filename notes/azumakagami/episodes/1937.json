@@ -1,0 +1,269 @@
+{
+  "number": 1937,
+  "title": "蹴鞠は百二十と四百五十",
+  "sections": [
+    {
+      "date": "七月二十九日",
+      "heading": "七月二十九日",
+      "weather": "辛未",
+      "source_start": 16129,
+      "source_end": 16130,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十九日。蹴鞠があった。北条五郎、<ruby>紀内<rt>きない</rt></ruby>、<ruby>比企<rt>ひき</rt></ruby>弥四郎、肥田八郎、源性、<ruby>義印<rt>ぎいん</rt></ruby>らが加わった。",
+          "source_ids": [
+            16129,
+            16130
+          ],
+          "source_spans": [
+            {
+              "source_id": 16129,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16130,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "鞠の数は百二十と四百五十だった。",
+          "source_ids": [
+            16130
+          ],
+          "source_spans": [
+            {
+              "source_id": 16130,
+              "start": 14,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "二つの数は参加人数と区別した。「紀内」はこの条の表記。",
+    "日付は七月二十九日、刊本の干支は<ruby>辛未<rt>かのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712\">底本712コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "蹴鞠は百二十と四百五十",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）七月二十九日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年七月二十九日",
+  "date_label": "建仁二年（一二〇二）七月二十九日",
+  "summary": "北条五郎、紀内、比企弥四郎らが蹴鞠に加わる。",
+  "source_start": 16129,
+  "source_end": 16130,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "712左35頁2〜3列で辛未、六名、員百廿・四百五十を照合。",
+      "target_snapshot": "versions/1937-01-before.json",
+      "target": "d40771f94e963acd9fa1bea24f5014aa0ca56b38586964936ed433b8e5b7191b",
+      "result_snapshot": "versions/1937-01-after.json",
+      "result_sha256": "d40771f94e963acd9fa1bea24f5014aa0ca56b38586964936ed433b8e5b7191b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参加者と鞠の数を二段にした。",
+      "target_snapshot": "versions/1937-02-before.json",
+      "target": "d40771f94e963acd9fa1bea24f5014aa0ca56b38586964936ed433b8e5b7191b",
+      "result_snapshot": "versions/1937-02-after.json",
+      "result_sha256": "8a7231547a2deb68a3ec5eb3f1b821a554da451be5d792c62e74e926a7c42b3e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二十九日の一日条。",
+      "target_snapshot": "versions/1937-03-before.json",
+      "target": "8a7231547a2deb68a3ec5eb3f1b821a554da451be5d792c62e74e926a7c42b3e",
+      "result_snapshot": "versions/1937-03-after.json",
+      "result_sha256": "8a7231547a2deb68a3ec5eb3f1b821a554da451be5d792c62e74e926a7c42b3e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「紀内」や「肥田八郎」に名を補わない。",
+      "target_snapshot": "versions/1937-04-before.json",
+      "target": "8a7231547a2deb68a3ec5eb3f1b821a554da451be5d792c62e74e926a7c42b3e",
+      "result_snapshot": "versions/1937-04-after.json",
+      "result_sha256": "d2e1b091ef02d1f1c2999a362cf17aab08cfdf55456e096edaecda3f2f172b46"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "人数と鞠の二つの数を区別した。",
+      "target_snapshot": "versions/1937-05-before.json",
+      "target": "d2e1b091ef02d1f1c2999a362cf17aab08cfdf55456e096edaecda3f2f172b46",
+      "result_snapshot": "versions/1937-05-after.json",
+      "result_sha256": "d2e1b091ef02d1f1c2999a362cf17aab08cfdf55456e096edaecda3f2f172b46"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "列挙のあとで二つの数を読めるようにした。",
+      "target_snapshot": "versions/1937-06-before.json",
+      "target": "d2e1b091ef02d1f1c2999a362cf17aab08cfdf55456e096edaecda3f2f172b46",
+      "result_snapshot": "versions/1937-06-after.json",
+      "result_sha256": "1a9635127c67c66e0853e6c4b339bafc27a6234d21aacd157efaf9ef51b07880"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "紀内の表記に触れた。",
+      "target_snapshot": "versions/1937-07-before.json",
+      "target": "1a9635127c67c66e0853e6c4b339bafc27a6234d21aacd157efaf9ef51b07880",
+      "result_snapshot": "versions/1937-07-after.json",
+      "result_sha256": "b66cea1562bd1fb8f6f7ee1c2cdde252d66d0c3bdfb2489e03374db9d43ebe73"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は原文の二つの数を示す。",
+      "target_snapshot": "versions/1937-08-before.json",
+      "target": "b66cea1562bd1fb8f6f7ee1c2cdde252d66d0c3bdfb2489e03374db9d43ebe73",
+      "result_snapshot": "versions/1937-08-after.json",
+      "result_sha256": "98392e3a33dc003725a4cb6b71430614409e676327dc23b1b82b0e5a48180094"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "紀内、比企、義印の傍訓を照合。",
+      "target_snapshot": "versions/1937-09-before.json",
+      "target": "98392e3a33dc003725a4cb6b71430614409e676327dc23b1b82b0e5a48180094",
+      "result_snapshot": "versions/1937-09-after.json",
+      "result_sha256": "ca48763908cbe3864917d550b4223e0c49961b25999902fc3f0d656316d77c3d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "名前の跨列と後続八月大を確認。",
+      "target_snapshot": "versions/1937-10-before.json",
+      "target": "ca48763908cbe3864917d550b4223e0c49961b25999902fc3f0d656316d77c3d",
+      "result_snapshot": "versions/1937-10-after.json",
+      "result_sha256": "ca48763908cbe3864917d550b4223e0c49961b25999902fc3f0d656316d77c3d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "紀内",
+      "reading": "きない",
+      "source_id": 16129,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712",
+      "source_snapshot": "references/712.jpg",
+      "source_sha256": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "712左35頁2列の傍訓キナイ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "比企",
+      "reading": "ひき",
+      "source_id": 16129,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712",
+      "source_snapshot": "references/712.jpg",
+      "source_sha256": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "712左35頁2列の傍訓ヒキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義印",
+      "reading": "ぎいん",
+      "source_id": 16130,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712",
+      "source_snapshot": "references/712.jpg",
+      "source_sha256": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "712左35頁3列の傍訓キイン。濁点は同巻16017のギインを参照。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16129,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛未",
+      "reading": "かのとひつじ",
+      "source_id": 16129,
+      "canvas": 712,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ca48763908cbe3864917d550b4223e0c49961b25999902fc3f0d656316d77c3d",
+  "image": {
+    "file": "1937-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "木陰の庭で鞠を蹴り上げる人々（想像図）",
+    "alt": "木陰の庭で六人が輪になり、一人が足を上げ、淡い色の鞠が宙に浮かぶ。",
+    "focus_y": 0.52
+  },
+  "scan_verification": {
+    "scans": [
+      712
+    ],
+    "scan_sha256": {
+      "712": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e"
+    },
+    "evidence_file": "1937-facsimile-review.md",
+    "evidence_sha256": "3752211310a03a41ff8a9dbdd12b13606aaaffa79afb7ac16ec133351ca47ba6",
+    "findings": "712左35頁2〜3列で辛未、六名、員百廿・四百五十を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d2a0f6a64dd59b48162694993347984fcf3ed7f80aa9faa3979222be42a9dfeb",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

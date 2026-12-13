@@ -1,0 +1,262 @@
+{
+  "number": 1955,
+  "title": "時雨のあとの紅葉の庭で蹴鞠をする",
+  "sections": [
+    {
+      "date": "十月八日",
+      "heading": "十月八日",
+      "weather": "己卯",
+      "source_start": 16196,
+      "source_end": 16198,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "八日。<ruby>時雨<rt>しぐれ</rt></ruby>が何度も降った。将軍頼家は馬に乗り、にわかに<ruby>隼人<rt>はやと</rt></ruby>入道の邸へ向かった。庭の木々の紅葉が、美しい色を添えていたからだった。",
+          "source_ids": [
+            16196,
+            16197
+          ],
+          "source_spans": [
+            {
+              "source_id": 16196,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16197,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "空が晴れてから蹴鞠があった。庭にはかなり水がたまっていて、たいそう難儀したという。",
+          "source_ids": [
+            16197,
+            16198
+          ],
+          "source_spans": [
+            {
+              "source_id": 16197,
+              "start": 15,
+              "end": 22
+            },
+            {
+              "source_id": 16198,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「御騎馬」は小字。蹴鞠の回数は記されない。",
+    "日付は十月八日、刊本の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/715\">底本715コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>時雨<rt>しぐれ</rt></ruby>のあとの紅葉の庭で蹴鞠をする",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）十月八日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年十月八日",
+  "date_label": "建仁二年（一二〇二）十月八日",
+  "summary": "隼人入道の邸で、晴れ間を待って蹴鞠をする。庭には水がたまっていた。",
+  "source_start": 16196,
+  "source_end": 16198,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "715右40頁9〜11列で己卯、時雨屡灑、御騎馬小字、俄、隼人入道、紅葉、晴、湛水を照合。",
+      "target_snapshot": "versions/1955-01-before.json",
+      "target": "e4485e7f17498c927e5f69c6251b7757f5dcc511a2d2e24ba3c454644db1498e",
+      "result_snapshot": "versions/1955-01-after.json",
+      "result_sha256": "e4485e7f17498c927e5f69c6251b7757f5dcc511a2d2e24ba3c454644db1498e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "にわかな移動と晴天後を二段にした。",
+      "target_snapshot": "versions/1955-02-before.json",
+      "target": "e4485e7f17498c927e5f69c6251b7757f5dcc511a2d2e24ba3c454644db1498e",
+      "result_snapshot": "versions/1955-02-after.json",
+      "result_sha256": "ed549a04ca819b147550d5936cbe3daa82409af240317cbc0a4eb78ad0539cd3"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "八日の時雨と晴れの順。",
+      "target_snapshot": "versions/1955-03-before.json",
+      "target": "ed549a04ca819b147550d5936cbe3daa82409af240317cbc0a4eb78ad0539cd3",
+      "result_snapshot": "versions/1955-03-after.json",
+      "result_sha256": "ed549a04ca819b147550d5936cbe3daa82409af240317cbc0a4eb78ad0539cd3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "出向いたのは頼家。",
+      "target_snapshot": "versions/1955-04-before.json",
+      "target": "ed549a04ca819b147550d5936cbe3daa82409af240317cbc0a4eb78ad0539cd3",
+      "result_snapshot": "versions/1955-04-after.json",
+      "result_sha256": "a5239ca4a4e1d1977ede8701b5c2ecdb5dab38fe66e80c10ac9bdd4926f458c1"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "水がたまっても数や中止は補わない。",
+      "target_snapshot": "versions/1955-05-before.json",
+      "target": "a5239ca4a4e1d1977ede8701b5c2ecdb5dab38fe66e80c10ac9bdd4926f458c1",
+      "result_snapshot": "versions/1955-05-after.json",
+      "result_sha256": "a5239ca4a4e1d1977ede8701b5c2ecdb5dab38fe66e80c10ac9bdd4926f458c1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "庭の色から庭の水へ、それぞれの場面を保った。",
+      "target_snapshot": "versions/1955-06-before.json",
+      "target": "a5239ca4a4e1d1977ede8701b5c2ecdb5dab38fe66e80c10ac9bdd4926f458c1",
+      "result_snapshot": "versions/1955-06-after.json",
+      "result_sha256": "43567ad024a345e485e15ebc4cf482b19e7cda6d7862c9145006ca7c68429cfe"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "御騎馬は小字と示した。",
+      "target_snapshot": "versions/1955-07-before.json",
+      "target": "43567ad024a345e485e15ebc4cf482b19e7cda6d7862c9145006ca7c68429cfe",
+      "result_snapshot": "versions/1955-07-after.json",
+      "result_sha256": "d06c257c04afe13e9b687c8816d54a13b5b84c48df8adcf538ec76ace87493f1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は紅葉の庭と時雨。",
+      "target_snapshot": "versions/1955-08-before.json",
+      "target": "d06c257c04afe13e9b687c8816d54a13b5b84c48df8adcf538ec76ace87493f1",
+      "result_snapshot": "versions/1955-08-after.json",
+      "result_sha256": "912dbcf3508cde02bdde90672fcf5c1ee97e5b481cd4287c5516dba2dc6d67d1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "時雨、隼人、紅葉の傍訓を確認。",
+      "target_snapshot": "versions/1955-09-before.json",
+      "target": "912dbcf3508cde02bdde90672fcf5c1ee97e5b481cd4287c5516dba2dc6d67d1",
+      "result_snapshot": "versions/1955-09-after.json",
+      "result_sha256": "7a818e9f481a3d7ed162e1d820675cdc3a6274f115296acfa955d8bbbf9dca49"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "廿九日の松の記事と分けた。",
+      "target_snapshot": "versions/1955-10-before.json",
+      "target": "7a818e9f481a3d7ed162e1d820675cdc3a6274f115296acfa955d8bbbf9dca49",
+      "result_snapshot": "versions/1955-10-after.json",
+      "result_sha256": "7a818e9f481a3d7ed162e1d820675cdc3a6274f115296acfa955d8bbbf9dca49"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "時雨",
+      "reading": "しぐれ",
+      "source_id": 16196,
+      "canvas": 715,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/715",
+      "source_snapshot": "references/715.jpg",
+      "source_sha256": "586ace6e371868f17d6b456cbf37f8a131e93f1246b172f6a5ca4fe76f7939ea",
+      "checked_at": "2026-12-12",
+      "reading_basis": "715右40頁9列の傍訓シグレ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "隼人",
+      "reading": "はやと",
+      "source_id": 16197,
+      "canvas": 715,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/715",
+      "source_snapshot": "references/715.jpg",
+      "source_sha256": "586ace6e371868f17d6b456cbf37f8a131e93f1246b172f6a5ca4fe76f7939ea",
+      "checked_at": "2026-12-12",
+      "reading_basis": "715右40頁10列の傍訓ハヤト。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16196,
+      "canvas": 715,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 16196,
+      "canvas": 715,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "7a818e9f481a3d7ed162e1d820675cdc3a6274f115296acfa955d8bbbf9dca49",
+  "image": {
+    "file": "1955-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "時雨のあとに蹴鞠をした、紅葉と水たまりの庭（想像図）",
+    "alt": "土の庭の浅い水たまりに紅葉が映り、そばに小さな鞠が見える。",
+    "focus_y": 0.76
+  },
+  "scan_verification": {
+    "scans": [
+      715
+    ],
+    "scan_sha256": {
+      "715": "586ace6e371868f17d6b456cbf37f8a131e93f1246b172f6a5ca4fe76f7939ea"
+    },
+    "evidence_file": "1955-facsimile-review.md",
+    "evidence_sha256": "63a0c2f5efc94e2880f62ed775f0453dcb10a3b3061e15b83ba88c1fbaac06de",
+    "findings": "715右40頁9〜11列で己卯、時雨屡灑、御騎馬小字、俄、隼人入道、紅葉、晴、湛水を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "846297947a15e8fa18e94a0d0b340c2cbc46db0f68c82a53ab02167a9c387c38",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

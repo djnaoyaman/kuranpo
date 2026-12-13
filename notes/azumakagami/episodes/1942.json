@@ -1,0 +1,302 @@
+{
+  "number": 1942,
+  "title": "若宮の西回廊に鳩がとどまる",
+  "sections": [
+    {
+      "date": "八月十八日",
+      "heading": "八月十八日",
+      "weather": "己丑",
+      "source_start": 16144,
+      "source_end": 16148,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十八日。晴れ。午の刻、鶴岡の若宮の西回廊へ鳩が飛んできた。何刻たっても、その場を離れなかった。",
+          "source_ids": [
+            16144,
+            16145
+          ],
+          "source_spans": [
+            {
+              "source_id": 16144,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16145,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "供僧たちは不思議に思った。真智房法橋や大学房らが<ruby>問答講<rt>もんどうこう</rt></ruby>を一座勤め、鳩に<ruby>法楽<rt>ほうらく</rt></ruby>を手向けた。",
+          "source_ids": [
+            16145,
+            16146
+          ],
+          "source_spans": [
+            {
+              "source_id": 16145,
+              "start": 5,
+              "end": 23
+            },
+            {
+              "source_id": 16146,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "将軍が見聞するために参り、遠州、大官令らが従った。そのほかにも身分の高い人も低い人も、市が立つように集まった。",
+          "source_ids": [
+            16146,
+            16147
+          ],
+          "source_spans": [
+            {
+              "source_id": 16146,
+              "start": 11,
+              "end": 24
+            },
+            {
+              "source_id": 16147,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "酉の刻になって、鳩は西を指して飛び去ったという。",
+          "source_ids": [
+            16147,
+            16148
+          ],
+          "source_spans": [
+            {
+              "source_id": 16147,
+              "start": 14,
+              "end": 23
+            },
+            {
+              "source_id": 16148,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「法楽」はここでは問答講を勤めて手向けたこと。鳩を特定の兆しとする記述はない。",
+    "日付は八月十八日、刊本の干支は<ruby>己丑<rt>つちのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/713\">底本713コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "若宮の西回廊に鳩がとどまる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）八月十八日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年八月十八日",
+  "date_label": "建仁二年（一二〇二）八月十八日",
+  "summary": "鳩が若宮の回廊を離れず、供僧が問答講を勤める。",
+  "source_start": 16144,
+  "source_end": 16148,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "713右36頁5〜9列で己丑晴、午剋、若宮西廻廊、數尅、供僧・問答講一座、遠州と大官令、酉と西方を確認。",
+      "target_snapshot": "versions/1942-01-before.json",
+      "target": "03f73ffda7e5c9f625306045c724404b345df3b9edc331b41bdca1e17a47b2b3",
+      "result_snapshot": "versions/1942-01-after.json",
+      "result_sha256": "03f73ffda7e5c9f625306045c724404b345df3b9edc331b41bdca1e17a47b2b3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鳩がとどまる、法楽、人々、飛び去る時刻の四段。",
+      "target_snapshot": "versions/1942-02-before.json",
+      "target": "03f73ffda7e5c9f625306045c724404b345df3b9edc331b41bdca1e17a47b2b3",
+      "result_snapshot": "versions/1942-02-after.json",
+      "result_sha256": "02f460c7878484a5453dd312e78041aec03ef04237c5c2d790400bd99f2c4e5a"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "飛来が午、飛び去るのが酉。",
+      "target_snapshot": "versions/1942-03-before.json",
+      "target": "02f460c7878484a5453dd312e78041aec03ef04237c5c2d790400bd99f2c4e5a",
+      "result_snapshot": "versions/1942-03-after.json",
+      "result_sha256": "02f460c7878484a5453dd312e78041aec03ef04237c5c2d790400bd99f2c4e5a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "供僧、将軍と供、貴賤の三群を区分。",
+      "target_snapshot": "versions/1942-04-before.json",
+      "target": "02f460c7878484a5453dd312e78041aec03ef04237c5c2d790400bd99f2c4e5a",
+      "result_snapshot": "versions/1942-04-after.json",
+      "result_sha256": "bfa170b5b02357a9eea0a42018c6c2cdf392d374d2076d81dad4ba1cf25d66bc"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "問答講は一座。",
+      "target_snapshot": "versions/1942-05-before.json",
+      "target": "bfa170b5b02357a9eea0a42018c6c2cdf392d374d2076d81dad4ba1cf25d66bc",
+      "result_snapshot": "versions/1942-05-after.json",
+      "result_sha256": "bfa170b5b02357a9eea0a42018c6c2cdf392d374d2076d81dad4ba1cf25d66bc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "数刻で動かない時間を独立させた。",
+      "target_snapshot": "versions/1942-06-before.json",
+      "target": "bfa170b5b02357a9eea0a42018c6c2cdf392d374d2076d81dad4ba1cf25d66bc",
+      "result_snapshot": "versions/1942-06-after.json",
+      "result_sha256": "ebd52bfaf32498038fa31ff70f3ffa999e9d9da611391fb4952a06f938d4926f"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法楽を注にした。",
+      "target_snapshot": "versions/1942-07-before.json",
+      "target": "ebd52bfaf32498038fa31ff70f3ffa999e9d9da611391fb4952a06f938d4926f",
+      "result_snapshot": "versions/1942-07-after.json",
+      "result_sha256": "3e24aeedf6eb474896211fe66f0d420bae946047cca2a8e4c2e5918d61511cc2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題と冒頭は鳩。",
+      "target_snapshot": "versions/1942-08-before.json",
+      "target": "3e24aeedf6eb474896211fe66f0d420bae946047cca2a8e4c2e5918d61511cc2",
+      "result_snapshot": "versions/1942-08-after.json",
+      "result_sha256": "c441f9304bd0c1990a7b70434abd0c04636262a4c8c6484d4e2efc74ee24feaf"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "問答講と法楽の傍訓を照合。",
+      "target_snapshot": "versions/1942-09-before.json",
+      "target": "c441f9304bd0c1990a7b70434abd0c04636262a4c8c6484d4e2efc74ee24feaf",
+      "result_snapshot": "versions/1942-09-after.json",
+      "result_sha256": "e23d1d26cb7ca09d5dc97f3cae0221355779cc6d99ee15e82bbe89ccbf0416dc"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "西回廊と最後の西方、次二十一日を確認した。",
+      "target_snapshot": "versions/1942-10-before.json",
+      "target": "e23d1d26cb7ca09d5dc97f3cae0221355779cc6d99ee15e82bbe89ccbf0416dc",
+      "result_snapshot": "versions/1942-10-after.json",
+      "result_sha256": "e23d1d26cb7ca09d5dc97f3cae0221355779cc6d99ee15e82bbe89ccbf0416dc"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "問答講",
+      "reading": "もんどうこう",
+      "source_id": 16146,
+      "canvas": 713,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/713",
+      "source_snapshot": "references/713.jpg",
+      "source_sha256": "52634322bdb8bc204159e50206c2e7caac5544f858ecede376ab9ffc0eabff83",
+      "checked_at": "2026-12-12",
+      "reading_basis": "713右36頁7列の傍訓モンダフカウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "法楽",
+      "reading": "ほうらく",
+      "source_id": 16146,
+      "canvas": 713,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/713",
+      "source_snapshot": "references/713.jpg",
+      "source_sha256": "52634322bdb8bc204159e50206c2e7caac5544f858ecede376ab9ffc0eabff83",
+      "checked_at": "2026-12-12",
+      "reading_basis": "713右36頁7列の傍訓ホフラク。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16144,
+      "canvas": 713,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 16144,
+      "canvas": 713,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "e23d1d26cb7ca09d5dc97f3cae0221355779cc6d99ee15e82bbe89ccbf0416dc",
+  "image": {
+    "file": "1942-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "若宮の西回廊にとどまった鳩（想像図）",
+    "alt": "木の回廊の欄干に灰色の鳩が一羽とまり、向こうには山と青い空が見える。",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      713
+    ],
+    "scan_sha256": {
+      "713": "52634322bdb8bc204159e50206c2e7caac5544f858ecede376ab9ffc0eabff83"
+    },
+    "evidence_file": "1942-facsimile-review.md",
+    "evidence_sha256": "57e194f1d42a048c66f9d43273a4a8130d002f86e095d82cb24b65b7d63a6dbc",
+    "findings": "713右36頁5〜9列で己丑晴、午剋、若宮西廻廊、數尅、供僧・問答講一座、遠州と大官令、酉と西方を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6836ade97f3c78df61e7d7aab874ff1d5753eae72917809ea53a42ba6395983e",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

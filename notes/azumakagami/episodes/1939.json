@@ -1,0 +1,257 @@
+{
+  "number": 1939,
+  "title": "微妙に父の死が知らされる",
+  "sections": [
+    {
+      "date": "八月五日",
+      "heading": "八月五日",
+      "weather": "丙子",
+      "source_start": 16134,
+      "source_end": 16135,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五日。奥州へ遣わした<ruby>雑色<rt>ざっしき</rt></ruby>の男が戻った。舞女の父はすでに亡くなっていたという。",
+          "source_ids": [
+            16134,
+            16135
+          ],
+          "source_spans": [
+            {
+              "source_id": 16134,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16135,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "微妙は泣き崩れ、気を失って地に倒れたという。",
+          "source_ids": [
+            16135
+          ],
+          "source_spans": [
+            {
+              "source_id": 16135,
+              "start": 7,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本「爲滅亡」と標準欄「爲成已亡」を区別した。「■地」の欠字は足偏の字で「躃」に見える。傍訓は「ビヤクチ」。字体を確定せず、地に倒れたという意味を採った。",
+    "日付は八月五日、刊本の干支は<ruby>丙子<rt>ひのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712\">底本712コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "微妙に父の死が知らされる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）八月五日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年八月五日",
+  "date_label": "建仁二年（一二〇二）八月五日",
+  "summary": "奥州へ遣わした使いが戻る。報せを聞いた微妙は泣き崩れる。",
+  "source_start": 16134,
+  "source_end": 16135,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "712左35頁7〜8列で丙子、雑色男の帰参、舞女父、爲滅亡、涕泣悶絶、地を確認。",
+      "target_snapshot": "versions/1939-01-before.json",
+      "target": "c8972ef1e5b6d797c3ae8b24b62aa61771aae2e870c4cf7aa7f733d81ff15044",
+      "result_snapshot": "versions/1939-01-after.json",
+      "result_sha256": "c8972ef1e5b6d797c3ae8b24b62aa61771aae2e870c4cf7aa7f733d81ff15044"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "報告と微妙の反応を二段にした。",
+      "target_snapshot": "versions/1939-02-before.json",
+      "target": "c8972ef1e5b6d797c3ae8b24b62aa61771aae2e870c4cf7aa7f733d81ff15044",
+      "result_snapshot": "versions/1939-02-after.json",
+      "result_sha256": "3d4a27d47b1dd3956a62e6cfa469ea4361cd5b229419bc85874997df4fbc62c5"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "派遣当日ではなく戻った日。",
+      "target_snapshot": "versions/1939-03-before.json",
+      "target": "3d4a27d47b1dd3956a62e6cfa469ea4361cd5b229419bc85874997df4fbc62c5",
+      "result_snapshot": "versions/1939-03-after.json",
+      "result_sha256": "3d4a27d47b1dd3956a62e6cfa469ea4361cd5b229419bc85874997df4fbc62c5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "舞女は前の微妙、戻ったのは雑色の男。",
+      "target_snapshot": "versions/1939-04-before.json",
+      "target": "3d4a27d47b1dd3956a62e6cfa469ea4361cd5b229419bc85874997df4fbc62c5",
+      "result_snapshot": "versions/1939-04-after.json",
+      "result_sha256": "5ae15e1b76430e3511cc9446916335c36684f81414f6b82307524c3d8dfc1c93"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "父の死因と死亡日は書かれていない。",
+      "target_snapshot": "versions/1939-05-before.json",
+      "target": "5ae15e1b76430e3511cc9446916335c36684f81414f6b82307524c3d8dfc1c93",
+      "result_snapshot": "versions/1939-05-after.json",
+      "result_sha256": "5ae15e1b76430e3511cc9446916335c36684f81414f6b82307524c3d8dfc1c93"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "報せの短い文のあとで微妙の動きを残した。",
+      "target_snapshot": "versions/1939-06-before.json",
+      "target": "5ae15e1b76430e3511cc9446916335c36684f81414f6b82307524c3d8dfc1c93",
+      "result_snapshot": "versions/1939-06-after.json",
+      "result_sha256": "5265c5064f1772061d3c82ffecceff4e30450b3b074d814b49b68ca0c9024b23"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "刊本文字と比較の為成、訳せる範囲と欠字を分けた。",
+      "target_snapshot": "versions/1939-07-before.json",
+      "target": "5265c5064f1772061d3c82ffecceff4e30450b3b074d814b49b68ca0c9024b23",
+      "result_snapshot": "versions/1939-07-after.json",
+      "result_sha256": "f11679d76c1fb60b70f3951d7e93aefd2b71637ca8432d70ddc17018e8c1e745"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は知ったことを示す。",
+      "target_snapshot": "versions/1939-08-before.json",
+      "target": "f11679d76c1fb60b70f3951d7e93aefd2b71637ca8432d70ddc17018e8c1e745",
+      "result_snapshot": "versions/1939-08-after.json",
+      "result_sha256": "542a965caf555f42dfe408809739128b96a65023766fb177f51a701e3052a037"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "雑色と欠字の傍訓を照合。",
+      "target_snapshot": "versions/1939-09-before.json",
+      "target": "542a965caf555f42dfe408809739128b96a65023766fb177f51a701e3052a037",
+      "result_snapshot": "versions/1939-09-after.json",
+      "result_sha256": "e633b27c69f4395ec8d810cb43877098d560a2b3219687bbed5fa36ca2b49cd1"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "欠字の読みを推測で振らず十五日との境界を確認。",
+      "target_snapshot": "versions/1939-10-before.json",
+      "target": "e633b27c69f4395ec8d810cb43877098d560a2b3219687bbed5fa36ca2b49cd1",
+      "result_snapshot": "versions/1939-10-after.json",
+      "result_sha256": "e633b27c69f4395ec8d810cb43877098d560a2b3219687bbed5fa36ca2b49cd1"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "雑色",
+      "reading": "ざっしき",
+      "source_id": 16134,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712",
+      "source_snapshot": "references/712.jpg",
+      "source_sha256": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "712左35頁7列の傍訓ザツシキ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16134,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙子",
+      "reading": "ひのえね",
+      "source_id": 16134,
+      "canvas": 712,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "■地",
+      "reading": null,
+      "source_id": 16135,
+      "canvas": 712,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/712",
+      "source_snapshot": "references/712.jpg",
+      "source_sha256": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e",
+      "checked_at": "2026-12-12",
+      "reading_basis": "欠字の字体は未確定。ビヤクチと読める傍訓の報告に留めた。",
+      "status": "held",
+      "locations": "訳注"
+    }
+  ],
+  "final_manuscript_sha256": "e633b27c69f4395ec8d810cb43877098d560a2b3219687bbed5fa36ca2b49cd1",
+  "image": {
+    "file": "1939-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "父の死を聞いた微妙の悲しみに添える、うつむいた人影（想像図）",
+    "alt": "木の縁側に一人が座り、うつむいて片手で顔を覆う。外には草が揺れている。",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      712
+    ],
+    "scan_sha256": {
+      "712": "7f9c1e74a91657ad8aa685235d0fa00dff21da068c81a40725e1c9891f89c09e"
+    },
+    "evidence_file": "1939-facsimile-review.md",
+    "evidence_sha256": "61d7de71ea2f0c2f8b7e06030254a299e58e9fe2bac0d6a569980f9a69b38aa5",
+    "findings": "712左35頁7〜8列で丙子、雑色男の帰参、舞女父、爲滅亡、涕泣悶絶、地を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "3117f8c05a5199f23bd895713d8f09085c93d6665d126dd625d9826f1c498f8d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,264 @@
+{
+  "number": 1987,
+  "title": "旅の祈りを勤めた鶴岡の僧へ布施が下る",
+  "sections": [
+    {
+      "date": "五月二十八日",
+      "heading": "五月二十八日",
+      "weather": "乙未",
+      "source_start": 16306,
+      "source_end": 16308,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十八日。鶴岡の宮の供僧たちは、去る二十六日から将軍頼家の旅のために<ruby>祈祷<rt>きとう</rt></ruby>を勤めた。",
+          "source_ids": [
+            16306,
+            16307
+          ],
+          "source_spans": [
+            {
+              "source_id": 16306,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16307,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そこで政所の取り計らいにより、<ruby>布施<rt>ふせ</rt></ruby>が下された。白布三十端と、米十包みである。",
+          "source_ids": [
+            16307,
+            16308
+          ],
+          "source_spans": [
+            {
+              "source_id": 16307,
+              "start": 9,
+              "end": 21
+            },
+            {
+              "source_id": 16308,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「白布三十端、八木十裹」。八木は字を合わせて米と解した。「裹」の傍訓は「ツヽミ」で、比較欄の「果」と区別する。",
+    "日付は五月二十八日、刊本の干支は<ruby>乙未<rt>きのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719\">底本719コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/720\">底本720コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "旅の祈りを勤めた鶴岡の僧へ<ruby>布施<rt>ふせ</rt></ruby>が下る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）五月二十八日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年五月二十八日",
+  "date_label": "建仁三年（一二〇三）五月二十八日",
+  "summary": "頼家の旅のために祈った僧たちへ、政所の取り計らいで布施が渡される。",
+  "source_start": 16306,
+  "source_end": 16308,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "719左49頁11〜12列と720右50頁1列で乙未、供僧、廿六日、旅行御祈祷、政所、白布、八木、裹を確認。",
+      "target_snapshot": "versions/1987-01-before.json",
+      "target": "0af191553bc366a8a7b0b913fab5b0ea5d9458cdabe63699fc630aae6fd2ace8",
+      "result_snapshot": "versions/1987-01-after.json",
+      "result_sha256": "0af191553bc366a8a7b0b913fab5b0ea5d9458cdabe63699fc630aae6fd2ace8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈祷と布施を二段に。",
+      "target_snapshot": "versions/1987-02-before.json",
+      "target": "0af191553bc366a8a7b0b913fab5b0ea5d9458cdabe63699fc630aae6fd2ace8",
+      "result_snapshot": "versions/1987-02-after.json",
+      "result_sha256": "2dbb9d22019ce62937eaacded15d5d137e0e2c76c5d69bda3dcfa786006866af"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "五月二十八日記、開始は二十六日。",
+      "target_snapshot": "versions/1987-03-before.json",
+      "target": "2dbb9d22019ce62937eaacded15d5d137e0e2c76c5d69bda3dcfa786006866af",
+      "result_snapshot": "versions/1987-03-after.json",
+      "result_sha256": "2dbb9d22019ce62937eaacded15d5d137e0e2c76c5d69bda3dcfa786006866af"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈る側は供僧。",
+      "target_snapshot": "versions/1987-04-before.json",
+      "target": "2dbb9d22019ce62937eaacded15d5d137e0e2c76c5d69bda3dcfa786006866af",
+      "result_snapshot": "versions/1987-04-after.json",
+      "result_sha256": "f1f50467f4c887338faceefe97380831966716babcdd696e3ca50e68816a9531"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "白布と米の数量と単位を別々に保持。",
+      "target_snapshot": "versions/1987-05-before.json",
+      "target": "f1f50467f4c887338faceefe97380831966716babcdd696e3ca50e68816a9531",
+      "result_snapshot": "versions/1987-05-after.json",
+      "result_sha256": "f1f50467f4c887338faceefe97380831966716babcdd696e3ca50e68816a9531"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈祷を受けて布施が下る順。",
+      "target_snapshot": "versions/1987-06-before.json",
+      "target": "f1f50467f4c887338faceefe97380831966716babcdd696e3ca50e68816a9531",
+      "result_snapshot": "versions/1987-06-after.json",
+      "result_sha256": "12cd01eb2694abb30dedadb1125b7924d2a7c1aacd9f644d1da26ddeb80bd5f1"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "米の解釈と裹の傍訓を注に。",
+      "target_snapshot": "versions/1987-07-before.json",
+      "target": "12cd01eb2694abb30dedadb1125b7924d2a7c1aacd9f644d1da26ddeb80bd5f1",
+      "result_snapshot": "versions/1987-07-after.json",
+      "result_sha256": "0681b9e494652daa0cd012052a6cbf42ac085a862207fb057bff2f785c0dd80c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は祈祷と布施。",
+      "target_snapshot": "versions/1987-08-before.json",
+      "target": "0681b9e494652daa0cd012052a6cbf42ac085a862207fb057bff2f785c0dd80c",
+      "result_snapshot": "versions/1987-08-after.json",
+      "result_sha256": "8e1c55b1c76782c0e56612048516c7bff7b636f1e0bbe4087f770a1819e5d76d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "布施、祈祷を傍訓確認。",
+      "target_snapshot": "versions/1987-09-before.json",
+      "target": "8e1c55b1c76782c0e56612048516c7bff7b636f1e0bbe4087f770a1819e5d76d",
+      "result_snapshot": "versions/1987-09-after.json",
+      "result_sha256": "2dd3b60cdce3e75ab7c1db349034191cb18fa9568c714c56affda4abc78d323e"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "画像の改頁を跨ぎ一日条。",
+      "target_snapshot": "versions/1987-10-before.json",
+      "target": "2dd3b60cdce3e75ab7c1db349034191cb18fa9568c714c56affda4abc78d323e",
+      "result_snapshot": "versions/1987-10-after.json",
+      "result_sha256": "2dd3b60cdce3e75ab7c1db349034191cb18fa9568c714c56affda4abc78d323e"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "祈祷",
+      "reading": "きとう",
+      "source_id": 16307,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "719左49頁12列の傍訓ゴキタウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "布施",
+      "reading": "ふせ",
+      "source_id": 16307,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/719",
+      "source_snapshot": "references/719.jpg",
+      "source_sha256": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓フセ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16306,
+      "canvas": 719,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙未",
+      "reading": "きのとひつじ",
+      "source_id": 16306,
+      "canvas": 719,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "2dd3b60cdce3e75ab7c1db349034191cb18fa9568c714c56affda4abc78d323e",
+  "image": {
+    "file": "1987-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の供僧に下された布施に添える、白布と包み（想像図）",
+    "alt": "木の台に巻いた白布、たたんだ白布、ひもで結んだ茶色の包みが並ぶ。",
+    "focus_y": 0.65
+  },
+  "scan_verification": {
+    "scans": [
+      719,
+      720
+    ],
+    "scan_sha256": {
+      "719": "cb5e2abc82ab9972cca7e869903695a8c2831ab2be926474089e9b40bd3d50c6",
+      "720": "01edbcd59ce2a4bc8ce1168c23c82bef1b5d053a7bf3a59501ed8bace52a4845"
+    },
+    "evidence_file": "1987-facsimile-review.md",
+    "evidence_sha256": "1741006a5aee7ef0872e280407f911a7a2e5e1bf0f0fe656cede90adf657703a",
+    "findings": "719左49頁11〜12列と720右50頁1列で乙未、供僧、廿六日、旅行御祈祷、政所、白布、八木、裹を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f015066f518feef0cfa7d534f5643b4dbb45acabbe773b3b27bf426099ac34cc",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

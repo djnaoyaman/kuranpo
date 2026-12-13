@@ -1,0 +1,257 @@
+{
+  "number": 1967,
+  "title": "頼家がまた隼人入道の邸へ行く",
+  "sections": [
+    {
+      "date": "正月二十日",
+      "heading": "正月二十日",
+      "weather": "庚寅",
+      "source_start": 16246,
+      "source_end": 16247,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十日。将軍頼家はまた、刊本で「善隼人入道」とある人物の邸へ行った。そこで蹴鞠があった。",
+          "source_ids": [
+            16246,
+            16247
+          ],
+          "source_spans": [
+            {
+              "source_id": 16246,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16247,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "北条五郎以下、人数はいつもどおりで、<ruby>鞠<rt>まり</rt></ruby>は二百五十と百二十を数えた。",
+          "source_ids": [
+            16247
+          ],
+          "source_spans": [
+            {
+              "source_id": 16247,
+              "start": 1,
+              "end": 22
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「善」は刊本の刻字。先の条の「隼人入道」と照らしたが、ここで「善」が名や呼称のどの部分かは定まらない。",
+    "日付は正月二十日、刊本の干支は<ruby>庚寅<rt>かのえとら</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717\">底本717コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家がまた隼人入道の邸へ行く",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）正月二十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年正月二十日",
+  "date_label": "建仁三年（一二〇三）正月二十日",
+  "summary": "将軍頼家が再び入道の邸へ出向き、蹴鞠が行われる。",
+  "source_start": 16246,
+  "source_end": 16247,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "717右44頁11〜12列で庚寅、又入御、善隼人入道、鞠、北條五郎、二百五十・百二十を確認。 717コマ右44頁12列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。",
+      "target_snapshot": "versions/1967-01-before.json",
+      "target": "b24ace2790fdc2380c4602541aada02e21fe6fa4fdd074cea87ed714c3a87b0b",
+      "result_snapshot": "versions/1967-01-after.json",
+      "result_sha256": "b24ace2790fdc2380c4602541aada02e21fe6fa4fdd074cea87ed714c3a87b0b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "邸と鞠の数を二段にした。",
+      "target_snapshot": "versions/1967-02-before.json",
+      "target": "b24ace2790fdc2380c4602541aada02e21fe6fa4fdd074cea87ed714c3a87b0b",
+      "result_snapshot": "versions/1967-02-after.json",
+      "result_sha256": "8ecd2690f39dbb73742a970626a2d98d243d5e15954f5fa32e30f67b043bb755"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "正月二十日。",
+      "target_snapshot": "versions/1967-03-before.json",
+      "target": "8ecd2690f39dbb73742a970626a2d98d243d5e15954f5fa32e30f67b043bb755",
+      "result_snapshot": "versions/1967-03-after.json",
+      "result_sha256": "8ecd2690f39dbb73742a970626a2d98d243d5e15954f5fa32e30f67b043bb755"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「善」の刻字を本文に置いた。",
+      "target_snapshot": "versions/1967-04-before.json",
+      "target": "8ecd2690f39dbb73742a970626a2d98d243d5e15954f5fa32e30f67b043bb755",
+      "result_snapshot": "versions/1967-04-after.json",
+      "result_sha256": "ae438f53973dbc9abe7fd271f7564239a2047397269a6d6e9066b00dc8a36cfc"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "人数と鞠の数を分けた。",
+      "target_snapshot": "versions/1967-05-before.json",
+      "target": "ae438f53973dbc9abe7fd271f7564239a2047397269a6d6e9066b00dc8a36cfc",
+      "result_snapshot": "versions/1967-05-after.json",
+      "result_sha256": "ae438f53973dbc9abe7fd271f7564239a2047397269a6d6e9066b00dc8a36cfc"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "また訪れた経過を残した。",
+      "target_snapshot": "versions/1967-06-before.json",
+      "target": "ae438f53973dbc9abe7fd271f7564239a2047397269a6d6e9066b00dc8a36cfc",
+      "result_snapshot": "versions/1967-06-after.json",
+      "result_sha256": "d921c732ae40cb664f9a9884b95ce85171c4f62f9288475d5cf4841c4b0c475c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "呼称を暫定として注に出した。",
+      "target_snapshot": "versions/1967-07-before.json",
+      "target": "d921c732ae40cb664f9a9884b95ce85171c4f62f9288475d5cf4841c4b0c475c",
+      "result_snapshot": "versions/1967-07-after.json",
+      "result_sha256": "5e79c184eeb94392b532ba7ae7a253e3c0dafb57ebb6afc7cb5fba3a12c1e9e3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題には最小限の人物表記。 p-02「鞠」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1967-08-before.json",
+      "target": "5e79c184eeb94392b532ba7ae7a253e3c0dafb57ebb6afc7cb5fba3a12c1e9e3",
+      "result_snapshot": "versions/1967-08-after.json",
+      "result_sha256": "a5f0d91833b70b221bd5b182f73833bbdb8350ca82c5831583480be91ae78883"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "干支は庚寅、底本傍訓カノエトラと表を照合。 底本16247の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1967-09-before.json",
+      "target": "a5f0d91833b70b221bd5b182f73833bbdb8350ca82c5831583480be91ae78883",
+      "result_snapshot": "versions/1967-09-after.json",
+      "result_sha256": "e7c1a96110ff9b7025f180fb0f37ed58617ebce402d3066758a078f4e3609442"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "御鞠の跨列、次の二月大を確認。 行ごとの原文・段落・挿絵位置を照合し、p-02の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1967-10-before.json",
+      "target": "e7c1a96110ff9b7025f180fb0f37ed58617ebce402d3066758a078f4e3609442",
+      "result_snapshot": "versions/1967-10-after.json",
+      "result_sha256": "e7c1a96110ff9b7025f180fb0f37ed58617ebce402d3066758a078f4e3609442"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鞠",
+      "reading": "まり",
+      "source_id": 16247,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717コマ右44頁12列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16246,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚寅",
+      "reading": "かのえとら",
+      "source_id": 16246,
+      "canvas": 717,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "善隼人入道",
+      "reading": null,
+      "source_id": 16246,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "刻字「善」を残し、まとまりと全読は保留。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "e7c1a96110ff9b7025f180fb0f37ed58617ebce402d3066758a078f4e3609442",
+  "image": {
+    "file": "1967-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "隼人入道の邸での蹴鞠に添える、縁側からの眺め（想像図）",
+    "alt": "木の縁側から見下ろす砂地の庭で四人が蹴鞠をし、淡い色の鞠が宙に浮く。",
+    "focus_y": 0.57
+  },
+  "scan_verification": {
+    "scans": [
+      717
+    ],
+    "scan_sha256": {
+      "717": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648"
+    },
+    "evidence_file": "1967-facsimile-review.md",
+    "evidence_sha256": "7ff499f575346b9dbec16a117482b7142281ce7290304b878f91e532d5ead4bf",
+    "findings": "717右44頁11〜12列で庚寅、又入御、善隼人入道、鞠、北條五郎、二百五十・百二十を確認。 717コマ右44頁12列。「鞠」の傍訓「マリ」を実見し、「まり」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0bae11214c08b2c4ae997113e87d6b85dac3bb810b22191977c0b54d1b3ce0aa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

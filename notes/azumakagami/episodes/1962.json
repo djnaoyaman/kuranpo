@@ -1,0 +1,296 @@
+{
+  "number": 1962,
+  "title": "雪の帰り道で知康が古井戸に落ちる",
+  "sections": [
+    {
+      "date": "十二月十九日",
+      "heading": "十二月十九日",
+      "weather": "己未",
+      "source_start": 16221,
+      "source_end": 16225,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十九日。雪が七寸積もった。将軍頼家は<ruby>鷹場<rt>たかば</rt></ruby>を見るため、山内荘へ出かけた。",
+          "source_ids": [
+            16221,
+            16222,
+            16223
+          ],
+          "source_spans": [
+            {
+              "source_id": 16221,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "source_id": 16222,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16223,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "夜になって戻るとき、<ruby>知康<rt>ともやす</rt></ruby>が供をしていた。亀谷のあたりで知康の馬が驚いて騒ぎ、足を止めたため、知康はたちまち古井戸に落ちた。それでも命は助かった。",
+          "source_ids": [
+            16223,
+            16224
+          ],
+          "source_spans": [
+            {
+              "source_id": 16223,
+              "start": 6,
+              "end": 22
+            },
+            {
+              "source_id": 16224,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "頼家は御所に戻ってから、知康に小袖二十領を与えた。",
+          "source_ids": [
+            16225
+          ],
+          "source_spans": [
+            {
+              "source_id": 16225,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「沛留」は馬が騒いで足を止めたと仮に読んだ。「留」の刻字は比較欄の「艾」と区別する。十二月大は月見出し。",
+    "日付は十二月十九日、刊本の干支は<ruby>己未<rt>つちのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/716\">底本716コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "雪の帰り道で<ruby>知康<rt>ともやす</rt></ruby>が古井戸に落ちる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）十二月十九日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年十二月十九日",
+  "date_label": "建仁二年（一二〇二）十二月十九日",
+  "summary": "鷹場から戻る夜、供の知康の馬が亀谷で驚き、知康が古井戸に落ちる。",
+  "source_start": 16221,
+  "source_end": 16225,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "716右42頁10〜12列と左43頁1〜2列の己未、七寸、鷹場、山内荘、知康、龜谷、沛留、旧井、存命と小袖二十領を照合。",
+      "target_snapshot": "versions/1962-01-before.json",
+      "target": "49f1f317da19bae003ba6978fa8a1250bcc536d0e0e01d2ec2e50faafa625ead",
+      "result_snapshot": "versions/1962-01-after.json",
+      "result_sha256": "49f1f317da19bae003ba6978fa8a1250bcc536d0e0e01d2ec2e50faafa625ead"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "雪と出立、夜の落下、御所での贈与を三段。",
+      "target_snapshot": "versions/1962-02-before.json",
+      "target": "49f1f317da19bae003ba6978fa8a1250bcc536d0e0e01d2ec2e50faafa625ead",
+      "result_snapshot": "versions/1962-02-after.json",
+      "result_sha256": "e3690db5834253e8870c557ee84beb77fbf9c572234b637ecd70b69d3faf5931"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "夜になるのは帰還のとき。",
+      "target_snapshot": "versions/1962-03-before.json",
+      "target": "e3690db5834253e8870c557ee84beb77fbf9c572234b637ecd70b69d3faf5931",
+      "result_snapshot": "versions/1962-03-after.json",
+      "result_sha256": "e3690db5834253e8870c557ee84beb77fbf9c572234b637ecd70b69d3faf5931"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鷹場へ出た将軍と供の知康を区別。",
+      "target_snapshot": "versions/1962-04-before.json",
+      "target": "e3690db5834253e8870c557ee84beb77fbf9c572234b637ecd70b69d3faf5931",
+      "result_snapshot": "versions/1962-04-after.json",
+      "result_sha256": "8ec9121e6691437b78a6bd18c1dc7170d53a2f672e1f623fc78139fe3f3644f0"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "積雪は七寸、贈った小袖は二十領。",
+      "target_snapshot": "versions/1962-05-before.json",
+      "target": "8ec9121e6691437b78a6bd18c1dc7170d53a2f672e1f623fc78139fe3f3644f0",
+      "result_snapshot": "versions/1962-05-after.json",
+      "result_sha256": "8ec9121e6691437b78a6bd18c1dc7170d53a2f672e1f623fc78139fe3f3644f0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "馬の足どりの曖昧さを残した。",
+      "target_snapshot": "versions/1962-06-before.json",
+      "target": "8ec9121e6691437b78a6bd18c1dc7170d53a2f672e1f623fc78139fe3f3644f0",
+      "result_snapshot": "versions/1962-06-after.json",
+      "result_sha256": "4d6d1270dac5f634653063f015391edcdec382fb2de2c0e082606585eac10ca8"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "沛留の読みと比較欄を注に据えた。",
+      "target_snapshot": "versions/1962-07-before.json",
+      "target": "4d6d1270dac5f634653063f015391edcdec382fb2de2c0e082606585eac10ca8",
+      "result_snapshot": "versions/1962-07-after.json",
+      "result_sha256": "643d49332a7118e1bcb4382f53fb9463ee51d6bc090e38c0d00381f86a7540ec"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は雪と道中、落下を示す。",
+      "target_snapshot": "versions/1962-08-before.json",
+      "target": "643d49332a7118e1bcb4382f53fb9463ee51d6bc090e38c0d00381f86a7540ec",
+      "result_snapshot": "versions/1962-08-after.json",
+      "result_sha256": "c707de7576b431eb4e1f82d264bb0086258d159135f297d138014768e5bde17b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鷹場、知康、旧井の傍訓を確認。",
+      "target_snapshot": "versions/1962-09-before.json",
+      "target": "c707de7576b431eb4e1f82d264bb0086258d159135f297d138014768e5bde17b",
+      "result_snapshot": "versions/1962-09-after.json",
+      "result_sha256": "544ba08d57cc783b096b4e84cd4426a0f65d8d3e3584765689d07e5db6d9582f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "与えた品は御所へ戻ってから。さらに日付境界を確認。",
+      "target_snapshot": "versions/1962-10-before.json",
+      "target": "544ba08d57cc783b096b4e84cd4426a0f65d8d3e3584765689d07e5db6d9582f",
+      "result_snapshot": "versions/1962-10-after.json",
+      "result_sha256": "544ba08d57cc783b096b4e84cd4426a0f65d8d3e3584765689d07e5db6d9582f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "鷹場",
+      "reading": "たかば",
+      "source_id": 16222,
+      "canvas": 716,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/716",
+      "source_snapshot": "references/716.jpg",
+      "source_sha256": "69f3c2399a6b6267ec84b8c15e4e16dd41b3bc623fb7460b27120bbe12b67267",
+      "checked_at": "2026-12-12",
+      "reading_basis": "716右42頁11列の傍訓タカバ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "知康",
+      "reading": "ともやす",
+      "source_id": 16223,
+      "canvas": 716,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/716",
+      "source_snapshot": "references/716.jpg",
+      "source_sha256": "69f3c2399a6b6267ec84b8c15e4e16dd41b3bc623fb7460b27120bbe12b67267",
+      "checked_at": "2026-12-12",
+      "reading_basis": "716右42頁12列の傍訓トモヤス。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16222,
+      "canvas": 716,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 16222,
+      "canvas": 716,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "沛留",
+      "reading": null,
+      "source_id": 16224,
+      "canvas": 716,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/716",
+      "source_snapshot": "references/716.jpg",
+      "source_sha256": "69f3c2399a6b6267ec84b8c15e4e16dd41b3bc623fb7460b27120bbe12b67267",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本留・比較艾と傍訓ハイル、馬の状態の厳密な解釈は保留。",
+      "status": "held",
+      "locations": "訳注"
+    }
+  ],
+  "final_manuscript_sha256": "544ba08d57cc783b096b4e84cd4426a0f65d8d3e3584765689d07e5db6d9582f",
+  "image": {
+    "file": "1962-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "知康に与えられた小袖に添える、雪の夜の折り衣（想像図）",
+    "alt": "灯のそばの木の盆にたたんだ衣が重なり、板の間の外には雪に覆われた庭が見える。",
+    "focus_y": 0.78
+  },
+  "scan_verification": {
+    "scans": [
+      716
+    ],
+    "scan_sha256": {
+      "716": "69f3c2399a6b6267ec84b8c15e4e16dd41b3bc623fb7460b27120bbe12b67267"
+    },
+    "evidence_file": "1962-facsimile-review.md",
+    "evidence_sha256": "f3149b1d8f9274ef39ddaa528c391d161fe34204cd4f8826d094f9f6372d0731",
+    "findings": "716右42頁10〜12列と左43頁1〜2列の己未、七寸、鷹場、山内荘、知康、龜谷、沛留、旧井、存命と小袖二十領を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "8c290bc6ade99d1be53676d133efcfdcdc3b403c82dc2efa6677642ef56ffb96",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

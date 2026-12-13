@@ -1,0 +1,295 @@
+{
+  "number": 1969,
+  "title": "彼岸の初日、尼御台所が法華経を供養する",
+  "sections": [
+    {
+      "date": "二月五日",
+      "heading": "二月五日",
+      "weather": "甲辰",
+      "source_start": 16254,
+      "source_end": 16257,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "五日。雨。<ruby>彼岸<rt>ひがん</rt></ruby>の初日、<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>は鶴岡の神宮寺で法華経を供養した。",
+          "source_ids": [
+            16254,
+            16255
+          ],
+          "source_spans": [
+            {
+              "source_id": 16254,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16255,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "安楽坊が<ruby>導師<rt>どうし</rt></ruby>を務め、ほかに六人の僧が招かれた。",
+          "source_ids": [
+            16255
+          ],
+          "source_spans": [
+            {
+              "source_id": 16255,
+              "start": 10,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "上絹と紺絹はそれぞれ三十疋、奥布は二百端を布施にあてた。善信が取り仕切った。",
+          "source_ids": [
+            16255,
+            16256,
+            16257
+          ],
+          "source_spans": [
+            {
+              "source_id": 16255,
+              "start": 22,
+              "end": 24
+            },
+            {
+              "source_id": 16256,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "source_id": 16257,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「以上絹」は標準欄に従って「以／上絹」と切った。絹の疋と奥布の端は刊本の単位を保つ。",
+    "日付は二月五日、刊本の干支は<ruby>甲辰<rt>きのえたつ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717\">底本717コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>彼岸<rt>ひがん</rt></ruby>の初日、<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>が法華経を供養する",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）二月五日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年二月五日",
+  "date_label": "建仁三年（一二〇三）二月五日",
+  "summary": "鶴岡の神宮寺で法華経の供養があり、上絹、紺絹、奥布が供えられる。",
+  "source_start": 16254,
+  "source_end": 16257,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "717左45頁7〜10列で甲辰雨、彼岸初日、鶴岳神宮寺、安楽坊、請僧六口、各三十疋、奥布二百端、善信を照合。",
+      "target_snapshot": "versions/1969-01-before.json",
+      "target": "9832cfd27c4c4f1e0c296542d884d070ee9d09208833589e1c349d172b09d29d",
+      "result_snapshot": "versions/1969-01-after.json",
+      "result_sha256": "9832cfd27c4c4f1e0c296542d884d070ee9d09208833589e1c349d172b09d29d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "供養、導師と請僧、布施の順の三段。",
+      "target_snapshot": "versions/1969-02-before.json",
+      "target": "9832cfd27c4c4f1e0c296542d884d070ee9d09208833589e1c349d172b09d29d",
+      "result_snapshot": "versions/1969-02-after.json",
+      "result_sha256": "d7bdfc8ffc64be9f30e485ae0b1d4fbcddfaeb2174534980dc5635144ec8d659"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二月五日は彼岸の初日。",
+      "target_snapshot": "versions/1969-03-before.json",
+      "target": "d7bdfc8ffc64be9f30e485ae0b1d4fbcddfaeb2174534980dc5635144ec8d659",
+      "result_snapshot": "versions/1969-03-after.json",
+      "result_sha256": "d7bdfc8ffc64be9f30e485ae0b1d4fbcddfaeb2174534980dc5635144ec8d659"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "尼御台所と導師、六僧、善信を区分。",
+      "target_snapshot": "versions/1969-04-before.json",
+      "target": "d7bdfc8ffc64be9f30e485ae0b1d4fbcddfaeb2174534980dc5635144ec8d659",
+      "result_snapshot": "versions/1969-04-after.json",
+      "result_sha256": "f896d169c3da8d634bf6ea2d44e997fea80d3091c6d75e994476e3d581f4ce37"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "上絹・紺絹は各三十、奥布は二百。",
+      "target_snapshot": "versions/1969-05-before.json",
+      "target": "f896d169c3da8d634bf6ea2d44e997fea80d3091c6d75e994476e3d581f4ce37",
+      "result_snapshot": "versions/1969-05-after.json",
+      "result_sha256": "f896d169c3da8d634bf6ea2d44e997fea80d3091c6d75e994476e3d581f4ce37"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "布施のつづく列挙を一文に整えた。",
+      "target_snapshot": "versions/1969-06-before.json",
+      "target": "f896d169c3da8d634bf6ea2d44e997fea80d3091c6d75e994476e3d581f4ce37",
+      "result_snapshot": "versions/1969-06-after.json",
+      "result_sha256": "1c0f2180ac0b9179f3af05cdd70a2cac30181c5c374f6ccb20888080252aa086"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "「以」の位置と疋・端の単位を注にした。",
+      "target_snapshot": "versions/1969-07-before.json",
+      "target": "1c0f2180ac0b9179f3af05cdd70a2cac30181c5c374f6ccb20888080252aa086",
+      "result_snapshot": "versions/1969-07-after.json",
+      "result_sha256": "b4cfd50c58b0053774af92d3089f8e87a003ee1eefed8ab24cbe9498f228a89c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は彼岸と供養。",
+      "target_snapshot": "versions/1969-08-before.json",
+      "target": "b4cfd50c58b0053774af92d3089f8e87a003ee1eefed8ab24cbe9498f228a89c",
+      "result_snapshot": "versions/1969-08-after.json",
+      "result_sha256": "ff179eb2e68a03b78bf707af0584933fb1a8f55849c172ced1356c6d6f02b704"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "彼岸、尼御台所、導師の傍訓を確認。",
+      "target_snapshot": "versions/1969-09-before.json",
+      "target": "ff179eb2e68a03b78bf707af0584933fb1a8f55849c172ced1356c6d6f02b704",
+      "result_snapshot": "versions/1969-09-after.json",
+      "result_sha256": "0e687421cb9335c684527878809ce1d4930bb573239de523e02ea48c87717bb6"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "冒頭の雨と一字の末尾「之」を合わせ境界を確認。",
+      "target_snapshot": "versions/1969-10-before.json",
+      "target": "0e687421cb9335c684527878809ce1d4930bb573239de523e02ea48c87717bb6",
+      "result_snapshot": "versions/1969-10-after.json",
+      "result_sha256": "0e687421cb9335c684527878809ce1d4930bb573239de523e02ea48c87717bb6"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "彼岸",
+      "reading": "ひがん",
+      "source_id": 16254,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁7列の傍訓ヒガン。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "尼御台所",
+      "reading": "あまみだいどころ",
+      "source_id": 16254,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁7列の傍訓アマミダイドコロ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 16255,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/717",
+      "source_snapshot": "references/717.jpg",
+      "source_sha256": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648",
+      "checked_at": "2026-12-12",
+      "reading_basis": "717左45頁8列の傍訓ダウシ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16254,
+      "canvas": 717,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲辰",
+      "reading": "きのえたつ",
+      "source_id": 16254,
+      "canvas": 717,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0e687421cb9335c684527878809ce1d4930bb573239de523e02ea48c87717bb6",
+  "image": {
+    "file": "1969-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "雨の日の法華経供養に添える、軒と巻物（想像図）",
+    "alt": "木の台の上に閉じた巻物があり、その向こうで雨が庭石と松をぬらしている。",
+    "focus_y": 0.67
+  },
+  "scan_verification": {
+    "scans": [
+      717
+    ],
+    "scan_sha256": {
+      "717": "4bda72e38da7522dcc8ee8d9bb146ca443e70f28a5f489e662921ee3aae15648"
+    },
+    "evidence_file": "1969-facsimile-review.md",
+    "evidence_sha256": "13facb442f8e1dc3a7eefe7d74e95617b893d93984ce69f6368cfbdcd046b873",
+    "findings": "717左45頁7〜10列で甲辰雨、彼岸初日、鶴岳神宮寺、安楽坊、請僧六口、各三十疋、奥布二百端、善信を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "0bae11214c08b2c4ae997113e87d6b85dac3bb810b22191977c0b54d1b3ce0aa",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -1,0 +1,283 @@
+{
+  "number": 1974,
+  "title": "頼家の病と方上御厨の寄進",
+  "sections": [
+    {
+      "date": "三月十日",
+      "heading": "三月十日",
+      "weather": "己卯",
+      "source_start": 16269,
+      "source_end": 16271,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十日。昨夜の亥の刻から、将軍頼家はにわかに病に苦しんだ。",
+          "source_ids": [
+            16269
+          ],
+          "source_spans": [
+            {
+              "source_id": 16269,
+              "start": 0,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "夢で告げを受けたため、駿河国の方上御厨で<ruby>地頭<rt>じとう</rt></ruby>の武田五郎<ruby>信光<rt>のぶみつ</rt></ruby>が行っていた所務を止め、その御厨を大神宮の領地に寄進した。<ruby>広元<rt>ひろもと</rt></ruby>が取り仕切った。",
+          "source_ids": [
+            16270,
+            16271
+          ],
+          "source_spans": [
+            {
+              "source_id": 16270,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16271,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の表記は「太神宮」。この記事は病名や夢で告げられた言葉を記さない。",
+    "日付は三月十日、刊本の干支は<ruby>己卯<rt>つちのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718\">底本718コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家の病と方上御厨の寄進",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）三月十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年三月十日",
+  "date_label": "建仁三年（一二〇三）三月十日",
+  "summary": "頼家は夢の告げを受け、方上御厨の所務を止めて大神宮へ寄進する。",
+  "source_start": 16269,
+  "source_end": 16271,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "718右46頁10〜12列で己卯、去夜亥尅、夢想、方上御厨、所務、太神宮領、奉行を確認。",
+      "target_snapshot": "versions/1974-01-before.json",
+      "target": "aabfc1b9071ca8c78b87de9411ffd0d3cfb8d15482675af19ed7a63d89cd28c4",
+      "result_snapshot": "versions/1974-01-after.json",
+      "result_sha256": "aabfc1b9071ca8c78b87de9411ffd0d3cfb8d15482675af19ed7a63d89cd28c4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "発病と寄進の二段。",
+      "target_snapshot": "versions/1974-02-before.json",
+      "target": "aabfc1b9071ca8c78b87de9411ffd0d3cfb8d15482675af19ed7a63d89cd28c4",
+      "result_snapshot": "versions/1974-02-after.json",
+      "result_sha256": "721da85ffd84309287ede32227cf0dc00597c51e2a32718d66464939bd422f47"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十日の記載と去夜を区分。",
+      "target_snapshot": "versions/1974-03-before.json",
+      "target": "721da85ffd84309287ede32227cf0dc00597c51e2a32718d66464939bd422f47",
+      "result_snapshot": "versions/1974-03-after.json",
+      "result_sha256": "721da85ffd84309287ede32227cf0dc00597c51e2a32718d66464939bd422f47"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地頭は信光、取り仕切るのは広元。",
+      "target_snapshot": "versions/1974-04-before.json",
+      "target": "721da85ffd84309287ede32227cf0dc00597c51e2a32718d66464939bd422f47",
+      "result_snapshot": "versions/1974-04-after.json",
+      "result_sha256": "4551a7edee69f0af5bb7ab71ea07be48e00bc6c0c5b6d5836fb5f65f67abb41e"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "所務の停止は御厨に係る。",
+      "target_snapshot": "versions/1974-05-before.json",
+      "target": "4551a7edee69f0af5bb7ab71ea07be48e00bc6c0c5b6d5836fb5f65f67abb41e",
+      "result_snapshot": "versions/1974-05-after.json",
+      "result_sha256": "4551a7edee69f0af5bb7ab71ea07be48e00bc6c0c5b6d5836fb5f65f67abb41e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "夢の告げから地頭の所務停止と寄進へ。",
+      "target_snapshot": "versions/1974-06-before.json",
+      "target": "4551a7edee69f0af5bb7ab71ea07be48e00bc6c0c5b6d5836fb5f65f67abb41e",
+      "result_snapshot": "versions/1974-06-after.json",
+      "result_sha256": "3a64483295efbd2626abc5563ba1b989bafa3bb9821639cb8b39dcb0e9df0c62"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "病名と夢の具体的な内容は不明。",
+      "target_snapshot": "versions/1974-07-before.json",
+      "target": "3a64483295efbd2626abc5563ba1b989bafa3bb9821639cb8b39dcb0e9df0c62",
+      "result_snapshot": "versions/1974-07-after.json",
+      "result_sha256": "313aca6b2ef0a918dd4db04e4498689b5669a222082f766cd693440756a2b8eb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に実際の寄進対象。",
+      "target_snapshot": "versions/1974-08-before.json",
+      "target": "313aca6b2ef0a918dd4db04e4498689b5669a222082f766cd693440756a2b8eb",
+      "result_snapshot": "versions/1974-08-after.json",
+      "result_sha256": "0fafa7107f0ef6551a7924585f5fddc460770d7b43b61b6254a768e12b4c4eaa"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地頭・信光・広元は傍訓。",
+      "target_snapshot": "versions/1974-09-before.json",
+      "target": "0fafa7107f0ef6551a7924585f5fddc460770d7b43b61b6254a768e12b4c4eaa",
+      "result_snapshot": "versions/1974-09-after.json",
+      "result_sha256": "06aed03e60db78065600ccc5d433fd00f5b6fcdf5d8605bbf8b233413e734c7d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "次の十四日に続く病の経過を混ぜない。",
+      "target_snapshot": "versions/1974-10-before.json",
+      "target": "06aed03e60db78065600ccc5d433fd00f5b6fcdf5d8605bbf8b233413e734c7d",
+      "result_snapshot": "versions/1974-10-after.json",
+      "result_sha256": "06aed03e60db78065600ccc5d433fd00f5b6fcdf5d8605bbf8b233413e734c7d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "地頭",
+      "reading": "じとう",
+      "source_id": 16270,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718",
+      "source_snapshot": "references/718.jpg",
+      "source_sha256": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64",
+      "checked_at": "2026-12-12",
+      "reading_basis": "718右46頁11列の傍訓チトウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "信光",
+      "reading": "のぶみつ",
+      "source_id": 16271,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718",
+      "source_snapshot": "references/718.jpg",
+      "source_sha256": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同12列の傍訓ノブミツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "広元",
+      "reading": "ひろもと",
+      "source_id": 16271,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718",
+      "source_snapshot": "references/718.jpg",
+      "source_sha256": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同12列「廣元」の傍訓ヒロモト。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16269,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己卯",
+      "reading": "つちのとう",
+      "source_id": 16269,
+      "canvas": 718,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "方上御厨",
+      "reading": null,
+      "source_id": 16270,
+      "canvas": 718,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/718",
+      "source_snapshot": "references/718.jpg",
+      "source_sha256": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64",
+      "checked_at": "2026-12-12",
+      "reading_basis": "全体の読みを確証できない。",
+      "status": "held",
+      "locations": "p-02"
+    }
+  ],
+  "final_manuscript_sha256": "06aed03e60db78065600ccc5d433fd00f5b6fcdf5d8605bbf8b233413e734c7d",
+  "image": {
+    "file": "1974-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "駿河国の方上御厨を寄進した記事に添える、春の耕地（想像図）",
+    "alt": "斜面の松越しに畑と丘が広がり、手前の細い流れが畑の間で弧を描く。",
+    "focus_y": 0.6
+  },
+  "scan_verification": {
+    "scans": [
+      718
+    ],
+    "scan_sha256": {
+      "718": "4655c1ff3db26bb645461c7b0c332c50a3aaeb598a1244ded1d7b595a7e50a64"
+    },
+    "evidence_file": "1974-facsimile-review.md",
+    "evidence_sha256": "7a8a2e287446e006cc9d56d48ab4cec23d4d5af792944324789abe482d46d36b",
+    "findings": "718右46頁10〜12列で己卯、去夜亥尅、夢想、方上御厨、所務、太神宮領、奉行を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b38c6675b246a81309c72f59aca1953ab8ead725377bc6534fc080fcc815c49f",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

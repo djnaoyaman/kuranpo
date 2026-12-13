@@ -1,0 +1,314 @@
+{
+  "number": 1948,
+  "title": "三嶋社の祭と、朝昼夕の蹴鞠",
+  "sections": [
+    {
+      "date": "九月十日",
+      "heading": "九月十日",
+      "weather": "辛亥",
+      "source_start": 16164,
+      "source_end": 16168,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十日。晴れ。<ruby>三嶋<rt>みしま</rt></ruby>社の祭で、江馬四郎が<ruby>奉幣<rt>ほうへい</rt></ruby>の使いを務めた。",
+          "source_ids": [
+            16164,
+            16165
+          ],
+          "source_spans": [
+            {
+              "source_id": 16164,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16165,
+              "start": 0,
+              "end": 1
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日の蹴鞠は三度。北条五郎時房、紀内<ruby>行景<rt>ゆきかげ</rt></ruby>、肥田八郎宗直、比企弥四郎、<ruby>源性<rt>げんしょう</rt></ruby>、義印らが加わった。",
+          "source_ids": [
+            16165,
+            16166
+          ],
+          "source_spans": [
+            {
+              "source_id": 16165,
+              "start": 1,
+              "end": 22
+            },
+            {
+              "source_id": 16166,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "鞠の数は朝が二百七十と百六十。昼が二百八十と二百三十。夕方が百三十、三百九十、五百五十だった。",
+          "source_ids": [
+            16166,
+            16167,
+            16168
+          ],
+          "source_spans": [
+            {
+              "source_id": 16166,
+              "start": 22,
+              "end": 24
+            },
+            {
+              "source_id": 16167,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16168,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "北条五郎はこの条に「時房」。朝・昼・夕の計三度と、各回に記された二・二・三件の数を区別した。",
+    "日付は九月十日、刊本の干支は<ruby>辛亥<rt>かのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/714\">底本714コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>三嶋<rt>みしま</rt></ruby>社の祭と、朝昼夕の蹴鞠",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）九月十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年九月十日",
+  "date_label": "建仁二年（一二〇二）九月十日",
+  "summary": "江馬四郎が祭の使いを務める。同じ日、蹴鞠が朝・昼・夕に行われる。",
+  "source_start": 16164,
+  "source_end": 16168,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "714右38頁1〜5列で辛亥、三嶋社、江馬四郎主、三箇度、六名、朝昼夕の数を確認。",
+      "target_snapshot": "versions/1948-01-before.json",
+      "target": "fc3ac8c406639dc7cc83b4406a7d1d0736f4d9d5f9c946f2c45c2550362a580e",
+      "result_snapshot": "versions/1948-01-after.json",
+      "result_sha256": "fc3ac8c406639dc7cc83b4406a7d1d0736f4d9d5f9c946f2c45c2550362a580e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祭の使い、鞠と人々、時刻別の鞠数の三段。",
+      "target_snapshot": "versions/1948-02-before.json",
+      "target": "fc3ac8c406639dc7cc83b4406a7d1d0736f4d9d5f9c946f2c45c2550362a580e",
+      "result_snapshot": "versions/1948-02-after.json",
+      "result_sha256": "99f1735c0f1977e92f24e8cc56ecf185fd411b99c9ecf0e88681bba96235c99e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十日を九日の鶴岡と区別。",
+      "target_snapshot": "versions/1948-03-before.json",
+      "target": "99f1735c0f1977e92f24e8cc56ecf185fd411b99c9ecf0e88681bba96235c99e",
+      "result_snapshot": "versions/1948-03-after.json",
+      "result_sha256": "99f1735c0f1977e92f24e8cc56ecf185fd411b99c9ecf0e88681bba96235c99e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "時房の刻字、二列にまたがる紀内行景を残した。",
+      "target_snapshot": "versions/1948-04-before.json",
+      "target": "99f1735c0f1977e92f24e8cc56ecf185fd411b99c9ecf0e88681bba96235c99e",
+      "result_snapshot": "versions/1948-04-after.json",
+      "result_sha256": "69025b3bb14ded22f24a36475de2fcfe234b2cd106c0c5259783561b4d876313"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "朝二・昼二・夕三を再計数。",
+      "target_snapshot": "versions/1948-05-before.json",
+      "target": "69025b3bb14ded22f24a36475de2fcfe234b2cd106c0c5259783561b4d876313",
+      "result_snapshot": "versions/1948-05-after.json",
+      "result_sha256": "69025b3bb14ded22f24a36475de2fcfe234b2cd106c0c5259783561b4d876313"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "数を朝昼夕の三文に割った。",
+      "target_snapshot": "versions/1948-06-before.json",
+      "target": "69025b3bb14ded22f24a36475de2fcfe234b2cd106c0c5259783561b4d876313",
+      "result_snapshot": "versions/1948-06-after.json",
+      "result_sha256": "e442aceca601f3deedf8b5e96891056c6c3c8aee8545a186aeb3b56d34c30dc2"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三度の意味を注で分けた。",
+      "target_snapshot": "versions/1948-07-before.json",
+      "target": "e442aceca601f3deedf8b5e96891056c6c3c8aee8545a186aeb3b56d34c30dc2",
+      "result_snapshot": "versions/1948-07-after.json",
+      "result_sha256": "44abd89ac047683adab3181e4686dbbfb28f8ca313a8eb614dbc7b1f38c6f59e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に祭と朝昼夕。",
+      "target_snapshot": "versions/1948-08-before.json",
+      "target": "44abd89ac047683adab3181e4686dbbfb28f8ca313a8eb614dbc7b1f38c6f59e",
+      "result_snapshot": "versions/1948-08-after.json",
+      "result_sha256": "bef5af6092a25663ff3ef3fc31eb25a577fe2ce718906d87cbf33fef5b410ce0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三嶋、奉幣、行景、源性の傍訓を確認。",
+      "target_snapshot": "versions/1948-09-before.json",
+      "target": "bef5af6092a25663ff3ef3fc31eb25a577fe2ce718906d87cbf33fef5b410ce0",
+      "result_snapshot": "versions/1948-09-after.json",
+      "result_sha256": "2ccf112fcfc734ec2b88463420c0cc40a371909b8d1e5884d1154abdae5e4506"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付、名、昼の二百八十・二百三十と十一日を確認。",
+      "target_snapshot": "versions/1948-10-before.json",
+      "target": "2ccf112fcfc734ec2b88463420c0cc40a371909b8d1e5884d1154abdae5e4506",
+      "result_snapshot": "versions/1948-10-after.json",
+      "result_sha256": "2ccf112fcfc734ec2b88463420c0cc40a371909b8d1e5884d1154abdae5e4506"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三嶋",
+      "reading": "みしま",
+      "source_id": 16164,
+      "canvas": 714,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/714",
+      "source_snapshot": "references/714.jpg",
+      "source_sha256": "63971bef3088af48c5751fd93d612362654dbf6e8a0a794683f9cc30efbf7fd6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "714右38頁1列の傍訓ミシマ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "奉幣",
+      "reading": "ほうへい",
+      "source_id": 16164,
+      "canvas": 714,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/714",
+      "source_snapshot": "references/714.jpg",
+      "source_sha256": "63971bef3088af48c5751fd93d612362654dbf6e8a0a794683f9cc30efbf7fd6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "714右38頁1列「奉弊」の傍訓ホウヘイ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "行景",
+      "reading": "ゆきかげ",
+      "source_id": 16165,
+      "canvas": 714,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/714",
+      "source_snapshot": "references/714.jpg",
+      "source_sha256": "63971bef3088af48c5751fd93d612362654dbf6e8a0a794683f9cc30efbf7fd6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "714右38頁2〜3列跨ぎの傍訓ユキカゲ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "源性",
+      "reading": "げんしょう",
+      "source_id": 16166,
+      "canvas": 714,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/714",
+      "source_snapshot": "references/714.jpg",
+      "source_sha256": "63971bef3088af48c5751fd93d612362654dbf6e8a0a794683f9cc30efbf7fd6",
+      "checked_at": "2026-12-12",
+      "reading_basis": "714右38頁3列の傍訓ゲンシヤウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16164,
+      "canvas": 714,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "辛亥",
+      "reading": "かのとい",
+      "source_id": 16164,
+      "canvas": 714,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "2ccf112fcfc734ec2b88463420c0cc40a371909b8d1e5884d1154abdae5e4506",
+  "image": {
+    "file": "1948-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "三嶋社の祭の日の蹴鞠（想像図）",
+    "alt": "軒先の向こうの土の庭に人が間を空けて立ち、一つの淡い鞠が浮いている。",
+    "focus_y": 0.59
+  },
+  "scan_verification": {
+    "scans": [
+      714
+    ],
+    "scan_sha256": {
+      "714": "63971bef3088af48c5751fd93d612362654dbf6e8a0a794683f9cc30efbf7fd6"
+    },
+    "evidence_file": "1948-facsimile-review.md",
+    "evidence_sha256": "2a1fd00e8deb27f835751d2bfa3553a57aba9a96d5cfb66e85be76c8a410e483",
+    "findings": "714右38頁1〜5列で辛亥、三嶋社、江馬四郎主、三箇度、六名、朝昼夕の数を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f0e38675b18983b10ff46be0248a134362fa6be78bf2afb31b65d64763728830",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

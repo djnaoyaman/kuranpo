@@ -1,0 +1,235 @@
+{
+  "number": 2046,
+  "title": "訴訟の文書提出から三日を処理の区切りとする",
+  "sections": [
+    {
+      "date": "十二月十八日",
+      "heading": "十二月十八日",
+      "weather": "壬子",
+      "source_start": 16677,
+      "source_end": 16679,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十八日。人々の訴えの是非を判断する<ruby>文書<rt>もんじょ</rt></ruby>を御前に提出したあと、三日になっても指示が出されなければ、奉行人を怠慢のとがに問うという定めが設けられたという。",
+          "source_ids": [
+            16677,
+            16678,
+            16679
+          ],
+          "source_spans": [
+            {
+              "source_id": 16677,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16678,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16679,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "三日の起点は文書の「進覽」のあと。訴え出た日を起点にしない。",
+    "日付は十二月十八日、刊本の干支は<ruby>壬子<rt>みずのえね</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736\">底本736コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "訴訟の文書提出から三日を処理の区切りとする",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十二月十八日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十二月十八日",
+  "date_label": "建仁三年（一二〇三）十二月十八日",
+  "summary": "三日たっても指示を出さない奉行人を、怠慢に問う定めが設けられた。",
+  "source_start": 16677,
+  "source_end": 16679,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "736右82頁6〜8列で壬子、訴論是非、進覽文書之後、三箇日、不加下知、奉行人、緩怠過、法を確認。 736コマ右82頁6列。「文書」の傍訓「モンジヨ」を実見し、「もんじょ」を採用。",
+      "target_snapshot": "versions/2046-01-before.json",
+      "target": "8a5b94b5db3ca917721d14e994312cee92fb8273d80a9154b73ba90bf2c6219e",
+      "result_snapshot": "versions/2046-01-after.json",
+      "result_sha256": "8a5b94b5db3ca917721d14e994312cee92fb8273d80a9154b73ba90bf2c6219e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "法文の趣旨を一段。",
+      "target_snapshot": "versions/2046-02-before.json",
+      "target": "8a5b94b5db3ca917721d14e994312cee92fb8273d80a9154b73ba90bf2c6219e",
+      "result_snapshot": "versions/2046-02-after.json",
+      "result_sha256": "2beadb2d8bf82f28c7b58b3e32a79d161c898e6f58e7dcfcfaedf5e12fac4592"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十二月十八日。",
+      "target_snapshot": "versions/2046-03-before.json",
+      "target": "2beadb2d8bf82f28c7b58b3e32a79d161c898e6f58e7dcfcfaedf5e12fac4592",
+      "result_snapshot": "versions/2046-03-after.json",
+      "result_sha256": "2beadb2d8bf82f28c7b58b3e32a79d161c898e6f58e7dcfcfaedf5e12fac4592"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "怠慢のとがは奉行人。",
+      "target_snapshot": "versions/2046-04-before.json",
+      "target": "2beadb2d8bf82f28c7b58b3e32a79d161c898e6f58e7dcfcfaedf5e12fac4592",
+      "result_snapshot": "versions/2046-04-after.json",
+      "result_sha256": "784ca196772dbbfe9ea9a817bacac5e6a93ecbed0c8d8ec1e9fc9c8e2b91dbe0"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "起算は文書提出のあと。",
+      "target_snapshot": "versions/2046-05-before.json",
+      "target": "784ca196772dbbfe9ea9a817bacac5e6a93ecbed0c8d8ec1e9fc9c8e2b91dbe0",
+      "result_snapshot": "versions/2046-05-after.json",
+      "result_sha256": "784ca196772dbbfe9ea9a817bacac5e6a93ecbed0c8d8ec1e9fc9c8e2b91dbe0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "条件と処分を同じ文に。",
+      "target_snapshot": "versions/2046-06-before.json",
+      "target": "784ca196772dbbfe9ea9a817bacac5e6a93ecbed0c8d8ec1e9fc9c8e2b91dbe0",
+      "result_snapshot": "versions/2046-06-after.json",
+      "result_sha256": "fe8466a6cb8a0c8c5ae7c8f8ef770f907286141011292ee9d09ee1e27b6de94e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "個々の裁決の内容は不明。",
+      "target_snapshot": "versions/2046-07-before.json",
+      "target": "fe8466a6cb8a0c8c5ae7c8f8ef770f907286141011292ee9d09ee1e27b6de94e",
+      "result_snapshot": "versions/2046-07-after.json",
+      "result_sha256": "5be67b7c958b5a7090c2423255a1567b8ddc014ed317a270f23a14c0180ef428"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に起点と期限。 p-01「文書」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/2046-08-before.json",
+      "target": "5be67b7c958b5a7090c2423255a1567b8ddc014ed317a270f23a14c0180ef428",
+      "result_snapshot": "versions/2046-08-after.json",
+      "result_sha256": "c3d84f6c57d11e74fada1f4ba2731037e6fb3c1f465fecc7ed8cdbe72f0809c0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "奉行人の部分傍訓を語義確認。 底本16677の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/2046-09-before.json",
+      "target": "c3d84f6c57d11e74fada1f4ba2731037e6fb3c1f465fecc7ed8cdbe72f0809c0",
+      "result_snapshot": "versions/2046-09-after.json",
+      "result_sha256": "a7776acf770029d3b18bbdbc98b3e5cdc69701718224697c083f9a40a8d2d929"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二十二日と区分。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/2046-10-before.json",
+      "target": "a7776acf770029d3b18bbdbc98b3e5cdc69701718224697c083f9a40a8d2d929",
+      "result_snapshot": "versions/2046-10-after.json",
+      "result_sha256": "a7776acf770029d3b18bbdbc98b3e5cdc69701718224697c083f9a40a8d2d929"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "文書",
+      "reading": "もんじょ",
+      "source_id": 16677,
+      "canvas": 736,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736",
+      "source_snapshot": "references/736.jpg",
+      "source_sha256": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd",
+      "checked_at": "2026-12-12",
+      "reading_basis": "736コマ右82頁6列。「文書」の傍訓「モンジヨ」を実見し、「もんじょ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16677,
+      "canvas": 736,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬子",
+      "reading": "みずのえね",
+      "source_id": 16677,
+      "canvas": 736,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "a7776acf770029d3b18bbdbc98b3e5cdc69701718224697c083f9a40a8d2d929",
+  "image": {
+    "file": "2046-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "訴訟の進覽に添える重ねた紙（想像図）",
+    "alt": "静かな木造の室内で、文字のない折り紙の束に淡い光が当たっている。",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      736
+    ],
+    "scan_sha256": {
+      "736": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd"
+    },
+    "evidence_file": "2046-facsimile-review.md",
+    "evidence_sha256": "4a6c86f125ea4abf6a2862d09fa7d54418f7df21382dc00731066143efbeeb78",
+    "findings": "736右82頁6〜8列で壬子、訴論是非、進覽文書之後、三箇日、不加下知、奉行人、緩怠過、法を確認。 736コマ右82頁6列。「文書」の傍訓「モンジヨ」を実見し、「もんじょ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1c7832bc40d37daf7d58783a44dfc7bf2f2db9dfb7517cb91315cc55af9f6a39",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

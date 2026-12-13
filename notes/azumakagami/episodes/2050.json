@@ -1,0 +1,269 @@
+{
+  "number": 2050,
+  "title": "御所で心経会を営む",
+  "sections": [
+    {
+      "date": "正月八日",
+      "heading": "正月八日",
+      "weather": "壬申",
+      "source_start": 16691,
+      "source_end": 16692,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "八日。曇り。御所で<ruby>心経会<rt>しんぎょうえ</rt></ruby>があり、<ruby>真智房<rt>しんちぼう</rt></ruby><ruby>法橋<rt>ほっきょう</rt></ruby>が導師を務めた。招かれた僧は六人だった。",
+          "source_ids": [
+            16691,
+            16692
+          ],
+          "source_spans": [
+            {
+              "source_id": 16691,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16692,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍実朝は南面に出た。儀式が終わると馬が引き出された。",
+          "source_ids": [
+            16692
+          ],
+          "source_spans": [
+            {
+              "source_id": 16692,
+              "start": 4,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「真智房法橋」はこの記事の表記。馬が引き出された後に何をしたかは書かれない。",
+    "日付は正月八日、刊本の干支は<ruby>壬申<rt>みずのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736\">底本736コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "御所で<ruby>心経会<rt>しんぎょうえ</rt></ruby>を営む",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>四年（一二〇四）正月八日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁四年正月八日",
+  "date_label": "建仁四年（一二〇四）正月八日",
+  "summary": "真智房法橋が導師を務め、実朝は南面に姿を見せる。",
+  "source_start": 16691,
+  "source_end": 16692,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "736左83頁8〜9列で壬申、陰、心經會、眞智房法橋、六口、南面、事訖、牽御馬を確認。",
+      "target_snapshot": "versions/2050-01-before.json",
+      "target": "08ad8bb3299a781e835d8d68f99253d4f8490c31f1e4751cd372031661b356da",
+      "result_snapshot": "versions/2050-01-after.json",
+      "result_sha256": "08ad8bb3299a781e835d8d68f99253d4f8490c31f1e4751cd372031661b356da"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "会と実朝の動きを二段。",
+      "target_snapshot": "versions/2050-02-before.json",
+      "target": "08ad8bb3299a781e835d8d68f99253d4f8490c31f1e4751cd372031661b356da",
+      "result_snapshot": "versions/2050-02-after.json",
+      "result_sha256": "7c8234b0076439c6018a197881cb5b8029beebfd383ed2a8532806456d1bea59"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "正月八日。",
+      "target_snapshot": "versions/2050-03-before.json",
+      "target": "7c8234b0076439c6018a197881cb5b8029beebfd383ed2a8532806456d1bea59",
+      "result_snapshot": "versions/2050-03-after.json",
+      "result_sha256": "7c8234b0076439c6018a197881cb5b8029beebfd383ed2a8532806456d1bea59"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "真智房は導師。",
+      "target_snapshot": "versions/2050-04-before.json",
+      "target": "7c8234b0076439c6018a197881cb5b8029beebfd383ed2a8532806456d1bea59",
+      "result_snapshot": "versions/2050-04-after.json",
+      "result_sha256": "d84ea8f6693b2cf12997c1b1fb5ce2133c343df82b16bc68a8b03f8d3cf495e7"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "請僧六人。馬に誰が乗ったかは補わない。",
+      "target_snapshot": "versions/2050-05-before.json",
+      "target": "d84ea8f6693b2cf12997c1b1fb5ce2133c343df82b16bc68a8b03f8d3cf495e7",
+      "result_snapshot": "versions/2050-05-after.json",
+      "result_sha256": "d84ea8f6693b2cf12997c1b1fb5ce2133c343df82b16bc68a8b03f8d3cf495e7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "会、出御、馬の原順。",
+      "target_snapshot": "versions/2050-06-before.json",
+      "target": "d84ea8f6693b2cf12997c1b1fb5ce2133c343df82b16bc68a8b03f8d3cf495e7",
+      "result_snapshot": "versions/2050-06-after.json",
+      "result_sha256": "6746210012991e23edb5bec16cb72dc41b40dbd5f34b27126b792a784c02c35a"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "真智房法橋の字に沿う。",
+      "target_snapshot": "versions/2050-07-before.json",
+      "target": "6746210012991e23edb5bec16cb72dc41b40dbd5f34b27126b792a784c02c35a",
+      "result_snapshot": "versions/2050-07-after.json",
+      "result_sha256": "fbf144af667f804d85546dc98d7325c724e58dfb3c6a4ecc6866ed4ac26b644e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は会場と会の名。",
+      "target_snapshot": "versions/2050-08-before.json",
+      "target": "fbf144af667f804d85546dc98d7325c724e58dfb3c6a4ecc6866ed4ac26b644e",
+      "result_snapshot": "versions/2050-08-after.json",
+      "result_sha256": "a5bcd105f75dd446780fdab912b677e50d7b7ef171f974bcf4fa3d939a28a252"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "心経会、真智房、法橋の傍訓。",
+      "target_snapshot": "versions/2050-09-before.json",
+      "target": "a5bcd105f75dd446780fdab912b677e50d7b7ef171f974bcf4fa3d939a28a252",
+      "result_snapshot": "versions/2050-09-after.json",
+      "result_sha256": "55cf679ef3eaab0116227954360a20a43ff52661e5ec805d0fb1813be95e60de"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十日から分離。",
+      "target_snapshot": "versions/2050-10-before.json",
+      "target": "55cf679ef3eaab0116227954360a20a43ff52661e5ec805d0fb1813be95e60de",
+      "result_snapshot": "versions/2050-10-after.json",
+      "result_sha256": "55cf679ef3eaab0116227954360a20a43ff52661e5ec805d0fb1813be95e60de"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "心経会",
+      "reading": "しんぎょうえ",
+      "source_id": 16691,
+      "canvas": 736,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736",
+      "source_snapshot": "references/736.jpg",
+      "source_sha256": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd",
+      "checked_at": "2026-12-12",
+      "reading_basis": "736左83頁8列「心經會」の傍訓シンギヤウヱ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "真智房",
+      "reading": "しんちぼう",
+      "source_id": 16691,
+      "canvas": 736,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736",
+      "source_snapshot": "references/736.jpg",
+      "source_sha256": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓シンチバウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 16691,
+      "canvas": 736,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736",
+      "source_snapshot": "references/736.jpg",
+      "source_sha256": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓ホツケウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16691,
+      "canvas": 736,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬申",
+      "reading": "みずのえさる",
+      "source_id": 16691,
+      "canvas": 736,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "55cf679ef3eaab0116227954360a20a43ff52661e5ec805d0fb1813be95e60de",
+  "image": {
+    "file": "2050-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "心経会の記事に添える小さな香炉（想像図）",
+    "alt": "曇り空の淡い光が差す木造の室内で、素朴な香炉から細い煙が上がっている。",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      736
+    ],
+    "scan_sha256": {
+      "736": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd"
+    },
+    "evidence_file": "2050-facsimile-review.md",
+    "evidence_sha256": "7d9271e39278d898bbe5102d27d83a7851d810e8982f1ce1f3eb470bbcc75d90",
+    "findings": "736左83頁8〜9列で壬申、陰、心經會、眞智房法橋、六口、南面、事訖、牽御馬を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d9c95b866481d8700f9912452a5b8678e0db1755cf08f571eda8aab93c5f0912",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

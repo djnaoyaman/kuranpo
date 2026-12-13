@@ -1,0 +1,256 @@
+{
+  "number": 2040,
+  "title": "実朝が馬場殿で小笠懸を射る",
+  "sections": [
+    {
+      "date": "十一月二十三日",
+      "heading": "十一月二十三日",
+      "weather": "丙戌",
+      "source_start": 16656,
+      "source_end": 16658,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十三日。将軍実朝は<ruby>馬場殿<rt>ばばどの</rt></ruby>で<ruby>小笠懸<rt>こかさかけ</rt></ruby>を射た。",
+          "source_ids": [
+            16656
+          ],
+          "source_spans": [
+            {
+              "source_id": 16656,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "小山左衛門尉、和田左衛門尉らがその手助けをし、それぞれ馬を賜った。遠州が取り計らったことである。",
+          "source_ids": [
+            16657,
+            16658
+          ],
+          "source_spans": [
+            {
+              "source_id": 16657,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16658,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "左衛門尉二人の名乗りには諱が記されず、本文に「等」が続く。",
+    "日付は十一月二十三日、刊本の干支は<ruby>丙戌<rt>ひのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735\">底本735コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "実朝が<ruby>馬場殿<rt>ばばどの</rt></ruby>で<ruby>小笠懸<rt>こかさかけ</rt></ruby>を射る",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十一月二十三日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十一月二十三日",
+  "date_label": "建仁三年（一二〇三）十一月二十三日",
+  "summary": "小山左衛門尉、和田左衛門尉らが実朝を助け、褒美の馬を賜る。",
+  "source_start": 16656,
+  "source_end": 16658,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "735右80頁9〜11列で丙戌、馬場殿、射小笠懸、小山・和田、扶持、各賜御馬、遠州を照合。",
+      "target_snapshot": "versions/2040-01-before.json",
+      "target": "23aa2ad97ad09380700c977450cc1a981671a78a858871bd99a92383cb03ad98",
+      "result_snapshot": "versions/2040-01-after.json",
+      "result_sha256": "23aa2ad97ad09380700c977450cc1a981671a78a858871bd99a92383cb03ad98"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "射手と補佐・褒美を二段。",
+      "target_snapshot": "versions/2040-02-before.json",
+      "target": "23aa2ad97ad09380700c977450cc1a981671a78a858871bd99a92383cb03ad98",
+      "result_snapshot": "versions/2040-02-after.json",
+      "result_sha256": "c304ddc64c68336e4639969156e24adf662ba578e99d48e26aa0c2c5f04ad236"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十一月二十三日。",
+      "target_snapshot": "versions/2040-03-before.json",
+      "target": "c304ddc64c68336e4639969156e24adf662ba578e99d48e26aa0c2c5f04ad236",
+      "result_snapshot": "versions/2040-03-after.json",
+      "result_sha256": "c304ddc64c68336e4639969156e24adf662ba578e99d48e26aa0c2c5f04ad236"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "射たのは実朝、扶持は二名ら。",
+      "target_snapshot": "versions/2040-04-before.json",
+      "target": "c304ddc64c68336e4639969156e24adf662ba578e99d48e26aa0c2c5f04ad236",
+      "result_snapshot": "versions/2040-04-after.json",
+      "result_sha256": "19dbf146cdbb1942d374dbaa409b56a6523d54bf855e93d59f40355cce4ab0f0"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "賜った人数を二人に限らない。",
+      "target_snapshot": "versions/2040-05-before.json",
+      "target": "19dbf146cdbb1942d374dbaa409b56a6523d54bf855e93d59f40355cce4ab0f0",
+      "result_snapshot": "versions/2040-05-after.json",
+      "result_sha256": "19dbf146cdbb1942d374dbaa409b56a6523d54bf855e93d59f40355cce4ab0f0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "行事とその後の褒美。",
+      "target_snapshot": "versions/2040-06-before.json",
+      "target": "19dbf146cdbb1942d374dbaa409b56a6523d54bf855e93d59f40355cce4ab0f0",
+      "result_snapshot": "versions/2040-06-after.json",
+      "result_sha256": "26a46227a73d15c841fda2d4685a038e52b498bcaea52a39a306381b92afa743"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "等を保持した。",
+      "target_snapshot": "versions/2040-07-before.json",
+      "target": "26a46227a73d15c841fda2d4685a038e52b498bcaea52a39a306381b92afa743",
+      "result_snapshot": "versions/2040-07-after.json",
+      "result_sha256": "4c119abaeb33ea89109b0bb4fe0f7d992711f6de96e9b85e54447aff49c6e764"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に馬場殿と小笠懸。",
+      "target_snapshot": "versions/2040-08-before.json",
+      "target": "4c119abaeb33ea89109b0bb4fe0f7d992711f6de96e9b85e54447aff49c6e764",
+      "result_snapshot": "versions/2040-08-after.json",
+      "result_sha256": "b908ab641340221b2e0e1a030f5c4b1e688408e9eb06942a57ad2b96e0cef9d5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "馬場殿・小笠懸の傍訓。",
+      "target_snapshot": "versions/2040-09-before.json",
+      "target": "b908ab641340221b2e0e1a030f5c4b1e688408e9eb06942a57ad2b96e0cef9d5",
+      "result_snapshot": "versions/2040-09-after.json",
+      "result_sha256": "ca07192fba1898cc51443f1eb65c5510108099cd6e16ef87b82ce27b35e1ae1b"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十二月見出しは次話。",
+      "target_snapshot": "versions/2040-10-before.json",
+      "target": "ca07192fba1898cc51443f1eb65c5510108099cd6e16ef87b82ce27b35e1ae1b",
+      "result_snapshot": "versions/2040-10-after.json",
+      "result_sha256": "ca07192fba1898cc51443f1eb65c5510108099cd6e16ef87b82ce27b35e1ae1b"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "馬場殿",
+      "reading": "ばばどの",
+      "source_id": 16656,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735",
+      "source_snapshot": "references/735.jpg",
+      "source_sha256": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005",
+      "checked_at": "2026-12-12",
+      "reading_basis": "735右80頁9列の傍訓バヾドノ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "小笠懸",
+      "reading": "こかさかけ",
+      "source_id": 16656,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735",
+      "source_snapshot": "references/735.jpg",
+      "source_sha256": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓コカサカケ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16656,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丙戌",
+      "reading": "ひのえいぬ",
+      "source_id": 16656,
+      "canvas": 735,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ca07192fba1898cc51443f1eb65c5510108099cd6e16ef87b82ce27b35e1ae1b",
+  "image": {
+    "file": "2040-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "褒美の馬に添える厩の一景（想像図）",
+    "alt": "板の屋根の下、木の柵のそばに二頭の馬の姿が見える。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      735
+    ],
+    "scan_sha256": {
+      "735": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005"
+    },
+    "evidence_file": "2040-facsimile-review.md",
+    "evidence_sha256": "aefda8611403125178db3abdc3f7635f257addf47c664cbf3879a3ae1d400558",
+    "findings": "735右80頁9〜11列で丙戌、馬場殿、射小笠懸、小山・和田、扶持、各賜御馬、遠州を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6cf705433cf7b722f94218fd4700d6d6b79b99fe84981bcea179c668cea89030",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

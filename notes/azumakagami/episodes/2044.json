@@ -1,0 +1,276 @@
+{
+  "number": 2044,
+  "title": "実朝が永福寺などの御堂で仏を礼拝する",
+  "sections": [
+    {
+      "date": "十二月十四日",
+      "heading": "十二月十四日",
+      "weather": "戊申",
+      "source_start": 16670,
+      "source_end": 16674,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十四日。将軍実朝は輿に乗って<ruby>永福寺<rt>ようふくじ</rt></ruby>などの御堂に参り、仏を礼拝した。",
+          "source_ids": [
+            16670,
+            16671
+          ],
+          "source_spans": [
+            {
+              "source_id": 16670,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16671,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "北条五郎、源大夫将監、大和前司、結城七郎、<ruby>長沼<rt>ながぬま</rt></ruby>五郎、安達右衛門尉、三浦兵衛尉、足立左衛門尉、千葉兵衛尉、佐々木左衛門尉、和田新兵衛尉らが供をした。",
+          "source_ids": [
+            16671,
+            16672,
+            16673,
+            16674
+          ],
+          "source_spans": [
+            {
+              "source_id": 16671,
+              "start": 9,
+              "end": 22
+            },
+            {
+              "source_id": 16672,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16673,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16674,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "記事に列挙されるのは十一の名乗り。「等」が続く。寺の名は永福寺以外に列挙されない。",
+    "日付は十二月十四日、刊本の干支は<ruby>戊申<rt>つちのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735\">底本735コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736\">底本736コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "実朝が<ruby>永福寺<rt>ようふくじ</rt></ruby>などの御堂で仏を礼拝する",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十二月十四日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十二月十四日",
+  "date_label": "建仁三年（一二〇三）十二月十四日",
+  "summary": "実朝は輿で出かけ、北条五郎らが供をする。",
+  "source_start": 16670,
+  "source_end": 16674,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "735左81頁11〜12列〜736右82頁1〜3列で戊申、永福寺、以下御堂、礼佛、御輿、十一表記、供奉を照合。",
+      "target_snapshot": "versions/2044-01-before.json",
+      "target": "c0794c869482f83d07eb37d4f22fd6dbf1ed7bd237a90b3bc30858327f4b3447",
+      "result_snapshot": "versions/2044-01-after.json",
+      "result_sha256": "c0794c869482f83d07eb37d4f22fd6dbf1ed7bd237a90b3bc30858327f4b3447"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "礼拝と供の人々で二段。",
+      "target_snapshot": "versions/2044-02-before.json",
+      "target": "c0794c869482f83d07eb37d4f22fd6dbf1ed7bd237a90b3bc30858327f4b3447",
+      "result_snapshot": "versions/2044-02-after.json",
+      "result_sha256": "660716aaefcc44dd881bb72644bc462dcfc709489748fc68ea3d12f7438345a4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十二月十四日。",
+      "target_snapshot": "versions/2044-03-before.json",
+      "target": "660716aaefcc44dd881bb72644bc462dcfc709489748fc68ea3d12f7438345a4",
+      "result_snapshot": "versions/2044-03-after.json",
+      "result_sha256": "660716aaefcc44dd881bb72644bc462dcfc709489748fc68ea3d12f7438345a4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "輿の人は実朝。",
+      "target_snapshot": "versions/2044-04-before.json",
+      "target": "660716aaefcc44dd881bb72644bc462dcfc709489748fc68ea3d12f7438345a4",
+      "result_snapshot": "versions/2044-04-after.json",
+      "result_sha256": "638c1730615734325f8de3befa503d60998e87e5417c429f08571ba3cafc94ed"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "供は十一表記と等。",
+      "target_snapshot": "versions/2044-05-before.json",
+      "target": "638c1730615734325f8de3befa503d60998e87e5417c429f08571ba3cafc94ed",
+      "result_snapshot": "versions/2044-05-after.json",
+      "result_sha256": "638c1730615734325f8de3befa503d60998e87e5417c429f08571ba3cafc94ed"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大和前司、和田新兵衛尉の跨列を保持。",
+      "target_snapshot": "versions/2044-06-before.json",
+      "target": "638c1730615734325f8de3befa503d60998e87e5417c429f08571ba3cafc94ed",
+      "result_snapshot": "versions/2044-06-after.json",
+      "result_sha256": "d355a18b80d83b22d0a619a6d04d17c6426c6a2b9ac2797e94742b7715cf226e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "他の御堂は加えない。",
+      "target_snapshot": "versions/2044-07-before.json",
+      "target": "d355a18b80d83b22d0a619a6d04d17c6426c6a2b9ac2797e94742b7715cf226e",
+      "result_snapshot": "versions/2044-07-after.json",
+      "result_sha256": "7557f8fd645cf075d04b211c174ac4d5fa0119b22a03042fbdcf41469171e53a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は礼拝。",
+      "target_snapshot": "versions/2044-08-before.json",
+      "target": "7557f8fd645cf075d04b211c174ac4d5fa0119b22a03042fbdcf41469171e53a",
+      "result_snapshot": "versions/2044-08-after.json",
+      "result_sha256": "712ca7ddc4dd3c25c426c93cdd051dc4ba6af3d2accd6ee3a7d212d43405c00a"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "永福寺・長沼の傍訓。",
+      "target_snapshot": "versions/2044-09-before.json",
+      "target": "712ca7ddc4dd3c25c426c93cdd051dc4ba6af3d2accd6ee3a7d212d43405c00a",
+      "result_snapshot": "versions/2044-09-after.json",
+      "result_sha256": "ebc3bed29adc065712e78abadde6323da538bd34fbc60aa86ddbbffa46a059f8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "同じ頁の十五日を分離。",
+      "target_snapshot": "versions/2044-10-before.json",
+      "target": "ebc3bed29adc065712e78abadde6323da538bd34fbc60aa86ddbbffa46a059f8",
+      "result_snapshot": "versions/2044-10-after.json",
+      "result_sha256": "ebc3bed29adc065712e78abadde6323da538bd34fbc60aa86ddbbffa46a059f8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "永福寺",
+      "reading": "ようふくじ",
+      "source_id": 16670,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735",
+      "source_snapshot": "references/735.jpg",
+      "source_sha256": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005",
+      "checked_at": "2026-12-12",
+      "reading_basis": "735左81頁11列の傍訓エウフクジ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "長沼",
+      "reading": "ながぬま",
+      "source_id": 16672,
+      "canvas": 736,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/736",
+      "source_snapshot": "references/736.jpg",
+      "source_sha256": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd",
+      "checked_at": "2026-12-12",
+      "reading_basis": "736右82頁1列の傍訓ナガヌマ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16670,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "戊申",
+      "reading": "つちのえさる",
+      "source_id": 16670,
+      "canvas": 735,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ebc3bed29adc065712e78abadde6323da538bd34fbc60aa86ddbbffa46a059f8",
+  "image": {
+    "file": "2044-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "御堂への参詣に添える林の参道（想像図）",
+    "alt": "細い木立の中を、石段の先の小さな堂へ向かう道が続いている。",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      735,
+      736
+    ],
+    "scan_sha256": {
+      "735": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005",
+      "736": "3f9c6a314ad271a38c8c3b858f50fe27e449bae6e5a0bcbebb18c058b67700dd"
+    },
+    "evidence_file": "2044-facsimile-review.md",
+    "evidence_sha256": "edf438fd8b8331c626c5d5f6a09bde608435d84f0bbc5172df64f035a967e54d",
+    "findings": "735左81頁11〜12列〜736右82頁1〜3列で戊申、永福寺、以下御堂、礼佛、御輿、十一表記、供奉を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "1c7832bc40d37daf7d58783a44dfc7bf2f2db9dfb7517cb91315cc55af9f6a39",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

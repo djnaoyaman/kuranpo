@@ -45,7 +45,7 @@ def japanese_number(n):
 
 def volume_info(e):
     """Return the volume label and year already fixed in the manuscript."""
-    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久(?:[元二三四五六]|十)年|正治[元二三]年|建仁[元二三]年)", e["period"])
+    match = re.match(r"巻(\d+)・(治承[四五]年|養和[元二]年|寿永[元三]年|元暦[元二]年|文治[元二三四五六]年|建久(?:[元二三四五六]|十)年|正治[元二三]年|建仁[元二三四]年|元久[元二]年)", e["period"])
     need(match is not None, f'{e["number"]:03d} 巻・年の表記が不正')
     volume = int(match.group(1))
     era = match.group(2)
@@ -76,7 +76,9 @@ def volume_info(e):
     elif era == "正治三年":
         year = "1201"
     elif era.startswith("建仁"):
-        year = str(1201 + "元二三".index(era[2]))
+        year = str(1201 + "元二三四".index(era[2]))
+    elif era.startswith("元久"):
+        year = str(1204 + "元二".index(era[2]))
     elif era.startswith("文治"):
         year = str(1185 + "元二三四五六".index(era[2]))
     else:
@@ -408,6 +410,22 @@ def volume_seventeen_year_heading(episode, rows):
     return spec
 
 
+def volume_eighteen_year_heading(episode, rows):
+    if episode["number"] != 2049:
+        return None
+    ident = 16684
+    heading = rows.get(ident, {})
+    need(episode["source_start"] == ident + 1 and episode["sections"][0]["source_start"] == ident + 1
+         and volume_info(episode)[:2] == (18, "建仁四年")
+         and heading.get("source") == "△建仁四年甲子正月廿日、爲元久元年"
+         and heading.get("standard") == "△建仁四年甲子二月二十日、元久元年トス"
+         and heading.get("kind") == "year_heading_and_era_change_note" and heading.get("standalone_paratext") is True
+         and str(heading.get("book")) == "11" and scan_number(heading) == 736
+         and (heading.get("side"), heading.get("page"), heading.get("line")) == ("left", 83, 1),
+         "巻十八の建仁四年年記の底本・位置が不一致")
+    return heading
+
+
 def validate(episodes, rows, first, last):
     need([e["number"] for e in episodes] == list(range(first, last + 1)), "話番号に欠落または重複")
     covered = Counter()
@@ -476,6 +494,9 @@ def validate(episodes, rows, first, last):
         seventeenth_year = volume_seventeen_year_heading(e, rows)
         if seventeenth_year is not None:
             separate_rows.add(seventeenth_year[0])
+        eighteenth_year = volume_eighteen_year_heading(e, rows)
+        if eighteenth_year is not None:
+            separate_rows.add(eighteenth_year["id"])
         review = e["review"]
         for kind in ("校正", "推敲"):
             need(sorted(r["pass"] for r in review if r["kind"] == kind) == [1, 2, 3, 4, 5], tag + " 十回の編集記録")
@@ -574,6 +595,17 @@ def render_article(e, rows, all_titles, hosted_images=None):
         out.append(f'<details class="note"><summary>年記の原文</summary><div class="note-body">'
                    f'<p>寛永三年刊『東鑑』巻十七、<a href="{NIJL}{canvas}">{canvas}コマ</a>。翻刻ID {source_id}。</p>'
                    f'<div class="original">{escape(source.replace("△", "　"))}</div>'
+                   f'<p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details></section>')
+    eighteenth_year = volume_eighteen_year_heading(e, rows)
+    if eighteenth_year is not None:
+        source_text = eighteenth_year["source"].replace("△", "　")
+        out.append('<section id="entry-16684" aria-labelledby="heading-entry-16684">'
+                   '<h2 id="heading-entry-16684">建仁四年の年記</h2>'
+                   '<p class="words">建仁四年、甲子。底本の年記では正月二十日を元久元年とする。'
+                   '国史大系と公式データベースの標準欄では二月二十日とする。</p>')
+        out.append(f'<details class="note"><summary>年記の原文</summary><div class="note-body">'
+                   f'<p>寛永三年刊『東鑑』巻十八、<a href="{NIJL}736">736コマ</a>。翻刻ID 16684。</p>'
+                   f'<div class="original">{escape(source_text)}</div>'
                    f'<p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details></section>')
     for i, section in enumerate(e["sections"], 1):
         sid = f'entry-{section["source_start"]}'

@@ -1,0 +1,249 @@
+{
+  "number": 2039,
+  "title": "実朝の代始めに当年の年貢を減らす",
+  "sections": [
+    {
+      "date": "十一月十九日",
+      "heading": "十一月十九日",
+      "weather": "壬午",
+      "source_start": 16653,
+      "source_end": 16655,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十九日。関東の分国と<ruby>相模<rt>さがみ</rt></ruby>・伊豆などの国々で、人々がこの年に納める年貢の数量を減らすよう仰せがあった。",
+          "source_ids": [
+            16653,
+            16654
+          ],
+          "source_spans": [
+            {
+              "source_id": 16653,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16654,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "将軍の代始めに、人々の家々の負担を軽くしようとする善政であったという。",
+          "source_ids": [
+            16654,
+            16655
+          ],
+          "source_spans": [
+            {
+              "source_id": 16654,
+              "start": 10,
+              "end": 21
+            },
+            {
+              "source_id": 16655,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は「員休」。比較欄の「休」をそのまま本文の字として用いず、前の年貢減量を踏まえて負担を軽くする趣旨とした。減免幅の数字は書かれない。",
+    "日付は十一月十九日、刊本の干支は<ruby>壬午<rt>みずのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735\">底本735コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "実朝の代始めに当年の年貢を減らす",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十一月十九日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十一月十九日",
+  "date_label": "建仁三年（一二〇三）十一月十九日",
+  "summary": "関東の分国と相模・伊豆などで、民の負担を減らすようとりはからう。",
+  "source_start": 16653,
+  "source_end": 16655,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "735右80頁6〜8列で壬午、關東御分國、相摸、伊豆、百姓、乃貢員數、御代始、員休、民戸、善政を確認。 735コマ右80頁6列。「相摸」を実見。同じ底本の454コマ右24頁9列（10272）の傍訓「サカミ」を照合し、「さがみ」を採用。",
+      "target_snapshot": "versions/2039-01-before.json",
+      "target": "c790ee4cf32369812ea8445b338430190588e3033a4ee9042dff0e24bc047d47",
+      "result_snapshot": "versions/2039-01-after.json",
+      "result_sha256": "c790ee4cf32369812ea8445b338430190588e3033a4ee9042dff0e24bc047d47"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "命令とその評価を二段。",
+      "target_snapshot": "versions/2039-02-before.json",
+      "target": "c790ee4cf32369812ea8445b338430190588e3033a4ee9042dff0e24bc047d47",
+      "result_snapshot": "versions/2039-02-after.json",
+      "result_sha256": "4668d0dde1baed1d445481edd6d3ce20e79110a1cbe6add62f0be8db1eeaad31"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十一月十九日、当年。",
+      "target_snapshot": "versions/2039-03-before.json",
+      "target": "4668d0dde1baed1d445481edd6d3ce20e79110a1cbe6add62f0be8db1eeaad31",
+      "result_snapshot": "versions/2039-03-after.json",
+      "result_sha256": "4668d0dde1baed1d445481edd6d3ce20e79110a1cbe6add62f0be8db1eeaad31"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "命令の名義は本文を越えて補わない。",
+      "target_snapshot": "versions/2039-04-before.json",
+      "target": "4668d0dde1baed1d445481edd6d3ce20e79110a1cbe6add62f0be8db1eeaad31",
+      "result_snapshot": "versions/2039-04-after.json",
+      "result_sha256": "43b6cd3901b9dcc999dd70d53560b8704159d6a8e97011a8b329f611599fafe3"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "相模、伊豆の列挙と国々を残す。",
+      "target_snapshot": "versions/2039-05-before.json",
+      "target": "43b6cd3901b9dcc999dd70d53560b8704159d6a8e97011a8b329f611599fafe3",
+      "result_snapshot": "versions/2039-05-after.json",
+      "result_sha256": "43b6cd3901b9dcc999dd70d53560b8704159d6a8e97011a8b329f611599fafe3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "命令から記事の評価へ。",
+      "target_snapshot": "versions/2039-06-before.json",
+      "target": "43b6cd3901b9dcc999dd70d53560b8704159d6a8e97011a8b329f611599fafe3",
+      "result_snapshot": "versions/2039-06-after.json",
+      "result_sha256": "0f733605fd5169cc20d5e79b1a68a143383a919f73aef9fab3ec126bdb81c665"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "員休と休を区別。",
+      "target_snapshot": "versions/2039-07-before.json",
+      "target": "0f733605fd5169cc20d5e79b1a68a143383a919f73aef9fab3ec126bdb81c665",
+      "result_snapshot": "versions/2039-07-after.json",
+      "result_sha256": "6100044407f2262826bb82b71fbde7f99694a456560af91aa36be3e01791eed0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に代始め、年貢。 p-01「相模」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/2039-08-before.json",
+      "target": "6100044407f2262826bb82b71fbde7f99694a456560af91aa36be3e01791eed0",
+      "result_snapshot": "versions/2039-08-after.json",
+      "result_sha256": "c42ec1956b38edf1e79e3b952fbab30b08567b9ca73f7151f169e5ee70e960b7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "乃貢は標準訳、別の読みは補わない。 底本16653の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/2039-09-before.json",
+      "target": "c42ec1956b38edf1e79e3b952fbab30b08567b9ca73f7151f169e5ee70e960b7",
+      "result_snapshot": "versions/2039-09-after.json",
+      "result_sha256": "de065907307b58374dfbcf627f58b2f25c679d84d38d8295d6ee43050ebaba19"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二十三日の小笠懸と分離。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/2039-10-before.json",
+      "target": "de065907307b58374dfbcf627f58b2f25c679d84d38d8295d6ee43050ebaba19",
+      "result_snapshot": "versions/2039-10-after.json",
+      "result_sha256": "de065907307b58374dfbcf627f58b2f25c679d84d38d8295d6ee43050ebaba19"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "相模",
+      "reading": "さがみ",
+      "source_id": 16653,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735",
+      "source_snapshot": "references/735.jpg",
+      "source_sha256": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005",
+      "checked_at": "2026-12-12",
+      "reading_basis": "735コマ右80頁6列。「相摸」を実見。同じ底本の454コマ右24頁9列（10272）の傍訓「サカミ」を照合し、「さがみ」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16653,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "壬午",
+      "reading": "みずのえうま",
+      "source_id": 16653,
+      "canvas": 735,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "de065907307b58374dfbcf627f58b2f25c679d84d38d8295d6ee43050ebaba19",
+  "image": {
+    "file": "2039-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "年貢の記事に添える穀物の籠（想像図）",
+    "alt": "木の床に編んだ浅い籠が置かれ、中に穀粒が入っている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      735
+    ],
+    "scan_sha256": {
+      "735": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005"
+    },
+    "evidence_file": "2039-facsimile-review.md",
+    "evidence_sha256": "a9ede9bc4c2f830b184df575e6bf4bf9166a499ca31ee1e20af92f95c0174324",
+    "findings": "735右80頁6〜8列で壬午、關東御分國、相摸、伊豆、百姓、乃貢員數、御代始、員休、民戸、善政を確認。 735コマ右80頁6列。「相摸」を実見。同じ底本の454コマ右24頁9列（10272）の傍訓「サカミ」を照合し、「さがみ」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "6cf705433cf7b722f94218fd4700d6d6b79b99fe84981bcea179c668cea89030",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

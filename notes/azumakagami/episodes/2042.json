@@ -1,0 +1,288 @@
+{
+  "number": 2042,
+  "title": "尼御台所が鶴岡の塔の工事を止める",
+  "sections": [
+    {
+      "date": "十二月三日",
+      "heading": "十二月三日",
+      "weather": "丁酉",
+      "source_start": 16663,
+      "source_end": 16667,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三日。晴れ。尼御台所の取り計らいで、鶴岡別当の<ruby>阿闍梨<rt>あじゃり</rt></ruby><ruby>尊暁<rt>そんぎょう</rt></ruby>に命じ、宮寺の塔を造る工事を止めた。",
+          "source_ids": [
+            16663,
+            16664
+          ],
+          "source_spans": [
+            {
+              "source_id": 16663,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16664,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "最初にこの塔を建て始めたとき、火事があり、鶴岡の宮をはじめ、鎌倉の数町が焼けた。その後、建て直すために地曳をしたところ、幾日もたたぬうちに金吾将軍頼家が病にかかった。",
+          "source_ids": [
+            16664,
+            16665,
+            16666
+          ],
+          "source_spans": [
+            {
+              "source_id": 16664,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "source_id": 16665,
+              "start": 0,
+              "end": 25
+            },
+            {
+              "source_id": 16666,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "そこで不吉だということで、この処置がとられたという。",
+          "source_ids": [
+            16666,
+            16667
+          ],
+          "source_spans": [
+            {
+              "source_id": 16666,
+              "start": 19,
+              "end": 22
+            },
+            {
+              "source_id": 16667,
+              "start": 0,
+              "end": 11
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "火事と頼家の病は、工事を止めた事情として記事が並べたもの。「尊暁」は肩書に添えられた小字。",
+    "日付は十二月三日、刊本の干支は<ruby>丁酉<rt>ひのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735\">底本735コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "尼御台所が鶴岡の塔の工事を止める",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）十二月三日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻18・建仁三年十二月三日",
+  "date_label": "建仁三年（一二〇三）十二月三日",
+  "summary": "刊本は以前の火災と再建準備後の頼家の病を挙げ、中止の事情を伝える。",
+  "source_start": 16663,
+  "source_end": 16667,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "735左81頁4〜8列で丁酉、尼御臺所、鶴岡別當、尊暁の小字、塔婆、火災、數町、再興、地を曳く、金吾病、不吉を確認。",
+      "target_snapshot": "versions/2042-01-before.json",
+      "target": "62df2f15f68d08a176e1c1ebcf808f3c1703a230262367abfc5449158c17a538",
+      "result_snapshot": "versions/2042-01-after.json",
+      "result_sha256": "62df2f15f68d08a176e1c1ebcf808f3c1703a230262367abfc5449158c17a538"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "停止、二つの事情、記事の判断の三段。",
+      "target_snapshot": "versions/2042-02-before.json",
+      "target": "62df2f15f68d08a176e1c1ebcf808f3c1703a230262367abfc5449158c17a538",
+      "result_snapshot": "versions/2042-02-after.json",
+      "result_sha256": "6e5a28fa4fbd7c730c87e6360f82bfd010cb6eee960964a5cedad3cc71d1ebe8"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十二月三日。",
+      "target_snapshot": "versions/2042-03-before.json",
+      "target": "6e5a28fa4fbd7c730c87e6360f82bfd010cb6eee960964a5cedad3cc71d1ebe8",
+      "result_snapshot": "versions/2042-03-after.json",
+      "result_sha256": "6e5a28fa4fbd7c730c87e6360f82bfd010cb6eee960964a5cedad3cc71d1ebe8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "命の取り計らいは尼御台所、命を受けるのは別当。",
+      "target_snapshot": "versions/2042-04-before.json",
+      "target": "6e5a28fa4fbd7c730c87e6360f82bfd010cb6eee960964a5cedad3cc71d1ebe8",
+      "result_snapshot": "versions/2042-04-after.json",
+      "result_sha256": "c6d99e65304754f04b6bdc2d56e1e18ed78a8da968dfaeefa389d226c3a80136"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "火災の年や病名を補わない。",
+      "target_snapshot": "versions/2042-05-before.json",
+      "target": "c6d99e65304754f04b6bdc2d56e1e18ed78a8da968dfaeefa389d226c3a80136",
+      "result_snapshot": "versions/2042-05-after.json",
+      "result_sha256": "c6d99e65304754f04b6bdc2d56e1e18ed78a8da968dfaeefa389d226c3a80136"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "停止を先に、来歴を後に。",
+      "target_snapshot": "versions/2042-06-before.json",
+      "target": "c6d99e65304754f04b6bdc2d56e1e18ed78a8da968dfaeefa389d226c3a80136",
+      "result_snapshot": "versions/2042-06-after.json",
+      "result_sha256": "8ed48f3b73068d2e459a46a59b69811f8b65ae6a0a03a0d413f89eec09753265"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "工事が病を起こしたとは確定させない。",
+      "target_snapshot": "versions/2042-07-before.json",
+      "target": "8ed48f3b73068d2e459a46a59b69811f8b65ae6a0a03a0d413f89eec09753265",
+      "result_snapshot": "versions/2042-07-after.json",
+      "result_sha256": "52d1fa3674ede1cb786b255cf8761a213d2c9edb53828d059e34310734b00be1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は塔の工事。",
+      "target_snapshot": "versions/2042-08-before.json",
+      "target": "52d1fa3674ede1cb786b255cf8761a213d2c9edb53828d059e34310734b00be1",
+      "result_snapshot": "versions/2042-08-after.json",
+      "result_sha256": "2f7518e5b8b774033fbe3cf725cf290ba2946c7fcbfadc074414162b3047c1a2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "阿闍梨・尊暁の傍訓。",
+      "target_snapshot": "versions/2042-09-before.json",
+      "target": "2f7518e5b8b774033fbe3cf725cf290ba2946c7fcbfadc074414162b3047c1a2",
+      "result_snapshot": "versions/2042-09-after.json",
+      "result_sha256": "fda1e06519e602ef1a35ab865fc109960618a524c5baa081e9436517d2f600bd"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十三日の染殿を分けた。",
+      "target_snapshot": "versions/2042-10-before.json",
+      "target": "fda1e06519e602ef1a35ab865fc109960618a524c5baa081e9436517d2f600bd",
+      "result_snapshot": "versions/2042-10-after.json",
+      "result_sha256": "fda1e06519e602ef1a35ab865fc109960618a524c5baa081e9436517d2f600bd"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "阿闍梨",
+      "reading": "あじゃり",
+      "source_id": 16663,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735",
+      "source_snapshot": "references/735.jpg",
+      "source_sha256": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005",
+      "checked_at": "2026-12-12",
+      "reading_basis": "735左81頁4〜5列「阿闍梨」の傍訓アシヤリ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "尊暁",
+      "reading": "そんぎょう",
+      "source_id": 16664,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/735",
+      "source_snapshot": "references/735.jpg",
+      "source_sha256": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同5列の傍訓ソンケウ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16663,
+      "canvas": 735,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "丁酉",
+      "reading": "ひのととり",
+      "source_id": 16663,
+      "canvas": 735,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "fda1e06519e602ef1a35ab865fc109960618a524c5baa081e9436517d2f600bd",
+  "image": {
+    "file": "2042-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "塔の工事停止の記事に添える積み木材（想像図）",
+    "alt": "乾いた日ざしの下、粗く削った角材と丸太が低く積まれている。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      735
+    ],
+    "scan_sha256": {
+      "735": "ebb88b6067a60e12d4388c1971b7bc203cb66d2430a2a770c35681fc672f0005"
+    },
+    "evidence_file": "2042-facsimile-review.md",
+    "evidence_sha256": "f2cfa54afa9ad6872feb3025aa8e691c28f8d8c7881000b0d1a127a2a64d39dc",
+    "findings": "735左81頁4〜8列で丁酉、尼御臺所、鶴岡別當、尊暁の小字、塔婆、火災、數町、再興、地を曳く、金吾病、不吉を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "46704ec559915f195dad5c31bcc77c1d1429c19eb1fdcf0f4b607c8ab7a147da",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

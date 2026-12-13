@@ -1,0 +1,256 @@
+{
+  "number": 2000,
+  "title": "頼家の病が重くなり、祈祷が始まる",
+  "sections": [
+    {
+      "date": "七月二十三日",
+      "heading": "七月二十三日",
+      "weather": "己丑",
+      "source_start": 16348,
+      "source_end": 16349,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十三日。将軍頼家の病が危うい状態に至ったため、いくつもの<ruby>祈祷<rt>きとう</rt></ruby>が始まった。",
+          "source_ids": [
+            16348,
+            16349
+          ],
+          "source_spans": [
+            {
+              "source_id": 16348,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16349,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>卜筮<rt>ぼくぜい</rt></ruby>では、霊神の祟りだと告げられたという。",
+          "source_ids": [
+            16349
+          ],
+          "source_spans": [
+            {
+              "source_id": 16349,
+              "start": 5,
+              "end": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刻字は「崇」、傍訓は「タヽリ」。病の理由については、記事が記す占いの告げを訳した。",
+    "日付は七月二十三日、刊本の干支は<ruby>己丑<rt>つちのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721\">底本721コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "頼家の病が重くなり、<ruby>祈祷<rt>きとう</rt></ruby>が始まる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）七月二十三日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年七月二十三日",
+  "date_label": "建仁三年（一二〇三）七月二十三日",
+  "summary": "頼家が危急に陥り、卜筮は霊神の祟りだと告げたという。",
+  "source_start": 16348,
+  "source_end": 16349,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "721左53頁5〜6列で己丑、危急、數箇、祈祷、卜筮、靈神之崇と傍訓を照合。",
+      "target_snapshot": "versions/2000-01-before.json",
+      "target": "28039d64e7fa4cb22e3293955f0a5814b47c88da4b212abac9d9cfd97d591013",
+      "result_snapshot": "versions/2000-01-after.json",
+      "result_sha256": "28039d64e7fa4cb22e3293955f0a5814b47c88da4b212abac9d9cfd97d591013"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈祷の開始と占いを分段。",
+      "target_snapshot": "versions/2000-02-before.json",
+      "target": "28039d64e7fa4cb22e3293955f0a5814b47c88da4b212abac9d9cfd97d591013",
+      "result_snapshot": "versions/2000-02-after.json",
+      "result_sha256": "6f5b73fa00b4f7da7d8cf40613fa15b84d5f258f6fd5280b68e1d8d14bce991f"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "七月二十三日。",
+      "target_snapshot": "versions/2000-03-before.json",
+      "target": "6f5b73fa00b4f7da7d8cf40613fa15b84d5f258f6fd5280b68e1d8d14bce991f",
+      "result_snapshot": "versions/2000-03-after.json",
+      "result_sha256": "6f5b73fa00b4f7da7d8cf40613fa15b84d5f258f6fd5280b68e1d8d14bce991f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈祷の詳しい担い手は書かれない。",
+      "target_snapshot": "versions/2000-04-before.json",
+      "target": "6f5b73fa00b4f7da7d8cf40613fa15b84d5f258f6fd5280b68e1d8d14bce991f",
+      "result_snapshot": "versions/2000-04-after.json",
+      "result_sha256": "9d2e993b48b71ae6fd37bf06252773887fa129ccac5bf6da9aa835b5598b2d07"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "いくつかとし数量を断定しない。",
+      "target_snapshot": "versions/2000-05-before.json",
+      "target": "9d2e993b48b71ae6fd37bf06252773887fa129ccac5bf6da9aa835b5598b2d07",
+      "result_snapshot": "versions/2000-05-after.json",
+      "result_sha256": "9d2e993b48b71ae6fd37bf06252773887fa129ccac5bf6da9aa835b5598b2d07"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "病状、祈祷、告げ。",
+      "target_snapshot": "versions/2000-06-before.json",
+      "target": "9d2e993b48b71ae6fd37bf06252773887fa129ccac5bf6da9aa835b5598b2d07",
+      "result_snapshot": "versions/2000-06-after.json",
+      "result_sha256": "fcf5cd02c163e3e8339f82d8476313f93b447a9a3aad5b9ca093ebb2f440649c"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "占いを語りの根拠とした。",
+      "target_snapshot": "versions/2000-07-before.json",
+      "target": "fcf5cd02c163e3e8339f82d8476313f93b447a9a3aad5b9ca093ebb2f440649c",
+      "result_snapshot": "versions/2000-07-after.json",
+      "result_sha256": "d58b92b32e9fadda86a73c07251576c0468bbece4bdbd0069f24e06080020951"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は祈祷まで。",
+      "target_snapshot": "versions/2000-08-before.json",
+      "target": "d58b92b32e9fadda86a73c07251576c0468bbece4bdbd0069f24e06080020951",
+      "result_snapshot": "versions/2000-08-after.json",
+      "result_sha256": "1b7933ab6e1ad848546d30ab0a1810205ff034e5c6904bb6b42ab0141310e0f7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "祈祷と卜筮に傍訓。",
+      "target_snapshot": "versions/2000-09-before.json",
+      "target": "1b7933ab6e1ad848546d30ab0a1810205ff034e5c6904bb6b42ab0141310e0f7",
+      "result_snapshot": "versions/2000-09-after.json",
+      "result_sha256": "dc52badd4458fab2a12555a6b235d698e74722069f39d5654e5d49cc113879d8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二十五日の京都からの使いとは別。",
+      "target_snapshot": "versions/2000-10-before.json",
+      "target": "dc52badd4458fab2a12555a6b235d698e74722069f39d5654e5d49cc113879d8",
+      "result_snapshot": "versions/2000-10-after.json",
+      "result_sha256": "dc52badd4458fab2a12555a6b235d698e74722069f39d5654e5d49cc113879d8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "祈祷",
+      "reading": "きとう",
+      "source_id": 16349,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721",
+      "source_snapshot": "references/721.jpg",
+      "source_sha256": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "721左53頁6列の傍訓ゴキタウ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "卜筮",
+      "reading": "ぼくぜい",
+      "source_id": 16349,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721",
+      "source_snapshot": "references/721.jpg",
+      "source_sha256": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "同列の傍訓ボクゼイ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16348,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己丑",
+      "reading": "つちのとうし",
+      "source_id": 16348,
+      "canvas": 721,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "dc52badd4458fab2a12555a6b235d698e74722069f39d5654e5d49cc113879d8",
+  "image": {
+    "file": "2000-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼家のために始まった祈祷に添える、香の煙（想像図）",
+    "alt": "薄暗い木の室で、低い台に置いた小さな鉢から細い煙が立つ。",
+    "focus_y": 0.47
+  },
+  "scan_verification": {
+    "scans": [
+      721
+    ],
+    "scan_sha256": {
+      "721": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d"
+    },
+    "evidence_file": "2000-facsimile-review.md",
+    "evidence_sha256": "eb6be10056fa1739fcf0c6e318bccc8e4ca8a9a6d05c2f1b5131ad0025d3be81",
+    "findings": "721左53頁5〜6列で己丑、危急、數箇、祈祷、卜筮、靈神之崇と傍訓を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "d197ee3dcc1c4861fdd6f7f8a1302832309723ff9d3c79bc0e9f2e35c1cb5941",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

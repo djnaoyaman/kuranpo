@@ -1,0 +1,243 @@
+{
+  "number": 1996,
+  "title": "鶴岡で鳩三羽が争い、一羽が落ちる",
+  "sections": [
+    {
+      "date": "七月四日",
+      "heading": "七月四日",
+      "weather": "庚午",
+      "source_start": 16338,
+      "source_end": 16340,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "七月。小の月である。",
+          "source_ids": [
+            16338
+          ],
+          "source_spans": [
+            {
+              "source_id": 16338,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "四日。未の刻。鶴岡八幡宮では、<ruby>経所<rt>きょうしょ</rt></ruby>と下の回廊がつながるところの上で鳩が三羽つつき合った。そのうち一羽が地面に落ちて死んだ。",
+          "source_ids": [
+            16339,
+            16340
+          ],
+          "source_spans": [
+            {
+              "source_id": 16339,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16340,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「鴿」の傍訓は「ハト」。「造合之上」は建物の接するところの上とした。",
+    "日付は七月四日、刊本の干支は<ruby>庚午<rt>かのえうま</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721\">底本721コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "鶴岡で鳩三羽が争い、一羽が落ちる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>三年（一二〇三）七月四日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁三年七月四日",
+  "date_label": "建仁三年（一二〇三）七月四日",
+  "summary": "経所と下の回廊が接するあたりで争った三羽のうち、一羽が地に落ちて死ぬ。",
+  "source_start": 16338,
+  "source_end": 16340,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "721右52頁7〜9列で七月小、庚午、未剋、經所、下廻廊、造合、鴿三、食合、落地一羽を確認。",
+      "target_snapshot": "versions/1996-01-before.json",
+      "target": "ad478c18805fced62c9d5ae82912f3c2a8df2c0dba71da1f39848a8715e041f6",
+      "result_snapshot": "versions/1996-01-after.json",
+      "result_sha256": "ad478c18805fced62c9d5ae82912f3c2a8df2c0dba71da1f39848a8715e041f6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "月見出しと日条を二段。",
+      "target_snapshot": "versions/1996-02-before.json",
+      "target": "ad478c18805fced62c9d5ae82912f3c2a8df2c0dba71da1f39848a8715e041f6",
+      "result_snapshot": "versions/1996-02-after.json",
+      "result_sha256": "5a9241dba5d29fd43ab2baf4f3014cdce47662f8c09740857092a6a3d02fd509"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "七月四日の未の刻。",
+      "target_snapshot": "versions/1996-03-before.json",
+      "target": "5a9241dba5d29fd43ab2baf4f3014cdce47662f8c09740857092a6a3d02fd509",
+      "result_snapshot": "versions/1996-03-after.json",
+      "result_sha256": "5a9241dba5d29fd43ab2baf4f3014cdce47662f8c09740857092a6a3d02fd509"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鳩は三羽、落ちたのは一羽。",
+      "target_snapshot": "versions/1996-04-before.json",
+      "target": "5a9241dba5d29fd43ab2baf4f3014cdce47662f8c09740857092a6a3d02fd509",
+      "result_snapshot": "versions/1996-04-after.json",
+      "result_sha256": "dbfb6bdb7438a9dd2c397c377a799d63d55a777480be69a7cd6dc992de303b94"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "経所と下回廊の接点。",
+      "target_snapshot": "versions/1996-05-before.json",
+      "target": "dbfb6bdb7438a9dd2c397c377a799d63d55a777480be69a7cd6dc992de303b94",
+      "result_snapshot": "versions/1996-05-after.json",
+      "result_sha256": "dbfb6bdb7438a9dd2c397c377a799d63d55a777480be69a7cd6dc992de303b94"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "起きた場所から争いと落下へ。",
+      "target_snapshot": "versions/1996-06-before.json",
+      "target": "dbfb6bdb7438a9dd2c397c377a799d63d55a777480be69a7cd6dc992de303b94",
+      "result_snapshot": "versions/1996-06-after.json",
+      "result_sha256": "f150b6bde29f21205c24f6384b4283ad34c62b8ff688797a0bcec99c5d80a417"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "食合をつつき合いと訳す。",
+      "target_snapshot": "versions/1996-07-before.json",
+      "target": "f150b6bde29f21205c24f6384b4283ad34c62b8ff688797a0bcec99c5d80a417",
+      "result_snapshot": "versions/1996-07-after.json",
+      "result_sha256": "5a8d0fa38e31aa930514e3c8a2872cb30b594b95dbe0f481a165d40d909ae06c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に三羽と一羽。",
+      "target_snapshot": "versions/1996-08-before.json",
+      "target": "5a8d0fa38e31aa930514e3c8a2872cb30b594b95dbe0f481a165d40d909ae06c",
+      "result_snapshot": "versions/1996-08-after.json",
+      "result_sha256": "834b4bbafc2117c865205db425c94e766269049dc4f79a774081ef90e9557335"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "経所の傍訓を採る。",
+      "target_snapshot": "versions/1996-09-before.json",
+      "target": "834b4bbafc2117c865205db425c94e766269049dc4f79a774081ef90e9557335",
+      "result_snapshot": "versions/1996-09-after.json",
+      "result_sha256": "5abdeab88776ce16680f25d2852afe4e2726fe1ac0d4280bf1e09ab6ea152219"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九日の閼伽棚は別の日。",
+      "target_snapshot": "versions/1996-10-before.json",
+      "target": "5abdeab88776ce16680f25d2852afe4e2726fe1ac0d4280bf1e09ab6ea152219",
+      "result_snapshot": "versions/1996-10-after.json",
+      "result_sha256": "5abdeab88776ce16680f25d2852afe4e2726fe1ac0d4280bf1e09ab6ea152219"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "経所",
+      "reading": "きょうしょ",
+      "source_id": 16339,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/721",
+      "source_snapshot": "references/721.jpg",
+      "source_sha256": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "721右52頁8列「經所」の傍訓キヤウシヨ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16339,
+      "canvas": 721,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚午",
+      "reading": "かのえうま",
+      "source_id": 16339,
+      "canvas": 721,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5abdeab88776ce16680f25d2852afe4e2726fe1ac0d4280bf1e09ab6ea152219",
+  "image": {
+    "file": "1996-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の経所と回廊にとまる鳩（想像図）",
+    "alt": "高さの違う二つの木の屋根に、灰色の鳩が三羽とまっている。",
+    "focus_y": 0.01
+  },
+  "scan_verification": {
+    "scans": [
+      721
+    ],
+    "scan_sha256": {
+      "721": "b49d054d82e6233a5b3ec9f7806f0cb085903c330d0fa555d3643c8d5bc9150d"
+    },
+    "evidence_file": "1996-facsimile-review.md",
+    "evidence_sha256": "a1d24df2a28fa8cf73d69b97532412e9211b0668342e908317a983a9f4c6e56b",
+    "findings": "721右52頁7〜9列で七月小、庚午、未剋、經所、下廻廊、造合、鴿三、食合、落地一羽を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "b70c123a5f653c1bb8bd5cc9ccbe99aeccc130d7931c6ade82dd79d27896673b",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

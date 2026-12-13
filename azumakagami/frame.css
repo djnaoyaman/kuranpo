@@ -121,3 +121,16 @@ footer.colophon { background: var(--paper-appendix); border-top-width: medium; b
 .editor-mark-section .em-label, .editor-mark-section .editor-mark-sub { color: var(--on-ink-soft); opacity: 1; }
 .co-dl .co-credit { flex-direction: column; gap: 2px; }
 .co-dl .co-credit dt { flex: 0 0 auto; }
+
+/* Azumakagami: only dates written in the chronicle are reader-facing.
+   Scope by the series document so neighbouring projects and other routes are unchanged. */
+body[data-page="azumakagami"] nav.series-hierarchy > time[data-serial-date],
+body[data-page="azumakagami"] .toc time.serial-date,
+body[data-page="azumakagami"] .edition-info > .note-body > p:has(> time:first-child + time:last-child):not(:has(> :not(time))),
+body[data-page="azumakagami"] section.note[aria-label="訳者と次回予告"] > .note-body > p > br:has(+ strong),
+body[data-page="azumakagami"] section.note[aria-label="訳者と次回予告"] > .note-body > p > br + strong:last-of-type,
+body[data-page="azumakagami"] section.note[aria-label="訳者と次回予告"] > .note-body > p > time,
+body[data-page="azumakagami"] footer.colophon .co-dl:has(> .co-credit:first-child) > div:nth-child(2):nth-last-child(2),
+body[data-page="azumakagami"] .editor-mark-section > .editor-mark-sub {
+  display: none;
+}

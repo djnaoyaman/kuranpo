@@ -108,6 +108,15 @@ jobs:
           VOLUME17_GENERATOR_AFTER = 'bb2ec5a7044dd97ef7e5a27e0d9d02f9d5f5336c'
           VOLUME17_COVER_BLOB = 'f6b59246794174ff14db451a2a92ecac0c1e48bf'
 
+          VOLUME17_YEAR_RANGE = (1902, 1931)
+          VOLUME17_YEAR_GENERATOR = 'scripts/azuma_publish_batch.py'
+          VOLUME17_YEAR_OLD_BLOB = 'bb2ec5a7044dd97ef7e5a27e0d9d02f9d5f5336c'
+          VOLUME17_YEAR_OLD_SHA = '070a6ea3bebd28a7c8c71b0522b01925ae18e53ad3f605db8caf74a5b697f7f0'
+          VOLUME17_YEAR_NEW_BLOB = 'c024b4b14348a55c82d211d5f70f41f7510349e9'
+          VOLUME17_YEAR_NEW_SHA = 'c4d42a1c757a9dc48fce05f0a9d510233d141e1d23533da4aec870142da2349c'
+          VOLUME17_YEAR_VIEWS = ((1789, 15252, 15253, 15254, 672, '正治二年庚申', '一日'), (1908, 16001, 16002, 16003, 707, '建仁二年壬戌', '三日'))
+          VOLUME17_YEAR_WIDTHS = (320, 375, 390, 430, 1280)
+
           HEX = re.compile(r"[0-9a-f]+")
 
 
@@ -168,6 +177,9 @@ jobs:
               if (first, last) == VOLUME16_YEAR_RANGE:
                   need(not volume_covers, "The volume XVI year heading adds no cover")
                   changed.add(VOLUME16_YEAR_GENERATOR)
+              if (first, last) == VOLUME17_YEAR_RANGE:
+                  need(not volume_covers, "The separate Volume XVII year heading adds no cover")
+                  changed.add(VOLUME17_YEAR_GENERATOR)
               need(set(paths) == added | changed | volume_covers, "Outside the numbered publication path scope")
               return request, added | volume_covers, changed
 
@@ -255,6 +267,27 @@ jobs:
               return f"pages-actions-preflight-{first}-{last}"
 
 
+          def check_volume17_year_receipt(document):
+              expected = [dict(episode=episode, width=width, source_id=year, month_source_id=month,
+                               first_dated_source_id=dated, original=original, original_toggled=True,
+                               numbered_original_toggled=True, first_body_anchor="p-01")
+                          for episode,year,month,dated,_,original,_ in VOLUME17_YEAR_VIEWS
+                          for width in VOLUME17_YEAR_WIDTHS]
+              need(document.get("yearBoundaries") == expected,
+                   "Expected all five original-opening checks for each separately printed year")
+
+
+          def check_volume17_year_renderers(previous, approved):
+              for revision, blob, checksum in ((previous, VOLUME17_YEAR_OLD_BLOB, VOLUME17_YEAR_OLD_SHA),
+                                              (approved, VOLUME17_YEAR_NEW_BLOB, VOLUME17_YEAR_NEW_SHA)):
+                  info = api(f"contents/{VOLUME17_YEAR_GENERATOR}?ref={revision}")
+                  need(info["type"] == "file" and info["encoding"] == "base64" and info["sha"] == blob,
+                       "Unexpected Volume XVII year renderer Git identity")
+                  content = base64.b64decode("".join(info["content"].split()), validate=True)
+                  need(info["size"] == len(content) and hashlib.sha256(content).hexdigest() == checksum,
+                       "Unexpected Volume XVII year renderer SHA-256")
+
+
           def staged_evidence(run_id, expected_record):
               run = api(f"actions/runs/{run_id}")
               need(run["name"] == WORKFLOW_NAME and run["path"] == WORKFLOW and
@@ -284,7 +317,10 @@ jobs:
                            and len(members) == 3 and sum(item.file_size for item in members) < 16_000_000,
                            "Unexpected staging archive")
                       build = json.loads(archive.read("build.json"))
-                      reading = json.loads(archive.read("reading.json"))["results"]
+                      reading_document = json.loads(archive.read("reading.json"))
+                      reading = reading_document["results"]
+                      if (expected_record["first"], expected_record["last"]) == VOLUME17_YEAR_RANGE:
+                          check_volume17_year_receipt(reading_document)
                       manifest = json.loads(archive.read("output-manifest.json"))
               need(build["release_route"] == expected_record and build["control_revision"] == run["head_sha"] and
                    build["github_run_id"] == str(run_id) and build["github_run_attempt"] == str(run["run_attempt"])
@@ -383,6 +419,11 @@ jobs:
                        and (prior_generator["sha"], approved_generator["sha"])
                        == (VOLUME16_YEAR_GENERATOR_BEFORE, VOLUME16_YEAR_GENERATOR_AFTER),
                        "Unreviewed volume XVI year-heading generator bytes")
+              if (request["first"], request["last"]) == VOLUME17_YEAR_RANGE:
+                  check_volume17_year_renderers(previous, approved)
+                  if deploying:
+                      need(approved != current and request["workflow_pr"] is not None,
+                           "Volume XVII year deployment requires its separately reviewed workflow-only merge")
               main = api("branches/main")
               need(main["protected"] and main["commit"]["commit"]["verification"]["verified"], "Main is not signed and protected")
               if deploying:
@@ -400,6 +441,9 @@ jobs:
                   staging_delta = compare(approved, current)
                   need(staging_delta in ({STAGE_SPEC: "added"}, {STAGE_SPEC: "added", WORKFLOW: "modified"}),
                        "Staging revision may add only its isolated spec and optionally change the workflow")
+                  if (request["first"], request["last"]) == VOLUME17_YEAR_RANGE:
+                      need(staging_delta == {STAGE_SPEC: "added", WORKFLOW: "modified"},
+                           "Use the revised Volume XVII year workflow only on the isolated staging branch")
 
               route = dict(request)
               del route["staging_run"]
@@ -599,9 +643,57 @@ jobs:
           const base = 'http://127.0.0.1:8123/kuranpo/azumakagami/';
           const first = Number(process.env.FIRST);
           const last = Number(process.env.LAST);
+          const yearScope = first === 1902 && last === 1931;
+          const yearViews = [[1789, 15252, 15253, 15254, 672, "正治二年庚申", "一日"], [1908, 16001, 16002, 16003, 707, "建仁二年壬戌", "三日"]];
+          async function readYear(page, width, specification) {
+            const [episode, year, month, dated, canvas, original, firstDate] = specification;
+            const sourceFile = episode === 1789 ? 'batch-1774-1803.json' : 'batch-1902-1931.json';
+            const packet = JSON.parse(fs.readFileSync(`site/notes/azumakagami/sources/${sourceFile}`, 'utf8'));
+            const sourceRows = packet.rows.filter(row => [year,month,dated].includes(row.id));
+            assert.deepEqual(sourceRows.map(row => row.id), [year,month,dated]);
+            const normalizedSource = row => row.source.replaceAll('△', '　').trim();
+            assert.equal(normalizedSource(sourceRows[0]), original);
+            assert.equal(normalizedSource(sourceRows[1]), '正月小');
+            assert.ok(normalizedSource(sourceRows[2]).startsWith(firstDate));
+            const annual = page.locator(`#entry-${year}`);
+            assert.equal(await annual.count(), 1);
+            assert.equal(await annual.locator('[data-passage]').count(), 0);
+            assert.equal(await page.locator(`#entry-${year} + section`).getAttribute('id'), `entry-${month}`);
+            assert.equal(await page.locator(`#entry-${month} [data-passage]`).first().getAttribute('id'), 'p-01');
+            const facsimile = `https://kokusho.nijl.ac.jp/biblio/200005040/${canvas}`;
+            async function openOriginal(panel) {
+              const toggle = panel.locator('summary');
+              assert.equal(await panel.evaluate(element => element.open), false);
+              await toggle.click();
+              assert.equal(await panel.evaluate(element => element.open), true);
+              const evidence = {
+                original: await panel.locator('.original').textContent(),
+                label: await panel.innerText(),
+                links: await panel.locator('a').evaluateAll(items => items.map(item => item.getAttribute('href'))),
+              };
+              await toggle.click();
+              assert.equal(await panel.evaluate(element => element.open), false);
+              return evidence;
+            }
+            const yearPanel = annual.locator('details').filter({has: page.locator('summary', {hasText:'年記の原文'})});
+            assert.equal(await yearPanel.count(), 1);
+            const heading = await openOriginal(yearPanel);
+            assert.equal(heading.original.trim(), original);
+            assert.ok(heading.label.includes(String(year)));
+            assert.deepEqual(heading.links, [facsimile, 'https://kokubunken.repo.nii.ac.jp/records/4719']);
+            const articlePanel = page.locator('article details').filter({has:page.locator('summary', {hasText:'原文と底本を見る'})});
+            const article = await openOriginal(articlePanel);
+            const lines = article.original.split('\n');
+            assert.deepEqual(lines.slice(0,2).map(line => line.trim()), sourceRows.slice(1).map(normalizedSource));
+            assert.ok(!article.original.includes(original) && article.links.includes(facsimile));
+            assert.ok(article.label.includes(`翻刻ID ${month}–`));
+            return {episode, width, source_id:year, month_source_id:month, first_dated_source_id:dated,
+              original, original_toggled:true, numbered_original_toggled:true, first_body_anchor:'p-01'};
+          }
           async function main() {
             const browser = await chromium.launch();
             const results = [];
+            const yearBoundaries = [];
             const widths = [320, 375, 390, 430, 1280];
             try {
               await Promise.all(widths.map(async width => {
@@ -610,6 +702,11 @@ jobs:
                 const page = await context.newPage();
                 const errors = [];
                 page.on('pageerror', error => errors.push(error.message));
+                if (yearScope) {
+                  const previousYear = await page.goto(base+yearViews[0][0]+'.html');
+                  assert.equal(previousYear.status(), 200);
+                  yearBoundaries.push(await readYear(page,width,yearViews[0]));
+                }
                 for (let n = first - 1; n <= last; n++) {
                   const response = await page.goto(base+n+'.html');
                   assert.equal(response.status(), 200);
@@ -638,6 +735,9 @@ jobs:
                     assert.equal(await mark.getAttribute('aria-pressed'), 'true');
                     bookmark = true;
                   }
+                  if (yearScope && n === yearViews[1][0]) {
+                    yearBoundaries.push(await readYear(page,width,yearViews[1]));
+                  }
                   results.push({episode:n,width,originalToggle:true,passageTargets:true,bookmark});
                 }
                 await page.goto(base);
@@ -656,7 +756,12 @@ jobs:
               await browser.close();
             }
             assert.equal(results.length, (last - first + 2) * widths.length);
-            fs.writeFileSync('proof/reading.json', JSON.stringify({results},null,2)+'\n');
+            const reading = {results};
+            if (yearScope) {
+              assert.equal(yearBoundaries.length, yearViews.length * widths.length);
+              reading.yearBoundaries = yearBoundaries.sort((a,b) => a.episode-b.episode || a.width-b.width);
+            }
+            fs.writeFileSync('proof/reading.json', JSON.stringify(reading,null,2)+'\n');
           }
           main().catch(error=>{console.error(error);process.exitCode=1;});
           JS

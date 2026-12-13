@@ -1,0 +1,244 @@
+{
+  "number": 1928,
+  "title": "三浦の海辺で笠懸、射手は十騎",
+  "sections": [
+    {
+      "date": "五月十日",
+      "heading": "五月十日",
+      "weather": "癸丑",
+      "source_start": 16091,
+      "source_end": 16092,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十日。頼家は<ruby>三浦<rt>みうら</rt></ruby>の海辺へ出かけた。例の<ruby>笠懸<rt>かさがけ</rt></ruby>があり、射手には十騎が選ばれたという。",
+          "source_ids": [
+            16091,
+            16092
+          ],
+          "source_spans": [
+            {
+              "source_id": 16091,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16092,
+              "start": 0,
+              "end": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "笠懸は馬上から的を射る競技。的の種類、射手の名、勝敗はこの条にない。",
+    "日付は五月十日、刊本の干支は<ruby>癸丑<rt>みずのとうし</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710\">底本710コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/711\">底本711コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>三浦<rt>みうら</rt></ruby>の海辺で<ruby>笠懸<rt>かさがけ</rt></ruby>、射手は十騎",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）五月十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年五月十日",
+  "date_label": "建仁二年（一二〇二）五月十日",
+  "summary": "頼家が三浦の浜へ出かけ、笠懸が行われる。",
+  "source_start": 16091,
+  "source_end": 16092,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "710左31頁12列〜711右32頁1列で癸丑、三浦海邊、例笠懸、十騎撰射手を照合。",
+      "target_snapshot": "versions/1928-01-before.json",
+      "target": "efaabec9aea5002cb415a9f8a9633075f67a8c8c055b8723f542efdb42f218dd",
+      "result_snapshot": "versions/1928-01-after.json",
+      "result_sha256": "efaabec9aea5002cb415a9f8a9633075f67a8c8c055b8723f542efdb42f218dd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "移動と笠懸を一段でつないだ。",
+      "target_snapshot": "versions/1928-02-before.json",
+      "target": "efaabec9aea5002cb415a9f8a9633075f67a8c8c055b8723f542efdb42f218dd",
+      "result_snapshot": "versions/1928-02-after.json",
+      "result_sha256": "39c890e77e365cf1c64e186f36d828def27acd98ad25f488e7405232dccaa019"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十日の記事。",
+      "target_snapshot": "versions/1928-03-before.json",
+      "target": "39c890e77e365cf1c64e186f36d828def27acd98ad25f488e7405232dccaa019",
+      "result_snapshot": "versions/1928-03-after.json",
+      "result_sha256": "39c890e77e365cf1c64e186f36d828def27acd98ad25f488e7405232dccaa019"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参加したことが明記されるのは頼家。",
+      "target_snapshot": "versions/1928-04-before.json",
+      "target": "39c890e77e365cf1c64e186f36d828def27acd98ad25f488e7405232dccaa019",
+      "result_snapshot": "versions/1928-04-after.json",
+      "result_sha256": "2683a639811cf4fcc33e300da0c680e4c8b211bc5e3b4eb2ad3f57eef0a6c388"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十騎は選ばれた射手。",
+      "target_snapshot": "versions/1928-05-before.json",
+      "target": "2683a639811cf4fcc33e300da0c680e4c8b211bc5e3b4eb2ad3f57eef0a6c388",
+      "result_snapshot": "versions/1928-05-after.json",
+      "result_sha256": "2683a639811cf4fcc33e300da0c680e4c8b211bc5e3b4eb2ad3f57eef0a6c388"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "選んだ主体を言い切らず「選ばれた」とした。",
+      "target_snapshot": "versions/1928-06-before.json",
+      "target": "2683a639811cf4fcc33e300da0c680e4c8b211bc5e3b4eb2ad3f57eef0a6c388",
+      "result_snapshot": "versions/1928-06-after.json",
+      "result_sha256": "8c634f62c4e1dd04fc25299010c88015cee2e46e9ee5fca8dd0bb9c879b6d0ff"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "競技の意味だけを注にした。",
+      "target_snapshot": "versions/1928-07-before.json",
+      "target": "8c634f62c4e1dd04fc25299010c88015cee2e46e9ee5fca8dd0bb9c879b6d0ff",
+      "result_snapshot": "versions/1928-07-after.json",
+      "result_sha256": "daf1118c68d06d7bb0cbbd7ec07d065ee2a31780986307dbcd91bbca63855c7c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に海辺と十騎を示した。",
+      "target_snapshot": "versions/1928-08-before.json",
+      "target": "daf1118c68d06d7bb0cbbd7ec07d065ee2a31780986307dbcd91bbca63855c7c",
+      "result_snapshot": "versions/1928-08-after.json",
+      "result_sha256": "6923ce8edf258f2bd689f49c253a6232de7d7b793e4e5e87c246f078429e74ab"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三浦と笠懸の傍訓を照合。",
+      "target_snapshot": "versions/1928-09-before.json",
+      "target": "6923ce8edf258f2bd689f49c253a6232de7d7b793e4e5e87c246f078429e74ab",
+      "result_snapshot": "versions/1928-09-after.json",
+      "result_sha256": "c6c83720900566b6bb521fb16f225881155e7fb8662fc6ed75c405bcfd44f59f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "次廿日との跨頁境界を確認した。",
+      "target_snapshot": "versions/1928-10-before.json",
+      "target": "c6c83720900566b6bb521fb16f225881155e7fb8662fc6ed75c405bcfd44f59f",
+      "result_snapshot": "versions/1928-10-after.json",
+      "result_sha256": "c6c83720900566b6bb521fb16f225881155e7fb8662fc6ed75c405bcfd44f59f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "三浦",
+      "reading": "みうら",
+      "source_id": 16091,
+      "canvas": 710,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710",
+      "source_snapshot": "references/710.jpg",
+      "source_sha256": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "710左31頁12列の傍訓ミウラ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "笠懸",
+      "reading": "かさがけ",
+      "source_id": 16091,
+      "canvas": 710,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710",
+      "source_snapshot": "references/710.jpg",
+      "source_sha256": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "710左31頁12列の傍訓カサカゲ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16091,
+      "canvas": 710,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "癸丑",
+      "reading": "みずのとうし",
+      "source_id": 16091,
+      "canvas": 710,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "c6c83720900566b6bb521fb16f225881155e7fb8662fc6ed75c405bcfd44f59f",
+  "image": {
+    "file": "1928-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼家が出かけた三浦の海辺に添える、砂浜の眺め（想像図）",
+    "alt": "波の寄せる砂浜が緑の岬の方へ弧を描き、遠くに馬に乗った人々の影が見える。",
+    "focus_y": 0.5
+  },
+  "scan_verification": {
+    "scans": [
+      710,
+      711
+    ],
+    "scan_sha256": {
+      "710": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b",
+      "711": "26f8709e5e9e34228740ce9cf9a5d7b71011a5c401347ad7f1547a439c33e717"
+    },
+    "evidence_file": "1928-facsimile-review.md",
+    "evidence_sha256": "e604aefa9ccfddbcc2391f50b05f8662fb03b94f6a232adaca05ff688fd59dcf",
+    "findings": "710左31頁12列〜711右32頁1列で癸丑、三浦海邊、例笠懸、十騎撰射手を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7e4ebdc876681beacd278be6c352228c00e6c10792baddd46c0dcecb948aec0e",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

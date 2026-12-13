@@ -373,6 +373,26 @@ def segment_rows(section, rows):
     return result
 
 
+VOLUME_SEVENTEEN_YEAR_HEADINGS = {
+    1908: (16001, 707, "△建仁二年壬戌", "建仁二年", "壬戌", "みずのえいぬ"),
+    1964: (16227, 716, "△建仁三年癸亥", "建仁三年", "癸亥", "みずのとい"),
+}
+
+
+def volume_seventeen_year_heading(episode, rows):
+    spec = VOLUME_SEVENTEEN_YEAR_HEADINGS.get(episode["number"])
+    if spec is None:
+        return None
+    source_id, canvas, source, era, _, _ = spec
+    heading = rows.get(source_id, {})
+    need(episode["source_start"] == source_id + 1 and episode["sections"][0]["source_start"] == source_id + 1
+         and volume_info(episode)[:2] == (17, era) and heading.get("source") == source
+         and heading.get("kind") == "year_heading" and heading.get("standalone_paratext") is True
+         and str(heading.get("book")) == "11" and scan_number(heading) == canvas,
+         f"巻十七の{era}年記の底本・位置が不一致")
+    return spec
+
+
 def validate(episodes, rows, first, last):
     need([e["number"] for e in episodes] == list(range(first, last + 1)), "話番号に欠落または重複")
     covered = Counter()
@@ -438,6 +458,9 @@ def validate(episodes, rows, first, last):
                  and heading.get("year_translation") == "正治二年、庚申。"
                  and scan_number(heading) == 672, "巻十六の正治二年年記の底本・位置が不一致")
             separate_rows.add(15252)
+        seventeenth_year = volume_seventeen_year_heading(e, rows)
+        if seventeenth_year is not None:
+            separate_rows.add(seventeenth_year[0])
         review = e["review"]
         for kind in ("校正", "推敲"):
             need(sorted(r["pass"] for r in review if r["kind"] == kind) == [1, 2, 3, 4, 5], tag + " 十回の編集記録")
@@ -524,6 +547,19 @@ def render_article(e, rows, all_titles, hosted_images=None):
         out.append('<section id="entry-15252" aria-labelledby="heading-entry-15252"><h2 id="heading-entry-15252">正治二年の年記</h2>')
         out.append(f'<p class="words">{escape(year["year_translation"])}</p>')
         out.append(f'<details class="note"><summary>年記の原文</summary><div class="note-body"><p>寛永三年刊『東鑑』巻十六、<a href="{NIJL}672">672コマ</a>。翻刻ID 15252。</p><div class="original">{escape(year["source"])}</div><p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details></section>')
+    seventeenth_year = volume_seventeen_year_heading(e, rows)
+    if seventeenth_year is not None:
+        source_id, canvas, source, era, cycle, cycle_reading = seventeenth_year
+        section_id = f'entry-{source_id}'
+        era_html = '<ruby>建仁<rp>（</rp><rt>けんにん</rt><rp>）</rp></ruby>' + escape(era[2:])
+        cycle_html = f'<ruby>{escape(cycle)}<rp>（</rp><rt>{escape(cycle_reading)}</rt><rp>）</rp></ruby>'
+        out.append(f'<section id="{section_id}" aria-labelledby="heading-{section_id}">')
+        out.append(f'<h2 id="heading-{section_id}">{escape(era)}の年記</h2>')
+        out.append(f'<p class="words">{era_html}、{cycle_html}。</p>')
+        out.append(f'<details class="note"><summary>年記の原文</summary><div class="note-body">'
+                   f'<p>寛永三年刊『東鑑』巻十七、<a href="{NIJL}{canvas}">{canvas}コマ</a>。翻刻ID {source_id}。</p>'
+                   f'<div class="original">{escape(source.replace("△", "　"))}</div>'
+                   f'<p>翻刻出典　<a href="{TEXT}">国文学研究資料館『吾妻鏡』本文データ</a>。</p></div></details></section>')
     for i, section in enumerate(e["sections"], 1):
         sid = f'entry-{section["source_start"]}'
         weather = f' <small class="meta">{escape(section.get("weather", ""))}</small>' if section.get("weather") else ""

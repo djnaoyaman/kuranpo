@@ -1,0 +1,308 @@
+{
+  "number": 1922,
+  "title": "尼御台所が微妙を呼び、奥州に使いを出す",
+  "sections": [
+    {
+      "date": "三月十五日",
+      "heading": "三月十五日",
+      "weather": "庚申",
+      "source_start": 16070,
+      "source_end": 16075,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十五日。蹴鞠は一日じゅう続いた。鞠の数は、刊本の初めに「百廿三百廿」と続き、そのあとに百二十、二百四十、二百五十とある。",
+          "source_ids": [
+            16070,
+            16071
+          ],
+          "source_spans": [
+            {
+              "source_id": 16070,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16071,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "その後、尼御台所は頼家の御所へ入り、舞女の<ruby>微妙<rt>びみょう</rt></ruby>を呼んで芸を見た。父を慕う心に感じ入ったからだった。",
+          "source_ids": [
+            16071,
+            16072,
+            16073
+          ],
+          "source_spans": [
+            {
+              "source_id": 16071,
+              "start": 13,
+              "end": 23
+            },
+            {
+              "source_id": 16072,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16073,
+              "start": 0,
+              "end": 2
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "芸もまた群を抜いていた。父がいま生きているかどうかを尋ねるため、使いを奥州へ出したという。",
+          "source_ids": [
+            16073,
+            16074
+          ],
+          "source_spans": [
+            {
+              "source_id": 16073,
+              "start": 2,
+              "end": 22
+            },
+            {
+              "source_id": 16074,
+              "start": 0,
+              "end": 6
+            }
+          ]
+        },
+        {
+          "id": "p-04",
+          "html": "<ruby>飛脚<rt>ひきゃく</rt></ruby>が帰るまでは尼御台所の邸にいるよう、との仰せがあった。尼御台所が帰るとき、微妙はその供をした。",
+          "source_ids": [
+            16074,
+            16075
+          ],
+          "source_spans": [
+            {
+              "source_id": 16074,
+              "start": 6,
+              "end": 25
+            },
+            {
+              "source_id": 16075,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本「百廿三百廿」は区切りを足さず引用した。標準欄は「百二十三、百二十」と切る。奥州へ問い合わせる八日条の決定は、今回の派遣と区別した。",
+    "日付は三月十五日、刊本の干支は<ruby>庚申<rt>かのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710\">底本710コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "尼御台所が<ruby>微妙<rt>びみょう</rt></ruby>を呼び、奥州に使いを出す",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）三月十五日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年三月十五日",
+  "date_label": "建仁二年（一二〇二）三月十五日",
+  "summary": "父を慕う志に心を動かされた尼御台所が、微妙の芸を見て奥州へ使いを出す。",
+  "source_start": 16070,
+  "source_end": 16075,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "710右30頁3〜8列で庚申、終日、連刻の数、同じ御所の主体、微妙のビメウ、存亡、飛脚、供を確認。",
+      "target_snapshot": "versions/1922-01-before.json",
+      "target": "e5da91e109688ad0e44ed1cefa5dfb2f8e478433ac29ee978cbe1b52bec8e2c3",
+      "result_snapshot": "versions/1922-01-after.json",
+      "result_sha256": "e5da91e109688ad0e44ed1cefa5dfb2f8e478433ac29ee978cbe1b52bec8e2c3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "鞠、閲芸、使者、滞在指示と供を四段。",
+      "target_snapshot": "versions/1922-02-before.json",
+      "target": "e5da91e109688ad0e44ed1cefa5dfb2f8e478433ac29ee978cbe1b52bec8e2c3",
+      "result_snapshot": "versions/1922-02-after.json",
+      "result_sha256": "14272472ffef6a12800147027563876e4d61b39efc5af95a258d3953456b8ebd"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十五日の実際の派遣を八日の手はずと区別した。",
+      "target_snapshot": "versions/1922-03-before.json",
+      "target": "14272472ffef6a12800147027563876e4d61b39efc5af95a258d3953456b8ebd",
+      "result_snapshot": "versions/1922-03-after.json",
+      "result_sha256": "14272472ffef6a12800147027563876e4d61b39efc5af95a258d3953456b8ebd"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "御覧は尼御台所、舞女は微妙。",
+      "target_snapshot": "versions/1922-04-before.json",
+      "target": "14272472ffef6a12800147027563876e4d61b39efc5af95a258d3953456b8ebd",
+      "result_snapshot": "versions/1922-04-after.json",
+      "result_sha256": "caf2623197c74904cc7ef5b8b7bd071d94dbd9dad455621bae87700d587bcbf2"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "標準の数と刊本の連刻を混ぜない。",
+      "target_snapshot": "versions/1922-05-before.json",
+      "target": "caf2623197c74904cc7ef5b8b7bd071d94dbd9dad455621bae87700d587bcbf2",
+      "result_snapshot": "versions/1922-05-after.json",
+      "result_sha256": "caf2623197c74904cc7ef5b8b7bd071d94dbd9dad455621bae87700d587bcbf2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "感動した理由から求めた行動への息を整えた。",
+      "target_snapshot": "versions/1922-06-before.json",
+      "target": "caf2623197c74904cc7ef5b8b7bd071d94dbd9dad455621bae87700d587bcbf2",
+      "result_snapshot": "versions/1922-06-after.json",
+      "result_sha256": "c88ced792167f62f8535d2ffbcf2962ad0096eba3ec9225b9d7d9808c66fe2ec"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "数の比較を注にした。",
+      "target_snapshot": "versions/1922-07-before.json",
+      "target": "c88ced792167f62f8535d2ffbcf2962ad0096eba3ec9225b9d7d9808c66fe2ec",
+      "result_snapshot": "versions/1922-07-after.json",
+      "result_sha256": "91c5b4f7304e6f08327443b988aa6f375d1108d3ff59f252a5a82e4e2f35ee8c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題で閲芸から派遣までを示した。",
+      "target_snapshot": "versions/1922-08-before.json",
+      "target": "91c5b4f7304e6f08327443b988aa6f375d1108d3ff59f252a5a82e4e2f35ee8c",
+      "result_snapshot": "versions/1922-08-after.json",
+      "result_sha256": "56ca0dd3824dff9af23937bbc7be382ceaf748a58e20a70ec2d51bbcea0a0984"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "微妙と飛脚の傍訓を照合。",
+      "target_snapshot": "versions/1922-09-before.json",
+      "target": "56ca0dd3824dff9af23937bbc7be382ceaf748a58e20a70ec2d51bbcea0a0984",
+      "result_snapshot": "versions/1922-09-after.json",
+      "result_sha256": "76836d631c8307724dae7a290f29129880044f4bfd81899a329a72c4d7a7b288"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "於奥州の跨列、飛脚帰参の条件、次四月小を確認。",
+      "target_snapshot": "versions/1922-10-before.json",
+      "target": "76836d631c8307724dae7a290f29129880044f4bfd81899a329a72c4d7a7b288",
+      "result_snapshot": "versions/1922-10-after.json",
+      "result_sha256": "76836d631c8307724dae7a290f29129880044f4bfd81899a329a72c4d7a7b288"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "微妙",
+      "reading": "びみょう",
+      "source_id": 16072,
+      "canvas": 710,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710",
+      "source_snapshot": "references/710.jpg",
+      "source_sha256": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "710右30頁5列の傍訓ビメウ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "飛脚",
+      "reading": "ひきゃく",
+      "source_id": 16074,
+      "canvas": 710,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710",
+      "source_snapshot": "references/710.jpg",
+      "source_sha256": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "710右30頁7列の傍訓ヒキヤク。",
+      "status": "confirmed",
+      "locations": "p-04"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16070,
+      "canvas": 710,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚申",
+      "reading": "かのえさる",
+      "source_id": 16070,
+      "canvas": 710,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "76836d631c8307724dae7a290f29129880044f4bfd81899a329a72c4d7a7b288",
+  "image": {
+    "file": "1922-episode.webp",
+    "after_paragraph": "p-03",
+    "caption": "微妙の父を尋ねるため奥州へ出た使い（想像図）",
+    "alt": "旅装の人が古い門を背に、木々の間を抜ける土の道へ歩き出す。",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      710
+    ],
+    "scan_sha256": {
+      "710": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b"
+    },
+    "evidence_file": "1922-facsimile-review.md",
+    "evidence_sha256": "1909630bd52ebf3950e4ce91c750c0fed367ea0af62ae6c85808014905d5b440",
+    "findings": "710右30頁3〜8列で庚申、終日、連刻の数、同じ御所の主体、微妙のビメウ、存亡、飛脚、供を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "12320def7680dc37c38ee5130fd46d5d9dcabaa378b7ef5d05929d5a2563dddf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

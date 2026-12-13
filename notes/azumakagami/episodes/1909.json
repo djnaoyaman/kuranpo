@@ -1,0 +1,301 @@
+{
+  "number": 1909,
+  "title": "晴れた日の鶴岡、経を供養する",
+  "sections": [
+    {
+      "date": "正月九日",
+      "heading": "正月九日",
+      "weather": "乙卯",
+      "source_start": 16012,
+      "source_end": 16014,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "九日。空はよく晴れわたった。頼家が鶴岡八幡宮に参り、天野右馬允が御剣の役を務めた。",
+          "source_ids": [
+            16012,
+            16013
+          ],
+          "source_spans": [
+            {
+              "source_id": 16012,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16013,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>宮寺<rt>ぐうじ</rt></ruby>では経供養が行われ、日光の別当、<ruby>真智房<rt>しんちぼう</rt></ruby><ruby>法橋<rt>ほっきょう</rt></ruby><ruby>隆宣<rt>りゅうせん</rt></ruby>が<ruby>導師<rt>どうし</rt></ruby>を務めた。隆宣は鶴岡宮の供僧で、小字に「一和尚」と記される。",
+          "source_ids": [
+            16013,
+            16014
+          ],
+          "source_spans": [
+            {
+              "source_id": 16013,
+              "start": 10,
+              "end": 24
+            },
+            {
+              "source_id": 16014,
+              "start": 0,
+              "end": 18
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本は社名を「鶴岳」と刻む。隆宣に添う「當宮供僧一和尚」は小字で、役目の詳しい位置づけは補わない。",
+    "日付は正月九日、刊本の干支は<ruby>乙卯<rt>きのとう</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707\">底本707コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "晴れた日の鶴岡、経を供養する",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）正月九日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年正月九日",
+  "date_label": "建仁二年（一二〇二）正月九日",
+  "summary": "頼家が鶴岡へ参り、宮寺で真智房法橋隆宣が導師を務める。",
+  "source_start": 16012,
+  "source_end": 16014,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "707左25頁5〜7列で乙卯、天顔快霽、左金吾、天野の御劔役、宮寺、日光別当、小字を確認。",
+      "target_snapshot": "versions/1909-01-before.json",
+      "target": "f946dbcfb40e60e275113f4cb2db303b4d1aa2780557938177689cf5c61c0e91",
+      "result_snapshot": "versions/1909-01-after.json",
+      "result_sha256": "f946dbcfb40e60e275113f4cb2db303b4d1aa2780557938177689cf5c61c0e91"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参詣と供養を二段に分けた。",
+      "target_snapshot": "versions/1909-02-before.json",
+      "target": "f946dbcfb40e60e275113f4cb2db303b4d1aa2780557938177689cf5c61c0e91",
+      "result_snapshot": "versions/1909-02-after.json",
+      "result_sha256": "eeb1d490c3230c8583915543ae272017792b510937cf8f3131d5aa1c022077d7"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "好天は日付直後の天候である。",
+      "target_snapshot": "versions/1909-03-before.json",
+      "target": "eeb1d490c3230c8583915543ae272017792b510937cf8f3131d5aa1c022077d7",
+      "result_snapshot": "versions/1909-03-after.json",
+      "result_sha256": "eeb1d490c3230c8583915543ae272017792b510937cf8f3131d5aa1c022077d7"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "天野右馬允を御剣役、隆宣を導師と取った。",
+      "target_snapshot": "versions/1909-04-before.json",
+      "target": "eeb1d490c3230c8583915543ae272017792b510937cf8f3131d5aa1c022077d7",
+      "result_snapshot": "versions/1909-04-after.json",
+      "result_sha256": "eeb98f454df8f2b490e590c076dcee8907e427b7c8c29e6ac56c4fdf0535444d"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一和尚を単なる人数とせず、原文を短く伝える。",
+      "target_snapshot": "versions/1909-05-before.json",
+      "target": "eeb98f454df8f2b490e590c076dcee8907e427b7c8c29e6ac56c4fdf0535444d",
+      "result_snapshot": "versions/1909-05-after.json",
+      "result_sha256": "eeb98f454df8f2b490e590c076dcee8907e427b7c8c29e6ac56c4fdf0535444d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "晴れた空から参詣へ運ぶ語順を整えた。",
+      "target_snapshot": "versions/1909-06-before.json",
+      "target": "eeb98f454df8f2b490e590c076dcee8907e427b7c8c29e6ac56c4fdf0535444d",
+      "result_snapshot": "versions/1909-06-after.json",
+      "result_sha256": "4667a20171883cf96b336ca4a28f85d2837b3cfac45a16919ee5189824d22719"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "隆宣の役職と小字を本文内で区別した。",
+      "target_snapshot": "versions/1909-07-before.json",
+      "target": "4667a20171883cf96b336ca4a28f85d2837b3cfac45a16919ee5189824d22719",
+      "result_snapshot": "versions/1909-07-after.json",
+      "result_sha256": "9b63bf83b3d38c398c85704566f782db5b682ee47cebe7ad8265fdde63056b02"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題で鶴岡と経供養を示す。",
+      "target_snapshot": "versions/1909-08-before.json",
+      "target": "9b63bf83b3d38c398c85704566f782db5b682ee47cebe7ad8265fdde63056b02",
+      "result_snapshot": "versions/1909-08-after.json",
+      "result_sha256": "c54983cb291b36a6a1bdbfbf6803c166d04dfc9583e02de605a4e181e0ebfb23"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "宮寺、導師、真智房、法橋、隆宣の傍訓を照合。",
+      "target_snapshot": "versions/1909-09-before.json",
+      "target": "c54983cb291b36a6a1bdbfbf6803c166d04dfc9583e02de605a4e181e0ebfb23",
+      "result_snapshot": "versions/1909-09-after.json",
+      "result_sha256": "d4971e48ed0fe08154486d4561ff470b5b292fcf0df31e391b2fe0ea8d45bb2c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "九日から十日への境界、鶴岳の表記、段落と役を見直した。",
+      "target_snapshot": "versions/1909-10-before.json",
+      "target": "d4971e48ed0fe08154486d4561ff470b5b292fcf0df31e391b2fe0ea8d45bb2c",
+      "result_snapshot": "versions/1909-10-after.json",
+      "result_sha256": "d4971e48ed0fe08154486d4561ff470b5b292fcf0df31e391b2fe0ea8d45bb2c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "宮寺",
+      "reading": "ぐうじ",
+      "source_id": 16013,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁6列「宮寺」の傍訓グウジ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 16013,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁6列「導師」の傍訓ダウジ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "真智房",
+      "reading": "しんちぼう",
+      "source_id": 16014,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁7列「真智房」傍訓シンチバウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "法橋",
+      "reading": "ほっきょう",
+      "source_id": 16014,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁7列「法橋」傍訓ホツケウ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "隆宣",
+      "reading": "りゅうせん",
+      "source_id": 16014,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁7列「隆宣」傍訓リウセン。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16012,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙卯",
+      "reading": "きのとう",
+      "source_id": 16012,
+      "canvas": 707,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "d4971e48ed0fe08154486d4561ff470b5b292fcf0df31e391b2fe0ea8d45bb2c",
+  "image": {
+    "file": "1909-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "鶴岡の経供養に添える、経本と木の台（想像図）",
+    "alt": "板敷の堂の中央に木の台があり、その上に淡い色の冊子が並んでいる。",
+    "focus_y": 0.58
+  },
+  "scan_verification": {
+    "scans": [
+      707
+    ],
+    "scan_sha256": {
+      "707": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043"
+    },
+    "evidence_file": "1909-facsimile-review.md",
+    "evidence_sha256": "7c60df257cdf5b8af10a89b2049fceec852cf8f7691b214d672ad8177ad788d9",
+    "findings": "707左25頁5〜7列で乙卯、天顔快霽、左金吾、天野の御劔役、宮寺、日光別当、小字を確認。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ee108a240b4704e6488bb0f672c1a2c5caed5b73d7f1bb8c31bd486b991cdc95",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

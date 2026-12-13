@@ -1,0 +1,350 @@
+{
+  "number": 1908,
+  "title": "正月の御弓場始、射手三番",
+  "sections": [
+    {
+      "date": "正月三日",
+      "heading": "正月三日",
+      "weather": "己酉",
+      "source_start": 16002,
+      "source_end": 16011,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "三日。年初の御<ruby>弓場<rt>ゆば</rt></ruby>始があった。<ruby>射手<rt>いて</rt></ruby>にはそれぞれ、矢の数の多少に応じて引き出物が下された。",
+          "source_ids": [
+            16002,
+            16003,
+            16004
+          ],
+          "source_spans": [
+            {
+              "source_id": 16002,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 16003,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16004,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "射手。一番は和田平太胤長、<ruby>市河<rt>いちかわ</rt></ruby>五郎。二番は<ruby>海野<rt>うんの</rt></ruby>小太郎<ruby>幸氏<rt>ゆきうじ</rt></ruby>、中野四郎。三番は榛谷四郎<ruby>重朝<rt>しげとも</rt></ruby>、糟屋太郎。",
+          "source_ids": [
+            16005,
+            16006,
+            16007,
+            16008,
+            16009,
+            16010,
+            16011
+          ],
+          "source_spans": [
+            {
+              "source_id": 16005,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "source_id": 16006,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "source_id": 16007,
+              "start": 0,
+              "end": 14
+            },
+            {
+              "source_id": 16008,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "source_id": 16009,
+              "start": 0,
+              "end": 15
+            },
+            {
+              "source_id": 16010,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "source_id": 16011,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "冒頭の「正月小」は月見出し。右から左へ続く名簿は三番、各二人。矢の数え方と誰が多かったかは書かれていない。",
+    "日付は正月三日、刊本の干支は<ruby>己酉<rt>つちのととり</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707\">底本707コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "正月の御<ruby>弓場<rt>ゆば</rt></ruby>始、<ruby>射手<rt>いて</rt></ruby>三番",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）正月三日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年正月三日",
+  "date_label": "建仁二年（一二〇二）正月三日",
+  "summary": "年初の弓の儀で、射手に引き出物が下される。",
+  "source_start": 16002,
+  "source_end": 16011,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "707右24頁7〜12列と左25頁1〜4列で年記の次の正月小、三日己酉、弓場始、各組の名を照合。",
+      "target_snapshot": "versions/1908-01-before.json",
+      "target": "5f2e6b960d592e2d529e72ea85cda3d19a9022a08555c35f7f3084cccf1b6297",
+      "result_snapshot": "versions/1908-01-after.json",
+      "result_sha256": "5f2e6b960d592e2d529e72ea85cda3d19a9022a08555c35f7f3084cccf1b6297"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "儀礼本文と射手名簿を分離した。",
+      "target_snapshot": "versions/1908-02-before.json",
+      "target": "5f2e6b960d592e2d529e72ea85cda3d19a9022a08555c35f7f3084cccf1b6297",
+      "result_snapshot": "versions/1908-02-after.json",
+      "result_sha256": "1a8ce1e0a2c6bf28886244029e6981251af0a4807d52d7582b02f367dc464cc3"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "正月小を三日記事の日付と区別。",
+      "target_snapshot": "versions/1908-03-before.json",
+      "target": "1a8ce1e0a2c6bf28886244029e6981251af0a4807d52d7582b02f367dc464cc3",
+      "result_snapshot": "versions/1908-03-after.json",
+      "result_sha256": "1a8ce1e0a2c6bf28886244029e6981251af0a4807d52d7582b02f367dc464cc3"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "射手欄の三番を記録順に確認。",
+      "target_snapshot": "versions/1908-04-before.json",
+      "target": "1a8ce1e0a2c6bf28886244029e6981251af0a4807d52d7582b02f367dc464cc3",
+      "result_snapshot": "versions/1908-04-after.json",
+      "result_sha256": "02454af905f39838c92832af29659ebf533aa1c8e9e56a21ffdf0dfe9bd13427"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "矢数と品物の関係を確認。",
+      "target_snapshot": "versions/1908-05-before.json",
+      "target": "02454af905f39838c92832af29659ebf533aa1c8e9e56a21ffdf0dfe9bd13427",
+      "result_snapshot": "versions/1908-05-after.json",
+      "result_sha256": "02454af905f39838c92832af29659ebf533aa1c8e9e56a21ffdf0dfe9bd13427"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参加者と順位や結果を区別した。",
+      "target_snapshot": "versions/1908-06-before.json",
+      "target": "02454af905f39838c92832af29659ebf533aa1c8e9e56a21ffdf0dfe9bd13427",
+      "result_snapshot": "versions/1908-06-after.json",
+      "result_sha256": "bb8477017e4656a2394c451646d18af1d9697b0020b963f3748aa17a04a0830e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "名簿に分かる個人名と肩書を戻した。",
+      "target_snapshot": "versions/1908-07-before.json",
+      "target": "bb8477017e4656a2394c451646d18af1d9697b0020b963f3748aa17a04a0830e",
+      "result_snapshot": "versions/1908-07-after.json",
+      "result_sha256": "32e4c027a7fd350158cc46ed5fac2389a9db59b04e6fb7d0eab1683e496d5721"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題では矢数をことさらに断定しない。",
+      "target_snapshot": "versions/1908-08-before.json",
+      "target": "32e4c027a7fd350158cc46ed5fac2389a9db59b04e6fb7d0eab1683e496d5721",
+      "result_snapshot": "versions/1908-08-after.json",
+      "result_sha256": "a8b440f953d970745915869731d020f7cfbe3b036167cef351b745fe866c6c1d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "市河、海野、幸氏、重朝の傍訓を再確認。",
+      "target_snapshot": "versions/1908-09-before.json",
+      "target": "a8b440f953d970745915869731d020f7cfbe3b036167cef351b745fe866c6c1d",
+      "result_snapshot": "versions/1908-09-after.json",
+      "result_sha256": "ce98f2fc22dea774a287f23fcfde4ce0b1a1ae14b529a90a4fb39e4da49b358f"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "番と名前の対、巻内年記と九日との境界を確認。",
+      "target_snapshot": "versions/1908-10-before.json",
+      "target": "ce98f2fc22dea774a287f23fcfde4ce0b1a1ae14b529a90a4fb39e4da49b358f",
+      "result_snapshot": "versions/1908-10-after.json",
+      "result_sha256": "ce98f2fc22dea774a287f23fcfde4ce0b1a1ae14b529a90a4fb39e4da49b358f"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "弓場",
+      "reading": "ゆば",
+      "source_id": 16003,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707右24頁8列「弓場」の傍訓ユバ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "射手",
+      "reading": "いて",
+      "source_id": 16003,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707右24頁8列「射手」の傍訓イテ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "市河",
+      "reading": "いちかわ",
+      "source_id": 16007,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707右24頁12列「市河」の傍訓イチカハを現代仮名に整えた。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "海野",
+      "reading": "うんの",
+      "source_id": 16009,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁2列の傍訓ウンノ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "幸氏",
+      "reading": "ゆきうじ",
+      "source_id": 16009,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁2列の傍訓ユキウヂを現代仮名に整えた。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "重朝",
+      "reading": "しげとも",
+      "source_id": 16011,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/707.jpg",
+      "source_sha256": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043",
+      "checked_at": "2026-12-12",
+      "reading_basis": "707左25頁4列の傍訓シゲトモ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16003,
+      "canvas": 707,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己酉",
+      "reading": "つちのととり",
+      "source_id": 16003,
+      "canvas": 707,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "ce98f2fc22dea774a287f23fcfde4ce0b1a1ae14b529a90a4fb39e4da49b358f",
+  "image": {
+    "file": "1908-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "年初の御弓場始に添える、静かな弓場（想像図）",
+    "alt": "土の平らな場所の奥に丸い的が立ち、脇に木の低い仕切りが見える。",
+    "focus_y": 0.49
+  },
+  "scan_verification": {
+    "scans": [
+      707
+    ],
+    "scan_sha256": {
+      "707": "c3f96c91c729129f310810fad0a740ddcd2f6dd448c7781e01e87c3387e1e043"
+    },
+    "evidence_file": "1908-facsimile-review.md",
+    "evidence_sha256": "5668ab93003c9bea507249c984241c42af29e86634479a44a106ed6fecd88499",
+    "findings": "707右24頁7〜12列と左25頁1〜4列で年記の次の正月小、三日己酉、弓場始、各組の名を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "ee108a240b4704e6488bb0f672c1a2c5caed5b73d7f1bb8c31bd486b991cdc95",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

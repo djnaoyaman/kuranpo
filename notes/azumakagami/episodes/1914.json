@@ -1,0 +1,307 @@
+{
+  "number": 1914,
+  "title": "尼御台所が蹴鞠に出る頼家を引き止める",
+  "sections": [
+    {
+      "date": "正月二十九日",
+      "heading": "正月二十九日",
+      "weather": "乙亥",
+      "source_start": 16024,
+      "source_end": 16029,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十九日。掃部入道の亀谷の邸で蹴鞠をすることはかねて決まっており、特に支度を整えていた。頼家が出ようとした。",
+          "source_ids": [
+            16024,
+            16025
+          ],
+          "source_spans": [
+            {
+              "source_id": 16024,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16025,
+              "start": 0,
+              "end": 22
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "そのとき、<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>が<ruby>行光<rt>ゆきみつ</rt></ruby>を通じて告げた。「亡くなった<ruby>仁田<rt>につた</rt></ruby>入道上西は、源氏の古老で、武家には欠かせない人でした。十四日に亡くなって、まだ二十日もたっていません。遊びに出れば、きっと世間の非難を招くでしょう。おやめなさい。」",
+          "source_ids": [
+            16025,
+            16026,
+            16027,
+            16028
+          ],
+          "source_spans": [
+            {
+              "source_id": 16025,
+              "start": 22,
+              "end": 24
+            },
+            {
+              "source_id": 16026,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16027,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16028,
+              "start": 0,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "頼家は、蹴鞠ではその時の都合は問題にしないと申し上げたが、結局は引き止められたという。",
+          "source_ids": [
+            16028,
+            16029
+          ],
+          "source_spans": [
+            {
+              "source_id": 16028,
+              "start": 12,
+              "end": 24
+            },
+            {
+              "source_id": 16029,
+              "start": 0,
+              "end": 17
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「仁田」は刊本の表記。十四日条に義重の法名上西が見える。「機嫌」はその時の都合と読んだ。",
+    "日付は正月二十九日、刊本の干支は<ruby>乙亥<rt>きのとい</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708\">底本708コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>尼御台所<rt>あまみだいどころ</rt></ruby>が蹴鞠に出る頼家を引き止める",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）正月二十九日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年正月二十九日",
+  "date_label": "建仁二年（一二〇二）正月二十九日",
+  "summary": "源氏の古老が亡くなって二十日もたたぬ折に遊べば非難を受ける、と尼御台所が諭す。",
+  "source_start": 16024,
+  "source_end": 16029,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "708右26頁5〜10列で乙亥、龜谷宅、行光、仁田上西、十四日、未及廿日、抑留を照合。",
+      "target_snapshot": "versions/1914-01-before.json",
+      "target": "b05d3d6a74fc44ee7ce3a82d9d8f42e600c1e7efbab9e1afa6d65a222fbc9e2f",
+      "result_snapshot": "versions/1914-01-after.json",
+      "result_sha256": "b05d3d6a74fc44ee7ce3a82d9d8f42e600c1e7efbab9e1afa6d65a222fbc9e2f"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "支度と出御、伝えた言葉、頼家の返答を分離。",
+      "target_snapshot": "versions/1914-02-before.json",
+      "target": "b05d3d6a74fc44ee7ce3a82d9d8f42e600c1e7efbab9e1afa6d65a222fbc9e2f",
+      "result_snapshot": "versions/1914-02-after.json",
+      "result_sha256": "1e73579686e33faca58b9d8fe64c05a90fe21a93671f7b4f132e72b1e164c879"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "死亡日は十四日、この記事は二十九日。",
+      "target_snapshot": "versions/1914-03-before.json",
+      "target": "1e73579686e33faca58b9d8fe64c05a90fe21a93671f7b4f132e72b1e164c879",
+      "result_snapshot": "versions/1914-03-after.json",
+      "result_sha256": "1e73579686e33faca58b9d8fe64c05a90fe21a93671f7b4f132e72b1e164c879"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "尼御台所は行光を伝達に遣わせた。",
+      "target_snapshot": "versions/1914-04-before.json",
+      "target": "1e73579686e33faca58b9d8fe64c05a90fe21a93671f7b4f132e72b1e164c879",
+      "result_snapshot": "versions/1914-04-after.json",
+      "result_sha256": "47a299e3a36a16da5121a71c7d7a565c77a630623de593dae8f8d5de2a1b7078"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "禁止の理由とこれへの頼家の言葉を両方残した。",
+      "target_snapshot": "versions/1914-05-before.json",
+      "target": "47a299e3a36a16da5121a71c7d7a565c77a630623de593dae8f8d5de2a1b7078",
+      "result_snapshot": "versions/1914-05-after.json",
+      "result_sha256": "47a299e3a36a16da5121a71c7d7a565c77a630623de593dae8f8d5de2a1b7078"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "待ち受ける支度から諫止へ移る形にした。",
+      "target_snapshot": "versions/1914-06-before.json",
+      "target": "47a299e3a36a16da5121a71c7d7a565c77a630623de593dae8f8d5de2a1b7078",
+      "result_snapshot": "versions/1914-06-after.json",
+      "result_sha256": "9032af938404fd793addfd36ea4fb12aa0704aafada7a463578a874af760f458"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "刊本仁田と十四日の法名を区別して注にした。",
+      "target_snapshot": "versions/1914-07-before.json",
+      "target": "9032af938404fd793addfd36ea4fb12aa0704aafada7a463578a874af760f458",
+      "result_snapshot": "versions/1914-07-after.json",
+      "result_sha256": "424e79c58bbac726e7f7661e1031e73ab1217467693f3a89c40ca56360d5faa4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題に止めた人物と止められた行動を置いた。",
+      "target_snapshot": "versions/1914-08-before.json",
+      "target": "424e79c58bbac726e7f7661e1031e73ab1217467693f3a89c40ca56360d5faa4",
+      "result_snapshot": "versions/1914-08-after.json",
+      "result_sha256": "14fe6852ee4bdfb880bb4fe67557372d60f7caccad8271d5332bc80b1403815e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "尼御台所、行光、仁田の傍訓を確認した。",
+      "target_snapshot": "versions/1914-09-before.json",
+      "target": "14fe6852ee4bdfb880bb4fe67557372d60f7caccad8271d5332bc80b1403815e",
+      "result_snapshot": "versions/1914-09-after.json",
+      "result_sha256": "433c00fcc90a5d50e5b0cc57521fda7461a181ed077af8c004d3e596763c995d"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "引用の終わり、機嫌の解し、二月大との境界を確認。",
+      "target_snapshot": "versions/1914-10-before.json",
+      "target": "433c00fcc90a5d50e5b0cc57521fda7461a181ed077af8c004d3e596763c995d",
+      "result_snapshot": "versions/1914-10-after.json",
+      "result_sha256": "433c00fcc90a5d50e5b0cc57521fda7461a181ed077af8c004d3e596763c995d"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "尼御台所",
+      "reading": "あまみだいどころ",
+      "source_id": 16025,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708右26頁6〜7列「尼御臺所」の同箇所傍訓。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "行光",
+      "reading": "ゆきみつ",
+      "source_id": 16026,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708右26頁7列「行光」の傍訓ユキミツ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "仁田",
+      "reading": "につた",
+      "source_id": 16026,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708右26頁7列の傍訓ニツタを、書き替えず訓記として保存。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16024,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙亥",
+      "reading": "きのとい",
+      "source_id": 16024,
+      "canvas": 708,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "433c00fcc90a5d50e5b0cc57521fda7461a181ed077af8c004d3e596763c995d",
+  "image": {
+    "file": "1914-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "頼家が出るはずだった蹴鞠に添える、支度を整えた庭（想像図）",
+    "alt": "土の庭に鞠が一つ置かれ、誰もいない木の縁側が見える。",
+    "focus_y": 0.65
+  },
+  "scan_verification": {
+    "scans": [
+      708
+    ],
+    "scan_sha256": {
+      "708": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f"
+    },
+    "evidence_file": "1914-facsimile-review.md",
+    "evidence_sha256": "b2e09700c9b34512f04183cf9aa5246334f450ce7e3dea043a68cc966ccdfecd",
+    "findings": "708右26頁5〜10列で乙亥、龜谷宅、行光、仁田上西、十四日、未及廿日、抑留を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "cb444ddce45f704adde55ff3f1918f0e5e4ede78a12fb6084a5f648b31da9210",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

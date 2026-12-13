@@ -1,0 +1,283 @@
+{
+  "number": 1912,
+  "title": "源義重が亡くなる",
+  "sections": [
+    {
+      "date": "正月十四日",
+      "heading": "正月十四日",
+      "weather": "庚申",
+      "source_start": 16021,
+      "source_end": 16022,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十四日。入道で従五位下、行<ruby>大炊助<rt>おおいのすけ</rt></ruby>の源朝臣<ruby>義重<rt>よししげ</rt></ruby>が亡くなった。法名は上西。",
+          "source_ids": [
+            16021,
+            16022
+          ],
+          "source_spans": [
+            {
+              "source_id": 16021,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16022,
+              "start": 0,
+              "end": 10
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "小字は義重を、陸奥守源義家の孫、式部大夫義国の長男と記す。母は上野介<ruby>敦基<rt>あつもと</rt></ruby>の娘だった。",
+          "source_ids": [
+            16022
+          ],
+          "source_spans": [
+            {
+              "source_id": 16022,
+              "start": 10,
+              "end": 37
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「年」の字のあとに年齢の数字はなく、父母についての小字が続く。没年齢は補わない。",
+    "日付は正月十四日、刊本の干支は<ruby>庚申<rt>かのえさる</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708\">底本708コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "源<ruby>義重<rt>よししげ</rt></ruby>が亡くなる",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）正月十四日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年正月十四日",
+  "date_label": "建仁二年（一二〇二）正月十四日",
+  "summary": "従五位下で行大炊助の義重が死去し、法名と家系が記される。",
+  "source_start": 16021,
+  "source_end": 16022,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "708右26頁2〜3列で庚申、位階と行大炊助、法名上西、年と家系小字を照合。",
+      "target_snapshot": "versions/1912-01-before.json",
+      "target": "626ad2a955e5054c50e453763af544a3a86976ccd219f2a94cdd074c71d9a623",
+      "result_snapshot": "versions/1912-01-after.json",
+      "result_sha256": "626ad2a955e5054c50e453763af544a3a86976ccd219f2a94cdd074c71d9a623"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "死去記事と家系注の二段。",
+      "target_snapshot": "versions/1912-02-before.json",
+      "target": "626ad2a955e5054c50e453763af544a3a86976ccd219f2a94cdd074c71d9a623",
+      "result_snapshot": "versions/1912-02-after.json",
+      "result_sha256": "1a2565b963badd0562bca114e3fe5b718dc428b3c28137c4c4a7576ceee9bf4e"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "日付は十四日、葬送のことは記されない。",
+      "target_snapshot": "versions/1912-03-before.json",
+      "target": "1a2565b963badd0562bca114e3fe5b718dc428b3c28137c4c4a7576ceee9bf4e",
+      "result_snapshot": "versions/1912-03-after.json",
+      "result_sha256": "1a2565b963badd0562bca114e3fe5b718dc428b3c28137c4c4a7576ceee9bf4e"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "源朝臣義重を本文に示す。",
+      "target_snapshot": "versions/1912-04-before.json",
+      "target": "1a2565b963badd0562bca114e3fe5b718dc428b3c28137c4c4a7576ceee9bf4e",
+      "result_snapshot": "versions/1912-04-after.json",
+      "result_sha256": "9b9b5774d18bd9d9b8b4c129d5eeec703500115d2db5136df6383052b0e3fed4"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "陸奥守、式部大夫、上野介の所属を確認。",
+      "target_snapshot": "versions/1912-05-before.json",
+      "target": "9b9b5774d18bd9d9b8b4c129d5eeec703500115d2db5136df6383052b0e3fed4",
+      "result_snapshot": "versions/1912-05-after.json",
+      "result_sha256": "9b9b5774d18bd9d9b8b4c129d5eeec703500115d2db5136df6383052b0e3fed4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "短い訃報に小字を続けた。",
+      "target_snapshot": "versions/1912-06-before.json",
+      "target": "9b9b5774d18bd9d9b8b4c129d5eeec703500115d2db5136df6383052b0e3fed4",
+      "result_snapshot": "versions/1912-06-after.json",
+      "result_sha256": "7412ec62292e32b15e2c7c991ff0d50c5d7ac336277befe266e0815254837648"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "年齢数字の欠けを訳注へ分けた。",
+      "target_snapshot": "versions/1912-07-before.json",
+      "target": "7412ec62292e32b15e2c7c991ff0d50c5d7ac336277befe266e0815254837648",
+      "result_snapshot": "versions/1912-07-after.json",
+      "result_sha256": "ec1efc46508d2806ce7c871aeaaeb2d2a030fc171a316107a48a2552f6a2ded1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は義重の死に絞る。",
+      "target_snapshot": "versions/1912-08-before.json",
+      "target": "ec1efc46508d2806ce7c871aeaaeb2d2a030fc171a316107a48a2552f6a2ded1",
+      "result_snapshot": "versions/1912-08-after.json",
+      "result_sha256": "6adebfcaa8288f79d7936c35d623bc135d711bd475aa19322dd65ff3c560328d"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "大炊助、義重、敦基の傍訓を確認。",
+      "target_snapshot": "versions/1912-09-before.json",
+      "target": "6adebfcaa8288f79d7936c35d623bc135d711bd475aa19322dd65ff3c560328d",
+      "result_snapshot": "versions/1912-09-after.json",
+      "result_sha256": "449d0f1cf01bb8f577623b1d137c2752c85df20ee11504b265ed988c832e2d1a"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一男、父方の孫、母方と、次の廿八日との区切りを確認。",
+      "target_snapshot": "versions/1912-10-before.json",
+      "target": "449d0f1cf01bb8f577623b1d137c2752c85df20ee11504b265ed988c832e2d1a",
+      "result_snapshot": "versions/1912-10-after.json",
+      "result_sha256": "449d0f1cf01bb8f577623b1d137c2752c85df20ee11504b265ed988c832e2d1a"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "大炊助",
+      "reading": "おおいのすけ",
+      "source_id": 16021,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708右26頁2列の傍訓オホヰノスケ。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "義重",
+      "reading": "よししげ",
+      "source_id": 16022,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708右26頁3列の傍訓ヨシシゲ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "敦基",
+      "reading": "あつもと",
+      "source_id": 16022,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708右26頁3列の傍訓アツモト。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16021,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "庚申",
+      "reading": "かのえさる",
+      "source_id": 16021,
+      "canvas": 708,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "上西",
+      "reading": null,
+      "source_id": 16022,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本小字に法名の全読なし。原表記を採る。",
+      "status": "held",
+      "locations": "p-01"
+    }
+  ],
+  "final_manuscript_sha256": "449d0f1cf01bb8f577623b1d137c2752c85df20ee11504b265ed988c832e2d1a",
+  "image": {
+    "file": "1912-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "源義重の法名を記す記事に添える、数珠のある静物（想像図）",
+    "alt": "暗い布の上に木の数珠が丸く置かれ、横から淡い光が当たっている。",
+    "focus_y": 0.63
+  },
+  "scan_verification": {
+    "scans": [
+      708
+    ],
+    "scan_sha256": {
+      "708": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f"
+    },
+    "evidence_file": "1912-facsimile-review.md",
+    "evidence_sha256": "08f23e114909b74e08ca21fd9480a6e7a35cca8cb4fb2c70a4f182762045f57a",
+    "findings": "708右26頁2〜3列で庚申、位階と行大炊助、法名上西、年と家系小字を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "76e7feb32c29e09fbc6621bb1dc18dd85f2dab44431a3c5d69ad0dc27cddda6d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

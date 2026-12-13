@@ -1,0 +1,262 @@
+{
+  "number": 1916,
+  "title": "積良の古い柳を見に出向く",
+  "sections": [
+    {
+      "date": "二月二十日",
+      "heading": "二月二十日",
+      "weather": "乙未",
+      "source_start": 16033,
+      "source_end": 16035,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十日。相模国の<ruby>積良<rt>つむら</rt></ruby>のあたりに古い柳がある。名木だと聞いた頼家は、蹴鞠の庭に移し植えようと、そこへ出向いた。",
+          "source_ids": [
+            16033,
+            16034
+          ],
+          "source_spans": [
+            {
+              "source_id": 16033,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16034,
+              "start": 0,
+              "end": 16
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "北条五郎以下、六十人余りが供をした。<ruby>行景<rt>ゆきかげ</rt></ruby>も召し連れられた。",
+          "source_ids": [
+            16034,
+            16035
+          ],
+          "source_spans": [
+            {
+              "source_id": 16034,
+              "start": 16,
+              "end": 23
+            },
+            {
+              "source_id": 16035,
+              "start": 0,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「積良」の刊本傍訓は「ツムラ」。本文の「鞠御壺」は蹴鞠の庭と読んだ。この場所が現在のどこに当たるかは示していない。",
+    "日付は二月二十日、刊本の干支は<ruby>乙未<rt>きのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708\">底本708コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>積良<rt>つむら</rt></ruby>の古い柳を見に出向く",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）二月二十日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年二月二十日",
+  "date_label": "建仁二年（一二〇二）二月二十日",
+  "summary": "名木と聞いた柳を鞠の庭へ移そうと、頼家が積良へ出向く。",
+  "source_start": 16033,
+  "source_end": 16035,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "708左27頁2〜4列で乙未、相摸國、積良傍訓、名木、鞠御壺、六十餘輩、行景を照合。",
+      "target_snapshot": "versions/1916-01-before.json",
+      "target": "0b4761c2be6ab8c0a44ea7ec25d4024bcd931f5dc7a0a7dab3d37042a17a89e0",
+      "result_snapshot": "versions/1916-01-after.json",
+      "result_sha256": "0b4761c2be6ab8c0a44ea7ec25d4024bcd931f5dc7a0a7dab3d37042a17a89e0"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "出向いた理由と供の人々を二段。",
+      "target_snapshot": "versions/1916-02-before.json",
+      "target": "0b4761c2be6ab8c0a44ea7ec25d4024bcd931f5dc7a0a7dab3d37042a17a89e0",
+      "result_snapshot": "versions/1916-02-after.json",
+      "result_sha256": "76ff40e660d28c8c3070c702c953fa8f73d9f848c9f96a1bb9677813e0cd85b2"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "出向くのは二十日で、移植するのは翌日の記事。",
+      "target_snapshot": "versions/1916-03-before.json",
+      "target": "76ff40e660d28c8c3070c702c953fa8f73d9f848c9f96a1bb9677813e0cd85b2",
+      "result_snapshot": "versions/1916-03-after.json",
+      "result_sha256": "76ff40e660d28c8c3070c702c953fa8f73d9f848c9f96a1bb9677813e0cd85b2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "主語の頼家と供の北条五郎らを区別。",
+      "target_snapshot": "versions/1916-04-before.json",
+      "target": "76ff40e660d28c8c3070c702c953fa8f73d9f848c9f96a1bb9677813e0cd85b2",
+      "result_snapshot": "versions/1916-04-after.json",
+      "result_sha256": "56c446778201b353215a01bee63dee6b027e5bb3b5593faefb1842cd4d1387c2"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "六十余人のほかに行景を召し具す。",
+      "target_snapshot": "versions/1916-05-before.json",
+      "target": "56c446778201b353215a01bee63dee6b027e5bb3b5593faefb1842cd4d1387c2",
+      "result_snapshot": "versions/1916-05-after.json",
+      "result_sha256": "56c446778201b353215a01bee63dee6b027e5bb3b5593faefb1842cd4d1387c2"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "柳が名木だとの伝聞を先に置いた。",
+      "target_snapshot": "versions/1916-06-before.json",
+      "target": "56c446778201b353215a01bee63dee6b027e5bb3b5593faefb1842cd4d1387c2",
+      "result_snapshot": "versions/1916-06-after.json",
+      "result_sha256": "eec5326a0c3bd5e61c7554fb39e583cc2f0130968bfa2f2b7bc8416fd963696d"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "積良の訓と比定を区別した。",
+      "target_snapshot": "versions/1916-07-before.json",
+      "target": "eec5326a0c3bd5e61c7554fb39e583cc2f0130968bfa2f2b7bc8416fd963696d",
+      "result_snapshot": "versions/1916-07-after.json",
+      "result_sha256": "2f736179c307356388eed9adc6a05361ae03fb0a43d82b04585cd7f25b4b0deb"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題を移植済みという形にしない。",
+      "target_snapshot": "versions/1916-08-before.json",
+      "target": "2f736179c307356388eed9adc6a05361ae03fb0a43d82b04585cd7f25b4b0deb",
+      "result_snapshot": "versions/1916-08-after.json",
+      "result_sha256": "58099b9173bc6c2c94b1b4bd955ff280b14f7c3b433c51e1902723b6fc2486b8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "積良、行景の傍訓を原影印で確認。",
+      "target_snapshot": "versions/1916-09-before.json",
+      "target": "58099b9173bc6c2c94b1b4bd955ff280b14f7c3b433c51e1902723b6fc2486b8",
+      "result_snapshot": "versions/1916-09-after.json",
+      "result_sha256": "34fec492ab2b1cb43c81e1ccf5ccd06a86c9dd2e02bad19d4471598162609f9c"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "目的、供の人数、名、廿一日との境界を確認。",
+      "target_snapshot": "versions/1916-10-before.json",
+      "target": "34fec492ab2b1cb43c81e1ccf5ccd06a86c9dd2e02bad19d4471598162609f9c",
+      "result_snapshot": "versions/1916-10-after.json",
+      "result_sha256": "34fec492ab2b1cb43c81e1ccf5ccd06a86c9dd2e02bad19d4471598162609f9c"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "積良",
+      "reading": "つむら",
+      "source_id": 16033,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708左27頁2列の傍訓ツムラ。",
+      "status": "confirmed",
+      "locations": "p-01・題"
+    },
+    {
+      "term": "行景",
+      "reading": "ゆきかげ",
+      "source_id": 16035,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708左27頁4列の傍訓ユキカゲ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16033,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "乙未",
+      "reading": "きのとひつじ",
+      "source_id": 16033,
+      "canvas": 708,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "34fec492ab2b1cb43c81e1ccf5ccd06a86c9dd2e02bad19d4471598162609f9c",
+  "image": {
+    "file": "1916-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "積良の名木として語られた古い柳（想像図）",
+    "alt": "水辺に、太く古びた幹から細い枝を垂らす柳が立っている。",
+    "focus_y": 0.51
+  },
+  "scan_verification": {
+    "scans": [
+      708
+    ],
+    "scan_sha256": {
+      "708": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f"
+    },
+    "evidence_file": "1916-facsimile-review.md",
+    "evidence_sha256": "bafb3a28930e4cedea3727a991579e51468fce6bd2198dbe8d5d4164542c7db1",
+    "findings": "708左27頁2〜4列で乙未、相摸國、積良傍訓、名木、鞠御壺、六十餘輩、行景を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "cb444ddce45f704adde55ff3f1918f0e5e4ede78a12fb6084a5f648b31da9210",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

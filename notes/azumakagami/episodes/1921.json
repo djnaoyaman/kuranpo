@@ -1,0 +1,303 @@
+{
+  "number": 1921,
+  "title": "永福寺で多宝塔を供養する",
+  "sections": [
+    {
+      "date": "三月十四日",
+      "heading": "三月十四日",
+      "weather": "己未",
+      "source_start": 16065,
+      "source_end": 16069,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十四日。蹴鞠があった。人数は前と同じで、数は三百六十と二百五十だった。",
+          "source_ids": [
+            16065,
+            16066
+          ],
+          "source_spans": [
+            {
+              "source_id": 16065,
+              "start": 0,
+              "end": 23
+            },
+            {
+              "source_id": 16066,
+              "start": 0,
+              "end": 4
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この日、<ruby>永福寺<rt>ようふくじ</rt></ruby>で多宝塔の供養をした。尼御台所と頼家は、仏縁を結ぶために参った。導師は<ruby>栄西<rt>ようさい</rt></ruby>律師。頼家の乳母だった入道武蔵守源義信の亡妻の冥福を祈る供養だった。",
+          "source_ids": [
+            16066,
+            16067,
+            16068
+          ],
+          "source_spans": [
+            {
+              "source_id": 16066,
+              "start": 4,
+              "end": 23
+            },
+            {
+              "source_id": 16067,
+              "start": 0,
+              "end": 24
+            },
+            {
+              "source_id": 16068,
+              "start": 0,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "尼御台所は、導師への布施などを用意して届けさせた。右衛門尉<ruby>朝光<rt>ともみつ</rt></ruby>が取り仕切った。",
+          "source_ids": [
+            16068,
+            16069
+          ],
+          "source_spans": [
+            {
+              "source_id": 16068,
+              "start": 14,
+              "end": 21
+            },
+            {
+              "source_id": 16069,
+              "start": 0,
+              "end": 19
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "「金吾乳母」のあとに入道武蔵守源義信の亡妻と続く。刊本の刻字を保ち、比較欄の「所」は本文に補わない。",
+    "日付は三月十四日、刊本の干支は<ruby>己未<rt>つちのとひつじ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/709\">底本709コマ</a>・<a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710\">底本710コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "<ruby>永福寺<rt>ようふくじ</rt></ruby>で多宝塔を供養する",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）三月十四日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年三月十四日",
+  "date_label": "建仁二年（一二〇二）三月十四日",
+  "summary": "頼家の乳母の冥福を祈り、尼御台所と頼家が参る。",
+  "source_start": 16065,
+  "source_end": 16069,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "709左29頁10〜12列から710右30頁1〜2列で己未、鞠数二つ、多宝塔、結縁、乳母、亡妻、追福、朝光を照合。",
+      "target_snapshot": "versions/1921-01-before.json",
+      "target": "a7643803caa835e7293dac10e00e12b60fbb28ba4a6c10152749ab1df339318c",
+      "result_snapshot": "versions/1921-01-after.json",
+      "result_sha256": "a7643803caa835e7293dac10e00e12b60fbb28ba4a6c10152749ab1df339318c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "蹴鞠、供養と対象、布施の順に三段。",
+      "target_snapshot": "versions/1921-02-before.json",
+      "target": "a7643803caa835e7293dac10e00e12b60fbb28ba4a6c10152749ab1df339318c",
+      "result_snapshot": "versions/1921-02-after.json",
+      "result_sha256": "0abf89d84262e77e112964a122d8b4f01ccfd40c30290eb56bba977e9fc780f4"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "この供養は十四日。",
+      "target_snapshot": "versions/1921-03-before.json",
+      "target": "0abf89d84262e77e112964a122d8b4f01ccfd40c30290eb56bba977e9fc780f4",
+      "result_snapshot": "versions/1921-03-after.json",
+      "result_sha256": "0abf89d84262e77e112964a122d8b4f01ccfd40c30290eb56bba977e9fc780f4"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "参列者、導師、弔われる乳母、布施の担当を区別した。",
+      "target_snapshot": "versions/1921-04-before.json",
+      "target": "0abf89d84262e77e112964a122d8b4f01ccfd40c30290eb56bba977e9fc780f4",
+      "result_snapshot": "versions/1921-04-after.json",
+      "result_sha256": "63dc675cc5cd97672f9a9865f73bd30d70803f05b82b7e6815a2cff7c1204ab1"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "三百六十と二百五十、人数は同前を別にした。",
+      "target_snapshot": "versions/1921-05-before.json",
+      "target": "63dc675cc5cd97672f9a9865f73bd30d70803f05b82b7e6815a2cff7c1204ab1",
+      "result_snapshot": "versions/1921-05-after.json",
+      "result_sha256": "63dc675cc5cd97672f9a9865f73bd30d70803f05b82b7e6815a2cff7c1204ab1"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "短い導師の文を挟み、人物紹介を後へ移した。",
+      "target_snapshot": "versions/1921-06-before.json",
+      "target": "63dc675cc5cd97672f9a9865f73bd30d70803f05b82b7e6815a2cff7c1204ab1",
+      "result_snapshot": "versions/1921-06-after.json",
+      "result_sha256": "21685d1791e1afd25051bf1d4ad6174f1807c0674c515b8e006f815b16089297"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "刊本と比較欄「所」を区分した。",
+      "target_snapshot": "versions/1921-07-before.json",
+      "target": "21685d1791e1afd25051bf1d4ad6174f1807c0674c515b8e006f815b16089297",
+      "result_snapshot": "versions/1921-07-after.json",
+      "result_sha256": "8f7c8409d573cf63477b239acab24de99dcbc066242df56701997ed17f436c4b"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題には永福寺と塔を置いた。",
+      "target_snapshot": "versions/1921-08-before.json",
+      "target": "8f7c8409d573cf63477b239acab24de99dcbc066242df56701997ed17f436c4b",
+      "result_snapshot": "versions/1921-08-after.json",
+      "result_sha256": "ee204200af45b35882cc1637f71d764d892493209e8afa7eac06c05451d344d5"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "栄西、結縁、朝光の傍訓を再点検した。",
+      "target_snapshot": "versions/1921-09-before.json",
+      "target": "ee204200af45b35882cc1637f71d764d892493209e8afa7eac06c05451d344d5",
+      "result_snapshot": "versions/1921-09-after.json",
+      "result_sha256": "5ef9da6683209a3c8bd65da50c2255fd2eb874ac623faccd8d588f484bb424f8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "跨列の人数と乳母、次の十五日を再照合。",
+      "target_snapshot": "versions/1921-10-before.json",
+      "target": "5ef9da6683209a3c8bd65da50c2255fd2eb874ac623faccd8d588f484bb424f8",
+      "result_snapshot": "versions/1921-10-after.json",
+      "result_sha256": "5ef9da6683209a3c8bd65da50c2255fd2eb874ac623faccd8d588f484bb424f8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "永福寺",
+      "reading": "ようふくじ",
+      "source_id": 16066,
+      "canvas": 709,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/709",
+      "source_snapshot": "references/709.jpg",
+      "source_sha256": "df1463d606b3c8e87b57a3275c0107634220d0ea8e34fbb4dd0e69d57b2346cc",
+      "checked_at": "2026-12-12",
+      "reading_basis": "709左29頁11列の傍訓エウフクジ。",
+      "status": "confirmed",
+      "locations": "p-02・題"
+    },
+    {
+      "term": "栄西",
+      "reading": "ようさい",
+      "source_id": 16067,
+      "canvas": 709,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/709",
+      "source_snapshot": "references/709.jpg",
+      "source_sha256": "df1463d606b3c8e87b57a3275c0107634220d0ea8e34fbb4dd0e69d57b2346cc",
+      "checked_at": "2026-12-12",
+      "reading_basis": "709左29頁12列の傍訓エウサイ。",
+      "status": "confirmed",
+      "locations": "p-02"
+    },
+    {
+      "term": "朝光",
+      "reading": "ともみつ",
+      "source_id": 16069,
+      "canvas": 710,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/710",
+      "source_snapshot": "references/710.jpg",
+      "source_sha256": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b",
+      "checked_at": "2026-12-12",
+      "reading_basis": "710右30頁2列の傍訓トモミツ。",
+      "status": "confirmed",
+      "locations": "p-03"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16065,
+      "canvas": 709,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "己未",
+      "reading": "つちのとひつじ",
+      "source_id": 16065,
+      "canvas": 709,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "5ef9da6683209a3c8bd65da50c2255fd2eb874ac623faccd8d588f484bb424f8",
+  "image": {
+    "file": "1921-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "永福寺で供養された多宝塔（想像図）",
+    "alt": "木造の二層の塔が庭に立ち、近くに木の供物台が置かれている。",
+    "focus_y": 0.43
+  },
+  "scan_verification": {
+    "scans": [
+      709,
+      710
+    ],
+    "scan_sha256": {
+      "709": "df1463d606b3c8e87b57a3275c0107634220d0ea8e34fbb4dd0e69d57b2346cc",
+      "710": "8eeb22065d7a845c5d5e89509b831dc8a4528525f7e2484c1cab75182d05b40b"
+    },
+    "evidence_file": "1921-facsimile-review.md",
+    "evidence_sha256": "61e07076602c6587cd49cc08f9e798bf3c45da5e6337f89db96f681f5ff4bbd3",
+    "findings": "709左29頁10〜12列から710右30頁1〜2列で己未、鞠数二つ、多宝塔、結縁、乳母、亡妻、追福、朝光を照合。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "12320def7680dc37c38ee5130fd46d5d9dcabaa378b7ef5d05929d5a2563dddf",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

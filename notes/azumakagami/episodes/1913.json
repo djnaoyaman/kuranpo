@@ -1,0 +1,223 @@
+{
+  "number": 1913,
+  "title": "大地震のあと、朝日に二つの輪",
+  "sections": [
+    {
+      "date": "正月二十八日",
+      "heading": "正月二十八日",
+      "weather": "甲戌",
+      "source_start": 16023,
+      "source_end": 16023,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十八日。卯の刻に大<ruby>地震<rt>じしん</rt></ruby>があった。辰の一点には、朝日に二つの輪が見えた。",
+          "source_ids": [
+            16023
+          ],
+          "source_spans": [
+            {
+              "source_id": 16023,
+              "start": 0,
+              "end": 21
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "刊本の「辰一點」は時刻の細分を示す表記として保った。「兩輪」の原因は本文からはわからない。",
+    "日付は正月二十八日、刊本の干支は<ruby>甲戌<rt>きのえいぬ</rt></ruby>。 <a href=\"https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708\">底本708コマ</a>・<a href=\"https://kokubunken.repo.nii.ac.jp/records/4719\">公式翻刻</a>"
+  ],
+  "title_html": "大地震のあと、朝日に二つの輪",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>二年（一二〇二）正月二十八日",
+  "source_volume": 17,
+  "physical_book": 11,
+  "chapter": 5,
+  "period": "巻17・建仁二年正月二十八日",
+  "date_label": "建仁二年（一二〇二）正月二十八日",
+  "summary": "卯の刻に地震があり、辰の一点に朝日に二つの輪が見える。",
+  "source_start": 16023,
+  "source_end": 16023,
+  "translated": "2026-12-12",
+  "review": [
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "708右26頁4列で廿八日甲戌、卯尅、辰一點、兩輪を確認。 708コマ右26頁4列。「地震」の傍訓「ヂシン」を実見し、「じしん」を採用。",
+      "target_snapshot": "versions/1913-01-before.json",
+      "target": "8de1aedf5a5f6ed221afdadf7a0aaf96cafe4bfe8aac40b5c060351670128aa6",
+      "result_snapshot": "versions/1913-01-after.json",
+      "result_sha256": "8de1aedf5a5f6ed221afdadf7a0aaf96cafe4bfe8aac40b5c060351670128aa6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一列を一段として時刻ごとに文を切る。",
+      "target_snapshot": "versions/1913-02-before.json",
+      "target": "8de1aedf5a5f6ed221afdadf7a0aaf96cafe4bfe8aac40b5c060351670128aa6",
+      "result_snapshot": "versions/1913-02-after.json",
+      "result_sha256": "acd3acf4726b7b6927191ea08591ef3079f56d64622ecfe5059355e302be932c"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "地震は卯、日の輪は辰の一点。",
+      "target_snapshot": "versions/1913-03-before.json",
+      "target": "acd3acf4726b7b6927191ea08591ef3079f56d64622ecfe5059355e302be932c",
+      "result_snapshot": "versions/1913-03-after.json",
+      "result_sha256": "acd3acf4726b7b6927191ea08591ef3079f56d64622ecfe5059355e302be932c"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "観察者は書かれていない。",
+      "target_snapshot": "versions/1913-04-before.json",
+      "target": "acd3acf4726b7b6927191ea08591ef3079f56d64622ecfe5059355e302be932c",
+      "result_snapshot": "versions/1913-04-after.json",
+      "result_sha256": "8de1aedf5a5f6ed221afdadf7a0aaf96cafe4bfe8aac40b5c060351670128aa6"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "二輪を地震の原因・結果としない。",
+      "target_snapshot": "versions/1913-05-before.json",
+      "target": "8de1aedf5a5f6ed221afdadf7a0aaf96cafe4bfe8aac40b5c060351670128aa6",
+      "result_snapshot": "versions/1913-05-after.json",
+      "result_sha256": "8de1aedf5a5f6ed221afdadf7a0aaf96cafe4bfe8aac40b5c060351670128aa6"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "時間の推移を二つの短文で整えた。",
+      "target_snapshot": "versions/1913-06-before.json",
+      "target": "8de1aedf5a5f6ed221afdadf7a0aaf96cafe4bfe8aac40b5c060351670128aa6",
+      "result_snapshot": "versions/1913-06-after.json",
+      "result_sha256": "2d7d0679132218d7181b8f174056f5e2b06497a633d262f6ec2487db9f0c1e2e"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "一点と兩輪は訳注に原表記を示した。",
+      "target_snapshot": "versions/1913-07-before.json",
+      "target": "2d7d0679132218d7181b8f174056f5e2b06497a633d262f6ec2487db9f0c1e2e",
+      "result_snapshot": "versions/1913-07-after.json",
+      "result_sha256": "722275cfa4d48a49666b968928c960b4beb66ff9d3976145c55da15e083c6762"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "題は二つの出来事を並べる。 p-01「地震」だけにルビを置き、本文・題・要約・段落と注記の文言を保持。",
+      "target_snapshot": "versions/1913-08-before.json",
+      "target": "722275cfa4d48a49666b968928c960b4beb66ff9d3976145c55da15e083c6762",
+      "result_snapshot": "versions/1913-08-after.json",
+      "result_sha256": "91adfd48e2d474f4a414d7bfd656c2cfb6bc123817ea2c40b0e1020243576685"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "干支は甲戌、傍訓と国会図書館表を照合。 底本16023の傍訓と出典の座標を照合。既存の日条・干支の読みを保持。",
+      "target_snapshot": "versions/1913-09-before.json",
+      "target": "91adfd48e2d474f4a414d7bfd656c2cfb6bc123817ea2c40b0e1020243576685",
+      "result_snapshot": "versions/1913-09-after.json",
+      "result_sha256": "0aa8a9637e7e263fc7a80eb0bfa91b1155489eb8d1007bd0530765ff3cc705f1"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-12",
+      "scope": "episode_text",
+      "findings": "十五日など間の出来事を補わず、翌日の境界を確認。 行ごとの原文・段落・挿絵位置を照合し、p-01の読み以外の差分がないことを確認。",
+      "target_snapshot": "versions/1913-10-before.json",
+      "target": "0aa8a9637e7e263fc7a80eb0bfa91b1155489eb8d1007bd0530765ff3cc705f1",
+      "result_snapshot": "versions/1913-10-after.json",
+      "result_sha256": "0aa8a9637e7e263fc7a80eb0bfa91b1155489eb8d1007bd0530765ff3cc705f1"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "地震",
+      "reading": "じしん",
+      "source_id": 16023,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/708",
+      "source_snapshot": "references/708.jpg",
+      "source_sha256": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f",
+      "checked_at": "2026-12-12",
+      "reading_basis": "708コマ右26頁4列。「地震」の傍訓「ヂシン」を実見し、「じしん」を採用。",
+      "status": "confirmed",
+      "locations": "p-01"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16023,
+      "canvas": 708,
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/707",
+      "source_snapshot": "references/boundary-16001-16003-right.jpg",
+      "source_sha256": "9f3b36b10a30117c5493f9237d07a8f77b16e1c3e78b32868c763e93ffd7694d",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本707右24頁の16001「建仁二年壬戌」、建仁の傍訓ケンニンを照合。",
+      "status": "confirmed",
+      "locations": "日付"
+    },
+    {
+      "term": "甲戌",
+      "reading": "きのえいぬ",
+      "source_id": 16023,
+      "canvas": 708,
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "source_snapshot": "references/ndl-kanshi.html",
+      "source_sha256": "0136ea0fe4eb3a26ee039d4b34d380ebfaba66cc89135e05ae28153a5c4d81d4",
+      "checked_at": "2026-12-12",
+      "reading_basis": "底本の日条の干支と国立国会図書館の六十干支表を照合した。",
+      "status": "confirmed",
+      "locations": "訳注"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "0aa8a9637e7e263fc7a80eb0bfa91b1155489eb8d1007bd0530765ff3cc705f1",
+  "image": {
+    "file": "1913-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "朝日に二つの輪が見えた記事に添える、山際の朝空（想像図）",
+    "alt": "低い山の上の朝日のまわりを、淡い光の輪が二つ取り巻いている。",
+    "focus_y": 0.07
+  },
+  "scan_verification": {
+    "scans": [
+      708
+    ],
+    "scan_sha256": {
+      "708": "72f8a5a1bb15b4e272a57beddbca24139878924d372f4473bcfe8a8bf09fe94f"
+    },
+    "evidence_file": "1913-facsimile-review.md",
+    "evidence_sha256": "d1d2aae348830b1444e092c934579463225f9d43bf7555b600011ee9fed403c1",
+    "findings": "708右26頁4列で廿八日甲戌、卯尅、辰一點、兩輪を確認。 708コマ右26頁4列。「地震」の傍訓「ヂシン」を実見し、「じしん」を採用。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "76e7feb32c29e09fbc6621bb1dc18dd85f2dab44431a3c5d69ad0dc27cddda6d",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d"
+  },
+  "development_status": "editorial_complete_art_candidate_awaits_independent_review"
+}

@@ -120,6 +120,7 @@ jobs:
 
           VOLUME18_RANGE = (1992, 2021)
           VOLUME18_COVER = 'azumakagami/vol-18.webp'
+          VOLUME18_YEAR_RANGE = (2022, 2051)
           HEX = re.compile(r"[0-9a-f]+")
 
 
@@ -188,6 +189,9 @@ jobs:
                   changed.add(VOLUME17_YEAR_GENERATOR)
               else:
                   need(VOLUME18_COVER not in volume_covers, 'The Volume XVIII cover is restricted to its reviewed range')
+              if (first, last) == VOLUME18_YEAR_RANGE:
+                  need(not volume_covers, 'The Volume XVIII separate year adds no cover')
+                  changed.add(VOLUME17_YEAR_GENERATOR)
               need(set(paths) == added | changed | volume_covers, "Outside the numbered publication path scope")
               return request, added | volume_covers, changed
 
@@ -298,7 +302,7 @@ jobs:
                        "Unexpected Volume XVII year renderer SHA-256")
 
 
-          def volume18_publication_date(approved):
+          def volume18_publication_date(approved, release_range=VOLUME18_RANGE):
               info = api(f'contents/notes/azumakagami/discovery.json?ref={approved}',
                          accept='application/vnd.github.object+json')
               need(info['type'] == 'file' and digest(info['sha'],40) and positive(info['size']),
@@ -310,7 +314,7 @@ jobs:
               actual_blob = hashlib.sha1(f'blob {len(raw)}\0'.encode() + raw, usedforsecurity=False).hexdigest()
               need(len(raw) == info['size'] and actual_blob == info['sha'], 'Volume XVIII signed discovery bytes differ')
               discovery = json.loads(raw)
-              first,last = VOLUME18_RANGE
+              first,last = release_range
               published = discovery[f'{first}.html']['published']
               need(isinstance(published,str) and date.fromisoformat(published).isoformat() == published,
                    'Volume XVIII publication date is not ISO format')
@@ -352,6 +356,30 @@ jobs:
               need(document.get('yearBoundaries') == expected_years, 'Volume XVIII predecessor year checks differ')
               need(document.get('volume18') == {'publication_date_jst':publication_date,'tail':tail,'opening':opening},
                    'Volume XVIII date, tail or frontispiece evidence differs')
+          def check_volume18_year_files(previous, approved):
+              for revision, path, (blob, checksum, size) in (
+                  (previous, VOLUME17_YEAR_GENERATOR, ('3af21dba28c234f0e84b463b85e2f348080e1c7b', '166a803971ed7aca18d7c63341ee03dcf6181b58dda440be4f1e1e63ca2f1109', 48398)),
+                  (approved, VOLUME17_YEAR_GENERATOR, ('8b92af3d3477602aaed0be416d256ff4114d6748', '2ac91a18da4450298407ec48f0fae2998730ae6efe70c688d4395cb58efcee4f', 50574)),
+                  (approved, VOLUME18_COVER, ('0c066f6b095bc63d7fb5c082c23a769899b18825', '4f0c871c6c4fc6ca51fd15b3420d7c79c55ed7e9a9ab731fd66a3b1f80f1d7d5', 721612)),
+                  (approved, 'notes/azumakagami/sources/batch-2022-2051.json', ('532339546635967eb284292b8bfbc5126d579745', '803c797f899600020bb72582591ecc227302060ace07469d8b3f44dbce812012', 104584)),
+              ):
+                  result=api(f'contents/{path}?ref={revision}')
+                  need(result['type']=='file' and result['encoding']=='base64' and result['sha']==blob and result['size']==size,
+                       f'Unexpected Volume XVIII year Git identity: {path}')
+                  raw=base64.b64decode(''.join(result['content'].split()),validate=True)
+                  need(len(raw)==size and hashlib.sha256(raw).hexdigest()==checksum,
+                       f'Unexpected Volume XVIII year SHA-256: {path}')
+
+
+          def check_volume18_year_receipt(document, publication_date):
+              years=document.get('yearBoundaries',[])
+              need(len(years)==20, 'Expected all twenty separate-year viewport checks')
+              check_volume18_receipt(document|{'yearBoundaries':years[:15]},publication_date)
+              expected=[dict(episode=2049,width=width,source_id=16684,month_source_id=16685,first_dated_source_id=16686,
+                            original='建仁四年甲子正月廿日、爲元久元年',comparison='△建仁四年甲子二月二十日、元久元年トス',original_toggled=True,
+                            numbered_original_toggled=True,first_body_anchor='p-01',no_year_bookmark=True)
+                        for width in VOLUME17_YEAR_WIDTHS]
+              need(years[15:]==expected, 'Volume XVIII new separate-year boundary or variant differs')
           def staged_evidence(run_id, expected_record, publication_date=None):
               run = api(f"actions/runs/{run_id}")
               need(run["name"] == WORKFLOW_NAME and run["path"] == WORKFLOW and
@@ -387,6 +415,8 @@ jobs:
                           check_volume17_year_receipt(reading_document)
                       if (expected_record["first"], expected_record["last"]) == VOLUME18_RANGE:
                           check_volume18_receipt(reading_document, publication_date)
+                      if (expected_record["first"], expected_record["last"]) == VOLUME18_YEAR_RANGE:
+                          check_volume18_year_receipt(reading_document, publication_date)
                       manifest = json.loads(archive.read("output-manifest.json"))
               need(build["release_route"] == expected_record and build["control_revision"] == run["head_sha"] and
                    build["github_run_id"] == str(run_id) and build["github_run_attempt"] == str(run["run_attempt"])
@@ -497,6 +527,12 @@ jobs:
                   if deploying:
                       need(approved != current and request["workflow_pr"] is not None,
                            'Volume XVIII requires its separately reviewed workflow-only merge')
+              if (request["first"], request["last"]) == VOLUME18_YEAR_RANGE:
+                  check_volume18_year_files(previous, approved)
+                  publication_date = volume18_publication_date(approved, VOLUME18_YEAR_RANGE)
+                  if deploying:
+                      need(approved != current and request["workflow_pr"] is not None,
+                           'The Volume XVIII separate year requires its reviewed workflow-only merge')
               main = api("branches/main")
               need(main["protected"] and main["commit"]["commit"]["verification"]["verified"], "Main is not signed and protected")
               if deploying:
@@ -521,6 +557,9 @@ jobs:
               if not deploying and (request["first"], request["last"]) == VOLUME18_RANGE:
                   need(staging_delta == {STAGE_SPEC: "added", WORKFLOW: "modified"},
                        'Use the revised Volume XVIII workflow only on the isolated staging branch')
+              if not deploying and (request["first"], request["last"]) == VOLUME18_YEAR_RANGE:
+                  need(staging_delta == {STAGE_SPEC: "added", WORKFLOW: "modified"},
+                       'Use the revised Volume XVIII separate-year workflow on the isolated staging branch')
               route = dict(request)
               del route["staging_run"]
               del route["workflow_pr"]
@@ -724,8 +763,10 @@ jobs:
           const last = Number(process.env.LAST);
           const yearScope = first === 1902 && last === 1931;
           const volume18Scope = first === 1992 && last === 2021;
+          const volume18YearScope = first === 2022 && last === 2051;
+          const volume18Seams = volume18Scope || volume18YearScope;
           const yearViews = [[1789, 15252, 15253, 15254, 672, "正治二年庚申", "一日"], [1908, 16001, 16002, 16003, 707, "建仁二年壬戌", "三日"]];
-          if (volume18Scope) yearViews.push([1964,16227,16228,16229,716,'建仁三年癸亥','一日']);
+          if (volume18Seams) yearViews.push([1964,16227,16228,16229,716,'建仁三年癸亥','一日']);
           async function readYear(page, width, specification) {
             const [episode, year, month, dated, canvas, original, firstDate] = specification;
             const sourceFile = episode === 1789 ? 'batch-1774-1803.json' : episode === 1964 ? 'batch-1962-1991.json' : 'batch-1902-1931.json';
@@ -835,11 +876,40 @@ jobs:
               year_source_id:16518,month_source_id:16524,first_dated_source_id:16525,original_toggled:true,
               numbered_original_toggled:true,cover_anchor:'p-00',first_body_anchor:'p-01',cover_bookmark:coverBookmark};
           }
+          async function readVolume18Year(page, width, rows) {
+            const year=rows.get(16684), month=rows.get(16685), firstDay=rows.get(16686);
+            const original='建仁四年甲子正月廿日、爲元久元年', comparison='△建仁四年甲子二月二十日、元久元年トス';
+            const originalText=row=>row.source.replaceAll('△','　');
+            const facsimile='https://kokusho.nijl.ac.jp/biblio/200005040/736';
+            assert.equal(year.source,'△'+original);
+            assert.equal(year.standard,comparison);
+            assert.equal(year.kind,'year_heading_and_era_change_note');
+            assert.deepEqual([year.verified_scan,year.side,year.page,year.line],[736,'left',83,1]);
+            assert.equal(month.source,'△正月大');
+            assert.ok(firstDay.source.startsWith('五日'));
+            const section=page.locator('#entry-16684');
+            assert.equal(await section.count(),1);
+            assert.equal(await section.locator('h2').innerText(),'建仁四年の年記');
+            assert.equal(await section.locator('p.words').innerText(),'建仁四年、甲子。底本の年記では正月二十日を元久元年とする。国史大系と公式データベースの標準欄では二月二十日とする。');
+            assert.equal(await section.locator('[data-passage], button.mark').count(),0);
+            assert.equal(await page.locator('#entry-16684 + section').getAttribute('id'),'entry-16685');
+            assert.equal(await page.locator('#entry-16685 [data-passage]').first().getAttribute('id'),'p-01');
+            const heading=await volume18Original(page,'年記の原文');
+            assert.equal(heading.raw,originalText(year));
+            assert.ok(heading.label.includes('16684'));
+            assert.deepEqual(heading.links,[facsimile,'https://kokubunken.repo.nii.ac.jp/records/4719']);
+            const numbered=await volume18Original(page,'原文と底本を見る');
+            assert.deepEqual(numbered.raw.split('\n').slice(0,2),[originalText(month),originalText(firstDay)]);
+            assert.ok(!numbered.raw.includes(original) && !numbered.raw.includes(comparison.slice(1)));
+            assert.ok(numbered.label.includes('翻刻ID 16685–') && numbered.links.includes(facsimile));
+            return {episode:2049,width,source_id:16684,month_source_id:16685,first_dated_source_id:16686,
+              original,comparison,original_toggled:true,numbered_original_toggled:true,first_body_anchor:'p-01',no_year_bookmark:true};
+          }
           async function main() {
             const publicationDate=process.env.PUBLICATION_DATE_JST;
             const volume18={publication_date_jst:publicationDate,tail:[],opening:[]};
             let volume18Rows;
-            if (volume18Scope) {
+            if (volume18Seams) {
               assert.match(publicationDate,/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/);
               const data=JSON.parse(fs.readFileSync('site/notes/azumakagami/discovery.json','utf8'));
               for (let n=first; n<=last; n++) {
@@ -851,6 +921,13 @@ jobs:
               assert.equal(volume18Rows.size,212);
               assert.deepEqual(physical.rows.filter(row=>row.standalone_paratext).map(row=>row.id),
                 Array.from({length:33},(_,i)=>16491+i));
+            }
+            let volume18YearRows;
+            if (volume18YearScope) {
+              const physical=JSON.parse(fs.readFileSync('site/notes/azumakagami/sources/batch-2022-2051.json','utf8'));
+              volume18YearRows=new Map(physical.rows.map(row=>[row.id,row]));
+              assert.deepEqual([...volume18YearRows.keys()],Array.from({length:161},(_,i)=>16542+i));
+              assert.deepEqual(physical.rows.filter(row=>row.standalone_paratext).map(row=>row.id),[16684]);
             }
             const browser = await chromium.launch();
             const results = [];
@@ -868,10 +945,17 @@ jobs:
                   assert.equal(previousYear.status(), 200);
                   yearBoundaries.push(await readYear(page,width,yearViews[0]));
                 }
-                if (volume18Scope) for (const specification of yearViews) {
+                if (volume18Seams) for (const specification of yearViews) {
                   const prior=await page.goto(base+specification[0]+'.html');
                   assert.equal(prior.status(),200);
                   yearBoundaries.push(await readYear(page,width,specification));
+                }
+                if (volume18YearScope) {
+                  for (const [episode, target] of [[2017,volume18.tail],[2018,volume18.opening]]) {
+                    const prior=await page.goto(base+episode+'.html');
+                    assert.equal(prior.status(),200);
+                    target.push(await readVolume18(page,episode,width,volume18Rows));
+                  }
                 }
                 for (let n = first - 1; n <= last; n++) {
                   const response = await page.goto(base+n+'.html');
@@ -908,10 +992,13 @@ jobs:
                     const target=n===2017 ? volume18.tail : volume18.opening;
                     target.push(await readVolume18(page,n,width,volume18Rows));
                   }
+                  if (volume18YearScope && n===2049) {
+                    yearBoundaries.push(await readVolume18Year(page,width,volume18YearRows));
+                  }
                   results.push({episode:n,width,originalToggle:true,passageTargets:true,bookmark});
                 }
                 await page.goto(base);
-                if (volume18Scope) {
+                if (volume18Seams) {
                   const cover=page.locator('ol.toc li.volume-break').filter({has:page.locator('img[src="vol-18.webp"]')});
                   assert.equal(await cover.count(),1);
                   const siblings=await cover.evaluate(node=>[node.previousElementSibling,node.nextElementSibling]
@@ -943,11 +1030,11 @@ jobs:
             }
             assert.equal(results.length, (last - first + 2) * widths.length);
             const reading = {results};
-            if (yearScope || volume18Scope) {
-              assert.equal(yearBoundaries.length, yearViews.length * widths.length);
+            if (yearScope || volume18Seams) {
+              assert.equal(yearBoundaries.length, (yearViews.length+Number(volume18YearScope)) * widths.length);
               reading.yearBoundaries = yearBoundaries.sort((a,b) => a.episode-b.episode || a.width-b.width);
             }
-            if (volume18Scope) {
+            if (volume18Seams) {
               assert.equal(volume18.tail.length,5);
               assert.equal(volume18.opening.length,5);
               volume18.tail.sort((a,b)=>a.width-b.width);

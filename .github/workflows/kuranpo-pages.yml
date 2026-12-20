@@ -18,7 +18,7 @@ on:
         default: false
         type: boolean
       chapter_maintenance:
-        description: Use the reviewed Chapter Six first-wave maintenance
+        description: Use the reviewed Chapter Six second-wave maintenance
         default: false
         type: boolean
       deploy:
@@ -1164,24 +1164,32 @@ jobs:
               "changed_paths_sha256", "content_pr", "content_approval", "workflow_pr", "staging_run",
           }
 
-          IS_CHAPTER = os.environ.get("GITHUB_REF") == "refs/heads/pages-actions-preflight-chapter-2045-2051" or os.environ.get("CHAPTER_MAINTENANCE") == "true"
+          IS_CHAPTER = os.environ.get("GITHUB_REF") == "refs/heads/pages-actions-preflight-chapter-2015-2044" or os.environ.get("CHAPTER_MAINTENANCE") == "true"
           if IS_CHAPTER:
               if os.environ.get("DATE_MAINTENANCE") == "true":
                   raise ValueError("Choose one maintenance route")
-              MAINTENANCE = 'azumakagami-chapter-six-2045-2051'
-              EXPECTED_PREDECESSOR = 'f6221d1910c4221159411e6988cf807e7fa340d6'
-              EXPECTED_CANDIDATE_HEAD = 'b329ab730d43d996f6c9520610f0949ee294b491'
-              EXPECTED_CANDIDATE_TREE = '9e41e67a61267c0d59d0a00388a87120ac9e9c6d'
-              EXPECTED_PATHS_SHA256 = 'b9a9fc0685924792355f965979f8c2f6d47316f54cc1b92a0a89ab0d4d8f9671'
-              EXPECTED_BUILD_REVISION = '8500f833e9a644589b0fe7bd8b5af9639cea0e10'
-              EXPECTED_Q10_SHA256 = '7039df50ac68ba121bc5e01af5816f5bc502fe0e18b080af3e7c3aa510d3e2ae'
+              MAINTENANCE = 'azumakagami-chapter-six-2015-2044'
+              EXPECTED_PREDECESSOR = 'dbcad902a4f3e86822edfc37c26536b21bff45bb'
+              EXPECTED_CANDIDATE_HEAD = '6e725fce9ecf8de9a20010ee2b3191e00dc2fc75'
+              EXPECTED_CANDIDATE_TREE = 'df6e5a3474b1c577b4ccb09e6fa5fc3c2200d380'
+              EXPECTED_PATHS_SHA256 = 'c96c953c551445fcf4de973accd87d0f37e6d9a4b026c0db70607f38eceb84ac'
+              EXPECTED_BUILD_REVISION = 'b329ab730d43d996f6c9520610f0949ee294b491'
+              FIRST_CONTENT_PR = 261
+              FIRST_CONTROL_PR = 265
+              FIRST_APPROVAL = 6430309290
+              FIRST_BASE = 'f6221d1910c4221159411e6988cf807e7fa340d6'
+              FIRST_TREE = '9e41e67a61267c0d59d0a00388a87120ac9e9c6d'
+              FIRST_WORKFLOW = '712c07c90682a29ad0b16401a33b75cd67b06f38'
+              FIRST_RUN = 50629339189
+              FIRST_MANIFEST = 'ea4f535de1c04ef293f9b21568fe9b57de00aa8c69739f90bddd90f5345a5aed'
+              EXPECTED_Q10_SHA256 = '70f5a7a9278093560c01994409333b51552c6a07a255a3d547e74d691a11d259'
               EXPECTED_DATE = '2026-12-20'
-              MANUSCRIPT_BRANCH = 'release/azuma-chapter-six-2045-2051'
-              STAGE_BRANCH = 'pages-actions-preflight-chapter-2045-2051'
-              CONTROL_BRANCH = 'release/pages-actions-chapter-2045-2051'
+              MANUSCRIPT_BRANCH = 'release/azuma-chapter-six-2015-2044'
+              STAGE_BRANCH = 'pages-actions-preflight-chapter-2015-2044'
+              CONTROL_BRANCH = 'release/pages-actions-chapter-2015-2044'
               ARTIFACT_NAME = "pages-chapter-maintenance-evidence"
               AUDIT_PATH = None
-              AUDIT_SHA256 = '09d71939b1ff00ab2c13a26beacec5a0ef58ee23b36648ff4e86a0ce41586d1d'
+              AUDIT_SHA256 = '1019d882ac9a5d52ec8cebd96c6081e0dc703558db917af715df3b89377ebe71'
               EXTRA_PATHS = ('notes/azumakagami/discovery.json', 'page-updates.json', 'sitemap.xml')
               FIELDS |= {"chapter_modified_jst"}
 
@@ -1280,22 +1288,20 @@ jobs:
               return (latest["id"], run) if include_run else latest["id"]
 
 
-          def verified_date_predecessor(previous, source, run):
-              # The Jekyll build_revision is the PR #248 head, whose actual unsigned state is retained.
-              # The two valid signed merge commits, tree, workflow, and deployment receipt bind that head.
-              pr, content_merge, review = approved_merge(248, '67afe5655ba4833036177cf9d6ce0d906affbbb1')
-              need(pr['head']['sha'] == source == EXPECTED_BUILD_REVISION and review['id'] == 6322100553 and
-                   content_merge['tree']['sha'] == 'b5692da0f5ffd2ca94e7437a22630d53b78518ba',
-                   "The signed #248 merge does not bind the date build revision")
-              control_pr, control_merge, _ = approved_merge(249, content_merge['sha'], signed_head=True)
+          def verified_first_predecessor(previous, source, run):
+              need(run["id"] == FIRST_RUN, "Unexpected first-wave production run")
+              pr, content_merge, review = approved_merge(FIRST_CONTENT_PR, FIRST_BASE, signed_head=True)
+              need(pr['head']['sha'] == source == EXPECTED_BUILD_REVISION and review['id'] == FIRST_APPROVAL and
+                   pr['head']['ref'] == 'release/azuma-chapter-six-2045-2051' and
+                   content_merge['tree']['sha'] == FIRST_TREE, "Incorrect first-wave content proof")
+              control_pr, control_merge, _ = approved_merge(FIRST_CONTROL_PR, content_merge['sha'], signed_head=True)
               workflow_blob = workflow_identity(previous)
-              need(control_pr['head']['ref'] == 'release/pages-actions-dates-2051' and
+              need(control_pr['head']['ref'] == 'release/pages-actions-chapter-2045-2051' and
                    control_merge['sha'] == previous and compare(content_merge['sha'], previous) == {WORKFLOW: 'modified'} and
-                   workflow_blob == '983bcd1a586d52bac4683f427a9276058c7811d2',
-                   "The signed #249 merge does not bind the deployed workflow")
+                   workflow_blob == FIRST_WORKFLOW, "Incorrect first-wave workflow proof")
               artifacts = api(f"actions/runs/{run['id']}/artifacts?per_page=100")['artifacts']
-              matches = [item for item in artifacts if item['name'] == 'pages-date-maintenance-evidence' and not item['expired']]
-              need(len(matches) == 1, "The published date maintenance receipt is unavailable or expired")
+              matches = [item for item in artifacts if item['name'] == 'pages-chapter-maintenance-evidence' and not item['expired']]
+              need(len(matches) == 1, "The published first-wave maintenance receipt is unavailable or expired")
               artifact = matches[0]
               need(0 < artifact['size_in_bytes'] <= 20_000_000 and
                    re.fullmatch(r'sha256:[0-9a-f]{64}', artifact['digest']), "Invalid predecessor evidence metadata")
@@ -1316,12 +1322,12 @@ jobs:
               need(receipt['run'] == run['id'] and receipt['attempt'] == run['run_attempt'] and
                    receipt['control_revision'] == previous and receipt['content_checkout'] == content_merge['sha'] and
                    receipt['build_revision'] == source and receipt['staging'] is not None and
-                   bound['maintenance'] == 'azumakagami-publication-and-modification-dates' and bound['content_pr'] == 248 and
+                   bound['maintenance'] == 'azumakagami-chapter-six-2045-2051' and bound['content_pr'] == FIRST_CONTENT_PR and bound['previous_main'] == FIRST_BASE and receipt['output_manifest_sha256'] == FIRST_MANIFEST and
                    bound['candidate_tree'] == content_merge['tree']['sha'] and bound['content_head'] == source and
                    bound['workflow_blob'] == workflow_blob and bound['content_approval'] == review['id'] and
                    receipt['output_manifest_sha256'] == hashlib.sha256(manifest).hexdigest() and
                    receipt['audit_sha256'] == hashlib.sha256(old_audit).hexdigest(),
-                   "The deployed date receipt does not bind its signed merges, build revision and output manifest")
+                   "The deployed first-wave receipt does not bind its signed merges, build revision and output manifest")
               Path('expected-date-predecessor-output.json').write_bytes(manifest)
               return {'run': run['id'], 'attempt': run['run_attempt'], 'artifact': artifact['id'],
                       'archive_sha256': digest_value, 'output_manifest_sha256': receipt['output_manifest_sha256']}
@@ -1342,7 +1348,7 @@ jobs:
               if IS_CHAPTER:
                   need((request["previous_q10_sha256"], request["chapter_modified_jst"]) == (EXPECTED_Q10_SHA256, EXPECTED_DATE),
                        "The predecessor Q10 or maintenance date differs from the sealed chapter route")
-                  need(request["previous_build_revision"] == EXPECTED_BUILD_REVISION, "The exact published date build revision is required")
+                  need(request["previous_build_revision"] == EXPECTED_BUILD_REVISION, "The exact published first-wave build revision is required")
               need(positive(request["content_pr"]) and positive(request["content_approval"]), "No exact reviewed date content PR")
               for name in ("workflow_pr", "staging_run"):
                   need(request[name] is None or positive(request[name]), f"Invalid {name}")
@@ -1437,7 +1443,7 @@ jobs:
               commit(previous)
               if IS_CHAPTER:
                   prior, prior_run = prior_deployed(previous, include_run=True)
-                  prior_date_evidence = verified_date_predecessor(previous, source, prior_run)
+                  prior_date_evidence = verified_first_predecessor(previous, source, prior_run)
               else:
                   if previous != source:
                       commit(source)
@@ -1594,7 +1600,7 @@ jobs:
               return normalized(old_html, previous_build) == normalized(new_html, approved)
 
 
-          """Audit the exact maintenance change for Azumakagami 2045–2051."""
+          """Audit the exact maintenance change for Azumakagami 2015–2044."""
           from contextlib import redirect_stdout
           from datetime import date
           from io import StringIO
@@ -1605,9 +1611,9 @@ jobs:
           from xml.etree import ElementTree as ET
 
 
-          CHAPTER_FIRST = 2045
+          CHAPTER_FIRST = 2015
           CHAPTER_LAST = 2051
-          CHAPTER_PAGES = {f"azumakagami/{n}.html" for n in range(CHAPTER_FIRST, CHAPTER_LAST + 1)} | {"azumakagami/index.html"}
+          CHAPTER_PAGES = {f"azumakagami/{n}.html" for n in range(CHAPTER_FIRST, 2045)} | {"azumakagami/index.html"}
           CHAPTER_CATALOG = "notes/azumakagami/discovery.json"
           CHAPTER_ANCHORS = "notes/azumakagami/reading-anchors.json"
           CHAPTER_DATES = "page-updates.json"
@@ -1633,6 +1639,8 @@ jobs:
               new_catalog = chapter_read(candidate, CHAPTER_CATALOG)
               names = [f"{n:03}.html" for n in range(1, CHAPTER_LAST + 1)]
               chapter_need(set(names) | {"index.html"} == set(old_catalog) == set(new_catalog), "Existing catalog extent changed")
+              chapter_need(all(old_catalog[f"{n}.html"].get("chapter") == (6 if n >= 2045 else 5)
+                               for n in range(2015, 2052)), "First wave is required")
               actual_date = route["chapter_modified_jst"]
               chapter_need(date.fromisoformat(actual_date).isoformat() == actual_date, "Invalid published modification date")
               for name, old in old_catalog.items():
@@ -1699,7 +1707,7 @@ jobs:
                       chapter_need(original == output, f"Existing HTML changed outside the maintenance scope: {path}")
                   discovery.verify(output, entry, episodes, sitemap_dates)
               return {
-                  "status": "chapter_six_first_wave_verified", "episodes": len(episodes), "pages": len(CHAPTER_PAGES),
+                  "status": "chapter_six_second_wave_verified", "episodes": len(episodes), "pages": len(CHAPTER_PAGES),
                   "changed_paths": sorted(CHAPTER_PATHS), "previous": route["previous_main"], "modified_jst": actual_date,
                   "chapter_six": [CHAPTER_FIRST, CHAPTER_LAST], "protected_anchors": sum(map(len, protected.values())),
               }
@@ -1735,7 +1743,7 @@ jobs:
               encoded = json.dumps(paths, ensure_ascii=False, separators=(",", ":")).encode()
               assert sha256(encoded).hexdigest() == route["changed_paths_sha256"], paths
               numbered = {f"azumakagami/{number:03}.html" for number in range(1, route["episode_count"] + 1)}
-              is_chapter = route["maintenance"] == 'azumakagami-chapter-six-2045-2051'
+              is_chapter = route["maintenance"] == 'azumakagami-chapter-six-2015-2044'
               controls = CHAPTER_PAGES if is_chapter else numbered | {"azumakagami/index.html"}
               assert set(paths) == controls | set(route["extra_paths"]), paths
               source_additions = set() if is_chapter else {route["audit_path"]}

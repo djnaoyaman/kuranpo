@@ -1,0 +1,390 @@
+{
+  "number": 2059,
+  "title": "法華堂の仏事",
+  "title_html": "<ruby>法華堂<rt>ほっけどう</rt></ruby>の<ruby>仏事<rt>ぶつじ</rt></ruby>",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>四年（一二〇四）二月十三日",
+  "sections": [
+    {
+      "date": "二月十三日",
+      "heading": "二月十三日",
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十三日、<ruby>丁未<rt>ひのとひつじ</rt></ruby>。<ruby>法華堂<rt>ほっけどう</rt></ruby>で<ruby>仏事<rt>ぶつじ</rt></ruby>が営まれた。",
+          "source_ids": [
+            16725
+          ],
+          "source_spans": [
+            {
+              "source_id": 16725,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>導師<rt>どうし</rt></ruby>を務めたのは、<ruby>摩尼房<rt>まにぼう</rt></ruby><ruby>阿闍梨<rt>あじゃり</rt></ruby>だったという。",
+          "source_ids": [
+            16725,
+            16726
+          ],
+          "source_spans": [
+            {
+              "source_id": 16725,
+              "start": 13,
+              "end": 20
+            },
+            {
+              "source_id": 16726,
+              "start": 0,
+              "end": 5
+            }
+          ]
+        }
+      ],
+      "source_start": 16725,
+      "source_end": 16726,
+      "source_slices": [],
+      "weather": ""
+    }
+  ],
+  "notes": [
+    "<ruby>導師<rt>どうし</rt></ruby>は、仏事を取り仕切る僧。<ruby>阿闍梨<rt>あじゃり</rt></ruby>は、弟子を教え導く僧の称号。",
+    "<ruby>底本<rt>ていほん</rt></ruby>は、この年の初めに<ruby>元久<rt>げんきゅう</rt></ruby>への<ruby>改元<rt>かいげん</rt></ruby>を正月二十日と記す。<ruby>翻刻<rt>ほんこく</rt></ruby>の<ruby>和暦<rt>われき</rt></ruby>欄と日付の注記も、二月十三日を元久元年とする。ここでは、改元を二月二十日と伝える三月一日条に従い、<ruby>建仁<rt>けんにん</rt></ruby>四年とした。"
+  ],
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 6,
+  "period": "巻18・建仁四年二月十三日",
+  "date_label": "建仁四年（一二〇四）二月十三日",
+  "source_start": 16725,
+  "source_end": 16726,
+  "translated": "2026-12-21",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "日付から場所、仏事へと移り、次の段で導師の名を明かす。底本の語順を保った。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "738コマ右6行の十三日と丁未を確認。直前は丙午、後続の廿日甲寅と干支の進みも合う。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "御佛事は敬意のある記録の語。訳では場所に続けて「仏事が営まれた」とし、施主や対象を補わない。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "「御佛事」までが冒頭13字。導師からは7字と次行の5字。全25字が空白記号と割注を含めて一度ずつ対応する。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "「だったという」で割注の伝聞を導師の名に添え、法華堂での仏事を記した地の文と分けた。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "摩尼房の傍訓マニバウ、阿闍梨のアジヤリを確認。改行を越えて一つの称号として読み、本文で両語のルビを分けた。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "役を表す導師と称号の阿闍梨を短い二文で説明。僧の経歴や記録にない法会の次第に踏み込まずに読める。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "年記16684の正月二十日、三月一日条にある二月二十日、日付欄の元久元年を注2に対応させ、題下は建仁四年にそろえた。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "題の「法華堂の仏事」から二段を通読した。短い記事の終わりを伝聞で静かに閉じ、図の描写は本文に入れなかった。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "見出しと日付、二段と注二件のルビ17か所、章名を含む台帳14語を点検。次の廿日条は収録せず訳と原文が対応する。",
+      "target_snapshot": "evidence/2059-text.json",
+      "target": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+      "result_snapshot": "evidence/2059-text.json",
+      "result_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "法華堂",
+      "reading": "ほっけどう",
+      "source_id": 16725,
+      "locations": "話名、p-01",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻15466のホツケダウ。第2027話と同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "仏事",
+      "reading": "ぶつじ",
+      "source_id": 16725,
+      "locations": "話名、p-01",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "標準領域の御仏事。第1077話と同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16725,
+      "locations": "日付、注2",
+      "source": "https://kotobank.jp/word/日本年号一覧-1614547",
+      "reading_basis": "『日本大百科全書』日本年号一覧。翻刻30・16001のケンニン。年記16684の校訂、16735〜37の改元記事に従う。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "丁未",
+      "reading": "ひのとひつじ",
+      "source_id": 16725,
+      "locations": "p-01",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "丙午の翌日。第2043話に同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "導師",
+      "reading": "どうし",
+      "source_id": 16725,
+      "locations": "p-02、注1",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻347のダウシ。第1969話に同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "摩尼房",
+      "reading": "まにぼう",
+      "source_id": 16725,
+      "locations": "p-02",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/738",
+      "reading_basis": "右6行マニバウ。現代仮名遣いでまにぼう。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "阿闍梨",
+      "reading": "あじゃり",
+      "source_id": 16725,
+      "locations": "p-02、注1",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/738",
+      "reading_basis": "右6行の末尾と右7行の冒頭。アジヤリ。第2054話と同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "底本",
+      "reading": "ていほん",
+      "source_id": 16725,
+      "locations": "注2",
+      "source": "https://kotobank.jp/word/底本-554287",
+      "reading_basis": "『デジタル大辞泉』底本。ここでは寛永三年刊『東鑑』。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "元久",
+      "reading": "げんきゅう",
+      "source_id": 16725,
+      "locations": "注2",
+      "source": "https://kotobank.jp/word/日本年号一覧-1614547",
+      "reading_basis": "『日本大百科全書』日本年号一覧。建仁四年二月二十日改元。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "改元",
+      "reading": "かいげん",
+      "source_id": 16725,
+      "locations": "注2",
+      "source": "https://kotobank.jp/word/改元-457152",
+      "reading_basis": "『デジタル大辞泉』改元。日付については翻刻16684、16735〜37を参照。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "翻刻",
+      "reading": "ほんこく",
+      "source_id": 16725,
+      "locations": "注2",
+      "source": "https://kotobank.jp/word/翻刻-632120",
+      "reading_basis": "『デジタル大辞泉』翻刻。和暦欄と暦日注記の出所を区別。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "和暦",
+      "reading": "われき",
+      "source_id": 16725,
+      "locations": "注2",
+      "source": "https://kotobank.jp/word/和暦-665928",
+      "reading_basis": "『デジタル大辞泉』和暦。国文学研究資料館の原CSVの列名。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "実朝",
+      "reading": "さねとも",
+      "source_id": 16725,
+      "locations": "章名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "章名。翻刻34・99の實朝のサネトモ。本文には名を補わない。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 16725,
+      "locations": "章名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "章名。翻刻16716のツルガヲカ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "53d3612e2828f84ba6da1ae7ee4225bf4bdc1636653ee068e9f4bd58bce6a6f3"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "7d4a5458cb01ddbfa4d64e7dd9402785e3cb62bbf0e8721688265e7b9d72a156",
+  "summary": "建仁四年（1204）二月十三日。法華堂で仏事が営まれ、摩尼房阿闍梨が導師を務めたという。",
+  "image": {
+    "file": "2059-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "堂に座る僧（想像図）",
+    "caption_html": "堂に座る僧（想像図）",
+    "alt": "木の柱が並ぶ堂の奥で、茶色の衣を着た僧が背を向けて座り、手にした冊子を開いている。左から板の間に光が差している。",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      738
+    ],
+    "scan_sha256": {
+      "738": "66b9f93e73ed331b986e9f749d9963ac920b1dc068a64c19650d5b400f99f89b"
+    },
+    "evidence_file": "2059-facsimile-review.md",
+    "evidence_sha256": "e9bba046bb2a942c33588c06bde50edd88b08a93206769801f34b0f051c30fea",
+    "findings": "738コマ右6・7行。十三日丁未から梨〈云云〉までを実見。行をまたぐ阿闍梨を一語とし、割注を伝聞で訳した。改元日の異同は注2に示した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "63cf10c51d1195c187662b15b087c300e0e1f139428a82239f864d44d9952b08",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "passes_sha256": "047267813db89d02ddfe38985550875058f7f97ec70607037f77f3a3d2239289",
+    "readings_sha256": "58d46295c285529f47dd6f1a544873e18952fcf258741bcac11b2c6d7c1f2dde",
+    "paratext_sha256": "6135bf608f7b37ab8ec6b8d2d2647187b2f48cba38e99c0bc12686bae9acbe12"
+  },
+  "development_status": "editorial_complete"
+}

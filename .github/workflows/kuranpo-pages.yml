@@ -17,6 +17,10 @@ on:
         description: Use the approved one-time public-date maintenance
         default: false
         type: boolean
+      chapter_maintenance:
+        description: Use the reviewed Chapter Six first-wave maintenance
+        default: false
+        type: boolean
       deploy:
         description: Publish the validated artifact using the github-pages environment
         default: false
@@ -29,7 +33,7 @@ concurrency:
 
 jobs:
   build:
-    if: (github.event_name != 'workflow_dispatch' || !inputs.date_maintenance) && (github.event_name != 'push' || !startsWith(github.ref, 'refs/heads/pages-actions-preflight-dates-'))
+    if: (github.event_name != 'workflow_dispatch' || (!inputs.date_maintenance && !inputs.chapter_maintenance)) && (github.event_name != 'push' || (!startsWith(github.ref, 'refs/heads/pages-actions-preflight-dates-') && !startsWith(github.ref, 'refs/heads/pages-actions-preflight-chapter-')))
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
@@ -1066,7 +1070,7 @@ jobs:
           path: site
 
   deploy:
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.deploy && !inputs.date_maintenance
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.deploy && !inputs.date_maintenance && !inputs.chapter_maintenance
     needs: build
     runs-on: ubuntu-24.04
     timeout-minutes: 12
@@ -1100,7 +1104,7 @@ jobs:
 
   date-maintenance-build:
     name: build
-    if: github.event_name == 'push' && startsWith(github.ref, 'refs/heads/pages-actions-preflight-dates-') || github.event_name == 'workflow_dispatch' && inputs.date_maintenance && inputs.deploy
+    if: github.event_name == 'push' && (startsWith(github.ref, 'refs/heads/pages-actions-preflight-dates-') || startsWith(github.ref, 'refs/heads/pages-actions-preflight-chapter-')) || github.event_name == 'workflow_dispatch' && (inputs.date_maintenance || inputs.chapter_maintenance) && inputs.deploy
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
@@ -1119,6 +1123,8 @@ jobs:
           EXPECTED_REVISION: ${{ inputs.expected_revision }}
           RELEASE_SPEC: ${{ inputs.release_spec }}
           DEPLOY: ${{ inputs.deploy }}
+          DATE_MAINTENANCE: ${{ inputs.date_maintenance }}
+          CHAPTER_MAINTENANCE: ${{ inputs.chapter_maintenance }}
         run: |
           python3 - <<'PY'
           import base64
@@ -1157,6 +1163,27 @@ jobs:
               "previous_q10_sha256", "candidate_tree",
               "changed_paths_sha256", "content_pr", "content_approval", "workflow_pr", "staging_run",
           }
+
+          IS_CHAPTER = os.environ.get("GITHUB_REF") == "refs/heads/pages-actions-preflight-chapter-2045-2051" or os.environ.get("CHAPTER_MAINTENANCE") == "true"
+          if IS_CHAPTER:
+              if os.environ.get("DATE_MAINTENANCE") == "true":
+                  raise ValueError("Choose one maintenance route")
+              MAINTENANCE = 'azumakagami-chapter-six-2045-2051'
+              EXPECTED_PREDECESSOR = 'f6221d1910c4221159411e6988cf807e7fa340d6'
+              EXPECTED_CANDIDATE_HEAD = 'b329ab730d43d996f6c9520610f0949ee294b491'
+              EXPECTED_CANDIDATE_TREE = '9e41e67a61267c0d59d0a00388a87120ac9e9c6d'
+              EXPECTED_PATHS_SHA256 = 'b9a9fc0685924792355f965979f8c2f6d47316f54cc1b92a0a89ab0d4d8f9671'
+              EXPECTED_BUILD_REVISION = '8500f833e9a644589b0fe7bd8b5af9639cea0e10'
+              EXPECTED_Q10_SHA256 = '7039df50ac68ba121bc5e01af5816f5bc502fe0e18b080af3e7c3aa510d3e2ae'
+              EXPECTED_DATE = '2026-12-20'
+              MANUSCRIPT_BRANCH = 'release/azuma-chapter-six-2045-2051'
+              STAGE_BRANCH = 'pages-actions-preflight-chapter-2045-2051'
+              CONTROL_BRANCH = 'release/pages-actions-chapter-2045-2051'
+              ARTIFACT_NAME = "pages-chapter-maintenance-evidence"
+              AUDIT_PATH = None
+              AUDIT_SHA256 = '09d71939b1ff00ab2c13a26beacec5a0ef58ee23b36648ff4e86a0ce41586d1d'
+              EXTRA_PATHS = ('notes/azumakagami/discovery.json', 'page-updates.json', 'sitemap.xml')
+              FIELDS |= {"chapter_modified_jst"}
 
 
           def need(condition, reason):
@@ -1226,7 +1253,7 @@ jobs:
               return result["sha"]
 
 
-          def prior_deployed(revision):
+          def prior_deployed(revision, *, include_run=False):
               site = api("pages")
               need(site["build_type"] == "workflow" and site["html_url"] == SITE and site["https_enforced"],
                    "Production source, HTTPS or URL differs")
@@ -1250,7 +1277,54 @@ jobs:
                   states = api(f'deployments/{snapshot["id"]}/statuses?per_page=1')
                   need(states and states[0]["state"] not in {"queued", "pending", "in_progress", "waiting"},
                        "Overlapping Pages deployment")
-              return latest["id"]
+              return (latest["id"], run) if include_run else latest["id"]
+
+
+          def verified_date_predecessor(previous, source, run):
+              # The Jekyll build_revision is the PR #248 head, whose actual unsigned state is retained.
+              # The two valid signed merge commits, tree, workflow, and deployment receipt bind that head.
+              pr, content_merge, review = approved_merge(248, '67afe5655ba4833036177cf9d6ce0d906affbbb1')
+              need(pr['head']['sha'] == source == EXPECTED_BUILD_REVISION and review['id'] == 6322100553 and
+                   content_merge['tree']['sha'] == 'b5692da0f5ffd2ca94e7437a22630d53b78518ba',
+                   "The signed #248 merge does not bind the date build revision")
+              control_pr, control_merge, _ = approved_merge(249, content_merge['sha'], signed_head=True)
+              workflow_blob = workflow_identity(previous)
+              need(control_pr['head']['ref'] == 'release/pages-actions-dates-2051' and
+                   control_merge['sha'] == previous and compare(content_merge['sha'], previous) == {WORKFLOW: 'modified'} and
+                   workflow_blob == '983bcd1a586d52bac4683f427a9276058c7811d2',
+                   "The signed #249 merge does not bind the deployed workflow")
+              artifacts = api(f"actions/runs/{run['id']}/artifacts?per_page=100")['artifacts']
+              matches = [item for item in artifacts if item['name'] == 'pages-date-maintenance-evidence' and not item['expired']]
+              need(len(matches) == 1, "The published date maintenance receipt is unavailable or expired")
+              artifact = matches[0]
+              need(0 < artifact['size_in_bytes'] <= 20_000_000 and
+                   re.fullmatch(r'sha256:[0-9a-f]{64}', artifact['digest']), "Invalid predecessor evidence metadata")
+              with TemporaryDirectory() as temporary:
+                  path = Path(temporary) / 'published-date.zip'
+                  api(f"actions/artifacts/{artifact['id']}/zip", output=path)
+                  digest_value = hashlib.sha256(path.read_bytes()).hexdigest()
+                  need(path.stat().st_size == artifact['size_in_bytes'] and 'sha256:' + digest_value == artifact['digest'],
+                       "Published predecessor receipt archive bytes differ")
+                  with ZipFile(path) as archive:
+                      expected = {'maintenance-receipt.json', 'output-manifest.json', 'date-source-audit.log'}
+                      need(set(archive.namelist()) == expected and len(archive.infolist()) == len(expected) and
+                           sum(item.file_size for item in archive.infolist()) <= 30_000_000, "Unexpected date predecessor evidence archive")
+                      receipt = json.loads(archive.read('maintenance-receipt.json'))
+                      manifest = archive.read('output-manifest.json')
+                      old_audit = archive.read('date-source-audit.log')
+              bound = receipt['route']
+              need(receipt['run'] == run['id'] and receipt['attempt'] == run['run_attempt'] and
+                   receipt['control_revision'] == previous and receipt['content_checkout'] == content_merge['sha'] and
+                   receipt['build_revision'] == source and receipt['staging'] is not None and
+                   bound['maintenance'] == 'azumakagami-publication-and-modification-dates' and bound['content_pr'] == 248 and
+                   bound['candidate_tree'] == content_merge['tree']['sha'] and bound['content_head'] == source and
+                   bound['workflow_blob'] == workflow_blob and bound['content_approval'] == review['id'] and
+                   receipt['output_manifest_sha256'] == hashlib.sha256(manifest).hexdigest() and
+                   receipt['audit_sha256'] == hashlib.sha256(old_audit).hexdigest(),
+                   "The deployed date receipt does not bind its signed merges, build revision and output manifest")
+              Path('expected-date-predecessor-output.json').write_bytes(manifest)
+              return {'run': run['id'], 'attempt': run['run_attempt'], 'artifact': artifact['id'],
+                      'archive_sha256': digest_value, 'output_manifest_sha256': receipt['output_manifest_sha256']}
 
 
           def request_from_text(raw):
@@ -1264,7 +1338,11 @@ jobs:
                   need(digest(request[name], 64), f"Invalid {name}")
               need((request["previous_main"], request["candidate_tree"], request["changed_paths_sha256"]) ==
                    (EXPECTED_PREDECESSOR, EXPECTED_CANDIDATE_TREE, EXPECTED_PATHS_SHA256),
-                   "This workflow only authorizes the exact inspected date migration")
+                   "This workflow only authorizes the exact reviewed maintenance scope")
+              if IS_CHAPTER:
+                  need((request["previous_q10_sha256"], request["chapter_modified_jst"]) == (EXPECTED_Q10_SHA256, EXPECTED_DATE),
+                       "The predecessor Q10 or maintenance date differs from the sealed chapter route")
+                  need(request["previous_build_revision"] == EXPECTED_BUILD_REVISION, "The exact published date build revision is required")
               need(positive(request["content_pr"]) and positive(request["content_approval"]), "No exact reviewed date content PR")
               for name in ("workflow_pr", "staging_run"):
                   need(request[name] is None or positive(request[name]), f"Invalid {name}")
@@ -1357,16 +1435,20 @@ jobs:
                    "Production requires the reviewed control merge and successful isolated stage")
               previous, source = request["previous_main"], request["previous_build_revision"]
               commit(previous)
-              if previous != source:
-                  commit(source)
-                  need(compare(source, previous) in ({WORKFLOW: "modified"}, {WORKFLOW: "added"}),
-                       "Previous public build and signed Q10 point to different site content")
-              prior = prior_deployed(previous)
+              if IS_CHAPTER:
+                  prior, prior_run = prior_deployed(previous, include_run=True)
+                  prior_date_evidence = verified_date_predecessor(previous, source, prior_run)
+              else:
+                  if previous != source:
+                      commit(source)
+                      need(compare(source, previous) in ({WORKFLOW: "modified"}, {WORKFLOW: "added"}),
+                           "Previous public build and signed Q10 point to different site content")
+                  prior = prior_deployed(previous)
               main_branch = api("branches/main")
               need(main_branch["protected"] and main_branch["commit"]["commit"]["verification"]["verified"],
                    "Main is no longer signed and protected")
               if deploying:
-                  pr, merged, review = approved_merge(request["content_pr"], previous)
+                  pr, merged, review = approved_merge(request["content_pr"], previous, signed_head=IS_CHAPTER)
                   head, approved = pr["head"]["sha"], merged["sha"]
                   need(merged["tree"]["sha"] == request["candidate_tree"], "Protected content tree differs")
                   control_pr, control, _ = approved_merge(request["workflow_pr"], approved, signed_head=True)
@@ -1384,7 +1466,7 @@ jobs:
                        and pr["base"]["repo"]["full_name"] == pr["head"]["repo"]["full_name"] == REPO
                        and pr["user"]["login"] == "kuranpo-release-pr[bot]", "Expected a ready, unmerged App content PR")
                   head = approved = pr["head"]["sha"]
-                  content = api(f"git/commits/{head}")
+                  content = commit(head) if IS_CHAPTER else api(f"git/commits/{head}")
                   need(content["sha"] == head and content["tree"]["sha"] == request["candidate_tree"] and
                        [item["sha"] for item in content["parents"]] == [previous],
                        "The reviewed content must be one exact commit on the published predecessor")
@@ -1403,6 +1485,8 @@ jobs:
               route.update(content_head=head, reviewer=review["user"]["login"], workflow_blob=workflow_identity(current),
                            previous_deployment=prior, audit_path=AUDIT_PATH, audit_hash=AUDIT_SHA256,
                            extra_paths=list(EXTRA_PATHS))
+              if IS_CHAPTER:
+                  route['previous_date_evidence'] = prior_date_evidence
               if deploying:
                   check_live_predecessor_gallery(previous)
               staging = load_stage(request["staging_run"], route) if deploying else None
@@ -1411,7 +1495,7 @@ jobs:
               Path("maintenance-content.json").write_text(json.dumps({"checkout": approved}) + "\n")
               with open(os.environ["GITHUB_OUTPUT"], "a") as output:
                   output.write(f"previous_content={previous}\nprevious_build={source}\napproved_content={approved}\n"
-                               f"build_revision={head}\nprevious_deployment={prior}\n")
+                               f"build_revision={head}\nprevious_deployment={prior}\nartifact_name={ARTIFACT_NAME}\n")
 
 
           if __name__ == "__main__":
@@ -1443,7 +1527,7 @@ jobs:
           destination: ./site
           build_revision: ${{ steps.scope.outputs.build_revision }}
           verbose: false
-      - name: Verify the date-label source scope and unchanged site content
+      - name: Verify maintenance scope and unchanged site content
         run: |
           set -euo pipefail
           tar --dereference --hard-dereference --directory site \
@@ -1510,6 +1594,116 @@ jobs:
               return normalized(old_html, previous_build) == normalized(new_html, approved)
 
 
+          """Audit the exact maintenance change for Azumakagami 2045–2051."""
+          from contextlib import redirect_stdout
+          from datetime import date
+          from io import StringIO
+          import importlib
+          import json
+          from pathlib import Path
+          import sys
+          from xml.etree import ElementTree as ET
+
+
+          CHAPTER_FIRST = 2045
+          CHAPTER_LAST = 2051
+          CHAPTER_PAGES = {f"azumakagami/{n}.html" for n in range(CHAPTER_FIRST, CHAPTER_LAST + 1)} | {"azumakagami/index.html"}
+          CHAPTER_CATALOG = "notes/azumakagami/discovery.json"
+          CHAPTER_ANCHORS = "notes/azumakagami/reading-anchors.json"
+          CHAPTER_DATES = "page-updates.json"
+          CHAPTER_SITEMAP = "sitemap.xml"
+          CHAPTER_PATHS = CHAPTER_PAGES | {CHAPTER_CATALOG, CHAPTER_DATES, CHAPTER_SITEMAP}
+
+
+          def chapter_need(condition, message):
+              if not condition:
+                  raise ValueError(message)
+
+
+          def chapter_read(root, path):
+              return json.loads((root / path).read_bytes())
+
+
+          def chapter_audit(baseline, candidate, route):
+              sys.dont_write_bytecode = True
+              sys.path.insert(0, str(candidate.resolve() / "scripts"))
+              discovery = importlib.import_module("azuma_discovery")
+              page_dates = importlib.import_module("update_page_dates")
+              old_catalog = chapter_read(baseline, CHAPTER_CATALOG)
+              new_catalog = chapter_read(candidate, CHAPTER_CATALOG)
+              names = [f"{n:03}.html" for n in range(1, CHAPTER_LAST + 1)]
+              chapter_need(set(names) | {"index.html"} == set(old_catalog) == set(new_catalog), "Existing catalog extent changed")
+              actual_date = route["chapter_modified_jst"]
+              chapter_need(date.fromisoformat(actual_date).isoformat() == actual_date, "Invalid published modification date")
+              for name, old in old_catalog.items():
+                  expected = dict(old)
+                  if f"azumakagami/{name}" in CHAPTER_PAGES:
+                      chapter_need(old["modified"] <= actual_date, "Modification date is older than predecessor")
+                      expected["modified"] = actual_date
+                      if name != "index.html":
+                          chapter_need(old.get("chapter") == 5, f"Incorrect predecessor chapter: {name}")
+                          expected["chapter"] = 6
+                  chapter_need(new_catalog[name] == expected, f"Unexpected catalog field change: {name}")
+              protected = chapter_read(candidate, CHAPTER_ANCHORS)
+              chapter_need(protected == chapter_read(baseline, CHAPTER_ANCHORS) and set(protected) == set(names), "Preservation ledger changed")
+
+              before_dates, after_dates = [chapter_read(root, CHAPTER_DATES) for root in (baseline, candidate)]
+              chapter_need(before_dates.keys() == after_dates.keys() and before_dates["schema"] == after_dates["schema"], "Update ledger schema changed")
+              old_dates, new_dates = before_dates["pages"], after_dates["pages"]
+              chapter_need(set(old_dates) == set(new_dates), "Update ledger page extent changed")
+              chapter_need({path for path in old_dates if old_dates[path] != new_dates[path]} == CHAPTER_PAGES, "Update ledger scope differs")
+              for path in CHAPTER_PAGES:
+                  chapter_need(new_dates[path]["modified"] == actual_date, f"Wrong update ledger date: {path}")
+              with redirect_stdout(StringIO()):
+                  page_dates.check(sorted(CHAPTER_PAGES))
+
+              old_sitemap, new_sitemap = [ET.parse(root / CHAPTER_SITEMAP).getroot() for root in (baseline, candidate)]
+              urls = {discovery.canonical(Path(path).name) for path in CHAPTER_PAGES}
+              chapter_need(old_sitemap.tag == new_sitemap.tag and old_sitemap.attrib == new_sitemap.attrib, "Sitemap root changed")
+              sitemap_dates = {}
+              for old, new in zip(old_sitemap, new_sitemap, strict=True):
+                  url = old.findtext("{*}loc")
+                  chapter_need(url not in sitemap_dates and old.find("{*}lastmod") is not None, "Invalid predecessor sitemap entry")
+                  if url in urls:
+                      old.find("{*}lastmod").text = actual_date
+                  chapter_need(ET.tostring(old) == ET.tostring(new), f"Sitemap changed outside date fields: {url}")
+                  sitemap_dates[url] = new.findtext("{*}lastmod")
+              chapter_need(urls <= sitemap_dates.keys(), "Missing protected sitemap entry")
+
+              episodes = []
+              for number, name in enumerate(names, 1):
+                  source = (candidate / "azumakagami" / name).read_text()
+                  if f"azumakagami/{name}" in CHAPTER_PAGES:
+                      entry = discovery.read_page(name, new_catalog[name], False, protected)
+                  else:
+                      doc = discovery.Page(source).root
+                      discovery.reader_contract(doc, name, protected)
+                      article = doc.find(".//main/article")
+                      entry = dict(new_catalog[name], name=name, number=number, episode=True, url=discovery.canonical(name),
+                                   period=article.attrib["data-date"], title=article.attrib["data-title"])
+                      entry["chapter_data"] = discovery.chapter_for(entry)
+                  episodes.append(entry)
+              index = discovery.read_page("index.html", new_catalog["index.html"], False, protected)
+              chapter_need([x["number"] for x in episodes if x["chapter_data"]["number"] == 6] == list(range(CHAPTER_FIRST, CHAPTER_LAST + 1)), "Sixth chapter extent differs")
+              frame = discovery.load_frame((baseline / "index.html").read_text())
+              from hashlib import sha256
+              versions = [sha256((baseline / f"azumakagami/reading.{suffix}").read_bytes()).hexdigest()[:12] for suffix in ("css", "js")]
+              for entry in [*episodes, index]:
+                  path = f"azumakagami/{entry['name']}"
+                  original = (baseline / path).read_text()
+                  output = (candidate / path).read_text()
+                  if path in CHAPTER_PAGES:
+                      chapter_need(discovery.render(original, entry, episodes, frame, *versions) == output,
+                                   f"Content differs from conventional discovery generator: {path}")
+                  else:
+                      chapter_need(original == output, f"Existing HTML changed outside the maintenance scope: {path}")
+                  discovery.verify(output, entry, episodes, sitemap_dates)
+              return {
+                  "status": "chapter_six_first_wave_verified", "episodes": len(episodes), "pages": len(CHAPTER_PAGES),
+                  "changed_paths": sorted(CHAPTER_PATHS), "previous": route["previous_main"], "modified_jst": actual_date,
+                  "chapter_six": [CHAPTER_FIRST, CHAPTER_LAST], "protected_anchors": sum(map(len, protected.values())),
+              }
+
           def audit_source(route, audit_script, output):
               previous_objects = Path(git("baseline", "rev-parse", "--absolute-git-dir").decode().strip()) / "objects"
               candidate_objects = Path(git("candidate", "rev-parse", "--absolute-git-dir").decode().strip()) / "objects"
@@ -1541,32 +1735,43 @@ jobs:
               encoded = json.dumps(paths, ensure_ascii=False, separators=(",", ":")).encode()
               assert sha256(encoded).hexdigest() == route["changed_paths_sha256"], paths
               numbered = {f"azumakagami/{number:03}.html" for number in range(1, route["episode_count"] + 1)}
-              controls = numbered | {"azumakagami/index.html"}
+              is_chapter = route["maintenance"] == 'azumakagami-chapter-six-2045-2051'
+              controls = CHAPTER_PAGES if is_chapter else numbered | {"azumakagami/index.html"}
               assert set(paths) == controls | set(route["extra_paths"]), paths
+              source_additions = set() if is_chapter else {route["audit_path"]}
               assert previous.keys() <= candidate.keys()
-              assert candidate.keys() - previous.keys() == {route["audit_path"]}
+              assert candidate.keys() - previous.keys() == source_additions
               for listing in (previous, candidate):
                   assert {name for name in listing if re.fullmatch(r"azumakagami/\d+\.html", name)} == numbered
-              audit_script = (Path("candidate") / route["audit_path"]).resolve(strict=True)
-              assert audit_script.is_relative_to(Path("candidate").resolve())
-              assert file_sha(audit_script) == route["audit_hash"], audit_script
               output_dir = Path("date-proof")
               output_dir.mkdir()
               audit = output_dir / "date-source-audit.log"
-              audit_source(route, audit_script, audit)
-              checked = json.loads(audit.read_bytes())
-              assert checked == {
-                  "previous": route["previous_main"], "pages": len(controls), "episodes": len(numbered),
-                  "changed_paths": len(paths), "status": "public_date_migration_verified",
-              }, checked
+              if is_chapter:
+                  verified = chapter_audit(Path("baseline"), Path("candidate"), route)
+                  assert verified["changed_paths"] == paths
+                  audit.write_text(json.dumps(verified, sort_keys=True) + "\n")
+              else:
+                  audit_script = (Path("candidate") / route["audit_path"]).resolve(strict=True)
+                  assert audit_script.is_relative_to(Path("candidate").resolve())
+                  assert file_sha(audit_script) == route["audit_hash"], audit_script
+                  audit_source(route, audit_script, audit)
+                  checked = json.loads(audit.read_bytes())
+                  assert checked == {
+                      "previous": route["previous_main"], "pages": len(controls), "episodes": len(numbered),
+                      "changed_paths": len(paths), "status": "public_date_migration_verified",
+                  }, checked
               before, after = inventory("previous-site"), inventory("site")
+              if is_chapter:
+                  manifest = Path('expected-date-predecessor-output.json').read_bytes()
+                  assert sha256(manifest).hexdigest() == route['previous_date_evidence']['output_manifest_sha256']
+                  assert before == json.loads(manifest), "Rebuilt predecessor differs from live-date output manifest"
               assert before.keys() <= after.keys(), sorted(before.keys() - after.keys())
               additions = after.keys() - before.keys()
-              assert additions <= {route["audit_path"]}, sorted(additions)
+              assert additions <= source_additions, sorted(additions)
               touched = {name for name in before if before[name] != after[name]}
               assert controls <= touched
               assert not [name for name in touched if Path(name).suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".svg", ".gif"}]
-              generated_policy = {"notes/azumakagami/discovery.html"}
+              generated_policy = set() if is_chapter else {"notes/azumakagami/discovery.html"}
               assert not [name for name in touched - set(paths) - generated_policy if
                           not render_only_change(name, previous, candidate, route["previous_build_revision"], route["content_head"])]
               for name in controls:
@@ -1597,19 +1802,19 @@ jobs:
       - name: Retain exact source and site evidence
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
-          name: pages-date-maintenance-evidence
+          name: ${{ steps.scope.outputs.artifact_name }}
           path: date-proof
           if-no-files-found: error
           retention-days: 14
       - name: Upload only the approved production artifact
-        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.date_maintenance && inputs.deploy
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && (inputs.date_maintenance || inputs.chapter_maintenance) && inputs.deploy
         uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
         with:
           path: site
 
   date-maintenance-deploy:
     name: deploy
-    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.date_maintenance && inputs.deploy
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && (inputs.date_maintenance || inputs.chapter_maintenance) && inputs.deploy
     needs: date-maintenance-build
     runs-on: ubuntu-24.04
     timeout-minutes: 12

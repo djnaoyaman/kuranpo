@@ -1,0 +1,464 @@
+{
+  "date_label_html": "<ruby>元久<rt>げんきゅう</rt></ruby>元年（一二〇四）三月一日",
+  "notes": [
+    "<ruby>大の月<rt>だいのつき</rt></ruby>は、三十日まである月。",
+    "<ruby>底本<rt>ていほん</rt></ruby>は、この年の初めに<ruby>改元<rt>かいげん</rt></ruby>の日を正月二十日と記す。ここでは、三月一日の記事に従い、二月二十日とした。",
+    "<ruby>天王寺<rt>てんのうじ</rt></ruby>は、<ruby>四天王寺<rt>してんのうじ</rt></ruby>のこと。",
+    "<ruby>底本<rt>ていほん</rt></ruby>には「<ruby>金殿<rt>きんでん</rt></ruby>」とある。<ruby>翻刻<rt>ほんこく</rt></ruby>の注によれば、<ruby>北条本<rt>ほうじょうぼん</rt></ruby>では「<ruby>金堂<rt>こんどう</rt></ruby>」となっている。"
+  ],
+  "number": 2065,
+  "sections": [
+    {
+      "date": "三月一日",
+      "heading": "三月一日",
+      "paragraphs": [
+        {
+          "html": "三月は<ruby>大の月<rt>だいのつき</rt></ruby>。",
+          "id": "p-01",
+          "source_ids": [
+            16735
+          ],
+          "source_spans": [
+            {
+              "end": 4,
+              "source_id": 16735,
+              "start": 0
+            }
+          ]
+        },
+        {
+          "html": "一日、<ruby>甲子<rt>きのえね</rt></ruby>。晴れ。<ruby>京<rt>きょう</rt></ruby>から使いが来た。先月二十日、<ruby>年号<rt>ねんごう</rt></ruby>が<ruby>建仁<rt>けんにん</rt></ruby>四年から<ruby>元久<rt>げんきゅう</rt></ruby>元年に改まった。",
+          "id": "p-02",
+          "source_ids": [
+            16736,
+            16737
+          ],
+          "source_spans": [
+            {
+              "end": 21,
+              "source_id": 16736,
+              "start": 0
+            },
+            {
+              "end": 7,
+              "source_id": 16737,
+              "start": 0
+            }
+          ]
+        },
+        {
+          "html": "また、同じ月の二十五日には、<ruby>上皇<rt>じょうこう</rt></ruby>が<ruby>天王寺<rt>てんのうじ</rt></ruby>にお出ましになった。<ruby>金殿<rt>きんでん</rt></ruby>を直したあとの<ruby>供養<rt>くよう</rt></ruby>のためだったという。",
+          "id": "p-03",
+          "source_ids": [
+            16737,
+            16738
+          ],
+          "source_spans": [
+            {
+              "end": 21,
+              "source_id": 16737,
+              "start": 7
+            },
+            {
+              "end": 9,
+              "source_id": 16738,
+              "start": 0
+            }
+          ]
+        }
+      ],
+      "source_end": 16738,
+      "source_slices": [],
+      "source_start": 16735,
+      "weather": ""
+    }
+  ],
+  "title": "京から届いた改元の知らせ",
+  "title_html": "<ruby>京<rt>きょう</rt></ruby>から届いた<ruby>改元<rt>かいげん</rt></ruby>の知らせ",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 6,
+  "period": "巻18・元久元年三月一日",
+  "date_label": "元久元年（一二〇四）三月一日",
+  "source_start": 16735,
+  "source_end": 16738,
+  "translated": "2026-12-21",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "月の見出しは第2056話にならって一段とした。次段を使いの到着と改元の知らせにあて、「又」から上皇のお出ましと供養へ移る。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "738コマ左4〜7行を翻刻16735〜16738と照合。月見出し4字を含む55字を三段に配した。「建仁四｜年」「金｜殿」の改行をまたぎ、末尾の小字〈云云〉まで収めた。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "「京から使いが来た」でまず一文を閉じた。改元したのは前月で、使いが来たのが三月一日。次段の主語を上皇とし、使者と混同しない形にした。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "京は翻刻2382の20字目にキヤウ。翻刻1031のキヤウは卿の訓なので、読みの典拠を訂正した。天王寺は四天王寺の略称と照合し、上皇の名は補わない。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "「一日、甲子。晴れ。」と短く刻み、「先月二十日、」のあとで二つの年号を続けて読めるようにした。上皇のお出ましを一文で結び、供養のいわれは次の一文に分けた。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "月見出し「三月大」と一日甲子晴を別々に確認した。年頭の正月二十日と三月一日条の去月廿日に異同があり、注二で後者の二月二十日に従った。同廿五日も二月である。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "「修理したあとの」は「直したあとの」とやわらげた。末尾の〈云云〉を「だったという」とし、金殿と金堂の説明を注四へ回して一日の記事を結んだ。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "底本の金殿は末字のデンを確認し辞典のきんでんを採った。翻刻注に北條本「堂」と国史大系の校訂がある。異本の直接確認と混同せず、修理後の供養は末尾の伝聞を残した。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "二月二十八日の結願から三月への移りを通読した。月の長さを伝え、京の使い、改元、上皇の御幸と順を追い、天王寺の供養の伝聞で結んだ。三日の神事は次話とした。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "第五推敲後に738コマ左4〜7行を再読。三月大、一日甲子晴、京都使者參、去月廿日、同廿五日、天王寺、金殿、修理供養〈云云〉を対応づけ、題・本文・注の年号と異字を再校した。",
+      "target_snapshot": "evidence/2065-text.json",
+      "target": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+      "result_snapshot": "evidence/2065-text.json",
+      "result_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "京",
+      "reading": "きょう",
+      "source_id": 16736,
+      "locations": "話名、p-02、図説明",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "京都使者參を「京から使いが来た」とした。翻刻2382「京鎌倉」の京にあるキヤウと第2060話の京を照合。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "改元",
+      "reading": "かいげん",
+      "source_id": 16736,
+      "locations": "話名、注2",
+      "source": "https://kotobank.jp/word/改元-457152",
+      "reading_basis": "『デジタル大辞泉』改元。建仁四年を元久元年と改めたことを指す。翻刻16736〜16737と第2060話。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "元久",
+      "reading": "げんきゅう",
+      "source_id": 16735,
+      "locations": "日付、p-02",
+      "source": "https://kotobank.jp/word/日本年号一覧-1614547",
+      "reading_basis": "『日本大百科全書』日本年号一覧。建仁四年二月二十日改元。翻刻16684の校訂と16736〜16737でも確認。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "大の月",
+      "reading": "だいのつき",
+      "source_id": 16735,
+      "locations": "p-01、注1",
+      "source": "https://kotobank.jp/word/大の月-558096",
+      "reading_basis": "『デジタル大辞泉』大の月。旧暦の三十日まである月。第1122話の読みと第2056話の小の月の扱いを照合。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "甲子",
+      "reading": "きのえね",
+      "source_id": 16736,
+      "locations": "p-02",
+      "source": "https://kotobank.jp/word/甲子-464293",
+      "reading_basis": "『デジタル大辞泉』甲子の訓。翻刻30のキノヱと第2007話のきのえね。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "年号",
+      "reading": "ねんごう",
+      "source_id": 16736,
+      "locations": "p-02",
+      "source": "https://kotobank.jp/word/年号-111669",
+      "reading_basis": "『デジタル大辞泉』年号。『デジタル大辞泉』改元と照らし、改める対象を明記した。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16736,
+      "locations": "p-02",
+      "source": "https://kotobank.jp/word/日本年号一覧-1614547",
+      "reading_basis": "『日本大百科全書』日本年号一覧。翻刻30のケンニン、第2060話の読み。年の数字は次行の年とつなげた。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "上皇",
+      "reading": "じょうこう",
+      "source_id": 16737,
+      "locations": "p-03",
+      "source": "https://kotobank.jp/word/上皇-79158",
+      "reading_basis": "『改訂新版 世界大百科事典』上皇と第723話。当条には上皇の名はない。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "天王寺",
+      "reading": "てんのうじ",
+      "source_id": 16737,
+      "locations": "p-03、注3",
+      "source": "https://kotobank.jp/word/天王寺-578729",
+      "reading_basis": "『デジタル大辞泉』天王寺。四天王寺の略称。翻刻14529と第1647・1648話のてんのうじを照合。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "金殿",
+      "reading": "きんでん",
+      "source_id": 16737,
+      "locations": "p-03、注4",
+      "source": "https://kotobank.jp/word/金殿-481581",
+      "reading_basis": "左6行末の金と7行頭の殿を接続。翻刻16738の傍訓はデン。金殿は『精選版 日本国語大辞典』のきんでん。別本の「金堂」と分けた。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "供養",
+      "reading": "くよう",
+      "source_id": 16738,
+      "locations": "p-03",
+      "source": "https://kotobank.jp/word/供養-56127",
+      "reading_basis": "左7行クヤウ、翻刻16688に同訓。『デジタル大辞泉』供養の寺院の仏教行事の用法と第1624話。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "底本",
+      "reading": "ていほん",
+      "source_id": 16738,
+      "locations": "注2、注4",
+      "source": "https://kotobank.jp/word/底本-554287",
+      "reading_basis": "『デジタル大辞泉』底本。寛永三年刊『東鑑』を指す。翻刻16684と16738の異同を説明する語。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "四天王寺",
+      "reading": "してんのうじ",
+      "source_id": 16737,
+      "locations": "注3",
+      "source": "https://kotobank.jp/word/天王寺-578729",
+      "reading_basis": "『精選版 日本国語大辞典』天王寺の参照先「してんのうじ」。本文には略称を残し、注で寺名を示す。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "翻刻",
+      "reading": "ほんこく",
+      "source_id": 16738,
+      "locations": "注4",
+      "source": "https://kotobank.jp/word/翻刻-632120",
+      "reading_basis": "『デジタル大辞泉』翻刻。国文学研究資料館の翻刻にある異同の注を示す。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "北条本",
+      "reading": "ほうじょうぼん",
+      "source_id": 16738,
+      "locations": "注4",
+      "source": "https://kunishitei.bunka.go.jp/bsys/maindetails/201/8958",
+      "reading_basis": "翻刻16738の北條本。文化庁の書名表記と第2053話のほうじょうぼん。異本の文字は翻刻注による。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "金堂",
+      "reading": "こんどう",
+      "source_id": 16738,
+      "locations": "注4",
+      "source": "https://kotobank.jp/word/金堂-67455",
+      "reading_basis": "翻刻16738の校異。翻刻1263と12376のコンダウ、辞典のこんどう、第1274話の読みを確認。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "実朝",
+      "reading": "さねとも",
+      "source_id": 16735,
+      "locations": "章名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "章名。翻刻34・99の實朝にサネトモ。第2054話と同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 16735,
+      "locations": "章名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "章名。翻刻16716のツルガヲカを現代仮名遣いに改めた。第2056話と同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "3543250c433f32a5a02a950c09fec526a3c7c725380f47f16b256b6af5cb416a"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "731bae0367f2d6130911df648687c0076c9ff8a60772ff4bd8ec83b1ebc742c8",
+  "summary": "元久元年（1204）三月一日。京から使いが来た。二月二十日の改元と、同じ月の二十五日に上皇が天王寺へお出ましになったことを記す。",
+  "image": {
+    "file": "2065-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "京からの使い（想像図）",
+    "caption_html": "<ruby>京<rt>きょう</rt></ruby>からの使い（想像図）",
+    "alt": "青空の下、笠をかぶった人が丘の道を歩いている。左手前に白い花の咲く枝があり、道は右の木立へ続く。",
+    "focus_y": 0.54
+  },
+  "scan_verification": {
+    "scans": [
+      738
+    ],
+    "scan_sha256": {
+      "738": "66b9f93e73ed331b986e9f749d9963ac920b1dc068a64c19650d5b400f99f89b"
+    },
+    "evidence_file": "2065-facsimile-review.md",
+    "evidence_sha256": "cdd11ce9e122da2a0b33a9eaac507a9a894ef1248db46b5350b26f2f4065185b",
+    "findings": "738コマ左4〜7行。三月大から殿修理供養〈云云〉まで。改元日と使者の到着日を分けた。金殿は底本どおりで、翻刻注が伝える北条本の金堂を訳注に示した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "f6d6b2fd10f5370490a6388dc3a6a312dbd965a6afc1a3d18bf0bc673c185ed4",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "passes_sha256": "3cac845f2b8523a1c1db95aa4289bdf0a95b702afbbf910bb0bff2a7995dcf3e",
+    "readings_sha256": "b05d3c1de67fb346d8243bcc5223552ad0d99d31e4962d023337ebc41cd28d6a",
+    "paratext_sha256": "52d6535864357ddeb1be52b6f90df6136275129eb569dc9d7085fc7f868dc965"
+  },
+  "development_status": "editorial_complete"
+}

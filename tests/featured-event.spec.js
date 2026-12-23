@@ -104,7 +104,7 @@ test('JST independently switches temple notices and expiries on home and direct 
   await freeze('2026-12-20T00:00:00');
   await page.reload();
   await expect(page.locator('#event-hokokuji')).toBeHidden();
-  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','鎌倉国宝館 臨時休館りんじきゅうかん','報国寺 夜間特別拝観','建長寺 龍王殿 寺田しのぶ仏画展','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展','七福神めぐり謎解きウォーク']);
+  await expect(page.locator('#local-events article:visible h3')).toHaveText(['生誕800年 無住がみた鎌倉','鎌倉国宝館 臨時休館りんじきゅうかん','報国寺 夜間特別拝観','旧和辻邸を訪ねる展示解説ツアー','建長寺 龍王殿 寺田しのぶ仏画展','ガイドと歩く明月院・建長寺','覚園寺 通常拝観の休止','鶴岡八幡宮の古神宝展','七福神めぐり謎解きウォーク']);
 });
 
 test('Hasedera full viewing is distinct and stays visible through its own JST last day', async ({page})=>{
@@ -487,27 +487,64 @@ test('Kita-Kamakura guide matches two courses without replacing their walk, expi
   }
 });
 
-test('Gochinza card links to the shrine stop and expires in Japan time',async({page})=>{
+test('Archived Gochinza shrine notice retains its official dates and link after the home card is retired',async({page})=>{
   const freeze=t=>page.clock.setFixedTime(new Date(t+'+09:00'));
-  const card=page.locator('#event-gochinza');
   const note=page.locator('#event-at-gochinza');
   await page.setViewportSize({width:320,height:820});
-  await freeze('2026-12-09T23:59:59'); await page.goto(home);
-  await expect(card).toBeHidden();
-  await freeze('2026-12-10T00:00:00'); await page.reload();
-  await expect(card.locator('[data-event-status]')).toHaveText('開催予定');
-  expect(await card.evaluate(el=>el.getBoundingClientRect().right<=document.documentElement.clientWidth)).toBe(true);
-  await card.getByRole('link').click();
-  await expect(page).toHaveURL(/knowledge\/g2\.html#event-at-gochinza$/);
+  await freeze('2026-11-28T23:59:59'); await page.goto('/kuranpo/knowledge/g2.html#event-at-gochinza');
+  await expect(note).toBeHidden();
+  await freeze('2026-11-29T00:00:00'); await page.reload();
   await expect(note).toBeVisible();
   await expect(note).toContainText('17時頃から（神奈川県民俗芸能保存協会の案内）');
   await expect(note.getByRole('link',{name:'鶴岡八幡宮の祭典案内'})).toHaveAttribute('href','https://www.hachimangu.or.jp/matsuri/');
   await expect(page.locator('#event-at-koshinpo')).toBeVisible();
-  await freeze('2026-12-16T23:59:59'); await page.goto(home);
-  await expect(card.locator('[data-event-status]')).toHaveText('本日開催');
+  await freeze('2026-12-16T23:59:59'); await page.reload();
+  await expect(note).toBeVisible();
   await freeze('2026-12-17T00:00:00'); await page.reload();
+  await expect(note).toBeHidden();
+  await expect(page.locator('#event-at-koshinpo')).toBeVisible();
+  await page.goto(home);
+  await expect(page.locator('#event-gochinza')).toBeHidden();
+});
+
+test('Watsuji House tour replaces the expired home card, links to G2, and follows the three official JST dates',async({page})=>{
+  const freeze=t=>page.clock.setFixedTime(new Date(t+'+09:00'));
+  const card=page.locator('#event-watsuji-tour-2026-2027');
+  const note=page.locator('#event-at-watsuji-tour-2026-2027');
+  await page.setViewportSize({width:320,height:820});
+  await freeze('2026-12-16T23:59:59'); await page.goto(home);
   await expect(card).toBeHidden();
-  await page.goto('/kuranpo/knowledge/g2.html#event-at-gochinza');
+  await freeze('2026-12-17T00:00:00'); await page.reload();
+  await expect(card).toBeVisible();
+  await expect(card.locator('[data-event-status]')).toHaveText('開催予定');
+  await expect(card.locator('[data-event-day]:visible')).toHaveCount(3);
+  await expect(card).toContainText('各日13:30、鏑木清方記念美術館集合');
+  expect(await card.evaluate(el=>{const r=el.getBoundingClientRect();return r.width>0&&r.left>=0&&r.right<=document.documentElement.clientWidth;})).toBe(true);
+  const link=card.getByRole('link',{name:'旧和辻邸を訪ねる展示解説ツアー'});
+  expect((await link.boundingBox()).height).toBeGreaterThanOrEqual(44);
+  await link.click();
+  await expect(page).toHaveURL(/knowledge\/g2\.html#event-at-watsuji-tour-2026-2027$/);
+  await expect(note).toBeVisible();
+  await expect(note).toContainText('ふだんは非公開');
+  await expect(note).toContainText('事前申込不要、参加無料（両館の観覧料別）');
+  await expect(note.getByRole('link',{name:'川喜多映画記念館の案内'})).toHaveAttribute('href','https://kamakura-kawakita.org/kevents/20261224_kktour/');
+  await expect(note.getByRole('link',{name:'鏑木清方記念美術館の案内'})).toHaveAttribute('href','https://www.kamakura-arts.or.jp/kaburaki/news/yukutoshikurutoshi2026.html');
+  await expect(page.locator('#event-at-koshinpo')).toBeVisible();
+  for(const [date,status,count] of [
+    ['2026-12-24','本日開催',3],['2026-12-25','開催予定',2],
+    ['2027-01-07','本日開催',2],['2027-01-08','開催予定',1],
+    ['2027-01-11','本日開催',1]
+  ]){
+    await freeze(date+'T12:00:00'); await page.goto(home);
+    await expect(card.locator('[data-event-status]')).toHaveText(status);
+    await expect(card.locator('[data-event-day]:visible')).toHaveCount(count);
+    await expect(card).toBeVisible();
+  }
+  await freeze('2027-01-11T23:59:59'); await page.goto(home);
+  await expect(card).toBeVisible();
+  await freeze('2027-01-12T00:00:00'); await page.reload();
+  await expect(card).toBeHidden();
+  await page.goto('/kuranpo/knowledge/g2.html#event-at-watsuji-tour-2026-2027');
   await expect(note).toBeHidden();
   await expect(page.locator('#event-at-koshinpo')).toBeVisible();
 });

@@ -491,9 +491,9 @@ test('Archived Gochinza shrine notice retains its official dates and link after 
   const freeze=t=>page.clock.setFixedTime(new Date(t+'+09:00'));
   const note=page.locator('#event-at-gochinza');
   await page.setViewportSize({width:320,height:820});
-  await freeze('2026-12-09T23:59:59'); await page.goto('/kuranpo/knowledge/g2.html#event-at-gochinza');
+  await freeze('2026-11-28T23:59:59'); await page.goto('/kuranpo/knowledge/g2.html#event-at-gochinza');
   await expect(note).toBeHidden();
-  await freeze('2026-12-10T00:00:00'); await page.reload();
+  await freeze('2026-11-29T00:00:00'); await page.reload();
   await expect(note).toBeVisible();
   await expect(note).toContainText('17時頃から（神奈川県民俗芸能保存協会の案内）');
   await expect(note.getByRole('link',{name:'鶴岡八幡宮の祭典案内'})).toHaveAttribute('href','https://www.hachimangu.or.jp/matsuri/');

@@ -1,0 +1,457 @@
+{
+  "number": 2052,
+  "title": "本を集める人",
+  "sections": [
+    {
+      "date": "正月十二日",
+      "heading": "正月十二日",
+      "weather": "丙子",
+      "source_start": 16703,
+      "source_end": 16706,
+      "source_slices": [],
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "十二日。晴れ。<ruby>将軍<rt>しょうぐん</rt></ruby><ruby>実朝<rt>さねとも</rt></ruby>の<ruby>読書始<rt>どくしょはじ</rt></ruby>めに用いたのは『<ruby>孝経<rt>こうきょう</rt></ruby>』である。<ruby>相模権守<rt>さがみのごんのかみ</rt></ruby>が、実朝に書を読んで聞かせる<ruby>侍読<rt>しどく</rt></ruby>を務めた。",
+          "source_ids": [
+            16703,
+            16704
+          ],
+          "source_spans": [
+            {
+              "source_id": 16703,
+              "start": 0,
+              "end": 21
+            },
+            {
+              "source_id": 16704,
+              "start": 0,
+              "end": 7
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "この学者には、これといってすぐれた文章がなく、文才で名を上げてはいなかったが、本を集めるのが好きで、さまざまな学派の説に詳しかったという。",
+          "source_ids": [
+            16704,
+            16705
+          ],
+          "source_spans": [
+            {
+              "source_id": 16704,
+              "start": 7,
+              "end": 23
+            },
+            {
+              "source_id": 16705,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-03",
+          "html": "読み合わせが済むと、中章に<ruby>砂金<rt>さきん</rt></ruby>五十<ruby>両<rt>りょう</rt></ruby>と<ruby>剣<rt>つるぎ</rt></ruby><ruby>一腰<rt>ひとこし</rt></ruby>が下された。",
+          "source_ids": [
+            16705,
+            16706
+          ],
+          "source_spans": [
+            {
+              "source_id": 16705,
+              "start": 13,
+              "end": 24
+            },
+            {
+              "source_id": 16706,
+              "start": 0,
+              "end": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "『<ruby>孝経<rt>こうきょう</rt></ruby>』は、親を大切にすることを説いた中国の書。",
+    "末尾の「中章」は<ruby>相模権守<rt>さがみのごんのかみ</rt></ruby>を指すとみられる。名の読みは確かめられない。",
+    "「<ruby>僧儒<rt>そうじゅ</rt></ruby>」を「学者」と訳した。<ruby>翻刻<rt>ほんこく</rt></ruby>の注記によると、<ruby>北条本<rt>ほうじょうぼん</rt></ruby>では「僧」の字が墨で消されている。",
+    "この日の<ruby>干支<rt>えと</rt></ruby>は<ruby>丙子<rt>ひのえね</rt></ruby>。<ruby>底本<rt>ていほん</rt></ruby>の「十二日」は、翻刻の本文欄では「十二」となっている。"
+  ],
+  "title_html": "本を集める人",
+  "date_label_html": "<ruby>建仁<rt>けんにん</rt></ruby>四年（一二〇四）正月十二日",
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 6,
+  "period": "巻18・建仁四年正月十二日",
+  "date_label": "建仁四年（一二〇四）正月十二日",
+  "summary": "建仁四年（1204）正月十二日、将軍実朝の読書始めに、相模権守が『孝経』を読んで聞かせた。本を集めるのが好きで、さまざまな学派の説に詳しかったという。",
+  "source_start": 16703,
+  "source_end": 16706,
+  "translated": "2026-12-20",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "読書の場、書を読む人への評、読み合わせの後に贈られる品という順に通した。題は二段目の「本を集める」に絞る。冒頭で侍読の名を明かさず、実朝の読書始めから書名、侍読の役へと運ぶ三段構成を採る。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "737コマの右頁で十日の第三番と十四日との間を照合。8〜11行。翻刻本文「十二」は補わず、日を伴う刊本と標準欄を訳と注4に反映。小字の孝經・云云、相摸權と守、好と集、五十と兩の行をまたぐ箇所も脱落しない。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "一段目で実朝を聞き手、相模権守を読み手として明示。「この学者」と受ける二段目が実朝の評と紛れない。紹介文は「正月十二日、」と本文をつなぎ二文に整理。代替文は装束名を断定せず、開いた書物を二人の間に置く構図を伝える。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "34・99の實朝と任期、16703の相摸權、16704の守とシドク、20292の同官名の訓を照合。16706に中章の訓はない。17255は仲業と仲章に揺れ、20191の仲章にはナカアキラの傍訓がある。本条には移さず、注2で同定の留保と読みの不確定を伝える。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "冒頭の短い二句のあと書名に着地し、官名の直後で一度切る。長い二段目は「文章がなく」「上げてはいなかったが」と同じ長さで息を継ぎ、蔵書と諸学への通暁を「という」まで続ける。三段目は品物の間を「と」だけでつなぐ。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "建仁四年正月、甲戌の十日から丙子の十二日、戊寅の十四日へ進む。国立国会図書館の六十干支11・13・15に照合。御讀合之後の賜物は砂金五十兩と御劔一腰の二品。於中章の中章が受け手であり、渡した人の動作は補わない。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "読書始めの意味を説明する段落を増やさず、孝経の内容だけを注1へ。二段目の「この学者」で役から人へ焦点を移し、人物評を贈り物の理由と読ませる「そこで」などは挟まない。結びを予告しない紹介文と図説明も確認した。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "「無殊文章」は特筆する文章についての評で、才の欠如と断定しない。「雖」以下で好書と百家九流に通じた点を示し、小字の云云を「という」に受ける。刊本の僧儒と北条本の僧字墨抹に関する翻刻メモを注3で区別した。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "既刊第一〜十話の題と冒頭を参照し、読書の場に近い表題を残した。前話の射手の列名を引きずらず「十二日。晴れ。」と日を改める。三段と四注を通読し、砂金と剣で閉じた。十四日の別件には進めない。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-20",
+      "scope": "episode_text",
+      "findings": "第五推敲直後の稿を原寸画像の四行と再照合。丙子晴、小字二か所、相摸權守、僧儒、御讀合、砂金五十兩、御劔一腰、於中章を確認。翻刻21・23・24・8字、計76字を三段に配した。日付・本文・注のルビ19か所を点検。本文、訳注、図説明、紹介文に直しなし。",
+      "target_snapshot": "evidence/2052-text.json",
+      "target": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+      "result_snapshot": "evidence/2052-text.json",
+      "result_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16703,
+      "locations": "日付",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "同じ翻刻の30・16001「建仁」ケンニン。年は16703和暦と既刊2051日付に一致。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20",
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "e11319fac0a56505d7b40f0fcf76a513ba5c67f9b622bcc648bee4b787354d9a"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 16703,
+      "locations": "章名",
+      "source": "https://japan-heritage.bunka.go.jp/ja/culturalproperties/result/1851/",
+      "reading_basis": "文化庁日本遺産ポータル「鶴岡八幡宮」。第六章の章名に用いた語で、当日の記事には登場しない。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "将軍",
+      "reading": "しょうぐん",
+      "source_id": 16703,
+      "locations": "p-01",
+      "source": "https://kotobank.jp/word/将軍-531227",
+      "reading_basis": "『デジタル大辞泉』将軍。原文は「將軍家」。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "実朝",
+      "reading": "さねとも",
+      "source_id": 16703,
+      "locations": "p-01、章名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻34・99に「實朝」サネトモ。将軍在任は建仁三年から承久元年まで。16703「將軍家」を当時の実名で補った。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20",
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "e11319fac0a56505d7b40f0fcf76a513ba5c67f9b622bcc648bee4b787354d9a"
+    },
+    {
+      "term": "読書始",
+      "reading": "どくしょはじ",
+      "source_id": 16703,
+      "locations": "p-01、図説明",
+      "source": "https://kotobank.jp/word/読書始-582631",
+      "reading_basis": "底本8行目ドクシヨ・ハジメ。17254にドクシヨハジメ。『精選版 日本国語大辞典』にも本条の用例。「め」は送りがなとして親文字の外に出す。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "孝経",
+      "reading": "こうきょう",
+      "source_id": 16703,
+      "locations": "p-01、注1、図説明",
+      "source": "https://kotobank.jp/word/孝経-61728",
+      "reading_basis": "『デジタル大辞泉』『精選版 日本国語大辞典』の見出しを採用。底本8行目の割注は孝經、翻刻の傍訓はケウキヤウ。字音の相違を残し現代語訳の書名には現代の通行の読み。親への孝を説く中国の経書。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "相模権守",
+      "reading": "さがみのごんのかみ",
+      "source_id": 16703,
+      "locations": "p-01、注2",
+      "source": "https://kotobank.jp/word/源重之-139207",
+      "reading_basis": "翻刻16703〜04の標準欄と20292の傍訓を照合。『デジタル大辞泉』「源重之」は官名の読みを参照。人物同定には用いない。原文は相摸權守。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "侍読",
+      "reading": "しどく",
+      "source_id": 16704,
+      "locations": "p-01",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/737",
+      "reading_basis": "底本9行目傍訓・翻刻16704のシドクを採用。17255、20191もシドク。『デジタル大辞泉』等のじとう・じどく（https://kotobank.jp/word/侍読-522029）と区別。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20",
+      "source_snapshot": "evidence/737-columns.jpg",
+      "source_sha256": "f7c43323be96ddfacd52b4b2996b34c5f9c523443098880d08f7fbf5fe1ae92e"
+    },
+    {
+      "term": "砂金",
+      "reading": "さきん",
+      "source_id": 16705,
+      "locations": "p-03",
+      "source": "https://kotobank.jp/word/砂金-68667",
+      "reading_basis": "『デジタル大辞泉』見出し。しゃきんともいう。10行目の表記「砂金」を維持。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "両",
+      "reading": "りょう",
+      "source_id": 16706,
+      "locations": "p-03",
+      "source": "https://kotobank.jp/word/両-149894",
+      "reading_basis": "『山川 日本史小辞典 改訂新版』両。砂金の量の単位として読み、価値・重さを現代の単位へ換算しない。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "剣",
+      "reading": "つるぎ",
+      "source_id": 16706,
+      "locations": "p-03",
+      "source": "https://kotobank.jp/word/剣-60233",
+      "reading_basis": "『精選版 日本国語大辞典』つるぎ、刀剣の総称。底本は御劔にギヨケン。標準欄「剣一腰」を現代語として読む。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "一腰",
+      "reading": "ひとこし",
+      "source_id": 16706,
+      "locations": "p-03",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/737",
+      "reading_basis": "右頁11行目の一腰と傍訓ヒトコシ。剣の数え方。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20",
+      "source_snapshot": "evidence/737-columns.jpg",
+      "source_sha256": "f7c43323be96ddfacd52b4b2996b34c5f9c523443098880d08f7fbf5fe1ae92e"
+    },
+    {
+      "term": "僧儒",
+      "reading": "そうじゅ",
+      "source_id": 16704,
+      "locations": "注3",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/737",
+      "reading_basis": "右頁9行目ソウジユ、翻刻16704。僧字は底本にあり、北条本での墨抹は翻刻の注記に基づく。本文は学者。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20",
+      "source_snapshot": "evidence/737-columns.jpg",
+      "source_sha256": "f7c43323be96ddfacd52b4b2996b34c5f9c523443098880d08f7fbf5fe1ae92e"
+    },
+    {
+      "term": "翻刻",
+      "reading": "ほんこく",
+      "source_id": 16704,
+      "locations": "注3",
+      "source": "https://kotobank.jp/word/翻刻-632120",
+      "reading_basis": "『デジタル大辞泉』翻刻。旧字・行割りは引用欄に保持。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "北条本",
+      "reading": "ほうじょうぼん",
+      "source_id": 16704,
+      "locations": "注3",
+      "source": "https://www.archives.go.jp/owning/popup/11.html",
+      "reading_basis": "国立公文書館が所蔵品「吾妻鏡（北条本）」の標目に掲げる読み、ほうじょうぼんを採用。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "干支",
+      "reading": "えと",
+      "source_id": 16703,
+      "locations": "注4",
+      "source": "https://kotobank.jp/word/干支-36886",
+      "reading_basis": "『デジタル大辞泉』の六十通りの組合せを指す語義。かんしともいう。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "丙子",
+      "reading": "ひのえね",
+      "source_id": 16703,
+      "locations": "日条見出し、注4",
+      "source": "https://www.ndl.go.jp/koyomi/chapter3/s1.html",
+      "reading_basis": "国立国会図書館『日本の暦』六十干支第13番ひのえね。音読みはへいし。十日の甲戌と十四日の戊寅の間。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    },
+    {
+      "term": "底本",
+      "reading": "ていほん",
+      "source_id": 16703,
+      "locations": "注4",
+      "source": "https://kotobank.jp/word/底本-554287",
+      "reading_basis": "『デジタル大辞泉』底本。そこほんともいう。採用底本と翻刻の本文欄の区別に用いた。",
+      "status": "confirmed",
+      "canvas": 737,
+      "checked_at": "2026-12-20"
+    }
+  ],
+  "deferred_readings": [
+    {
+      "term": "中章",
+      "source_id": 16706,
+      "canvas": 737,
+      "locations": "p-03、注2",
+      "status": "deferred",
+      "checked_at": "2026-12-20",
+      "source": "https://kokusho.nijl.ac.jp/biblio/200005040/canvas/737",
+      "reason": "刊本と翻刻の本文・標準は中章。傍訓はない。17255で仲業と仲章が異なり、20191の仲章の訓も移さない。訳注2に明示。",
+      "source_snapshot": "evidence/737-columns.jpg",
+      "source_sha256": "f7c43323be96ddfacd52b4b2996b34c5f9c523443098880d08f7fbf5fe1ae92e"
+    }
+  ],
+  "final_manuscript_sha256": "d12b8ba076ce170fa4c487da52b66e2db6cece8d52c03a30077354958ba7a586",
+  "image": {
+    "file": "2052-episode.webp",
+    "after_paragraph": "p-01",
+    "caption": "『孝経』の読書始め（想像図）",
+    "caption_html": "『<ruby>孝経<rt>こうきょう</rt></ruby>』の<ruby>読書始<rt>どくしょはじ</rt></ruby>め（想像図）",
+    "alt": "板敷きの室内で、開いた書物を載せた台を挟み、二人が向かい合って座っている。庭の方から日が差す。",
+    "focus_y": 0.56
+  },
+  "scan_verification": {
+    "scans": [
+      737
+    ],
+    "scan_sha256": {
+      "737": "88b88886a201f868560ed5ecd48cb2578d44caf0c4d54d2cc0587536b0247663"
+    },
+    "evidence_file": "2052-facsimile-review.md",
+    "evidence_sha256": "b1980cdea8d14a1f9eefa888a54b5f8129135c39c9f83aa95d160541c8d2c3c9",
+    "findings": "737コマ右頁8〜11行と各行の原寸を実見。十二日と翻刻本文の十二の差、孝經と云云の小字、相摸權守、僧儒、砂金五十兩、御劔一腰、於中章を照合。三段と四注に対応。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "7358d71424d9958c88618aaf99b68cd8402a6446cb97d2d7592139fe965bbb28",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "passes_sha256": "cd74b680f8c9d4182088ea25a8138a4f71cffeebf94f6a837de614a11a14b0b1",
+    "readings_sha256": "80bb50def38d504c92d1d0d8b2ec6d47094749a20e6742a973d7e2fdd647235a",
+    "paratext_sha256": "5c8522c486a06acf7eb896ccf6364baf6442025df0460cb246ba7ccc47fc82e0"
+  },
+  "development_status": "editorial_complete"
+}

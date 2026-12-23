@@ -1,0 +1,430 @@
+{
+  "number": 2060,
+  "title": "頼朝のころの例",
+  "title_html": "<ruby>頼朝<rt>よりとも</rt></ruby>のころの例",
+  "date_label_html": "<ruby>元久<rt>げんきゅう</rt></ruby>元年（一二〇四）二月二十日",
+  "sections": [
+    {
+      "date": "二月二十日",
+      "heading": "二月二十日",
+      "paragraphs": [
+        {
+          "id": "p-01",
+          "html": "二十日、<ruby>甲寅<rt>きのえとら</rt></ruby>。各地の<ruby>荘園<rt>しょうえん</rt></ruby>の管理などは、何事も<ruby>源頼朝<rt>みなもとのよりとも</rt></ruby>のころの例に従って取り扱うように。",
+          "source_ids": [
+            16727,
+            16728
+          ],
+          "source_spans": [
+            {
+              "source_id": 16727,
+              "start": 0,
+              "end": 22
+            },
+            {
+              "source_id": 16728,
+              "start": 0,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "id": "p-02",
+          "html": "<ruby>北条時政<rt>ほうじょうときまさ</rt></ruby>が、そう命じたという。",
+          "source_ids": [
+            16728
+          ],
+          "source_spans": [
+            {
+              "source_id": 16728,
+              "start": 13,
+              "end": 24
+            }
+          ]
+        }
+      ],
+      "source_start": 16727,
+      "source_end": 16728,
+      "source_slices": [],
+      "weather": ""
+    }
+  ],
+  "notes": [
+    "「<ruby>所務<rt>しょむ</rt></ruby>」は、<ruby>年貢<rt>ねんぐ</rt></ruby>を取り立てるなど、荘園を管理する仕事。",
+    "「<ruby>右大将家<rt>うだいしょうけ</rt></ruby>」は頼朝のこと。「<ruby>遠州<rt>えんしゅう</rt></ruby>」は、<ruby>遠江守<rt>とおとうみのかみ</rt></ruby>を務めた時政を指す。",
+    "<ruby>底本<rt>ていほん</rt></ruby>の年頭には、<ruby>建仁<rt>けんにん</rt></ruby>から<ruby>元久<rt>げんきゅう</rt></ruby>への<ruby>改元<rt>かいげん</rt></ruby>は正月二十日とある。ここでは、<ruby>京<rt>きょう</rt></ruby>から使者が来た三月一日の記事に従い、二月二十日から元久とした。"
+  ],
+  "source_volume": 18,
+  "physical_book": 11,
+  "chapter": 6,
+  "period": "巻18・元久元年二月二十日",
+  "date_label": "元久元年（一二〇四）二月二十日",
+  "source_start": 16727,
+  "source_end": 16728,
+  "translated": "2026-12-21",
+  "review": [
+    {
+      "kind": "推敲",
+      "pass": 1,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "先に荘園についての命令の中身を述べ、命じた人は次の段で明かす。右大将家の名を先に、遠州を後に置く原順を守った。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "校正",
+      "pass": 1,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "738コマ右8・9行を翻刻16727〜16728と対照。廿日甲寅から給の下の割注〈云云〉まで、22字と24字。右大將と次行の家をつないだ。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 2,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "「右大将家」「遠州」とも本文では名を示し、呼び名と人物を結ぶ説明を一つの注に移した。頼朝の例に従い、命じたのは時政と読める。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "校正",
+      "pass": 2,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "翻刻14926の前右大將頼朝卿と遠江守時政を照合。題の頼朝、本文の源頼朝と北条時政、注の右大将家・遠州・遠江守を別々に読み分けた。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 3,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "初稿の「何事も、源頼朝」から読点を一つ取り、荘園の管理から頼朝のころの例までを一息でつないだ。時政の名の後に小さな間を置いた。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "校正",
+      "pass": 3,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "干支は甲寅。年頭の正月廿日と三月一日条の去月廿日を比較し、暦日注と校訂も踏まえてこの日から元久とした。使者の到来は注3で三月とした。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 4,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "年貢は所務の意味を伝える例として注1にだけ置く。結びを「命じたという」と短くし、誰にどう伝えたか、絵の巻紙や筆を本文に持ち込まなかった。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "校正",
+      "pass": 4,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "一事以上は「何事も」。対象の所務等を『管理など』とし、沙汰を裁判だけに限らず『取り扱う』とした。下知を命じたと訳し、云云を伝聞として残した。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "推敲",
+      "pass": 5,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "通読し、二段目の「そう」が前段の命令全体を受けることを確認した。注で二人の呼称を補い、改元の知らせと当日の沙汰を分けた。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    },
+    {
+      "kind": "校正",
+      "pass": 5,
+      "date": "2026-12-21",
+      "scope": "episode_text",
+      "findings": "原文二行を35字と11字に分けた対応、題・日付・二段・三注のルビ16か所と章名の二語を照合。天候・命令の宛先・書状の存在を本文に補わなかった。",
+      "target_snapshot": "evidence/2060-text.json",
+      "target": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+      "result_snapshot": "evidence/2060-text.json",
+      "result_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe"
+    }
+  ],
+  "reading_ledger": [
+    {
+      "term": "頼朝",
+      "reading": "よりとも",
+      "source_id": 16727,
+      "locations": "話名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻14926の前右大將頼朝卿のヨリトモ。第2018話の用例とも一致。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "元久",
+      "reading": "げんきゅう",
+      "source_id": 16727,
+      "locations": "日付、注3",
+      "source": "https://kotobank.jp/word/日本年号一覧-1614547",
+      "reading_basis": "『日本大百科全書』日本年号一覧。建仁四年二月二十日改元。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "甲寅",
+      "reading": "きのえとら",
+      "source_id": 16727,
+      "locations": "p-01",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻10715のキノエトラ、第2029話に同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "荘園",
+      "reading": "しょうえん",
+      "source_id": 16727,
+      "locations": "p-01",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "右8行と翻刻2655・2957の庄園にシヤウエン。本文は荘園とし、原文は庄園を保つ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "源頼朝",
+      "reading": "みなもとのよりとも",
+      "source_id": 16727,
+      "locations": "p-01",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻14926の前右大將頼朝卿。第1313話の「みなもとのよりとも」に合わせた。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "北条時政",
+      "reading": "ほうじょうときまさ",
+      "source_id": 16728,
+      "locations": "p-02",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻313のホウデウ、14926の遠江守時政にトキマサ。第1248話の北条時政に同じ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "所務",
+      "reading": "しょむ",
+      "source_id": 16727,
+      "locations": "注1",
+      "source": "https://kotobank.jp/word/所務-80617",
+      "reading_basis": "『精選版 日本国語大辞典』所務。翻刻10479・16271のシヨムとも一致。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "年貢",
+      "reading": "ねんぐ",
+      "source_id": 16727,
+      "locations": "注1",
+      "source": "https://djnaoyaman.github.io/kuranpo/azumakagami/1704.html",
+      "reading_basis": "第1704話の年貢。ここでは所務の説明にのみ用いた。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "右大将家",
+      "reading": "うだいしょうけ",
+      "source_id": 16727,
+      "locations": "注2",
+      "source": "https://www.icc.ac.jp/entrance/admission/2018nihonshi_a.pdf#page=2",
+      "reading_basis": "茨城キリスト教大学の日本史B史料問題に掲げる式目の「右大将家」に、うだいしょうけ。翻刻14926で人物を照合。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "遠州",
+      "reading": "えんしゅう",
+      "source_id": 16728,
+      "locations": "注2",
+      "source": "https://kotobank.jp/word/遠州-447698",
+      "reading_basis": "遠江国の別名。ここは遠江守の時政をいう。翻刻14926、16100、16125を参照。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "遠江守",
+      "reading": "とおとうみのかみ",
+      "source_id": 16728,
+      "locations": "注2",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "翻刻14926で時政の官職を照合。第1208話と同じ「とおとうみのかみ」。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "底本",
+      "reading": "ていほん",
+      "source_id": 16727,
+      "locations": "注3",
+      "source": "https://kotobank.jp/word/底本-554287",
+      "reading_basis": "『デジタル大辞泉』底本。ここでは寛永三年刊『東鑑』。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "建仁",
+      "reading": "けんにん",
+      "source_id": 16727,
+      "locations": "注3",
+      "source": "https://kotobank.jp/word/日本年号一覧-1614547",
+      "reading_basis": "『日本大百科全書』日本年号一覧。翻刻30のケンニン。年記16684の校訂、16735〜37の改元記事に従う。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "改元",
+      "reading": "かいげん",
+      "source_id": 16727,
+      "locations": "注3",
+      "source": "https://kotobank.jp/word/改元-457152",
+      "reading_basis": "『デジタル大辞泉』改元。日付については翻刻16684、16735〜37を参照。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "京",
+      "reading": "きょう",
+      "source_id": 16728,
+      "locations": "注3",
+      "source": "https://kotobank.jp/jeword/京",
+      "reading_basis": "『プログレッシブ和英中辞典』京、京都の意。三月一日条16736の京都使者を指す。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "実朝",
+      "reading": "さねとも",
+      "source_id": 16727,
+      "locations": "章名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "章名。翻刻34・99の實朝のサネトモ。本文には名を補わない。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    },
+    {
+      "term": "鶴岡",
+      "reading": "つるがおか",
+      "source_id": 16727,
+      "locations": "章名",
+      "source": "https://kokubunken.repo.nii.ac.jp/records/4719",
+      "reading_basis": "章名。翻刻16716のツルガヲカ。",
+      "checked_at": "2026-12-21",
+      "status": "confirmed",
+      "canvas": 738,
+      "source_snapshot": "evidence/reading-examples.json",
+      "source_sha256": "aca637ed8fcd628a5bfa5b3134f68c33bcf972f667e4aafabe97abd646c609ab"
+    }
+  ],
+  "deferred_readings": [],
+  "final_manuscript_sha256": "fe7d184ec549600aacbcb796456577e6052e295e6b90dec145eb2ce0f19524fe",
+  "summary": "元久元年（1204）二月二十日。各地の荘園の管理などは何事も源頼朝のころの例に従うよう、北条時政が命じたという。",
+  "image": {
+    "file": "2060-episode.webp",
+    "after_paragraph": "p-02",
+    "caption": "巻いた紙と筆、すずり（想像図）",
+    "caption_html": "巻いた紙と筆、すずり（想像図）",
+    "alt": "低い木の机に、巻いた紙と黒いすずり、筆が置かれている。左の窓から板の間へ光が差している。",
+    "focus_y": 0.55
+  },
+  "scan_verification": {
+    "scans": [
+      738
+    ],
+    "scan_sha256": {
+      "738": "66b9f93e73ed331b986e9f749d9963ac920b1dc068a64c19650d5b400f99f89b"
+    },
+    "evidence_file": "2060-facsimile-review.md",
+    "evidence_sha256": "eaef866500efff09a607bdd68f78d5d51912b55d4903b16c72dad481785eb20d",
+    "findings": "738コマ右8・9行。廿日甲寅から令下知給〈云云〉までを実見。行をまたぐ右大將家を一語とし、割注を伝聞で訳した。改元日の異同は注3に示した。"
+  },
+  "evidence_hashes": {
+    "source_packet_sha256": "99ca70a2691fb81beb15fc284a342def3627f19519293553e371033221519731",
+    "editorial_rulebook_sha256": "824fe8201f07fd740c6a1a46751c38bc35ec05a78de770a1ca1436a423ae1a0d",
+    "passes_sha256": "07c09f26496861b8799c1dbeb39d203507317676e39425cc4a5ea745060da1da",
+    "readings_sha256": "f7658a3954beef908435c73de08b7cbf2b5e102b702f5d47184a022f9e01a7c5",
+    "paratext_sha256": "39a1fb0ebc519caa1f8522325c1bd723540d1fb3c44a5a1ca1194b6395fffdf6"
+  },
+  "development_status": "editorial_complete"
+}

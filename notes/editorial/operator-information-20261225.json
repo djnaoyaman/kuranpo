@@ -1,0 +1,42 @@
+[
+  {
+    "path": "index.html",
+    "before": "  <a class=\"drawer-link\" href=\"profile.html\">編者プロフィール</a>",
+    "after": "  <a class=\"drawer-link\" href=\"profile.html\">編者プロフィール</a>\n  <a class=\"drawer-link\" href=\"profile.html#operator\">運営者情報</a>",
+    "occurrences": 1,
+    "reason": "トップのメニューから運営者情報へ直接移動できるようにする。",
+    "sources": [
+      "運営者本人による2026年11月25日広告申込（申込名義・所在地）および2026年12月25日の掲載承認（電話番号は掲載しない）"
+    ]
+  },
+  {
+    "path": "index.html",
+    "before": "<a href=\"profile.html\">編者プロフィール</a><a href=\"changelog.html\">修正履歴</a>",
+    "after": "<a href=\"profile.html\">編者プロフィール</a><a href=\"profile.html#operator\">運営者情報</a><a href=\"changelog.html\">修正履歴</a>",
+    "occurrences": 1,
+    "reason": "トップの奥付にも同じリンクを置く。",
+    "sources": [
+      "運営者本人による2026年11月25日広告申込（申込名義・所在地）および2026年12月25日の掲載承認（電話番号は掲載しない）"
+    ]
+  },
+  {
+    "path": "profile.html",
+    "before": "  <section class=\"block\" aria-labelledby=\"kuranpo-origin\">",
+    "after": "  <section class=\"block\" id=\"operator\" aria-labelledby=\"operator-heading\" style=\"scroll-margin-top:6rem\">\n    <h2 class=\"mincho\" id=\"operator-heading\">運営者情報</h2>\n    <dl class=\"prof-dl\">\n      <div><dt>サービス名</dt><dd>鎌・くらんぽ</dd></div>\n      <div><dt>運営者</dt><dd>株式会社フライング・ブレイン</dd></div>\n      <div><dt>所在地</dt><dd>神奈川県藤沢市辻堂元町5-5-25</dd></div>\n      <div><dt>サービス内容</dt><dd>鎌倉の散策コース、歴史、文化、史跡・寺社などの地域情報を無料で提供しています。</dd></div>\n    </dl>\n    <p>株式会社フライング・ブレインが本サイトの運営および掲載情報の編集・管理に責任を持ちます。</p>\n  </section>\n\n  <section class=\"block\" aria-labelledby=\"kuranpo-origin\">",
+    "occurrences": 1,
+    "reason": "運営主体・所在地・サービス内容・責任を編者個人のプロフィールと区別して明記する。電話番号は掲載しない。",
+    "sources": [
+      "運営者本人による2026年11月25日広告申込（申込名義・所在地）および2026年12月25日の掲載承認（電話番号は掲載しない）"
+    ]
+  },
+  {
+    "path": "changelog.html",
+    "before": "  <ol class=\"log-list\">",
+    "after": "  <ol class=\"log-list\">\n    <li><span class=\"tag\">更新</span>トップから<a href=\"profile.html#operator\">運営者情報</a>へ移動できるようにし、運営主体・所在地・サービス内容を明記しました。<time datetime=\"2026-12-25\">2026年12月25日</time></li>",
+    "occurrences": 1,
+    "reason": "運営者情報の公開時の変更履歴。",
+    "sources": [
+      "運営者本人による2026年11月25日広告申込（申込名義・所在地）および2026年12月25日の掲載承認（電話番号は掲載しない）"
+    ]
+  }
+]

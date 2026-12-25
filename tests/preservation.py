@@ -50,7 +50,15 @@ EDITS+=json.loads((ROOT/'notes/editorial/azumakagami-bookmarks.json').read_text(
 first_section=next(e['after'] for e in EDITS if e['after'].startswith('<section class="read" id="essays"'))
 essay_list=re.compile(r'(<section class="read" id="essays"[^>]*>.*?<ul class="read-list">)(.*?)(</ul>)',re.S)
 first_entries=essay_list.search(first_section)[2]
+# Reverse the explicit operator-information additions before using the
+# existing pinned public hashes or the historical position-based ledger.
+OPERATOR_EDITS=json.loads((ROOT/'notes/editorial/operator-information-20261225.json').read_text())
 def before_editorial(path,s):
+ for e in reversed(OPERATOR_EDITS):
+  if e['path']!=path:continue
+  assert e['sources'] and e['reason'] and e['occurrences']==1
+  assert s.count(e['after'])==1, 'Operator information ledger mismatch: '+path
+  s=s.replace(e['after'],e['before'],1)
  if path in PUBLISHED_PRESERVATION:
   normalized=normalize_update_dates(s)
   assert hashlib.sha256(normalized.encode()).hexdigest()==PUBLISHED_PRESERVATION[path]['sha256'], 'Published preservation mismatch: '+path
